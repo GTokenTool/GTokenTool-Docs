@@ -28,12 +28,6 @@
 
 ## Solana
 
-* [空投专区](solana/airdrop-section/README.md)
-  * [设置跟卖播报教程](solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial.md)
-  * [Solana跟卖机器人教程](solana/airdrop-section/solana-follow-up-robot-tutorial.md)
-  * [设置自动冻结播报教程](solana/airdrop-section/set-up-auto-freeze-broadcasts-tutorial.md)
-  * [Solana自动冻结教程](solana/airdrop-section/solana-auto-freeze-tutorial.md)
-  * [定向买入教程](solana/airdrop-section/target-buy.md)
 * [符文](solana/rune/README.md)
   * [⏰ Solana预售创建](solana/rune/pre-sale-creation.md)
 * [创建代币](solana/token-creation/README.md)
@@ -48,7 +42,11 @@
   * [Solana代币快照教程](solana/token-creation/token-snapshot.md)
   * [👣 Solana代币克隆教程](solana/token-creation/clone-token.md)
   * [Solana代币燃烧教程](solana/token-creation/burn-token.md)
+  * [税费提取](solana/token-creation/shui-fei-ti-qu.md)
 * [市值](solana/market-cap/README.md)
+  * [设置跟卖播报教程](solana/market-cap/set-up-follow-up-selling-broadcasts-tutorial.md)
+  * [设置自动冻结播报教程](solana/market-cap/set-up-auto-freeze-broadcasts-tutorial.md)
+  * [Solana跟卖机器人教程](solana/market-cap/solana-follow-up-robot-tutorial.md)
   * [Raydium市值管理机器人教程](solana/market-cap/raydium-volume-bot.md)
   * [Pump.fun市值管理机器人教程](solana/market-cap/pump.fun-volume-bot.md)
   * [Jup市值管理机器人教程](solana/market-cap/jup-volume-bot.md)
@@ -56,6 +54,8 @@
   * [📤 Solana自动卖教程](solana/market-cap/solana-automatic-sell.md)
   * [⚡ 市值多线程快速砸盘教程](solana/market-cap/market-cap-multi-threaded-rapid-market-dumping.md)
   * [🐒 Letsbonk代币使用Jup市值教程](solana/market-cap/jup-market-cap-management-robot-letsbonk.md)
+  * [定向买入教程](solana/market-cap/target-buy.md)
+  * [Solana自动冻结教程](solana/market-cap/solana-auto-freeze-tutorial.md)
 * [Pump](solana/pump/README.md)
   * [💊 PUMP发币和捆绑买入教程](solana/pump/pump-issuance-and-bundled-buy.md)
   * [Letsbonk发币并捆绑买入教程](solana/pump/letsbonk-issuance-and-bundled-buy.md)
