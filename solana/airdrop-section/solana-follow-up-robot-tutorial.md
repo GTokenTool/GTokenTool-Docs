@@ -56,7 +56,7 @@ icon: bullseye-arrow
 点击“`新增代币`”，添加需要监控的代币。
 
 {% hint style="warning" %}
-若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
+若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
 目前支持添加和跟踪 Raydium CLMM 的 USDC 池子，请确保跟踪钱包有足够的 SOL 和代币，少量的 USDC。
 {% endhint %}
 
@@ -127,7 +127,7 @@ icon: bullseye-arrow
 点击“`新增代币`”，添加需要监控的代币。
 
 {% hint style="warning" %}
-若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
+若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
 目前支持添加和跟踪 Raydium CLMM 的 USDC 池子，请确保跟踪钱包有足够的 SOL 和代币，少量的 USDC。
 {% endhint %}
 
@@ -141,7 +141,7 @@ icon: bullseye-arrow
 
 点击“`导入钱包`”，添加代币所属的钱包。<mark style="color:purple;">注意：导入钱包的顺序要与监控的代币一致。</mark>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_10-35-14 (1).png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_10-35-14.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
 
 导入成功后，可以看到钱包内SOL余额以及基础代币余额。可以点击“`刷新钱包`”获取当前钱包余额，<mark style="color:purple;">建议每次使用前刷新一次</mark>。也可点击`删除`按钮删除对应的钱包，或者点击“`全部删除`”按钮删除全部钱包。
 

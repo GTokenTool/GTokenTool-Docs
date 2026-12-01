@@ -16,7 +16,7 @@
 
 3、在交易面板，点击右侧【划转】，可转入保证金，或转出资产。
 
-<figure><img src="../.gitbook/assets/1 (58).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/1 (57).png" alt=""><figcaption></figcaption></figure>
 
 4、在弹出的转账页面，确认从“现货账户”转到“逐仓账户”(如BTCUSDT逐仓账户)，选择币种和数量，点击【确认】。
 
@@ -30,7 +30,7 @@
 
 <figure><img src="../.gitbook/assets/1 (61).png" alt=""><figcaption></figcaption></figure>
 
-7、如您预期未来行情会下跌，您可以选择借入数字资产高价卖出，未来再低价买入并还款。具体操作：在交易面板，点击订单类型(限价、市价、OCO或止盈止损)，选择交易模式【普通】。输入卖出价格和数量，点击【卖出】。
+7、如您预期未来行情会下跌，您可以选择借入数字资产高价卖出，未来再低价买入并还款。具体操作：在交易面 板，点击订单类型(限价、市价、OCO或止盈止损)，选择交易模式【普通】。输入卖出价格和数量，点击【卖 出】。
 
 <figure><img src="../.gitbook/assets/1 (62).png" alt=""><figcaption></figcaption></figure>
 

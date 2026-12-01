@@ -28,7 +28,7 @@ description: https://www.gtokentool.com
 
 点击“下一步”按钮。
 
-<figure><img src="../.gitbook/assets/未标题-5 (2).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/未标题-5 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 白名单：禁用
 

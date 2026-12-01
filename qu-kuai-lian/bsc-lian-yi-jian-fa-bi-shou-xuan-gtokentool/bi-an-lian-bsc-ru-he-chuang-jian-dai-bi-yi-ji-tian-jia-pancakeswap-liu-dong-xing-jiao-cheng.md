@@ -28,7 +28,7 @@
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
-<figure><img src="../../.gitbook/assets/3 (20).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/2 (23).png" alt=""><figcaption></figcaption></figure>
 
 3. 填写代币信息：
 
@@ -103,7 +103,5 @@
 <figure><img src="../../.gitbook/assets/14 (5).png" alt=""><figcaption></figcaption></figure>
 
 通过以上步骤，您就可以在币安智能链上成功创建代币并为其添加流动性，开始您的项目旅程！
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)

@@ -38,15 +38,15 @@ coverHeight: 10
 
 点击 “`创建流动性`” 按钮。
 
-<figure><img src="../.gitbook/assets/image (231).png" alt=""><figcaption><p>点击去创建流动性</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/8 (9).png" alt=""><figcaption><p>点击去创建流动性</p></figcaption></figure>
 
 选择有效对。
 
-<figure><img src="../.gitbook/assets/image (228).png" alt=""><figcaption><p>选择有效对</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/11 (45).png" alt=""><figcaption><p>选择有效对</p></figcaption></figure>
 
 输入代币地址，点 “`导入`” 按钮。
 
-<figure><img src="../.gitbook/assets/image (227).png" alt=""><figcaption><p>导入代币</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/9 (9).png" alt=""><figcaption><p>导入代币</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (120).png" alt=""><figcaption><p>确认导入</p></figcaption></figure>
 
@@ -54,7 +54,7 @@ coverHeight: 10
 
 输入代币数量，点击 “`批准`” 按钮。
 
-TBNB: 0.01&#x20;
+TBNB: 0.01
 
 G T: 100000
 

@@ -14,7 +14,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 * **免费发币**：我们为用户提供免费发币服务，助您轻松发行自己的代币，无需任何费用。
 * **透明收费**：我们的手续费与 PancakeSwap 一致，保证透明、公平的交易环境。
 
-&#x20;需要注意的是, 由于逻辑复杂, 此类模版交易时使用的gas费较高, 不建议在ETH等过于昂贵的链上使用。
+需要注意的是, 由于逻辑复杂, 此类模版交易时使用的gas费较高, 不建议在ETH等过于昂贵的链上使用。
 
 ## 2、操作步骤
 
@@ -26,7 +26,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31 (1).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### (2) 选择代币模式
 
@@ -49,7 +49,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 * **黑洞分红阈值：**&#x31;0000（用户转入黑洞地址达到这个数量开始分红（首次转入黑洞数量必须要达到这个值，不然后续无累加））
 * **分红的代币：**&#x42;NB
 
-<figure><img src="../.gitbook/assets/000 (13).jpg" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/000 (12).jpg" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
 ### (4) 杀机器人（可选）
 
@@ -88,7 +88,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 
 ### (9) 推荐返利（可选）
 
-1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
+1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
 2.推荐返利只能新增至3级；推荐返利税单位为 %
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-48-25.png" alt=""><figcaption><p>推荐返利设置</p></figcaption></figure>

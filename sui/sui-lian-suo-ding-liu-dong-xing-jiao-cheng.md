@@ -18,7 +18,7 @@
 
 3.在发送对象地址上填入黑洞地址（ 顶处可见 ） ，点击`Next Step` 。
 
-<figure><img src="../.gitbook/assets/image (345).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (344).png" alt=""><figcaption></figcaption></figure>
 
 4.选择发送数量（要锁定的流动性比例）后，点击`confirm` 。
 

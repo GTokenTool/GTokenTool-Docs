@@ -46,7 +46,7 @@ Web3钱包由三个“密钥分片”和一个仅限用户知晓的恢复密码�
 
 3.请注意，使用币安Web3钱包之前，必须先进行备份并设置恢复密码。
 
-<figure><img src="../.gitbook/assets/2024222151045363 (2).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2024222151045363 (1).jpg" alt=""><figcaption></figcaption></figure>
 
 ## 如何备份币安Web3钱包
 

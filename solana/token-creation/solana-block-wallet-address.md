@@ -24,7 +24,7 @@ icon: lock-hashtag
 
 连接好钱包，选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57 (2).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 选择你要操作的代币，点击“`权限控制`”进入权限控制页面。
 

@@ -31,7 +31,7 @@ Pump微量刷单：[https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https:
 
 连接好钱包，就可以在右上角看到钱包地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-24-20 (1).png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-24-20.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
 ### 2. 输入刷单代币的地址
 

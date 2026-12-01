@@ -20,15 +20,13 @@ icon: face-laugh-beam
 
 ### 4.下一步，点击继续进入购物车
 
-<figure><img src=".gitbook/assets/image (386).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (385).png" alt=""><figcaption></figcaption></figure>
 
 ### 5.点击“我已准备好支付”
 
 <figure><img src=".gitbook/assets/image (388).png" alt=""><figcaption></figcaption></figure>
 
 ### 6.付款
-
-
 
 ## **域名解析教程**
 
@@ -44,17 +42,17 @@ icon: face-laugh-beam
 
 ### 3.点击添加新记录
 
-<figure><img src=".gitbook/assets/image (392).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (391).png" alt=""><figcaption></figcaption></figure>
 
 ### 4.按图所示填入相应的值,点击保存
 
-类型选择 cName , 姓名填ido ,值填 dns.gtokentool.com&#x20;
+类型选择 cName , 姓名填ido ,值填 dns.gtokentool.com
 
 <figure><img src=".gitbook/assets/image (393).png" alt=""><figcaption></figcaption></figure>
 
 ### 5.控制台点击域名设置
 
-输入  “ido.你的域名”, 点击确认，例子：
+输入 “ido.你的域名”, 点击确认，例子：
 
 ![](<.gitbook/assets/image (394).png>)
 

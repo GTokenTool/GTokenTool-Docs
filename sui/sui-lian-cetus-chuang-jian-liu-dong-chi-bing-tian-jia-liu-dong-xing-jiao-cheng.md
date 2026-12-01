@@ -23,7 +23,7 @@ description: >-
 
 <figure><img src="../.gitbook/assets/image (447).png" alt=""><figcaption></figcaption></figure>
 
-连接成功后，我们能在右上角看到钱包地址。之后我们点击左上角的**Earn**按钮，找到**Pools**，或直接打开以下网页  进行加池操作。
+连接成功后，我们能在右上角看到钱包地址。之后我们点击左上角的**Earn**按钮，找到**Pools**，或直接打开以下网页 进行加池操作。
 
 {% embed url="https://app.cetus.zone/pools" %}
 
@@ -33,7 +33,7 @@ description: >-
 
 ### 进入创建池子页面
 
-<figure><img src="../.gitbook/assets/image (451).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
 
 ### 选择需要添加流动性的代币对
 
@@ -41,15 +41,13 @@ description: >-
 
 编辑代币对： 点击想更改的代币即可选择其他代币，输入代币地址可以查找代币，这里选择 SUI 比 GT oken( 自建代币 ）。
 
-<figure><img src="../.gitbook/assets/image (454).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
 
 3.选择完成后，点击continue进入下一步。
 
 <figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
-
-
 
 ### 选择存款数额并打入代币到池子
 
@@ -59,7 +57,7 @@ description: >-
 
 点击创造。
 
-<figure><img src="../.gitbook/assets/image (460).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
 
 此时你会看到刚刚设置的所有池子信息，核对完成后点击按钮即可。
 

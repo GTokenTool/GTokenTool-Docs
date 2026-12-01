@@ -34,7 +34,7 @@ Uniswap 是以太坊上最常用的去中心化交易所。以下是添加流动
 
 <figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (402).png" alt="" width="360"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption></figcaption></figure>
 
 ## **常见问题 FAQ**
 

@@ -31,7 +31,7 @@ Pump新地址买入：[https://sol.gtokentool.com/zh-CN/pump/pumpHolderMaker](ht
 
 进入Pump新地址买入页面，右上角支持切换成中文。选择 Main 网络并连接钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-14-16 (1).png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-14-16.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
 ### 2. 输入买入代币地址
 

@@ -138,7 +138,7 @@ description: 全网最好用的Solana市值管理机器人，使用Solana市值�
 
 开启多线程后，钱包之间存在竞争关系，新钱包交易失败是正常的，刷一轮后就好了。交易停止后，我们可以点击目标代币旁边的刷新小图标查看是否全部砸盘成功，也可以点击日志里的`查看哈希`复制哈希地址去[区块链浏览器](https://solscan.io/)看交易情况。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_14-36-05 (1).png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_14-36-05.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
 
 **第三种多线程快速砸盘方式参数展示：**
 
@@ -150,7 +150,7 @@ description: 全网最好用的Solana市值管理机器人，使用Solana市值�
 
 交易停止后，我们可以点击目标代币旁边的刷新小图标查看是否全部砸盘成功，也可以点击日志里的`查看哈希`复制哈希地址去[区块链浏览器](https://solscan.io/)看交易情况。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_14-29-50 (1).png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_14-29-50.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
 
 {% hint style="success" %}
 <mark style="color:blue;">**Solana市值机器人增加jup市值管理功能，jup是聚合交易所，支持所有swap的市值管理，包括最新的pump amm swap。**</mark>

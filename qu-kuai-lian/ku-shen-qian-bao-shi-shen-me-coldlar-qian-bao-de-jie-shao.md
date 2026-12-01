@@ -2,7 +2,7 @@
 
 库神 ColdLar 钱包是一款离线硬件钱包，用于安全存储加密货币，它于2018年推出。库神钱包提供区块链资产安全解决方案，基于数字签名的数字资产的私钥不接触网络，避免私钥被网络黑客窃取的风险，库神钱包需配合硬件冷钱包使用，二者通过二维码图片或者NFC功能传递信息。
 
-<figure><img src="../.gitbook/assets/11 (34).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/11 (33).png" alt=""><figcaption></figcaption></figure>
 
 库神自成立以来，专注于硬件钱包的研发，已经推出了一系列智能硬件钱包产品，包括P系列专业版、T系列卡式、E系列企业版等，市场覆盖了包括中国、日本、韩国、美国和东南亚等全球多个国家和地区。库神硬件钱包运用了区块链技术，实现了去中心化、不可篡改、可追溯的分布式账本功能，360度保障了数字资产的安全。
 
@@ -26,10 +26,8 @@ ColdLar 钱包支持多种加密货币，包括比特币、以太坊、Litecoin�
 
 ColdLar 钱包的图片：
 
-<figure><img src="../.gitbook/assets/11 (36).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/11 (35).png" alt=""><figcaption></figcaption></figure>
 
 ColdLar 钱包的用户评价总体积极，用户称赞了钱包的安全性和易用性。一些用户还建议开发人员增加对更多加密货币和区块链资产的支持。一款安全可靠的离线硬件钱包，是加密货币投资者不错的选择。如果您正在寻找一款硬件钱包来存储您的加密货币，那么 ColdLar 钱包是一个值得考虑的选择。
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)

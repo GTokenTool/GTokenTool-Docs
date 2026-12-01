@@ -14,7 +14,7 @@ description: 全网最全的TON批量转账教程
 
 批量发币 [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send)
 
-<figure><img src="../.gitbook/assets/ton1 (1).png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton1.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
 
 ### 2.填写发送信息
 

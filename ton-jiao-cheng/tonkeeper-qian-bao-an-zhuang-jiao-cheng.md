@@ -22,7 +22,7 @@ description: 全网最详细的Tonkeeper钱包安装教程
 
 在右上角找到扩展程序，点击钉子图标，钱包就固定在导航栏这里了。
 
-<figure><img src="../.gitbook/assets/image (297).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (296).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (298).png" alt=""><figcaption></figcaption></figure>
 
@@ -38,7 +38,7 @@ description: 全网最详细的Tonkeeper钱包安装教程
 
 就会跳转到一个新的页面，提示钱包已经创建好了，点击“继续”。
 
-<figure><img src="../.gitbook/assets/image (302).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (301).png" alt=""><figcaption></figcaption></figure>
 
 将助记词复制保存，再点击“继续”。
 

@@ -43,25 +43,25 @@ icon: robot
 
 进入Raydium市值管理页面：[https://sol.gtokentool.com/zh-CN/market/marketManagement](https://sol.gtokentool.com/zh-CN/market/marketManagement)，右上角点击连接钱包并选择 Main 网络。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-50-19 (1).png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-50-19.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
 ### 2. 输入要进行批量交易的币种
 
 通过输入代币合约来对代币进行搜索,并选择目标代币。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-52-19 (1).png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-52-19.png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
 
 之后选择对应的基础代币。
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-04-16_11-21-42.png" alt=""><figcaption><p>选择基础代币</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-53-03 (1).png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-53-03.png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
 
 ### 3. 查看交易池ID
 
 选择完代币之后滑动到屏幕最下方的日志，查看当前的交易池 ID，以及当前价格。点击`清空日志`则可以将日志信息清除，清除日志后若想再次确认交易池 ID，可点击`查池子`按钮。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-53-55 (1).png" alt=""><figcaption><p>查看交易池ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-53-55.png" alt=""><figcaption><p>查看交易池ID</p></figcaption></figure>
 
 ### 4. 导入批量钱包
 

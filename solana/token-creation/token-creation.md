@@ -39,7 +39,7 @@ description: 一键在 Solana 链发行你的 SPL 代币，让发币变得更简
 
 点击连接钱包，并选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20 (3).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### 2.填写Solana发币相关信息并上传LOGO文件
 
@@ -65,7 +65,7 @@ description: 一键在 Solana 链发行你的 SPL 代币，让发币变得更简
 
 如果你想添加联系方式等，可以点击打开“`添加联系方式`”按钮，选择需要填写的内容进行填写。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45 (3).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
 **官网：**&#x5B98;网链接地址。
 
@@ -79,7 +79,7 @@ description: 一键在 Solana 链发行你的 SPL 代币，让发币变得更简
 
 如果您想要自定义代币合约，可以使用靓号合约功能创建代币。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43 (1).png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
 代币更新权限、冻结权限、增发权限设置。
 

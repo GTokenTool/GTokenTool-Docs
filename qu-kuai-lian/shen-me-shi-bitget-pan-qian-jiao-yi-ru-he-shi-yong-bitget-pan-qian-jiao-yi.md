@@ -144,7 +144,7 @@ Bitget 盘前交易为寻求早期购买新币的投资者提供了一系列优�
 
 ● 输入您想要交易的金额，然后点击「确认」。
 
-<figure><img src="../.gitbook/assets/172585643431871 (10).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/172585643431871 (8).jpg" alt=""><figcaption></figcaption></figure>
 
 ● 请注意，您必须履行挂单方订单中指定的全部价格和数量。不允许订单部分完成。
 

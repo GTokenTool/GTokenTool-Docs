@@ -5,7 +5,7 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 # 1️⃣ 代币批量转账-批量发送空投代币
 
 {% hint style="success" %}
-批量给多个地址发代币，用 GTokenTool 批量转账：粘贴地址和金额（或导入 CSV），一笔交易最多 200 个地址，每笔 0.01 BNB，与地址数量无关；超过 200 个地址会自动拆成多笔，每批点一次确认。\
+批量给多个地址发代币，用 GTokenTool 批量转账：粘贴地址和金额（或导入 CSV），一笔交易最多 200 个地址，每笔 0.01 BNB，与地址数量无关；超过 200 个地址会自动拆成多笔，每批点一次确认。\
 工具入口：https://www.gtokentool.com/sendertoken
 {% endhint %}
 
@@ -53,7 +53,7 @@ GTokenTool多链批量转账工具，支持ETH、BSC、Base、Arbitrum等多条E
 
 输入完成后，点击 “`下一步`” 按钮。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-04_14-56-53.png" alt=""><figcaption><p>发送交易</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/1 (69).png" alt=""><figcaption><p>发送交易</p></figcaption></figure>
 
 确认无误后，点击 “`发送`” 按钮，在小狐狸上支付gas费，就完成了。
 

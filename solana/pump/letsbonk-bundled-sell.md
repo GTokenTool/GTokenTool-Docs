@@ -33,7 +33,7 @@ Pump一键卖出：[https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.
 
 进入 Solana 一键卖出页面，右上角支持切换成中文。选择 Main 网络并连接钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-47-26 (1).png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-47-26.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
 ### 2. 输入代币合约地址
 
@@ -55,7 +55,7 @@ Pump一键卖出：[https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.
 
 ### 5. 设置捆绑小费
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-54-38 (1).png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-54-38.png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
 
 {% hint style="success" %}
 Jito EVM小费：Jito 小费可以简单理解为用户选择支付给矿工的“贿赂”费用，提高交易的优先级，费用越高，交易上链速度越快。

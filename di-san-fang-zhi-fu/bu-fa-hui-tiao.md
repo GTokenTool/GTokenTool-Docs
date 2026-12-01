@@ -15,4 +15,4 @@ icon: '3'
 
 3.若需要补发的订单数量过多，还可以选中进行筛选所有需要补发的订单，随后选择全选，然后点击补发选中回调按钮。
 
-<figure><img src="../.gitbook/assets/image (373).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (372).png" alt=""><figcaption></figcaption></figure>

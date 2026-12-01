@@ -36,7 +36,7 @@ description: 基于Jupiter聚合器的Solana市值管理工具，实现智能拆
 
 进入Jup市值管理页面：[https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)，右上角点击连接钱包并选择 Main 网络。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-31 (2).png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-31.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
 ### 2. 输入要进行批量交易的币种
 
@@ -54,13 +54,13 @@ description: 基于Jupiter聚合器的Solana市值管理工具，实现智能拆
 
 选择完代币之后滑动到屏幕最下方的日志，查看当前的交易池 ID，以及当前价格。点击`清空日志`则可以将日志信息清除，清除日志后若想再次确认交易池 ID，可点击`查池子`按钮。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-39-41 (2).png" alt=""><figcaption><p>查看交易池ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-39-41.png" alt=""><figcaption><p>查看交易池ID</p></figcaption></figure>
 
 ### 4. 导入批量钱包
 
 导入批量钱包，查询钱包余额，点击`刷新钱包`可刷新钱包的余额。点击`全部删除`可删除全部钱包。勾选钱包后，点击`全部卖出`可直接卖出所选钱包内的全部目标代币。点击`删除`操作按钮可单独删除钱包。点击`卖出`即可卖出对应钱包内的全部目标代币。点击目标代币旁边的刷新图标可刷新钱包内目标代币余额。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-41-33 (2).png" alt=""><figcaption><p>导入批量钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-41-33.png" alt=""><figcaption><p>导入批量钱包</p></figcaption></figure>
 
 ### 5. 设置相关配置参数
 
@@ -136,9 +136,9 @@ description: 基于Jupiter聚合器的Solana市值管理工具，实现智能拆
 
 **以拉盘模式为例：**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-49-46 (2).png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-49-46.png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-50-06 (1).png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-50-06.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
 
 ## ❓常见问题 FAQ
 

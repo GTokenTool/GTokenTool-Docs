@@ -32,7 +32,7 @@ icon: lock-keyhole
 
 连接好钱包，选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57 (1).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 选择你要操作的代币，点击“`权限控制`”进入权限控制页面。
 
@@ -86,7 +86,7 @@ icon: lock-keyhole
 **提示**：需要对权限按钮有操作才能点击“确定”按钮，不然无法点击“确定”按钮。
 {% endhint %}
 
-## &#x20;❓常见问题 FAQ
+## ❓常见问题 FAQ
 
 ### Q: 放弃代币权限后还能恢复吗？
 

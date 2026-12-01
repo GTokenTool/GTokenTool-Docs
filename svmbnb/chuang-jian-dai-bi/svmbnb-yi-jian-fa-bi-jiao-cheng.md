@@ -34,13 +34,13 @@ S链上近期热度持续高升，很多用户都想尝试在 Solana 链上发�
 
 连接后可以看到右上角显示的钱包地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-03-08_18-46-59 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-03-08_18-46-59 (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 2.填写Solana发币相关信息并上传LOGO文件
 
 完成钱包连接之后，先选择发币模式，接下来就是填写Solana发币信息，具体如下：
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-03-08_18-50-37 (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-03-08_18-50-37 (1).png" alt=""><figcaption></figcaption></figure>
 
 **代币全称：**&#x53D1;币的名称信息（如GT），支持英文、中文以及中英文混合，最多32个字符。
 

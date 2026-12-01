@@ -38,7 +38,7 @@ icon: coins
 
 点击连接钱包，并选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20 (1).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### 2.填写代币相关信息并上传LOGO文件
 
@@ -70,7 +70,7 @@ icon: coins
 
 如果你想添加联系方式等，可以点击打开“`添加联系方式`”按钮，选择需要填写的内容进行填写。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45 (1).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
 **官网：**&#x5B98;网链接地址。
 

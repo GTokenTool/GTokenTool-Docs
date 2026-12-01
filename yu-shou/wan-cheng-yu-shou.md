@@ -6,7 +6,7 @@
 
 1. 在完成预售之前，您需要从[BSCScan](https://bscscan.com/)访问您的合约地址，或者您可以单击预售页面上的“代币地址”。
 
-<figure><img src="../.gitbook/assets/7 (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/7 (5).png" alt=""><figcaption></figcaption></figure>
 
 2\. 转到合约->编写合约->连接到 Web3 来连接您的钱包，您需要使用所有者地址。
 
@@ -29,7 +29,5 @@ _注意：有时合约中没有“排除”而是“豁免”，搜索“豁免�
 <figure><img src="../.gitbook/assets/11 (40).png" alt=""><figcaption></figcaption></figure>
 
 6. MetaMask 现在会要求您确认交易。它还会向您显示您需要为该交易支付的费用。如果您同意，请单击“确认”按钮完成该过程。
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)

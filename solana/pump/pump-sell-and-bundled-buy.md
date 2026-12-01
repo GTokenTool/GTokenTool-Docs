@@ -76,7 +76,7 @@ Pump卖出并捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBu
 * **极速：**&#x30;.01 SOL
 * **其他：**&#x81EA;行输入金额
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-08-34 (1).png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-08-34.png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
 
 ### 8. 点击“Bundled Buy”，开始交易
 

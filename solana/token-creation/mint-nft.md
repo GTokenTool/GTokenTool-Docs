@@ -41,7 +41,7 @@ icon: hexagon-vertical-nft
 
 点击连接钱包，并选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20 (2).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### 2. 选择代币模式
 
@@ -65,7 +65,7 @@ icon: hexagon-vertical-nft
 
 ### 5. 填写选填部分
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45 (2).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
 **官网：**&#x5B98;网链接地址。
 

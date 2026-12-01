@@ -49,7 +49,7 @@ icon: robot
 
 通过输入代币合约来对代币进行搜索,并选择目标代币。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-56.png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
 
 之后选择对应的基础代币。
 

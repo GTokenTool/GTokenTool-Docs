@@ -16,13 +16,13 @@
 
 1、打开TokenPocket，点击蓝色区域右上角【详情】，打开【权限管理】菜单。
 
-<figure><img src="../.gitbook/assets/2021051314075948 (12).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2024911846258531 (8).jpg" alt=""><figcaption></figcaption></figure>
 
 2、权限管理的界面主要分为三个大类，一类是owner权限管理，包含了权限替换和设置多签， 二类是active 权限管理，包含了权限替换和设置多签， 三类是增加一个active权限，例如能量租赁的自动转出能量的功能就是新增一个active并只授予关于能量的权限来实现的。
 
 2.1、点击owner的权限设置可以看到【权限名称】是可以修改的，不过考虑到单独的修改权限名称也需要花费100trx，所以这个极少有人会这么设置。owner的权限是完整权限，具体的可以通过编辑权限的【权限】列表中查看。
 
-<figure><img src="../.gitbook/assets/2021051314075948 (13).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2024911846258531 (9).jpg" alt=""><figcaption></figcaption></figure>
 
 2.2、阈值（最少签名权重和），就是管理地址的权重相加大于或等于阈值时才可以进行上链操作，其中阈值可设置的最大值是100；
 

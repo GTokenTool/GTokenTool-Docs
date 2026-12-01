@@ -54,7 +54,7 @@ Letsbonk发币和捆绑买入工具：[https://sol.gtokentool.com/zh-CN/LetsBonk
 
 根据自己的需求进行填写或者不填。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-24-57 (1).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-24-57.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
 ### 四、导入小号优先买入代币
 
@@ -72,7 +72,7 @@ Letsbonk（每个 0.03 SOL）最多导入 12 个钱包，发币前请确保每�
 
 导入成功后，可以看到钱包内的余额。填写买入金额，<mark style="color:purple;">注意购买数量最好不要超过当前钱包的90%，最少预留0.007 SOL。</mark>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-29-29 (2).png" alt=""><figcaption><p>导入钱包设置买入金额</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-29-29.png" alt=""><figcaption><p>导入钱包设置买入金额</p></figcaption></figure>
 
 ### 五、完成创建
 

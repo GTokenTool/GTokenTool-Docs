@@ -72,20 +72,20 @@ TRON（TRX）是一种流行的区块链平台，用于去中心化应用和智�
 
 owner权限可以进行替换（单签名）或者是设置多个管理地址（多签名），如果设置多签，建议合理的进行设置，例如2/3的设置方式，只需要2个管理地址进行签名即可执行，即便是丢失一个管理地址，依然可以正常的使用。设置好owner权限后点击【保存】就可以保存设置的参数并返回到【编辑权限】的初始界面。
 
-<figure><img src="../.gitbook/assets/2024911846258531 (10).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2021051314075948 (14).jpg" alt=""><figcaption></figcaption></figure>
 
 2.3、active的权限设置是同样的操作，唯一不同之处是active可以灵活的设置【权限】，只需要点击【编辑】功能，即可对执行的权限进行设置，建议不熟悉的用户不要贸然的删减，不然会影响一些链上操作的执行。
 
 同样的active也可以直接替换权限地址（单签）也可以设置多个管理钱包(多签名)，设置合理的阈值和管理地址及权重能更安全更灵活的管理资产。设置好active的参数后即可点击底部的【确认】保存参数。
 
-<figure><img src="../.gitbook/assets/2024911846258531 (11).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2021051314075948 (15).jpg" alt=""><figcaption></figcaption></figure>
 
 2.4、增加权限功能只适用于active，其操作和上面的内容相同，这种功能使用的比较少，例如在TokenPocket的【能量租赁】服务中，可以增加active的自动执行能量出租的操作。
 
-<figure><img src="../.gitbook/assets/2024911846258531 (12).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2021051314075948 (16).jpg" alt=""><figcaption></figcaption></figure>
 
 3、确认好owner和active等参数都设置完毕后，点击底部的【确定升级权限】会弹出安全要点提示，重点要检查自己设置的阈值、权重、管理地址是否正确和合理，点击【了解并继续】后来到了最后的交易详情的执行界面，在这里依然可以在【升级详情】中确认执行的内容是否完整和正确，核对后点击【确定更改】并支付Gas（网络费）后就可以完成波场地址的权限变更操作。
 
-<figure><img src="../.gitbook/assets/2024911846258531 (13).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2021051314075948 (17).jpg" alt=""><figcaption></figcaption></figure>
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)

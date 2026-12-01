@@ -59,7 +59,7 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池和 CLMM 稳定池�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-19_18-10-26.png" alt=""><figcaption><p>选择基础代币</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-19_18-10-35 (1).png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-19_18-10-35.png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
 
 ### 4. 选择加池模式 <a href="#id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui" id="id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui"></a>
 

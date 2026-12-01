@@ -90,7 +90,7 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池、 CLMM 稳定池�
 
 弹出钱包后，点击“`确认`”。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-02-07_10-20-34 (1).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-02-07_10-20-34.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
 创建成功后，会弹出池子地址，下面也会显示池子地址。
 

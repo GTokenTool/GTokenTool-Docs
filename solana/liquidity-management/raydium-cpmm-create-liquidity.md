@@ -16,7 +16,7 @@ icon: landmark-flag
 
 ## Raydium CPMM 流动性池介绍
 
-Raydium CPMM 流动性池，也叫 V3 的池子，是 Raydium 提供的一种标准流动池。相比于 Raydium AMM 更便宜，支持 Token 2022 （手续费代币）。
+Raydium CPMM 流动性池，也叫 V3 的池子，是 Raydium 提供的一种标准流动池。相比于 Raydium AMM 更便宜，支持 Token 2022 （手续费代币）。
 
 ## 视频教程
 
@@ -58,7 +58,7 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池和 CLMM 稳定池�
 * **报价代币数量：**&#x586B;写价值币的数量，不要超过实际拥有数量。
 * **初始价格：**&#x586B;写完基础代币数量和报价代币数量后会自动为您估算初始价格。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-20_15-17-30 (1).png" alt=""><figcaption><p>具体参数填写</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-20_15-17-30.png" alt=""><figcaption><p>具体参数填写</p></figcaption></figure>
 
 ### 5. 创建 CPMM 流动性效果展示
 

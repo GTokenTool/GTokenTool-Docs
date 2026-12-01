@@ -17,7 +17,7 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 
 1.首先打开幻影钱包Phantom官网：[https://phantom.app/download](https://phantom.app/download)，点击“`Chrome`”浏览器。
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
 
 2.如下图所示，点击“`添加至Chrome`”。
 
@@ -44,8 +44,6 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 <figure><img src="../../.gitbook/assets/image (266).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (265).png" alt=""><figcaption></figcaption></figure>
-
-
 
 ## 在手机上安装幻影钱包
 
@@ -78,27 +76,21 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 1. 安装钱包必须在翻墙状态下，没有VPN的话，不建议大家操作。
 2. Phantom钱包不仅支持SOL链，也支持以太坊、马蹄链，所以创建钱包之后会有3个地址。提币或者转账，一定要选择复制Solana地址，不要选错了。
 
-
-
 安装好钱包后就可以去平台网站发币了👉 [https://sol.gtokentool.com](https://sol.gtokentool.com/#/)
 
 发币教程：[https://docs.gtokentool.com/solana/token-creation/token-creation](https://docs.gtokentool.com/solana/token-creation/token-creation)
 
 或者更直接一点，发币+开盘+买入更丝滑操作教程：[https://docs.gtokentool.com/solana/pump/pump-issuance-and-bundled-buy](https://docs.gtokentool.com/solana/pump/pump-issuance-and-bundled-buy)
 
-
-
-[ _**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
+[_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
 
 **安全、开源，给Solana用户带来最便利的一站式体验。**
-
-
 
 GTokenTool社群:
 
 Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
 
-Twitter:  [**https://x.com/gtokentool**](https://x.com/gtokentool)
+Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
 Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 

@@ -50,7 +50,7 @@ Sui代币作为Sui Network的原生加密货币，在网络生态系统中发挥
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>代币信息</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26 (1).png" alt="" width="497"><figcaption><p>代币信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>代币信息</p></figcaption></figure>
 
 此时我们打开自己的 Suiet 钱包或者 Suiwallet，应该也可以看到代币的 Logo。
 

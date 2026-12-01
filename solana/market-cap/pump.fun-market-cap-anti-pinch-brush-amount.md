@@ -38,29 +38,29 @@ description: 基于Jupiter聚合器的Solana市值管理工具，实现智能拆
 
 进入Jup市值管理机器人页面：[https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)，右上角点击连接钱包并选择 Main 网络。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-31 (1).png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-31.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
 ### 2. 输入要进行批量交易的币种
 
 通过输入代币合约来对代币进行搜索,并选择目标代币。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-56 (1).png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_16-35-03.png" alt=""><figcaption><p>选择基础代币</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-38-14 (1).png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-38-14.png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
 
 ### 3. 查看交易池代币的当前价格
 
 选择完代币之后滑动到屏幕最下方的日志，查看当前的交易池代币的当前价格。点击`清空日志`则可以将日志信息清除，清除日志后若想再次确认交易池代币的当前价格，可点击`查池子`按钮。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-39-41 (1).png" alt=""><figcaption><p>查看当前价格</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-39-41.png" alt=""><figcaption><p>查看当前价格</p></figcaption></figure>
 
 ### 4. 导入批量钱包
 
 导入批量钱包，查询钱包余额，点击`刷新钱包`可刷新钱包的余额。点击`全部删除`可删除全部钱包。勾选钱包后，点击`全部卖出`可直接卖出所选钱包内的全部目标代币。点击`删除`操作按钮可单独删除钱包。点击`卖出`即可卖出对应钱包内的全部目标代币。点击目标代币旁边的刷新图标可刷新钱包内目标代币余额。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-41-33 (1).png" alt=""><figcaption><p>导入批量钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-41-33.png" alt=""><figcaption><p>导入批量钱包</p></figcaption></figure>
 
 ### 5. 设置相关配置参数
 
@@ -116,13 +116,13 @@ description: 基于Jupiter聚合器的Solana市值管理工具，实现智能拆
 
 **防夹刷量模式参数展示：**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-48-23 (1).png" alt=""><figcaption><p>防夹刷量模式参数展示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-48-23.png" alt=""><figcaption><p>防夹刷量模式参数展示</p></figcaption></figure>
 
 ### 6. 开始批量交易
 
 勾选钱包后，点击`开始`，即可开始交易。可实时查看交易日志。交易结束后，可以点击日志里的`查看哈希`，复制哈希前往[区块链浏览器](https://solscan.io/)查看交易记录。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-49-46 (1).png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-49-46.png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
 
 {% hint style="warning" %}
 **注意**：该机器人主要是交易PUMP内盘币，如果已经发射上了Raydium，请使用另一款机器人，并选择Raydium AMM。

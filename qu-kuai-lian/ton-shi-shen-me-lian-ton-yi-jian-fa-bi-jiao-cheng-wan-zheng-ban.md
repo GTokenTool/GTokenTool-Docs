@@ -34,7 +34,7 @@ TON币作为TON网络的原生代币，具有多种用途，包括支付交易�
 
 * 访问TON链发币链接：[https://ton.gtokentool.com](https://ton.gtokentool.com)，点击右上角“Connect Wallet”
 
-<figure><img src="../.gitbook/assets/1 (19).png" alt=""><figcaption><p>连接Tonkeeper钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton1.png" alt=""><figcaption><p>连接Tonkeeper钱包</p></figcaption></figure>
 
 * 在弹出来的页面选择Wallets（不能扫码登陆，否则钱包无法发币）
 
@@ -56,7 +56,7 @@ TON币作为TON网络的原生代币，具有多种用途，包括支付交易�
 
 * 按照顺序填写代币参数
 
-<figure><img src="../.gitbook/assets/6 (11).png" alt=""><figcaption><p>填写信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton2.png" alt=""><figcaption><p>填写信息</p></figcaption></figure>
 
 * Logo：代币头像，可在钱包中显示logo代币图片
 * 代币名称：代币的名称信息（如gggToken），支持英文、中文以及中英文混合，最多15个字符

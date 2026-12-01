@@ -18,7 +18,7 @@ description: 持币自动生息、代币资产累积、打造去中心化银行
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31 (1).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### (2) 选择代币模式
 
@@ -83,7 +83,7 @@ description: 持币自动生息、代币资产累积、打造去中心化银行
 
 ### (10) 推荐返利（可选）
 
-1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
+1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
 2.推荐返利只能新增至3级；推荐返利税单位为 %
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-48-25.png" alt=""><figcaption><p>推荐返利设置</p></figcaption></figure>

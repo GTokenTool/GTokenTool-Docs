@@ -43,7 +43,7 @@ icon: coin-vertical
 
 完成钱包连接之后，先选择代币模式，接下来就是填写代币信息，具体如下：
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-42-40 (1).png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-42-40.png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
 
 **代币名称：**&#x4EE3;币的名称信息（如GTOKENTOOL），支持英文、中文以及中英文混合，最多32个字符。
 

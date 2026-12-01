@@ -40,27 +40,27 @@ OKX 无私钥钱包使用教程如何使用 OKX 无私钥钱包？下载 OKX App
 
 \[2] 点击立即启用；
 
-&#x20;\[3] 输入 OKX 交易所的账号和密码，若已经登录则无需此步骤，再点击创建；
+\[3] 输入 OKX 交易所的账号和密码，若已经登录则无需此步骤，再点击创建；
 
-&#x20;\[4] 点击备份钱包 > 输入密码完成备份
+\[4] 点击备份钱包 > 输入密码完成备份
 
 <figure><img src="../.gitbook/assets/202403091756081.jpeg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/202403091756082 (1).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756082.jpeg" alt=""><figcaption></figcaption></figure>
 
 已有助记词或私钥钱包，想创建无私钥钱包
 
-\[1] 打开 OKX Web3 钱包，点击 ▼ > 钱包管理 > 添加钱包；&#x20;
+\[1] 打开 OKX Web3 钱包，点击 ▼ > 钱包管理 > 添加钱包；
 
-\[2] 选择创建钱包 > 无私钥钱包&#x20;
+\[2] 选择创建钱包 > 无私钥钱包
 
 \[3] 输入 OKX 交易所的账号和密码，若已经登录则无需此步骤，再点击创建；
 
 \[4] 点击备份钱包 > 输入密码完成备份
 
-<figure><img src="../.gitbook/assets/202403091756083 (1).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756083.jpeg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/202403091756083 (2).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756084.jpeg" alt=""><figcaption></figcaption></figure>
 
 ## 如何恢复无私钥钱包？
 
@@ -74,9 +74,9 @@ OKX 无私钥钱包使用教程如何使用 OKX 无私钥钱包？下载 OKX App
 
 \[4] 点击扫码恢复，使用老设备扫描二维码，同步完成后钱包恢复成功。
 
-<figure><img src="../.gitbook/assets/202403091756083 (3).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756085.jpeg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/202403091756083 (4).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756086.jpeg" alt=""><figcaption></figcaption></figure>
 
 如果老设备不可用，或是设备私钥碎片被泄露，则需要通过云端恢复，即登录 iCloud 或 Google Drive 把私钥碎片 3 下载下来，恢复无私钥钱包，此时 3 份私钥碎片会全部刷新成新的私钥碎片。
 
@@ -88,9 +88,9 @@ OKX 无私钥钱包使用教程如何使用 OKX 无私钥钱包？下载 OKX App
 
 \[4] 点击云端恢复，选择从 iCloud 或 Google Drive 恢复，并输入当初云备份时的密码；
 
-<figure><img src="../.gitbook/assets/202403091756083 (5).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756087.jpeg" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/202403091756083 (6).jpeg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/202403091756088.jpeg" alt=""><figcaption></figcaption></figure>
 
 注意，如果选择云端恢复，由于私钥碎片全部重置，故老设备的钱包自动失效，需要重新恢复钱包方可继续使用。
 

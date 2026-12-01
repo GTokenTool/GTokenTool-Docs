@@ -48,7 +48,7 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池、 CLMM 稳定池�
 * **基础代币：**&#x586B;写您创建的还没有任何价值的代币。
 * **报价代币：**&#x5177;有市场价值的代币，通常是 SOL 、 USDC 或 USDT。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-11-14_14-17-51 (1).png" alt=""><figcaption><p>选择交易对</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-11-14_14-17-51.png" alt=""><figcaption><p>选择交易对</p></figcaption></figure>
 
 ### 4. 选择加池模式 <a href="#id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui" id="id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui"></a>
 
@@ -65,7 +65,7 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 * **存入数量：**&#x8BBE;置存入价值币（比如USDT）的数量，<mark style="color:purple;">系统会自动为你计算出需要存入的基础代币数量</mark>。如果弹出钱包爆红，可能是你的代币数量太少，可以减少存入数量再次尝试。
 * **钱包预留余额估算：** 钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，入池数量，预留0.01 SOL）的总和。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-11-14_14-40-37 (1).png" alt=""><figcaption><p>双币加池参数填写</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-11-14_14-40-37.png" alt=""><figcaption><p>双币加池参数填写</p></figcaption></figure>
 
 ### 6. 双币加池效果展示
 
@@ -84,7 +84,7 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 * **单币加池：**&#x6253;开单币加池开关。
 * **初始价格：**&#x8BBE;置池子的初始价格。
 * **存入数量：**&#x8BBE;置存入基础代币的数量，不需要存入价值币（比如USDT）。
-* **钱包预留余额估算：**  钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，预留0.01 SOL）的总和。
+* **钱包预留余额估算：** 钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，预留0.01 SOL）的总和。
 
 <mark style="background-color:$warning;">**温馨提示：**</mark><mark style="background-color:$warning;">单币加池代币是无法卖出的，只能买入。如果你希望代币可以卖出，需要往池子里加入价值币才行，通过我们的</mark>[<mark style="background-color:$warning;">市值机器人</mark>](https://sol.gtokentool.com/zh-CN/market/jupMarket)<mark style="background-color:$warning;">买入一笔就行。</mark>
 
@@ -137,5 +137,3 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
-
-

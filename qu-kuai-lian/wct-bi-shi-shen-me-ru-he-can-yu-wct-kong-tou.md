@@ -140,7 +140,7 @@ WalletConnect希望通过Connect Token空投来回馈用户，总供应量中有
 
 2.在空投页面的左下角，点击“Register Here”继续操作。
 
-<figure><img src="../.gitbook/assets/wall (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/wall (3).png" alt=""><figcaption></figcaption></figure>
 
 3.点击“Connect Now”继续下一步。
 

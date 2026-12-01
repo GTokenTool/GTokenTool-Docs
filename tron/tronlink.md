@@ -81,7 +81,7 @@ TronLink钱包:
 
 这里给大家演示选择TRON波场链，导入完成就可以进入到钱包主页。
 
-<figure><img src="../.gitbook/assets/14 (1).png" alt="" width="449"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/10 (1).png" alt="" width="449"><figcaption></figcaption></figure>
 
 ## 三、相关问答
 
