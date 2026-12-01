@@ -51,7 +51,7 @@
 
 ## Editing
 
-This repository is generated from the docs site by GitBook Git Sync. Edit pages on [https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=docs_readme&utm_content=editing](the docs site) — changes committed directly here are replaced on the next publish. The site ships in 中文, English and 日本語; switch languages in the top-right corner.
+This repository is generated from the docs site by GitBook Git Sync. Edit pages on [the docs site](https://docs.gtokentool.com/?utm_source=github&utm_medium=repo&utm_campaign=docs_readme&utm_content=editing) — changes committed directly here are replaced on the next publish. The site ships in 中文, English and 日本語; switch languages in the top-right corner.
 
 ---
 
