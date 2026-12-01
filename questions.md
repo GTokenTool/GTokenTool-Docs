@@ -5,7 +5,7 @@ icon: face-monocle
 
 # 新人发币100问：打破壁垒，避开坑
 
-区块链的世界看似复杂：各种术语、不同公链、费用机制、权限设置……&#x20;
+区块链的世界看似复杂：各种术语、不同公链、费用机制、权限设置……
 
 但其实，发币这件事并不神秘。借助像 **GTokenTool** 这样的智能一键发币平台，你无需会代码，也不用担心安全与部署问题，只要几分钟，就能完成。
 
@@ -71,11 +71,11 @@ icon: face-monocle
 ### 13. 发的币权限在谁手里？怎么修改功能？
 
 * 有些代币有权限，有些没有（例如标准代币）。假设你创建的代币拥有权限，那么这个权限默认就是支付发币费用的钱包地址。通过我们的控制台或者权限管理工具，就可以使用这些权限，或者放弃权限。
-* [Solana 管理代币](https://sol.gtokentool.com/zh-CN/Token/management)、[BSC 多链代币控制台](https://www.gtokentool.com/managetokens)。
+* [Solana 管理代币](https://sol.gtokentool.com/)、[BSC 多链代币控制台](https://www.gtokentool.com/managetokens)。
 
-<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. 发币要配备什么钱包？
 
@@ -105,7 +105,7 @@ icon: face-monocle
 * **持币分红手续费：**&#x4EA4;易中指定额度的代币, 用来购买分红代币, 并发送给持有者
 * **加池分红手续费：**&#x4EA4;易中指定额度的代币, 用来购买分红代币, 并发送给LP持有者
 * **最大持币量：**&#x4E00;个钱包地址最多可以持有多少代币，防止 “巨鲸” 控盘。
-* **推荐返利：**&#x7528;户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用  。推荐返利只能新增至3级；推荐返利税单位为 %。
+* **推荐返利：**&#x7528;户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用 。推荐返利只能新增至3级；推荐返利税单位为 %。
 * **手动开启交易：**&#x521B;建流动性资金池后，需要手动打开此功能，代币才能进行交易，否则无法交易。
 * **增加持币地址：**&#x7528;户交易时, 将会向随机地址空投最小单位代币以增加持币地址，不得超过10个。
 * **杀机器人：**&#x5F00;启交易时，若检测到短时间内买入的地址，会判定为 “机器人” 并拉黑，防止机器人冲盘。
@@ -131,7 +131,7 @@ icon: face-monocle
   * 优势：热度高；可设置头像；支持创建价格稳定的代币；
   * 劣势：功能简单，仅标准代币、手续费代币 (Token2022)和持币分红三种机制；
   * 特殊规则：有黑名单、增发、更新代币资料等功能。
-* **Sui 链**&#x20;
+* **Sui 链**
   * 优势：可以设置头像；支持创建价格稳定的代币；
   * 劣势：只有一种代币，无法设置税率；
   * 特殊规则：有黑名单、增发、更新代币资料等功能。
@@ -156,7 +156,7 @@ icon: face-monocle
 
 * 有些钱包不会直接显示代币，需要通过自定义添加代币的方式手动添加一下。
 
-<figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 发币后如何才能开源？验证合约代码？
 
@@ -195,7 +195,7 @@ icon: face-monocle
     * **数据接入：**&#x90E8;分平台（如 PancakeSwap、Trust 钱包）会接入 CMC、CG 数据。
     * 上头像请找群管理员[@xuxugege](https://t.me/xuxugege)
 
-    <figure><img src=".gitbook/assets/image (7).png" alt="" width="291"><figcaption></figcaption></figure>
+    <figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. 为什么代币没有价格？
 

@@ -15,9 +15,9 @@ icon: phone-arrow-up-right
 
 ## 2. 输入平台官网:[www.gtokentool.com](https://www.gtokentool.com/),打开，点击连接钱包
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618362-y.jpg" alt="" width="299"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618361-y.jpg" alt="" width="298"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption></figcaption></figure>
 
 ## 3. 点击创建代币模块
 

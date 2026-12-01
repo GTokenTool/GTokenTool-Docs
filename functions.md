@@ -1,100 +1,77 @@
 ---
-description: 覆盖多条主流公链，配齐全套工具套件 ——GTokenTool，功能一键直达 >>>
+description: GTokenTool 把「发币 → 加池 → 锁仓 → 批量分发 → 市值运营」这条链上运营全流程，做成了现成工具：按链切换、即开即用。
 icon: eyes
 ---
 
 # 功能总览
 
-## 💰Solana 已上线功能
+### BNB Chain（www.gtokentool.com）
 
-### 🪂空投专区
+| 分类      | 功能             | 一句话                                                     | 入口                                                                        |
+| ------- | -------------- | ------------------------------------------------------- | ------------------------------------------------------------------------- |
+| 发币      | 一键发币           | 标准 / 黑洞分红 / 营销回流 / 持币分红 / 加池 LP / 持币生息 / NFT 分红，共 7 种类型 | [tokenfactory](https://www.gtokentool.com/tokenfactory)                   |
+| 打新      | 创建打新（符文 / 铭文）  | 固定单价、销毁空投与限购设置                                          | [createInscription](https://www.gtokentool.com/createInscription)         |
+| 打新      | 打新             | 链上固定单价抢新币，实时看单价、进度与每份数量                                 | [fwlist](https://www.gtokentool.com/fwlist)                               |
+| 流动性     | 添加 / 撤除 V2 流动性 | 常规加池、撤池                                                 | [addliquidity](https://www.gtokentool.com/addliquidity)                   |
+| 流动性     | 创建 V3 稳定池      | 单币建 PancakeSwap V3 窄区间池                                 | [stableSwap](https://www.gtokentool.com/stableSwap)                       |
+| 流动性     | 建池同时抢买         | 建池与首笔买入同区块完成                                            | [createLiquidityAndBuy](https://www.gtokentool.com/createLiquidityAndBuy) |
+| 内盘 / 交易 | 蝴蝶内盘（Flap）     | 内盘创建与批量买入                                               | [flap](https://www.gtokentool.com/flap)                                   |
+| 内盘 / 交易 | Four 专区        | Four.meme 创建并捆绑买入                                       | [bundle](https://www.gtokentool.com/bundle)                               |
+| 内盘 / 交易 | 一键卖出           | 多地址同区块捆绑卖出，支持 FOUR / V2 / V3                            | [FourSell](https://www.gtokentool.com/FourSell)                           |
+| 批量      | 批量转账 / 空投      | 一次给最多 200 个地址发币                                         | [sendertoken](https://www.gtokentool.com/sendertoken)                     |
+| 批量      | 批量归集           | 把多个钱包的资产集中到一个地址                                         | [collection](https://www.gtokentool.com/collection)                       |
+| 批量      | 批量发送 NFT       | 一次转出多个 NFT                                              | [sendernft](https://www.gtokentool.com/sendernft)                         |
+| 锁仓      | 代币锁仓           | 定期 / 线性锁自己的币                                            | [tokenlock](https://www.gtokentool.com/tokenlock)                         |
+| 锁仓      | LP 流动性锁定       | 锁池，证明不跑路                                                | [lplock](https://www.gtokentool.com/lplock)                               |
+| 锁仓      | 我的锁定记录         | 查看自己的锁定记录                                               | [lockrecords](https://www.gtokentool.com/lockrecords)                     |
+| 质押挖矿    | 创建质押挖矿         | 每日奖励、锁仓期与推荐返利                                           | [mining](https://www.gtokentool.com/mining)                               |
+| 质押挖矿    | 质押挖矿列表         | 查看质押代币、奖励与参与人数                                          | [miningList](https://www.gtokentool.com/miningList)                       |
+| 质押挖矿    | 创建质押 NFT       | 把 NFT 挖矿与奖励代币结合                                         | [pledgeNFT](https://www.gtokentool.com/pledgeNFT)                         |
+| 质押挖矿    | 质押 NFT 列表      | NFT 矿池的奖励与参与人数                                          | [miningListnft](https://www.gtokentool.com/miningListnft)                 |
+| 运营      | 市值管理（市值机器人）    | 自动做成交 / 市值，会员与推荐奖励可查                                    | [bot](https://www.gtokentool.com/bot)                                     |
+| 运营      | IDO 预售         | 设置时间、额度、汇率与推荐奖励                                         | [idov2](https://www.gtokentool.com/idov2)                                 |
+| 运营      | 增加持币地址         | 通过机制让持币地址增长                                             | [increaseAddr](https://www.gtokentool.com/increaseAddr)                   |
+| 钱包      | 钱包工具           | 批量生成、靓号钱包、批量查余额、隐匿转账                                    | [wallet](https://www.gtokentool.com/wallet)                               |
+| 资产      | 代币管理           | 管理已发行的代币                                                | [managetokens](https://www.gtokentool.com/managetokens)                   |
+| 工具      | 创建 NFT         | 一键发 NFT                                                 | [nft](https://www.gtokentool.com/nft)                                     |
+| 工具      | 合约靓号           | 生成好记的合约地址                                               | [tool/vanity](https://www.gtokentool.com/tool/vanity)                     |
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>跟卖机器人</strong></td><td>跟卖机器人 | 创建跟卖账户</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/airdropSection/ReTran">立即体验</a></td></tr><tr><td><strong>自动冻结</strong></td><td>自动冻结 | 系统自动拉黑账户</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/airdropSection/AutoFreeze">立即体验</a></td></tr><tr><td><strong>便捷冻结</strong></td><td>便捷冻结 | 预防恶意机器人</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/airdropSection/ConvenientFreeze">立即体验</a></td></tr><tr><td><strong>定向买入</strong></td><td>定向买入 | 提升策略隐蔽性</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress">立即体验</a></td></tr></tbody></table>
+### Solana（sol.gtokentool.com）
 
-### ⏰符文
+| 分类  | 功能                              | 一句话                            | 入口                                                                                                                          |
+| --- | ------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| 发币  | 一键发币                            | 标准 / Token-2022 税币 / 持币分红      | [Token/createToken](https://sol.gtokentool.com/Token/createToken)                                                           |
+| 发币  | 克隆代币                            | 复刻一个已有代币                       | [Token/cloneToken](https://sol.gtokentool.com/Token/cloneToken)                                                             |
+| 发币  | 权限管理                            | 增发、更新元数据、权限变更、冻结、销毁、提取费用       | [Token/management](https://sol.gtokentool.com/Token/management)                                                             |
+| 发币  | 代币快照 / 审计                       | 持币快照、合约审计                      | [Token/Snapshot](https://sol.gtokentool.com/Token/Snapshot) · [Token/audit](https://sol.gtokentool.com/Token/audit)         |
+| NFT | NFT 铸造                          | 一键铸造 NFT                       | [nft-mint](https://sol.gtokentool.com/nft-mint)                                                                             |
+| 流动性 | 建池 / 撤池                         | 创建池子、单笔或批量撤池                   | [liquidityManagement](https://sol.gtokentool.com/liquidityManagement/CreatePool)                                            |
+| 锁仓  | 创建锁仓                            | 代币锁仓                           | [locks/createLock](https://sol.gtokentool.com/locks/createLock)                                                             |
+| 批量  | 批量转账 / 归集                       | 批量发送、批量归集                      | [batchTransfer](https://sol.gtokentool.com/batchTool/batchTransfer) · [gather](https://sol.gtokentool.com/batchTool/gather) |
+| 钱包  | 批量建钱包 / 靓号 / 资产迁移 / 中继转账 / WSOL | 多号管理与资产迁移                      | [walletManagement](https://sol.gtokentool.com/walletManagement)                                                             |
+| IDO | 预售                              | 发行与认购                          | [ido](https://sol.gtokentool.com/ido)                                                                                       |
+| 运营  | 市值 / 定向买入 / 跟卖 / 自动冻结           | Raydium / Pump / Jup 等处做市与交易工具 | [market](https://sol.gtokentool.com/market)                                                                                 |
+| 运营  | Pump 工具集                        | 捆绑买入 / 卖出 / 迁移买入 / 微交易 / 做市买单  | [pump](https://sol.gtokentool.com/pump)                                                                                     |
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建符文</strong></td><td>创建符文 | Solana 预售工具</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/presale/createPresale">立即体验</a></td></tr><tr><td><strong>管理符文</strong></td><td>管理符文 | Solana 预售管理工具</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/presale/managementPresale">立即体验</a></td></tr></tbody></table>
+### 其他公链（简要）
 
-### 🪙创建代币
+* **以太坊 / Arbitrum / Base / Core / OKB（X Layer）/ HECO / PEGO**：用主站同一套发币与批量工具，顶部切换网络即可。发币直达：[以太坊](https://www.gtokentool.com/tokenfactory?chainId=1) · [Arbitrum](https://www.gtokentool.com/tokenfactory?chainId=42161) · [Base](https://www.gtokentool.com/tokenfactory?chainId=8453) · [Core](https://www.gtokentool.com/tokenfactory?chainId=1116) · [OKB（X Layer）](https://www.gtokentool.com/tokenfactory?chainId=196) · [HECO / PEGO 等](https://www.gtokentool.com/tokenfactory)
+* **TRON**（[tron.gtokentool.com](https://tron.gtokentool.com)）：[发币（含源码开源）](https://tron.gtokentool.com/createToken) · [批量发送](https://tron.gtokentool.com/batchSender) · [批量归集](https://tron.gtokentool.com/collect) · [能量租赁](https://tron.gtokentool.com/energy)
+* **TON**（[ton.gtokentool.com](https://ton.gtokentool.com)）：[发币](https://ton.gtokentool.com/create) · [多签发送](https://ton.gtokentool.com/send?tab=0) · [批量建钱包](https://ton.gtokentool.com/send?tab=2) · [批量归集](https://ton.gtokentool.com/collection) · [流动性](https://ton.gtokentool.com/fluidity/create)
+* **SUI**（[sui.gtokentool.com](https://sui.gtokentool.com)）：[发币](https://sui.gtokentool.com/Token/createToken) · [增发](https://sui.gtokentool.com/Token/mint) · [权限管理 / 弃权](https://sui.gtokentool.com/Token/management) · [燃烧](https://sui.gtokentool.com/Token/burn) · [拉黑 / 冻结](https://sui.gtokentool.com/Token/block) · [批量转账](https://sui.gtokentool.com/batchTool/batchTransfer) · [建池与 LP](https://sui.gtokentool.com/LiquidityManagement/createPool) · [市值机器人](https://sui.gtokentool.com/market)
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建代币</strong></td><td>创建代币 | 一键发币</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/Token/createToken">立即体验</a></td></tr><tr><td><strong>管理代币</strong></td><td>更改代币信息 | 创建市场 | 权限控制 | 铸造代币</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/Token/management">立即体验</a></td></tr><tr><td><strong>代币快照</strong></td><td>持币快照 | 代币持有者筛选</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/Token/Snapshot">立即体验</a></td></tr><tr><td><strong>克隆代币</strong></td><td>克隆代币 | 一键复制配置</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/Token/cloneToken">立即体验</a></td></tr><tr><td><strong>合约安全分析</strong></td><td>合约安全分析 | 规避潜在风险</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/Token/audit">立即体验</a></td></tr></tbody></table>
+### 链支持限制
 
-### 🤖市值
+* 主站的**玩法类工具（Flap 内盘、Four 专区、同区块买 / 卖、市值管理、IDO、打新、挖矿等）仅在 BNB Chain 主网**提供；不支持的链可浏览，但操作按钮会禁用并提示切换。
+* Solana 有**独立的**市值 / Pump 工具集，与 BNB 那套各自独立。
+* 任意工具可用 `?chainId=` 直达指定 EVM 链，例如 `?chainId=56`（BNB）、`?chainId=8453`（Base）。
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>Jup 市值</strong></td><td>Jup 聚合交易 | 快速选择最佳路径</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/market/jupMarket">立即体验</a></td></tr><tr><td><strong>Raydium 市值</strong></td><td>Raydium 市值管理 | 多策略做市</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/market/marketManagement">立即体验</a></td></tr><tr><td><strong>Pump 市值</strong></td><td>Pump 市值管理 | 多策略做市</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/market/jupMarket">立即体验</a></td></tr></tbody></table>
+### 费用
 
-### 💊Pump
+见 [服务费用](https://docs.gtokentool.com/fu-wu-fei-yong) 页，实际以平台实时显示为准。
 
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>Pump 开盘并买入</strong></td><td>Pump 开盘并买入 | Letsbonk 开盘并买入</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/bundle">立即体验</a></td></tr><tr><td><strong>Pump 新地址买入(↑Makers)</strong></td><td>全自动创建钱包地址 | 提升交易活跃度</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers">立即体验</a></td></tr><tr><td><strong>Pump 新地址买入(↑Holders)</strong></td><td>全自动创建钱包地址 | 提升持币地址数</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpHolderMaker">立即体验</a></td></tr><tr><td><strong>Pump 卖出并买入</strong></td><td>Pump 一键换仓 | 卖出并捆绑买入 | 规避气泡图检测</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy">立即体验</a></td></tr><tr><td><strong>Pump 微量刷单</strong></td><td>Pump 微量交易 | 自动化策略执行</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade">立即体验</a></td></tr><tr><td><strong>Pump 一键卖出</strong></td><td>Pump 批量卖出 | 快速清仓</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpSell">立即体验</a></td></tr><tr><td><strong>Pump 一键买入</strong></td><td>Pump 捆绑买入 | 多地址批量买入 | 高效交易</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpBuy">立即体验</a></td></tr><tr><td><strong>Pump 迁移并买入</strong></td><td>Pump 迁移并买入 | 抢占底部筹码</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy">立即体验</a></td></tr><tr><td><strong>Pump 创作者奖励</strong></td><td>创作者奖励 | 一键领取 PumpFun / BonkFun / Raydium 创作者费用</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/pump/creatorFees">立即体验</a></td></tr></tbody></table>
+### 从哪开始
 
-### ⚡批量工具
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>批量转SOL</strong></td><td>批量转SOL | 高效安全</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL">立即体验</a></td></tr><tr><td><strong>批量转代币</strong></td><td>批量转账代币 | 快速分发</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token">立即体验</a></td></tr><tr><td><strong>多对多转账</strong></td><td>批量钱包转账 | 快速多钱包间资金转账</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer">立即体验</a></td></tr><tr><td><strong>批量归集</strong></td><td>批量归集 | 多账户资金回收 | 高效资金管理</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/batchTool/gather">立即体验</a></td></tr></tbody></table>
-
-### 💼钱包管理
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>批量创建钱包</strong></td><td>批量创建钱包 | 快速安全生成多账户</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet">立即体验</a></td></tr><tr><td><strong>靓号钱包</strong></td><td>创建靓号钱包 | 打造独特身份标识</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao">立即体验</a></td></tr><tr><td><strong>迁移资产</strong></td><td>迁移资产 | 高效整合钱包资金</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets">立即体验</a></td></tr><tr><td><strong>租金回收</strong></td><td>租金回收 | 释放无用账户</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery">立即体验</a></td></tr><tr><td><strong>批量租金回收</strong></td><td>Solana 关闭账户 | 批量回收账户租金</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery">立即体验</a></td></tr><tr><td><strong>一键清仓</strong></td><td>一键清仓 | 高效管理钱包</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken">立即体验</a></td></tr><tr><td><strong>SOL 中转转账</strong></td><td>SOL 中转转账 | 隐藏转账痕迹</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer">立即体验</a></td></tr><tr><td><strong>WSOL 兑换</strong></td><td>WSOL 兑换 | 快捷兑换</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/walletManagement/WSOL">立即体验</a></td></tr></tbody></table>
-
-### 🌊流动性管理
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建流动性</strong></td><td>创建流动性 | 流动资金池</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool">立即体验</a></td></tr><tr><td><strong>燃烧流动性</strong></td><td>燃烧代币 | 燃烧流动性</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken">立即体验</a></td></tr><tr><td><strong>移除流动性</strong></td><td>移除流动性 | 0 延迟执行</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/liquidityManagement/remove">立即体验</a></td></tr><tr><td><strong>创建市场 ID</strong></td><td>OpenBook 创建市场 ID | 低费用创建市场 ID 工具</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/liquidityManagement/createMarket">立即体验</a></td></tr><tr><td><strong>查询市场 ID</strong></td><td>查询市场 ID | OpenBook 市场 ID 查询工具</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/liquidityManagement/searchId">立即体验</a></td></tr><tr><td><strong>批量移除流动性</strong></td><td>批量移除流动性 | PumpSwap 流动性管理</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove">立即体验</a></td></tr></tbody></table>
-
-### 🔒锁
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建锁</strong></td><td>创建锁 | 锁定代币 &#x26; LP</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/locks/createLock">立即体验</a></td></tr><tr><td><strong>管理锁</strong></td><td>管理锁 | 解锁代币 &#x26; LP</td><td>👉🏻<a href="https://sol.gtokentool.com/zh-CN/locks/managementLock">立即体验</a></td></tr></tbody></table>
-
-## 🤑BSC 已上线功能
-
-### 💹FOUR 专区
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>FOUR 创建并捆绑买入</strong></td><td> FOUR 创建并捆绑买入 | 抢占底部筹码</td><td>👉🏻<a href="https://www.gtokentool.com/bundle">立即体验</a></td></tr><tr><td><strong>FOUR 一键卖出</strong></td><td> FOUR 一键卖出 | 多地址快速交易</td><td>👉🏻<a href="https://www.gtokentool.com/FourSell">立即体验</a></td></tr></tbody></table>
-
-### 🦋蝴蝶内盘
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>蝴蝶创建并捆绑买入</strong></td><td>蝴蝶创建并捆绑买入 | 抢占底部筹码</td><td>👉🏻<a href="https://www.gtokentool.com/flap">立即体验</a></td></tr></tbody></table>
-
-### &#x20;🪙创建代币
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建代币</strong></td><td>创建代币 | 一键发币</td><td>👉🏻<a href="https://www.gtokentool.com/tokenfactory">立即体验</a></td></tr><tr><td><strong>创建 NFT</strong></td><td>创建 NFT | 一键发币</td><td>👉🏻<a href="https://www.gtokentool.com/createnft">立即体验</a></td></tr><tr><td><strong>管理代币</strong></td><td>流动性管理 | 权限控制 | 交易控制 | 税率控制</td><td>👉🏻<a href="https://www.gtokentool.com/managetokens">立即体验</a></td></tr></tbody></table>
-
-### ⚡批量工具
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>批量发送代币</strong></td><td>批量发送代币 | 高效安全</td><td>👉🏻<a href="https://www.gtokentool.com/sendertoken">立即体验</a></td></tr><tr><td><strong>批量发送 NFT</strong></td><td>批量发送 NFT | 快速分发</td><td>👉🏻<a href="https://www.gtokentool.com/sendernft">立即体验</a></td></tr><tr><td><strong>批量检查钱包余额</strong></td><td>批量检查钱包余额 | 高效方便</td><td>👉🏻<a href="https://www.gtokentool.com/batchCheckBalance">立即体验</a></td></tr><tr><td><strong>批量归集</strong></td><td>批量归集 | 高效资金管理</td><td>👉🏻<a href="https://robotv2.gtokentool.com/#/collect">立即体验</a></td></tr><tr><td><strong>增加持币地址</strong></td><td>增加持币地址 | 提升持币地址数</td><td>👉🏻<a href="https://www.gtokentool.com/increaseAddr">立即体验</a></td></tr><tr><td><strong>批量上传图片</strong></td><td>批量上传图片 | 快速生成图片URL</td><td>👉🏻<a href="https://www.gtokentool.com/uploadImage">立即体验</a></td></tr></tbody></table>
-
-### ⏰符文
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>符文列表</strong></td><td>符文列表 | 参与符文预售</td><td>👉🏻<a href="https://www.gtokentool.com/fwlist">立即体验</a></td></tr><tr><td><strong>创建符文</strong></td><td>创建符文 | 安全便捷</td><td>👉🏻<a href="https://www.gtokentool.com/createInscription">立即体验</a></td></tr><tr><td><strong>管理符文</strong></td><td>管理符文 | 高效管理</td><td>👉🏻<a href="https://www.gtokentool.com/createInscription/list">立即体验</a></td></tr></tbody></table>
-
-### 💱交易
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>兑换</strong></td><td>兑换 | 快速交易</td><td>👉🏻<a href="https://www.gtokentool.com/swap">立即体验</a></td></tr><tr><td><strong>流动性</strong></td><td>创建流动性 | 快速便捷</td><td>👉🏻<a href="https://www.gtokentool.com/liquidity">立即体验</a></td></tr><tr><td><strong>创建 V3 稳定池</strong></td><td>创建 V3 稳定池 | 低滑点兑换</td><td>👉🏻<a href="https://www.gtokentool.com/stableSwap">立即体验</a></td></tr><tr><td><strong>创建流动性并买入</strong></td><td>创建流动性并买入 | 抢占底部筹码</td><td>👉🏻<a href="https://www.gtokentool.com/createLiquidityAndBuy">立即体验</a></td></tr></tbody></table>
-
-### 💲创建 IDO
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建 IDO</strong></td><td>创建 IDO | 私募预售</td><td>👉🏻<a href="https://www.gtokentool.com/idov2">立即体验</a></td></tr><tr><td><strong>管理 IDO</strong></td><td>管理 IDO | 高效管理</td><td>👉🏻<a href="https://www.gtokentool.com/idov2/list">立即体验</a></td></tr></tbody></table>
-
-### 💸创建挖矿
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建挖矿</strong></td><td>创建挖矿 | 高效便捷</td><td>👉🏻<a href="https://www.gtokentool.com/mining">立即体验</a></td></tr><tr><td><strong>创建质押 NFT</strong></td><td>创建质押 NFT | 快速安全</td><td>👉🏻<a href="https://www.gtokentool.com/pledgeNFT">立即体验</a></td></tr><tr><td><strong>NFT 铸造</strong></td><td>NFT 铸造 | 一键发币</td><td>👉🏻<a href="https://www.gtokentool.com/tokencreatenft">立即体验</a></td></tr><tr><td><strong>管理挖矿</strong></td><td>管理挖矿 | 高效管理</td><td>👉🏻<a href="https://www.gtokentool.com/tokencreatenft/list">立即体验</a></td></tr><tr><td><strong>挖矿列表</strong></td><td>挖矿列表 | 参与挖矿</td><td>👉🏻<a href="https://www.gtokentool.com/miningList">立即体验</a></td></tr></tbody></table>
-
-### 🤖市值管理
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>市值机器人</strong></td><td>市值机器人 | 多策略做市机器人</td><td>👉🏻<a href="https://robotv2.gtokentool.com/#/marketbot">立即体验</a></td></tr><tr><td><strong>批量生成钱包</strong></td><td>批量生成钱包 | 快速生成安全多账户</td><td>👉🏻<a href="https://robotv2.gtokentool.com/#/createwallet">立即体验</a></td></tr></tbody></table>
-
-### 🔒锁
-
-<table data-view="cards"><thead><tr><th></th><th></th><th></th></tr></thead><tbody><tr><td><strong>创建锁</strong></td><td>创建代币锁 | 创建流动性锁</td><td>👉🏻<a href="https://www.gtokentool.com/createlock">立即体验</a></td></tr><tr><td><strong>代币锁</strong></td><td>管理代币锁 | 延长代币锁</td><td>👉🏻<a href="https://www.gtokentool.com/tokenlock">立即体验</a></td></tr><tr><td><strong>流动性锁</strong></td><td>管理流动性锁 | 延长流动性锁</td><td>👉🏻<a href="https://www.gtokentool.com/lplock">立即体验</a></td></tr></tbody></table>
-
-### 🤝 连接 GTokenTool
-
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> ⚠️ 风险提示与免责声明
->
-> GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
->
-> 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+* BNB 发币 → [tokenfactory](https://www.gtokentool.com/tokenfactory)
+* Solana 发币 → [Token/createToken](https://sol.gtokentool.com/Token/createToken)
+* 已发币要开盘 → [添加流动性](https://www.gtokentool.com/addliquidity)（BNB）· [建池](https://sol.gtokentool.com/liquidityManagement/CreatePool)（Solana）

@@ -6,7 +6,7 @@
 
 ## 2、填写开源参数
 
-<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2) (1).png" alt=""><figcaption></figcaption></figure>
 
 ## 3、下载代币源代码
 

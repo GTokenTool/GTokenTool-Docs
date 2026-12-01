@@ -1,6 +1,6 @@
 # Table of contents
 
-* [GTokenTool一键发币](README.md)
+* [GTokenTool品牌介绍](README.md)
 * [功能总览](functions.md)
 * [服务费用](fu-wu-fei-yong.md)
 * [联系我们](lian-xi-wo-men.md)
@@ -9,14 +9,6 @@
 * [TP手机发币教程](tp-shou-ji-fa-bi-jiao-cheng.md)
 * [域名解析教程](yu-ming-jie-xi-jiao-cheng.md)
 * [Uniswap添加流动性教程](uniswap-tian-jia-liu-dong-xing-jiao-cheng.md)
-
-## 第三方支付
-
-* [开户](di-san-fang-zhi-fu/kai-hu.md)
-* [登录商户订单管理](di-san-fang-zhi-fu/deng-lu-shang-hu-ding-dan-guan-li.md)
-* [补发回调](di-san-fang-zhi-fu/bu-fa-hui-tiao.md)
-* [重置私钥](di-san-fang-zhi-fu/zhong-zhi-si-yao.md)
-* [接入第三方支付](di-san-fang-zhi-fu/jie-ru-di-san-fang-zhi-fu.md)
 
 ## Soon svmBNB
 

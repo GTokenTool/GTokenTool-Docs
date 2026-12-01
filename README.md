@@ -1,47 +1,45 @@
-# GTokenTool一键发币
+# GTokenTool品牌介绍
 
-<div align="center"><img src="https://raw.githubusercontent.com/GTokenTool/GTokenTool/main/assets/logo-c.png" alt="GTokenTool" width="120"></div>
+发一个代币，本该是件简单的事。过去它意味着几周——写合约、找开发、部署、开池、锁池，每一步都要专业的人。GTokenTool 把这一整套流程收进一个网页：不写一行代码，连钱包、填参数、点几下，代币就上线了。
 
-<p align="center"><strong>Docs for GTokenTool</strong><br><sub>Step-by-step guides for launching, funding and trading tokens.</sub></p>
+GTokenTool 是面向 Web3 项目方的一站式多链代币发行与运营平台，**前身为「鸭公社区」**，2024 年正式启用 GTokenTool 品牌与 gtokentool.com，专注把「发币 → 加池 → 锁仓 → 批量分发 → 市值运营」做成即开即用的工具。目前已支持 12 条以上公链、17 种语言，服务全球项目方。
 
-<p align="center"><a href="https://docs.gtokentool.com/?utm_source=github&#x26;utm_medium=repo&#x26;utm_campaign=docs_readme&#x26;utm_content=cta-docs"><strong>Read the docs →</strong></a>  ·  <a href="https://docs.gtokentool.com/?utm_source=github&#x26;utm_medium=repo&#x26;utm_campaign=docs_readme&#x26;utm_content=cta-zh">中文</a>  ·  <a href="https://docs.gtokentool.com/en?utm_source=github&#x26;utm_medium=repo&#x26;utm_campaign=docs_readme&#x26;utm_content=cta-en">English</a>  ·  <a href="https://docs.gtokentool.com/ja?utm_source=github&#x26;utm_medium=repo&#x26;utm_campaign=docs_readme&#x26;utm_content=cta-ja">日本語</a></p>
+### 品牌来历
 
-***
+GTokenTool 不是凭空出现的新工具。它的前身「鸭公社区」长期做链上工具与用户服务，现在平台上的很多功能，都是被社区里真实的需求一点点逼出来的。2024 年，团队把沉淀多年的发币与运营工具产品化，统一到 GTokenTool 这个品牌下：合约用固定模板，操作搬进浏览器，多链一个平台切换。先在社区里跑通，再做成所有人都能用的产品。
 
-### What is in here
+### 我们解决什么问题
 
-* Wallet setup and network switching for EVM chains, Solana, Sui, Tron and TON
-* Token creation by template: standard, tax, holder-rewards, compounding, ERC-314, SPL, Token-2022
-* Liquidity: create a pool, add or remove liquidity, lock tokens and LP
-* Batch transfers, airdrops, holder snapshots and batch wallet generation
-* Presales and IDOs, staking pools and NFT staking
-* Volume bots, copy trading and bonding-curve launches
-* NFTs and on-chain inscriptions
+发币、开池、锁池、空投、做市，是每个链上项目绕不开的动作。传统做法门槛高、环节多：要懂 Solidity、要找人部署、要买好几个工具，还容易在合约和参数上踩坑。GTokenTool 把每个环节标准化——合约采用固定模板，操作全部在浏览器里完成，不用写一行代码。
 
-### Quick links
+### 为什么选择 GTokenTool
 
-| Topic                | Where to start                                                                                                                                                           |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Platform overview    | [Feature overview](https://docs.gtokentool.com/functions?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=functions)                            |
-| Token templates      | [Template guides](https://docs.gtokentool.com/chuang-jian-dai-bi/biao-zhun-dai-bi?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=templates)   |
-| Solana               | [Solana guides](https://docs.gtokentool.com/solana/token-creation?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=solana)                      |
-| Sui                  | [Sui guides](https://docs.gtokentool.com/sui/token-creation?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=sui)                               |
-| Tron                 | [Tron guides](https://docs.gtokentool.com/tron/tron-yi-jian-fa-bi-jiao-cheng?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=tron)             |
-| TON                  | [TON guides](https://docs.gtokentool.com/ton-jiao-cheng/ton-lian-yi-jian-fa-bi-jiao-cheng?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=ton) |
-| Fees                 | [Fee guide](https://docs.gtokentool.com/fu-wu-fei-yong?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=fees)                                   |
-| First-time questions | [100 questions](https://docs.gtokentool.com/questions?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=questions)                               |
+* **不用编程**：填参数、点按钮即可发币和操作，新人也能上手。
+* **多链一站**：EVM 与非 EVM 主流公链都支持，一个平台切换网络就行。
+* **全流程覆盖**：发币只是起点，加池、锁仓、批量分发、市值运营配套齐全。
+* **模板合约**：使用固定模板，可在区块浏览器开源验证。
+* **多语言**：官网支持 17 种语言，全球用户都能用。
+* **定价透明**：各功能服务费在页面实时显示，按链、按功能分别标明。
 
-### Related repositories
+### 支持的公链
 
-* [GTokenTool](https://github.com/GTokenTool/GTokenTool) — platform overview, quick access and FAQ
-* [GTokenTool-Solana](https://github.com/GTokenTool/GTokenTool-Solana) — Solana tools start page
-* [GTokenTool-Contract](https://github.com/GTokenTool/GTokenTool-Contract) — Solidity contract source
-* [GTokenTool-AI-Skills](https://github.com/GTokenTool/GTokenTool-AI-Skills) — agent skills for Binance Agentic Wallet
+* **EVM 链**：BSC、Ethereum、Arbitrum、Base、Core、OKB（X Layer）、HECO、PEGO 等；
+* **非 EVM 链**：TON、TRON、SUI、SOL；
+* 未单列的 EVM 链，大多可用「其他 EVM」发币。
 
-### Editing
+### 全部功能
 
-This repository is generated from the docs site by GitBook Git Sync. Edit pages on [the docs site](https://docs.gtokentool.com/?utm_source=github\&utm_medium=repo\&utm_campaign=docs_readme\&utm_content=editing) — changes committed directly here are replaced on the next publish. The site ships in 中文, English and 日本語; switch languages in the top-right corner.
+从发币到运营的完整工具清单，见 [功能总览](https://docs.gtokentool.com/chuang-jian-dai-bi/gong-neng-zong-lan)。
 
-***
+### 官方渠道
 
-<p align="center"><sub>For informational purposes only — not investment advice. Launching and trading tokens carries risk.</sub></p>
+* 官网：https://www.gtokentool.com
+* 文档：https://docs.gtokentool.com
+* Telegram 社群：https://t.me/gtokentool
+* X（Twitter）：https://x.com/gtokentool
+* YouTube：https://www.youtube.com/@GTokenTool
+* GitHub：https://github.com/Gtokentool
+
+### 风险提示
+
+加密货币价格波动剧烈，发行与交易代币均存在风险。请充分了解后再操作、谨慎投资；平台服务费以各功能页面实时显示为准。

@@ -25,76 +25,74 @@ icon: bullseye-arrow
 
 ### 1. 连接钱包
 
-进入Solana跟卖机器人页面：[https://sol.gtokentool.com/zh-CN/airdropSection/ReTran](https://sol.gtokentool.com/zh-CN/airdropSection/ReTran)，右上角点击连接钱包并选择 Main 网络。
+进入Solana跟卖机器人页面：[https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)，右上角点击连接钱包并选择 Main 网络。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-32-34.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-01_14-42-50.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
 
-### 2. 模式一：单钱包监控单代币
+### 2. 模式一：一对多监控
 
-#### 1. 打开“单钱包监控单代币”
+#### 1. 点击“一对多监控”
 
-#### 2. 自定义节点（可选）
+<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>一对多监控</p></figcaption></figure>
 
-打开后输入自己的 HTTP节点。
+#### 2. 添加代币
 
-#### 3. 打开“Telegram 通知”
-
-根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)设置跟卖播报，填写群ID。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-35-28.png" alt=""><figcaption><p>单钱包监控单代币并设置跟卖播报</p></figcaption></figure>
-
-#### 4. 触发条件设置（可选）
-
-由于交易所本身收取费用，因此实际设置值要比期望值小一点。
-
-默认全部触发，可对USDC买入数量和代币买入数量进行条件设置。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-10-10_10-30-04.png" alt=""><figcaption><p>设置触发条件</p></figcaption></figure>
-
-#### 5. 新增代币
-
-点击“`新增代币`”，添加需要监控的代币。
+点击“添加`代币`”，添加需要监控的代币。
 
 {% hint style="warning" %}
 若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
 目前支持添加和跟踪 Raydium CLMM 的 USDC 池子，请确保跟踪钱包有足够的 SOL 和代币，少量的 USDC。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_10-28-18.png" alt="" width="510"><figcaption><p>新增代币</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 
-添加成功后，下面的表格里可以看到代币的信息。
+#### 3. 触发条件设置（可选）
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-45-43.png" alt=""><figcaption><p>添加代币效果</p></figcaption></figure>
+由于交易所本身收取费用，因此实际设置值要比期望值小一点。
+
+默认全部触发，可对USDC买入数量和代币买入数量进行条件设置。
+
+<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption><p>触发条件</p></figcaption></figure>
+
+#### 4. “清仓转跟卖”（可选）
+
+监听代币查池子USDC数量是否达到阈值，达到后卖出阈值数量的代币，剩余代币继续跟卖
+
+<figure><img src="../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+
+#### 5. 打开“Telegram 通知”（可选）
+
+根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)设置跟卖播报，填写群ID。
+
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-01_15-06-11.png" alt=""><figcaption><p>单钱包监控单代币并设置跟卖播报</p></figcaption></figure>
 
 #### 6. 导入钱包
 
 点击“`导入钱包`”，添加代币所属的钱包。<mark style="color:purple;">注意：导入钱包的顺序要与监控的代币一致。</mark>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_10-57-20.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption><p>本地钱包导入效果</p></figcaption></figure>
+
+
 
 导入成功后，可以看到钱包内SOL余额以及基础代币余额。可以点击“`刷新钱包`”获取当前钱包余额，<mark style="color:purple;">建议每次使用前刷新一次</mark>。也可点击`删除`按钮删除对应的钱包，或者点击“`全部删除`”按钮删除全部钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-47-18.png" alt=""><figcaption><p>导入钱包效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
 
 #### 7. 选择要监控的代币并点击“运行选中”
 
-先勾选钱包，再选择要监控的代币，最后点击“`运行选中`”。
+先勾选钱包，再选择要监控的代币，最后点击“启动未监控代币”。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-48-03.png" alt=""><figcaption><p>点击“运行选中”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
 
-点击“`运行选中`”后，下面的日志会显示代币已监控。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_11-12-34.png" alt=""><figcaption><p>日志提示已开启代币监控</p></figcaption></figure>
 
-代币的状态也会变成“激活”状态。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-48-49.png" alt=""><figcaption><p>代币状态激活</p></figcaption></figure>
 
 #### 8. 等待其他人的买入操作，机器人会自动卖出代币
 
 可以在日志中查看到交易哈希，复制哈希值后可在[区块链浏览器](https://solscan.io/)上查看交易记录。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_11-30-55.png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
 
 同时，Telegram 中的机器人也会发送卖出信息。
 
@@ -102,82 +100,62 @@ icon: bullseye-arrow
 
 ### 3. 模式二：单钱包监控多代币
 
-#### 1. 关闭“单钱包监控单代币”
+#### 1. 点击“多对多监控”
 
-#### 2. 自定义节点（可选）
+<figure><img src="../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
 
-打开后输入自己的 HTTP节点。
+#### 2.添加代币
 
-#### 3. 打开“Telegram 通知”
-
-根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)设置跟卖播报，填写群ID。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-43-59.png" alt=""><figcaption><p>单钱包监控多代币并设置跟卖播报</p></figcaption></figure>
-
-#### 4. 触发条件设置（可选）
-
-由于交易所本身收取费用，因此实际设置值要比期望值小一点。
-
-默认全部触发，可对USDC买入数量和代币买入数量进行条件设置。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-10-10_10-30-04.png" alt=""><figcaption><p>设置触发条件</p></figcaption></figure>
-
-#### 5. 新增代币
-
-点击“`新增代币`”，添加需要监控的代币。
+点击“`添加代币`”，添加需要监控的代币。
 
 {% hint style="warning" %}
 若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
 目前支持添加和跟踪 Raydium CLMM 的 USDC 池子，请确保跟踪钱包有足够的 SOL 和代币，少量的 USDC。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_10-28-18.png" alt="" width="510"><figcaption><p>新增代币</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
 
-添加成功后，下面的表格里可以看到代币的信息。
+#### 3. 触发条件设置（可选）
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-37-17.png" alt=""><figcaption><p>添加代币效果</p></figcaption></figure>
+由于交易所本身收取费用，因此实际设置值要比期望值小一点。
+
+默认全部触发，可对USDC买入数量和代币买入数量进行条件设置。
+
+<figure><img src="../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
+
+#### 4. 清仓转跟卖（可选）
+
+监听代币查池子USDC数量是否达到阈值，达到后卖出阈值数量的代币，剩余代币继续跟卖
+
+<figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
+
+#### 5. 打开“Telegram 通知”（可选）
+
+根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)设置跟卖播报，填写群ID。
+
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-01_15-06-11.png" alt=""><figcaption><p>单钱包监控多代币并设置跟卖播报</p></figcaption></figure>
 
 #### 6. 导入钱包
 
-点击“`导入钱包`”，添加代币所属的钱包。<mark style="color:purple;">注意：导入钱包的顺序要与监控的代币一致。</mark>
+点击“`导入钱包`”，手动添加代币所属的钱包。<mark style="color:purple;">注意：导入钱包的顺序要与监控的代币一致。</mark>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_10-35-14.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure>
 
-导入成功后，可以看到钱包内SOL余额以及基础代币余额。可以点击“`刷新钱包`”获取当前钱包余额，<mark style="color:purple;">建议每次使用前刷新一次</mark>。也可点击`删除`按钮删除对应的钱包，或者点击“`全部删除`”按钮删除全部钱包。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-41-36.png" alt=""><figcaption><p>导入钱包效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
 
 #### 7. 选择要监控的代币并点击“运行选中”
 
 先勾选钱包，再选择要监控的代币，最后点击“`运行选中`”。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-39-03.png" alt=""><figcaption><p>点击“运行选中”</p></figcaption></figure>
-
-点击“`运行选中`”后，下面的日志会显示代币已监控。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_11-12-34.png" alt=""><figcaption><p>日志提示已开启代币监控</p></figcaption></figure>
-
-代币的状态也会变成“激活”状态。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-42-20.png" alt=""><figcaption><p>代币状态激活</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure>
 
 #### 8. 等待其他人的买入操作，机器人会自动卖出代币
 
 可以在日志中查看到交易哈希，复制哈希值后可在[区块链浏览器](https://solscan.io/)上查看交易记录。
 
-<figure><img src="../../.gitbook/assets/photo_2025-07-16_11-09-54.jpg" alt="" width="563"><figcaption><p>交易日志</p></figcaption></figure>
-
 同时，Telegram 中的机器人也会发送卖出信息。
 
 <figure><img src="../../.gitbook/assets/photo_2025-07-18_11-18-23.jpg" alt=""><figcaption><p>电报播报</p></figcaption></figure>
-
-### 4. 取消监控
-
-若要补充代币或者修改触发条件，请先关闭跟踪。点击“`停止选中`”可以关闭监控。日志中会显示代币已取消监控。代币状态会变回未激活。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-18_11-53-09.png" alt=""><figcaption><p>日志提示取消监控</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_14-43-00.png" alt=""><figcaption><p>代币状态未激活</p></figcaption></figure>
 
 ## ❓常见问题 FAQ
 
