@@ -37,13 +37,13 @@ icon: coin-vertical
 
 点击连接钱包，并选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>选择钱包并连接主网</p></figcaption></figure>
 
 ### 2.填写代币相关信息并上传LOGO文件
 
 完成钱包连接之后，先选择代币模式，接下来就是填写代币信息，具体如下：
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-42-40.png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (345).png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
 **代币名称：**&#x4EE3;币的名称信息（如GTOKENTOOL），支持英文、中文以及中英文混合，最多32个字符。
 
@@ -59,7 +59,7 @@ icon: coin-vertical
 
 **Logo：**&#x4EE3;币头像，可在钱包中显示logo代币图片（上传图片大小最大不超过2M）。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-45-22.png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
 
 **转账费率：**&#x6BCF;次交易或转账所需的手续费率，单位为百分比。
 
@@ -73,7 +73,7 @@ icon: coin-vertical
 
 如果你想添加联系方式等，可以点击打开“`添加联系方式`”按钮，选择需要填写的内容进行填写。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
 **官网：**&#x5B98;网链接地址。
 
@@ -87,7 +87,7 @@ icon: coin-vertical
 
 **提示：如果您不了解高级功能设置，请勿输入或修改。**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-48-36.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
 **权限委托**：将您的代币权限委托给另一个地址，该地址将能够燃烧或转移任意数量的代币。
 
@@ -99,7 +99,7 @@ icon: coin-vertical
 
 如果您想要自定义代币合约，可以使用靓号合约功能创建代币。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
 代币更新权限、冻结权限、增发权限设置。
 
@@ -107,25 +107,19 @@ icon: coin-vertical
 * **放弃冻结权限：**&#x5982;果您放弃冻结权限，则意味着您将无法冻结持有者钱包中的代币。
 * **放弃增发权限：**“放弃增发权限”对于让投资者感到更加安全和作为代币的成功是必要的。如果您放弃铸币权，则意味着您将无法铸造更多代币供应。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
 ### 6.点击"确定"，创建代币
 
 确认信息之后，点击"`确定`"按钮，之后会跳出钱包提示，点击去"`Confirm`"支付费用，即可完成创建。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-04-20_11-34-31.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (373).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
 ### 5.查看代币
 
 创建成功后会弹出一个提示框提示创建成功，并展示你的代币地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-51-59.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
-
-创建成功后可以前往`管理代币`，在手续费代币列表下可以找到刚才创建的代币，可以进行进一步的Solana发币管理。或者直接在上方的搜索框内输入代币地址进行查找。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-53-30.png" alt=""><figcaption><p>代币列表</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-54-10.png" alt=""><figcaption><p>代币查询结果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (375).png" alt=""><figcaption><p>合约地址显示以及哈希显示</p></figcaption></figure>
 
 或者前往SOL区块链浏览器（[https://solscan.io](https://solscan.io)）去查看代币信息。
 

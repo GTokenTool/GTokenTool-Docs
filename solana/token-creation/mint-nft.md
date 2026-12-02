@@ -41,21 +41,13 @@ icon: hexagon-vertical-nft
 
 点击连接钱包，并选择 Main 网络节点，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
 ### 2. 选择代币模式
 
-点击下拉框，选择NFT模式。
+点击下拉框，选择NFT模式填写信息
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-36-48.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
-
-### 3. 上传logo
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-37-44.png" alt=""><figcaption><p>上传Logo</p></figcaption></figure>
-
-### 4. 填写NFT信息
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-39-24.png" alt=""><figcaption><p>填写NFT信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
 
 **NFT全称：**&#x6700;大不能超过32个字符。
 
@@ -63,9 +55,9 @@ icon: hexagon-vertical-nft
 
 **NFT描述：**&#x586B;写你的NFT描述。
 
-### 5. 填写选填部分
+### 3. 填写选填部分
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
 **官网：**&#x5B98;网链接地址。
 
@@ -75,9 +67,9 @@ icon: hexagon-vertical-nft
 
 **Discord:** Discord链接地址。
 
-### 6. 设置高级选项
+### 4. 设置高级选项
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-40-50.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
 代币更新权限、冻结权限、增发权限设置。
 
@@ -85,23 +77,19 @@ icon: hexagon-vertical-nft
 * **放弃冻结权限：**&#x5982;果您放弃冻结权限，则意味着您将无法冻结持有者钱包中的代币。
 * **放弃增发权限：**“放弃增发权限”对于让投资者感到更加安全和作为代币的成功是必要的。如果您放弃铸币权，则意味着您将无法铸造更多代币供应。
 
-### 7.点击"Confirm"，创建代币
+### 5.点击"Confirm"，创建代币
 
 确认信息之后，点击"`Confirm`"按钮，之后会跳出钱包提示，点击"`Confirm`"支付费用，即可完成创建。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-04-20_11-46-18.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-### 8. 查看NFT信息
+### 6. 查看NFT信息
 
 成功后，这里会显示代币合约地址。你可以复制代币地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-43-24.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (438).png" alt=""><figcaption><p>合约显示</p></figcaption></figure>
 
 创建成功后可以前往`管理代币`，在NFT列表下可以找到刚才创建的代币，可以进行进一步的Solana发币管理。或者直接在上方的搜索框内输入代币地址进行查找。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-45-50.png" alt=""><figcaption><p>代币列表</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-46-10.png" alt=""><figcaption><p>代币查询结果</p></figcaption></figure>
 
 或者前往SOL区块链浏览器（[https://solscan.io](https://solscan.io)）去查看代币信息。
 

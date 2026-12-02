@@ -18,27 +18,23 @@ icon: arrows-rotate-reverse
 
 ## 更改代币信息操作步骤
 
-### 1.进入管理代币页面，并且连接好钱包
+### 1.进入代币更新页面，并且连接好钱包
 
-管理代币页面：[https://sol.gtokentool.com/zh-CN/Token/management](https://sol.gtokentool.com/zh-CN/Token/management)
+管理代币页面：[https://sol.gtokentool.com/zh-CN/Token/management/actions/update](https://sol.gtokentool.com/zh-CN/Token/management/actions/update)
 
-进入管理代币页面，连接钱包并选择 Main 网络节点，这里使用测试网演示。
+进入代币更新页面，连接钱包并选择 Main 网络节点
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
-
-选择要更改信息的代币，点击“`更改信息`”。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-12-17.png" alt=""><figcaption><p>选择代币去更改信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
 ### 2.判断是否有更新权限
 
-如果该代币未放弃代币权限，则可以更改该代币信息。如果该代币已经放弃了更改权限或更改权限不是你的钱包地址，则你不能更改该代币的信息。
+输入代币并且展示代币信息
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-14-48.png" alt=""><figcaption><p>判断是否有更改权限</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>输入代币加载代币信息</p></figcaption></figure>
 
 没有更新权限的情况：下方会显示无法修改。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-17-53.png" alt=""><figcaption><p>没有更新权限的效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>没有权限的效果</p></figcaption></figure>
 
 ### 3.更新代币资料
 
@@ -64,17 +60,11 @@ icon: arrows-rotate-reverse
 
 **Discord:** Discord链接地址。
 
-例如可以按照以下方式填写：
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-23-08.png" alt=""><figcaption><p>更新代币信息</p></figcaption></figure>
-
 ### 4.点击“确定”，更改代币信息
 
 弹出钱包后，点击“`Confirm`"。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-25-22.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-25-31.png" alt=""><figcaption><p>修改成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (455).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
 {% hint style="warning" %}
 **注意：**&#x4E00;般来说，扣费成功了就说明信息修改成功了，如果你的钱包扣费了但提示修改失败，不要重复点击，先去Solana浏览器搜一下合约地址看看是否修改了信息。
@@ -84,9 +74,7 @@ icon: arrows-rotate-reverse
 
 我们可以在钱包中查看代币信息，也可以通过[Solana浏览器](https://solscan.io/)来查看。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-32-14.png" alt=""><figcaption><p>链上信息对比</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-33-53.png" alt=""><figcaption><p>链上信息对比</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (460).png" alt=""><figcaption><p>链上信息对比</p></figcaption></figure>
 
 {% hint style="warning" %}
 **注意事项：**&#x7406;论上只要不放弃更新权限，就可以无限次修改信息，但是为了项目的长久运行，建议大家谨慎操作。

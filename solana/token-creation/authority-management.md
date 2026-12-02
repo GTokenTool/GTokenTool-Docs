@@ -28,59 +28,33 @@ icon: lock-keyhole
 
 ### 1. 进入“权限控制”
 
-进入代币列表页面：[https://sol.gtokentool.com/zh-CN/Token/management](https://sol.gtokentool.com/zh-CN/Token/management)
+进入代币列表页面：[https://sol.gtokentool.com/zh-CN/Token/management/actions/permission](https://sol.gtokentool.com/zh-CN/Token/management/actions/permission)
 
-连接好钱包，选择 Main 网络节点，这里使用测试网演示。
+连接好钱包，选择 Main 网络节点
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
-
-选择你要操作的代币，点击“`权限控制`”进入权限控制页面。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-47-13.png" alt=""><figcaption><p>选择代币进行权限控制</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
 ### 2. 页面信息
 
-**代币模式**：标准代币
-
-**代币全称**：TEST1
-
-**总供应量**：1000
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-48-08.png" alt=""><figcaption><p>代币信息</p></figcaption></figure>
-
-**铸造代币**：当你有增发权限的时候可以铸造，填好铸造数量，点击右侧“`铸造`”按钮，弹出钱包点击确认就可以了，如果总供应量没有及时变化请刷新页面。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-50-04.png" alt=""><figcaption><p>铸造代币</p></figcaption></figure>
-
-**拉黑**：可以冻结任何一个地址，使其不能转账及卖出，输入钱包地址且一次只能输入一个地址，点击右侧“`添加`”就会把该钱包地址拉入黑名单。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-51-07.png" alt=""><figcaption><p>拉黑地址</p></figcaption></figure>
-
-**解除拉黑**：输入之前拉黑的钱包地址且一次只能输入一个地址，点击右侧“`解除`”之前拉黑的钱包解除黑名单。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-51-52.png" alt=""><figcaption><p>解除拉黑</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>输入代币信息并加载</p></figcaption></figure>
 
 ### 3.判断该代币是否拥有对应权限
 
 如果代币的权限是按钮，则说明你拥有该代币对应的权限，就可以正常放弃权限。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-52-32.png" alt=""><figcaption><p>权限未放弃效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (506).png" alt=""><figcaption><p>权限未放弃效果</p></figcaption></figure>
 
-如果代币的权限出现无此代币冻结/增发/修改权限，说明你当前的钱包地址无此代币的对应权限，则无法放弃此权限，只能对拥有的权限进行操作。
+如果代币的权限出现已放弃，说明你当前的钱包地址无此代币的对应权限，则无法放弃此权限，只能对拥有的权限进行操作。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-56-41.png" alt=""><figcaption><p>放弃部分权限效果</p></figcaption></figure>
-
-如果该代币的三个权限均显示提示无此代币权限，说明你没有此代币的如任何一个权限，也无法去对任何一个此代币的权限进行放弃操作。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-53-34.png" alt=""><figcaption><p>权限全部放弃效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>已放弃效果</p></figcaption></figure>
 
 ### 4.选择需要放弃权限
 
 点击对应的按钮，之后点击“`确定`”，就会弹出钱包页面，点击之后可完成权限放弃。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-56-24.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (507).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-56-34.png" alt=""><figcaption><p>操作成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (508).png" alt=""><figcaption><p>操作提示成功</p></figcaption></figure>
 
 {% hint style="warning" %}
 **提示**：需要对权限按钮有操作才能点击“确定”按钮，不然无法点击“确定”按钮。
