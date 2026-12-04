@@ -1,155 +1,155 @@
 ---
-description: 无需编写代码，即可轻松创建符合 Token2022 标准的 Solana 代币。自定义交易税率，满足更多样化的项目需求，享受更加灵活的市场策略定制。
+description: 无需编写代码，创建带转账手续费的 Token-2022 代币，可自定义费率、费用上限和提现地址。
 icon: coin-vertical
 ---
 
 # Solana SPL Token 2022手续费代币创建教程
 
-## 📌 核心摘要
+Token-2022 是 Solana 的新一代代币标准。和普通 SPL 代币不同，它可以在合约层面设置“转账手续费”：每次代币转账时，都会按你设定的费率自动扣除一部分手续费，之后由提现地址提取，可用于项目分红、回购或营销等用途。GTokenTool 把这些配置做成了可视化表单，不需要编写代码。
 
-* **功能定位**：**Solana Token 2022 标准代币创建指南**。不同于传统的 SPL 代币，本教程专注于创建支&#x6301;**“原生交易手续费”**（Transfer Fee）的新型代币。
-* **核心差异（Token 2022 vs 普通 SPL）**：
-  * **交易税率自定义**：允许在合约层面设定**转账手续费率**。每当代币发生转移时，自动扣除一定比例的手续费（可用于项目分红、回购或营销）。
-  * **无需代码**：尽管 Token 2022 涉及更复杂的指令，但本工具实现了可视化配置，降低了技术门槛。
-* **适用场景**：
-  * 希望实现**持币分红**或**自动流动性获取**的项目。
-  * 需要更灵活的市场策略（如通过费率调控交易频率）的高级代币模型。
+如果只需要不带手续费的普通代币，请看 [Solana一键发币教程](token-creation.md)；手续费的提取方法见 [Solana SPL Token 2022税费提取教程](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)。
 
-## 视频演示
+## 视频教程
 
 {% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
 
 ## 准备事项
 
-1.准备设备，一台电脑或手机
+1. 一台电脑或手机。
+2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）。
+3. 平台服务费为 0.05 SOL。加上账户租金、网络费等杂项后，钱包实际要准备的会多于 0.05 SOL，可能需要约 0.07 SOL，具体以页面提交前显示为准。
+4. 准备好翻墙软件（VPN/加速器），保证网络通畅。
 
-2.Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
+## 操作步骤
 
-3.钱包内最少准备0.07个SOL
+### 1. 连接幻影钱包 Phantom
 
-4.准备好翻墙软件（VPN/加速器），保证网络通畅
+打开发币页面：[https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)
 
-## 创建手续费代币（Token-2022）操作步骤
-
-### 1.连接幻影钱包Phantom
-
-打开发币链接地址：[https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)
-
-点击连接钱包，并选择 Main 网络节点，这里使用测试网演示。
+点击“连接钱包”，在钱包中确认连接，并在网络节点中选择 **Main**（主网）。下图使用测试网演示，实际创建请选择 Main。
 
 <figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>选择钱包并连接主网</p></figcaption></figure>
 
-### 2.填写代币相关信息并上传LOGO文件
+### 2. 选择代币模式，填写代币信息和手续费设置
 
-完成钱包连接之后，先选择代币模式，接下来就是填写代币信息，具体如下：
+先在“代币模式”中选择“手续费代币”，然后填写代币基础信息：
 
 <figure><img src="../../.gitbook/assets/image (345).png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
-**代币名称：**&#x4EE3;币的名称信息（如GTOKENTOOL），支持英文、中文以及中英文混合，最多32个字符。
+**代币名称**：代币的名称（如 GTOKENTOOL），支持英文、中文或中英文混合，最多 32 个字符。
 
-**代币简称：**&#x4EE3;币的简称信息（如GTOKEN），支持英文、中文以及中英文混合，最多10个字符。
+**代币简称**：代币的简称（如 GTOKEN），支持英文、中文或中英文混合，最多 10 个字符。
 
-**代币精度：**&#x4EE3;币的精度位数，默认为9，精度与你能填写的最大总供应量有关。
+**代币精度**：代币的小数位数，默认为 9。精度决定了总供应量的上限。
 
-**总供应量：**&#x4EE3;币的总供应量，当精度为9时，总供应量不能超过100亿；当精度为8时，总供应量不能超过1000亿，以此类推。
+**总供应量**：代币的发行总量。精度为 9 时不能超过 100 亿，精度为 8 时不能超过 1000 亿，以此类推。
 
 <figure><img src="../../.gitbook/assets/image (500).png" alt=""><figcaption><p>参数参考</p></figcaption></figure>
 
-**简介（选填）：**&#x586B;写你的代币简介。
+**简介（选填）**：代币的简介。
 
-**Logo：**&#x4EE3;币头像，可在钱包中显示logo代币图片（上传图片大小最大不超过2M）。
+**Logo**：代币头像，会在钱包等处显示，图片大小不超过 2M。
+
+接着填写手续费相关设置：
 
 <figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
 
-**转账费率：**&#x6BCF;次交易或转账所需的手续费率，单位为百分比。
+**转账费率**：每次交易或转账收取的手续费比例，单位为百分比。
 
-**最高费用：**&#x5355;笔转账或交易时的最大手续费用上限（不填默认为供应量）。
+**最高费用**：单笔转账或交易收取手续费的上限。不填时默认为供应量。
 
-**所有权地址：**&#x63A7;制此代币的所有权限，默认为当前连接的钱包地址。
+**所有权地址**：控制该代币全部权限的地址，默认为当前连接的钱包地址。
 
-**提现钱包地址：**&#x4EE3;币所产生的手续费，有权限进行提现的地址，默认为当前连接的钱包地址。
+**提现钱包地址**：有权提取代币所产生手续费的地址，默认为当前连接的钱包地址。
 
-### 3.添加联系方式（选填）
+### 3. 添加联系方式（选填）
 
-如果你想添加联系方式等，可以点击打开“`添加联系方式`”按钮，选择需要填写的内容进行填写。
+如需展示项目的社交链接，打开“`添加联系方式`”开关，填写需要的项目即可。
 
 <figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-**官网：**&#x5B98;网链接地址。
+**官网**：项目官网链接。
 
-**电报：**&#x7535;报（Telegram）链接地址。
+**电报**：Telegram 链接。
 
-**推特：**&#x63A8;特（Twitter）链接地址。
+**推特**：Twitter（X）链接。
 
-**Discord:** Discord链接地址。
+**Discord**：Discord 链接。
 
-### 4. 高级设置填写
+### 4. 高级设置（选填）
 
-**提示：如果您不了解高级功能设置，请勿输入或修改。**
+{% hint style="warning" %}
+如果不了解以下高级功能，请不要填写或修改，保持默认即可。
+{% endhint %}
 
 <figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
-**权限委托**：将您的代币权限委托给另一个地址，该地址将能够燃烧或转移任意数量的代币。
+**权限委托**：把代币权限委托给另一个地址，该地址将可以燃烧或转移任意数量的代币。
 
-**计息利率%(0.00 - 100)**：为您的代币设定利率，模仿债券等现实世界的资产，并随时获得利息。需要先设置交易费率。
+**计息利率%（0.00 - 100）**：为代币设定利率，模仿债券等现实世界资产，持有期间可获得利息。需要先设置交易费率。
 
-**不可转账（灵魂绑定代币）**：默认关闭，使代币不可转让给其他地址，通常适用于独特成就等类型项目。
+**不可转账（灵魂绑定代币）**：默认关闭。开启后代币不能转让给其他地址，通常用于成就证明等类型的项目。
 
-### 5. 高级选项设置
+### 5. 高级选项：靓号合约和权限设置（选填）
 
-如果您想要自定义代币合约，可以使用靓号合约功能创建代币。
+**靓号合约**：如果想自定义代币合约地址的样式，可以使用靓号合约功能生成地址，再用它创建代币。
 
 <figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
-代币更新权限、冻结权限、增发权限设置。
+**权限设置**：决定创建时是否放弃以下权限：
 
-* **放弃更新权限：**“放弃更新权限”意味着您将无法修改令牌元数据。
-* **放弃冻结权限：**&#x5982;果您放弃冻结权限，则意味着您将无法冻结持有者钱包中的代币。
-* **放弃增发权限：**“放弃增发权限”对于让投资者感到更加安全和作为代币的成功是必要的。如果您放弃铸币权，则意味着您将无法铸造更多代币供应。
+* **放弃更新权限**：放弃后将无法再修改代币元数据（名称、简称、Logo 等）。
+* **放弃冻结权限**：放弃后将无法冻结持有者钱包中的代币。
+* **放弃增发权限**：放弃后将无法再铸造新的代币，总供应量就此固定。放弃增发通常能让投资者更放心。
 
 <figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
-### 6.点击"确定"，创建代币
+### 6. 点击“确定”，创建代币
 
-确认信息之后，点击"`确定`"按钮，之后会跳出钱包提示，点击去"`Confirm`"支付费用，即可完成创建。
+核对所有信息后，点击“`确定`”按钮。钱包会弹出交易确认，在钱包中点击“`Confirm`”支付费用，即可完成创建。
 
 <figure><img src="../../.gitbook/assets/image (373).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-### 5.查看代币
+### 7. 查看代币
 
-创建成功后会弹出一个提示框提示创建成功，并展示你的代币地址。
+创建成功后，页面会弹出提示框，显示代币地址和交易哈希，请复制保存。
 
 <figure><img src="../../.gitbook/assets/image (375).png" alt=""><figcaption><p>合约地址显示以及哈希显示</p></figcaption></figure>
 
-或者前往SOL区块链浏览器（[https://solscan.io](https://solscan.io)）去查看代币信息。
+你也可以在 Solana 区块链浏览器 [https://solscan.io](https://solscan.io) 中搜索该地址查看代币信息。
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-02-03.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
 
-如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)
+## 结果与注意事项
 
-## ❓常见问题 FAQ
+* 页面弹出代币地址、并能在 Solscan 查到该代币，即表示创建完成。
+* 转账产生的手续费不会自动到账，需要由提现钱包地址提取，方法见 [Solana SPL Token 2022税费提取教程](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)。
+* 放弃更新、冻结、增发权限后都无法恢复，请在创建前想清楚。
+* 如有不明白的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)
 
-### Q: Solana上发币需要合约开源吗？
+## 常见问题
 
-**A:** 不需要。Solana上的代币是通过官方发布好的合约创建出来的账户，所有的SPL代币用的都是一个合约。
+### Q: Solana 上发币需要合约开源吗？
 
-### Q: 为什么发币之后钱包显示未知代币/不显示logo?
+**A:** 不需要。Solana 上的代币是通过官方已发布的合约创建出来的账户，所有 SPL 代币用的都是同一个合约。
 
-**A:** Phantom钱包有时候信息有延迟，需要一段时间才能显示logo和代币名称等信息。可以在Solana浏览器上搜索代币信息进行查看。
+### Q: 为什么发币之后钱包显示未知代币，或不显示 Logo？
 
-### Q: 上传logo需要收费吗？
+**A:** Phantom 钱包的信息有时会延迟，需要一段时间才能显示 Logo 和代币名称。可以先在 Solana 浏览器中搜索代币地址查看。
 
-**A:** 不需要，平台采用的是IPFS存储方案，免费上传。
+### Q: 上传 Logo 需要收费吗？
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+**A:** 不需要。平台使用 IPFS 存储，上传免费。
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-> ⚠️ 风险提示与免责声明
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
