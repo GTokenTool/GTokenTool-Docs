@@ -41,6 +41,7 @@
   * [Solana冻结账户教程](solana/token-creation/solana-block-wallet-address.md)
   * [Solana代币快照教程](solana/token-creation/token-snapshot.md)
   * [👣 Solana代币克隆教程](solana/token-creation/clone-token.md)
+  * [Solana合约安全分析教程](solana/token-creation/solana-he-yue-an-quan-fen-xi-jiao-cheng.md)
   * [Solana代币燃烧教程](solana/token-creation/burn-token.md)
   * [Solana SPL Token 2022税费提取教程](solana/token-creation/solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)
 * [市值](solana/market-cap/README.md)

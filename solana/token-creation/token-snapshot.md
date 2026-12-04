@@ -27,23 +27,19 @@ icon: camera-viewfinder
 
 进入[代币快照](https://sol.gtokentool.com/zh-CN/Token/Snapshot)页面，并选择 Main 网络节点。此功能无需连接钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-10-28.png" alt=""><figcaption><p>选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption></figcaption></figure>
 
 ### 2. 输入代币地址
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-12-07.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>输入代币地址并显示代币信息</p></figcaption></figure>
 
-### 3. 点击“查询代币”
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-31-55.png" alt=""><figcaption><p>查询代币信息</p></figcaption></figure>
-
-### 4. 进行数据筛选，点击“立即快照”
+### 3. 进行数据筛选，点击“立即快照”
 
 设置快照数据筛选，可筛选数据条数和最低代币持有量。设置好后，点击“立即快照”。
 
 快照完成后，用户可以在页面上查看快照结果，并下载快照数据（如 Excel 文件）以供后续使用。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-36-05.png" alt=""><figcaption><p>下载快照信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (531).png" alt=""><figcaption><p>下载快照信息</p></figcaption></figure>
 
 ## ❓常见问题 FAQ
 

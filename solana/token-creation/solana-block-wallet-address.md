@@ -2,7 +2,7 @@
 icon: lock-hashtag
 ---
 
-# Solana拉黑（冻结）钱包地址教程
+# Solana冻结账户教程
 
 ## 📌核心摘要
 
@@ -18,57 +18,49 @@ icon: lock-hashtag
 
 ## 权限管理操作步骤
 
-### 1. 进入“权限控制”
+### 1. 进入“冻结账户”
 
-进入代币列表页面：[https://sol.gtokentool.com/zh-CN/Token/management](https://sol.gtokentool.com/zh-CN/Token/management)
+进入代币列表页面：[https://sol.gtokentool.com/zh-CN/Token/management/actions/freeze](https://sol.gtokentool.com/zh-CN/Token/management/actions/freeze)
 
-连接好钱包，选择 Main 网络节点，这里使用测试网演示。
+连接好钱包，选择 Main 网络节点。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-53-57.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-选择你要操作的代币，点击“`权限控制`”进入权限控制页面。
+### 2. 单个地址冻结
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-01-59.png" alt=""><figcaption><p>选择代币进行权限控制</p></figcaption></figure>
+冻结或解冻一个持币钱包或代币账户。被冻结的账户无法转账或接收该代币。
 
-### 2. 查看页面信息
+<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>单个冻结</p></figcaption></figure>
 
-**代币模式**：标准代币
+### 3. 进行”冻结“或”解冻“操作
 
-**代币全称**：TEST1
+输入代币地址
 
-**总供应量**：1000
+<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
-确认是否有拉黑的权限。
+选择地址类型，输入冻结地址，选择执行动作“拉黑”或“解冻”
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-02-51.png" alt=""><figcaption><p>代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption></figcaption></figure>
 
-### 3. 进行拉黑操作
 
-**拉黑**：可以冻结任何一个地址，使其不能转账及卖出，输入钱包地址且一次只能输入一个地址，点击右侧“`添加`”就会把该钱包地址拉入黑名单。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-03-53.png" alt=""><figcaption><p>拉黑地址</p></figcaption></figure>
+### 4. 批量地址冻结
 
-点击“`添加`”后，会弹出钱包交易。
+筛选持币地址后，统一对选中的账户执行冻结或解冻。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-04-42.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>批量冻结</p></figcaption></figure>
 
-交易成功会弹出提示“拉黑操作成功！”。
+<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-05-13.png" alt=""><figcaption><p>拉黑成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>选择地址类型以及执行动作</p></figcaption></figure>
 
-### 4. 解除拉黑操作
+<figure><img src="../../.gitbook/assets/image (518).png" alt=""><figcaption><p>持仓价值代币余额选填</p></figcaption></figure>
 
-**解除拉黑**：输入之前拉黑的钱包地址且一次只能输入一个地址，点击右侧“`解除`”之前拉黑的钱包解除黑名单。
+<figure><img src="../../.gitbook/assets/image (520).png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-06-15.png" alt=""><figcaption><p>解除拉黑</p></figcaption></figure>
+点击查询持币钱包地址
 
-点击“`解除`”后，会弹出钱包交易。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-06-42.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
-
-交易成功会弹出提示“解除拉黑操作成功！”。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-06-50.png" alt=""><figcaption><p>解除拉黑成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption></figcaption></figure>
 
 ## ❓常见问题 FAQ
 

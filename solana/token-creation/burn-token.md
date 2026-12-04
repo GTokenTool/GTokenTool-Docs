@@ -30,29 +30,35 @@ icon: fire
 
 进入[GTokenTool](https://www.gtokentool.com)代币燃烧页面，右上角连接钱包，选择Phantom钱包，并选择 Main 网络节点，这里使用测试网演示。
 
-Solana代币燃烧：[https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken](https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken)
+Solana代币燃烧：[https://sol.gtokentool.com/zh-CN/Token/management/actions/burn-token](https://sol.gtokentool.com/zh-CN/Token/management/actions/burn-token)
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-08-11.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-### 2. 选择要燃烧的代币
+### 2. 输入要燃烧的代币
 
-选择代币后，可以查看到代币的相关信息。
+输入代币后，可以查看到代币的相关信息。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-11-22.png" alt=""><figcaption><p>代币信息显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (524).png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
 
 ### 3. 输入想要燃烧的代币数量
 
-关闭`全部销毁并关闭账户`的开关，可以设置想要燃烧的比例或数量。
+可以设置想要燃烧的比例或数量。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-14-41.png" alt=""><figcaption><p>输入燃烧数量</p></figcaption></figure>
+{% hint style="warning" icon="eyes" %}
+注意：**燃烧操作不可撤销，销毁的代币将永久退出流通，无法恢复。**
+{% endhint %}
+
+<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>输入或选择代币数量</p></figcaption></figure>
 
 ### 4. 提交完成代币燃烧
 
 点击“`燃烧代币`”，执行操作。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-16-41.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-17-14.png" alt=""><figcaption><p>燃烧成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>燃烧成功提示</p></figcaption></figure>
+
+
 
 {% hint style="danger" %}
 在进行代币燃烧之前，请确保您完全理解燃烧的目的和对项目经济模型的潜在影响。燃烧代币是不可逆的操作，一旦执行，被燃烧的代币将永久从流通中移除。在提交燃烧操作前，务必仔细检查将要燃烧的代币数量。错误的数量可能导致意外的经济损失。
