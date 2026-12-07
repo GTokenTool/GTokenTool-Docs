@@ -1,5 +1,5 @@
 ---
-icon: lock-hashtag
+icon: lock
 ---
 
 # Sui链拉黑&解除拉黑教程

@@ -1,5 +1,5 @@
 ---
-icon: lock-hashtag
+icon: lock
 ---
 
 # 创建锁教程

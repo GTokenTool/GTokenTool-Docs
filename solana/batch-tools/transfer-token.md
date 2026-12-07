@@ -1,6 +1,6 @@
 ---
 description: Solana链最好用的批量转账工具，批量发送代币，一次高效交易发送到多个钱包。
-icon: list-tree
+icon: list
 ---
 
 # Solana批量转账代币教程
@@ -35,7 +35,7 @@ GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址�
 
 ## 批量转账代币操作流程
 
-### 1.  进入批量转账代币页面
+### 1. 进入批量转账代币页面
 
 批量转账代币页面：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token) ，
 
@@ -43,9 +43,9 @@ GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-49-08.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-### 2. 选择代币&#x20;
+### 2. 选择代币
 
-&#x20;首先，我们连接钱包后，选择或输入你需要批量转账的代币。
+首先，我们连接钱包后，选择或输入你需要批量转账的代币。
 
 <mark style="color:blue;">支持SPL Token 2022手续费类型的代币。</mark>
 
@@ -73,7 +73,7 @@ GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-54-49.png" alt=""><figcaption><p>转账总金额</p></figcaption></figure>
 
-### 5. 发送交易&#x20;
+### 5. 发送交易
 
 此时我们确认一下空投的数据信息是否准确，确认无误后，点击“`发送交易`”，此时会弹出钱包，点击确认即可。
 

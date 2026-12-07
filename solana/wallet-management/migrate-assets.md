@@ -1,6 +1,6 @@
 ---
 description: 支持一键将钱包内所有 SOL、SPL 代币及 NFT 批量迁移至新地址。无需繁琐的手动操作，通过原子化链上指令实现资产的 100% 完整划转。
-icon: hand-holding-circle-dollar
+icon: hand-holding-dollar
 ---
 
 # Solana迁移资产教程

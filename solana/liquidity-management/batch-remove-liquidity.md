@@ -1,6 +1,6 @@
 ---
 description: 一键移除钱包内所有代币的 PumpSwap 流动性，省时省力，优化交易体验, 助你高效管理钱包资产。
-icon: trash-list
+icon: trash-can
 ---
 
 # Solana批量移除流动性教程

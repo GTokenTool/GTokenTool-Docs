@@ -1,6 +1,6 @@
 ---
 description: 最快Pump多地址捆绑买入工具，支持10个地址批量操作，利用Jito技术实现区块内同时成交，助您高效建仓与快速拉盘。
-icon: inbox-in
+icon: inbox
 ---
 
 # Pump一键买入教程

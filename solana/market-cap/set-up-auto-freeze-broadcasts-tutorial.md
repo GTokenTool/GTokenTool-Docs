@@ -1,6 +1,6 @@
 ---
 description: 把自动冻结的提醒发送到 Telegram 群。
-icon: bullhorn
+icon: megaphone
 ---
 
 # 设置自动冻结播报教程

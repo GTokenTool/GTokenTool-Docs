@@ -1,5 +1,5 @@
 ---
-icon: arrows-rotate-reverse
+icon: arrows-rotate
 ---
 
 # Sui链更新代币信息教程

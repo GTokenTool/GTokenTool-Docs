@@ -1,5 +1,5 @@
 ---
-icon: badge-check
+icon: circle-check
 ---
 
 # Ave检测怎么才能全绿?

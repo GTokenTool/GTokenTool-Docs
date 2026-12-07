@@ -1,5 +1,5 @@
 ---
-icon: tower-observation
+icon: building
 ---
 
 # Raydium AMM 创建流动性（加池子）教程

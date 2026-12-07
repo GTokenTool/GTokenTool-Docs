@@ -1,5 +1,5 @@
 ---
-icon: broom-wide
+icon: broom
 ---
 
 # 谷歌浏览器清除缓存教程
@@ -26,19 +26,15 @@ icon: broom-wide
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
 
-
-
-[ _**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
+[_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
 
 **安全、开源，给Solana用户带来最便利的一站式体验。**
-
-
 
 GTokenTool社群:
 
 Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
 
-Twitter:  [**https://x.com/gtokentool**](https://x.com/gtokentool)
+Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
 Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 

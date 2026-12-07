@@ -1,5 +1,5 @@
 ---
-icon: faucet-drip
+icon: droplet
 ---
 
 # 测试币水龙头

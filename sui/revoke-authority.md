@@ -1,5 +1,5 @@
 ---
-icon: lock-keyhole
+icon: lock
 ---
 
 # Sui链放弃权限教程

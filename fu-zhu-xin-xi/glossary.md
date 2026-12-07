@@ -1,5 +1,5 @@
 ---
-icon: book-open-lines
+icon: book-open
 ---
 
 # 常见术语表

@@ -1,6 +1,6 @@
 ---
 description: 全网最好的Sui链批量转账教程
-icon: list-tree
+icon: list
 ---
 
 # Sui链批量转账教程

@@ -1,6 +1,6 @@
 ---
 description: 把跟卖机器人的执行结果发送到 Telegram 群。
-icon: bullhorn
+icon: megaphone
 ---
 
 # 设置跟卖播报教程

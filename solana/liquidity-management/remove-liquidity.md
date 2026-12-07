@@ -1,5 +1,5 @@
 ---
-icon: wave
+icon: water
 ---
 
 # Solana移除流动性教程

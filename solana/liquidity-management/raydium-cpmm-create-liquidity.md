@@ -1,5 +1,5 @@
 ---
-icon: landmark-flag
+icon: landmark
 ---
 
 # Raydium CPMM 创建流动性（加池子）教程

@@ -1,6 +1,6 @@
 ---
 description: Pump 代币同一区块完成卖出和新地址买入操作，通过交易换仓，有效规避气泡图等不利标签检测，提升策略隐蔽性与优化空间。
-icon: arrow-up-arrow-down
+icon: arrows-up-down
 ---
 
 # Pump卖出并捆绑买入教程

@@ -1,6 +1,6 @@
 ---
 description: Solana多对多转账 | 批量转账 | 气泡图规避 | 安全快捷
-icon: list-timeline
+icon: list
 ---
 
 # Solana多对多转账教程
@@ -10,7 +10,7 @@ icon: list-timeline
 
 使用批量转账（一转多）后，再进行对多对转账，避免气泡图追踪。同时转账后空地址还可回收账户租金。
 
-[批量转账-->>](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)   [租金回收-免费领取Solana教程-->>](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
+[批量转账-->>](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL) [租金回收-免费领取Solana教程-->>](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
 {% endhint %}
 
 ## 📌核心摘要
@@ -88,7 +88,7 @@ _<mark style="color:purple;">**链上数据不可逆。错误的接收地址将�
 
 _<mark style="color:green;">使用便捷工具提升批量交易速度</mark>_
 
-[_<mark style="color:green;">批量转账-->></mark>_ ](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)    [_<mark style="color:green;">批量归集-->></mark>_](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+[_<mark style="color:green;">批量转账-->></mark>_ ](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)[_<mark style="color:green;">批量归集-->></mark>_](https://sol.gtokentool.com/zh-CN/batchTool/gather)
 
 {% hint style="warning" %}
 <mark style="color:red;">安全提醒：</mark>

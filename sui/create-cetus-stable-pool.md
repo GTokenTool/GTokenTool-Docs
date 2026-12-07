@@ -1,5 +1,5 @@
 ---
-icon: gauge-simple-min
+icon: gauge
 ---
 
 # Sui链创建 Cetus 稳定池教程

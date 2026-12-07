@@ -1,6 +1,6 @@
 ---
 description: 把代币直接买进指定钱包地址，代币不会先落到资金钱包里。
-icon: money-bill-trend-up
+icon: chart-line
 ---
 
 # 定向买入教程

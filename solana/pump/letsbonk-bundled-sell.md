@@ -1,6 +1,6 @@
 ---
 description: 此功能利用Jito技术，实现快速批量捆绑卖出，确保在Letsbonk的交易过程畅通无阻，实现利益最大化。
-icon: inbox-out
+icon: inbox
 ---
 
 # Letsbonk一键卖出教程

@@ -1,6 +1,6 @@
 ---
 description: 在保留更新权限的前提下，修改代币的名称、简称、Logo、简介和社交链接。
-icon: arrows-rotate-reverse
+icon: arrows-rotate
 ---
 
 # Solana更改代币信息教程

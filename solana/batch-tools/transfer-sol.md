@@ -1,6 +1,6 @@
 ---
 description: Solana链最好用的批量转账工具，批量发送代币，一次高效交易发送到多个钱包。
-icon: list-tree
+icon: list
 ---
 
 # Solana批量转账SOL教程

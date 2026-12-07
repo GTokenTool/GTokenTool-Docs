@@ -1,6 +1,6 @@
 ---
 description: Solana 多钱包资金回收指南。一键将分散资产归集到主钱包，告别手动转账，提升管钱效率。
-icon: rectangle-history
+icon: clock-rotate-left
 ---
 
 # Solana批量归集教程
@@ -46,7 +46,7 @@ icon: rectangle-history
 如果关闭“`发送全部`”，您可以设置“`归集金额`”或“`保留余额`”，但不能同时设置两者。
 
 {% hint style="warning" %}
-全部执行：GAS 全部由第一个钱包出，为了防止失败，请在第一个钱包多放点 SOL。\
+全部执行：GAS 全部由第一个钱包出，为了防止失败，请在第一个钱包多放点 SOL。\
 单个执行：GAS 由当前钱包出，余额不得小于 0.001 SOL。
 {% endhint %}
 

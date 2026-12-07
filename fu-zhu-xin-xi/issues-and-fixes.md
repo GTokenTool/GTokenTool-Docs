@@ -1,5 +1,5 @@
 ---
-icon: gear-code
+icon: gear
 ---
 
 # 常见错误排查

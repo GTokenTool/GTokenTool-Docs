@@ -2,7 +2,7 @@
 description: >-
   自动创建新钱包并分配资金，完成指定 Token
   的自动买入交易，快速提升项目的交易活跃度和持币地址数。通过真实交易优化项目链上数据，增强项目在市场中的竞争力！
-icon: sack-dollar
+icon: coins
 ---
 
 # Pump新地址买入(↑Holders)教程

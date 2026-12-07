@@ -1,6 +1,6 @@
 ---
 description: 通过多个地址同步卖出持有的代币，避免单笔大额交易对价格造成冲击。支持自定义卖出数量，一键捆绑卖出，实现平稳止盈策略。
-icon: up-from-bracket
+icon: upload
 ---
 
 # FOUR一键卖出教程

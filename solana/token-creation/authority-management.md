@@ -1,6 +1,6 @@
 ---
 description: 放弃 Solana 代币的增发、冻结和元数据更新权限。放弃后无法恢复。
-icon: lock-keyhole
+icon: lock
 ---
 
 # Solana权限管理（增发、冻结、弃权）

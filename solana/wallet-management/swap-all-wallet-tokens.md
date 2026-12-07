@@ -1,6 +1,6 @@
 ---
 description: 一键卖出钱包内所有代币为 SOL ，省时省力，优化交易体验, 助你高效管理钱包资产。
-icon: circle-dollar-to-slot
+icon: coins
 ---
 
 # Solana一键清仓教程

@@ -1,6 +1,6 @@
 ---
 description: 监控指定代币的买单，并按预设规则自动卖出。
-icon: bullseye-arrow
+icon: crosshairs
 ---
 
 # Solana跟卖机器人教程
