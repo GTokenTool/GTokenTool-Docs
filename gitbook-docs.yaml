@@ -10,6 +10,12 @@ site:
       content:
         directory: ./
     - type: space
+      key: space-4
+      title: 繁体中文 🇹🇼
+      path: tw
+      content:
+        directory: ./product-docs
+    - type: space
       key: space-2
       title: English 🇺🇸
       path: en
@@ -99,9 +105,3 @@ site:
       path: hi
       content:
         directory: ./product-docs-13
-    - type: space
-      key: space-4
-      title: 繁体中文 🇹🇼
-      path: tw
-      content:
-        directory: ./product-docs
