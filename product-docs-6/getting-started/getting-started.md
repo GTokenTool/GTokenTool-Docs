@@ -1,5 +1,6 @@
 ---
 description: Set up your account and ship your first project in minutes.
+hidden: true
 icon: rocket-launch
 ---
 
