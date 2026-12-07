@@ -103,6 +103,5 @@ site:
       key: space-4
       title: 繁体中文 🇹🇼
       path: tw
-      draft: true
       content:
         directory: ./product-docs
