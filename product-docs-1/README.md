@@ -37,12 +37,12 @@ GTokenTool은 갑자기 생긴 도구가 아닙니다. 전신인 야공 커뮤�
 
 ### 공식 채널
 
-* 웹사이트: https://www.gtokentool.com
-* 문서: https://docs.gtokentool.com/ko
-* Telegram: https://t.me/gtokentool
-* X(Twitter): https://x.com/gtokentool
-* YouTube: https://www.youtube.com/@GTokenTool
-* GitHub: https://github.com/Gtokentool
+* 웹사이트: [https://www.gtokentool.com](https://www.gtokentool.com)
+* 문서: [https://docs.gtokentool.com/ko](https://docs.gtokentool.com/ko)
+* Telegram: [https://t.me/gtokentool](https://t.me/gtokentool)
+* X(Twitter): [https://x.com/gtokentool](https://x.com/gtokentool)
+* YouTube: [https://www.youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool)
+* GitHub: [https://github.com/Gtokentool](https://github.com/Gtokentool)
 
 ### 위험 고지
 
