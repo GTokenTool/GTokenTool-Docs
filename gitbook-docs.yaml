@@ -92,13 +92,17 @@ site:
       key: space-15
       title: Italiano 🇮🇹
       path: it
-      draft: true
       content:
         directory: ./product-docs-11
     - type: space
       key: space-16
       title: Nederlands 🇳🇱
       path: nl
-      draft: true
       content:
         directory: ./product-docs-12
+    - type: space
+      key: space-17
+      title: हिन्दी 🇮🇳
+      path: hi
+      content:
+        directory: ./product-docs-13
