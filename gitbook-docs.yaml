@@ -24,7 +24,7 @@ site:
     - type: space
       key: space-4
       title: 繁体中文
-      path: chinese-traditional-taiwan
+      path: tw
       content:
         directory: ./product-docs
         language: zh-tw
