@@ -1,5 +1,5 @@
 ---
-description: 全网最全的SUI钱包教程
+description: SUI 钱包安装使用完整步骤
 icon: circle-down
 ---
 

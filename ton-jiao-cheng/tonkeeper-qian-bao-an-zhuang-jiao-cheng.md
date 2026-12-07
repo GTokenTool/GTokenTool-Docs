@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的Tonkeeper钱包安装教程
+description: Tonkeeper 钱包安装完整步骤
 icon: wallet
 ---
 

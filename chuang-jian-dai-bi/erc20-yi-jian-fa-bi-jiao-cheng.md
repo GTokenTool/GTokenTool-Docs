@@ -1,5 +1,5 @@
 ---
-description: 全网最全的ERC20一键发币教程
+description: ERC20 一键发币完整步骤
 ---
 
 # ERC20一键发币教程

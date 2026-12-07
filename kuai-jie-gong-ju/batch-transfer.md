@@ -17,7 +17,7 @@ GTokenTool代币批量转账工具，支持ETH、BSC、Base、Arbitrum等多条E
 ## 批量转账费用
 
 * BSC链：0.01 BNB / 200个地址
-* Solana链：0.004 SOL
+* Solana链：批量转 SOL 0.004 SOL/笔（每笔最多 19 个地址）；批量转代币 0.004 SOL/笔（每笔最多 8 个地址）
 * Sui链：每次收取2 SUI
 * TON链：0.02 TON/每地址
 * X Layer链：每次收取0.1 OKB

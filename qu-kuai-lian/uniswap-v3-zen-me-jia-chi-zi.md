@@ -1,5 +1,5 @@
 ---
-description: 全网最全的Uniswap V3怎么加池子教程
+description: Uniswap V3 加池子完整步骤
 ---
 
 # Uniswap V3怎么加池子？
@@ -53,7 +53,5 @@ LP 在 Uniswap v2 和 SushiSwap 上的流动性可通过 Uniswap 官方提供的
 1.在资金池页面点击「More」-「Migrate」。
 
 2.选择要迁移的仓位，接着按照流动性添加的步骤设置价格区间和费率后，确认添加即可。
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)

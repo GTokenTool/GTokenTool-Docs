@@ -1,5 +1,5 @@
 ---
-description: 全网最好用的TRC20一键发币工具
+description: TRC20 一键发币完整步骤
 ---
 
 # TRC20一键发币教程

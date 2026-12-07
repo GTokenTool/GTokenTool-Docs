@@ -1,5 +1,5 @@
 ---
-description: 全网最好的Raydium V3添加流动性 移除流动性教程
+description: Raydium V3 添加/移除流动性流程拆解
 icon: files
 ---
 
@@ -90,21 +90,15 @@ V3是Raydium最新推出的一个流动性产品，具有以下特点：
 
 需要去代币管理工具那里前往权限管理放弃冻结权限：[https://sol.gtokentool.com/zh-cn/Token/management](https://sol.gtokentool.com/zh-cn/Token/management)，方可继续操作。如果还是有提示，可能是raydium有缓存，需要更换网络或者刷新重试。
 
-
-
-
-
 [_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
 
 **安全、开源，给Solana用户带来最便利的一站式体验。**
-
-
 
 GTokenTool社群:
 
 Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
 
-Twitter:  [**https://x.com/gtokentool**](https://x.com/gtokentool)
+Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
 Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 

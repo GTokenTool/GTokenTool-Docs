@@ -137,8 +137,8 @@ icon: coins
 * [Pump卖出并捆绑买入](https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy)：0.005 SOL
 * [Pump迁移并买入](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy)：0.005 SOL
 * [Pump创作者奖励](https://sol.gtokentool.com/zh-CN/pump/creatorFees)：5%
-* [批量转SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)：0.004 SOL/ 8个地址
-* [批量转代币](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)：0.004 SOL/19个地址
+* [批量转SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)：0.004 SOL/笔（每笔最多 19 个地址）
+* [批量转代币](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)：0.004 SOL/笔（每笔最多 8 个地址）
 * [多对多转账](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)：0.001 SOL
 * [批量归集](https://sol.gtokentool.com/zh-CN/batchTool/gather)：0.0005 SOL/Address
 * [批量生成钱包](https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)：免费
@@ -147,7 +147,7 @@ icon: coins
 * [租金回收](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)：5%
 * [批量租金回收](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)：5%
 * [一键清仓](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)：1%手续费
-* [SOL中转转账](https://sol.gtokentool.com/zh-CN/batchTool/relayTransfer)：0.01 SOL/ 100个地址
+* [SOL中转转账](https://sol.gtokentool.com/zh-CN/batchTool/relayTransfer)：0.0001 SOL/地址（100 个地址合计 0.01 SOL）
 * [WSOL兑换](https://sol.gtokentool.com/zh-CN/walletManagement/WSOL)：限时免费
 * [创建市场ID](https://sol.gtokentool.com/zh-CN/liquidityManagement/createMarket)：0.06 SOL
 * [查询市场ID](https://sol.gtokentool.com/zh-CN/liquidityManagement/searchId)：免费

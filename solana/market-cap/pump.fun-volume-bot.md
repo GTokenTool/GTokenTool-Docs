@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的Pump.fun市值管理机器人教程
+description: Pump.fun 市值管理机器人完整步骤
 hidden: true
 icon: robot
 ---

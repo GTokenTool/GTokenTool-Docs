@@ -1,5 +1,5 @@
 ---
-description: 全网最全的ARB一键发币教程
+description: ARB 一键发币完整步骤
 ---
 
 # ARB一键发币教程

@@ -1,5 +1,5 @@
 ---
-description: 全网最好的Ton一键发币教程
+description: Ton 一键发币流程拆解
 icon: coins
 ---
 

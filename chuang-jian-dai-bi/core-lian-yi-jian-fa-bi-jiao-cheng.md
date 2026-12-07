@@ -1,5 +1,5 @@
 ---
-description: ‌‌全网最好的Core链一键发币平台
+description: Core 链一键发币流程拆解
 ---
 
 # ‌‌Core链一键发币教程

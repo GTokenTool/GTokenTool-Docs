@@ -50,7 +50,7 @@ SOL中转转账：[https://sol.gtokentool.com/zh-CN/walletManagement/relayTransf
 
 转出的 SOL 数量，最终到账的金额需要扣除转账 GAS 和服务费。
 
-<mark style="background-color:$warning;">每中转 100 个地址服务费仅需 0.01 SOL。</mark>
+<mark style="background-color:$warning;">服务费 0.0001 SOL/地址（100 个地址合计 0.01 SOL）。</mark>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-20-22.png" alt=""><figcaption><p>设置转账数量</p></figcaption></figure>
 

@@ -1,5 +1,5 @@
 ---
-description: 全网最好的Sui链批量转账教程
+description: Sui 链批量转账流程拆解
 icon: list
 ---
 

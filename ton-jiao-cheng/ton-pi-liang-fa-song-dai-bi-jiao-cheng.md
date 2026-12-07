@@ -1,5 +1,5 @@
 ---
-description: 全网最全的TON批量转账教程
+description: TON 批量转账完整步骤
 icon: paper-plane
 ---
 

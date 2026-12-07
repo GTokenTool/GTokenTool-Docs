@@ -6,7 +6,7 @@ icon: recycle
 
 在 Solana 网络，每个代币和 NFT 都有独立的账户，这些账户需存入一定数量的 SOL 作为租金才能正常使用。通过简单步骤，销毁不需要的 NFT 或代币，快速回收账户租金。
 
-> <mark style="color:$success;">solana 租金回收全网最低</mark> <mark style="color:$success;">**GAS费用**</mark><mark style="color:$success;">，服务费仅</mark> <mark style="color:$success;">**5%**</mark><mark style="color:$success;">， 分享赚钱还可获得</mark><mark style="color:$success;">**30%**</mark><mark style="color:$success;">服务费。</mark>
+> <mark style="color:$success;">Solana 租金回收</mark> <mark style="color:$success;">**GAS 费用较低**</mark><mark style="color:$success;">，服务费仅</mark> <mark style="color:$success;">**5%**</mark><mark style="color:$success;">， 分享赚钱还可获得</mark><mark style="color:$success;">**30%**</mark><mark style="color:$success;">服务费。</mark>
 
 ### Solana租金回收视频教程
 

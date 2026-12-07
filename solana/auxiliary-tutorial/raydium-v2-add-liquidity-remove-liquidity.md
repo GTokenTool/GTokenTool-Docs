@@ -1,5 +1,5 @@
 ---
-description: 全网最全的Raydium V2创建流动性添加池子教程
+description: Raydium V2 创建流动性完整步骤
 icon: files
 ---
 
@@ -25,7 +25,7 @@ Raydium是SOL链上比较大的去中心化交易所，任何人都可以在上�
 
 ### 2. 创建Raydium V2流动性
 
-创建完OpenBook市场之后， 前往到Raydium V2的池子页面：[https://v2.raydium.io/pools/](https://v2.raydium.io/pools/)页面右上角点击连接钱包，之后选择“`创建池子`”(Create  Pool)按钮。
+创建完OpenBook市场之后， 前往到Raydium V2的池子页面：[https://v2.raydium.io/pools/](https://v2.raydium.io/pools/)页面右上角点击连接钱包，之后选择“`创建池子`”(Create Pool)按钮。
 
 <figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
 
@@ -85,19 +85,15 @@ Raydium是SOL链上比较大的去中心化交易所，任何人都可以在上�
 
 答：该提示是说，你的钱包里面没有足够的报价代币（如SOL）。
 
-
-
 [_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
 
 **安全、开源，给Solana用户带来最便利的一站式体验。**
-
-
 
 GTokenTool社群:
 
 Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
 
-Twitter:  [**https://x.com/gtokentool**](https://x.com/gtokentool)
+Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
 Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 

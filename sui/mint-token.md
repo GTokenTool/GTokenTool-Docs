@@ -1,5 +1,5 @@
 ---
-description: 全网最全的Sui链铸造代币教程
+description: Sui 链铸造代币完整步骤
 icon: coins
 ---
 

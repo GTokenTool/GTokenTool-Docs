@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的Base一键发币教程
+description: Base 一键发币完整步骤
 ---
 
 # Base一键发币教程

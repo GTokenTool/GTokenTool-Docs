@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的小狐狸MetaMask钱包教学
+description: 小狐狸 MetaMask 钱包安装完整步骤
 icon: globe
 ---
 

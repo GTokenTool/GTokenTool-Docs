@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的BEP20一键发币教程
+description: BEP20 一键发币完整步骤
 ---
 
 # BEP20一键发币教程

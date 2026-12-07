@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的代币添加头像教程
+description: 代币添加头像完整步骤
 icon: image
 ---
 

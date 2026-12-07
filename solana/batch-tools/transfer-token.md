@@ -1,5 +1,5 @@
 ---
-description: Solana链最好用的批量转账工具，批量发送代币，一次高效交易发送到多个钱包。
+description: Solana 批量转代币完整步骤：一次签名最多 8 个地址。
 icon: list
 ---
 
@@ -19,7 +19,7 @@ icon: list
 
 ## 工具介绍
 
-GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址只需签名13次。具有自动去重功能，市面上最好用的批量转账/空投工具。
+GTokenTool Sol 批量转代币工具：服务费 0.004 SOL/笔，每笔最多 8 个地址；100 个地址约需签名 13 次。具有自动去重功能。
 
 ## 准备事项
 
@@ -55,7 +55,7 @@ GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址�
 
 ### 3. 输入钱包地址
 
-在输入框中输入要转账的地址或者点击“`随机地址？点击创建`”，用英文逗号隔开（<mark style="color:purple;">最多不超过20个地址</mark>）。
+在输入框中输入要转账的地址或者点击“`随机地址？点击创建`”，用英文逗号隔开（<mark style="color:purple;">每笔最多 8 个地址；超过时需多次签名</mark>）。
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-52-34.png" alt=""><figcaption><p>输入接收地址</p></figcaption></figure>
 

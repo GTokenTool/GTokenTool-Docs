@@ -20,7 +20,7 @@ icon: store
 
 Raydium上线代币市场之前，需要创建OpenBook Market ID，但是Raydium官方提供的链接创建需要花费 3\~4 SOL。这成本使得我们对Solana发行代币望而却步。
 
-基于这个需求，GTokenTool开发出了低成本创建市场ID的工具，成本全网最低。
+基于这个需求，GTokenTool 开发出了低成本创建市场 ID 的工具。
 
 ## 什么是 OpenBook Market ID？
 

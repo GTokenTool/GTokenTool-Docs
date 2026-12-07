@@ -9,7 +9,7 @@ icon: recycle
 
 <mark style="color:blue;">在 Solana 网络，每个代币和 NFT 都有独立的账户，这些账户需存入一定数量的 SOL 作为租金才能正常使用。通过简单步骤，销毁不需要的 NFT 或代币，快速回收账户租金。</mark>
 
-<mark style="color:green;">全网最低</mark> <mark style="color:green;">**GAS费用**</mark><mark style="color:green;">，服务费仅</mark> <mark style="color:green;">**5%**</mark><mark style="color:green;">， 分享赚钱还可获得</mark><mark style="color:green;">**30%**</mark><mark style="color:green;">服务费。</mark>
+<mark style="color:green;">GAS 费用较低，服务费仅</mark> <mark style="color:green;">**5%**</mark><mark style="color:green;">， 分享赚钱还可获得</mark><mark style="color:green;">**30%**</mark><mark style="color:green;">服务费。</mark>
 {% endhint %}
 
 ## 核心摘要
@@ -17,7 +17,7 @@ icon: recycle
 * **功能定位：**&#x53;olana 生态高效的**链上空间释放与资金回笼方案**。旨在通过批量关闭（Close Account）冗余的代币账户（ATA）或销毁无价值 NFT，强制赎回锁定的 SOL 租金。
 * **技术特性：\*多账户并行处理：**&#x652F;持全量扫描钱包内的“僵尸账户”，实现跨资产类别的批量化一键清算。
 * **即时资产变现：**&#x901A;过原子交易指令，将散落在各合约账户中的微量租金聚合返还至主钱包。
-* **经济成本优化：**&#x7EF4;持全网最低的 GAS 消耗，服务费仅 **5%**，并配合 **30% 的邀请返佣**机制。
+* **经济成本优化：**&#x7EF4;持较低的 GAS 消耗，服务费仅 **5%**，并配合 **30% 的邀请返佣**机制。
 * **应用价值：**&#x5927;幅提升钱包的整洁度与资金周转率，将原本不可用的链上“存储押金”转化为可流动的资产，是**链上环境治理与成本回收的专业工具**。
 * **目标受众：**&#x9700;处理大量空投残留账户的项目方、拥有成百上千个小额账户的资深玩家及寻求资金利用率最大化的 Solana 用户。
 

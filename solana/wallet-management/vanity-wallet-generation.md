@@ -1,5 +1,5 @@
 ---
-description: 全网最好的Solana靓号钱包生成工具
+description: Solana 靓号钱包生成流程拆解
 icon: wallet
 ---
 

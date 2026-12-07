@@ -1,5 +1,5 @@
 ---
-description: 全网最全的TON领取测试币教程
+description: TON 领取测试币完整步骤
 icon: gift
 ---
 

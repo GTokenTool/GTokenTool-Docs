@@ -52,7 +52,7 @@ icon: upload
 导入钱包后请刷新钱包，以获取最新的钱包余额以及代币余额。
 
 {% hint style="success" %}
-**注意：**<mark style="color:$success;">全部费用由导入的第一个钱包支付。</mark>全网最低费用，阶梯收费低至0.005 BNB/地址。10个以下地址0.008 BNB/地址，10个钱包以上0.005 BNB/地址。
+**注意：**<mark style="color:$success;">全部费用由导入的第一个钱包支付。</mark>阶梯收费低至 0.005 BNB/地址。10 个以下地址 0.008 BNB/地址，10 个钱包以上 0.005 BNB/地址。
 {% endhint %}
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-06-33.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>

@@ -1,5 +1,5 @@
 ---
-description: 全网最详细的以太链ETH一键发币教程
+description: 以太链 ETH 一键发币完整步骤
 ---
 
 # 以太链ETH一键发币教程
