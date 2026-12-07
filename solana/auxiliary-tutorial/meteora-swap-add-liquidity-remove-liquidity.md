@@ -1,6 +1,6 @@
 ---
 description: Meteora添加流动性/移除流动性教程
-icon: meteor
+icon: layer-group
 ---
 
 # Meteora swap加池子/撤池子教程
@@ -43,19 +43,15 @@ Meteora是Solana 上提供Defi收益基础设施的协议，他们提供了高�
 
 以上就是关于Meteora加池子/撤池子的相关教程了。
 
-
-
 [_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
 
 **安全、开源，给Solana用户带来最便利的一站式体验。**
-
-
 
 GTokenTool社群:
 
 Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
 
-Twitter:  [**https://x.com/gtokentool**](https://x.com/gtokentool)
+Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
 Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 

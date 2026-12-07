@@ -1,5 +1,5 @@
 ---
-icon: dolphin
+icon: water
 ---
 
 # Orca 创建稳定池教程
@@ -76,7 +76,7 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 * **单币加池：**&#x6253;开单币加池开关。
 * **初始价格：**&#x8BBE;置池子的初始价格。
 * **存入数量：**&#x8BBE;置存入基础代币的数量，不需要存入价值币（比如SOL）。
-* **钱包预留余额估算：**  钱包余额需要大于（Orca 官方收取0.02 SOL + 服务费用0.08 SOL，预留0.01 SOL）的总和。
+* **钱包预留余额估算：** 钱包余额需要大于（Orca 官方收取0.02 SOL + 服务费用0.08 SOL，预留0.01 SOL）的总和。
 
 <mark style="background-color:$warning;">**温馨提示：**</mark><mark style="background-color:$warning;">单币加池代币是无法卖出的，只能买入。如果你希望代币可以卖出，需要往池子里加入价值币才行，通过我们的</mark>[<mark style="background-color:$warning;">市值机器人</mark>](https://sol.gtokentool.com/zh-CN/market/jupMarket)<mark style="background-color:$warning;">买入一笔就行。</mark>
 
@@ -123,5 +123,3 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
-
-

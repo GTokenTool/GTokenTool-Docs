@@ -1,13 +1,13 @@
 ---
 description: 在创建流动性池的同时进行代币买入操作，保证100%最早买入，有效简化交易流程并加速市场参与，快人一步，抢得先机，从而更早获得潜在的收益。
-icon: water-arrow-down
+icon: arrow-down
 ---
 
 # 币安链（BSC）创建流动性并100%提前买入
 
 {% hint style="success" %}
-代币发出来没有价格，是因为还没有交易对——价格只存在于流动性池里。在 GTokenTool 建池：选底池币（BNB 或 USDT），按开盘比例放入代币和底池币即可；想在建池的同时买入第一笔，用「建池同时抢买」，两个动作在同一区块完成，机器人来不及插队。\
-建池入口：https://www.gtokentool.com/addliquidity\
+代币发出来没有价格，是因为还没有交易对——价格只存在于流动性池里。在 GTokenTool 建池：选底池币（BNB 或 USDT），按开盘比例放入代币和底池币即可；想在建池的同时买入第一笔，用「建池同时抢买」，两个动作在同一区块完成，机器人来不及插队。\
+建池入口：https://www.gtokentool.com/addliquidity\
 建池同时抢买：https://www.gtokentool.com/createLiquidityAndBuy
 {% endhint %}
 

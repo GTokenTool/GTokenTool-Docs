@@ -1,6 +1,6 @@
 ---
 description: 在Raydium上快速燃烧流动性，简化操作流程，即刻调整您的流动性策略，GTokenTool 提升您的资产流动性管理效率。
-icon: fire-flame-curved
+icon: circle-minus
 ---
 
 # Solana燃烧流动性池教程

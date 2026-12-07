@@ -1,6 +1,6 @@
 ---
 description: 全网最详细的小狐狸MetaMask钱包教学
-icon: firefox
+icon: globe
 ---
 
 # 小狐狸MetaMask钱包安装教程

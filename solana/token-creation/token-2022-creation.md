@@ -1,6 +1,6 @@
 ---
 description: 无需编写代码，创建带转账手续费的 Token-2022 代币，可自定义费率、费用上限和提现地址。
-icon: coin-vertical
+icon: coins
 ---
 
 # Solana SPL Token 2022手续费代币创建教程

@@ -1,5 +1,5 @@
 ---
-icon: comet
+icon: diagram-project
 ---
 
 # Meteora DAMM V2 创建流动性教程

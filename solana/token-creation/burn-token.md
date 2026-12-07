@@ -1,6 +1,6 @@
 ---
 description: 从当前钱包销毁指定数量的代币，减少代币总供应量。燃烧不可撤销。
-icon: fire
+icon: circle-minus
 ---
 
 # Solana代币燃烧教程

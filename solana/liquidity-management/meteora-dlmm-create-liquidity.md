@@ -1,5 +1,5 @@
 ---
-icon: meteor
+icon: layer-group
 ---
 
 # Meteora DLMM 创建流动性教程

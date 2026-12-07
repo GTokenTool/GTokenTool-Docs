@@ -1,5 +1,5 @@
 ---
-icon: fire
+icon: circle-minus
 ---
 
 # Sui链燃烧代币教程

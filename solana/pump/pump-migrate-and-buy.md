@@ -1,5 +1,5 @@
 ---
-icon: chart-mixed-up-circle-currency
+icon: chart-line
 ---
 
 # Pump迁移并买入教程

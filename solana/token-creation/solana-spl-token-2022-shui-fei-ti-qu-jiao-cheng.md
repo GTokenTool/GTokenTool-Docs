@@ -1,6 +1,6 @@
 ---
 description: 用提取权限钱包，把 Token-2022 转账税暂扣在各账户中的手续费提取到自己的账户。
-icon: nfc-lock
+icon: lock
 ---
 
 # Solana SPL Token 2022税费提取教程

@@ -1,6 +1,6 @@
 ---
 description: 在 Solana 上创建 NFT：选择 NFT 模式，上传图片、填写名称与描述，并设置权限。
-icon: hexagon-vertical-nft
+icon: hexagon
 ---
 
 # Solana NFT创建教程

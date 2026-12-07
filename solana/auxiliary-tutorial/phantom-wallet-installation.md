@@ -1,6 +1,6 @@
 ---
 description: 全网最全的幻影钱包Phantom官方下载新手安装教程
-icon: ghost
+icon: wallet
 ---
 
 # 幻影钱包Phantom安装教程

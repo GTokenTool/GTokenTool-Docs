@@ -1,6 +1,6 @@
 ---
 description: 首个支持Letsbonk创建代币并捆绑买入工具的平台
-icon: cat-space
+icon: rocket
 ---
 
 # Letsbonk发币并捆绑买入教程
