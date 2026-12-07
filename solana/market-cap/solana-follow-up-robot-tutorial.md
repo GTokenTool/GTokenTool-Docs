@@ -1,185 +1,127 @@
 ---
-description: 无托管本地安全运行，实时监控指定项目的买入交易，根据预设的卖出逻辑完成自动卖出，极高成功率，确保您的收益最大化。
+description: 监控指定代币的买单，并按预设规则自动卖出。
 icon: bullseye-arrow
 ---
 
 # Solana跟卖机器人教程
 
-## 📌 核心摘要
+跟卖机器人会监控你所选 Solana 代币的买单，并按照卖出规则执行卖出。可以让一个钱包监控全部已选代币，也可以让钱包与代币按顺序一一对应。启动后请保持当前页面打开。
 
-* **功能定位**：Solana链上**自动化卖出工具**。核心逻辑是**监控指定合约的买入行为**，一旦检测到有人买入，立即触发**用户自己的钱包**进行自动卖出。
-* **执行机制**：**监控目标（合约）与执行钱包（用户）分离**。
-  * **监控对象**：目标代币的**合约地址**。
-  * **执行对象**：你**自己**的钱包（需导入私钥），机器人将操作此钱包进行卖出。
-* **关键前置条件**：必须准备**目标代币的合约地址**（用于监控）和**你自己的钱包私钥**（用于执行卖出），并确保钱包内有足够的 SOL 和代币，少量的 USDC（用于支付 Gas 和交易）。
+## 准备事项
 
-## 准备事项 <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+1. 一台电脑或一部手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
+2. 要监控的代币地址。当前页面的「卖出规则」中，流动性池路由为 RAYDIUM CLMM（当前支持），基础代币为 USDC。
+3. 用于执行卖出的钱包。需要在「执行钱包」中导入。页面标明「本地会话 · 不托管私钥」。请不要把私钥发给任何人，也不要在聊天或截图里暴露私钥。
+4. 执行钱包内准备足够的 SOL（用于支付网络费与优先费）、要卖出的代币，以及少量 USDC。
+5. 如需把卖出结果发到 Telegram，请先按 [设置跟卖播报教程](set-up-follow-up-selling-broadcasts-tutorial.md) 准备好群 ID。
+6. 页面显示卖出手续费 5%；Solana 网络费与优先费另行收取。
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要监控的代币合约地址
-4. 执行卖出的钱包私钥
-5. 请确保执行卖出的钱包内有足够的 SOL 和代币，少量的 USDC（用于支付 Gas 和交易）
+## 操作步骤
 
-## Solana跟卖机器人具体操作流程
+### 1. 进入跟卖机器人页面并连接钱包
 
-### 1. 连接钱包
+打开跟卖机器人页面：[https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)
 
-进入Solana跟卖机器人页面：[https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)，右上角点击连接钱包并选择 Main 网络。
+点击右上角的 **Connect** 连接钱包，并确认网络为 **Solana Mainnet**。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-01_14-42-50.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="跟卖机器人页面，右上角为 Connect 和 Solana Mainnet"><figcaption><p>进入跟卖机器人页面，连接钱包并确认网络为 Solana Mainnet</p></figcaption></figure>
 
-### 2. 模式一：一对多监控
+### 2. 选择监控模式并添加代币
 
-#### 1. 点击“一对多监控”
+在「监控代币」中选择模式。页面默认选中「多对多监控」：钱包与代币对应，第 1 个钱包对应第 1 个代币，依此类推。「一对多监控」则是：只需选择一个钱包，即可监控所有已选代币。
 
-<figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption><p>一对多监控</p></figcaption></figure>
+还没有代币时，列表会提示「还没有代币。添加一个代币地址，创建第一个监控任务。」
 
-#### 2. 添加代币
+<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="监控代币：一对多监控与多对多监控，列表为空"><figcaption><p>选择「一对多监控」或「多对多监控」，然后添加代币</p></figcaption></figure>
 
-点击“添加`代币`”，添加需要监控的代币。
+点击「+ 添加代币」，在「添加代币监控」窗口中按「请输入代币地址，一行一个」填写。窗口底部会显示去重后的地址数量。可以点击「清空」后重填，或点击「确定」添加。
 
-{% hint style="warning" %}
-若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
-目前支持添加和跟踪 Raydium CLMM 的 USDC 池子，请确保跟踪钱包有足够的 SOL 和代币，少量的 USDC。
-{% endhint %}
+<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="添加代币监控窗口"><figcaption><p>请输入代币地址，一行一个，确认后添加</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
+### 3. 设置卖出规则
 
-#### 3. 触发条件设置（可选）
+「卖出规则」中，流动性池路由目前为 RAYDIUM CLMM，并标有「当前支持」；基础代币为 USDC。
 
-由于交易所本身收取费用，因此实际设置值要比期望值小一点。
+「按买单大小过滤」和「清仓转跟卖」可按需打开。打开「按买单大小过滤」后，可以填写「USDC 金额至少」和「代币数量至少」，留空表示不限制。打开「清仓转跟卖」后，可以填写「USDC 阈值」：达到设定阈值时先整仓卖出一次，再继续跟随后续买单。不开启过滤时，可以监控每笔捕捉到的买单。
 
-默认全部触发，可对USDC买入数量和代币买入数量进行条件设置。
+<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="卖出规则：RAYDIUM CLMM、基础代币 USDC"><figcaption><p>卖出规则：流动性池路由 RAYDIUM CLMM，基础代币 USDC</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (7).png" alt=""><figcaption><p>触发条件</p></figcaption></figure>
+### 4. 设置 Telegram 通知（可选）
 
-#### 4. “清仓转跟卖”（可选）
+「通知与基础设施」是可选项，不填写也能正常监控。跟卖页面默认打开「Telegram 通知」。在「群 ID」中填写你的电报群 ID，占位提示为「输入你的电报群 ID」。获取群 ID 和邀请播报机器人的方法，见 [设置跟卖播报教程](set-up-follow-up-selling-broadcasts-tutorial.md)。
 
-监听代币查池子USDC数量是否达到阈值，达到后卖出阈值数量的代币，剩余代币继续跟卖
+<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram 通知和群 ID"><figcaption><p>跟卖页默认打开 Telegram 通知，在「群 ID」中填写群 ID</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
+### 5. 导入执行钱包
 
-#### 5. 打开“Telegram 通知”（可选）
+在「执行钱包」中点击「导入钱包」。还可以使用「刷新钱包」「全部删除」，以及「转账」「归集」。表格列包括：#、地址、SOL 余额、USDC 余额、操作。空状态会提示：还没有导入钱包，点「导入钱包」添加。页面说明：「请根据需求导入，可以导入重复的钱包。」
 
-根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)设置跟卖播报，填写群ID。
+建议每次使用前点击「刷新钱包」，以查看最新余额。请不要在教程或聊天中粘贴私钥。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-01_15-06-11.png" alt=""><figcaption><p>单钱包监控单代币并设置跟卖播报</p></figcaption></figure>
+一对多模式下，一个钱包会监控全部已选代币。多对多模式下，第 1 个钱包对应第 1 个代币；页面常见问题要求钱包勾选数必须与已选代币数一致，使用说明中还写明勾选数不能超过已选代币数。
 
-#### 6. 导入钱包
+<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="执行钱包空状态"><figcaption><p>导入执行钱包。未导入时列表为空</p></figcaption></figure>
 
-点击“`导入钱包`”，添加代币所属的钱包。<mark style="color:purple;">注意：导入钱包的顺序要与监控的代币一致。</mark>
+### 6. 核对启动前检查，点击「启动未监控代币」
 
-<figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+在「启动监控」中查看「启动前检查」。未就绪时，会分别提示：代币「至少选择一个」，钱包对应「请导入钱包」，卖出规则一侧显示「每笔捕捉到的买单」。检查通过后，点击「启动未监控代币」。需要停止时，点击「停止选中」。
 
-<figure><img src="../../.gitbook/assets/image (5).png" alt=""><figcaption><p>本地钱包导入效果</p></figcaption></figure>
+未完成代币和钱包准备时，「启动未监控代币」不可用。
 
+<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="启动前检查、启动未监控代币、停止选中"><figcaption><p>核对启动前检查后，点击「启动未监控代币」</p></figcaption></figure>
 
+### 7. 保持页面打开，查看执行日志
 
-导入成功后，可以看到钱包内SOL余额以及基础代币余额。可以点击“`刷新钱包`”获取当前钱包余额，<mark style="color:purple;">建议每次使用前刷新一次</mark>。也可点击`删除`按钮删除对应的钱包，或者点击“`全部删除`”按钮删除全部钱包。
+启动后请保持当前页面打开。执行日志在没有事件时会显示：「还没有事件。启动监控后，捕捉到的买单、卖出结果和交易链接会显示在这里。」可以用「清空日志」清除记录。日志下方标有「卖出手续费 · 5%」和「本地会话 · 不托管私钥」。
 
-<figure><img src="../../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="空的执行日志，底部显示卖出手续费 5%"><figcaption><p>执行日志。底部显示卖出手续费 5%，以及本地会话、不托管私钥</p></figcaption></figure>
 
-#### 7. 选择要监控的代币并点击“运行选中”
+如果已经设置 Telegram 播报，群里也会收到卖出相关消息。下图仅用于对照消息格式，不是本次操作的结果。
 
-先勾选钱包，再选择要监控的代币，最后点击“启动未监控代币”。
+<figure><img src="../../.gitbook/assets/photo_2025-07-18_11-28-52.jpg" alt="Telegram 卖出信息示例"><figcaption><p>电报播报格式示例（非本次操作结果）</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
+## 结果与注意事项
 
+* 每次卖出都是真实的链上交易。启动前请核对监控模式、卖出规则、阈值和钱包对应关系。
+* 运行期间必须保持当前页面打开，否则监控可能中断。
+* 卖出手续费为 5%；Solana 网络费与优先费另行收取。
+* 一对多和多对多的钱包对应方式不同，导入或勾选钱包前请先确认当前模式。
 
-
-
-
-#### 8. 等待其他人的买入操作，机器人会自动卖出代币
-
-可以在日志中查看到交易哈希，复制哈希值后可在[区块链浏览器](https://solscan.io/)上查看交易记录。
-
-同时，Telegram 中的机器人也会发送卖出信息。
-
-<figure><img src="../../.gitbook/assets/photo_2025-07-18_11-28-52.jpg" alt=""><figcaption><p>电报播报</p></figcaption></figure>
-
-### 3. 模式二：单钱包监控多代币
-
-#### 1. 点击“多对多监控”
-
-<figure><img src="../../.gitbook/assets/image (12).png" alt=""><figcaption></figcaption></figure>
-
-#### 2.添加代币
-
-点击“`添加代币`”，添加需要监控的代币。
-
-{% hint style="warning" %}
-若要补充代币，请先关闭跟踪。如果关闭失败，请刷新网页。\
-目前支持添加和跟踪 Raydium CLMM 的 USDC 池子，请确保跟踪钱包有足够的 SOL 和代币，少量的 USDC。
-{% endhint %}
-
-<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
-
-#### 3. 触发条件设置（可选）
-
-由于交易所本身收取费用，因此实际设置值要比期望值小一点。
-
-默认全部触发，可对USDC买入数量和代币买入数量进行条件设置。
-
-<figure><img src="../../.gitbook/assets/image (22).png" alt=""><figcaption></figcaption></figure>
-
-#### 4. 清仓转跟卖（可选）
-
-监听代币查池子USDC数量是否达到阈值，达到后卖出阈值数量的代币，剩余代币继续跟卖
-
-<figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
-
-#### 5. 打开“Telegram 通知”（可选）
-
-根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)设置跟卖播报，填写群ID。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-01_15-06-11.png" alt=""><figcaption><p>单钱包监控多代币并设置跟卖播报</p></figcaption></figure>
-
-#### 6. 导入钱包
-
-点击“`导入钱包`”，手动添加代币所属的钱包。<mark style="color:purple;">注意：导入钱包的顺序要与监控的代币一致。</mark>
-
-<figure><img src="../../.gitbook/assets/image (41).png" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/image (34).png" alt=""><figcaption></figcaption></figure>
-
-#### 7. 选择要监控的代币并点击“运行选中”
-
-先勾选钱包，再选择要监控的代币，最后点击“`运行选中`”。
-
-<figure><img src="../../.gitbook/assets/image (49).png" alt=""><figcaption></figcaption></figure>
-
-#### 8. 等待其他人的买入操作，机器人会自动卖出代币
-
-可以在日志中查看到交易哈希，复制哈希值后可在[区块链浏览器](https://solscan.io/)上查看交易记录。
-
-同时，Telegram 中的机器人也会发送卖出信息。
-
-<figure><img src="../../.gitbook/assets/photo_2025-07-18_11-18-23.jpg" alt=""><figcaption><p>电报播报</p></figcaption></figure>
-
-## ❓常见问题 FAQ
+## 常见问题
 
 ### Q: 跟卖机器人是怎么收费的？
 
-**A:** 每笔收取5%的手续费。
+**A:** 页面显示 5% 服务费（卖出手续费 5%）。Solana 网络费与优先费另行收取。
 
-### Q: 跟卖机器人支持那些DEX？
+### Q: 跟卖机器人会使用哪些钱包？
 
-**A:** 目前支持 Raydium CLMM 的 USDC 底池和 PumpFun Swap 的 SOL 底池。PumpFun Swap 池子目前只能播报，不能跟卖。
+**A:** 一对多模式下，一个钱包会监控全部所选代币；多对多模式下，第 1 个钱包对应第 1 个代币，并且钱包勾选数必须与已选代币数一致。
 
-### Q: 跟卖机器人怎么设置 Telegram 播报？
+### Q: 跟卖机器人会自动卖出吗？
 
-**A:** 根据[设置跟卖播报教程](https://docs.gtokentool.com/solana/airdrop-section/set-up-follow-up-selling-broadcasts-tutorial)可以设置 Telegram 播报。
+**A:** 会。当前卖出规则被触发后，机器人会自动执行卖出。每次卖出都是真实的链上交易，因此启动前请核对触发条件、阈值和钱包对应关系。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 目前支持哪些池子？
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+**A:** 当前「卖出规则」中，流动性池路由为 RAYDIUM CLMM（当前支持），基础代币为 USDC。
 
-> ⚠️ 风险提示与免责声明
+### Q: 怎么设置 Telegram 播报？
+
+**A:** 见 [设置跟卖播报教程](set-up-follow-up-selling-broadcasts-tutorial.md)。在本页打开「Telegram 通知」，填写群 ID 即可。
+
+### Q: 平台会保管我的私钥吗？
+
+**A:** 页面标明「本地会话 · 不托管私钥」。请只在官方页面的「导入钱包」中操作，不要把私钥发给任何人。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

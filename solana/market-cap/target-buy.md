@@ -1,97 +1,121 @@
 ---
-description: 定向买入代币到指定的地址，减小直接转账代币引发的风险。有效规避气泡图等不利标签检测，提升策略隐蔽性与优化空间。
+description: 把代币直接买进指定钱包地址，代币不会先落到资金钱包里。
 icon: money-bill-trend-up
 ---
 
 # 定向买入教程
 
-**GTokenTool** 的 **Solana 定向买入工具** 主要通过模拟市场真实买入行为，实现高度隐蔽的**自动化建仓**。该功能的核心在于**去关联化处理**，能有效切断地址间的直接转账痕迹，规避链上工具的“内部人”检测。相比其他平台，它的优势在于**内置滑点优化策略**，能以更优成本完成资产分发并提升持币安全性。它特别适用于追求**隐私建仓、规避关联风险**的专业投资者及项目核心团队。
+定向买入会把代币直接买进你填写的钱包地址，一行一个，代币不会先落到资金钱包里。可以用 SOL、USDC 或 USDT 支付，并自行选择交易场所。每笔买入收取 0.001 SOL 服务费，写在该笔买入交易里。列表里的地址各尝试一次后自动停止。
 
-## 📌 核心摘要
+## 准备事项
 
-* **功能定位**：Solana链上**隐蔽式定向建仓工具**。它通过模拟正常的市场买入行为，将代币精准分发到指定地址，从而替代高风险的“直接转账”模式。
-* **核心价值（规避检测）**：
-  * **去关联化**：解决了项目方或早期参与者直接转账导致&#x7684;**“气泡图关联”**&#x95EE;题，避免链上分析工具将其标记为“内部人员”或“老鼠仓”。
-  * **伪装交易**：使目标地址的持币来源看起来像是在公开市场正常买入的，极大提升了持币策略的**隐蔽性**与安全性。
-* **操作前置条件**：
-  * **硬件与软件**：电脑或手机，且已安装 **Phantom** 等Solana钱包插件。
-  * **关键数据**：准备好**代币地址**（买什么）和**接收地址**（发给谁）。
-  * **资金准备**：确保**操作钱包**（执行买入的钱包）和**接收钱包**（接收代币的钱包）内均有足够的 **SOL** 用于支付Gas费和滑点。
+1. 一台电脑或一部手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
+2. 要买入的代币地址，以及接收代币的钱包地址（每行一个）。
+3. 一个资金钱包。本页在「资金钱包」中用「私钥」导入，没有名为「本地导入」的按钮。请不要把私钥发给任何人，也不要在聊天或截图里暴露私钥。本文不会展示已填写的私钥字段。
+4. 资金钱包内准备足够的支付代币（打开页面时默认是 SOL，也可以改用 USDC 或 USDT），以及足够的 SOL，用于支付 0.001 SOL 服务费、网络费，以及收款地址还没有代币账户时创建账户所需的租金。
+5. 旧地址 `https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress` 会重定向到现用入口。
 
-## 准备事项 <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+## 操作步骤
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 买入代币地址以及指定钱包地址
-4. 请确保导入钱包有足够的余额
+### 1. 进入定向买入页面并确认网络
 
-## Solana定向买入具体操作流程
+打开定向买入页面：[https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress](https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress)
 
-### 1. 连接钱包
+点击右上角的 **Connect** 连接钱包，并确认网络为 **Solana Mainnet**、语言为中文。本文截图均为未连接钱包时的空状态。
 
-进入Solana定向买入页面：[https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress](https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress) ,右上角点击连接钱包并选择 Main 网络。
+<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="定向买入页面，右上角为 Connect 和 Solana Mainnet"><figcaption><p>进入定向买入页面，连接钱包并确认网络为 Solana Mainnet</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (196).png" alt=""><figcaption></figcaption></figure>
+### 2. 填写「买入代币」，选择支付代币和 DEX
 
-### 2. 输入买入代币地址
+在「01 买入代币」中，向「买入代币」字段填写代币地址，占位提示为「请输入代币地址」。
 
-输入买入代币地址后，下面的表格里会显示代币简称。
+支付代币可选：SOL 原生代币（打开页面时默认）、USDC 稳定币、USDT 稳定币。
 
-<figure><img src="../../.gitbook/assets/image (199).png" alt=""><figcaption></figcaption></figure>
+「DEX 选择」打开页面时默认是 Raydium CLMM。下拉菜单共 10 项，菜单标签依次为：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、Pump 官网、PumpFun Swap、BoopFun、Moonit、Meteora (Believe)、Orca。页内说明里可能写成 Pump.fun、Boop.fun，步骤里以菜单标签为准。选中某个 DEX 后，「当前交易路径」会显示从支付代币到「目标代币」，并带上对应场所徽章。
 
-### 3. 选择对应的DEX以及基础代币
+页内说明写明：滑点固定为 10%（1000 bps）。本页没有可改的滑点输入框。
 
-确保DEX和基础代币选择正确，否则可能导致交易失败。
+<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="支付代币和 DEX 选择，下拉前半段"><figcaption><p>支付代币默认 SOL；DEX 选择默认 Raydium CLMM。下拉前半段包括 Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、Pump 官网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (203).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="DEX 选择下拉后半段"><figcaption><p>下拉后半段还包括 PumpFun Swap、BoopFun、Moonit、Meteora (Believe)、Orca</p></figcaption></figure>
 
-### 4. 导入付款钱包私钥
+### 3. 导入资金钱包
 
-钱包导入成功后，可以看到钱包地址、SOL余额以及要买入代币的余额。点击表格内刷新图标可以获取最新余额。<mark style="color:purple;">全部费用由导入钱包支付。</mark>
+在「02 资金钱包」中，字段名是「私钥」，空状态会显示徽章「尚未导入」，输入框占位为「输入 Base58 格式的私钥」。右侧的「读取钱包」在尚未导入时不可用。导入成功后，可以查看钱包地址、SOL 余额和 TOKEN 余额。
 
-<figure><img src="../../.gitbook/assets/image (206).png" alt=""><figcaption></figcaption></figure>
+请只在官方页面填写私钥，不要把私钥发给任何人。本文截图保持未导入状态，不会展示已填写的私钥。
 
-### 5. 导入指定地址
+全部费用由资金钱包支付：每笔买入的 0.001 SOL 服务费、网络费，以及收款地址还没有代币账户时的租金。
 
-导入指定地址，一行一个。
+<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="资金钱包：私钥、尚未导入、读取钱包"><figcaption><p>资金钱包用「私钥」导入。未导入时显示「尚未导入」，「读取钱包」不可用</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (217).png" alt=""><figcaption></figcaption></figure>
+### 4. 填写要买入代币的钱包地址
 
-### 6. 设置买入金额
+在「03 买入参数」中，向「要买入代币的钱包地址」填写收款地址，占位提示为「每行一个钱包地址」。下方会显示「每行一个钱包地址 · 去重后的地址数量」，空状态为 0。
 
-可设置随机金额或者固定金额。
+<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="要买入代币的钱包地址，空状态"><figcaption><p>每行填写一个收款地址，去重后的地址数量会显示在下方</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (223).png" alt=""><figcaption><p>买入金额</p></figcaption></figure>
+### 5. 设置买入金额
 
-### 7. 点击”开始“
+默认情况下，「买入金额 · 随机」是关闭的，单一字段「买入金额」为 0.00001 SOL（固定值）。请按实际需要修改该金额，不要直接沿用页面默认值，除非你就是要买这么少。
 
-开始后，下方可查看交易日志。成功后可复制哈希去查看交易详情。
+<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="默认固定买入金额 0.00001 SOL"><figcaption><p>默认关闭「买入金额 · 随机」，「买入金额」为 0.00001 SOL</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (227).png" alt=""><figcaption><p>日志显示哈希</p></figcaption></figure>
+如果需要随机金额，打开「买入金额 · 随机」，再填写「最小」和「最大」。页内说明写明：随机金额只抽一次，这一轮每个地址都用同一个数；想要精确数量就用固定金额。
 
-## ❓常见问题 FAQ
+<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="打开买入金额 · 随机后的最小和最大"><figcaption><p>打开「买入金额 · 随机」后，填写最小和最大</p></figcaption></figure>
 
-### Q: 定向买入是什么功能？
+### 6. 点击「开始」，查看执行日志
 
-**A:** 定向买入代币到指定的地址，减小直接转账代币引发的风险。有效规避气泡图等不利标签检测，提升策略隐蔽性与优化空间。
+在「04 执行参数」中，空闲时按钮为「开始」，右侧显示「费用 0.001 SOL」。「执行日志」的列为 #、时间、钱包地址、HASH。空状态提示：「每次执行都会带着钱包、时间和交易哈希出现在这里。」
 
-### Q: 定向买入支持那些 DEX？
+点击「开始」后，地址会按顺序逐个买入。走完最后一个地址后自动停止；页内说明写明中途也可以停止。某一行失败会记在日志里，然后继续下一个地址。请保持当前页面打开，直到任务结束。本文没有执行结果截图。
 
-**A:** 目前Solana链绝大多数DEX均支持（Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PumpFun、 PumpFun Swap、BoopFun、Moonit、Meteora(Believe)、Orca）。
+<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="执行参数：开始、费用 0.001 SOL、空的执行日志"><figcaption><p>点击「开始」。费用为 0.001 SOL，执行日志在空状态时显示说明文字</p></figcaption></figure>
 
-### Q: 定向买入费用是怎么收取的？
+## 结果与注意事项
 
-**A:** 每笔收取**0.001** SOL，由导入的钱包支付。
+* 代币会直接买进你列出的收款地址，不会先转到资金钱包再转出。
+* 每笔买入收取 0.001 SOL 服务费，写在该笔买入交易里；另外还有 Solana 网络费。收款地址还没有代币账户时，创建账户的租金也由资金钱包支付。
+* 滑点固定为 10%（1000 bps），本页不能改滑点。
+* 请不要把资金钱包的私钥发给任何人，也不要在截图里暴露私钥。
+* 任务进行期间请保持当前页面打开。每一笔都是真实的链上交易。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 常见问题
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+### Q: 定向买入怎么收费？
 
-> ⚠️ 风险提示与免责声明
+**A:** 每笔买入收取 0.001 SOL 服务费，写在该笔买入交易里。另外还有 Solana 网络费；收款地址还没有代币账户时，创建账户的租金由资金钱包支付。
+
+### Q: 可以用哪些代币支付？支持哪些 DEX？
+
+**A:** 支付代币是 SOL、USDC 或 USDT，打开页面时默认是 SOL。DEX 选择的菜单标签是：Raydium AMM、Raydium CPMM、Raydium CLMM（默认）、Bonk、Pump 官网、PumpFun Swap、BoopFun、Moonit、Meteora (Believe) 和 Orca。滑点固定为 10%。
+
+### Q: 页面上有「本地导入」按钮吗？
+
+**A:** 没有。资金钱包区域可见的是「私钥」、徽章「尚未导入」、占位「输入 Base58 格式的私钥」，以及未导入时不可用的「读取钱包」。
+
+### Q: 打开随机金额后，每个地址的金额都不一样吗？
+
+**A:** 不是。区间在第一笔之前只抽一次，这一轮每个地址都用这个数。想要精确数量就用固定金额。
+
+### Q: 其中一个地址失败了会怎样？
+
+**A:** 这一行会在日志里标成失败，然后继续下一个地址。走完最后一个地址，或者你中途停止，整轮才结束。
+
+### Q: 资金钱包的私钥会上传吗？
+
+**A:** 请只在官方页面填写。不要把私钥发给任何人。本文不会展示已填写的私钥字段。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

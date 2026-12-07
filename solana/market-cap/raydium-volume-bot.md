@@ -1,21 +1,13 @@
 ---
-description: 全网最好用的Solana市值管理机器人，使用Solana市值管理机器人工具，轻松管理多个账户，高效执行批量交易，降低交易成本和时间，优化资金使用效率。
+description: 从 Raydium 入口进入同一套市值管理工具，默认 DEX 为 Raydium AMM。
 icon: robot
 ---
 
 # Raydium市值管理机器人教程
 
-## 📌核心摘要
+Raydium 入口打开的是同一套「市值管理」工具，只是左侧导航为 Raydium，右侧栏为「本模块 · Raydium 专区」，默认 DEX 为 Raydium AMM。页面标题仍是「市值管理」，四种模式、钱包列表和运行日志与 Jup 入口相同。完整的代币对、模式和费用说明，见 [Jup市值管理机器人教程](jup-volume-bot.md)。
 
-* **功能定位**：Solana 链上自动化市值管理与交易执行工具。专为 Raydium 平台设计，通过多账户协同与批量交易功能，实现对代币市值的精细化控制和高效运维。
-* **核心价值（效率与控制）**：
-  * **多账户协同**：支持同时管理多个钱包账户，分散交易行为，模拟真实市场深度，规避单一账户的大额交易风险。
-  * **批量交易执行**：可预设交易策略，实现自动化、高频次的批量买卖，大幅提升资金周转效率，降低人工操作的时间成本。
-  * **成本优化**：通过智能算法优化交易路径和 Gas 费支出，在保证交易速度的同时，最大限度地降低交易成本。
-* **操作前置条件**：
-  * **账户准备**：需准备多个 Solana 钱包账户，并确保每个账户内均有足够的 SOL 用于支付 Gas 费。
-  * **策略设定**：需提前规划好市值管理目标、交易频率、单笔交易金额等核心参数。
-  * **工具接入**：需将钱包账户安全地接入市值管理机器人，并授权其执行交易指令。
+旧地址 `https://sol.gtokentool.com/zh-CN/market/marketManagement` 会重定向到 Jup 入口（`/zh-CN/market/jupMarket`），不是单独的一套工具。
 
 ## 视频演示
 
@@ -23,155 +15,68 @@ icon: robot
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要进行批量交易的钱包私钥
-4. 批量交易所需代币
-5. 一些 SOL 用于支付交易 GAS
+1. 一台电脑或一部手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
+2. 目标代币地址，以及要执行交易的钱包。
+3. 导入的钱包需要自备 SOL，用于支付平台服务费、网络费和 Gas 优先费；买入时还要有足够的基础代币。
+4. 费用与 Jup 入口相同：每笔钱包交易收取 0.001 SOL 平台服务费，会员价为 0.0001 SOL；另需支付网络费、Gas 优先费、交易场所费用与滑点。
+5. 运行期间必须保持当前页面打开。
 
-## 注意事项 <a href="#zhu-yi-shi-xiang" id="zhu-yi-shi-xiang"></a>
+## 操作步骤
 
-1. 机器人为`单路由`模式：即，SOL的池子，只能用SOL交易。USDC的池子，只能用USDC交易。
-2. 机器人支持所有池子类型。
-3. 刚开盘项目价格不稳定，往往需要`提高滑点`才能交易成功。
-4. 交易失败的大部分原因都是这几种：余额不够（查看参数是否填写错误）、交易过期（节点速度慢）、没有按照流程操作（比如没查池子就开始交易）、矿工费较低（可以增加矿工费）。
-5. 你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。如果你比较担心，可以使用新的钱包操作。
+### 1. 从 Raydium 入口进入市值管理
 
-## Raydium市值管理机器人操作流程
+打开 Raydium 入口：[https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0)
 
-### 1. 连接钱包
+确认左侧导航为 Raydium，右侧栏为「本模块 · Raydium 专区」，「DEX 选择」默认为 Raydium AMM。点击右上角的 **Connect**，并确认网络为 **Solana Mainnet**、语言为中文。本文截图均为未连接钱包时的空状态。
 
-进入Raydium市值管理页面：[https://sol.gtokentool.com/zh-CN/market/marketManagement](https://sol.gtokentool.com/zh-CN/market/marketManagement)，右上角点击连接钱包并选择 Main 网络。
+<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="从 Raydium 入口进入市值管理，默认 DEX 为 Raydium AMM"><figcaption><p>Raydium 入口的页面标题仍是市值管理，默认 DEX 为 Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-50-19.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="代币对，DEX 选择默认为 Raydium AMM"><figcaption><p>与 Jup 入口相同的代币对区域，只是默认 DEX 为 Raydium AMM</p></figcaption></figure>
 
-### 2. 输入要进行批量交易的币种
+页面上没有 RaydiumV2、RaydiumV3 或单独的「池子类型」控件。如需在 Raydium 家族里换池，请在「DEX 选择」中改选 Raydium AMM、Raydium CPMM 或 Raydium CLMM。完整的 11 项列表，以及页内说明里「Raydium Auto」与下拉菜单不一致的情况，见 [Jup市值管理机器人教程](jup-volume-bot.md)。
 
-通过输入代币合约来对代币进行搜索,并选择目标代币。
+### 2. 选择代币对、导入钱包并设置模式
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-52-19.png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
+与主教程相同：在「代币对」中选择目标代币和基础代币，在「钱包列表」中点击「导入钱包」，再选择拉盘、砸盘、刷交易量或防夹刷量。「使用必看」提示同样适用：滑点不宜过高，买入不宜过快；如果有多个底池，请选择相应的 DEX。
 
-之后选择对应的基础代币。
+拉盘的逐步示例见 [Jup市值管理机器人教程](jup-volume-bot.md)。砸盘与多线程见 [市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)。防夹刷量见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)。若代币在 Bonk 场所，见 [Letsbonk代币使用Jup市值教程](jup-market-cap-management-robot-letsbonk.md)。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-16_11-21-42.png" alt=""><figcaption><p>选择基础代币</p></figcaption></figure>
+### 3. 点击「开始」，保持页面打开
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-53-03.png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
+「运行日志」中的按钮同样是「开始」「停止」「清空日志」「查流动性池」，右侧显示「费用: 0.001 SOL」。点击「开始」后请保持当前页面打开，需要结束时点击「停止」。本文没有执行结果截图，也没有点击「查流动性池」或「全部卖出」。
 
-### 3. 查看交易池ID
+<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="运行日志：开始、停止、费用 0.001 SOL"><figcaption><p>Raydium 入口的运行日志与 Jup 入口相同，费用为 0.001 SOL</p></figcaption></figure>
 
-选择完代币之后滑动到屏幕最下方的日志，查看当前的交易池 ID，以及当前价格。点击`清空日志`则可以将日志信息清除，清除日志后若想再次确认交易池 ID，可点击`查池子`按钮。
+## 结果与注意事项
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_10-53-55.png" alt=""><figcaption><p>查看交易池ID</p></figcaption></figure>
+* 这是同一套「市值管理」工具的 Raydium 入口，不是另一套产品。默认 DEX 是 Raydium AMM，而不是 PumpFun AMM。
+* 页面上没有 RaydiumV2、RaydiumV3 或单独的「池子类型」控件。
+* 每笔钱包交易收取 0.001 SOL 平台服务费，会员价为 0.0001 SOL；另需支付网络费、Gas 优先费、交易场所费用与滑点。
+* 运行期间必须保持当前页面打开。每一笔都是真实的链上交易。
 
-### 4. 导入批量钱包
+## 常见问题
 
-导入批量钱包，查询钱包余额，点击`刷新钱包`可刷新钱包的余额。点击`全部删除`可删除全部钱包。勾选钱包后，点击`全部卖出`可直接卖出所选钱包内的全部目标代币。点击`删除`操作按钮可单独删除钱包。点击`卖出`即可卖出对应钱包内的全部目标代币。点击目标代币旁边的刷新图标可刷新钱包内目标代币余额。
+### Q: marketManagement 这个旧地址现在指向哪里？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-09-52.png" alt=""><figcaption><p>导入批量钱包</p></figcaption></figure>
+**A:** `https://sol.gtokentool.com/zh-CN/market/marketManagement` 会重定向到 Jup 入口 `https://sol.gtokentool.com/zh-CN/market/jupMarket`。若要从 Raydium 入口进入并默认选中 Raydium AMM，请使用 `https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0`。
 
-### 5. 设置相关配置参数
+### Q: 还可以选 Raydium V2 或 V3 吗？
 
-**交易模式：**&#x62C9;盘→买入代币；砸盘→卖出代币；刷交易量→随机买入和卖出。
+**A:** 现网页面上没有 RaydiumV2、RaydiumV3 或单独的「池子类型」控件。请在「DEX 选择」中直接选择 Raydium AMM、Raydium CPMM 或 Raydium CLMM。
 
-**目标价格：**&#x62C9;盘模式下，<mark style="color:purple;">目标价格要高于当前代币价格</mark>。砸盘模式下，<mark style="color:purple;">目标价格要低于当前代币价格</mark>。
+### Q: 费用和模式跟 Jup 教程一样吗？
 
-**金额：**&#x5728;拉盘模式下，这里的金额就是你所花费的SOL数量。在砸盘模式下，这里的金额就是你要出售的代币数量。
+**A:** 一样。四种模式、钱包列表、运行日志和费用都在同一个页面上。完整步骤见 [Jup市值管理机器人教程](jup-volume-bot.md)。
 
-* 全部：一次性卖出所有代币，无视价格与滑点。
-* 随机：根据设置的金额范围，随机买入/卖出代币。
-* 固定：按照固定数额的SOL买入，或者按照固定数量的代币进行卖出。
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-**买入概率（%）：**&#x5237;交易量模式下，执行买入代币操作的概率。
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-**卖出概率（%）：**&#x5237;交易量模式下，执行卖出代币操作的概率。
-
-**买入金额：**&#x4E70;入代币的金额范围。
-
-**卖出金额百分比（%）：**&#x5356;出代币的百分比。
-
-**卖出代币最小阈值：**&#x76EE;标代币还剩多少就不会卖出只会买入。
-
-**执行间隔：**&#x6BCF;次买入或者卖出之间的执行间隔时间，以秒为单位。
-
-**滑点：**&#x6BCF;笔交易所能接受的最大磨损成本。刚上线的代币，滑点要高一点。
-
-**池子类型：**&#x9009;择对应的池子类型（Raydium V2 或 Raydium V3)。
-
-**矿工费（gas）：**&#x4E00;定程度上决定了你的交易速度，矿工费给的越多，原则上交易速度相对越快。
-
-* 默认：额外支出500000 gas，大概是0.000175 SOL左右。
-* 快速：额外支出1000000 gas，大概是0.00035 SOL左右。
-* 其他：可以自己输入自定义gas费。
-
-**刷单轮数：**&#x8BBE;置交易次数。<mark style="color:purple;">若设置了这个，则到指定次数会自动停止交易，无需手动停止。</mark>所有钱包执行一遍为一轮。
-
-**多线程：**&#x5F00;启多线程后，钱包之间存在竞争关系，新钱包交易失败是正常的，刷一轮后就好了。
-
-{% hint style="warning" %}
-如果我们的节点不符合你所需线程的要求，请购买私人节点。
-
-如果点击停止线程未停下，则多点几次停止，选择全部砸盘会自动停止。
-{% endhint %}
-
-**拉盘模式参数展示：**
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-06-17.png" alt=""><figcaption><p>拉盘模式参数展示</p></figcaption></figure>
-
-**砸盘模式参数展示：**
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-23-40.png" alt=""><figcaption><p>砸盘模式参数展示</p></figcaption></figure>
-
-**刷交易量模式参数展示：**
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-25-28.png" alt=""><figcaption><p>刷交易量模式参数展示</p></figcaption></figure>
-
-### 6. 开始批量交易
-
-勾选钱包后，点击`开始`，即可开始交易。可实时查看交易日志。交易结束后，可以点击日志里的`查看哈希`，复制哈希前往[区块链浏览器](https://solscan.io/)查看交易记录，也可以点击目标代币旁边的刷新图标查看交易是否成功。
-
-**以拉盘模式为例：**
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-15-35.png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-17-53.png" alt=""><figcaption><p>刷新钱包余额</p></figcaption></figure>
-
-{% hint style="success" %}
-<mark style="color:blue;">**Solana市值机器人增加jup市值管理功能，jup是聚合交易所，支持所有swap的市值管理，包括最新的pump amm swap。**</mark>
-
-<mark style="color:red;">**jup市值机器人：**</mark>[<mark style="color:red;">**https://sol.gtokentool.com/zh-CN/market/jupMarket**</mark>](https://sol.gtokentool.com/zh-CN/market/jupMarket)
-{% endhint %}
-
-## ❓常见问题 FAQ
-
-### Q: 为什么查不到我的池子？
-
-**A:** 目前机器人不支持Token2022的代币，该类型的代币可能无法查到池子。
-
-### Q: 导入多个地址进行防夹刷量，次数是单地址次数还是总次数？
-
-**A:** 次数是所有地址的总次数。每个地址买+卖一笔，即为一次。所有钱包轮循进行刷量，直到总次数达到设定值。
-
-### Q: 这个机器人能冲土狗吗？
-
-**A:** 市值管理机器人是为了项目方控盘用的，不是用来开盘冲土狗的。尽管可以用它来进行交易，但是并不会像市面上的PEPE BOT一样可以快速买入卖出，暂时没有这个功能。
-
-### Q: 最多可以导入多少钱包？
-
-**A:** 为了确保操作的稳定性和流畅性，一次性导入的钱包数量最好低于100个。
-
-### Q: 平台会拿到你的私钥吗？
-
-**A:** 绝对不可能，你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。如果你比较担心，可以使用新的钱包操作。
-
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> ⚠️ 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

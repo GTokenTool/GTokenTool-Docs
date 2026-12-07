@@ -1,181 +1,140 @@
 ---
-description: 基于Jupiter聚合器的Solana市值管理工具，实现智能拆单、低滑点交易及自动化策略运维。
+description: 在市值管理页面选择代币对和 DEX，导入钱包后按拉盘、砸盘、刷交易量或防夹刷量执行批量交易。
 icon: robot
 ---
 
 # Jup市值管理机器人教程
 
-## 📌核心摘要
+市值管理可以预设并自动执行交易指令，在所选 DEX 上批量下单。Jup 入口、Raydium 入口，以及文档里的防夹刷量、多线程砸盘、Bonk（Letsbonk）教程，指的都是同一个「市值管理」页面，只是默认 DEX 或讲解的模式不同。
 
-* **功能定位**：基于 Jupiter 聚合器的智能市值管理与交易自动化工具。它利用 Jupiter 的路由优势，在多个去中心化交易所间寻找最优价格，实现代币市值的自动化维护与高效交易。
-* **核心价值（智能与聚合）**：
-  * **最优价格执行**：通过 Jupiter 的聚合算法，自动拆分大额订单，在多个流动性池中寻找最佳成交价，减少滑点，最大化交易收益。
-  * **自动化策略**：支持设定定时交易、价格触发等自动化策略，实现7x24小时无人值守的市值管理。
-  * **流动性优化**：智能分析市场深度，动态调整交易策略，有效避免因大额交易对市场造成的剧烈冲击。
-* **操作前置条件**：
-  * **钱包授权**：需将 Solana 钱包与 Jupiter 市值管理机器人安全连接，并授权其访问账户资产。
-  * **策略配置**：需根据项目需求，预设好交易对、目标市值、交易频率、最大单笔交易量等关键参数。
-  * **资金准备**：确保操作钱包内有足够的 SOL 用于支付 Gas 费，以及用于交易的代币或稳定币。
+本篇从 Jup 入口讲起，打开后默认 DEX 为 PumpFun AMM，并以「拉盘」作为完整示例。防夹刷量、砸盘与多线程、Bonk 选项、Raydium 入口的说明见文末链接。
 
 ## 视频演示
 
 {% embed url="https://youtu.be/uO_NzeIGos8" %}
 
-## 准备事项：
+## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要进行批量交易的钱包私钥
-4. 批量交易所需代币
-5. 一些 SOL 用于支付交易 GAS
+1. 一台电脑或一部手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
+2. 目标代币地址。基础代币（价值币）打开页面时默认是 SOL。
+3. 要执行交易的钱包。在「钱包列表」中点击「导入钱包」添加。请不要把私钥发给任何人，也不要在聊天或截图里暴露私钥。
+4. 导入的钱包需要自备 SOL，用于支付平台服务费、网络费和 Gas 优先费；买入时还要有足够的基础代币。
+5. 费用：市值管理每笔钱包交易收取 0.001 SOL 平台服务费，会员价为 0.0001 SOL；每笔交易仍需支付 Solana 网络费、Gas 优先费、交易场所费用与滑点。连接钱包用于校验会员身份和展示余额，真正的交易由导入的钱包签名。
+6. 运行期间必须保持当前页面打开。关掉标签页后，不会有服务器继续下单。
 
-## 注意事项： <a href="#zhu-yi-shi-xiang" id="zhu-yi-shi-xiang"></a>
+## 操作步骤
 
-1. 机器人为`单路由`模式：即，SOL的池子，只能用SOL交易。USDC的池子，只能用USDC交易。
-2. 机器人支持所有池子类型。
-3. 刚开盘项目价格不稳定，往往需要`提高滑点`才能交易成功
-4. 交易失败的大部分原因都是这几种：余额不够（查看参数是否填写错误）、交易过期（节点速度慢）、没有按照流程操作（比如没查池子就开始交易）、矿工费较低（可以增加矿工费）
-5. 你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。如果你比较担心，可以使用新的钱包操作
+### 1. 进入市值管理页面并确认网络
 
-## Jup市值管理机器人操作流程：
+打开市值管理页面：[https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)
 
-### 1. 连接钱包
+左侧导航为「市值」，右侧栏为「本模块 · 市值管理」。页面标题是「市值管理」，默认 DEX 为 PumpFun AMM。旧地址 `https://sol.gtokentool.com/zh-CN/market/marketManagement` 会重定向到本页。
 
-进入Jup市值管理页面：[https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)，右上角点击连接钱包并选择 Main 网络。
+点击右上角的 **Connect** 连接钱包，并确认网络为 **Solana Mainnet**、语言为中文。本文截图均为未连接钱包时的空状态。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-37-31.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+页面上方有「市值管理」「运行历史」两个标签，以及「全屏」。其下是「数据报表」（标注「当前数据每 40 秒自动刷新」）和「校验余额」。
 
-### 2. 输入要进行批量交易的币种
+<figure><img src="../../.gitbook/assets/jup-enter.png" alt="市值管理页面，左侧为市值，默认 DEX 为 PumpFun AMM"><figcaption><p>从 Jup 入口进入市值管理，连接钱包并确认网络为 Solana Mainnet</p></figcaption></figure>
 
-通过输入代币合约来对代币进行搜索,并选择目标代币。
+### 2. 选择代币对和 DEX
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption><p>输入目标代币地址</p></figcaption></figure>
+在「代币对」（01）中，点击「选择目标代币」填写目标代币。「基础代币（价值币）」默认是 SOL（截图中地址显示为 So11...1112）。点击后会出现「选择基础代币」窗口，列表为：SOL / Wrapped SOL、USDC / USD Coin、USDT / USDT、USD1 / USD1、ANTFUN / ANTFUN。
 
-之后选择对应的基础代币。
+<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="代币对：选择目标代币，基础代币为 SOL，DEX 为 PumpFun AMM"><figcaption><p>选择目标代币和基础代币。Jup 入口默认 DEX 为 PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_16-35-03.png" alt=""><figcaption><p>选择基础代币</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="选择基础代币窗口"><figcaption><p>选择基础代币：SOL、USDC、USDT、USD1、ANTFUN</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-38-14.png" alt=""><figcaption><p>代币配置展示</p></figcaption></figure>
+「DEX 选择」在 Jup 入口默认是 PumpFun AMM。下拉菜单共 11 项，菜单标签依次为：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe。菜单里没有 Letsbonk 或 LetsBonk 这个名称，也没有名为 Raydium Auto、RaydiumV2、RaydiumV3 的选项，页面上也没有单独的「池子类型」控件。
 
-### 3. 查看交易池 ID
+页内说明提到，Raydium Auto 会在 AMM v4 / CPMM / CLMM 中自动选池；这是说明里的说法，下拉菜单里并没有「Raydium Auto」这一项。常见问题中写明：一次跑多个代币时，这些代币必须使用同一种池子类型。
 
-选择完代币之后滑动到屏幕最下方的日志，查看当前的交易池 ID，以及当前价格。点击`清空日志`则可以将日志信息清除，清除日志后若想再次确认交易池 ID，可点击`查池子`按钮。
+代币对下方有「使用必看」提示：买入滑点不宜设置过高，买入时不宜过快，否则有被夹子机器人攻击的风险；如果有多个底池，请选择相应的 DEX。因设置或选池不当造成的经济损失，平台概不负责。请以页面提示为准。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-39-41.png" alt=""><figcaption><p>查看交易池ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX 选择下拉前半段"><figcaption><p>DEX 选择前半段：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM</p></figcaption></figure>
 
-### 4. 导入批量钱包
+<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="DEX 选择下拉后半段"><figcaption><p>DEX 选择后半段：PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe</p></figcaption></figure>
 
-导入批量钱包，查询钱包余额，点击`刷新钱包`可刷新钱包的余额。点击`全部删除`可删除全部钱包。勾选钱包后，点击`全部卖出`可直接卖出所选钱包内的全部目标代币。点击`删除`操作按钮可单独删除钱包。点击`卖出`即可卖出对应钱包内的全部目标代币。点击目标代币旁边的刷新图标可刷新钱包内目标代币余额。
+### 3. 导入钱包
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-41-33.png" alt=""><figcaption><p>导入批量钱包</p></figcaption></figure>
+在「钱包列表」（06）中，按钮为「导入钱包」「刷新钱包」「全部删除」「全部卖出」，以及「转账」「归集」。表格列为：#、地址、SOL 余额、操作、买入、卖出。空状态提示：还没有导入钱包，点「导入钱包」添加。底部显示已导入钱包和已勾选钱包数量。
 
-### 5. 设置相关配置参数
+「全部卖出」用于把所选钱包内的目标代币卖出。本文只说明按钮用途，没有执行「全部卖出」。建议每次使用前点击「刷新钱包」，查看最新余额。请不要在教程或聊天中粘贴私钥。
 
-**交易模式：**&#x62C9;盘→买入代币；砸盘→卖出代币；刷交易量→随机买入和卖出；防夹刷量→买入再卖出。
+<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="钱包列表空状态"><figcaption><p>点击「导入钱包」添加。未导入时列表为空</p></figcaption></figure>
 
-**目标价格：**&#x62C9;盘模式下，<mark style="color:purple;">目标价格要高于当前代币价格</mark>。砸盘模式下，<mark style="color:purple;">目标价格要低于当前代币价格</mark>。
+### 4. 先看四种模式，再以「拉盘」为例设置参数
 
-**金额：**&#x5728;拉盘模式下，这里的金额就是你所花费的SOL数量。在砸盘模式下，这里的金额就是你要出售的代币数量。
+「模式」（02）有四个选项：拉盘、砸盘、刷交易量、防夹刷量。Raydium 入口也是这四个模式。
 
-* 全部：一次性卖出所有代币，无视价格与滑点。
-* 随机：根据设置的金额范围，随机买入/卖出代币。
-* 固定：按照固定数额的SOL买入，或者按照固定数量的代币进行卖出。
+* **拉盘：** 默认金额为「固定」0.01 SOL，也可以选「全部」「随机」「随机百分比」。执行间隔（秒）默认 0 到 1，滑点 (%) 默认 10，GAS 默认选中「默认」且数值为 500000（不是「快速」）。高级设置默认关闭：多线程、多币同刷、最高买入限额、刷单轮数、即买即卖。没有「目标价格」字段。
+* **砸盘：** 默认金额为「固定」1000（截图中没有 SOL 后缀）。执行间隔、滑点和 GAS 与拉盘相同。高级设置默认关闭：多线程、多币同刷、刷单轮数。详细步骤见 [市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)。
+* **刷交易量：** 买入概率 (%) 默认 50，卖出概率 (%) 默认 50，买入金额（SOL）默认 0.01 到 0.02，卖出金额百分比 (%) 默认 40 到 60，卖出代币最小阈值（）默认 1。执行参数同上。高级设置默认关闭：多线程、多币同刷、刷单轮数。
+* **防夹刷量：** 金额选项与拉盘相同，默认也是「固定」0.01 SOL。高级设置默认关闭：多线程、多币同刷、代币作为手续费、闪电贷、刷单轮数。详见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)。
 
-**买入概率（%）：**&#x5237;交易量模式下，执行买入代币操作的概率。
+高级设置的说明是：「可选功能都收在这里，默认折叠；不需要就别动它。」
 
-**卖出概率（%）：**&#x5237;交易量模式下，执行卖出代币操作的概率。
+本篇以「拉盘」为例：确认模式为「拉盘」，核对金额、执行间隔、滑点和 GAS 后，再按需要打开高级设置。
 
-**买入金额：**&#x4E70;入代币的金额范围。
+<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="拉盘模式的默认金额、执行参数和高级设置"><figcaption><p>以「拉盘」为例：默认固定 0.01 SOL，执行间隔 0 到 1 秒，滑点 10%，GAS 默认 500000</p></figcaption></figure>
 
-**卖出金额百分比（%）：**&#x5356;出代币的百分比。
+<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="砸盘模式默认参数"><figcaption><p>砸盘模式一览。完整步骤见市值多线程快速砸盘教程</p></figcaption></figure>
 
-**卖出代币最小阈值：**&#x76EE;标代币还剩多少就不会卖出只会买入。
+<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="刷交易量模式默认参数"><figcaption><p>刷交易量模式一览：买入和卖出概率、买入金额区间、卖出金额百分比</p></figcaption></figure>
 
-**执行间隔：**&#x6BCF;次买入或者卖出之间的执行间隔时间，以秒为单位。
+<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="防夹刷量模式默认参数"><figcaption><p>防夹刷量模式一览。完整步骤见 Jup 市值防夹刷量教程</p></figcaption></figure>
 
-**滑点：**&#x6BCF;笔交易所能接受的最大磨损成本。刚上线的代币，滑点要高一点。
+### 5. 点击「开始」，查看运行日志
 
-**自动选择DEX**：清楚DEX时，可以自己手动选择DEX。不清楚DEX时，可以开启这个选项。<mark style="color:purple;">若手动选择DEX交易不成功，请切换到自动选择DEX再次交易。</mark>
+在「运行日志」（07）中，按钮为「开始」和「停止」。未选择代币时，「当前价格」可能显示为 $ NaN。还可以使用「清空日志」和「查流动性池」（本文只说明按钮名称，没有点击「查流动性池」）。右侧显示「费用: 0.001 SOL」。
 
-**Gas：**&#x4E00;定程度上决定了你的交易速度，矿工费给的越多，原则上交易速度相对越快。
+点击「开始」后请保持当前页面打开，需要结束时点击「停止」。运行结果会出现在日志里。本文没有执行结果截图。
 
-* 默认：额外支出500000 gas，大概是0.000175 SOL左右。
-* 快速：额外支出1000000 gas，大概是0.00035 SOL左右。
-* 其他：可以自己输入自定义gas费。
+<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="运行日志：开始、停止、费用 0.001 SOL"><figcaption><p>点击「开始」。费用为 0.001 SOL。未选择代币时，当前价格可能显示为 $ NaN</p></figcaption></figure>
 
-**刷单轮数：**&#x8BBE;置交易次数。<mark style="color:purple;">若设置了这个，则到指定次数会自动停止交易，无需手动停止。</mark>所有钱包执行一遍为一轮。
+## 结果与注意事项
 
-**多线程：**&#x5F00;启多线程后，钱包之间会存在竞争，有小概率导致交易失败。
+* Jup 入口、Raydium 入口以及防夹刷量、砸盘、Bonk 相关教程，用的是同一个「市值管理」页面。
+* 每笔钱包交易收取 0.001 SOL 平台服务费，会员价为 0.0001 SOL；另需支付网络费、Gas 优先费、交易场所费用与滑点。
+* 买入滑点不要设得过高，买入也不要过快，否则有被夹子机器人攻击的风险。如果代币有多个底池，请选择对应的 DEX。
+* 运行期间必须保持当前页面打开。关掉标签页后，不会有服务器继续下单。
+* 每一笔都是从你导入的钱包发出的真实链上交易，会留下公开记录。
+* 当前页面表单和帮助中没有 Token2022、Ultra、GMGN、RPC 或智能滑点相关文案，本文不再沿用旧教程里的这些说法。
 
-**Ultra 线路：**&#x55;ltra 线路费用为交换金额的 0.5%，请在普通线路不能用的时候开启。
+## 常见问题
 
-**GMGN 线路**：GMGN 线路优先级最高，滑点最高设置 80%。
+### Q: 必须连接钱包吗？只导入私钥可以吗？
 
-**智能滑点：**&#x542F;用智能滑点，如果当前交易的滑点高于上面设置的滑点，则不提交此次交易。可能会节省拉盘 Gas，如果不了解请关闭。
+**A:** 连接钱包用于校验会员身份和展示余额；真正的交易由导入的钱包签名。导入的钱包仍需自备 SOL 支付网络费与优先费，买入时还要有基础代币。请不要把私钥发给任何人。
 
-{% hint style="warning" %}
-如果我们的节点不符合您所需线程的要求，请购买专用节点。
+### Q: 跑一轮大概花多少钱？
 
-如果您点击“停止”但线程未停止，请多点击几次以停止它。如果您选择全部卖出，它将自动停止。
-{% endhint %}
+**A:** 市值管理每笔钱包交易收取 0.001 SOL 平台服务费，会员价为 0.0001 SOL，另加网络费、优先费、场所费用与滑点。请以页面「费用: 0.001 SOL」和页内「成本与提交」说明为准。
 
-**拉盘模式参数展示：**
+### Q: 下拉菜单里为什么没有 Raydium Auto？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-45-02.png" alt=""><figcaption><p>拉盘模式参数展示</p></figcaption></figure>
+**A:** 页内说明提到 Raydium Auto 会在 AMM v4 / CPMM / CLMM 中自动选池，但「DEX 选择」下拉菜单里没有「Raydium Auto」这一项。请按菜单标签选择，例如 Raydium AMM、Raydium CPMM 或 Raydium CLMM。
 
-**砸盘模式参数展示：**
+### Q: 刷新或关闭页面会怎样？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-46-05.png" alt=""><figcaption><p>砸盘模式参数展示</p></figcaption></figure>
+**A:** 循环运行在当前页面里。离开页面就会停止。参数与运行历史可以留在本地，但关掉标签页后不会有服务器继续下单。整段任务期间请保持标签页打开。
 
-**刷交易量模式参数展示：**
+### Q: 这些交易会公开上链吗？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-47-22.png" alt=""><figcaption><p>刷交易量模式参数展示</p></figcaption></figure>
+**A:** 会。每一笔都是真实的链上交换，会产生真实费用并留下公开记录。
 
-**防夹刷量模式参数展示：**
+### Q: 防夹刷量、砸盘、Bonk 和 Raydium 入口怎么用？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-48-23.png" alt=""><figcaption><p>防夹刷量模式参数展示</p></figcaption></figure>
+**A:** 它们都在同一个「市值管理」页面上。见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)、[市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)、[Letsbonk代币使用Jup市值教程](jup-market-cap-management-robot-letsbonk.md)、[Raydium市值管理机器人教程](raydium-volume-bot.md)。
 
-### 6. 开始批量交易
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-勾选钱包后，点击`开始`，即可开始交易。可实时查看交易日志。交易结束后，可以点击日志里的`查看哈希`，复制哈希前往[区块链浏览器](https://solscan.io/)查看交易记录，也可以点击目标代币旁边的刷新图标查看交易是否成功。
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-**以拉盘模式为例：**
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-49-46.png" alt=""><figcaption><p>交易日志</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_13-50-06.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
-
-## ❓常见问题 FAQ
-
-### Q: 为什么查不到我的池子？
-
-**A:** 目前机器人不支持Token2022的代币，该类型的代币可能无法查到池子。
-
-### Q: 导入多个地址进行防夹刷量，次数是单地址次数还是总次数？
-
-**A:** 次数是所有地址的总次数。每个地址买+卖一笔，即为一次。所有钱包轮循进行刷量，直到总次数达到设定值。
-
-### Q: 这个机器人能冲土狗吗？
-
-**A:** 市值管理机器人是为了项目方控盘用的，不是用来开盘冲土狗的。尽管可以用它来进行交易，但是并不会像市面上的PEPE BOT一样可以快速买入卖出，暂时没有这个功能。
-
-### Q: 最多可以导入多少钱包？
-
-**A:** 为了确保操作的稳定性和流畅性，一次性导入的钱包数量最好低于100个。
-
-### Q: 平台会拿到你的私钥吗？
-
-**A:** 绝对不可能，你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。如果你比较担心，可以使用新的钱包操作。
-
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> ⚠️ 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
