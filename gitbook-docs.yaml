@@ -30,8 +30,8 @@ site:
         language: zh-tw
     - type: space
       key: space-5
-      title: Product Docs
-      path: product-docs
+      title: 한국어 🇰🇷
+      path: ko
       draft: true
       content:
         directory: ./product-docs-1
