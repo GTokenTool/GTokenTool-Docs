@@ -1,107 +1,80 @@
 ---
-description: 此功能利用Jito技术，实现快速批量捆绑卖出，确保在Letsbonk的交易过程畅通无阻，实现利益最大化。
+description: LetsBonk 一键卖出教程；产品页为多钱包批量卖出，保留原视频。
 icon: inbox
 ---
 
 # Letsbonk一键卖出教程
 
-**GTokenTool**的 **Solana Letsbonk 一键卖出工具**主要用于在高波动市场中实现资产的快速变现，支持用户针对特定代币执行极速的清仓操作。该工具具备**毫秒级响应、批量执行、防夹保护**等特点。相比其他平台，其优势在于集成了**独有的交易加速引擎**，能确保在极端行情下指令优先成交，大幅降低因滑点导致的资产缩水风险。它特别适用于追求交易效率、需要快速止盈止损或进行高频短线操作的 **Solana 交易员、专业投资者及社区活跃用户**，是提升极端行情应对能力的高效交易利器。
+本工具用于 LetsBonk 一键卖出。打开 [多钱包批量卖出](https://sol.gtokentool.com/zh-CN/pump/pumpSell)，空表单标题为「多钱包批量卖出」。完整步骤与 Pump一键卖出教程 相同，本页保留原视频。
 
-## 核心摘要
-
-* **平台背景（Letsbonk生态）**：专为 **Letsbonk**平台（Solana链上BONK与Raydium合作的Launchpad）设计的代币退出策略工具，针对该平台的交易机制进行深度优化。
-* **核心功能（一键砸盘）**：提供**多地址代币批量卖出**功能。支持用户将多个钱包中的代币独立卖出并打包为同一Bundle，毫秒级完成整批交易，实现高效清仓与砸盘。
-* **技术优势（Jito加速）**：底层集成 **Jito 技术**，通过快速批量捆绑交易，有效规避网络拥堵与交易失败风险，确保在 Letsbonk 交易过程中的畅通无阻，从而**实现利润最大化**。
-
-## 视频演示
+## 视频教程
 
 {% embed url="https://youtu.be/-DFzeK39Wek" %}
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包私钥
-4. 代币
-5. GAS费用
+1. 电脑或手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
+2. 要卖出的代币合约地址，以及持有该代币的钱包。
+3. 每个参与卖出的钱包需保留少量 SOL 支付网络费；服务费按页显示从第一个钱包一次性扣除。
+4. **费用**：服务费每个钱包 **0.005 SOL**（会员 0.001 SOL）；贿赂小费档位 **0.0001 / 0.0003 / 0.0008** SOL。指南写单次最多约 **34** 个地址。表单写服务费与贿赂小费从第一个钱包扣；页首介绍写最后一个地址付 Jito 小费。
 
-## Letsbonk一键卖出流程
+## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开多钱包批量卖出
 
-Pump一键卖出：[https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.com/zh-CN/pump/pumpSell)
+打开：[https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.com/zh-CN/pump/pumpSell)
 
-进入 Solana 一键卖出页面，右上角支持切换成中文。选择 Main 网络并连接钱包。
+页面标题为「多钱包批量卖出」。点击 **Connect** 连接钱包，并确认 **Solana Mainnet**。本页没有 DEX / 池类型下拉。更细步骤见 Pump一键卖出教程。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-47-26.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/Sj8BMxtJfxrXxGtqzen4/pump-sell-01-full.png" alt="多钱包批量卖出未连接整页"><figcaption><p>填写代币地址、导入钱包并设置加速小费</p></figcaption></figure>
 
-### 2. 输入代币合约地址
+### 2. 输入代币地址
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-10_11-08-34.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+在「01 代币地址」填写要卖出的代币。
 
-### 3. 选择DEX
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/2vdXQLleiJVP2sTZ0hYo/pump-sell-02-token-empty.png" alt="代币地址空输入"><figcaption><p>选择或输入要卖出的代币地址</p></figcaption></figure>
 
-选择要卖出代币的池子类型，若不清楚池子类型，直接选择Jup。
+### 3. 导入卖出钱包
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-59-08.png" alt=""><figcaption><p>选择对应DEX</p></figcaption></figure>
-
-### 4. 导入批量交易钱包
+在「02 钱包列表」点击「导入钱包」。空状态：还没有导入钱包，点「导入钱包」添加。
 
 {% hint style="warning" %}
-**注意：**&#x4EA4;易之前请刷新钱包，获取钱包最新余额。<mark style="color:red;">所有服务费将由导入的第一个地址支付。</mark>
+请只在官方页面导入私钥，不要发给他人。导入后建议先「刷新钱包」再卖出。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-10_11-10-14.png" alt=""><figcaption><p>导入交易钱包</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/nUkSHGe8w9pIYjX8kFHX/pump-sell-03-wallets-empty.png" alt="钱包列表空状态"><figcaption><p>导入钱包后核对余额；可用刷新、全部删除、转账、归集</p></figcaption></figure>
 
-### 5. 设置捆绑小费
+### 4. 核对费用并设置贿赂小费
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_11-54-38.png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
+表单费用说明写：服务费每个钱包 0.005 SOL（会员 0.001），一次性从**第一个钱包**扣；贿赂小费每提交一次只扣一次（表单写也从第一个钱包扣）；网络费由发起该笔的钱包自付。页首介绍/指南另写最后一个地址付 Jito 小费。「03 加速小费」选择档位。未连接时为 **Connect**。
 
-{% hint style="success" %}
-Jito EVM小费：Jito 小费可以简单理解为用户选择支付给矿工的“贿赂”费用，提高交易的优先级，费用越高，交易上链速度越快。
-{% endhint %}
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/Gtm7dBlZNbNUPxL1ZQqR/pump-sell-04-tip-fees.png" alt="费用说明与加速小费"><figcaption><p>核对服务费与小费承担说明，并选择加速小费档位</p></figcaption></figure>
 
-### 6. 点击“Pump一键卖出”
+## 结果与注意事项
 
-{% hint style="warning" %}
-一键卖出功能最多支持 29 个地址同时捆绑卖出，每个地址的服务费最低仅为 0.005 SOL，所有服务费将由导入的第一个地址支付。<mark style="color:red;">请保证导入的第一个地址有足够 SOL 余额。</mark>
-{% endhint %}
+* 捆绑卖出仍是真实链上交易，请先小额试验。
+* 保证第一个钱包有足够 SOL 支付服务费（以及表单所写的小费，若按该说明扣费）。
+* 详细 FAQ 见 Pump一键卖出教程。
 
-交易完成会弹出交易成功的提示。
+## 常见问题
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-10_11-11-11.png" alt=""><figcaption><p>一键卖出成功提示</p></figcaption></figure>
+### Q: 服务费和小费由谁付？
 
-还可以点击`刷新钱包`查看是否卖出成功。
+**A:** 表单写服务费与贿赂小费都从第一个钱包扣；介绍/指南另写最后一个地址付 Jito 小费。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-07-10_11-12-58.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
+### Q: 最多多少个地址？
 
-## 常见问题 FAQ
+**A:** 指南写最多 34 个捆绑执行。
 
-### Q: 什么是一键卖出？
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-**A:** 一键卖出是指一次性打包多个地址或交易指令，统一发送卖出请求，提高效率和优先级。
-
-### Q: 使用一键卖出的优势是什么？
-
-**A:** 可提升成交速度、减少滑点，并避免因手动延迟而错过最佳卖出时机。
-
-### Q: Jito 技术在捆绑卖出中起什么作用？
-
-**A:** Jito 可优先处理打包交易，有助于在高峰时段顺利完成卖出操作。
-
-### Q: 最多支持多少个地址捆绑卖出？
-
-**A:** 最多支持 29 个地址捆绑卖出，所有服务费由创建的钱包支付。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

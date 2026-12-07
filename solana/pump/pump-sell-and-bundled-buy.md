@@ -1,120 +1,99 @@
 ---
-description: Pump 代币同一区块完成卖出和新地址买入操作，通过交易换仓，有效规避气泡图等不利标签检测，提升策略隐蔽性与优化空间。
+description: 用一个钱包卖出，并用多个钱包在同一 Jito Bundle 中买入。
 icon: arrows-up-down
 ---
 
 # Pump卖出并捆绑买入教程
 
-**GTokenTool**的 **Solana Pump卖出并捆绑买入工具**主要用于在 Pump.fun 平台实现资产的无缝“闪兑式”换仓。该工具具备**交易原子化、同步执行**的特点，支持在卖出旧筹码的同时，利用新钱包执行捆绑买入，从而快速刷新持币结构。其优势在于**极速响应与防夹保护**，能有效避免操作间隙的价格剧烈波动，确保在换仓过程中不丢失市场先机。它特别适用于需要快速调整持仓分布、优化盘面数据的 **Solana 项目方及专业高频交易者**，是提升资金调度效率与交易隐蔽性的高级利器。
-
-## 核心摘要
-
-* **平台背景（Pump.fun生态）**：专为 **Pump.fun**平台设计的高级交易策略工具，针对项目方或早期持有者的持仓管理需求，提供在同一区块内完成“卖出并新地址买入”的复杂操作。
-* **核心功能（交易换仓）**：支持在同一区块内同步执行**卖出旧仓位**与**新地址买入**操作。通过这种“交易换仓”机制，实现筹码的转移与分散，有效打破原有的持仓关联。
-* **技术优势（规避风控标签）**：旨在**规避“气泡图”等链上分析工具的不利标签检测**。通过制造复杂的交易链路，提升策略的隐蔽性，为项目方或大户提供更大的数据优化空间，降低被追踪的风险。
+「卖出并重新买入」用一个钱包卖出代币，并用多个其他钱包在同一 Jito Bundle 中买入；卖出与买入在同一区块完成。每个买入钱包使用自己的资金和数量。页面费用显示 **0.005 SOL**；表单费用说明写：服务费按勾选的买入钱包每个 **0.005 SOL**（会员 0.001 SOL），由**卖出钱包**一次性支付；贿赂小费每轮只收一次，也由卖出钱包支付。空表单上没有 DEX 下拉。
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要进行交易的钱包私钥
-4. 交易所需代币
-5. 一些 SOL 用于支付交易 GAS
+1. 电脑或手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
+2. 代币合约地址；一个持有该代币的卖出钱包；一个或多个有 SOL 的买入钱包。
+3. 卖出钱包需留够：服务费总额、本轮贿赂小费，以及网络费。
+4. **费用**：底部「费用 0.005 SOL」。表单原文：服务费按勾选的买入钱包收费，每个 0.005 SOL（会员 0.001 SOL），总额由卖出钱包一次性支付；贿赂小费每轮只收一次，由卖出钱包支付，与勾选多少个买入钱包无关；网络费每笔单独扣。指南另写：服务费 0.005 SOL × 买入地址数（VIP 0.001），由卖出钱包一次付清。贿赂小费档位 **0.0001 / 0.0003 / 0.0008** SOL。
 
-## Pump卖出并捆绑买入流程
+## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开卖出并重新买入页面
 
-Pump卖出并捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy)
+打开：[https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy)
 
-进入Pump卖出并捆绑买入页面，右上角支持切换成中文。选择 Main 网络并连接钱包。
+页面标题为「卖出并重新买入」。未连接时主操作为 **Connect**。空表单上没有 DEX 选择器。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-55-49.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/KQQZRWeUWTVAEiPiqi10/pump-sellbuy-01-full.png" alt="卖出并重新买入未连接整页"><figcaption><p>未连接整页：代币地址、卖出钱包、买入钱包与加速小费；主操作为 Connect</p></figcaption></figure>
 
 ### 2. 输入代币地址
 
-{% hint style="danger" %}
-**注意**：输入代币地址后，请选择正确的DEX。若 DEX 选择错误，可能导致交易失败，这是交易成功的基础。
-{% endhint %}
+在「01 代币地址」按「请选择或输入代币地址」填写。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-57-07.png" alt=""><figcaption><p>输入代币地址并选择对应DEX</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/SJGMG3AHJVlJa5PQI5ey/pump-sellbuy-02-token.png" alt="代币地址空输入"><figcaption><p>填写要卖出并重新买入的代币地址</p></figcaption></figure>
 
-### 3. 买入代币到指定地址（选填）
+### 3. 可选：买入到指定地址
 
-买入代币到指定地址，如不填则买入至对应账户。
+若需要，打开或填写「买入代币到指定地址（选填）」。不填则按页面默认逻辑买入到各买入钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-57-48.png" alt=""><figcaption><p>买入代币到指定地址</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/mzGYbIeOUukin014wlXk/pump-sellbuy-03-recv.png" alt="买入到指定地址选填"><figcaption><p>可选的「买入代币到指定地址（选填）」</p></figcaption></figure>
 
-### 4. 卖出钱包设置
+### 4. 配置卖出钱包
 
-输入钱包私钥后，会显示钱包内SOL余额和代币余额。之后设置卖出数量，填好后下方可看到要卖出的数量。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-03-43.png" alt=""><figcaption><p>卖出数量设置</p></figcaption></figure>
-
-### 5. 导入需买入代币的钱包
-
-导入钱包后，可以看到钱包内的SOL余额（<mark style="color:purple;">建议每次交易之前刷新钱包以获得最新钱包余额</mark>）。
+在「卖出钱包设置」填写卖出钱包「私钥」，并填写「卖出数量 / TOKEN」（可用 MAX）。空状态时钱包地址与余额为空。
 
 {% hint style="warning" %}
-所有费用将由卖出钱包统一支付。
+请只在官方页面填写私钥。卖出钱包还要支付本轮服务费与贿赂小费，请预留足够 SOL。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-06-18.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/aruElbJKthW7q9DsqqQe/pump-sellbuy-04-sell-wallet-empty.png" alt="卖出钱包空表"><figcaption><p>卖出钱包私钥与卖出数量；未填写时余额为空</p></figcaption></figure>
 
-### 6. 设置购买数量
+### 5. 导入买入钱包
 
-可对每个钱包进行单独设置。全部填写好后，勾选钱包，下方可看到买入的总数量。
+在「02 买入钱包设置」点击「导入钱包」。还可使用「刷新钱包」「全部删除」「转账」「归集」。空状态提示：还没有导入钱包，点「导入钱包」添加。表格含勾选、地址、SOL 余额、购买数量等列。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-07-33.png" alt=""><figcaption><p>设置买入金额</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/xrJTcqPam4YaE6p0RnfR/pump-sellbuy-05-buy-wallets-empty.png" alt="买入钱包空列表"><figcaption><p>买入钱包列表为空时，点击「导入钱包」添加并填写购买数量</p></figcaption></figure>
 
-### 7. Jito捆绑小费设置
+### 6. 核对费用与加速小费
 
-**Jito捆绑小费：**&#x4E00;定程度上决定了你的交易速度。
+表单费用说明（原文）：
 
-* **默认：**&#x30;.002 SOL
-* **快速：**&#x30;.004 SOL
-* **极速：**&#x30;.01 SOL
-* **其他：**&#x81EA;行输入金额
+* 服务费：按勾选的买入钱包收费，每个 0.005 SOL（会员 0.001 SOL），总额由卖出钱包一次性支付。
+* 贿赂小费：每轮只收一次，由卖出钱包支付，与勾选多少个买入钱包无关。
+* 网络费：每笔交易单独扣，谁发这笔交易就扣谁。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-08-34.png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
+在「03 加速小费」选择档位或自定义。未连接时主操作为 **Connect**；底部费用 **0.005 SOL**。
 
-### 8. 点击“Bundled Buy”，开始交易
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/tBU9A72QOpY4xXF6J7W3/pump-sellbuy-06-tip-fee.png" alt="费用说明与加速小费"><figcaption><p>核对服务费、贿赂小费说明，选择加速小费；未连接时为 Connect，费用 0.005 SOL</p></figcaption></figure>
 
-交易成功后，会弹出提示交易成功。
+## 结果与注意事项
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-10-31.png" alt=""><figcaption><p>一键买入成功提示</p></figcaption></figure>
+* 卖出与买入在同一 Jito Bundle 中提交，整包成败一致。
+* 服务费按**勾选的买入钱包**计，由卖出钱包支付；请保证卖出钱包 SOL 充足。
+* 空表单无 DEX 下拉。
+* 本教程不展示已签名或已提交结果。
 
-## 常见问题 FAQ
+## 常见问题
 
-### Q: 卖出并捆绑买入是什么功能？
+### Q: 服务费按谁计、由谁付？
 
-**A:** 代币同一区块完成卖出和新地址买入操作，通过交易换仓，有效规避气泡图等不利标签检测，提升策略隐蔽性与优化空间。
+**A:** 按勾选的买入钱包每个 0.005 SOL（会员 0.001），由卖出钱包一次性支付；贿赂小费每轮一次，也由卖出钱包支付。指南写「0.005 SOL × 买入地址数（VIP 0.001），由卖出钱包一次付清」。
 
-### Q: 为什么要用新地址买入？
+### Q: 空表单有没有 DEX 下拉？
 
-**A:** 使用新地址可规避链上图谱标记，减少被监控系统识别的风险。
+**A:** 没有。
 
-### Q: 这种操作是否会被判定为拉盘或刷量？
+### Q: 「买入代币到指定地址」必填吗？
 
-**A:** 不会，若控制好节奏和金额，链上数据表现为正常换仓行为。
+**A:** 否，标注为选填。
 
-### Q: 是否支持多个新地址批量买入？
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-**A:** 支持，可指定多个目标地址以提高分散性和隐蔽性。
-
-### Q: 会影响价格吗？
-
-**A:** 可能会，尤其在流动性较低时需注意滑点。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

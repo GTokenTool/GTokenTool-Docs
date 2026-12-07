@@ -1,102 +1,100 @@
 ---
+description: 在 pump.fun 联合曲线上先买入，再迁移到 PumpSwap，并在同一 Jito Bundle 中从新池继续买入。
 icon: chart-line
 ---
 
 # Pump迁移并买入教程
 
-{% hint style="success" %}
-**Pump迁移并买入 | 抢占底部筹码 | 防狙击手套利**一个高性能的 Solana 交易机器人，可执行无缝的原子交易，整合了 Pump.fun 的最终购买、自动迁移触发以及 PumpSwap 的抢先购买操作。它是为那些在代币从 Pump.fun 的 bondingcurve 过渡到去中心化 AMM 池时，需要可靠、快速执行交易的交易者而设计的。可大量吸入底部筹码，防止狙击手套利。
-{% endhint %}
-
-## 核心摘要
-
-* **平台背景（Pump.fun 迁移机制）**：专为 **Pump.fun**代币从 Bonding Curve（联合曲线）阶段过渡到去中心化交易所（AMM/Pool）阶段设计的高级交易策略。
-* **核心功能（原子交易）**：利用 Solana 链上**高性能原子交易**技术，将“完成 Pump.fun 最终购买”、“触发自动迁移”与“PumpSwap 抢先购买”三个动作无缝整合。确保在迁移发生的瞬间同步执行，无时间差风险。
-* **战略价值（抢占底部筹码）**：旨在代币流动性迁移的**最关键时刻（T=0）**，帮助交易者**大量吸入底部筹码**。通过抢先执行机制，有效防止外部狙击手（Snipers）套利，确立持仓成本优势。
+「Pump 迁移并买入」在已完成的 pump.fun 联合曲线上先买入，再触发迁移到 PumpSwap，并在同一个 Jito Bundle 中从新池继续买入。内盘与外盘是两套钱包表。黄色提示写明地址上限与付费方。未连接时主操作为 **Connect**，不会出现「模拟交易结果」「捆绑买入」按钮（这些文案出现在黄条与指南里）。页面底部费用 **0.005 SOL**（单价）；指南写服务费按全部钱包数计，由第一个外盘钱包一次付清。空表单没有 DEX / PumpFun 选择器。
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要进行交易的钱包私钥
-4. 交易所需代币
-5. 一些 SOL 用于支付交易 GAS
+1. 电脑或手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
+2. 已在联合曲线上、准备迁移的代币合约地址。
+3. 内盘与外盘买入钱包，以及各自买入金额；第一个外盘钱包需能支付 Jito 小费与服务费，并签名发起迁移。
+4. **费用与上限**：
+   * 黄条原文：内盘最多 **12** 个钱包；外盘上限随内盘数量递减（内盘 1–4 / 5–8 / 9–12 个时分别为 **6 / 4 / 2** 个）。Jito 小费与 **0.005 SOL / 钱包** 的服务费都由**第一个外盘钱包**支付；每个钱包仍需自备买入金额与网络费。
+   * 指南原文：服务费 **0.005 SOL × 全部钱包数（内盘 + 外盘，VIP 0.001）**，由第一个外盘钱包在迁移交易里一次付清；页面底部 Fee 显示的是单价。
+   * 贿赂小费档位 **0.0001 / 0.0003 / 0.0008** SOL。
 
-## Pump迁移并买入流程
+## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开 Pump 迁移并买入页面
 
-Pump迁移并买入：[https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy)
+打开：[https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy)
 
-进入Pump迁移并买入页面，右上角支持切换成中文。选择 Main 网络并连接钱包。
+页面标题为「Pump 迁移并买入」。未连接时可见 **Connect**。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_13-39-33.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/q6ESS53AShMsxehPNxs6/pump-migrate-01-full.png" alt="迁移并买入未连接整页"><figcaption><p>未连接整页：买入代币、内盘/外盘钱包、加速小费与黄条说明；主操作为 Connect</p></figcaption></figure>
 
-### 2. 输入代币地址
+### 2. 输入买入代币
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_13-40-53.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+在「01 买入代币」填写代币地址。本页空表单没有 DEX / PumpFun 选择器（工具面向 Pump）。
 
-### 3. 选择 DEX
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/SOC15a3nKVHsGhVXB84q/pump-migrate-02-token-dex.png" alt="买入代币空输入"><figcaption><p>填写要迁移并买入的代币；无 DEX 下拉</p></figcaption></figure>
 
-选择 PumpFun，只支持 PumpFun 的池子。
+### 3. 配置内盘买入钱包
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_13-41-51.png" alt=""><figcaption><p>选择对应DEX</p></figcaption></figure>
+在「02 内盘买入钱包设置」点击「导入钱包」，填写购买数量。空状态：还没有导入钱包，点「导入钱包」添加。还可使用刷新、全部删除、转账、归集。
 
-### 4. 内盘买入钱包设置
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/KK5qDgU7d32iCCQTSHF6/pump-migrate-03-inner-empty.png" alt="内盘买入钱包空表"><figcaption><p>内盘钱包列表为空时，导入钱包并填写购买数量；上限见黄条</p></figcaption></figure>
 
-导入内盘（Pump）买入钱包，并设置购买数量。
+### 4. 配置外盘买入钱包
 
-{% hint style="warning" %}
-内盘最多支持12个地址，内盘最后一个地址要保证打满。支持输入超过所需数量，多余部分不会被扣除，只会按实际需求扣除。
-
-每个钱包需要预留 0.007 SOL，最好预留 10%。
-{% endhint %}
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_14-44-17.png" alt=""><figcaption><p>导入内盘买入钱包</p></figcaption></figure>
-
-### 5. 外盘买入钱包设置
-
-导入外盘（PumpSwap）买入钱包，并设置购买数量。
+在「03 外盘买入钱包设置」同样导入钱包并填写购买数量。第一个外盘钱包将支付服务费与 Jito 小费，并签名发起迁移。
 
 {% hint style="warning" %}
-外盘导入的地址不能和内盘相同，所有服务费将由外盘买入的第一个地址支付。
-
-每个钱包需要预留 0.007 SOL，最好预留 10%。
+请保证第一个外盘钱包 SOL 充足。私钥只在官方页面导入，不要发给他人。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_14-45-59.png" alt=""><figcaption><p>导入外盘买入钱包</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/bR9piXaiQ3FrEayj6A89/pump-migrate-04-outer-empty.png" alt="外盘买入钱包空表"><figcaption><p>外盘钱包列表；第一个外盘钱包承担服务费、小费并发起迁移</p></figcaption></figure>
 
-### 6. 设置Jito小费
+### 5. 阅读黄条、设置小费
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_13-53-13.png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
+在「04 加速小费」选择档位。请完整阅读黄色说明（原文要点）：内盘买入、迁移与外盘买入签进同一个 Jito Bundle，按此顺序执行，整包要么一起上链，要么一起失败；内盘最多 12；外盘 6/4/2 视内盘数量；Jito 小费与 0.005 SOL/钱包服务费由第一个外盘钱包支付；「模拟交易结果」只做整包模拟，不广播交易。
 
-### 7. 点击“Bundled Buy"
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/x2DxS1SRfSJoWYHV1CYT/pump-migrate-05-tip.png" alt="加速小费与黄色说明"><figcaption><p>贿赂小费档位与黄色地址上限、付费方说明</p></figcaption></figure>
 
-如果有需要的话，可以先进行模拟交易。模拟交易成功再进行交易。
+### 6. 连接后再模拟与捆绑买入
 
-勾选钱包，点击“`Bundled Buy`”。交易成功会弹出提示“一键买入成功”。
+未连接时，表单主操作是未点击的 **Connect**，不会显示「模拟交易结果」或「捆绑买入」。指南「怎么做」写：先点「模拟交易结果」在 mainnet 整包模拟（不广播），确认无误后再点「捆绑买入」。连接钱包后，请按屏幕上实际出现的按钮操作，并在钱包中确认。底部费用显示 **0.005 SOL**（单价）。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_14-01-36.png" alt=""><figcaption><p>一键买入成功提示</p></figcaption></figure>
+<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/WUJEkgLq9MaV8PWBqzL9/pump-migrate-06-actions.png" alt="未连接时的 Connect 与费用"><figcaption><p>未连接时仅见 Connect 与费用 0.005 SOL；模拟/捆绑买入按钮需连接后按页面显示操作</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 结果与注意事项
 
-### Q: 迁移并买入是什么功能？
+* 内盘买入 → 迁移 → 外盘买入在同一 Bundle，全成或全败。
+* 地址上限与付费方以黄条为准；底部 Fee 是单价，总额按指南公式估算。
+* 未连接时不会出现「模拟交易结果」「捆绑买入」按钮。
+* 本教程不展示已签名或已提交结果。
 
-**A:** Pump 代币内盘迁移到外盘并继续买入，帮助用户大量吸入底部筹码，防狙击手套利，助力收益最大化。
+## 常见问题
 
-### Q: 使用该功能能否百分之百防止科学家（Sniper）狙击？
+### Q: 内盘、外盘最多多少个钱包？
 
-**A:** 该功能通过在同一个区块内完成"发射"和"买入"，理论上您是该代币在 Pump 外盘的第一个买家，没有给狙击机器人留出夹单的时间窗口。代币会直接以 Raydium 的初始价格面向公众，这极大地消除了内盘被低价抢筹的风险，是目前最有效的防狙击手段之一。
+**A:** 黄条：内盘最多 12；外盘在内盘 1–4 / 5–8 / 9–12 时分别为 6 / 4 / 2。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 服务费谁付、怎么算？
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+**A:** 黄条：Jito 小费与 0.005 SOL/钱包服务费由第一个外盘钱包支付。指南：0.005 SOL × 全部钱包数（内盘+外盘，VIP 0.001），在迁移交易里一次付清；底部 Fee 为单价。
+
+### Q: 为什么看不到「模拟交易结果」？
+
+**A:** 未连接钱包时表单只显示 Connect。模拟与捆绑买入文案在黄条/指南中；连接后按页面实际按钮操作。
+
+### Q: 有没有 DEX 选择？
+
+**A:** 空表单没有 DEX / PumpFun 选择器。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
