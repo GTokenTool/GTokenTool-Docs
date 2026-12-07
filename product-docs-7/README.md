@@ -1,30 +1,31 @@
 ---
-description: >-
-  Everything you need to build, deploy, and manage your projects on the
-  platform.
-icon: hand-wave
+icon: book
 ---
 
-# Welcome
+# نبذة عن علامة GTokenTool
 
-Welcome to the platform. These docs cover everything from your first project to advanced workflows — pick a starting point below or ask the Assistant to jump straight to what you need.
+إطلاق توكن يفترض أن يكون بسيطًا. سابقًا كان يستغرق أسابيع. يجمع GTokenTool المسار كاملًا في صفحة ويب واحدة: بلا كتابة كود، تربط المحفظة، تملأ الحقول، وبضع نقرات يصبح التوكن على السلسلة.
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question…</button>
+GTokenTool منصة متعددة السلاسل لإصدار وتشغيل التوكنات لفرق Web3. **كانت تُعرف سابقًا بـ 「鸭公社区」**؛ وفي 2024 اعتُمدت علامة GTokenTool وموقع gtokentool.com. تدعم أكثر من 12 شبكة عامة و17 لغة.
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I deploy my first project" data-icon="rocket-launch">Deploy your first project</button><button type="button" class="button secondary" data-action="ask" data-query="How do I set up a custom domain" data-icon="globe">Set up a custom domain</button><button type="button" class="button secondary" data-action="ask" data-query="How do I invite my team" data-icon="user-group">Invite your team</button>
+### لماذا GTokenTool
 
-***
+* بلا برمجة.
+* سلاسل متعددة في مكان واحد (EVM وغير EVM).
+* مسار كامل: الإصدار، السيولة، القفل، التوزيع، وبوتات الحجم.
+* قوالب عقود ثابتة قابلة للتحقق في المستكشف.
+* الرسوم تظهر لحظيًا في صفحات المنتج.
 
-{% hint style="success" icon="sparkles" %}
-**New: scheduled deploys and team-level audit logs.** Schedule deploys for any future date and review every action taken in your workspace.
+### الشبكات
 
-<a href="https://app.gitbook.com/s/euz6U9T9Ui1Un0dUKuuZ/" class="button secondary">See what's new</a>
-{% endhint %}
+* **EVM**: BSC وEthereum وArbitrum وBase وCore وOKB (X Layer) وHECO وPEGO وغيرها
+* **غير EVM**: TON وTRON وSUI وSOL
 
-## Where to start
+### القنوات الرسمية
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><h4>Getting started</h4></td><td>Set up your account and ship your first project in minutes.</td><td><a href="getting-started/getting-started.md">getting-started.md</a></td></tr><tr><td><h4><i class="fa-book" style="color:$primary;">:book:</i></h4></td><td><h4>Core concepts</h4></td><td>Understand workspaces, projects, and how permissions work.</td><td><a href="core-concepts/core-concepts.md">core-concepts.md</a></td></tr><tr><td><h4><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h4></td><td><h4>Guides</h4></td><td>Walkthroughs for common tasks like custom domains and automations.</td><td><a href="guides/guides.md">guides.md</a></td></tr><tr><td><h4><i class="fa-book-open" style="color:$primary;">:book-open:</i></h4></td><td><h4>Reference</h4></td><td>Detailed configuration options, limits, and terminology.</td><td><a href="reference/reference.md">reference.md</a></td></tr></tbody></table>
-
-## Popular tasks
-
-<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>For builders</h4></td><td><a href="getting-started/quickstart.md">quickstart.md</a></td><td><a href="getting-started/your-first-project.md">your-first-project.md</a></td><td><a href="guides/custom-domains.md">custom-domains.md</a></td></tr><tr><td><h4>For admins</h4></td><td><a href="core-concepts/permissions.md">permissions.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td><td><a href="core-concepts/workspaces-and-projects.md">workspaces-and-projects.md</a></td></tr><tr><td><h4>For developers</h4></td><td><a href="guides/automations.md">automations.md</a></td><td><a href="reference/glossary.md">glossary.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td></tr></tbody></table>
+* الموقع: [https://www.gtokentool.com](https://www.gtokentool.com)
+* التوثيق: [https://docs.gtokentool.com/ar](https://docs.gtokentool.com/ar)
+* Telegram: [https://t.me/gtokentool](https://t.me/gtokentool)
+* X: [https://x.com/gtokentool](https://x.com/gtokentool)
+* YouTube: [https://www.youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool)
+* GitHub: [https://github.com/Gtokentool](https://github.com/Gtokentool)
