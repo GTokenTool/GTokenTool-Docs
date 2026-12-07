@@ -1,30 +1,49 @@
 ---
-description: >-
-  Everything you need to build, deploy, and manage your projects on the
-  platform.
-icon: hand-wave
+icon: book
 ---
 
-# Welcome
+# GTokenTool 品牌介紹
 
-Welcome to the platform. These docs cover everything from your first project to advanced workflows — pick a starting point below or ask the Assistant to jump straight to what you need.
+發一個代幣，本來就該是件簡單的事。過去它意味著好幾週——寫合約、找開發、部署、開池、鎖池，每一步都要專業的人。GTokenTool 把這整套流程收進一個網頁：不用寫一行程式碼，連上錢包、填參數、點幾下，代幣就上線了。
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question…</button>
+GTokenTool 是面向 Web3 專案方的一站式多鏈代幣發行與營運平台，**前身為「鴨公社區」**，2024 年正式啟用 GTokenTool 品牌與 gtokentool.com，專注把「發幣 → 加池 → 鎖倉 → 批量分發 → 市值營運」做成即開即用的工具。目前已支援 12 條以上公鏈、17 種語言，服務全球專案方。
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I deploy my first project" data-icon="rocket-launch">Deploy your first project</button><button type="button" class="button secondary" data-action="ask" data-query="How do I set up a custom domain" data-icon="globe">Set up a custom domain</button><button type="button" class="button secondary" data-action="ask" data-query="How do I invite my team" data-icon="user-group">Invite your team</button>
+### 品牌來歷
 
-***
+GTokenTool 不是憑空出現的新工具。它的前身「鴨公社區」長期做鏈上工具與用戶服務，現在平台上的很多功能，都是被社區裡真實的需求一點點逼出來的。2024 年，團隊把沉澱多年的發幣與營運工具產品化，統一到 GTokenTool 這個品牌下：合約用固定模板，操作搬進瀏覽器，多鏈一個平台切換。先在社區裡跑通，再做成所有人都能用的產品。
 
-{% hint style="success" icon="sparkles" %}
-**New: scheduled deploys and team-level audit logs.** Schedule deploys for any future date and review every action taken in your workspace.
+### 我們解決什麼問題
 
-<a href="https://app.gitbook.com/s/euz6U9T9Ui1Un0dUKuuZ/" class="button secondary">See what's new</a>
-{% endhint %}
+發幣、開池、鎖池、空投、做市，是每個鏈上專案繞不開的動作。傳統做法門檻高、環節多：要懂 Solidity、要找人部署、要買好幾個工具，還容易在合約和參數上踩坑。GTokenTool 把每個環節標準化——合約採用固定模板，操作全部在瀏覽器裡完成，不用寫一行程式碼。
 
-## Where to start
+### 為什麼選擇 GTokenTool
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><h4>Getting started</h4></td><td>Set up your account and ship your first project in minutes.</td><td><a href="getting-started/getting-started.md">getting-started.md</a></td></tr><tr><td><h4><i class="fa-book" style="color:$primary;">:book:</i></h4></td><td><h4>Core concepts</h4></td><td>Understand workspaces, projects, and how permissions work.</td><td><a href="core-concepts/core-concepts.md">core-concepts.md</a></td></tr><tr><td><h4><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h4></td><td><h4>Guides</h4></td><td>Walkthroughs for common tasks like custom domains and automations.</td><td><a href="guides/guides.md">guides.md</a></td></tr><tr><td><h4><i class="fa-book-open" style="color:$primary;">:book-open:</i></h4></td><td><h4>Reference</h4></td><td>Detailed configuration options, limits, and terminology.</td><td><a href="reference/reference.md">reference.md</a></td></tr></tbody></table>
+* **不用寫程式**：填參數、點按鈕即可發幣和操作，新手也能上手。
+* **多鏈一站**：EVM 與非 EVM 主流公鏈都支援，一個平台切換網路就行。
+* **全流程覆蓋**：發幣只是起點，加池、鎖倉、批量分發、市值營運配套齊全。
+* **模板合約**：使用固定模板，可在區塊瀏覽器開源驗證。
+* **多語言**：官網支援 17 種語言，全球用戶都能用。
+* **定價透明**：各功能服務費在頁面即時顯示，按鏈、按功能分別標明。
 
-## Popular tasks
+### 支援的公鏈
 
-<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>For builders</h4></td><td><a href="getting-started/quickstart.md">quickstart.md</a></td><td><a href="getting-started/your-first-project.md">your-first-project.md</a></td><td><a href="guides/custom-domains.md">custom-domains.md</a></td></tr><tr><td><h4>For admins</h4></td><td><a href="core-concepts/permissions.md">permissions.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td><td><a href="core-concepts/workspaces-and-projects.md">workspaces-and-projects.md</a></td></tr><tr><td><h4>For developers</h4></td><td><a href="guides/automations.md">automations.md</a></td><td><a href="reference/glossary.md">glossary.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td></tr></tbody></table>
+* **EVM 鏈**：BSC、Ethereum、Arbitrum、Base、Core、OKB（X Layer）、HECO、PEGO 等；
+* **非 EVM 鏈**：TON、TRON、SUI、SOL；
+* 未單列的 EVM 鏈，大多可用「其他 EVM」發幣。
+
+### 全部功能
+
+從發幣到營運的完整工具清單，見本欄「功能總覽」。
+
+### 官方管道
+
+* 官網：https://www.gtokentool.com
+* 文件：https://docs.gtokentool.com/tw
+* Telegram 社群：https://t.me/gtokentool
+* X（Twitter）：https://x.com/gtokentool
+* YouTube：https://www.youtube.com/@GTokenTool
+* GitHub：https://github.com/Gtokentool
+
+### 風險提示
+
+加密貨幣價格波動劇烈，發行與交易代幣均存在風險。請充分了解後再操作、謹慎投資；平台服務費以各功能頁面即時顯示為準。

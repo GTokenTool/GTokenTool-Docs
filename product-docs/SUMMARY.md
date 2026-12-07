@@ -1,6 +1,16 @@
 # Table of contents
 
-* [Welcome](README.md)
+* [GTokenTool 品牌介紹](README.md)
+* [功能總覽](functions.md)
+* [服務費用](service-fees.md)
+* [聯絡我們](contact-us.md)
+* [新人發幣100問：打破壁壘，避開坑](questions.md)
+* [代幣怎麼上頭像 logo？](how-to-add-a-token-logo.md)
+* [TokenPocket 手機發幣教學](tp-mobile-token-creation.md)
+* [域名解析教學](domain-resolution.md)
+* [Uniswap 添加流動性教程](uniswap-add-liquidity.md)
+* [捆綁節點租借](bundle-node-rental.md)
+* [Welcome](welcome.md)
 
 ## Getting Started
 
