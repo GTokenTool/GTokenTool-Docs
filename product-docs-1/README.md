@@ -1,30 +1,49 @@
 ---
-description: >-
-  Everything you need to build, deploy, and manage your projects on the
-  platform.
-icon: hand-wave
+icon: book
 ---
 
-# Welcome
+# GTokenTool 브랜드 소개
 
-Welcome to the platform. These docs cover everything from your first project to advanced workflows — pick a starting point below or ask the Assistant to jump straight to what you need.
+토큰을 발행하는 일은 원래 간단해야 합니다. 예전에는 몇 주가 걸렸습니다. 컨트랙트를 쓰고, 개발자를 찾고, 배포하고, 풀을 열고, 락을 거는 모든 단계에 전문가가 필요했습니다. GTokenTool은 이 전체 흐름을 웹페이지 하나로 모았습니다. 코드를 한 줄도 쓰지 않고, 지갑을 연결하고 파라미터를 채운 뒤 몇 번만 클릭하면 토큰이 온체인에 올라갑니다.
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question…</button>
+GTokenTool은 Web3 프로젝트 팀을 위한 원스톱 멀티체인 토큰 발행·운영 플랫폼입니다. \*\*이전 이름은 「鸭公社区(야공 커뮤니티)」\*\*이며, 2024년에 GTokenTool 브랜드와 gtokentool.com을 정식으로 쓰기 시작했습니다. 「발행 → 유동성 추가 → 락 → 일괄 분배 → 시가총액 운영」을 바로 쓸 수 있는 도구로 만드는 데 집중합니다. 현재 12개 이상 퍼블릭 체인과 17개 언어를 지원하며 전 세계 프로젝트를 돕습니다.
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I deploy my first project" data-icon="rocket-launch">Deploy your first project</button><button type="button" class="button secondary" data-action="ask" data-query="How do I set up a custom domain" data-icon="globe">Set up a custom domain</button><button type="button" class="button secondary" data-action="ask" data-query="How do I invite my team" data-icon="user-group">Invite your team</button>
+### 브랜드 배경
 
-***
+GTokenTool은 갑자기 생긴 도구가 아닙니다. 전신인 야공 커뮤니티가 오랫동안 온체인 도구와 사용자 지원을 해 왔고, 지금 플랫폼의 많은 기능은 커뮤니티의 실제 요구에서 나왔습니다. 2024년 팀은 쌓아 온 발행·운영 도구를 제품화해 GTokenTool 브랜드로 모았습니다. 고정 템플릿 컨트랙트, 브라우저에서 끝내는 조작, 한 플랫폼에서 체인을 바꾸는 방식입니다.
 
-{% hint style="success" icon="sparkles" %}
-**New: scheduled deploys and team-level audit logs.** Schedule deploys for any future date and review every action taken in your workspace.
+### 무엇을 해결하나요
 
-<a href="https://app.gitbook.com/s/euz6U9T9Ui1Un0dUKuuZ/" class="button secondary">See what's new</a>
-{% endhint %}
+토큰 발행, 풀 생성, LP 락, 에어드롭, 마켓 메이킹은 온체인 프로젝트라면 피할 수 없는 작업입니다. 전통적인 방식은 진입 장벽이 높고 단계가 많습니다. GTokenTool은 각 단계를 표준화합니다. 고정 템플릿 컨트랙트를 쓰고, 모든 조작은 브라우저에서 끝납니다.
 
-## Where to start
+### GTokenTool을 고르는 이유
 
-<table data-card-size="large" data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-rocket-launch" style="color:$primary;">:rocket-launch:</i></h4></td><td><h4>Getting started</h4></td><td>Set up your account and ship your first project in minutes.</td><td><a href="getting-started/getting-started.md">getting-started.md</a></td></tr><tr><td><h4><i class="fa-book" style="color:$primary;">:book:</i></h4></td><td><h4>Core concepts</h4></td><td>Understand workspaces, projects, and how permissions work.</td><td><a href="core-concepts/core-concepts.md">core-concepts.md</a></td></tr><tr><td><h4><i class="fa-graduation-cap" style="color:$primary;">:graduation-cap:</i></h4></td><td><h4>Guides</h4></td><td>Walkthroughs for common tasks like custom domains and automations.</td><td><a href="guides/guides.md">guides.md</a></td></tr><tr><td><h4><i class="fa-book-open" style="color:$primary;">:book-open:</i></h4></td><td><h4>Reference</h4></td><td>Detailed configuration options, limits, and terminology.</td><td><a href="reference/reference.md">reference.md</a></td></tr></tbody></table>
+* **코딩 불필요**: 파라미터를 채우고 버튼만 누르면 됩니다.
+* **멀티체인 원스톱**: EVM과 비-EVM 주요 체인을 한 플랫폼에서 전환합니다.
+* **전 과정 커버**: 발행뿐 아니라 유동성, 락, 일괄 분배, 시가총액 운영까지 갖춥니다.
+* **템플릿 컨트랙트**: 고정 템플릿을 사용하며 블록 탐색기에서 오픈소스 검증이 가능합니다.
+* **다국어**: 공식 사이트가 17개 언어를 지원합니다.
+* **요금 투명**: 기능별 서비스 요금이 페이지에 실시간으로 표시됩니다.
 
-## Popular tasks
+### 지원 체인
 
-<table data-view="cards"><thead><tr><th></th><th data-type="content-ref"></th><th data-type="content-ref"></th><th data-type="content-ref"></th></tr></thead><tbody><tr><td><h4>For builders</h4></td><td><a href="getting-started/quickstart.md">quickstart.md</a></td><td><a href="getting-started/your-first-project.md">your-first-project.md</a></td><td><a href="guides/custom-domains.md">custom-domains.md</a></td></tr><tr><td><h4>For admins</h4></td><td><a href="core-concepts/permissions.md">permissions.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td><td><a href="core-concepts/workspaces-and-projects.md">workspaces-and-projects.md</a></td></tr><tr><td><h4>For developers</h4></td><td><a href="guides/automations.md">automations.md</a></td><td><a href="reference/glossary.md">glossary.md</a></td><td><a href="reference/configuration.md">configuration.md</a></td></tr></tbody></table>
+* **EVM**: BSC, Ethereum, Arbitrum, Base, Core, OKB(X Layer), HECO, PEGO 등
+* **비-EVM**: TON, TRON, SUI, SOL
+* 목록에 없는 EVM 체인은 대부분 「Other EVM」으로 발행할 수 있습니다.
+
+### 전체 기능
+
+발행부터 운영까지 도구 목록은 이 섹션의 「기능 개요」를 보세요.
+
+### 공식 채널
+
+* 웹사이트: https://www.gtokentool.com
+* 문서: https://docs.gtokentool.com/ko
+* Telegram: https://t.me/gtokentool
+* X(Twitter): https://x.com/gtokentool
+* YouTube: https://www.youtube.com/@GTokenTool
+* GitHub: https://github.com/Gtokentool
+
+### 위험 고지
+
+암호화폐 가격은 크게 변동합니다. 토큰 발행과 거래에는 위험이 있으니 충분히 이해한 뒤 신중히 진행하세요. 서비스 요금은 각 기능 페이지의 실시간 표시를 따릅니다.
