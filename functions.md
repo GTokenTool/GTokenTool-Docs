@@ -1,6 +1,6 @@
 ---
 description: GTokenTool 把「发币 → 加池 → 锁仓 → 批量分发 → 市值运营」这条链上运营全流程，做成了现成工具：按链切换、即开即用。
-icon: eyes
+icon: list
 ---
 
 # 功能总览

@@ -1,5 +1,5 @@
 ---
-icon: face-laugh-beam
+icon: globe
 ---
 
 # 域名解析教程

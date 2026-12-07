@@ -1,6 +1,6 @@
 ---
 description: 本平台提供远低于市场均价的高质量区块链工具服务。
-icon: comment-dollar
+icon: coins
 ---
 
 # 服务费用

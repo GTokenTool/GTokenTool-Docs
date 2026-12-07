@@ -1,6 +1,6 @@
 ---
 description: 全网最详细的代币添加头像教程
-icon: face-hand-yawn
+icon: image
 ---
 
 # 代币怎么上头像logo？
@@ -32,10 +32,6 @@ Ave的代币logo和币种信息、社交媒体链接是一起申请的，目前�
 
 TP钱包的代币logo，需要通过他们官方的Github页面，按照他们的操作流程申请，并不是花钱就能搞定的。具体申请方法，可参照这篇文档：[https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-
-
-
-
 <figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption></figcaption></figure>
 
 <mark style="background-color:blue;">TP钱包logo</mark>
@@ -51,8 +47,6 @@ TP钱包的代币logo，需要通过他们官方的Github页面，按照他们�
 ## 3、Bitget 钱包的代币头像申请方法 <a href="#id-3bitget-qian-bao-de-dai-bi-tou-xiang-shen-qing-fang-fa" id="id-3bitget-qian-bao-de-dai-bi-tou-xiang-shen-qing-fang-fa"></a>
 
 Bitget钱包（原名：BK钱包）的代币头像，一般来说是通过他们的电脑端官网进行申请的，填写号相关信息，等着审核就行了。有时候会审核不通过，但一般来说都能成功。申请链接：[https://business.bitkeep.com/](https://business.bitkeep.com/)
-
-
 
 <figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption></figcaption></figure>
 

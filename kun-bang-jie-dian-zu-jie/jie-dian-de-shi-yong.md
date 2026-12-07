@@ -1,6 +1,6 @@
 ---
 hidden: true
-icon: '2'
+icon: plug
 ---
 
 # 节点的使用

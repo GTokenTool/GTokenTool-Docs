@@ -1,6 +1,6 @@
 ---
 description: GTokenTool官网：https://www.gtokentool.com
-icon: phone-arrow-up-right
+icon: envelope
 ---
 
 # 联系我们
@@ -13,7 +13,7 @@ icon: phone-arrow-up-right
 * **📺 YouTube (视频教程)**: [https://www.youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool)
 * **💻 Github (合约库)**: [https://github.com/GTokenTool](https://github.com/GTokenTool)
 
-### **🛡️ 安全防诈骗指南**&#x20;
+### **🛡️ 安全防诈骗指南**
 
 * **唯一官方社群**：仅认准 Telegram 官方群组 [https://t.me/gtokentool](https://t.me/gtokentool)，谨防仿冒群。
 * **管理员标识**：官方成员在群内均带有 **“管理员/Admin”** 标识。

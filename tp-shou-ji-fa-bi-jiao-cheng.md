@@ -1,6 +1,6 @@
 ---
 description: 全网最全的TP手机发币教程
-icon: phone-arrow-up-right
+icon: mobile-screen
 ---
 
 # TP手机发币教程

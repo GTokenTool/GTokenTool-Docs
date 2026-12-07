@@ -1,6 +1,6 @@
 ---
 description: 👋 如果你是第一次接触“发币”这个概念，请放轻松——看完这篇，你就能从“币圈小白”变成“发币专家”。
-icon: face-monocle
+icon: circle-question
 ---
 
 # 新人发币100问：打破壁垒，避开坑
