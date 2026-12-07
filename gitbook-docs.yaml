@@ -32,63 +32,54 @@ site:
       key: space-5
       title: 한국어 🇰🇷
       path: ko
-      draft: true
       content:
         directory: ./product-docs-1
     - type: space
       key: space-6
       title: Tiếng Việt 🇻🇳
       path: vi
-      draft: true
       content:
         directory: ./product-docs-2
     - type: space
       key: space-7
       title: Bahasa Indonesia 🇮🇩
       path: id
-      draft: true
       content:
         directory: ./product-docs-3
     - type: space
       key: space-8
       title: Español 🇪🇸
       path: es
-      draft: true
       content:
         directory: ./product-docs-4
     - type: space
       key: space-9
       title: Português 🇧🇷
       path: pt
-      draft: true
       content:
         directory: ./product-docs-5
     - type: space
       key: space-10
       title: Русский 🇷🇺
       path: ru
-      draft: true
       content:
         directory: ./product-docs-6
     - type: space
       key: space-11
       title: العربية 🇸🇦
       path: ar
-      draft: true
       content:
         directory: ./product-docs-7
     - type: space
       key: space-12
       title: Français 🇫🇷
       path: fr
-      draft: true
       content:
         directory: ./product-docs-8
     - type: space
       key: space-13
       title: Deutsch 🇩🇪
       path: de
-      draft: true
       content:
         directory: ./product-docs-9
     - type: space
