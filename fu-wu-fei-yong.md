@@ -5,9 +5,8 @@ icon: coins
 
 # 服务费用
 
-### **⚠️ 重要提示：**
+### \*_重要提示：价格时效性_：由于区块链网络波动，本页价格可能更新不及时。
 
-* **价格时效性**：由于区块链网络波动，本页价格可能更新不及时。
 * **最终标准**：所有费用的**最终解释权**和**准确数值**，请以**平台实时显示的收费为准**。
 * **官方来源**：GTokenTool 官网 ([https://www.gtokentool.com/](https://www.gtokentool.com/))
 
@@ -164,15 +163,15 @@ icon: coins
 
 * 创建代币：1
 
-### 🤝 连接 GTokenTool
+### 连接 GTokenTool
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

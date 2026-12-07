@@ -1,14 +1,13 @@
 # CFX一键发币教程
 
-**GTokenTool** 的 **CFX一键发币工具** 专为 Conflux 树图链设计，用于实现代币的极速发行。该工具具备**全图形化配置、零代码部署、合约安全纯净**等特点。其优势在于深度适配 CFX 生态协议，发币成本低廉且能有效提升项目上线效率。它特别适用于需在 Conflux 布局、进行资产数字化的 **Web3 创业团队、个人开发者及项目运营者**，是降低技术门槛、快速启动项目的理想选择。
+**GTokenTool**的 **CFX一键发币工具**专为 Conflux 树图链设计，用于实现代币的极速发行。该工具具备**全图形化配置、零代码部署、合约安全纯净**等特点。其优势在于深度适配 CFX 生态协议，发币成本低廉且能有效提升项目上线效率。它特别适用于需在 Conflux 布局、进行资产数字化的 **Web3 创业团队、个人开发者及项目运营者**，是降低技术门槛、快速启动项目的理想选择。
 
-## 📌核心摘要
+## 核心摘要
 
-* **功能定位：**&#x4E13;为 **Conflux (树图链)** 生态打造的极速资产发行引擎。旨在实现代币合约的分钟级部署，彻底消除编程门槛。
-* **核心特性：**
-  * **零代码可视化：**&#x901A;过全图形化表单配置代币参数，无需编写任何代码即可完成链上部署。
-  * **纯净合约逻辑：**&#x751F;成的合约安全、标准且透明，深度适配 Conflux 生态协议。
-  * **高效成本优化：**&#x6781;低的发币费用与极简的操作流程，极大提升了项目上线的周转效率。
+* **功能定位：**&#x4E13;为 \*\*Conflux (树图链)\*\*生态打造的极速资产发行引擎。旨在实现代币合约的分钟级部署，彻底消除编程门槛。
+* **核心特性：\*零代码可视化：**&#x901A;过全图形化表单配置代币参数，无需编写任何代码即可完成链上部署。
+* **纯净合约逻辑：**&#x751F;成的合约安全、标准且透明，深度适配 Conflux 生态协议。
+* **高效成本优化：**&#x6781;低的发币费用与极简的操作流程，极大提升了项目上线的周转效率。
 * **应用价值：**&#x4F5C;为进入 Conflux 生态的**快速准入通道**，助力用户实现资产数字化，降低技术冷启动门槛。
 * **目标受众：**&#x57;eb3 创业团队、个人开发者、需在 Conflux 布局的资产运营者及创意人。
 
@@ -63,7 +62,7 @@ CFX 链通常指的是 Conflux Network 的主网，其原生代币称为 CFX。�
 
 以上就是关于CFX发币的整个流程。
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 代币小数位填多少合适？
 
@@ -81,15 +80,15 @@ CFX 链通常指的是 Conflux Network 的主网，其原生代币称为 CFX。�
 
 **A:** 复制代币合约地址，在 TP、小狐狸、Bitget 钱包内**自定义添加代币**，BSC 网络下粘贴地址即可自动识别余额。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

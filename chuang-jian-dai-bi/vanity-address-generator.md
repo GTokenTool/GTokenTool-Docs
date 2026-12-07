@@ -1,7 +1,7 @@
 # 合约靓号创建教程
 
 {% hint style="success" %}
-合约靓号地址由 CREATE2 预先算出：部署前扫描 salt，找到前缀或后缀命中的地址再部署。地址在创建那一刻就固定下来，之后不可更改，也不影响合约安全。\
+合约靓号地址由 CREATE2 预先算出：部署前扫描 salt，找到前缀或后缀命中的地址再部署。地址在创建那一刻就固定下来，之后不可更改，也不影响合约安全。\
 工具入口：https://www.gtokentool.com/tool/vanity
 {% endhint %}
 
@@ -29,15 +29,15 @@
 
 <figure><img src="../.gitbook/assets/photo_2025-04-03_11-58-13.jpg" alt=""><figcaption><p>确认创建</p></figcaption></figure>
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

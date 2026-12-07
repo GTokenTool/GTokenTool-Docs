@@ -13,7 +13,7 @@ Sui钱包的安全性无可匹敌，采用了行业领先的加密技术，确�
 
 ## [使用浏览器插件](https://chromewebstore.google.com/search/sui?utm_source=ext_app_menu)
 
-此处示例使用`suiet`钱包，[点此安装](https://chromewebstore.google.com/detail/suiet-sui-wallet/khpkpbbcccdmmclmpigdgddabeilkdpd?utm_source=ext_app_menu)   ，也可选择其他钱包 如 [sui wallet](https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil?utm_source=ext_app_menu) ， [Martian Aptos](https://chromewebstore.google.com/detail/martian-aptos-sui-wallet/efbglgofoippbgcjepnhiblaibcnclgk?utm_source=ext_app_menu)  ，流程同理，如使用sui wallet 可参考下方 [手机端](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md#shi-yong-shou-ji-duan)使用。
+此处示例使用`suiet`钱包，[点此安装](https://chromewebstore.google.com/detail/suiet-sui-wallet/khpkpbbcccdmmclmpigdgddabeilkdpd?utm_source=ext_app_menu) ，也可选择其他钱包 如 [sui wallet](https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil?utm_source=ext_app_menu) ， [Martian Aptos](https://chromewebstore.google.com/detail/martian-aptos-sui-wallet/efbglgofoippbgcjepnhiblaibcnclgk?utm_source=ext_app_menu) ，流程同理，如使用sui wallet 可参考下方 [手机端](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md#shi-yong-shou-ji-duan)使用。
 
 **密码和助记词都需要安全保存，确保记录在安全的地方，密码将被用于解锁钱包，而助记词将被用于恢复钱包。**
 
@@ -37,15 +37,15 @@ Sui钱包的安全性无可匹敌，采用了行业领先的加密技术，确�
 
 <figure><img src="../.gitbook/assets/result (1).jpeg" alt=""><figcaption></figcaption></figure>
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

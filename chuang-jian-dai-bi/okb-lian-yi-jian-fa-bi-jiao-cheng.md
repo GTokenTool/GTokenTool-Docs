@@ -1,14 +1,13 @@
 # OKB链一键发币教程
 
-**GTokenTool** 的 **OKB一键发币工具** 专为 OKB Chain 设计，用于分钟级极速发行资产。该工具具备**合约标准、操作可视化、零代码门槛**等特点。其优势在于深度适配 OKB 生态规范，发币成本低且合约逻辑安全透明。它特别适用于需在 OKB 链上快速布局、进行资产建模或社区实验的 **Web3 创业者、开发者及项目运营团队**，是抢占 OKB 生态先机的高效利器。
+**GTokenTool**的 **OKB一键发币工具**专为 OKB Chain 设计，用于分钟级极速发行资产。该工具具备**合约标准、操作可视化、零代码门槛**等特点。其优势在于深度适配 OKB 生态规范，发币成本低且合约逻辑安全透明。它特别适用于需在 OKB 链上快速布局、进行资产建模或社区实验的 **Web3 创业者、开发者及项目运营团队**，是抢占 OKB 生态先机的高效利器。
 
-## 📌核心摘要
+## 核心摘要
 
-* **功能定位：**&#x9762;向 **OKB Chain** 的标准化资产发行工具。支持在 1 分钟内完成“零代码”代币合约部署。
-* **核心特性：**
-  * **生态深度适配：**&#x5408;约逻辑严格遵循 OKB 的底层协议规范，具备极强的审计适配性。
-  * **纯净安全架构：**&#x751F;成的合约简洁透明，支持无税设置，确保资产在 DEX 与钱包间的流转通畅无阻。
-  * **全图形化交互：**&#x901A;过表单化配置代替 Solidity 编程，极大降低了技术门槛与经济成本。
+* **功能定位：**&#x9762;向 **OKB Chain**的标准化资产发行工具。支持在 1 分钟内完成“零代码”代币合约部署。
+* **核心特性：\*生态深度适配：**&#x5408;约逻辑严格遵循 OKB 的底层协议规范，具备极强的审计适配性。
+* **纯净安全架构：**&#x751F;成的合约简洁透明，支持无税设置，确保资产在 DEX 与钱包间的流转通畅无阻。
+* **全图形化交互：**&#x901A;过表单化配置代替 Solidity 编程，极大降低了技术门槛与经济成本。
 * **应用价值：**&#x4F5C;为 Web3 项目的**极速入口**，助力团队快速实现资产建模与社区化运营，抢占链上生态先机。
 * **适用群体：**&#x57;eb3 初创团队、独立开发者、社区运营者及进行链上产品原型测试的项目方。
 
@@ -26,9 +25,7 @@ OKB链（OKB Chain）是基于OKX交易所生态系统发展的一种区块链�
 
 ## OKB链一键发币流程
 
-### **(1) 连接钱包**
-
-进入[GTokenTool](https://www.gtokentool.com/)，点击右上角选择，OKB链。
+### **(1) 连接钱包**进入[GTokenTool](https://www.gtokentool.com/)，点击右上角选择，OKB链。
 
 <figure><img src="../.gitbook/assets/Screenshot (1) (2).png" alt=""><figcaption><p>选择OKB链</p></figcaption></figure>
 
@@ -42,9 +39,7 @@ OKB链（OKB Chain）是基于OKX交易所生态系统发展的一种区块链�
 
 <figure><img src="https://docs.gtokentool.com/~gitbook/image?url=https%3A%2F%2F1523574308-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FaUD1j15UCzdjC6ftyzSr%252Fuploads%252Fk2Zoqt8s94sMn27ZHeJq%252F4.png%3Falt%3Dmedia%26token%3Dee266bc3-b1a4-4f09-a86d-6a988ce01408&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=3149d9b0&#x26;sv=2" alt=""><figcaption><p>钱包连接成功</p></figcaption></figure>
 
-### **(2) 填写您的OKB链代币信息**
-
-点击下面的链接进入OKB发币工具界面。
+### **(2) 填写您的OKB链代币信息**点击下面的链接进入OKB发币工具界面。
 
 发币工具：[https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)
 
@@ -69,9 +64,7 @@ OKB链（OKB Chain）是基于OKX交易所生态系统发展的一种区块链�
 
 填写完成后，点击“`创建`”。
 
-### **(3) 完成**OKB**发币流程**
-
-点击 “`确认创建`” ，在OKX Wallet或MetaMask钱包支付gas费，就完成了。
+### **(3) 完成**OKB**发币流程**点击 “`确认创建`” ，在OKX Wallet或MetaMask钱包支付gas费，就完成了。
 
 （注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
 
@@ -79,7 +72,7 @@ OKB链（OKB Chain）是基于OKX交易所生态系统发展的一种区块链�
 
 以上就是关于OKB链发币的整个流程。
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 代币小数位填多少合适？
 
@@ -97,15 +90,15 @@ OKB链（OKB Chain）是基于OKX交易所生态系统发展的一种区块链�
 
 **A:** 复制代币合约地址，在 TP、小狐狸、Bitget 钱包内**自定义添加代币**，BSC 网络下粘贴地址即可自动识别余额。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

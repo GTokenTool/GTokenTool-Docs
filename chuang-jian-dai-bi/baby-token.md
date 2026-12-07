@@ -4,15 +4,14 @@ description: 按持币份额分配交易手续费 / 项目收益的分红型代�
 
 # 持币分红代币
 
-**GTokenTool** 的 **创建持币分红代币** 工具主要用于发行具备自动奖励机制的资产，通过交易税收向持有者分配主流代币。该工具具备**分红币种可选、门槛灵活配置、链上自动派发**等特点。其优势在于通过内生收益模型显著提升持币信心，通过利益共享凝聚社区共识。它特别适用于需建立强社区纽带、追求长期共赢的 **Web3 初创项目、DAO 组织及模因币运营团队**，是构建忠诚生态的利器。
+**GTokenTool**的 **创建持币分红代币**工具主要用于发行具备自动奖励机制的资产，通过交易税收向持有者分配主流代币。该工具具备**分红币种可选、门槛灵活配置、链上自动派发**等特点。其优势在于通过内生收益模型显著提升持币信心，通过利益共享凝聚社区共识。它特别适用于需建立强社区纽带、追求长期共赢的 **Web3 初创项目、DAO 组织及模因币运营团队**，是构建忠诚生态的利器。
 
 ## 核心摘要
 
 * **功能定位：**&#x4E00;站式自动化收益分配代币发行工具。支持用户发行能够根据持币比例，自动向持有者分发主流代币奖励（如 USDT、BNB 等）的资产。
-* **技术特性：**
-  * **分红币种自定义：**&#x652F;持自由选择分红的奖励代币类型，满足多样化的激励需求。
-  * **智能分发阈值：**&#x53EF;配置起分门槛与持有量要求，确保分红机制的公平性与灵活性。
-  * **全自动链上派发：**&#x5185;置自动化执行逻辑，无需手动操作即可实现收益的实时或定期链上发放。
+* **技术特性：\*分红币种自定义：**&#x652F;持自由选择分红的奖励代币类型，满足多样化的激励需求。
+* **智能分发阈值：**&#x53EF;配置起分门槛与持有量要求，确保分红机制的公平性与灵活性。
+* **全自动链上派发：**&#x5185;置自动化执行逻辑，无需手动操作即可实现收益的实时或定期链上发放。
 * **应用价值：**&#x901A;过构建内生性的被动收益模型，将项目增长红利直接回馈给支持者，从而显著提升持币信心并降低资产抛压。
 * **目标受众：**&#x9700;建立强利益绑定关系的 Web3 初创项目、追求高度凝聚力的 DAO 组织，以及希望通过分红机制吸引长期持有者的模因币（Meme）运营团队。
 
@@ -107,7 +106,7 @@ description: 按持币份额分配交易手续费 / 项目收益的分红型代�
 
 代币创建完成之后，只能转账，还不能交易。要想使代币可以交易，需要前往PancakeSwap创建一个流动性资金池才可以。教程：[https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity](https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity)
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 持币分红代币是什么原理？
 
@@ -129,15 +128,15 @@ description: 按持币份额分配交易手续费 / 项目收益的分红型代�
 
 **A:** 和普通代币完全一致，可正常添加流动性、设置交易税率、上线去中心化交易所。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

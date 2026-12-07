@@ -12,9 +12,7 @@ description: 全网最全的ERC20一键发币教程
 
 提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
 
-### **(1) 连接钱包**
-
-进入[GTokenTool](https://www.gtokentool.com)，点击右上角选择，ETH链。
+### **(1) 连接钱包**进入[GTokenTool](https://www.gtokentool.com)，点击右上角选择，ETH链。
 
 <figure><img src="../.gitbook/assets/1 (7).png" alt=""><figcaption><p>选择ETH链</p></figcaption></figure>
 
@@ -26,9 +24,7 @@ description: 全网最全的ERC20一键发币教程
 
 <figure><img src="../.gitbook/assets/4 (4).png" alt=""><figcaption><p>连接钱包成功</p></figcaption></figure>
 
-### **(2) 填写您的代币信息**
-
-点击下面的链接进入ERC20发币工具界面。
+### **(2) 填写您的代币信息**点击下面的链接进入ERC20发币工具界面。
 
 发币工具：[https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)
 
@@ -53,9 +49,7 @@ description: 全网最全的ERC20一键发币教程
 
 填写完成后，点击“`创建`”。
 
-### **(3) 完成ERC20发币流程**
-
-点击 “`确认创建`” ，在小狐狸钱包支付gas费，就完成了。
+### **(3) 完成ERC20发币流程**点击 “`确认创建`” ，在小狐狸钱包支付gas费，就完成了。
 
 （注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
 
@@ -63,7 +57,7 @@ description: 全网最全的ERC20一键发币教程
 
 以上就是关于ERC20发币的整个流程。
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是以太坊区块链以及什么是 ERC20 代币？
 
@@ -75,15 +69,15 @@ description: 全网最全的ERC20一键发币教程
 
 GTokenTool 是一款代币生成器，只需定义各种参数即可轻松创建代币：名称、符号、总供应量和其他可自定义功能。这就像填写表格一样简单，然后代币生成器会为您生成智能合约代码。智能合约会自动部署到以太坊区块链上，以成功发行您的数字资产。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

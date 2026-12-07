@@ -12,13 +12,12 @@ icon: recycle
 <mark style="color:green;">全网最低</mark> <mark style="color:green;">**GAS费用**</mark><mark style="color:green;">，服务费仅</mark> <mark style="color:green;">**5%**</mark><mark style="color:green;">， 分享赚钱还可获得</mark><mark style="color:green;">**30%**</mark><mark style="color:green;">服务费。</mark>
 {% endhint %}
 
-## 📌 核心摘要
+## 核心摘要
 
 * **功能定位：**&#x53;olana 生态高效的**链上空间释放与资金回笼方案**。旨在通过批量关闭（Close Account）冗余的代币账户（ATA）或销毁无价值 NFT，强制赎回锁定的 SOL 租金。
-* **技术特性：**
-  * **多账户并行处理：**&#x652F;持全量扫描钱包内的“僵尸账户”，实现跨资产类别的批量化一键清算。
-  * **即时资产变现：**&#x901A;过原子交易指令，将散落在各合约账户中的微量租金聚合返还至主钱包。
-  * **经济成本优化：**&#x7EF4;持全网最低的 GAS 消耗，服务费仅 **5%**，并配合 **30% 的邀请返佣**机制。
+* **技术特性：\*多账户并行处理：**&#x652F;持全量扫描钱包内的“僵尸账户”，实现跨资产类别的批量化一键清算。
+* **即时资产变现：**&#x901A;过原子交易指令，将散落在各合约账户中的微量租金聚合返还至主钱包。
+* **经济成本优化：**&#x7EF4;持全网最低的 GAS 消耗，服务费仅 **5%**，并配合 **30% 的邀请返佣**机制。
 * **应用价值：**&#x5927;幅提升钱包的整洁度与资金周转率，将原本不可用的链上“存储押金”转化为可流动的资产，是**链上环境治理与成本回收的专业工具**。
 * **目标受众：**&#x9700;处理大量空投残留账户的项目方、拥有成百上千个小额账户的资深玩家及寻求资金利用率最大化的 Solana 用户。
 
@@ -47,9 +46,8 @@ Solana批量租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/ba
 ### 2. 导入需要执行回收的钱包
 
 {% hint style="warning" %}
-**特别说明：**
+**特别说明：**\* 私钥仅在本地计算并签名交易，但Web3仍存在很多不确定因素；
 
-* 私钥仅在本地计算并签名交易，但Web3仍存在很多不确定因素；
 * GTokenTool诚挚建议您在使用涉及私钥的功能后，及时更换钱包；
 * 切勿因嫌麻烦而忽视安全问题，以免造成不必要的损失。
 {% endhint %}
@@ -95,17 +93,10 @@ Solana批量租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/ba
 <figure><img src="../../.gitbook/assets/Snipaste_2026-01-28_13-24-00.png" alt=""><figcaption><p>刷新钱包</p></figcaption></figure>
 
 {% hint style="danger" %}
-**提醒：**
-
-1. 保护私钥：GTokenTool只在本地计算并用于签署交易，绝不收集或上传您的私钥或敏感信息。
-2. 如果回收所有账户，所有代币都将被销毁，无法撤销。请确保代币已经没有价值!
-3. 回收的SOL是通过关闭存储该代币的帐户来实现的，无论帐户持有1个还是100000个代币，回收金额都是相同的。
-4. 预估可收回金额可能与实际回收的金额有所差异，请以交易执行后的实际结果为准。
-5. 每个地址需0.00001 GAS，余额大于0.001 SOL才能回收，<mark style="color:red;">推荐使用代付钱包，所有GAS由代付钱包支付。</mark>
-6. 接收地址，推荐地址余额必须大于0.001 SOL，否则会回收失败。
+\*\*提醒：\*\*1. 保护私钥：GTokenTool只在本地计算并用于签署交易，绝不收集或上传您的私钥或敏感信息。 2. 如果回收所有账户，所有代币都将被销毁，无法撤销。请确保代币已经没有价值! 3. 回收的SOL是通过关闭存储该代币的帐户来实现的，无论帐户持有1个还是100000个代币，回收金额都是相同的。 4. 预估可收回金额可能与实际回收的金额有所差异，请以交易执行后的实际结果为准。 5. 每个地址需0.00001 GAS，余额大于0.001 SOL才能回收，<mark style="color:red;">推荐使用代付钱包，所有GAS由代付钱包支付。</mark> 6. 接收地址，推荐地址余额必须大于0.001 SOL，否则会回收失败。
 {% endhint %}
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 可以回收哪些账户类型？
 
@@ -123,15 +114,15 @@ Solana批量租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/ba
 
 **A:** 支持。你可以批量导入多个钱包，统一执行账户扫描和回收操作。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -5,9 +5,9 @@ icon: clock-rotate-left
 
 # Solana批量归集教程
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（Solana生态）**：专为 **Solana** 区块链设计的高效资金管理工具，针对拥有多个分散钱包的用户（如项目方、空投猎人、做市商）提供资金回收解决方案。
+* **平台背景（Solana生态）**：专为 **Solana**区块链设计的高效资金管理工具，针对拥有多个分散钱包的用户（如项目方、空投猎人、做市商）提供资金回收解决方案。
 * **核心功能（多对一归集）**：支持**将多个钱包或账户中的零散资金（SOL/SPL代币）集中转移到一个指定的主钱包**。通过自动化批量操作，替代繁琐的手动转账，实现资金的快速回笼。
 * **战略价值（提升效率与安全）**：旨在**提高资金管理的效率和安全性**。通过归集，用户可以统一管理资产，减少分散钱包的维护成本与安全风险，是 Solana 链上资金盘点的必备工具。
 
@@ -68,7 +68,7 @@ _<mark style="color:purple;">**点击归集会让你确认收款地址，链上�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-24-51.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 为什么会归集失败？
 
@@ -90,15 +90,15 @@ _<mark style="color:purple;">**点击归集会让你确认收款地址，链上�
 
 **A:** 可以。你可手动输入接收地址。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

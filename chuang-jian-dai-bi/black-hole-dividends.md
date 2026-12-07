@@ -4,7 +4,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 
 # 黑洞分红代币发币教程
 
-## 📺黑洞分红视频教程
+## 黑洞分红视频教程
 
 {% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
 
@@ -105,7 +105,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 
 代币创建完成之后，只能转账，还不能交易。要想使代币可以交易，需要前往PancakeSwap创建一个流动性资金池才可以。教程：[https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity](https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity)
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是 BSC 黑洞分红代币？
 
@@ -125,7 +125,7 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 
 ### Q: 税费如何分配？
 
-**A: 营销手续费：**&#x4EA4;易中指定额度的代币将会自动转入营销钱包中, 用于项目方做其他营销；**销毁手续费：**&#x4EA4;易中指定额度的代币将会被打入黑洞地址, 变相实现通缩机制；**回流手续费：**&#x4EA4;易中指定额度的代币将会自动添加到流动池内, 保证交易始终存在流动性；**黑洞分红手续费:** 交易中指定额度的代币, 用来购买分红代币, 并发送给持有者。
+**A: 营销手续费：**&#x4EA4;易中指定额度的代币将会自动转入营销钱包中, 用于项目方做其他营销；**销毁手续费：**&#x4EA4;易中指定额度的代币将会被打入黑洞地址, 变相实现通缩机制；**回流手续费：**&#x4EA4;易中指定额度的代币将会自动添加到流动池内, 保证交易始终存在流动性；\*\*黑洞分红手续费:\*\*交易中指定额度的代币, 用来购买分红代币, 并发送给持有者。
 
 ### Q: 可以更换分红币种吗？
 
@@ -139,15 +139,15 @@ description: 交易手续费打入黑洞地址销毁，间接为持币者分红�
 
 **A:** 可设置黑洞分红阈值，也可设置分红时间（默认一小时）。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

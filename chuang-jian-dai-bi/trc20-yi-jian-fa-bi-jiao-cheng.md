@@ -36,29 +36,29 @@ TRC20发币官网 [https://tron.gtokentool.com/](https://tron.gtokentool.com/)
 
 确认信息之后，点击"`确认创建`"按钮，之后会跳出钱包提示，点击去"`确认`"支付费用，即可完成创建。
 
-## ❓常见问题 FAQ <a href="#chang-jian-wen-ti-jie-da" id="chang-jian-wen-ti-jie-da"></a>
+## 常见问题 FAQ <a href="#chang-jian-wen-ti-jie-da" id="chang-jian-wen-ti-jie-da"></a>
 
 ### Q: 能解释一下税部分的设置吗？
 
-**A:** 税设置是针对 **`买卖`** 、 **`转账`** 操作收取的，营销税就是进入营销地址的，销毁税就是进入黑洞地址的。
+**A:** 税设置是针对 **`买卖`**、 \*\*`转账`\*\*操作收取的，营销税就是进入营销地址的，销毁税就是进入黑洞地址的。
 
 ### Q: 可以单独设置买的税和卖的税不同吗？比如（买营销：1%，卖营销：2%）？
 
-**A:** 不可以，本版本 **`买卖`** 、 **`转账`** ，都是相同的，无法拆开，如需要设置不同，可以使用其他版本 如（V2，V3，版本发币）
+**A:** 不可以，本版本 **`买卖`**、 **`转账`**，都是相同的，无法拆开，如需要设置不同，可以使用其他版本 如（V2，V3，版本发币）
 
 ### Q: 这个版本为什么没有swap平台可以选择？
 
-**A:** 这个版本税的回流都是本币计算，所以你可以用任何 **`swap`** 添加池子，可以用任何 **`交易对`** 添加池子。
+**A:** 这个版本税的回流都是本币计算，所以你可以用任何 \*\*`swap`\*\*添加池子，可以用任何 \*\*`交易对`\*\*添加池子。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

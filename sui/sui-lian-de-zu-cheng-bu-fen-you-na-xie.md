@@ -29,20 +29,20 @@ Sui使用委托权益证明（DPoS）共识机制来验证链上的交易块。�
 
 Sui有几个网络可用，每个网络都具有不同的用途。
 
-* **Mainnet：** 处理生产交易块的网络。当你交易SUI或最终基于法定货币的NFT时，你是在Sui的Mainnet网络上进行的。
-* **Testnet：** 作为一个分阶段网络，提供质量保证，确保对Sui的任何计划更改不会对性能产生不利影响。开发人员可以使用此网络在将其代码投入生产之前测试其代码。
-* **Devnet：** 一个更不稳定的网络，用于开发新功能。开发人员可以利用此网络编写针对Sui最新计划功能的代码。
-* **Localnet：** 你可以在本地计算机上运行Sui网络。在受控制的环境中，使用本地网络进行开发提供了一种优化的工作流程。
+* \*\*Mainnet：\*\*处理生产交易块的网络。当你交易SUI或最终基于法定货币的NFT时，你是在Sui的Mainnet网络上进行的。
+* \*\*Testnet：\*\*作为一个分阶段网络，提供质量保证，确保对Sui的任何计划更改不会对性能产生不利影响。开发人员可以使用此网络在将其代码投入生产之前测试其代码。
+* \*\*Devnet：\*\*一个更不稳定的网络，用于开发新功能。开发人员可以利用此网络编写针对Sui最新计划功能的代码。
+* \*\*Localnet：\*\*你可以在本地计算机上运行Sui网络。在受控制的环境中，使用本地网络进行开发提供了一种优化的工作流程。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

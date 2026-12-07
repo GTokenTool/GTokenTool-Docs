@@ -95,37 +95,27 @@ PancakeSwap的诞生源于Uniswap的成功。Uniswap是以太坊生态系统中�
 
 <figure><img src="../.gitbook/assets/24.jpg" alt=""><figcaption></figcaption></figure>
 
-## ❓常见问题 FAQ <a href="#id-4-xiang-guan-wen-da" id="id-4-xiang-guan-wen-da"></a>
+## 常见问题 FAQ <a href="#id-4-xiang-guan-wen-da" id="id-4-xiang-guan-wen-da"></a>
 
-### **Q: 第一次加池要加多少币？加多少钱？**
+### **Q: 第一次加池要加多少币？加多少钱？A:** 没有要求，可以根据你的代币经济学和价格需求，添加适当比例的代币。一般来说，要求池子尽量大于300U或1个BNB。
 
-**A:** 没有要求，可以根据你的代币经济学和价格需求，添加适当比例的代币。一般来说，要求池子尽量大于300U或1个BNB。
+### **Q: 交易时提示流动性不足，是什么意思？A:** 说明池子里的流动性不够。薄饼有规定，单次交易的数量/金额，一般不能超过池子里的25%。假设你池子里有100U和100个币，如果你买币，不能买超过25个。如果你卖币，也不能卖超过25U。以此类推，池子越大，交易越顺畅。
 
-### **Q: 交易时提示流动性不足，是什么意思？**
+### **Q: 撤池子能把别人加的池子撤走吗？A:** 不能。撤池子，只能撤出自己的流动性比例。假设自始至终只有你一个人加池子，那你撤出100%，就可以把池子全撤走。假设也有其他人在加池子，那他们的流动性你是撤不走的。
 
-**A:** 说明池子里的流动性不够。薄饼有规定，单次交易的数量/金额，一般不能超过池子里的25%。假设你池子里有100U和100个币，如果你买币，不能买超过25个。如果你卖币，也不能卖超过25U。以此类推，池子越大，交易越顺畅。
+### **Q: 能不能直接往池子里转币？A: 坚决不能。**&#x5982;果你想让池子变大，只能在薄饼以添加流动性的方式增大池子，千万不能直接往池子地址里转币，不然会被套利机器人把池子掏走。
 
-### **Q: 撤池子能把别人加的池子撤走吗？**
+### **Q: V2和V3有什么区别？A:** 带功能/机制的币，只能加V2。目前V3的池子只支持标准币。
 
-**A:** 不能。撤池子，只能撤出自己的流动性比例。假设自始至终只有你一个人加池子，那你撤出100%，就可以把池子全撤走。假设也有其他人在加池子，那他们的流动性你是撤不走的。
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-### **Q: 能不能直接往池子里转币？**
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-**A: 坚决不能。**&#x5982;果你想让池子变大，只能在薄饼以添加流动性的方式增大池子，千万不能直接往池子地址里转币，不然会被套利机器人把池子掏走。
-
-### **Q: V2和V3有什么区别？**
-
-**A:** 带功能/机制的币，只能加V2。目前V3的池子只支持标准币。
-
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

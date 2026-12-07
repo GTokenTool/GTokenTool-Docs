@@ -6,16 +6,14 @@ icon: rocket
 # Letsbonk发币并捆绑买入教程
 
 {% hint style="success" %}
-**Letsbonk创建代币并捆绑买入 | 批量交易 | 抢得交易先机｜全网最低费用**
-
-创建代币的同时进行代币买入操作，有效简化交易流程并加速市场参与，快人一步，抢得先机，从而更早获得潜在的收益。
+**Letsbonk创建代币并捆绑买入 | 批量交易 | 抢得交易先机｜全网最低费用**创建代币的同时进行代币买入操作，有效简化交易流程并加速市场参与，快人一步，抢得先机，从而更早获得潜在的收益。
 
 [立即体验-->>](https://sol.gtokentool.com/zh-CN/pump/letsbonk)
 {% endhint %}
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（权威背书）**：基于 **Letsbonk.fun** 平台，这是一个由 Solana 知名迷因币 **BONK** 与去中心化交易所 **Raydium** 联合开发的 Launchpad，旨在提供透明、公平的代币发行环境。
+* **平台背景（权威背书）**：基于 **Letsbonk.fun**平台，这是一个由 Solana 知名迷因币 **BONK**与去中心化交易所 **Raydium**联合开发的 Launchpad，旨在提供透明、公平的代币发行环境。
 * **核心功能（发买一体）**：提供**发币与捆绑买入**的原子化操作工具。允许用户在创建代币的同一笔交易中完成首批筹码的购买，极大简化流程并确立初始持仓优势。
 * **技术优势（速度与成本）**：支持**批量交易**处理，确保在代币生成的瞬间抢得交易先机。同时主打**全网最低费用**，在保证速度的前提下最大化用户的潜在收益。
 
@@ -88,7 +86,7 @@ Letsbonk（每个 0.03 SOL）最多导入 12 个钱包，发币前请确保每�
 此功能实现依赖于 Jito 的捆绑功能。由于网络环境、Jito节点、RPC节点和区块处理引擎的复杂影响，该功能可能面临较高的失败率。 若操作失败，不会开盘成功也不会产生任何费用，请尝试更换RPC节点，区块处理引擎，增加Jito的小费(建议0.01 SOL)，并考虑在链上活跃度较低的时段再次尝试。
 {% endhint %}
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是 LetsBonk 创建并买入功能？
 
@@ -102,15 +100,15 @@ Letsbonk（每个 0.03 SOL）最多导入 12 个钱包，发币前请确保每�
 
 **A:** 创建成功后，代币会自动转入您的钱包，可在钱包或 Solana 区块浏览器中查看。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

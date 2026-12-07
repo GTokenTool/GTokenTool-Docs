@@ -5,13 +5,12 @@ icon: circle-minus
 
 # Solana燃烧流动性池教程
 
-## 📌 核心摘要
+## 核心摘要
 
 * **功能定位：**&#x53;olana 生态高效的**流动性风险控制与信用增强工具**。支持项目方通过永久销毁（Burn）流动性代币（LP Tokens），向市场传递“永不撤池”的强有力安全信号。
-* **技术特性：**
-  * **极致极简交互：**&#x9488;对 Raydium 等主流 DEX 进行深度适配，将复杂的链上燃烧指令简化为一键式操作，极大提升管理效率。
-  * **实时上链存证：**&#x786E;保每一笔流动性销毁操作均在区块浏览器可查，为项目提供不可篡改的“去中心化信任背书”。
-  * **策略动态调整：**&#x52A9;项目方快速调整流动性深度，优化资产通缩逻辑，提升链上代币的持有信心。
+* **技术特性：\*极致极简交互：**&#x9488;对 Raydium 等主流 DEX 进行深度适配，将复杂的链上燃烧指令简化为一键式操作，极大提升管理效率。
+* **实时上链存证：**&#x786E;保每一笔流动性销毁操作均在区块浏览器可查，为项目提供不可篡改的“去中心化信任背书”。
+* **策略动态调整：**&#x52A9;项目方快速调整流动性深度，优化资产通缩逻辑，提升链上代币的持有信心。
 * **应用价值：**&#x901A;过锁定底池流动性，有效规避 Rug Pull 风险担忧，是**项目建立社区共识与长效运营**的核心基础设施。
 * **目标受众：**&#x9700;进行流动性锁定的 Solana 项目方、追求极致透明度的运营团队以及寻求安全资产评估的资深投资者。
 
@@ -52,7 +51,7 @@ icon: circle-minus
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_12-00-38.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是燃烧流动性？
 
@@ -84,17 +83,17 @@ icon: circle-minus
 
 ### Q: 燃烧会影响价格吗？
 
-**A:** **不直接影响**。但**锁仓利好**常提升市场信心。
+**A:不直接影响**。但**锁仓利好**常提升市场信心。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -13,9 +13,9 @@ icon: inbox
 <mark style="color:blue;">旨在为用户提供便捷、高效的代币买入体验。利用Jito技术，实现快速批量捆绑卖入，确保交易过程顺畅无阻。</mark>
 {% endhint %}
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（Pump.fun生态）**：专为 **Pump.fun** 平台设计的高效建仓工具，针对该平台独特的联合曲线机制，提供多地址批量买入策略支持。
+* **平台背景（Pump.fun生态）**：专为 **Pump.fun**平台设计的高效建仓工具，针对该平台独特的联合曲线机制，提供多地址批量买入策略支持。
 * **核心功能（多地址捆绑拉盘）**：支持**10个地址**同时进行批量买入，所有交易捆绑在同一区块内成交。通过分散地址同时快速拉盘，实现筹码的高效收集与价格推动。
 * **技术优势（Jito加速）**：底层集成 **Jito 技术**，通过快速批量捆绑交易，有效规避网络拥堵与交易失败风险，确保在 Pump 交易过程中的畅通无阻，从而**实现利润最大化**。
 
@@ -97,9 +97,7 @@ Pump多地址捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpBuy](http
 * 官方不索要私钥：GTokenTool绝不会要求您提供私钥信息，请保持警惕。
 {% endhint %}
 
-## **❓常见问题 FAQ**
-
-### Q: 什么是一键买入功能？
+## **常见问题 FAQ**### Q: 什么是一键买入功能？
 
 **A:** 一键买入是指一次性打包多个地址或交易指令，统一发送买入请求，提高效率和优先级。
 
@@ -119,15 +117,15 @@ Pump多地址捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpBuy](http
 
 **A:** 较普通交易略高，但在抢跑场景中通常成本远低于收益。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

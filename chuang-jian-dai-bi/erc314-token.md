@@ -4,7 +4,7 @@ description: 席卷全球创新玩法、无需swap即可兑换、交易冷却防
 
 # ERC314代币
 
-## 📺视频教程
+## 视频教程
 
 {% embed url="https://youtu.be/EJruZv9vP_w" %}
 
@@ -27,7 +27,7 @@ description: 席卷全球创新玩法、无需swap即可兑换、交易冷却防
 
 注：公链默认为钱包所在的公链。
 
-完成后，会看到您的  “钱包地址” ，如下图：
+完成后，会看到您的 “钱包地址” ，如下图：
 
 <figure><img src="https://lh7-us.googleusercontent.com/2gNL5Tmk66SC-5n-yP0q19PqA9mMByVVBFVPL06RtlpuPGp4dEzc1c7pNFsAV9SFE-9jfi-XGST3CXL4XZ524Jd2rHHPLsjaObZ-2doNmmVO4DZvMmjZDrlrcwKdYdLDnH4a9hUHSpjFIUreeHG3dF4" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
 
@@ -58,7 +58,7 @@ description: 席卷全球创新玩法、无需swap即可兑换、交易冷却防
 
 输入完成后，点击“`创建代币`”并支付gas费，就完成了。
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 为什么能转账不能交易？
 
@@ -84,15 +84,15 @@ description: 席卷全球创新玩法、无需swap即可兑换、交易冷却防
 
 **A:** 由于ave有延迟，加池子之后，需要交易数笔，才能显示K线。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -5,15 +5,14 @@ icon: upload
 
 # FOUR一键卖出教程
 
-**GTokenTool** 的 **FOUR一键卖出工具** 专为 FourMeme 生态设计，旨在协助用户实现资产的极速清仓。该工具具备**全币种覆盖、毫秒级响应、一键授权卖出**等特点。其优势在于能彻底告别手动操作的延迟，在波动剧烈的市场中锁定利润或及时止损。它特别适用于追求极致操作时效的 **Web3 活跃交易员、Meme 玩家及项目运营团队**，是玩家在复杂链上博弈中立于不败之地的必备效率利器。
+**GTokenTool**的 **FOUR一键卖出工具**专为 FourMeme 生态设计，旨在协助用户实现资产的极速清仓。该工具具备**全币种覆盖、毫秒级响应、一键授权卖出**等特点。其优势在于能彻底告别手动操作的延迟，在波动剧烈的市场中锁定利润或及时止损。它特别适用于追求极致操作时效的 **Web3 活跃交易员、Meme 玩家及项目运营团队**，是玩家在复杂链上博弈中立于不败之地的必备效率利器。
 
-## 📌 核心摘要
+## 核心摘要
 
-* **功能定位：**&#x4E13;为 **FourMeme** 玩家打造的**资产极速止盈止损引擎**。支持通过多个钱包地址同步执行卖出指令，实现大额持仓的平稳、快速退出。
-* **技术特性：**
-  * **多地址同步抛售：**&#x652F;持一键控制多个关联地址同步卖出，有效分散交易压力，规避单笔大额交易对币价造成的剧烈冲击（Price Impact）。
-  * **毫秒级响应机制：**&#x9488;对波动剧烈的 Meme 市场优化，提供极速的链上交互响应，确保在目标价位精准执行。
-  * **自定义卖出配置：**&#x652F;持自主设定卖出数量与比例，助力用户灵活实施分批止盈或全量清仓策略。
+* **功能定位：**&#x4E13;为 **FourMeme**玩家打造的**资产极速止盈止损引擎**。支持通过多个钱包地址同步执行卖出指令，实现大额持仓的平稳、快速退出。
+* **技术特性：\*多地址同步抛售：**&#x652F;持一键控制多个关联地址同步卖出，有效分散交易压力，规避单笔大额交易对币价造成的剧烈冲击（Price Impact）。
+* **毫秒级响应机制：**&#x9488;对波动剧烈的 Meme 市场优化，提供极速的链上交互响应，确保在目标价位精准执行。
+* **自定义卖出配置：**&#x652F;持自主设定卖出数量与比例，助力用户灵活实施分批止盈或全量清仓策略。
 * **用户价值：**&#x5F7B;底终结了手动逐个切换钱包、重复授权卖出的低效模式。通过**自动化、捆绑式**的操作，助您在分秒必争的行情波动中锁住利润，显著提升交易成功率。
 * **适用群体：**&#x8FFD;求极致操作时效的 **Web3 活跃交易员**、深度参与 FourMeme 生态的 **Meme 玩家**，以及需管理多个持仓地址的**项目运营团队**。
 
@@ -64,7 +63,7 @@ icon: upload
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-04-07_14-25-23.png" alt=""><figcaption><p>确认交易</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是多地址捆绑卖出？
 
@@ -82,15 +81,15 @@ icon: upload
 
 **A:** 支持。你可以为不同钱包单独设定卖出金额，也可以统一设定同样的卖出数额。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

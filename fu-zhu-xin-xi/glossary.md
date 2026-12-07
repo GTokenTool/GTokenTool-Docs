@@ -10,7 +10,7 @@ icon: book-open
 这些网络的底层逻辑与交互方式基本一致，你只需根据实际使用的链，替换对应的网络配置与原生代币，即可按本文档说明来理解这些概念和基础涵义。
 {% endhint %}
 
-### 🎯基础概念
+### 基础概念
 
 | 术语                          | 描述                                  |
 | --------------------------- | ----------------------------------- |
@@ -23,7 +23,7 @@ icon: book-open
 | 确认数                         | 后续新增区块数量，确认越多越安全。                   |
 | EOA / 合约账户                  | 外部账户由私钥控制；合约账户由代码控制。                |
 
-### 🔔 代币与标准
+### 代币与标准
 
 | 术语                 | 描述                                                |
 | ------------------ | ------------------------------------------------- |
@@ -36,7 +36,7 @@ icon: book-open
 | BEP-95（手续费燃烧）      | 网络层将部分 Gas 费用实时销毁，形成 BNB 的通缩机制（与代币合约无关）。          |
 | Tokenomics         | 税率、分配、解锁等代币经济设计。                                  |
 
-### 💹 交易与授权
+### 交易与授权
 
 | 术语                         | 描述                          |
 | -------------------------- | --------------------------- |
@@ -47,7 +47,7 @@ icon: book-open
 | Revert（回退）                 | 执行失败但仍消耗 Gas。               |
 | Batch/Multicall（批量调用）      | 一次性执行多步操作。                  |
 
-### 🔄 DEX 与流动性（AMM）
+### DEX 与流动性（AMM）
 
 | 术语                    | 描述                             |
 | --------------------- | ------------------------------ |
@@ -59,7 +59,7 @@ icon: book-open
 | 价格影响（Price Impact）    | 你的下单规模对池子价格的即时冲击；影响越大，成交越偏离预期。 |
 | 无常损失（IL）              | 做市相对单持的潜在损失。                   |
 
-### 🛡️ 安全必读
+### 安全必读
 
 | 术语                           | 描述                                            |
 | ---------------------------- | --------------------------------------------- |
@@ -74,23 +74,22 @@ icon: book-open
 | 空投/尘埃攻击（Airdrop/Dusting）     | 陌生代币小额转入诱导你交互或授权，不要与来源不明的代币交互或授权。             |
 
 {% hint style="info" %}
-**最小自查清单：**
+**最小自查清单：**\* 合约是否已验证？
 
-* 合约是否已验证？
 * 权限是否可改税/黑名单/暂停/增发？
 * LP是否锁仓？
 * 是否多签+时间锁？
 {% endhint %}
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

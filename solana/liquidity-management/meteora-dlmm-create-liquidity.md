@@ -4,15 +4,14 @@ icon: layer-group
 
 # Meteora DLMM 创建流动性教程
 
-**GTokenTool** 的 **Solana Meteora DLMM 创建流动性** 工具专为 **Meteora** 设计，用于精准部署动态流动性。该工具具备**Bin 级区间自定义、多种波动率策略选择、极高资金效率**等特点。其优势在于能通过集中流动性获取更高手续费收益，并有效降低交易滑点。它特别适用于追求极致收益、需灵活管理动态头寸的 **Solana 专业做市商、流动性提供者及进阶 DeFi 玩家**，是精准管理资本的专业利器。
+**GTokenTool**的 **Solana Meteora DLMM 创建流动性**工具专为 **Meteora**设计，用于精准部署动态流动性。该工具具备**Bin 级区间自定义、多种波动率策略选择、极高资金效率**等特点。其优势在于能通过集中流动性获取更高手续费收益，并有效降低交易滑点。它特别适用于追求极致收益、需灵活管理动态头寸的 **Solana 专业做市商、流动性提供者及进阶 DeFi 玩家**，是精准管理资本的专业利器。
 
-## 📌 核心摘要
+## 核心摘要
 
-* **功能定位：**&#x9488;对 **Meteora DLMM（动态流动性做市商）** 协议设计的**高阶流动性精细化管理引擎**。支持用户在 Solana 链上实施具备动态收益捕获能力的流动性部署策略。
-* **技术特性：**
-  * **Bin 级区间自定义：**&#x5F15;入离散流动性分档（Bin）技术，允许用户在极窄的价格区间内精准锁定资金分配。
-  * **动态策略驱动：**&#x9884;设多种基于波动率的流动性策略，通过调整价格分布模型，实现不同市场环境下的收益最大化。
-  * **极致资本效率：**&#x5229;用集中流动性算法，以更小的资金消耗实现更高的交易深度，并显著提升手续费分成比例。
+* **功能定位：**&#x9488;对 **Meteora DLMM（动态流动性做市商）协议设计的高阶流动性精细化管理引擎**。支持用户在 Solana 链上实施具备动态收益捕获能力的流动性部署策略。
+* **技术特性：\*Bin 级区间自定义：**&#x5F15;入离散流动性分档（Bin）技术，允许用户在极窄的价格区间内精准锁定资金分配。
+* **动态策略驱动：**&#x9884;设多种基于波动率的流动性策略，通过调整价格分布模型，实现不同市场环境下的收益最大化。
+* **极致资本效率：**&#x5229;用集中流动性算法，以更小的资金消耗实现更高的交易深度，并显著提升手续费分成比例。
 * **应用价值：**&#x901A;过**波动率捕获与低滑点交易**设计，该工具为用户提供了超越传统 AMM 的盈利空间，是实现链上资产增值与高阶做市的核心利器。
 * **目标受众：**&#x5BFB;求高额手续费回报的专业做市商、需精准对冲价格风险的流动性提供者，以及对资本效率有极高要求的进阶 DeFi 交易员。
 
@@ -24,8 +23,7 @@ Meteora DLMM（Dynamic Liquidity Management Module）是 Solana 生态中基于�
 
 1. 一台电脑或者一部手机
 2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包最少准备 **0.24 SOL**
-4. 要创建流动性池的代币
+3. 钱包最少准备 **0.24 SOL**4. 要创建流动性池的代币
 
 ## Solana 创建 Meteora DLMM 池子教程
 
@@ -63,7 +61,7 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 
 * **初始价格：**&#x8BBE;置池子的初始价格。
 * **存入数量：**&#x8BBE;置存入价值币（比如USDT）的数量，<mark style="color:purple;">系统会自动为你计算出需要存入的基础代币数量</mark>。如果弹出钱包爆红，可能是你的代币数量太少，可以减少存入数量再次尝试。
-* **钱包预留余额估算：** 钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，入池数量，预留0.01 SOL）的总和。
+* \*\*钱包预留余额估算：\*\*钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，入池数量，预留0.01 SOL）的总和。
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-11-14_14-40-37.png" alt=""><figcaption><p>双币加池参数填写</p></figcaption></figure>
 
@@ -84,7 +82,7 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 * **单币加池：**&#x6253;开单币加池开关。
 * **初始价格：**&#x8BBE;置池子的初始价格。
 * **存入数量：**&#x8BBE;置存入基础代币的数量，不需要存入价值币（比如USDT）。
-* **钱包预留余额估算：** 钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，预留0.01 SOL）的总和。
+* \*\*钱包预留余额估算：\*\*钱包余额需要大于（Meteora 官方收取 + 服务费用 0.23 SOL，预留0.01 SOL）的总和。
 
 <mark style="background-color:$warning;">**温馨提示：**</mark><mark style="background-color:$warning;">单币加池代币是无法卖出的，只能买入。如果你希望代币可以卖出，需要往池子里加入价值币才行，通过我们的</mark>[<mark style="background-color:$warning;">市值机器人</mark>](https://sol.gtokentool.com/zh-CN/market/jupMarket)<mark style="background-color:$warning;">买入一笔就行。</mark>
 
@@ -102,7 +100,7 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-11-14_14-35-01.png" alt=""><figcaption><p>创建成功池子地址显示</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是 DLMM？
 
@@ -110,29 +108,27 @@ GTokenTool 为您提供了两种加池模式（默认为单币加池）：
 
 ### Q: 支持 Token-2022 吗？
 
-**A:** ✅ 支持，但部分扩展（如转账钩子）需项目方申请 Badge。
+**A:** 支持，但部分扩展（如转账钩子）需项目方申请 Badge。
 
 ### Q: 加流动性要选区间吗？
 
-**A:** ❌ 不用手动设区间。**输入金额 + 价格范围**，自动分 Bin。
+**A:** 不用手动设区间。**输入金额 + 价格范围**，自动分 Bin。
 
 ### Q: 能部分撤池吗？
 
-**A:** ✅ 支持**部分赎回**，灵活管理仓位。
+**A:** 支持**部分赎回**，灵活管理仓位。
 
 ### Q: 在 GTokenTool 用 DLMM 有什么不同？
 
-**A:** ✅ **无需手动选区间**✅ **仅填初始价格 + 存入数量**✅ **支持单币一键加池**✅ **自动分 Bin、自动再平衡**
+**A:无需手动选区间仅填初始价格 + 存入数量支持单币一键加池自动分 Bin、自动再平衡**### 连接 GTokenTool
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

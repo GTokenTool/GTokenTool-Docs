@@ -12,9 +12,7 @@ Base链是由加密货币交易所Coinbase开发的以太坊二层（Layer 2）�
 
 提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
 
-### **(1) 打开发币页并选择 Base**
-
-打开 Base 发币页：[https://www.gtokentool.com/tokenfactory?chainId=8453](https://www.gtokentool.com/tokenfactory?chainId=8453)。也可先打开 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，再在右上角网络选择里点选「Base」。可从左侧导航的「发币」进入，页面标题为「一键发币（创建代币）」。
+### **(1) 打开发币页并选择 Base**打开 Base 发币页：[https://www.gtokentool.com/tokenfactory?chainId=8453](https://www.gtokentool.com/tokenfactory?chainId=8453)。也可先打开 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，再在右上角网络选择里点选「Base」。可从左侧导航的「发币」进入，页面标题为「一键发币（创建代币）」。
 
 右上角语言显示为「中文」，网络显示为「Base」。点击右上角「连接钱包」，按提示连接小狐狸等钱包。
 
@@ -24,17 +22,15 @@ Base链是由加密货币交易所Coinbase开发的以太坊二层（Layer 2）�
 
 <figure><img src="../.gitbook/assets/page-overview-filled.png" alt="现行 Base 发币页，已填写 G TOKEN 示例，尚未连接钱包"><figcaption><p>发币页：语言为「中文」，网络为「Base」，尚未连接钱包</p></figcaption></figure>
 
-### **(2) 选择标准代币并填写信息**
-
-在「选择代币类型」中点击「标准代币」。类型是一排选项，不是下拉框。现行可选类型为：标准代币、黑洞分红、营销回流代币、持币分红、加池（LP 分红代币）、持币生息（复利）代币、NFT 分红 + LP 分红。本教程只讲在 Base 上创建标准代币。
+### **(2) 选择标准代币并填写信息**在「选择代币类型」中点击「标准代币」。类型是一排选项，不是下拉框。现行可选类型为：标准代币、黑洞分红、营销回流代币、持币分红、加池（LP 分红代币）、持币生息（复利）代币、NFT 分红 + LP 分红。本教程只讲在 Base 上创建标准代币。
 
 在「基础信息」中填写（本例为 “G TOKEN”）：
 
-* **代币名称：** G TOKEN
-* **代币符号：** GT
-* **精度：** 18（可填 0 到 18）
-* **发行总量：** 1000000
-* **所有者地址：** 连接钱包后自动填入当前地址，也可按需修改
+* \*\*代币名称：\*\*G TOKEN
+* \*\*代币符号：\*\*GT
+* \*\*精度：\*\*18（可填 0 到 18）
+* \*\*发行总量：\*\*1000000
+* \*\*所有者地址：\*\*连接钱包后自动填入当前地址，也可按需修改
 
 「合约地址」在部署前就会显示一个默认地址。如需更好记的地址，可展开「想要靓号地址？」进行扫描。扫描在本地完成，不消耗 Gas。
 
@@ -48,13 +44,11 @@ Base链是由加密货币交易所Coinbase开发的以太坊二层（Layer 2）�
 
 <figure><img src="../.gitbook/assets/form-stack-filled.png" alt="已填写 G TOKEN / GT 示例的代币信息、部署费用与请先连接钱包"><figcaption><p>填写代币信息</p></figcaption></figure>
 
-### **(3) 完成**
-
-未连接钱包时，不要寻找「创建」或「确认创建」按钮。连接钱包并核对上述信息后，在「部署」区域按页面提示完成部署，并在钱包中确认交易、支付网络手续费（Gas）。平台部署服务费按上面的说明收取，网络手续费另计。
+### **(3) 完成**未连接钱包时，不要寻找「创建」或「确认创建」按钮。连接钱包并核对上述信息后，在「部署」区域按页面提示完成部署，并在钱包中确认交易、支付网络手续费（Gas）。平台部署服务费按上面的说明收取，网络手续费另计。
 
 （注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是 Coinbase Base Chain，什么是 ERC20 代币？
 
@@ -66,15 +60,15 @@ Base链是由加密货币交易所Coinbase开发的以太坊二层（Layer 2）�
 
 GTokenTool 是一个代币生成器，只需连接到 Coinbase Base 链并定义各种参数（名称、符号、发行总量和其他可自定义功能）即可实现无缝代币创建。然后，代币生成器会为您生成智能合约代码。代币会自动部署到 Base 网络上，交易处理完成后，您的数字资产就会成功发行。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

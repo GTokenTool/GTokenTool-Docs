@@ -4,13 +4,12 @@ icon: capsules
 
 # PumpSwap 创建流动性并买入教程
 
-## 📌 核心摘要
+## 核心摘要
 
-* **功能定位：**&#x53;olana 生态中专为 **PumpSwap** 协议设计的**启动级流动性配置方案**。支持项目方在注入流动性的同时自动执行买入操作，实现流动性部署与初始持仓的同步完成。
-* **技术特性：**
-  * **原子化复合交易：**&#x5C06;“添加流动性（Add Liquidity）”与“资产买入（Swap/Buy）”整合为单一链上交互，显著提升部署效率并确保操作的同步性。
-  * **自动化做市初始化：**&#x57FA;于 AMM 模式，自动计算代币与 SOL 的初始比例，快速激活资产在 PumpSwap 上的价格发现功能。
-  * **极致交互体验：**&#x901A;过可视化界面简化复杂的智能合约调用，支持自定义买入数额，有效助力项目在上线初期的价值对齐。
+* **功能定位：**&#x53;olana 生态中专为 **PumpSwap**协议设计的**启动级流动性配置方案**。支持项目方在注入流动性的同时自动执行买入操作，实现流动性部署与初始持仓的同步完成。
+* **技术特性：\*原子化复合交易：**&#x5C06;“添加流动性（Add Liquidity）”与“资产买入（Swap/Buy）”整合为单一链上交互，显著提升部署效率并确保操作的同步性。
+* **自动化做市初始化：**&#x57FA;于 AMM 模式，自动计算代币与 SOL 的初始比例，快速激活资产在 PumpSwap 上的价格发现功能。
+* **极致交互体验：**&#x901A;过可视化界面简化复杂的智能合约调用，支持自定义买入数额，有效助力项目在上线初期的价值对齐。
 * **应用价值：**&#x6781;大缩短了项目上线后的操作链路，防止第三方套利者抢先入场，是**项目冷启动与流动性防御性部署**的核心利器。
 * **目标受众：**&#x8FFD;求极致上线效率的 Solana 项目方、需快速建立初始头寸的做市团队，以及在 PumpSwap 进行高频资产部署的开发者。
 
@@ -96,7 +95,7 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池、 CLMM 稳定池�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2026-02-07_10-20-08.png" alt=""><figcaption><p>创建成功池子地址显示</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是 PumpSwap？和 Pump.fun 什么关系？
 
@@ -122,15 +121,15 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池、 CLMM 稳定池�
 
 **A:** 专为土狗 meme 币设计，自动迁移、操作简单、门槛更低。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -7,7 +7,7 @@ icon: wallet
 
 ## 什么是Tonkeeper？
 
-根据测试和用户反馈，**Tonkeeper** 被认为是 TON 区块链上最好的钱包之一。同时，它也是 TON 区块链的官方钱包，集成了各种功能，提供用户友好的操作界面和高效的区块链管理体验。
+根据测试和用户反馈，**Tonkeeper**被认为是 TON 区块链上最好的钱包之一。同时，它也是 TON 区块链的官方钱包，集成了各种功能，提供用户友好的操作界面和高效的区块链管理体验。
 
 ## 怎么安装Tonkeeper钱包？
 
@@ -65,15 +65,15 @@ icon: wallet
 
 <figure><img src="../.gitbook/assets/image (307).png" alt="" width="319"><figcaption></figcaption></figure>
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

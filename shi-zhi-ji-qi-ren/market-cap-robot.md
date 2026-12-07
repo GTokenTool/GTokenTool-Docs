@@ -5,11 +5,11 @@ icon: robot
 
 # 市值机器人
 
-## 📺市值机器人视频教程
+## 市值机器人视频教程
 
 {% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
 
-## 🔗市值机器人支持以下链及Swap
+## 市值机器人支持以下链及Swap
 
 * ETH: Uniswap V2、Uniswap V3
 * BSC: PancakeSwap V2、PancakeSwap V3、PancakeSwap V4(CLAMM)、FOUR、Flap
@@ -53,11 +53,9 @@ icon: robot
 * **时间间隔：**&#x9ED8;认 8\~15 秒，可自行修改
 * **滑点：**&#x5FC5;填，根据自己的需求设置
 * **高级设置：**&#x975E;必填
-  * **钱包使用方式：**&#x987A;序、随机
-  * **目标价格：**&#x8FBE;到目标价格时停止程序（<mark style="color:purple;">拉盘模式目标价格必须大于当前价格</mark>）
-  * **gasLimit**
-  * **gasPrice**
-  * **钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">拉盘模式只支持一键买入，买入计算方式必须选择金额</mark>），可设置执行次数（默认一次）
+* **钱包使用方式：**&#x987A;序、随机
+* **目标价格：**&#x8FBE;到目标价格时停止程序（<mark style="color:purple;">拉盘模式目标价格必须大于当前价格</mark>）
+* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">拉盘模式只支持一键买入，买入计算方式必须选择金额</mark>），可设置执行次数（默认一次）
 
 若使用钱包同时交易，需先点击”`授权`“，再点击“`一键买入`”。
 
@@ -69,11 +67,9 @@ icon: robot
 * **时间间隔：**&#x9ED8;认 8\~15 秒，可自行修改
 * **滑点：**&#x5FC5;填，根据自己的需求设置
 * **高级设置：**&#x975E;必填
-  * **钱包使用方式：**&#x987A;序、随机
-  * **目标价格：**&#x8FBE;到目标价格时停止程序（<mark style="color:purple;">砸盘模式目标价格必须小于当前价格</mark>）
-  * **gasLimit**
-  * **gasPrice**
-  * **钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">砸盘模式只支持一键卖出，卖出计算方式必须选择数量或百分比</mark>），可设置执行次数（默认一次）
+* **钱包使用方式：**&#x987A;序、随机
+* **目标价格：**&#x8FBE;到目标价格时停止程序（<mark style="color:purple;">砸盘模式目标价格必须小于当前价格</mark>）
+* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">砸盘模式只支持一键卖出，卖出计算方式必须选择数量或百分比</mark>），可设置执行次数（默认一次）
 
 若使用钱包同时交易，需先点击”`授权`“，再点击“`一键卖出`”。
 
@@ -89,10 +85,8 @@ icon: robot
 * **最高价格：**&#x5728;执行过程中，当前价格比最高价格高，停止执行，默认无穷大（非必填）
 * **滑点：**&#x5FC5;填，根据自己的需求设置
 * **高级设置：**&#x975E;必填
-  * **钱包使用方式：**&#x987A;序、随机
-  * **gasLimit**
-  * **gasPrice**
-  * **钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">刷交易量模式不支持</mark>），可设置执行次数（默认一次）
+* **钱包使用方式：**&#x987A;序、随机
+* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">刷交易量模式不支持</mark>），可设置执行次数（默认一次）
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>刷交易量模式参数配置</p></figcaption></figure>
 
@@ -105,10 +99,8 @@ icon: robot
 * **最高价格：**&#x9AD8;于某个价格开始抛售，用于市值管理最高价格限制
 * **滑点：**&#x5FC5;填，根据自己的需求设置
 * **高级设置：**&#x975E;必填
-  * **钱包使用方式：**&#x987A;序、随机
-  * **gasLimit**
-  * **gasPrice**
-  * **钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">高抛低吸模式不支持</mark>），可设置执行次数（默认一次）
+* **钱包使用方式：**&#x987A;序、随机
+* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">高抛低吸模式不支持</mark>），可设置执行次数（默认一次）
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>高抛低吸模式参数配置</p></figcaption></figure>
 
@@ -198,7 +190,7 @@ icon: robot
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-23-01.png" alt=""><figcaption><p>批量归集</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 批量买入/卖出的钱包，会被识别为夹子或者机器人吗？
 
@@ -250,15 +242,15 @@ icon: robot
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-24_10-10-19.png" alt=""><figcaption></figcaption></figure>
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

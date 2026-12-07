@@ -6,7 +6,7 @@ icon: paper-plane
 
 代币批量转账是一种通过智能合约或特定工具，在一次交易中向多个不同钱包地址发送代币的技术方案。
 
-## 📺代币批量转账视频
+## 代币批量转账视频
 
 {% embed url="https://youtu.be/7WbdDzfv_20" %}
 
@@ -62,21 +62,21 @@ GTokenTool代币批量转账工具，支持ETH、BSC、Base、Arbitrum等多条E
 
 确认无误后，点击 “`发送`” 按钮，在小狐狸上支付gas费，就完成了。
 
-### 💡注意事项
+### 注意事项
 
 1. **权限授权：**&#x5728;使用批量转账工具时，通常需要先授权智能合约动用你钱包里的特定额度。
 2. **地址校验：**&#x7531;于是一次性发送，一旦地址列表出现格式错误或包含错误地址（如不支持该代币的合约地址），可能导致部分转账失败或资产丢失。
 3. **链上限制：**&#x4E0D;同的区块链（如 Ethereum、Solana、BNB Chain）对单个区块能容纳的交易指令有上限。如果一次性批量发送数千个地址，可能需要分批次进行（例如每 200 个地址为一个批次）。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

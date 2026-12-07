@@ -13,9 +13,9 @@ icon: list
 [批量转账-->>](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL) [租金回收-免费领取Solana教程-->>](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
 {% endhint %}
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（Solana生态）**：专为 **Solana** 区块链设计的高级资金管理工具，针对需要复杂资金流转路径的用户（如做市商、大户）提供多对多转账解决方案。
+* **平台背景（Solana生态）**：专为 **Solana**区块链设计的高级资金管理工具，针对需要复杂资金流转路径的用户（如做市商、大户）提供多对多转账解决方案。
 * **核心功能（多对多定向转移）**：支持**批量处理多个钱包的定向资金转移**，并可与“一传多”批量转账配合使用。通过构建复杂的交易网络，打破单一的资金流向，有效提升资金管理的灵活性与效率。
 * **战略价值（规避追踪与租金回收）**：旨在**规避“气泡图”等链上分析工具的关联追踪**，增强资金流转的隐私性与安全性。同时，支持在转账后自动**回收空地址的账户租金（Rent）**，实现资金利用最大化。
 
@@ -99,7 +99,7 @@ _<mark style="color:green;">使用便捷工具提升批量交易速度</mark>_
 4. 官方不索要私钥：GTokenTool绝不会要求您提供私钥信息，请保持警惕。
 {% endhint %}
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是多对多批量转账？
 
@@ -121,15 +121,15 @@ _<mark style="color:green;">使用便捷工具提升批量交易速度</mark>_
 
 **A:** 适用于项目方或机构在多个地址中发放薪资、空投、分红、批量返还等复杂资产分发场景。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

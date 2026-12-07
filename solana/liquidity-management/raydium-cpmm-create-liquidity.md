@@ -4,13 +4,12 @@ icon: landmark
 
 # Raydium CPMM 创建流动性（加池子）教程
 
-## 📌 核心摘要
+## 核心摘要
 
 * **功能定位：**&#x53;olana 生态新一代**高效做市引擎**。支持项目方在 Raydium 平台部署 CPMM（恒定乘积做市商）V3 标准池，专为提升资金效率与降低交互成本设计。
-* **技术特性：**
-  * **成本结构优化：**&#x76F8;比传统的 AMM 模式，CPMM 显著降低了建立流动性池的链上成本，提供更具性价比的加池方案。
-  * **扩展协议支持：**&#x539F;生支持 **Token 2022** 标准（如手续费代币/回流代币），解决了复杂代币协议在流动性池中的兼容性痛点。
-  * **灵活参数配置：**&#x63D0;供可视化的流动性注入界面，支持自定义初始价格、代币配比及精准的市场参数控制。
+* **技术特性：\*成本结构优化：**&#x76F8;比传统的 AMM 模式，CPMM 显著降低了建立流动性池的链上成本，提供更具性价比的加池方案。
+* **扩展协议支持：**&#x539F;生支持 **Token 2022**标准（如手续费代币/回流代币），解决了复杂代币协议在流动性池中的兼容性痛点。
+* **灵活参数配置：**&#x63D0;供可视化的流动性注入界面，支持自定义初始价格、代币配比及精准的市场参数控制。
 * **应用价值：**&#x4F5C;为 Raydium 生态的先进做市方案，该工具通过更低的门槛与更强的兼容性，助项目方快速构建具备**可持续流动性**的交易环境。
 * **目标受众：**&#x53D1;行 Token 2022 标准代币的项目方、对部署成本敏感的初创团队，以及寻求高效做市方案的 Solana 开发者。
 
@@ -26,7 +25,7 @@ Raydium CPMM 流动性池，也叫 V3 的池子，是 Raydium 提供的一种标
 
 1. 一台电脑或者一部手机
 2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包最少准备 **0.2 SOL** (Raydium官方将收取0.2 SOL)
+3. 钱包最少准备 **0.2 SOL**(Raydium官方将收取0.2 SOL)
 4. 要创建流动性池的代币
 
 ## Solana 创建 Raydium CPMM 池子教程
@@ -68,7 +67,7 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池和 CLMM 稳定池�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-20_15-21-53.png" alt=""><figcaption><p>创建成功池子地址显示</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: Raydium CPMM 是什么？
 
@@ -106,15 +105,15 @@ GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池和 CLMM 稳定池�
 
 **A:** 只要创建交易上链成功、流动性充足，即可正常自由交易。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

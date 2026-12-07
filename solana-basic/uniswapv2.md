@@ -53,33 +53,25 @@ V2采用AMM（自动做市商）机制进行交易。用户可以将自己的代
 
 确定好代币数量与比例之后，点击批准，然后会跳出钱包让你确认。之后在点击供应，钱包再确认一次，将ETH和代币支付到池子里，就算是完成了。
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
-### **Q: 什么是流动资金池？**
+### **Q: 什么是流动资金池？A:** 它们是锁定在智能合约中以促进流动性的代币池。 通常，流动资金池的功能是允许交易者交易其数字资产，同时获得其资产持有量的回报。
 
-**A:** 它们是锁定在智能合约中以促进流动性的代币池。 通常，流动资金池的功能是允许交易者交易其数字资产，同时获得其资产持有量的回报。
+### **Q: 什么是Uniswap V2？A:** Uniswap V2是Uniswap V1的迭代和改进。 它包括以下功能；ERC20 / ERC20对 价格神谕 Flash掉期 核心/助手架构 技术改进 可持续发展之路 测试网和启动详细信息
 
-### **Q: 什么是Uniswap V2？**
+### **Q: Uniswap V2和V1之间的区别？A:** Uniswap V2只是对V1的改进。 Uniswap V1建立在以太坊区块链上，而V2是一个单独的区块链。取消掉期的V1要求流动性提供者为其添加到池中的每个代币在ETH中存入同等价值。 而Unswap V2正在实施ERC-20 / ERC-20流动性存款。
 
-**A:** Uniswap V2是Uniswap V1的迭代和改进。 它包括以下功能；ERC20 / ERC20对 价格神谕 Flash掉期 核心/助手架构 技术改进 可持续发展之路 测试网和启动详细信息
+### **Q: 您如何计算资产池流动性？A:** 用X \* Y = K确定池中的流动性。 X，Y和K分别代表ETH，ERC-20令牌和常量的值。 上面的等式代表了ETH / ERC-20代币的供求关系，并用它来平衡集合代币的价格。
 
-### **Q: Uniswap V2和V1之间的区别？**
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-**A:** Uniswap V2只是对V1的改进。 Uniswap V1建立在以太坊区块链上，而V2是一个单独的区块链。取消掉期的V1要求流动性提供者为其添加到池中的每个代币在ETH中存入同等价值。 而Unswap V2正在实施ERC-20 / ERC-20流动性存款。
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-### **Q: 您如何计算资产池流动性？**
-
-**A:** 用X \* Y = K确定池中的流动性。 X，Y和K分别代表ETH，ERC-20令牌和常量的值。 上面的等式代表了ETH / ERC-20代币的供求关系，并用它来平衡集合代币的价格。
-
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

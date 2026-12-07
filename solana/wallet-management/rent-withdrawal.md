@@ -12,13 +12,12 @@ icon: recycle
 
 {% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
 
-### 📌 核心摘要
+### 核心摘要
 
 * **功能定位：**&#x53;olana 链上闲置资产清算与租金回收引擎。通过销毁（Burn）或关闭（Close）无用的代币账户及 NFT，释放并回收被锁定的 SOL 租金。
-* **技术特性：**
-  * **全量扫描识别：**&#x667A;能检索钱包内零余额账户及僵尸 NFT，精准计算可回收的 SOL 总额。
-  * **极简交互流程：**&#x6253;破链上复杂指令壁垒，支持一键批量关闭账户，资金瞬时退回主钱包。
-  * **经济模型优势：**&#x5168;网极低 GAS 成本，仅收取 5% 极低服务费，并配套 30% 返佣奖励机制。
+* **技术特性：\*全量扫描识别：**&#x667A;能检索钱包内零余额账户及僵尸 NFT，精准计算可回收的 SOL 总额。
+* **极简交互流程：**&#x6253;破链上复杂指令壁垒，支持一键批量关闭账户，资金瞬时退回主钱包。
+* **经济模型优势：**&#x5168;网极低 GAS 成本，仅收取 5% 极低服务费，并配套 30% 返佣奖励机制。
 * **应用价值：**&#x5B9E;现链上资产的“断舍离”，将无价值的垃圾资产转化为流动性代币，是**提升钱包资金利用率**与清理冗余数据的核心工具。
 * **目标受众：**&#x62E5;有大量空置代币账户的项目方、资深 NFT 收藏家以及希望优化钱包资产结构的 Solana 活跃用户。
 
@@ -53,9 +52,7 @@ Solana 租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/rentRec
 
 #### 3. 选择要关闭并租金回收的账户
 
-**常见类型为空置账户和普通代币账户。**
-
-**空置账户：**&#x90FD;是余额为0，没有任何用处的，请放心领取。关闭不会对钱包使用有任何的影响。
+**常见类型为空置账户和普通代币账户。空置账户：**&#x90FD;是余额为0，没有任何用处的，请放心领取。关闭不会对钱包使用有任何的影响。
 
 **普通代币：**&#x6709;代币的账户会燃烧后回收租金，燃烧过程不可逆，所以一定要确认要关闭的代币账户是否还有价值。
 
@@ -81,7 +78,7 @@ Solana 租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/rentRec
 3. 预估可收回金额可能与实际回收的金额有所差异，请以交易执行后的实际结果为准。
 {% endhint %}
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: Solana 账户租金是什么？
 
@@ -91,15 +88,15 @@ Solana 租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/rentRec
 
 **A:** 如需关闭 Solana 账户，请先清空账户内所有剩余的代币或 NFT。关闭后，用作租金的 SOL 将退还给你。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

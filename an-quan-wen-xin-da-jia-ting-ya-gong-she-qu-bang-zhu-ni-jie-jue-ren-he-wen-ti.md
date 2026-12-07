@@ -6,13 +6,7 @@ description: 在我们的社区咨询和学习任何有关区块链问题
 
 社区链接 ：[https://t.me/+P3Z7P\_xQxbNlZWZl](https://t.me/+P3Z7P_xQxbNlZWZl)
 
-## **推进者？**
-
-**怎么发币？发币有多少成本？发币有什么用？发币后需要做什么？发币需要注意什么？为什么币发行了之后没有价格？发币后怎么进行市场推广？发币常见骗局？**
-
-**无论你有哪方面的问题，在鸭公社区都能得到解答，帮助您不被骗子欺骗，并且社区为GTokenTool官方社区，背靠海量安全可靠的一键工具，目前已经支持各大主流链：bsc,eth等，以及热门链：solana,ton,sui。**
-
-## 1. 怎么发币？
+## **推进者？怎么发币？发币有多少成本？发币有什么用？发币后需要做什么？发币需要注意什么？为什么币发行了之后没有价格？发币后怎么进行市场推广？发币常见骗局？无论你有哪方面的问题，在鸭公社区都能得到解答，帮助您不被骗子欺骗，并且社区为GTokenTool官方社区，背靠海量安全可靠的一键工具，目前已经支持各大主流链：bsc,eth等，以及热门链：solana,ton,sui。**## 1. 怎么发币？
 
 发币通常涉及以下步骤：
 
@@ -81,23 +75,19 @@ description: 在我们的社区咨询和学习任何有关区块链问题
 
 通过这样的社区和工具平台，您可以获得专业的技术支持和市场推广建议，确保您的项目能够顺利进行并取得成功。
 
-## **开发者？**
-
-**社区背靠的GTokenTool 工具平台是由社区管理人员自主开发，能给你专业性的技术解答。**
-
-## 渠道
+## **开发者？社区背靠的GTokenTool 工具平台是由社区管理人员自主开发，能给你专业性的技术解答。**## 渠道
 
 <figure><img src=".gitbook/assets/Snipaste_2025-10-24_13-58-46.png" alt="" width="438"><figcaption></figcaption></figure>
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

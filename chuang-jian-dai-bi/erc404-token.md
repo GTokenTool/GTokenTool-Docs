@@ -53,7 +53,7 @@ hidden: true
 
 代币创建完成之后，只能转账，还不能交易。要想使代币可以交易，需要前往PancakeSwap创建一个流动性资金池才可以。教程：[https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity](https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity)
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 什么是 ERC404 代币？
 
@@ -65,21 +65,19 @@ hidden: true
 
 ### Q: 我卖了一部分代币，NFT 怎么没了？
 
-**A:** 机制就是如此：余额从 1.0 → 0.9：**<1 → NFT 自动销毁，**&#x518D;买回到 ≥1：**自动重新 mint 新 NFT（属性 / 稀有度可能变）。**
-
-### **Q:** 可以只交易 NFT、不交易代币吗？
+**A:** 机制就是如此：余额从 1.0 → 0.9：**<1 → NFT 自动销毁，**&#x518D;买回到 ≥1：**自动重新 mint 新 NFT（属性 / 稀有度可能变）。**### \*\*Q:\*\*可以只交易 NFT、不交易代币吗？
 
 **A:** 不行。**ERC404 是强绑定**：交易代币 → 自动影响 NFT；转移 NFT → 代币也会一起走；不能单独卖 NFT、单独留币。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -5,11 +5,11 @@ icon: arrows-up-down
 
 # Pump卖出并捆绑买入教程
 
-**GTokenTool** 的 **Solana Pump卖出并捆绑买入工具** 主要用于在 Pump.fun 平台实现资产的无缝“闪兑式”换仓。该工具具备**交易原子化、同步执行**的特点，支持在卖出旧筹码的同时，利用新钱包执行捆绑买入，从而快速刷新持币结构。其优势在于**极速响应与防夹保护**，能有效避免操作间隙的价格剧烈波动，确保在换仓过程中不丢失市场先机。它特别适用于需要快速调整持仓分布、优化盘面数据的 **Solana 项目方及专业高频交易者**，是提升资金调度效率与交易隐蔽性的高级利器。
+**GTokenTool**的 **Solana Pump卖出并捆绑买入工具**主要用于在 Pump.fun 平台实现资产的无缝“闪兑式”换仓。该工具具备**交易原子化、同步执行**的特点，支持在卖出旧筹码的同时，利用新钱包执行捆绑买入，从而快速刷新持币结构。其优势在于**极速响应与防夹保护**，能有效避免操作间隙的价格剧烈波动，确保在换仓过程中不丢失市场先机。它特别适用于需要快速调整持仓分布、优化盘面数据的 **Solana 项目方及专业高频交易者**，是提升资金调度效率与交易隐蔽性的高级利器。
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（Pump.fun生态）**：专为 **Pump.fun** 平台设计的高级交易策略工具，针对项目方或早期持有者的持仓管理需求，提供在同一区块内完成“卖出并新地址买入”的复杂操作。
+* **平台背景（Pump.fun生态）**：专为 **Pump.fun**平台设计的高级交易策略工具，针对项目方或早期持有者的持仓管理需求，提供在同一区块内完成“卖出并新地址买入”的复杂操作。
 * **核心功能（交易换仓）**：支持在同一区块内同步执行**卖出旧仓位**与**新地址买入**操作。通过这种“交易换仓”机制，实现筹码的转移与分散，有效打破原有的持仓关联。
 * **技术优势（规避风控标签）**：旨在**规避“气泡图”等链上分析工具的不利标签检测**。通过制造复杂的交易链路，提升策略的隐蔽性，为项目方或大户提供更大的数据优化空间，降低被追踪的风险。
 
@@ -84,7 +84,7 @@ Pump卖出并捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBu
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_14-10-31.png" alt=""><figcaption><p>一键买入成功提示</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 卖出并捆绑买入是什么功能？
 
@@ -106,15 +106,15 @@ Pump卖出并捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBu
 
 **A:** 可能会，尤其在流动性较低时需注意滑点。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

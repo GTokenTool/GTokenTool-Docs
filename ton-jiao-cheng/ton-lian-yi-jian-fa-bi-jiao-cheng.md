@@ -7,19 +7,16 @@ icon: coins
 
 **Ton 一键发币工具**是专为项目方及开发者打造的高效资产发行利器，旨在助力用户在 Ton 链上极速创建个性化代币。该工具凭借**零代码门槛、极速链上确认及高度安全合规**等特点，支持自定义代币参数并一键部署合约。它是寻求低成本、高效率接入 Ton 生态的项目团队与 Web3 初创者的理想首选方案。
 
-## 📌功能核心摘要：Ton 一键发币
+## 功能核心摘要：Ton 一键发币
 
 * **功能定位：Ton 生态极速资产发行专家。**&#x4F5C;为专为项目方及开发者量身定制的高效工具，它是低成本、高效率接入 Ton 生态并构建 Web3 资产的首选入口。
 * **主要用途：**&#x52A9;力用户在 Ton 链上极速创建个性化代币，支持自定义参数并实现合约的一键部署，全面简化发币流程。
-* **核心优势：**
-  * **零代码门槛：**&#x65E0;需任何编程基础，即可通过图形化界面完成复杂的代币合约部署。
-  * **极速链上确认：**&#x4F9D;托 Ton 链的高性能架构，实现代币铸造与发布的秒级响应。
-  * **高度安全合规：**&#x91C7;用标准化的安全合约代码，确保资产发行的严谨性与安全性。
+* **核心优势：\*零代码门槛：**&#x65E0;需任何编程基础，即可通过图形化界面完成复杂的代币合约部署。
+* **极速链上确认：**&#x4F9D;托 Ton 链的高性能架构，实现代币铸造与发布的秒级响应。
+* **高度安全合规：**&#x91C7;用标准化的安全合约代码，确保资产发行的严谨性与安全性。
 * **适用群体：**&#x5BFB;求快速上链的项目团队、Web3 初创者及需要发行代币进行生态实验的开发者。
 
-***
-
-## 📺Ton一键发币视频教程
+\*\*\*## Ton一键发币视频教程
 
 {% embed url="https://youtu.be/O-lJQJFjF0A" %}
 
@@ -53,7 +50,7 @@ icon: coins
 
 <figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>钱包确认交易</p></figcaption></figure>
 
-## ❓常见问答 FAQ
+## 常见问答 FAQ
 
 ### Q: 错误提示503是什么意思？
 
@@ -67,15 +64,15 @@ icon: coins
 
 **A:** 钱包内最少准备5个TON。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

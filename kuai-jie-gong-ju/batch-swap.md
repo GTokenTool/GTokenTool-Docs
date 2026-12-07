@@ -36,55 +36,43 @@ icon: right-left
 
 ## 设置参数说明 <a href="#she-zhi-can-shu-shuo-ming" id="she-zhi-can-shu-shuo-ming"></a>
 
-### **Gwei煤气费**
+### **Gwei煤气费**因此，首先要确保您有足够的BNB来支付链上的交易gas 费。通常gas fee 会根据链上打包的交易队列而波动，如果交易较多，则可能需要更高的 gas fee 才能推动交易。在这里可以了解更多关于[Gwei汽油费用的信息](https://academy.binance.com/en/glossary/gas)
 
-因此，首先要确保您有足够的BNB来支付链上的交易gas 费。通常gas fee 会根据链上打包的交易队列而波动，如果交易较多，则可能需要更高的 gas fee 才能推动交易。在这里可以了解更多关于[Gwei汽油费用的信息](https://academy.binance.com/en/glossary/gas)
-
-### **滑点设置**
-
-**BNB智能链上的代币在其合约中包含交易费**的情况并不少见，通常这些费用可用于燃烧，或进入项目方的营销钱包地址。 滑点将是对于一笔交易接收数量的容忍度，我们可以接受损失多少的代币数量，例如图中 1 USDT兑换成 0.996378....BUSD ，如滑点设置百分之**50%**。代表本次交易能容忍接受丢失百分之 **50%** 的代币，如果设置为1%，在交易发生时，丢失的代币数量大于超过1%那将会提示矿工回滚本次交易兑换操作。
+### **滑点设置BNB智能链上的代币在其合约中包含交易费**的情况并不少见，通常这些费用可用于燃烧，或进入项目方的营销钱包地址。 滑点将是对于一笔交易接收数量的容忍度，我们可以接受损失多少的代币数量，例如图中 1 USDT兑换成 0.996378....BUSD ，如滑点设置百分之**50%**。代表本次交易能容忍接受丢失百分之 \*\*50%\*\*的代币，如果设置为1%，在交易发生时，丢失的代币数量大于超过1%那将会提示矿工回滚本次交易兑换操作。
 
 ### **接收地址**
 
-<figure><img src="../.gitbook/assets/image (21).png" alt=""><figcaption></figcaption></figure>
-
 您可以在交易对兑时设置一个固定的接收地址，批量兑换时可将token1的代币自动归集到接收地址，可节省在次归集。
 
-### **交易截止时间**
-
-交易上链打包等待的容忍时间，如Gwei 燃气费用突然飙升，您的交易可能在链上一直属于padding状态无法打包成功。
+### **交易截止时间**交易上链打包等待的容忍时间，如Gwei 燃气费用突然飙升，您的交易可能在链上一直属于padding状态无法打包成功。
 
 ### **运行类型（模式）**
 
-<figure><img src="../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
-
-**并行执行：** 所有选中的地址将会在同一时间发起兑换交易，这样往往会出现所有的交易都在一个区块同时完成。
+\*\*并行执行：\*\*所有选中的地址将会在同一时间发起兑换交易，这样往往会出现所有的交易都在一个区块同时完成。
 
 <figure><img src="../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
 
-**串行执行：** 所有选中的地址会有序的进行交易，将按照从上往下的顺序一条条执行。
+\*\*串行执行：\*\*所有选中的地址会有序的进行交易，将按照从上往下的顺序一条条执行。
 
 <figure><img src="../.gitbook/assets/image (25).png" alt="" width="466"><figcaption></figcaption></figure>
 
-### **串行间隔时间**
+### **串行间隔时间**1. 在串行模式下，每一个地址买入完成后，间隔停留等待一定时间在进行执行下一个地址。
 
-1. 在串行模式下，每一个地址买入完成后，间隔停留等待一定时间在进行执行下一个地址。
 2. 输入相同的2个值代表等待固定时间。
 
-### **自定义交易模式**
+### **自定义交易模式**1. 固定：选择自定义交易模式后，列表页面将会多出一列固定数量，根据固定金额买入。
 
-1. 固定：选择自定义交易模式后，列表页面将会多出一列固定数量，根据固定金额买入。
 2. 范围：列表页面将会多出一列范围输入框，范围表示根据地址的余额进行随机一个范围比例，（如输入：50～60）钱包地址中有1个BNB，将会随机0.5～0.6的BNB进行买入。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

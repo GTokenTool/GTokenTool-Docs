@@ -5,20 +5,17 @@ icon: shuffle
 # SOL中转转账教程
 
 {% hint style="success" %}
-**Solana中转转账 | 隐藏转账痕迹 | 提高账户隐私和安全性**
-
-中转转账功能，旨在为用户提供一种更加隐蔽和安全的转账方式。通过多次中转，用户可以有效隐藏转账路径，从而提高资金转移的隐私性和安全性。
+**Solana中转转账 | 隐藏转账痕迹 | 提高账户隐私和安全性**中转转账功能，旨在为用户提供一种更加隐蔽和安全的转账方式。通过多次中转，用户可以有效隐藏转账路径，从而提高资金转移的隐私性和安全性。
 
 [立即体验>>>](https://sol.gtokentool.com/zh-CN/batchTool/relayTransfer)
 {% endhint %}
 
-## 📌 核心摘要
+## 核心摘要
 
 * **功能定位：**&#x53;olana 链上**隐私增强型转账协议**。通过引入中转机制，打破发送方与接收方之间的直接关联，实现资金流转的深度隐匿。
-* **技术特性：**
-  * **多级中转路由：**&#x91C7;用多次自动中转逻辑，有效阻断链上追踪工具对转账路径的直接溯源。
-  * **痕迹抹除技术：**&#x5728;交易执行过程中动态优化路径，最大程度降低关联账户的曝光风险。
-  * **高隐私交互：**&#x4E3A;用户提供一种更加隐蔽且非线性的资金转移方式，确保护航账户的绝对私密。
+* **技术特性：\*多级中转路由：**&#x91C7;用多次自动中转逻辑，有效阻断链上追踪工具对转账路径的直接溯源。
+* **痕迹抹除技术：**&#x5728;交易执行过程中动态优化路径，最大程度降低关联账户的曝光风险。
+* **高隐私交互：**&#x4E3A;用户提供一种更加隐蔽且非线性的资金转移方式，确保护航账户的绝对私密。
 * **应用价值：**&#x5927;幅提升个人或机构的资金隐私安全，有效防范针对特定账户的恶意监控，是执行**高安全性资产调度**的必备辅助工具。
 * **目标受众：**&#x5BF9;转账隐私有极高要求的专业交易者、需隐匿资金流向的机构用户，以及注重账户安全的 Solana 资深玩家。
 
@@ -97,7 +94,7 @@ SOL中转转账：[https://sol.gtokentool.com/zh-CN/walletManagement/relayTransf
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-09-24_13-38-25.png" alt=""><figcaption><p>中转转账成功哈希</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 中转转账和普通转账有何区别？
 
@@ -111,15 +108,15 @@ SOL中转转账：[https://sol.gtokentool.com/zh-CN/walletManagement/relayTransf
 
 **A:** 所有中转钱包私钥将提供给用户保存，整个过程在本地或可信环境中执行，GTokenTool 不保留用户密钥，确保安全可控。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

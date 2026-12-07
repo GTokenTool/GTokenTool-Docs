@@ -48,8 +48,10 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 ## 在手机上安装幻影钱包
 
 1. 访问应用商店
-   * iOS 用户：打开 Apple App Store，搜索“Phantom”。
-   * Android 用户：打开 Google Play Store，搜索“Phantom”。
+
+* iOS 用户：打开 Apple App Store，搜索“Phantom”。
+* Android 用户：打开 Google Play Store，搜索“Phantom”。
+
 2. 下载并安装 点击\*\*“安装”\*\*按钮，等待完成。
 3. 打开应用并开始使用 下载完成后，点击打开应用，开始设置你的钱包。
 
@@ -57,12 +59,11 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 
 <figure><img src="../../.gitbook/assets/11 (1).png" alt=""><figcaption></figcaption></figure>
 
-#### **幻影钱包安装后的安全建议**
+#### **幻影钱包安装后的安全建议**1. **备份助记词**助记词是唯一能恢复钱包的方式，请将其离线保存。
 
-1. **备份助记词** 助记词是唯一能恢复钱包的方式，请将其离线保存。
-2. **开启生物识别或密码保护** 移动端用户可以启用指纹或面部识别功能，增强钱包的安全性。
-3. **谨慎授权** 使用 Phantom 连接 DApp 时，确保只与可信的平台交互，避免授权给未知或可疑网站。
-4. **及时更新** 定期检查 Phantom 的更新版本，获取最新的功能和安全补丁。
+2. **开启生物识别或密码保护**移动端用户可以启用指纹或面部识别功能，增强钱包的安全性。
+3. **谨慎授权**使用 Phantom 连接 DApp 时，确保只与可信的平台交互，避免授权给未知或可疑网站。
+4. **及时更新**定期检查 Phantom 的更新版本，获取最新的功能和安全补丁。
 
 #### **幻影钱包的主要功能** <a href="#huan-ying-qian-bao-de-zhu-yao-gong-neng" id="huan-ying-qian-bao-de-zhu-yao-gong-neng"></a>
 
@@ -71,12 +72,11 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 * **实时价格更新**：查看代币和 NFT 的实时价格。
 * **高安全性**：所有私钥存储在本地设备，不上传到服务器。
 
-## **注意事项**
+## **注意事项**1. 安装钱包必须在翻墙状态下，没有VPN的话，不建议大家操作。
 
-1. 安装钱包必须在翻墙状态下，没有VPN的话，不建议大家操作。
 2. Phantom钱包不仅支持SOL链，也支持以太坊、马蹄链，所以创建钱包之后会有3个地址。提币或者转账，一定要选择复制Solana地址，不要选错了。
 
-安装好钱包后就可以去平台网站发币了👉 [https://sol.gtokentool.com](https://sol.gtokentool.com/#/)
+安装好钱包后就可以去平台网站发币了 [https://sol.gtokentool.com](https://sol.gtokentool.com/#/)
 
 发币教程：[https://docs.gtokentool.com/solana/token-creation/token-creation](https://docs.gtokentool.com/solana/token-creation/token-creation)
 
@@ -84,9 +84,7 @@ Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之�
 
 [_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
 
-**安全、开源，给Solana用户带来最便利的一站式体验。**
-
-GTokenTool社群:
+\*\*安全、开源，给Solana用户带来最便利的一站式体验。\*\*GTokenTool社群:
 
 Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
 

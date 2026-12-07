@@ -5,13 +5,12 @@ icon: store
 
 # OpenBook市场ID创建教程
 
-## 📌 核心摘要
+## 核心摘要
 
 * **功能定位：**&#x53;olana 生态代币发行与流动性部署的**前置核心引擎**。旨在协助项目方快速生成 OpenBook Market ID，为后续在 Raydium 等 DEX 建立流动性池奠定基础。
-* **技术特性：**
-  * **零代码交互：**&#x901A;过可视化界面封装复杂的链上指令，无需编写代码即可完成底层市场合约的初始化。
-  * **参数自定义：**&#x652F;持针对代币精度、最小下单量等核心市场参数进行深度定制，满足差异化交易需求。
-  * **流程自动化：**&#x5C06;传统的市场创建步骤极简化，大幅缩短从代币发行到上线交易的时间周期。
+* **技术特性：\*零代码交互：**&#x901A;过可视化界面封装复杂的链上指令，无需编写代码即可完成底层市场合约的初始化。
+* **参数自定义：**&#x652F;持针对代币精度、最小下单量等核心市场参数进行深度定制，满足差异化交易需求。
+* **流程自动化：**&#x5C06;传统的市场创建步骤极简化，大幅缩短从代币发行到上线交易的时间周期。
 * **应用价值：**&#x4F5C;为流动性池搭建的“数字入场券”，该工具极大地降低了开发者与项目方的技术门槛，是**项目快速冷启动与资产上币**的关键链路。
 * **目标受众：**&#x53;olana 生态初创项目方、代币发行者以及寻求低门槛流动性部署方案的区块链开发者。
 
@@ -25,21 +24,13 @@ Raydium上线代币市场之前，需要创建OpenBook Market ID，但是Raydium
 
 ## 什么是 OpenBook Market ID？
 
-OpenBook Market ID 是 OpenBook 平台上交易对的唯一标识符，它是 Solana 去中心化订单簿协议的重要组成部分。每个 Market ID 都是特定代币对（例如 SOL/USDC 或自定义代币与 SOL 的配对）的参考点，关联所有交易、订单和流动性。
+OpenBook Market ID 是 OpenBook 平台上交易对的唯一标识符，它是 Solana 去中心化订单簿协议的重要组成部分。每个 Market ID 都是特定代币对（例如 SOL/USDC 或自定义代币与 SOL 的配对）的参考点，关联所有交易、订单和流动性。
 
 ## 为什么需要 OpenBook Market ID？
 
-1. **启用交易**
-
-没有 Market ID，您的代币无法与其他资产配对，在 OpenBook 支持的平台上进行交易。
-
-2. **流动性池**
-
-Market ID 允许您创建流动性池，主要是在 RaydiumV4 的池子创建流动性，这是代币价格发现和用户参与的关键。
-
-3. **提升可见性**
-
-创建 Market ID 后，您的代币对可以在 Solana 区块链浏览器和 DEX 上被追踪，从而提供更高的透明度和可访问性。
+1. **启用交易**没有 Market ID，您的代币无法与其他资产配对，在 OpenBook 支持的平台上进行交易。
+2. **流动性池**Market ID 允许您创建流动性池，主要是在 RaydiumV4 的池子创建流动性，这是代币价格发现和用户参与的关键。
+3. **提升可见性**创建 Market ID 后，您的代币对可以在 Solana 区块链浏览器和 DEX 上被追踪，从而提供更高的透明度和可访问性。
 
 ## ID成本为什么不一样？
 
@@ -94,9 +85,7 @@ OpenBook 市场ID的价格，取决于多种参数，包括事件队列长度、
 **最小价格变动的精度：**&#x6700;小价格显示/变动的`小数位数`。假如填3，代币价格以3位小数显示，如11.123。假如填5，最小代币价格以5位小数显示，如11.12345。
 
 {% hint style="warning" %}
-**提示：**
-
-最小订单数量的精度**不能大于**基础代币的小数位数，即：如果你的币精度是5，这里只能填1\~5，注意自己的代币精度。
+**提示：最小订单数量的精度不能大于**基础代币的小数位数，即：如果你的币精度是5，这里只能填1\~5，注意自己的代币精度。
 
 最小价格变动的精度**不能大于**报价代币的小数位数，即：Sol的精度是9，你可以填1\~9。但是USDC的精度是6，你就只能填1\~6，注意报价代币的精度。
 {% endhint %}
@@ -155,7 +144,7 @@ OpenBook 市场ID的价格，取决于多种参数，包括事件队列长度、
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_11-11-14.png" alt=""><figcaption><p>区块链浏览器查询市场ID</p></figcaption></figure>
 
-## ❓常见问题 FAQ <a href="#chang-jian-wen-ti" id="chang-jian-wen-ti"></a>
+## 常见问题 FAQ <a href="#chang-jian-wen-ti" id="chang-jian-wen-ti"></a>
 
 ### Q: 在GTokenTool上创建OpenBook ID安全吗？
 
@@ -181,15 +170,15 @@ OpenBook 市场ID的价格，取决于多种参数，包括事件队列长度、
 
 **A:** 使用比平常低 5 倍价格创建 OpenBook Market 是很棒的事情。但是需要考虑风险问题，如果你的项目是一个长期并且交易量很大的项目，不建议节省 3 SOL 的开支，如果你打算创建一个短期的，市值不超过 100 万美元的meme项目，或者仅用来做一些测试，那么使用低成本方案完全没有问题 。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

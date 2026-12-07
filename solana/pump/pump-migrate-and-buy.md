@@ -5,14 +5,12 @@ icon: chart-line
 # Pump迁移并买入教程
 
 {% hint style="success" %}
-**Pump迁移并买入 | 抢占底部筹码 | 防狙击手套利**
-
-一个高性能的 Solana 交易机器人，可执行无缝的原子交易，整合了 Pump.fun 的最终购买、自动迁移触发以及 PumpSwap 的抢先购买操作。它是为那些在代币从 Pump.fun 的 bondingcurve 过渡到去中心化 AMM 池时，需要可靠、快速执行交易的交易者而设计的。可大量吸入底部筹码，防止狙击手套利。
+**Pump迁移并买入 | 抢占底部筹码 | 防狙击手套利**一个高性能的 Solana 交易机器人，可执行无缝的原子交易，整合了 Pump.fun 的最终购买、自动迁移触发以及 PumpSwap 的抢先购买操作。它是为那些在代币从 Pump.fun 的 bondingcurve 过渡到去中心化 AMM 池时，需要可靠、快速执行交易的交易者而设计的。可大量吸入底部筹码，防止狙击手套利。
 {% endhint %}
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（Pump.fun 迁移机制）**：专为 **Pump.fun** 代币从 Bonding Curve（联合曲线）阶段过渡到去中心化交易所（AMM/Pool）阶段设计的高级交易策略。
+* **平台背景（Pump.fun 迁移机制）**：专为 **Pump.fun**代币从 Bonding Curve（联合曲线）阶段过渡到去中心化交易所（AMM/Pool）阶段设计的高级交易策略。
 * **核心功能（原子交易）**：利用 Solana 链上**高性能原子交易**技术，将“完成 Pump.fun 最终购买”、“触发自动迁移”与“PumpSwap 抢先购买”三个动作无缝整合。确保在迁移发生的瞬间同步执行，无时间差风险。
 * **战略价值（抢占底部筹码）**：旨在代币流动性迁移的**最关键时刻（T=0）**，帮助交易者**大量吸入底部筹码**。通过抢先执行机制，有效防止外部狙击手（Snipers）套利，确立持仓成本优势。
 
@@ -80,7 +78,7 @@ Pump迁移并买入：[https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-09-01_14-01-36.png" alt=""><figcaption><p>一键买入成功提示</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 迁移并买入是什么功能？
 
@@ -90,15 +88,15 @@ Pump迁移并买入：[https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy
 
 **A:** 该功能通过在同一个区块内完成"发射"和"买入"，理论上您是该代币在 Pump 外盘的第一个买家，没有给狙击机器人留出夹单的时间窗口。代币会直接以 Raydium 的初始价格面向公众，这极大地消除了内盘被低价抢筹的风险，是目前最有效的防狙击手段之一。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -5,11 +5,11 @@ icon: list
 
 # Solana批量转账代币教程
 
-**GTokenTool** 的 **Solana 批量转账代币** 工具主要用于将各种 SPL 代币高效分发至大量目标地址，极大简化了空投和结算流程。该工具具备**一键批量执行、自动化账单校验、支持自定义导入**等特点。相比同类平台，其优势在于**极高的转账吞吐量与极低的出错率**，能够智能处理关联账户（ATA）的创建，确保代币精准送达。它特别适用于需要进行大规模代币空投、推广奖励分发或多钱包资产调配的 **Solana 项目方、市场营销人员及资深社区管理员**，是提升资产分发效率的专业工具。
+**GTokenTool**的 **Solana 批量转账代币**工具主要用于将各种 SPL 代币高效分发至大量目标地址，极大简化了空投和结算流程。该工具具备**一键批量执行、自动化账单校验、支持自定义导入**等特点。相比同类平台，其优势在于**极高的转账吞吐量与极低的出错率**，能够智能处理关联账户（ATA）的创建，确保代币精准送达。它特别适用于需要进行大规模代币空投、推广奖励分发或多钱包资产调配的 **Solana 项目方、市场营销人员及资深社区管理员**，是提升资产分发效率的专业工具。
 
-## 📌核心摘要
+## 核心摘要
 
-* **平台背景（Solana生态）**：专为 **Solana** 区块链设计的高效代币分发工具，针对项目方、空投运营者或大户的资金管理需求，提供一站式的批量转账解决方案。
+* **平台背景（Solana生态）**：专为 **Solana**区块链设计的高效代币分发工具，针对项目方、空投运营者或大户的资金管理需求，提供一站式的批量转账解决方案。
 * **核心功能（SPL代币批量发送）**：支持**单次交易向多个目标地址发送 SPL 代币**。无论是进行大规模空投、团队代币分配还是资金归集，均可通过一次操作完成，彻底告别繁琐的单笔转账流程。
 * **技术优势（高效与低成本）**：充分利用 Solana 链的**高吞吐量与低手续费**特性，确保批量转账的**秒级确认**与**极低 Gas 成本**。相比传统逐笔转账，该工具极大提升了资金流转效率，是 Solana 链上代币分发的最优选择。
 
@@ -83,7 +83,7 @@ GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址�
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-58-01.png" alt=""><figcaption><p>转账成功提示</p></figcaption></figure>
 
-## ❓常见问题 FAQ
+## 常见问题 FAQ
 
 ### Q: 地址填写正常，余额充足，但显示操作失败？
 
@@ -97,15 +97,15 @@ GTokenTool Sol批量转账/空投工具一次签名转8个地址，100个地址�
 
 **A:** 你可以手动输入地址，也可以上传 CSV 文件导入目标地址列表（支持地址+金额格式），系统会自动识别并展示预览。
 
-### 🤝 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **💬 Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **🐦 Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **📚 官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **💻 开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **📺 视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
+* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> ⚠️ 风险提示与免责声明
+> 风险提示与免责声明
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
