@@ -22,13 +22,6 @@ site:
       content:
         directory: null
     - type: space
-      key: space-4
-      title: 繁体中文 🇹🇼
-      path: tw
-      content:
-        directory: ./product-docs
-        language: zh-tw
-    - type: space
       key: space-5
       title: 한국어 🇰🇷
       path: ko
