@@ -1,5 +1,6 @@
 ---
 description: Definitions of terms you'll encounter in the docs and dashboard.
+hidden: true
 icon: bookmark
 ---
 
