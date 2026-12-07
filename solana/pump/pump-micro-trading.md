@@ -1,100 +1,103 @@
 ---
-description: Pump.fun 微量刷单教程，详解多地址微量交易策略，利用 Jito 技术实现批量订单捆绑提交，有效提升代币交易活跃度与市场热度。
+description: 用导入钱包对 pump.fun 代币持续下小额买单，自行控制金额区间、顺序与间隔。
 icon: inbox
 ---
 
 # Pump微量刷单教程
 
-## 核心摘要
+「微量刷单」会用导入钱包对所选代币反复下小额买单。你可以设置单次买入金额区间、执行间隔、钱包顺序，以及是否限制刷单轮数。是否出现在 Pump 首页由平台规则决定，工具不能保证曝光结果。运行期间请保持页面打开。
 
-* **核心功能（微量刷单）**：专为 Pump.fun 平台设计的精细化交易策略，通过多地址微量买入操作，模拟真实用户交易行为，有效提升代币交易活跃度与市场热度。
-* **技术架构（Jito 赋能）**：底层集成 Jito 技术，支持批量微量订单的捆绑提交，确保交易在区块内高效确认，规避网络拥堵与交易失败风险。
-* **执行优势（隐蔽性与效率）**：通过分散地址与微量交易，降低被平台识别为异常交易的风险，同时实现交易量的快速累积，为代币提供持续的市场曝光与流动性支持。
-
-## 视频演示
+## 视频教程
 
 {% embed url="https://youtu.be/0AH0olcxezI" %}
 
 ## 准备事项
 
-1. 电脑或手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包私钥
-4. GAS费用
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)），网络为 **Solana Mainnet**。
+2. 仍可在所选交易平台上交易的代币地址（页面默认平台为 **Pump**；下拉还可看到 Raydium、PumpSwap、BonkFun 等选项）。
+3. 用于刷单的导入钱包，每个钱包自备买入金额、网络费，并按笔支付服务费。
+4. **费用（以页面当前显示为准）**：费用 **0.001 SOL / 笔**，随该笔买入一起扣除，由执行钱包支付。
 
-## Pump微量刷单流程
+## 操作步骤
 
-### 1. 连接幻影钱包
+### 1. 打开微量刷单页面
 
-Pump微量刷单：[https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade)
+打开：[https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade)
 
-通过上面的链接进入Pump微量刷单页面，右上角可以切换语言，连接钱包，然后连接 Main 主网。
+页面标题为「微量刷单」。点击 **Connect** 连接钱包。
 
-连接好钱包，就可以在右上角看到钱包地址。
+<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="微量刷单未连接整页"><figcaption><p>未连接时的整页：刷单代币、钱包列表、刷单设置与空的执行日志</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-24-20.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+### 2. 选择刷单代币与交易平台
 
-### 2. 输入刷单代币的地址
+在「01 刷单代币」中按「请选择或输入代币地址」填写代币，并确认交易平台（截图时为 **Pump**）。下拉选项包括 Raydium、Pump、PumpSwap、BonkFun、BoopFun、Moonit、Meteora、Orca 等。若代币已离开联合曲线，页面可能无法继续，需改选实际所在平台。
+
+<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="刷单代币空输入与平台"><figcaption><p>填写刷单代币地址，并确认交易平台（示例为 Pump）</p></figcaption></figure>
+
+### 3. 导入刷单钱包
+
+在「02 钱包列表」点击「导入钱包」。空状态提示：还没有导入钱包，点「导入钱包」添加。表格列包括：#、地址、SOL 余额、刷单次数、操作。合计显示地址数量、SOL 余额、GTOKENTOOL 余额。
 
 {% hint style="warning" %}
-**注意**：输入的代币必须是在Pump下创建的代币。
+请勿在聊天中粘贴私钥。导入后可用刷新核对余额；余额低于单笔金额加预留费用时，该钱包可能被跳过。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-29-18.png" alt=""><figcaption><p>输入刷单代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="微量刷单钱包列表空状态"><figcaption><p>导入用于刷单的钱包；未导入时列表为空</p></figcaption></figure>
 
-### 3. 导入钱包
+### 4. 设置刷单参数
 
-导入钱包后，可以看到钱包里的SOL余额以及目标代币的余额。
+在「03 刷单设置」中配置（保持任务未开始）：
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-31-37.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+* **单次买入金额**：可设区间（页面默认示例约 0.01～0.02）；两者相同即为固定金额。可开关「随机」。
+* **执行间隔（秒）**
+* **钱包执行顺序**：「顺序」或「随机」
+* **加矿工费(Gas)**：「默认」或「快速」等
+* **刷单轮数**：关闭则持续运行至手动停止；打开则可设轮数后自动停
 
-### 4. 刷单设置
+未连接时按钮为 **Connect**；连接并勾选钱包后，按页面按钮开始。费用显示为 **0.001 SOL / 笔**。需要改参数时先停止，再重新开始。
 
-**单笔买卖金额（SOL**）：Pump 主页上显示的订单最小交易金额为 0.01 SOL。交易金额越大，显示的概率越高。
+<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="刷单设置与费用"><figcaption><p>设置单次买入金额、执行间隔、钱包顺序、Gas 与刷单轮数；费用为 0.001 SOL / 笔</p></figcaption></figure>
 
-**刷单轮数**：当开关关闭时，钱包将持续不间断地进行交易，只有当您手动指示它停止时才会停止。<mark style="color:purple;">当开关打开时，您可以设置特定的交易轮数，钱包一旦完成这些轮数将自动停止。</mark>
+### 5. 查看执行日志
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-35-29.png" alt=""><figcaption><p>刷单设置</p></figcaption></figure>
+「执行日志」在未运行时为 0。空表提示：每次执行都会带着钱包、时间和交易哈希出现在这里。本教程只展示空日志，不截取真实哈希。
 
-### 5. 点击“开始刷单”
+<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="空的执行日志"><figcaption><p>未开始时的执行日志为空；开始后会按笔显示时间、钱包与哈希</p></figcaption></figure>
 
-勾选要交易的钱包，点击“开始刷单”。
+## 结果与注意事项
 
-在指定的轮数执行完毕后，会有提示信息。我们还可以实时看到已经执行的轮数。
+* 每笔都是真实链上成交；关闭或刷新页面会中断循环。
+* 页面提示约 0.01 SOL 起的单子才更可能被 Pump 首页展示，且不保证上首页。
+* 某一笔失败通常只影响该笔，循环会在间隔后继续；余额不足的钱包可能被跳过。
+* 这些钱包由你自己注资，链上仍可能被分析归为一组。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-39-05.png" alt=""><figcaption><p>刷单结束提醒</p></figcaption></figure>
+## 常见问题
 
-执行完后，可以点击刷新目标代币，查看是否买入成功。
+### Q: 微量刷单能保证出现在 Pump 首页吗？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-39-47.png" alt=""><figcaption><p>刷新代币余额</p></figcaption></figure>
+**A:** 不能。首页排序由 Pump 控制。重复小额买入只增加公开成交活跃度，不是结果保证。
 
-## 常见问题 FAQ
+### Q: 一笔的真实成本是多少？
 
-### Q: 什么是 Pump 微量刷单？
+**A:** 每笔 0.001 SOL 服务费，加上网络费与优先费；买入所用的 SOL 会变成该钱包里的代币，真正消耗的是费用与滑点。
 
-**A:** 微量刷单是指使用极小金额的买卖交易，在不显著影响代币价格的前提下，持续保持项目在 Pump 首页曝光。
+### Q: 钱包余额不够会怎样？
 
-### Q: 微量刷单有什么用？
+**A:** 页面指南写：低于单笔金额 + 预留费用时跳过该钱包并继续下一个，整轮不因此中断。
 
-**A:** 刷单能提升项目的活跃度指标，增加项目在首页或热门列表中的可见性，吸引更多真实用户点击和关注。
+### Q: 私钥会上传吗？
 
-### Q: 刷单金额会影响效果吗？
+**A:** 按页面说明，导入钱包在浏览器本地解码并签名，只有签名后的交易上链；请自行备份，不要把私钥发给他人。
 
-**A:** 一般建议使用 0.01–0.02 SOL 的小额买卖，多次频繁执行能达到较好的刷量效果，系统会读取交易频率而非金额总量。
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-### Q: 可以批量设置多个地址进行刷单吗？
-
-**A:** 可以。支持批量导入多个钱包地址，系统将自动轮询执行小额买卖，提升自然度与抗检测能力。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

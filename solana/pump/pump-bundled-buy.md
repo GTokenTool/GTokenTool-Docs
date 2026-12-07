@@ -1,131 +1,95 @@
 ---
-description: 最快Pump多地址捆绑买入工具，支持10个地址批量操作，利用Jito技术实现区块内同时成交，助您高效建仓与快速拉盘。
+description: 用多个导入钱包在同一笔 Jito Bundle 里买入 pump.fun 代币。
 icon: inbox
 ---
 
 # Pump一键买入教程
 
-{% hint style="success" %}
-<mark style="color:green;">**Pump.fun一键买入 | 多地址批量买入 | 捆绑买入 | 高效交易体验**</mark>
+「导入钱包批量买入」支持多个钱包经路由在同一笔 Jito Bundle 里一起买入。页面介绍写明：Pump 内盘和 PumpSwap 最多约 **10** 个钱包，Raydium 约 **15** 个；服务费 **0.005 SOL/钱包**（会员 0.001 SOL），连同 Jito 小费由**第一个导入钱包**支付；滑点固定 100%。
 
-<mark style="color:blue;">多地址捆绑买入功能，支持10个地址批量同时买入，所有交易捆绑在同一区块内成交，实现分散地址同时快速拉盘的效果。</mark>
-
-<mark style="color:blue;">旨在为用户提供便捷、高效的代币买入体验。利用Jito技术，实现快速批量捆绑卖入，确保交易过程顺畅无阻。</mark>
-{% endhint %}
-
-## 核心摘要
-
-* **平台背景（Pump.fun生态）**：专为 **Pump.fun**平台设计的高效建仓工具，针对该平台独特的联合曲线机制，提供多地址批量买入策略支持。
-* **核心功能（多地址捆绑拉盘）**：支持**10个地址**同时进行批量买入，所有交易捆绑在同一区块内成交。通过分散地址同时快速拉盘，实现筹码的高效收集与价格推动。
-* **技术优势（Jito加速）**：底层集成 **Jito 技术**，通过快速批量捆绑交易，有效规避网络拥堵与交易失败风险，确保在 Pump 交易过程中的畅通无阻，从而**实现利润最大化**。
-
-## 视频演示
+## 视频教程
 
 {% embed url="https://youtu.be/XoTYUGJOiRI" %}
 
 ## 准备事项
 
-1. 电脑或手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包私钥
-4. GAS费用
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)），网络为 **Solana Mainnet**。
+2. 要买入的代币地址，以及用于买入的导入钱包。
+3. 每个钱包按页面指南预留：行内买入金额 × 1.01，再加约 0.007 SOL 的 Gas；第一个导入钱包还要覆盖服务费合计与 Jito 小费。
+4. **费用（以页面当前显示为准）**：费用显示 **0.005 SOL**；贿赂小费档位默认 **0.0001** / 高速 **0.0003** / 极速 **0.0008** SOL。
 
-## Pump多地址捆绑买入流程
+## 操作步骤
 
-### 1、钱包连接
+### 1. 打开导入钱包批量买入页面
 
-Pump多地址捆绑买入：[https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com/zh-CN/pump/pumpBuy)
+打开：[https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com/zh-CN/pump/pumpBuy)
 
-通过上面的链接进入Pump多地址捆绑买入页面，选择 Main 网络并连接钱包。连接好钱包，就可以看到钱包地址。
+页面标题为「导入钱包批量买入」。点击 **Connect** 连接钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-06-59.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="导入钱包批量买入未连接整页"><figcaption><p>未连接时的整页：买入代币、钱包列表与加速小费</p></figcaption></figure>
 
-### 2、输入代币地址
+### 2. 填写买入代币
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-08-15.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+在「01 买入代币」中，按「请选择或输入代币地址」填写或选择代币。
 
-### 3、买入代币到指定地址（可选）
+<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="买入代币空输入"><figcaption><p>选择或输入要买入的代币地址</p></figcaption></figure>
 
-<mark style="color:purple;">捆绑买入功能支持多地址买入时，代币直接到指定地址，如不填写则买入至对应账户中。</mark>
+### 3. （选填）买入到指定地址
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-09-07.png" alt=""><figcaption><p>买入代币到指定地址</p></figcaption></figure>
+「买入代币到指定地址（选填）」的占位说明：买入的 TOKEN 到指定地址，如不填写则买入至对应账户。可使用「当前钱包」按钮（按页面提示）。
 
-### 4、选择 DEX
+<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="买入到指定地址选填"><figcaption><p>可选填写接收地址；不填则买入到对应导入账户</p></figcaption></figure>
 
-如果Pump开盘代币已在Raydium上线，则选择 Raydium。请选择代币对应的池子类型。
+### 4. 导入钱包并填写购买数量
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-11-09.png" alt=""><figcaption><p>选择对应DEX</p></figcaption></figure>
-
-### 5、导入私钥
-
-导入完成后可以查看到导入地址的 SOL 余额。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-13-53.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
-
-### 6、设置买入金额
-
-<mark style="color:purple;">多地址捆绑买入的服务费均由第一个地址支付，确保导入的第一个地址中有足够余额。</mark>
-
-填好购买数量后，可以勾选好要进行买入的钱包，下面会显示对应的买入总数量。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-15-17.png" alt=""><figcaption><p>设置买入金额</p></figcaption></figure>
-
-### 7、设置 Jito 小费
-
-<mark style="color:purple;">Jito 小费可以简单理解为用户选择支付给矿工的“贿赂”费用，提高交易的优先级，费用越高，交易上链速度越快。</mark>
-
-<mark style="color:purple;">Jito 小费支持快捷选择或者自定义。</mark>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-15-53.png" alt=""><figcaption><p>设置Jito小费</p></figcaption></figure>
-
-### 8、执行买入
-
-<mark style="color:purple;">链上数据不可逆，请务必核实相关数据无误。</mark>
-
-如果地址较多的话可能耗时稍久，需要生成多笔交易，还请耐心等待。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-21_13-21-31.png" alt=""><figcaption><p>一键买入成功提示</p></figcaption></figure>
-
-交易成功后，可以到链上查看交易记录。
+在「02 钱包列表」点击「导入钱包」。空状态提示：还没有导入钱包，点「导入钱包」添加。表格列包括：#、地址、SOL 余额、购买数量、操作。合计区显示地址数量、SOL 余额、买入总数量。
 
 {% hint style="warning" %}
-<mark style="color:red;">**安全提醒：**</mark>
-
-* 保护私钥：GTokenTool只在本地计算并用于签署交易，绝不收集或上传您的私钥或敏感信息。
-* 小额钱包推荐：建议使用小额钱包进行操作，避免存放大额资金。
-* 安全复制私钥：复制私钥时，请打乱顺序并分段复制，以防止剪贴板数据被恶意软件监控。
-* 官方不索要私钥：GTokenTool绝不会要求您提供私钥信息，请保持警惕。
+私钥仅在本地用于签名。请勿把私钥发给他人。导入后可用「刷新钱包」核对余额，再填写每行购买数量。
 {% endhint %}
 
-## **常见问题 FAQ**### Q: 什么是一键买入功能？
+<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="批量买入钱包列表空状态"><figcaption><p>导入钱包后填写各行购买数量；未导入时列表为空</p></figcaption></figure>
 
-**A:** 一键买入是指一次性打包多个地址或交易指令，统一发送买入请求，提高效率和优先级。
+### 5. 设置贿赂小费并提交
 
-### Q: 一键捆绑买入和普通买入有什么区别？
+在「03 加速小费」选择默认 / 高速 / 极速或自定义小费。未连接时按钮为 **Connect**；连接并核对买入总数量后，按页面按钮提交，并在钱包中确认。Bundle 未上链时，按指南不产生服务费与小费（本教程不展示成功哈希截图）。
 
-**A:** 一键捆绑买入更快、抗滑点能力强，并可借助 Jito 提高抢跑成功率。
+<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="加速小费与费用 0.005 SOL"><figcaption><p>选择贿赂小费档位；费用显示为 0.005 SOL</p></figcaption></figure>
 
-### Q: 一键捆绑买入使用 Jito 技术的作用是什么？
+## 结果与注意事项
 
-**A:** Jito 可将交易插入 MEV 优先池，提升确认速度，抢占低价区间。
+* 所有买单作为一笔 Jito Bundle 一起发出：全有或全无。
+* 第一个导入钱包需覆盖服务费 × 钱包数、Jito 小费，以及填写接收地址时可能产生的代币账户租金。
+* 各钱包买入金额可以不同；有空行时通常无法提交。
+* 页面会自动判断代币仍在联合曲线还是已到 PumpSwap；正在迁移中的代币可能无法买入。
 
-### Q: 最多支持捆绑多少个地址？
+## 常见问题
 
-**A:** 不同 DEX 支持数量不同，以页面说明为准。例如，Raydium 最多支持15个地址，所有服务费将由导入的第一个地址支付。
+### Q: 每个钱包需要准备多少 SOL？
 
-### Q: 一键捆绑买入会增加 Gas 费用吗？
+**A:** 页面指南写：至少 行内金额 × 1.01 再加 0.007 SOL 的 Gas。第一个导入钱包还要支付服务费与 Jito 小费。
 
-**A:** 较普通交易略高，但在抢跑场景中通常成本远低于收益。
+### Q: 所有钱包买入金额必须一样吗？
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+**A:** 不必。每个导入地址都有独立的购买数量字段。
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+### Q: 最多支持多少个钱包？
+
+**A:** 介绍与指南写：Pump 内盘和 PumpSwap 10 个；Raydium 15 个。请以页面当前说明为准。
+
+### Q: bundle 失败还会扣服务费和小费吗？
+
+**A:** 按页面说明，服务费和小费都在打包交易里，bundle 没上链就不会扣；只有真正上链的交易会付各自的网络费。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
