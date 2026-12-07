@@ -23,8 +23,8 @@ site:
         directory: null
     - type: space
       key: space-4
-      title: 繁体中文 tw
-      path: tw
+      title: 繁体中文
+      path: chinese-traditional-taiwan
       content:
         directory: ./product-docs
         language: zh-tw
