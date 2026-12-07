@@ -35,3 +35,10 @@ site:
       draft: true
       content:
         directory: ./product-docs-1
+    - type: space
+      key: space-6
+      title: Product Docs
+      path: product-docs
+      draft: true
+      content:
+        directory: ./product-docs-2
