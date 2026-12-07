@@ -56,3 +56,17 @@ site:
       draft: true
       content:
         directory: ./product-docs-4
+    - type: space
+      key: space-9
+      title: Português 🇧🇷
+      path: pt
+      draft: true
+      content:
+        directory: ./product-docs-5
+    - type: space
+      key: space-10
+      title: Русский 🇷🇺
+      path: ru
+      draft: true
+      content:
+        directory: ./product-docs-6
