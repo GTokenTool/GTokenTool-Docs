@@ -77,3 +77,10 @@ site:
       draft: true
       content:
         directory: ./product-docs-7
+    - type: space
+      key: space-12
+      title: Français 🇫🇷
+      path: fr
+      draft: true
+      content:
+        directory: ./product-docs-8
