@@ -23,8 +23,15 @@ site:
         directory: null
     - type: space
       key: space-4
-      title: 繁体中文
+      title: 繁体中文 🇹🇼
       path: tw
       content:
         directory: ./product-docs
         language: zh-tw
+    - type: space
+      key: space-5
+      title: Product Docs
+      path: product-docs
+      draft: true
+      content:
+        directory: ./product-docs-1
