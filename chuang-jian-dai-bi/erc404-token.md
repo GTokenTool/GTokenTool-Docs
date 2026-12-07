@@ -1,5 +1,6 @@
 ---
 description: 实现 “持币即持 NFT、碎片可交易、整币出 NFT”
+hidden: true
 ---
 
 # ERC404

@@ -20,7 +20,6 @@ icon: coins
 * [持币生息](https://www.gtokentool.com/tokenfactory)：0.05 BNB
 * [NFT分红](https://www.gtokentool.com/tokenfactory)：0.05 BNB
 * [黑洞分红](https://www.gtokentool.com/tokenfactory)：0.25%交易手续费
-* [ERC404](https://www.gtokentool.com/tokenfactory)：0.05 BNB
 * [ERC314](https://www.gtokentool.com/tokenfactory)：0.05 BNB
 * [创建NFT](https://www.gtokentool.com/createnft?chainId=97)：0.05 BNB
 * [创建挖矿](https://www.gtokentool.com/mining?chainId=97)：0.3 BNB
@@ -91,24 +90,6 @@ icon: coins
 * ido：2%手续费
 * 批量转账：0.1OKB
 
-### HECO链
-
-* 所有代币模式：1 HECO
-* 质押挖矿：0.02 HECO
-* NFT铸造：2%手续费
-* 符文：2%手续费
-* ido：2%手续费
-* 预售：2%手续费
-
-### PEGO链
-
-* 所有代币模式：1 PEGO
-* 质押挖矿：1 HECO
-* NFT铸造：2%手续费
-* 符文：2%手续费
-* ido：2%手续费
-* 预售：2%手续费
-
 ### TON链
 
 * 所有模式：5 TON
@@ -133,11 +114,11 @@ icon: coins
 
 ### SOL链
 
-* [跟卖机器人](https://sol.gtokentool.com/zh-CN/airdropSection/ReTran)：5%手续费
-* [自动冻结](https://sol.gtokentool.com/zh-CN/airdropSection/AutoFreeze)：5%手续费
+* [跟卖机器人](https://sol.gtokentool.com/zh-CN/airdropSection/ReTran)：5%
+* [自动冻结](https://sol.gtokentool.com/zh-CN/airdropSection/AutoFreeze)：5%
 * [便捷冻结](https://sol.gtokentool.com/zh-CN/airdropSection/ConvenientFreeze)：0.05 SOL
-* [定向买入](https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress)：0.0001 SOL
-* [创建预售](https://sol.gtokentool.com/zh-CN/presale/createPresale)：2%手续费
+* [定向买入](https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress)： 0.001 SOL
+* [创建预售](https://sol.gtokentool.com/zh-CN/presale/createPresale)：2%
 * [创建代币](https://sol.gtokentool.com/zh-CN/Token/createToken)：0.05 SOL
 * [更新代币](https://sol.gtokentool.com/zh-CN/Token/management)：0.05 SOL
 * [移除权限](https://sol.gtokentool.com/zh-CN/Token/management)：0.05 SOL
@@ -164,8 +145,8 @@ icon: coins
 * [批量生成钱包](https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)：免费
 * [靓号钱包](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao)：免费
 * [迁移资产](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets)：0.001 SOL
-* [租金回收](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)：5%手续费
-* [批量租金回收](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)：5%手续费
+* [租金回收](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)：5%
+* [批量租金回收](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)：5%
 * [一键清仓](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)：1%手续费
 * [SOL中转转账](https://sol.gtokentool.com/zh-CN/batchTool/relayTransfer)：0.01 SOL/ 100个地址
 * [WSOL兑换](https://sol.gtokentool.com/zh-CN/walletManagement/WSOL)：限时免费
