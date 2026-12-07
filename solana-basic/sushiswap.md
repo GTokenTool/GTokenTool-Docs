@@ -1,8 +1,9 @@
 ---
 description: 在SushiSwap添加流动性资金池
+icon: droplet
 ---
 
-# 🟠 SushiSwap添加/移除流动性(加池子)教程
+# SushiSwap添加/移除流动性(加池子)教程
 
 ## SushiSwap介绍
 
@@ -43,7 +44,7 @@ SushiSwap是基于以太坊链上的最受欢迎的去中心化DEX，采用自�
 
 <figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption></figcaption></figure>
 
-### 6. 预览详细信息，确认后点击 “Add Liquidity”&#x20;
+### 6. 预览详细信息，确认后点击 “Add Liquidity”
 
 <figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption></figcaption></figure>
 

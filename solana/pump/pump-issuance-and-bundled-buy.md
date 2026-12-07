@@ -1,8 +1,9 @@
 ---
 description: GTokenTool出品的Pump.fun实战指南，详解Solana链上发币流程与开盘捆绑买入策略，实现毫秒级抢先建仓。
+icon: coins
 ---
 
-# 💊 PUMP发币和捆绑买入教程
+# PUMP发币和捆绑买入教程
 
 ## 📌核心摘要
 

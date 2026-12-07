@@ -1,8 +1,9 @@
 ---
 description: 记录一些Sol链的常见错误及原因
+icon: triangle-exclamation
 ---
 
-# ⚠️ Solana链上常见报错信息整理
+# Solana链上常见报错信息整理
 
 **Q:** 交易代币时错误提示"Program Error. "instruction #3 Failed- Account is frozen"是什么意思?
 
@@ -15,7 +16,5 @@ description: 记录一些Sol链的常见错误及原因
 **Q:** 错误提示: "Program Error: "Instruction #3 Failed - insufficient funds""
 
 **A:** 钱包需资金不足提示。
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[**https://t.me/gtokentool**](https://t.me/gtokentool)

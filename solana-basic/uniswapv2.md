@@ -1,8 +1,9 @@
 ---
 description: 在Uniswap V2添加流动性资金池
+icon: droplet
 ---
 
-# 🟧 Uniswap V2添加流动性教程
+# Uniswap V2添加流动性教程
 
 ## Uniswap v2介绍
 
@@ -14,7 +15,7 @@ V2采用AMM（自动做市商）机制进行交易。用户可以将自己的代
 
 ### 1. 打开Uniswap加池页面
 
-网址：[https://app.uniswap.org/pool ](https://app.uniswap.org/pool)
+网址：[https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 点击资金池。
 

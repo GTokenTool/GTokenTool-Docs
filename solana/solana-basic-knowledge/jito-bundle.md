@@ -1,4 +1,8 @@
-# 🟠 Jito 捆绑包
+---
+icon: boxes-stacked
+---
+
+# Jito 捆绑包
 
 ## 什么是 Jito 捆绑包？
 
@@ -14,7 +18,5 @@ Jito Bundle 为 GTokenTool 用户提供宝贵的支持，提供一系列功能�
 2. **交易优化：**&#x901A;过批量 DeFi 操作并利用原子套利机会，交易者可以准确轻松地利用市场低效率。例如 创建流动性池和买入可以一起执行，杜绝狙击套利机器人。
 
 将 Jito Bundle 纳入 GTokenTool 的工具包，使交易者能够自信、高效、敏捷地驾驭加密货币市场，确保在不断发展的数字资产交易环境中保持竞争优势。
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[**https://t.me/gtokentool**](https://t.me/gtokentool)

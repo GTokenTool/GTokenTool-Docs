@@ -1,4 +1,8 @@
-# 🟡 Sui链 cetus 添加和移除流动性教程
+---
+icon: droplet
+---
+
+# Sui链 cetus 添加和移除流动性教程
 
 ## 查看池子
 

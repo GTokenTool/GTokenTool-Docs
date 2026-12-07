@@ -3,9 +3,10 @@ description: >-
   Cetus 是 SUI 区块链生态中最大的去中心化交易所（DEX），采用类似 Uniswap V3 的机制，构建了一个名为
   CLMM（Concentrated Liquidity Market Maker，集中式流动性做市商） 的协议。它不仅提供基础的交易功能，还集成了一系列与
   DeFi 应用相关的附加模块，旨在为用户带来更高效、更灵活的交易和流动性管理体验。
+icon: droplet
 ---
 
-# 🟠 Sui链 cetus 创建流动池并添加流动性教程
+# Sui链 cetus 创建流动池并添加流动性教程
 
 <figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
 

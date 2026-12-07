@@ -1,11 +1,15 @@
-# 🗑️ Solana批量租金回收教程
+---
+icon: recycle
+---
+
+# Solana批量租金回收教程
 
 {% hint style="success" %}
-<mark style="color:green;">批量回收账户租金 | solana关闭账户</mark>&#x20;
+<mark style="color:green;">批量回收账户租金 | solana关闭账户</mark>
 
 <mark style="color:blue;">在 Solana 网络，每个代币和 NFT 都有独立的账户，这些账户需存入一定数量的 SOL 作为租金才能正常使用。通过简单步骤，销毁不需要的 NFT 或代币，快速回收账户租金。</mark>
 
-<mark style="color:green;">全网最低</mark> <mark style="color:green;"></mark><mark style="color:green;">**GAS费用**</mark><mark style="color:green;">，服务费仅</mark> <mark style="color:green;"></mark><mark style="color:green;">**5%**</mark><mark style="color:green;">， 分享赚钱还可获得</mark><mark style="color:green;">**30%**</mark><mark style="color:green;">服务费。</mark>
+<mark style="color:green;">全网最低</mark> <mark style="color:green;">**GAS费用**</mark><mark style="color:green;">，服务费仅</mark> <mark style="color:green;">**5%**</mark><mark style="color:green;">， 分享赚钱还可获得</mark><mark style="color:green;">**30%**</mark><mark style="color:green;">服务费。</mark>
 {% endhint %}
 
 ## 📌 核心摘要

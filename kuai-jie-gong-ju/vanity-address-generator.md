@@ -1,8 +1,9 @@
 ---
 description: https://www.gtokentool.com/
+icon: hashtag
 ---
 
-# 5️⃣ 合约靓号工具
+# 合约靓号工具
 
 提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
 

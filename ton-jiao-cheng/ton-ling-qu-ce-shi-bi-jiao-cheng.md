@@ -1,8 +1,9 @@
 ---
 description: 全网最全的TON领取测试币教程
+icon: gift
 ---
 
-# 2️⃣ TON领取测试币教程
+# TON领取测试币教程
 
 提示：一次只能领取5 TON
 

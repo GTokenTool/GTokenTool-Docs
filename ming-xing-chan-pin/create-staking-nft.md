@@ -1,8 +1,9 @@
 ---
 description: 创建 NFT 质押矿池，赋能 NFT 持有价值，长期质押享多重收益
+icon: hexagon
 ---
 
-# 5️⃣ 创建质押NFT挖矿
+# 创建质押NFT挖矿
 
 ## 📺创建质押NFT挖矿视频教程
 

@@ -2,9 +2,10 @@
 description: >-
   Soneium平台是由日本索尼公司和新加坡Web3基础建设开发商Startale
   Labs合作推出的，并且已经于8月23日正式上线测试网，下面就跟随GTokenTool一起深入了解一下Soneium的具体应用吧。
+icon: book-open
 ---
 
-# 💫 Soneium是什么平台?Soneium平台使用全面介绍
+# Soneium是什么平台?Soneium平台使用全面介绍
 
 Soneium平台是由日本索尼公司和新加坡Web3基础建设开发商Startale Labs合作推出的，并且已经于8月23日正式上线测试网，Soneium平台是一个以太坊Layer2的网路，该网路将采用Optimism推出的OPStack进行构建，并通过超级链SuperChain与生态中的其他Layer2网路进行连接，主要就是负责数据处理，以解决通常与L1解决方案相关的处理速度慢和费用高的问题。简单介绍了Soneium是什么平台？可能还有人不理解，接下来[GTokenTool](https://www.gtokentool.com)为大家全面介绍Soneium平台，帮助大家更深刻的了解Soneium平台。
 
@@ -27,7 +28,5 @@ Soneium的目标是缩小去中心化创新与日常消费应用之间的差距�
 索尼SBL已与主要的Web3项目结成联盟，以支持Soneium的开发和实施。主要合作伙伴包括Astar Network、Circle、Chainlink、Alchemy和The Graph。这些合作旨在通过整合Chainlink的跨链互操作性平台和The Graph的链上数据服务等先进技术来增强Soneium的功能。此外，与Astarzk EVM网络的整合以及将ASTR代币作为Soneium生态系统中的主要资产，标志着促进不同区块链之间互操作性和扩展网络功能的战略举措。
 
 Soneium项目利用了Optimism OP Stack技术，该技术是一种第2层解决方案，旨在提高以太坊区块链的可扩展性，降低交易成本并提高速度。Soneium将与以太坊虚拟机(EVM)兼容，使智能合约能够高效、安全地执行。但是该项目目前还处于发展阶段，使用时可能存在一些安全分线概念，为此用户需要密切关注市场的发展，全面评估该平台的风险，根据实际情况去进行使用。
-
-
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)

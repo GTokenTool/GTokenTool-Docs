@@ -1,4 +1,8 @@
-# 3️⃣ Springboard市值机器人
+---
+icon: robot
+---
+
+# Springboard市值机器人
 
 ## 📺视频教程
 
@@ -21,7 +25,7 @@
 
 ### 2. 输入信息
 
-* **选择公链：**&#x42;SC&#x20;
+* **选择公链：**&#x42;SC
 * **选择交易所：**&#x73;pringboard
 * **网络节点：**&#x68;ttps://bsc-dataseed.binance.org/
 

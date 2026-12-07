@@ -1,8 +1,9 @@
 ---
 description: 全网最详细的Tonkeeper钱包安装教程
+icon: wallet
 ---
 
-# 1️⃣ Tonkeeper钱包安装教程
+# Tonkeeper钱包安装教程
 
 ## 什么是Tonkeeper？
 

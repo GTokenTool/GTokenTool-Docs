@@ -2,9 +2,10 @@
 description: >-
   BNB销毁是由币安定期进行的一种机制，透过销毁一定数量的BNB代币，减少其流通供应，从而提高其价值和稳定性。
   BNB销毁从交易费用和额外来源分配资金，根据预先定义的公式计算销毁数量。这种销毁机制的好处包括减少供应、控制通货膨胀、增加DeFi参与度和吸引新投资者。
+icon: circle-minus
 ---
 
-# 🪙 什么是BNB销毁？一文搞懂币安币BNB销毁机制
+# 什么是BNB销毁？一文搞懂币安币BNB销毁机制
 
 <figure><img src="../.gitbook/assets/11 (20).png" alt=""><figcaption></figcaption></figure>
 

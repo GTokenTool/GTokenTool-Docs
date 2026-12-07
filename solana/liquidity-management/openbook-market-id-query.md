@@ -1,8 +1,9 @@
 ---
 description: 最好用的OpenBook Market ID查询工具
+icon: magnifying-glass
 ---
 
-# 🔍 OpenBook Market ID查询教程
+# OpenBook Market ID查询教程
 
 **GTokenTool** 的 **Solana OpenBook Market ID查询** 工具主要用于帮助用户快速检索代币对应的市场 ID，以便进行流动性部署或交易对接。该工具具备**精准匹配、实时同步、多维度展示**等特点。其优势在于查询速度极快且信息详尽，能有效规避手动查找的繁琐与错误。它特别适用于需要获取底层合约数据以建立交易对或进行行情监控的 **Solana 项目方、DEX 运营者及流动性提供者**，是链上部署的重要辅助利器。
 

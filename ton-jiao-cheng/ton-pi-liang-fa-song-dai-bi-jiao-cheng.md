@@ -1,8 +1,9 @@
 ---
 description: 全网最全的TON批量转账教程
+icon: paper-plane
 ---
 
-# 4️⃣ TON批量发送代币教程
+# TON批量发送代币教程
 
 ## 📺TON批量发送代币视频教程
 

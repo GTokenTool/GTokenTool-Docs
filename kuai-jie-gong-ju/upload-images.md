@@ -1,8 +1,9 @@
 ---
 description: https://www.gtokentool.com/
+icon: image
 ---
 
-# 4️⃣ 批量上传图片
+# 批量上传图片
 
 ## 批量上传图片流程
 

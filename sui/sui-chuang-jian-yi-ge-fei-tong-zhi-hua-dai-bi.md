@@ -2,9 +2,10 @@
 description: >-
   在 Sui 上，一切都是对象。此外，在 Sui 中，一切都是非同质化代币
   (NFT)，因为其对象是独一无二的、不可替代的，并且具有所有权。因此，从技术上讲，基本类型的发布就足以创建特定的 NFT。
+icon: file-lines
 ---
 
-# 🔵 Sui创建一个非同质化代币
+# Sui创建一个非同质化代币
 
 ```html
 module examples::devnet_nft {
