@@ -1,46 +1,70 @@
 ---
-description: Appelez l’endpoint bundle Binance de GTokenTool avec txs et maxBlockNumber.
+description: >-
+  Intégrez l’API Bundle Binance/BSC de GTokenTool—similaire à Jito sur Solana,
+  anti-MEV via tip, 0.001 BNB par hash.
 icon: book
 ---
 
 # Guide d’intégration du service Bundle Binance
 
-GTokenTool propose un service de bundle proche de Jito sur Solana. Ajoutez un tip, envoyez plusieurs transactions dans le même bundle et réduisez le risque de sandwich bots. Chaque hash coûte 0.001 BNB.
+GTokenTool propose un service similaire à Jito sur Solana. Il suffit d’ajouter un tip pour regrouper les transactions et aider à se protéger des bots sandwich. Chaque hash ne coûte que 0.001 BNB. Voici le tutoriel d’utilisation.
 
-## Avant de commencer
+## Paramètres de la requête
 
-1. Wallet capable de signer des raw transactions sur BNB Chain.
-2. Assez de BNB pour le tip (0.001 BNB par transaction du bundle) plus le gas.
-3. Adresse de frais : `0x3Dc20503e9E423201685AeE8687c94b6C4f8D846`.
+Nous avons simplifié le payload. Envoyer une transaction bundle ne nécessite que deux paramètres—simple et rapide.
 
-## Paramètres
+`txs` peut contenir jusqu’à 50 métadonnées de transaction.
 
-Endpoint : https://bundle.gtokentool.com/sendBundleWithoutKey
+`maxBlockNumber` peut être défini au maximum 100 blocs après le bloc actuel, et ne doit pas être inférieur au bloc actuel.
 
-| Paramètre      | Requis | Type      | Notes                                                        |
-| -------------- | ------ | --------- | ------------------------------------------------------------ |
-| txs            | Oui    | \[]string | Raw tx signées ; la première paie les frais (0.001 BNB / tx) |
-| maxBlockNumber | Oui    | uint64    | Au plus 100 blocs devant                                     |
+URL de la requête : https://bundle.gtokentool.com/sendBundleWithoutKey
 
-## Étapes
+| Paramètre      | Obligatoire | Format    | Exemple                   | Remarques                                                                                                                                                                                    |
+| -------------- | ----------- | --------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| txs            | Oui         | string\[] | \["SIGNED\_RAW\_TX\_HEX"] | Métadonnées des raw tx signées Note : la première raw tx doit transférer vers notre adresse. Prix : 0.001 BNB par transaction. Adresse de frais : 0x3Dc20503e9E423201685AeE8687c94b6C4f8D846 |
+| maxBlockNumber | Oui         | uint64    | 39177941                  | Numéro de bloc maximal jusqu’auquel ce bundle reste valide                                                                                                                                   |
 
-1. Signez d’abord le tip.
-2. Ajoutez les autres raw transactions (max 50).
-3. Définissez maxBlockNumber.
-4. Envoyez un POST.
+### Exemple de requête <a href="#qing-qiu-shi-li" id="qing-qiu-shi-li"></a>
 
-Page d’intégration API : pas de captures d’écran produit.
+**Raw Bundle**
 
-## Rejoindre GTokenTool
+```
+{
+  "txs": ["SIGNED_RAW_TX_HEX"],
+  "maxBlockNumber": 39177941
+}
+```
 
-* **Communauté Telegram**: [Rejoindre le groupe officiel](https://t.me/gtokentool)
-* **Twitter (X)**: [Suivre les actus](https://x.com/gtokentool)
-* **Documentation**: [Lire sur GitBook](https://docs.gtokentool.com/fr)
-* **Open source**: [GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **Tutoriels vidéo**: [Chaîne YouTube](https://www.youtube.com/@GTokenTool)
+Envoyez ce JSON à l’endpoint ci-dessus avec `Content-Type: application/json`.
 
-> **Avertissement sur les risques et clause de non-responsabilité**
+### Exemple de réponse <a href="#fan-hui-shi-li" id="fan-hui-shi-li"></a>
+
+**Succès**
+
+```
+{"jsonrpc":"2.0","id":1,"result": "0x11111111..."}
+```
+
+**Erreur**
+
+```
+{"jsonrpc":"2.0","id":1,"jsonerror":{"code":-38000,"message":"nonce too low"}}
+```
+
+1.FAQ : message `nonce too low`
+
+Cause : lorsqu’une même adresse utilise plusieurs services de binding ensemble (par ex. approve + achat), chaque transaction doit avoir un nonce différent.
+
+### 🤝 Rejoindre GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **💬 Communauté Telegram** : [Rejoindre le groupe officiel](https://t.me/gtokentool)
+* **🐦 Twitter (X)** : [Suivez nos actualités](https://x.com/gtokentool)
+* **📚 Documentation officielle** : [Voir la doc GitBook](https://docs.gtokentool.com/fr)
+* **💻 Open source** : [Dépôt GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **📺 Tutoriels vidéo** : [S’abonner sur YouTube](https://www.youtube.com/@GTokenTool)
+
+> ⚠️ Avertissement sur les risques et clause de non-responsabilité
 >
-> GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
+> GTokenTool se réserve le droit de modifier, changer ou annuler cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
-> Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et les trader comporte un risque important. **Investissez avec prudence.**
+> Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Le prix des actifs virtuels est très volatil et leur trading comporte un risque élevé. **Investissez avec prudence.**
