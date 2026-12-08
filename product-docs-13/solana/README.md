@@ -1,5 +1,5 @@
 ---
-icon: jxl
+icon: circle-nodes
 ---
 
 # Solana
