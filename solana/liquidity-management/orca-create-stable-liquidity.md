@@ -1,122 +1,87 @@
 ---
+description: 在统一创建流动性页选择 Orca；平台服务费 0.08 SOL/池。
 icon: water
 ---
 
 # Orca 创建稳定池教程
 
-## Orca 稳定池介绍
-
-Orca 稳定池（Stable Pool）是 Solana 链上 DEX Orca 专为**稳定币对**设计的低滑点、低费率、高资本效率的流动性池，主打 USDC/USDT 等锚定 1:1 资产的交易与做市。
-
-## 核心摘要
-
-* **功能定位：**&#x53;olana 生态头部 DEX **Orca**的专用**稳定资产做市引擎**。旨在为 USDC/USDT 等锚定比例为 1:1 的资产提供极致的交易深度与定价稳定性。
-* **技术特性：\*集中流动性优化：**&#x91C7;用针对稳定币对优化的算法，将流动性高度集中在 1.0 价格附近，实现远超普通 AMM 的资金利用率。
-* **极低滑点架构：**&#x4E13;为大额稳定资产交换设计，通过精密的数学模型最小化价格偏差，保障用户获得最优成交价。
-* **低费率激励模型：**&#x63D0;供更具竞争力的交易手续费结构，在吸引成交量的同时，为流动性提供者（LP）创造可持续的低风险收益。
-* **应用价值：**&#x4F5C;为 Solana 链上**大额资金对冲与转换的核心枢纽**，该工具通过构建高密度的稳定池，有效降低了生态内的跨资产交易成本，是项目方维护代币价格锚定的关键基础设施。
-* **目标受众：**&#x9700;进行大规模稳定币转换的机构与个人、寻求低风险稳定收益的做市商，以及需部署 1:1 锚定资产交易对的项目团队。
+GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后在顶部选择平台「**Orca**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **Orca** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：以 CreatePool 页面该选项下的说明为准（不同池型链上成本不同）。 **Orca** 稳定池。创建后可在 Orca 前端查看；被聚合器收录后可路由交易。
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包最少准备 **0.12 SOL**4. 要创建流动性池的代币
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），并连接 **Solana Mainnet**。
+2. 钱包预留平台服务费 **0.08 SOL / 池**，以及下文所述的链上建池费用；另留少量 SOL 付网络费。
+3. 准备好要加池的**目标代币**（同质化 SPL 或 Token-2022；NFT 不可建池）与报价代币余额。
+4. 预留平台 **0.08 SOL** + 页面提示的 Orca 侧账户/建池费用 + 网络费（以提交前显示为准）。
+5. 网络畅通（必要时使用 VPN/加速器）。
 
-## Solana 创建 Orca 稳定池教程
+## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开创建流动性页面并连接钱包
 
-进入 GTokenTool 创建流动性页面，右上角选择 Main 网络并连接钱包。
+打开页面：[https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-创建流动性池： [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+右上角确认语言为中文、网络为 **Solana Mainnet**，点击「Connect」连接持有代币的钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-23-38.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca 空态"><figcaption><p>创建流动性池 · Orca（费用：每次建池 0.08 SOL）</p></figcaption></figure>
 
-### 2. 选择池子类型 <a href="#id-2-xuan-ze-clmm-chi-zi" id="id-2-xuan-ze-clmm-chi-zi"></a>
+### 2. 选择平台页签「Orca」
 
-GTokenTool 支持用户创建AMM池、 AMM V4 池、CPMM 池、 CLMM 稳定池、PumpSwap池、 DLMM 稳定池和 Orca 稳定池，我们在这里选择 Orca 稳定池。
+在页面顶部的池类型选项中点选平台 **Orca**（现网芯片文案为 Orca，不是「Orca 稳定池」；表单说明里仍可能出现「稳定池」字样）。不同平台对应不同 DEX / 池合约，仓位互不通用。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-25-07.png" alt=""><figcaption><p>选择池子类型</p></figcaption></figure>
+按集中/稳定池表单填写初始价格与存入数量，签名前核对。
 
-### 3. 选择要创建流动性池的交易对 <a href="#id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui" id="id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui"></a>
+### 3. 选择代币对并填写参数
 
-* **基础代币：**&#x586B;写您创建的还没有任何价值的代币。
-* **报价代币：**&#x5177;有市场价值的代币，通常是 SOL 、 USDC 、 USDT或 USD1。
+* **初始价格**：按页面定义填写
+* **存入数量**：按页面要求
+* **其他池参数**：以现网表单标签为准
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-35-49.png" alt=""><figcaption><p>选择交易对</p></figcaption></figure>
+### 4. 核对费用后点击创建并签名
 
-### 4. 选择加池模式 <a href="#id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui" id="id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui"></a>
+页面费用行会显示平台服务费（**0.08 SOL / 池**）。确认初始价格与数量无误后，点击创建/确认按钮，在钱包中签名。
 
-GTokenTool 为您提供了两种加池模式（默认为单币加池）：
+{% hint style="warning" %}
+建池会立刻形成可交易池。首次请只用可承受损失的资金；Token-2022 若带有平台不支持的扩展，页面会在签名前拦截。
+{% endhint %}
 
-* **双币加池：**&#x540C;时加入用户创建的代币和价值币。
-* **单币加池：**&#x53EA;添加用户创建的代币。
+\### 5. 保存池子信息
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-38-15.png" alt=""><figcaption><p>选择加池模式</p></figcaption></figure>
+创建成功后保存**池子地址**与交易签名，确认钱包已收到 LP 代币或仓位 NFT，再考虑追加流动性或锁仓/燃烧。
 
-### 5. 双币加池参数填写
+## 结果与注意事项
 
-* **初始价格：**&#x8BBE;置池子的初始价格。
-* **存入数量：**&#x8BBE;置存入价值币（比如SOL）的数量，<mark style="color:purple;">系统会自动为你计算出需要存入的基础代币数量</mark>。如果弹出钱包爆红，可能是你的代币数量太少，可以减少存入数量再次尝试。
-* \*\*钱包预留余额估算：\*\*钱包余额需要大于（Orca 官方收取0.02 SOL + 服务费用0.08 SOL，入池数量，预留0.01 SOL）的总和。
+* 平台服务费 **0.08 SOL** / 池，另付链上建池费与网络费。
+* 建池不是永久锁仓：之后可用[移除流动性](remove-liquidity.md)撤出；若要证明「撤不走」，请用[燃烧流动性](burn-liquidity.md)或[创建锁](../lock/create-lock.md)。
+* 在 A 平台创建的仓位，不能在 B 平台入口里查到。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-46-46.png" alt=""><figcaption><p>双币加池参数填写</p></figcaption></figure>
+## 常见问题
 
-### 6. 双币加池效果展示
+### Q: 创建流动性池需要多少费用？
 
-参数填写好后，点击“`创建流动性`”。钱包弹出后，点击“`确认`”。
+**A:** 平台按 **0.08 SOL / 池** 收取一次服务费。另加所选 DEX 的链上建池费/租金与网络费，详见本页「准备事项」与现网说明。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-44-17.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+### Q: 支持 Token-2022 吗？
 
-### 7. 单币加池参数填写
+**A:** 支持同质化 SPL 与 Token-2022，但各交易平台只接受白名单扩展；不支持的扩展会在建池前被拒绝。NFT（精度 0、总量 1）不能建池。
 
-* **单币加池：**&#x6253;开单币加池开关。
-* **初始价格：**&#x8BBE;置池子的初始价格。
-* **存入数量：**&#x8BBE;置存入基础代币的数量，不需要存入价值币（比如SOL）。
-* \*\*钱包预留余额估算：\*\*钱包余额需要大于（Orca 官方收取0.02 SOL + 服务费用0.08 SOL，预留0.01 SOL）的总和。
+### Q: 需要先创建 OpenBook 市场 ID 吗？
 
-<mark style="background-color:$warning;">**温馨提示：**</mark><mark style="background-color:$warning;">单币加池代币是无法卖出的，只能买入。如果你希望代币可以卖出，需要往池子里加入价值币才行，通过我们的</mark>[<mark style="background-color:$warning;">市值机器人</mark>](https://sol.gtokentool.com/zh-CN/market/jupMarket)<mark style="background-color:$warning;">买入一笔就行。</mark>
+**A:** 选 **AMM V4** 时由建池流程自动创建，无需先填 Market ID。CPMM / CLMM / DLMM / DAMM V2 / PumpSwap / Orca 不使用 OpenBook 市场。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-47-29.png" alt=""><figcaption><p>单币加池参数填写</p></figcaption></figure>
+### Q: 建池会永久锁住代币吗？
 
-### 8. 单币加池效果展示
+**A:** 不会。你会得到 LP 或仓位 NFT，之后可以移除流动性。只有燃烧 LP 或使用锁仓工具才会限制取回。
 
-参数填写好后，点击“`创建流动性`”。钱包弹出后，点击“`确认`”。
+## 连接 GTokenTool
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-16_11-48-11.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
-
-## 常见问题 FAQ
-
-### Q: 什么是 Orca 稳定池？
-
-**A:** 专为**稳定币 / 低波动币对**（如 USDC/USDT、代币 / 稳定币）设计的**低费率、低滑点**池。
-
-### Q: 支持单币加池吗？
-
-**A:支持单币**（仅存自己的代币），也支持双币。
-
-### Q: 要设置价格区间吗？
-
-**A:不用手动选区间**，填**初始价格 + 数量**即可。
-
-### Q: 无常损失大吗？
-
-**A:极小**（适合 1:1 锚定资产）。
-
-### Q: 能锁流动性吗？
-
-**A:** 支持**永久锁仓**，锁仓仍拿手续费。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

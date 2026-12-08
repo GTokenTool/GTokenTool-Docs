@@ -1,106 +1,64 @@
 ---
-description: Raydium V2 创建流动性完整步骤
+description: 在 Raydium 旧版（V2 / AMM）官方界面创建与移除流动性的辅助说明；推荐优先用 GTokenTool CreatePool。
 icon: files
 ---
 
 # Raydium V2创建流动性 移除流动性教程
 
-Raydium是SOL链上比较大的去中心化交易所，任何人都可以在上面创建流动性资金池。一旦创建了池子，就可以立即在Raydium交换界面上交易。
+本篇说明在 **Raydium 官方旧版流动性界面**（常称 V2 / 标准 AMM，依赖 OpenBook 市场）上加池与撤池的大致流程。若你主要使用 GTokenTool，更推荐直接走平台建池页，费用与步骤以现网为准。
 
-* 注意：Raydium V2添加池子前，需放弃拉黑（冻结）权限，不然会创建失败。放弃权限请前往G TOKEN代币管理页面进行操作→[https://sol.gtokentool.com/zh-cn/Token/management](https://sol.gtokentool.com/zh-cn/Token/management)
+## 准备事项
 
-## Raydium V2创建流动性流程
+1. Phantom 等 Solana 钱包，网络主网。
+2. 目标代币一般需已**放弃冻结权限**（否则官方创池可能报 `freeze authority enabled`）。可在 [代币管理](https://sol.gtokentool.com/zh-CN/Token/management) 操作。
+3. 若走官方旧版 V2 路径，通常需要先有 **OpenBook Market ID**。在 GTokenTool 上请优先用 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) 选 **AMM V4**（流程会自动创建市场，不必再单独维护「创建/查询市场 ID」文档页）。
+4. 预留官方创池费、市场租金与网络费（数额随 Raydium/OpenBook 配置变化，以各页面显示为准）。
 
-### 1. 获取OpenBook市场ID
+## 操作步骤
 
-在此链接可创建廉价OpenBook市场ID:[https://sol.gtokentool.com/zh-cn/createMarket](https://sol.gtokentool.com/zh-cn/liquidityManagement)
+### 方案推荐：GTokenTool 一站式建池
 
-请注意，创建ID的费用大概在0.55\~3个SOL之间（每个ID只能对应一个代币对，不可重复用）。
+打开 [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，选择 **AMM V4**（或 CPMM 等），按[流动性管理](../liquidity-management/)下对应教程操作。平台服务费为 **0.08 SOL / 池**。
 
-创建[OpenBook市场ID](https://docs.gtokentool.com/solana/openbook-shi-chang-id-chuang-jian-jiao-cheng)步骤请前往：[https://docs.gtokentool.com/solana/openbook-shi-chang-id-chuang-jian-jiao-cheng](https://docs.gtokentool.com/solana/openbook-shi-chang-id-chuang-jian-jiao-cheng)
+### 官方 V2 界面加池（辅助）
 
-创建完OpenBook市场ID后，将其复制保存，准备添加流动池。如果没有及时赋值保存ID,也可以在Solana浏览器搜索创建的哈希，在交易详情里寻找：
+1. 准备好 Market ID 后打开 Raydium 流动性相关页面（官方域名与入口可能调整，请以 [raydium.io](https://raydium.io) 当前导航为准；旧文档常见 `v2.raydium.io/pools`）。
+2. 连接钱包 → 创建池子 → 填入 OpenBook 市场 ID。
+3. 设置两侧数量与启动时间 → 确认初始化。通常需在钱包中批准**多笔**交易；漏签会导致失败。
+4. 保存 AMM / 池子 ID。开盘时间未到时，界面可能暂时看不到仓位。
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+### 官方界面移除流动性
 
-### 2. 创建Raydium V2流动性
+1. 在 Raydium「流动性 / Portfolio」中找到自己的仓位。
+2. 选择移除，输入 LP 数量或比例（MAX 为全部）→ 钱包确认。
 
-创建完OpenBook市场之后， 前往到Raydium V2的池子页面：[https://v2.raydium.io/pools/](https://v2.raydium.io/pools/)页面右上角点击连接钱包，之后选择“`创建池子`”(Create Pool)按钮。
+也可用 GTokenTool [移除流动性](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)（服务费 **0.005 SOL**）。
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+## 结果与注意事项
 
-点击之后，输入已经获取到的OpenBook市场ID。
+* 官方 UI 偶发卡顿属常见情况；长时间无响应可刷新、换节点或改用 GTokenTool。
+* 「锁池」在 Solana 上常见做法是[燃烧 LP](../liquidity-management/burn-liquidity.md)或[创建锁](../lock/create-lock.md)，而非中心化锁仓平台那套。
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+## 常见问题
 
-### 3. 初始化创建池子
+### Q: 提示 base token freeze authority enabled？
 
-* 设置要添加多少币和多少SOL代币到池子中。
-* 设置您希望池在哪个日期和时间启动。
-* 确保您的钱包中有足够的资金用于此初始流动性，然后单击“`确认并初始化流动性池`”。
+**A:** 先放弃冻结权限再创池。
 
-**重要提示**：确认并初始化池后，您将无法再编辑起始价格、流动性或开始时间。注意，开始时间由链上的时间确定。
+### Q: 提示 base lot size is zero？
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+**A:** 报价侧余额不足或数量过低，请提高报价代币数量。
 
-* 单击确认后，需要在钱包中批准**两个单独的交易**。这些交易将创建池子，创建AMM帐户和ID，并从您的钱包中添加流动性。如果您没有看到其中一个交易，请检查您的钱包窗口是否隐藏在主浏览器窗口后面。如果您错过了确认交易，则该过程将失败，您需要再次单击确认，然后重新批准所有交易。
-* 确认钱包中的两个交易后，新LP将已创建，您将获得新的AMM ID，并且底池将在设置的启动时间启动。
-* 创建池子时需要0.4 SOL的手续费，钱包请确保预留足够多的手续费和加池子的费用。
+## 连接 GTokenTool
 
-### 4. 移除流动性
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-如果你确认自己已经添加池子，可以在Raydium页面选择Liquidity，然后页面往下拉一拉，就能看到自己的流动性了。
-
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
-
-点击你的流动性，能看到一些选项，添加流动性或者交易，这时候请选择移除流动性，如下：
-
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
-
-然后填入你要移除的LP数量，点击“`Remove Liquidity`”，钱包确认后，就能撤出了。（如果选择MAX，就是全部撤出）
-
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
-
-以上就是关于Raydium创建流动性/加池子/移除流动性/撤池子的全部教程了。
-
-## 相关问题
-
-### 1. 为什么钱包确认后半天没反应？
-
-答：Raydium V2的UI页面一直比较卡，所以他们才会推出V3版本的。
-
-### 2. 加了池子后能`锁池`吗？
-
-答：Solana链目前支持锁池的平台不多，一般的做法都是`烧池子`，烧池子相当于百分百永久`锁池子`，就不能再撤池子了。
-
-### 3. 为什么我看不到自己的流动性？
-
-答：Raydium的流动性创建成功后，需要一段时间才会显示，最多24小时。此外，如果你设置了开盘时间，在开盘时间到来之前，的确是看不到流动性的。
-
-### 4. 创建池子出现提示“base token freeze authority enabled”怎么办？
-
-答：该提示是说，你的代币没有放弃`冻结权限`，请使用弃权工具将权限放弃：[https://sol.gtokentool.com/zh-cn/Token/management](https://sol.gtokentool.com/zh-cn/Token/management)
-
-### 5. 创建池子出现提示“base lot size is zero”怎么办？
-
-答：该提示是说，你的钱包里面没有足够的报价代币（如SOL）。
-
-[_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
-
-**安全、开源，给Solana用户带来最便利的一站式体验。**
-
-GTokenTool社群:
-
-Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
-
-Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
-
-Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
-
-Github：[**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-
-YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
-
-\
-\
-<mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。以上信息内容仅供参考，GTokenTool对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。请谨慎投资。</mark>_
+> **风险提示与免责声明**
+>
+> GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
+>
+> 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**

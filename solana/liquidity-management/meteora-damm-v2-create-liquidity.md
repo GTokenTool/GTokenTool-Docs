@@ -1,107 +1,87 @@
 ---
+description: 在统一创建流动性页选择 Meteora DAMM V2；平台服务费 0.08 SOL/池。
 icon: diagram-project
 ---
 
 # Meteora DAMM V2 创建流动性教程
 
-**GTokenTool**的 **Solana Meteora DAMM V2 创建流动性**工具主要用于在 Meteora V2 协议上部署自动化动态做市持仓。该工具具备**算法自动调优、多策略金库接入、资金高效聚合**等特点。其优势在于通过动态费率机制最大化收益，并能有效应对不同市场阶段的波动。它特别适用于追求自动化资产增值、需降低管理成本的 **Solana 长期持有者、DeFi 收益农民及初创项目方**。
+GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后选择池类型「**DAMM V2**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **DAMM V2** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：建议预留约 **0.2 SOL**。 Meteora **DAMM V2**（动态 AMM）。仓位可能以 NFT 等形式体现，移除/燃烧时选 D2 类型。
 
-## 核心摘要
+## 准备事项
 
-* **功能定位：**&#x57FA;于 **Meteora V2**协议的**自动化动态流动性配置引擎**。旨在协助用户在 Solana 链上快速部署具备自适应调节能力的动态做市持仓。
-* **技术特性：\*算法自动调优：**&#x5185;置智能算法，能够根据市场波动实时优化流动性分布，实现资金利用率的自动化最大化。
-* **多策略金库接入：**&#x652F;持无缝对接多种策略金库（Vaults），允许用户根据风险偏好灵活选择动态收益模型。
-* **动态费率机制：**&#x5229;用 V2 协议的动态费率特性，在市场高波动时期捕获更高收益，同时在平稳期维持交易吸引力。
-* **应用价值：**&#x901A;过**减少手动调仓频率与自动化资本聚合**，该工具大幅降低了高阶 DeFi 交互的门槛，是实现长效、稳健资产增值的核心基础设施。
-* **目标受众：**&#x5BFB;求被动收益最大化的 Solana 长期持有者、需高效管理流动性的初创项目方，以及追求自动化策略执行的 DeFi 收益农民。
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），并连接 **Solana Mainnet**。
+2. 钱包预留平台服务费 **0.08 SOL / 池**，以及下文所述的链上建池费用；另留少量 SOL 付网络费。
+3. 准备好要加池的**目标代币**（同质化 SPL 或 Token-2022；NFT 不可建池）与报价代币余额。
+4. 建议预留约 **0.2 SOL** 链上费用 + 平台 0.08 SOL。
+5. 网络畅通（必要时使用 VPN/加速器）。
 
-## DAMM V2 流动性池介绍
+## 操作步骤
 
-**DAMM V2（Dynamic Automated Market Maker V2）是 Solana 生态 Meteora 推出的新一代动态做市流动性池，专为新币发行与 LP 优化设计，核心是动态费率 + NFT 仓位 + 灵活锁仓 + 稳定币收佣**，主打防狙击、稳开盘、提升 LP 体验。
+### 1. 打开创建流动性页面并连接钱包
 
-## 准备事项 <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+打开页面：[https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包最少准备 **0.11 SOL**4. 要创建流动性池的代币
+右上角确认语言为中文、网络为 **Solana Mainnet**，点击「Connect」连接持有代币的钱包。
 
-## Solana 创建 Meteora DAMM V2池子教程 <a href="#solana-chuang-jian-meteora-dlmm-chi-zi-jiao-cheng" id="solana-chuang-jian-meteora-dlmm-chi-zi-jiao-cheng"></a>
+<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="CreatePool DAMM V2 空态"><figcaption><p>创建流动性池 · Meteora DAMM V2（费用：每次建池 0.08 SOL）</p></figcaption></figure>
 
-### 1. 连接钱包 <a href="#id-1.-lian-jie-qian-bao" id="id-1.-lian-jie-qian-bao"></a>
+### 2. 选择池类型「DAMM V2」
 
-进入 GTokenTool 创建流动性页面，右上角选择 Main 网络并连接钱包，这里用测试网演示。
+在页面顶部的池类型选项中点选 **DAMM V2**。不同选项对应不同 DEX / 池合约，仓位互不通用。
 
-创建流动性池： [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+按页面填写基础/报价数量或要求字段，创建后保存池子与仓位信息。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-24-26.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+### 3. 选择代币对并填写参数
 
-### 2. 选择池子类型
+* **基础代币数量**：目标代币数量
+* **报价代币数量**：计价侧数量
+* **初始价格**：由比例或页面字段确定
 
-GTokenTool 支持用户创建AMM池、 AMM V4池、CPMM 池、 CLMM 稳定池、PumpSwap池、 DLMM 稳定池、DAMM V2池和 Orca 稳定池，我们在这里选择 DAMM V2池。
+### 4. 核对费用后点击创建并签名
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-27-29.png" alt=""><figcaption><p>选择池子类型</p></figcaption></figure>
+页面费用行会显示平台服务费（**0.08 SOL / 池**）。确认初始价格与数量无误后，点击创建/确认按钮，在钱包中签名。
 
-### 3. 选择要创建流动性池的交易对 <a href="#id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui" id="id-2.-xuan-ze-yao-chuang-jian-liu-dong-xing-chi-de-jiao-yi-dui"></a>
+{% hint style="warning" %}
+建池会立刻形成可交易池。首次请只用可承受损失的资金；Token-2022 若带有平台不支持的扩展，页面会在签名前拦截。
+{% endhint %}
 
-* **基础代币：**&#x586B;写您创建的还没有任何价值的代币。
-* **报价代币：**&#x5177;有市场价值的代币，通常是 SOL 、 USDC 、 USDT或 USD1。
+\### 5. 保存池子信息
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-30-52.png" alt=""><figcaption><p>选择交易对</p></figcaption></figure>
+创建成功后保存**池子地址**与交易签名，确认钱包已收到 LP 代币或仓位 NFT，再考虑追加流动性或锁仓/燃烧。
 
-### 4. 具体参数填写 <a href="#id-4.-ju-ti-can-shu-tian-xie" id="id-4.-ju-ti-can-shu-tian-xie"></a>
+## 结果与注意事项
 
-* **基础代币数量：**&#x586B;写你创建的代币数量，想填多少填多少，不要超过实际拥有量。
-* **报价代币数量：**&#x586B;写价值币的数量，不要超过实际拥有数量。
+* 平台服务费 **0.08 SOL** / 池，另付链上建池费与网络费。
+* 建池不是永久锁仓：之后可用[移除流动性](remove-liquidity.md)撤出；若要证明「撤不走」，请用[燃烧流动性](burn-liquidity.md)或[创建锁](../lock/create-lock.md)。
+* 在 A 平台创建的仓位，不能在 B 平台入口里查到。
 
-填好后，初始价格会自动计算好。
+## 常见问题
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-33-01.png" alt=""><figcaption><p>具体参数填写</p></figcaption></figure>
+### Q: 创建流动性池需要多少费用？
 
-### 5. 将代币作为手续费（可选）
+**A:** 平台按 **0.08 SOL / 池** 收取一次服务费。另加所选 DEX 的链上建池费/租金与网络费，详见本页「准备事项」与现网说明。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-34-14.png" alt=""><figcaption><p>将代币作为手续费</p></figcaption></figure>
+### Q: 支持 Token-2022 吗？
 
-### 6. 点击“创建流动性”
+**A:** 支持同质化 SPL 与 Token-2022，但各交易平台只接受白名单扩展；不支持的扩展会在建池前被拒绝。NFT（精度 0、总量 1）不能建池。
 
-池子将在点击创建按钮的 60 秒后创建，钱包请尽快确认。<mark style="color:purple;">创建后请等 30 秒再交易，30秒后费率将降至最低。</mark>
+### Q: 需要先创建 OpenBook 市场 ID 吗？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-37-01.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+**A:** 选 **AMM V4** 时由建池流程自动创建，无需先填 Market ID。CPMM / CLMM / DLMM / DAMM V2 / PumpSwap / Orca 不使用 OpenBook 市场。
 
-创建成功后会弹出池子地址。
+### Q: 建池会永久锁住代币吗？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-20_13-38-02.png" alt=""><figcaption><p>创建成功池子地址显示</p></figcaption></figure>
+**A:** 不会。你会得到 LP 或仓位 NFT，之后可以移除流动性。只有燃烧 LP 或使用锁仓工具才会限制取回。
 
-## 常见问题 FAQ
+## 连接 GTokenTool
 
-### Q: 什么是 DAMM V2？
-
-**A:** 动态自动做市商（恒定乘积 AMM），适合新项目 /meme 币，**支持单币、反狙击、动态费率**。
-
-### Q: 要设置价格区间吗？
-
-**A:不用手动选区间**，填**基础代币数量 + 报价代币数量**即可。
-
-### Q: 能锁流动性吗？
-
-**A:** 支持**永久锁仓**或**线性解锁**，锁仓仍可领手续费。
-
-### Q: 收益来自哪里？
-
-**A: 交易手续费**（动态）+ 内置挖矿。
-
-### Q: 池子参数能改吗？
-
-**A:** 初始价格、费率、锁仓规则**上链不可改**。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

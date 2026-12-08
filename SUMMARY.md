@@ -82,8 +82,6 @@
   * [SOL中转转账教程](solana/wallet-management/sol-relay-transfer.md)
   * [WSOL兑换教程](solana/wallet-management/wsol-exchange.md)
 * [流动性管理](solana/liquidity-management/README.md)
-  * [OpenBook市场ID创建教程](solana/liquidity-management/openbook-marketplace-id-creation.md)
-  * [OpenBook Market ID查询教程](solana/liquidity-management/openbook-market-id-query.md)
   * [Solana燃烧流动性池教程](solana/liquidity-management/burn-liquidity.md)
   * [Solana移除流动性教程](solana/liquidity-management/remove-liquidity.md)
   * [Solana批量移除流动性教程](solana/liquidity-management/batch-remove-liquidity.md)

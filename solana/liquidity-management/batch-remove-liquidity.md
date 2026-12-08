@@ -1,92 +1,64 @@
 ---
-description: 一键移除钱包内所有代币的 PumpSwap 流动性，省时省力，优化交易体验, 助你高效管理钱包资产。
+description: 批量移除钱包内 PumpSwap LP 仓位；每个所选仓位服务费 0.001 SOL。
 icon: trash-can
 ---
 
 # Solana批量移除流动性教程
 
-**GTokenTool**的 **Solana 批量移除流动性**工具专为 **PumpSwap**打造，用于一键撤回多个交易池持仓，实现资产快速回收。其特点在于**全量扫描 PumpSwap 资产、多池并行移除、资金秒级到账**。优势是大幅降低手动操作频率，确保护航复杂仓位时的退场时效。该工具特别适用于需频繁调整 PumpSwap 策略或进行多地址资产重组的 **Solana 资深玩家与做市团队**。
+GTokenTool 的**批量移除流动性**工具会扫描当前钱包中的 **PumpSwap** LP 仓位并支持多选一键撤出。已锁仓部分不会被批量移除，需到期后到管理锁处理。
 
-## 核心摘要
-
-* **功能定位：**&#x4E13;为 **PumpSwap**协议打造的**自动化资产归集与退场引擎**。旨在协助用户一键从多个流动性池（LP）中快速撤资，实现资金的闪电回笼。
-* **技术特性：\*精准协议扫描：**&#x6DF1;度集成 PumpSwap 接口，实时自动检索钱包内关联的所有活跃流动性头寸。
-* **并行移除指令：**&#x91C7;用并发处理技术，将多个池子的退出操作合并，彻底解决逐一手动操作的低效问题。
-* **秒级结算归集：**&#x901A;过优化的交易路径，确保移除后的代币资产即时结算并聚合至主钱包，保障资金周转效率。
-* **应用价值：**&#x5728; PumpSwap 高频变动的市场环境下，提供**极致的退场时效性**，是执行多策略调整、资金重组及安全避险的必备效率辅助。
-* **目标受众：**&#x9700;频繁调整 PumpSwap 持仓策略的职业交易员、进行多地址资产管理的做市团队，以及追求极致操作便捷度的资深玩家。
+平台服务费为 **每个所选仓位 0.001 SOL**（页面摘要：`服务费 0.001 SOL × N`）。网络费另付。
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 钱包准备充足余额
+1. 持有 PumpSwap LP 的钱包（[Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），**Solana Mainnet**。
+2. 按仓位数量预留 `0.001 SOL × 数量` + 网络费。
+3. 若只需撤单一非 PumpSwap 池，请用[移除流动性](remove-liquidity.md)。
 
-## 批量移除流动性具体流程
+## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开批量移除页面并连接钱包
 
-进入Solana 批量移除流动性页面，右上角选择 Main 网络并连接钱包，这里用测试网演示。
+打开页面：[https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-批量移除流动性：[https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
+<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="批量移除流动性空态"><figcaption><p>批量移除流动性（仓位 0 / 服务费 0.001 SOL × 0）</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-09_10-23-57.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+### 2. 查看仓位概览与清单
 
-### 2. 选择要移除的流动性
+连接后页面列出 LP 余额大于 0 的 PumpSwap 仓位，并区分可移除 / 部分锁仓 / 全部锁仓。锁仓中的 LP 不会进入批量移除。
 
-建议在选择之前点击“`刷新列表`”获取最新的流动性池数据。
+### 3. 勾选要移除的仓位
 
-选择后，下面会显示选择的数量。<mark style="color:purple;">注意：只支持PumpSwap流动性，每个流动性移除需0.001 SOL。</mark>
+每个仓位可独立勾选。批量页会撤出所选仓位的**全部** LP，不能只撤一部分；要部分撤请用单池移除页。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-09_10-27-31.png" alt=""><figcaption><p>选择要移除的流动性</p></figcaption></figure>
+### 4. 确认摘要并签名
 
-### 3. 点击“移除”
+核对「已选中」「服务费 0.001 SOL × N」后点击操作并在钱包确认。每个池子通常是独立交易，钱包可能要求连续签名。
 
-确认无误后，点击下方“`移除`”按钮。弹出钱包后点击确认，完成交易。
+## 结果与注意事项
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-09_10-33-44.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+* 撤出的 SOL 与代币回到当前钱包。
+* 锁仓 LP 需到期后在[管理锁](https://sol.gtokentool.com/zh-CN/locks/managementLock)领取/处理。
 
-移除成功会弹出成功提示。
+## 常见问题
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-03-09_10-33-14.png" alt=""><figcaption><p>移除成功提示</p></figcaption></figure>
+### Q: 可以只选部分仓位吗？
 
-## 常见问题 FAQ
+**A:** 可以，按勾选框多选。
 
-### Q: 什么是移除流动性？
+### Q: 为什么有多笔交易？
 
-**A:** 退出资金池，销毁 LP，拿回自己的代币 + 报价代币。
+**A:** 每个池子单独上链；页面会逐笔发送。
 
-### \*\*Q:\*\*为什么拿到的币数量和当初不一样？
+## 连接 GTokenTool
 
-**A:** 受币价波动、交易手续费、滑点影响，数量会有浮动。选择波动性低的配对（如稳定币对）或者使用对冲工具（如期权）或仅在看好两种代币时提供流动性。
-
-### **Q: 交易失败但扣除了 SOL 手续费？A:** Solana 网络失败交易仍会消耗少量 Gas。检查网络状态（如 Solana Status），避开拥堵时段。确保钱包余额足够（建议预留 0.1 SOL）。
-
-### Q: 为什么无法移除流动性？
-
-**A:** LP 数量不足、钱包授权过期、RPC 卡顿、池子已枯竭、合约锁定 / 黑名单限制。
-
-### Q: 部分移除和全部移除有什么区别？
-
-**A:** 部分移除：保留部分流动性；全部移除：清空池子所有持仓。
-
-### Q: 移除流动性后还能再加回去吗？
-
-**A:** 可以，随时重新添加流动性。
-
-### Q: 撤池失败交易报错怎么办？
-
-**A:** 切换 RPC、清理缓存、重新连接钱包、小额尝试重试。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

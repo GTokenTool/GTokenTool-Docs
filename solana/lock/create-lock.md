@@ -1,103 +1,107 @@
 ---
+description: 在 Solana 上锁定 SPL / Token-2022 或 LP 至指定时间；创建费 0.02 SOL，到期领取 0.0001 SOL。
 icon: lock
 ---
 
 # 创建锁教程
 
-**GTokenTool**的 **Solana 创建锁**工具主要用于通过链上智能合约对代币或流动性进行限时锁定。该工具具备**定时解锁配置、锁定证明导出、数据实时可查**等特点。其优势在于通过去中心化托管增强项目透明度，有效防范团队砸盘或撤池风险。它特别适用于需向社区建立信任感、执行合规资产释放的 **Solana 项目方、代币开发者及风险管理团队**，是建立共识的安全基石。
+GTokenTool 的**创建锁**工具把指定数量的 SPL 或 Token-2022 代币（含 LP）转入专属锁仓账户，直到你设定的解锁时间。锁仓期间无法提前领取；这是**时间锁**，不提供价格保护。
 
-## 核心摘要
+平台服务费：**创建 0.02 SOL / 笔**（页面：`费用: 0.02 SOL`），另付网络费与锁仓账户租金。到期在**管理锁**领取时再收 **0.0001 SOL** + 网络费。
 
-* **功能定位：**&#x53;olana 生态中关键的**去中心化资产托管与合规释放引擎**。支持项目方通过智能合约对代币或流动性持仓（LP）进行时间维度上的强制锁定。
-* **技术特性：\*自定义锁仓参数：**&#x652F;持灵活配置解锁时间点、分批释放比例及接收地址，满足多样化的归属计划（Vesting）需求。
-* **上链确权与证明：**&#x751F;成不可篡改的链上锁定存证，并支持锁定证明（Lock Proof）的实时导出与外部验证。
-* **数据实时索引：**&#x9501;定状态、剩余时长及资产数额实现全公开透明查询，确保外部监控及社区审计的即时性。
-* **应用价值：**&#x4F5C;为构建项目**长期信任背书**的核心工具，通过物理限制“撤池”或“砸盘”行为，有效防止 Rug Pull 风险，是凝聚社区共识、稳定市场预期的安全基石。
-* **目标受众：**&#x9700;向投资者展示长期运营决心的项目方、执行团队份额分发计划的初创团队，以及负责链上资产安全审计的合规机构。
+{% hint style="info" %}
+文档树目前只有「创建锁教程」一页。本篇同时写清**创建锁**与**管理锁**两步；管理锁入口：https://sol.gtokentool.com/zh-CN/locks/managementLock
+{% endhint %}
 
 ## 准备事项
 
-1.准备设备，一台电脑或手机
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），网络 **Solana Mainnet**。
+2. 钱包内有要锁定的代币或 LP，并预留 **0.02 SOL** + 租金 + 网络费。
+3. 想好锁名称（会写入链上元数据）与**未来的**解锁日期时间（按浏览器本地时间显示）。
+4. 确认可以接受：到期前**不能**取消、缩短或提前领取；解锁为**一次性整笔**开放，不是按天释放。
 
-2.Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
+## 操作步骤
 
-3.钱包内最少准备0.03 SOL
+### A. 创建锁
 
-4.要锁定的代币
+### 1. 打开创建锁页面并连接钱包
 
-5.准备好翻墙软件（VPN/加速器），保证网络通畅
+打开页面：[https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtokentool.com/zh-CN/locks/createLock)
 
-## 创建锁步骤
+右上角确认中文与 **Solana Mainnet**，点击「Connect」。
 
-### 1. 连接钱包
+<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="创建锁空态表单"><figcaption><p>创建锁（未连接 / 费用: 0.02 SOL）</p></figcaption></figure>
 
-进入创建锁页面（[https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtokentool.com/zh-CN/locks/createLock)），并且连接好钱包，选择 Main 网络节点。
+### 2. 选择代币或 LP
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-01-13_15-32-40.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+在「代币或 LP」中从列表选择，或直接粘贴铸币地址。确认可用余额后再填数量。
 
-### 2. 选择代币
+### 3. 填写锁名称、锁定数量与解锁日期
 
-选择好代币后，下面会显示代币信息以及钱包内代币余额。
+* **锁名称**：便于之后在管理锁与链上记录中识别。
+* **锁定数量**：按代币个数填写；可用 **25% / 50% / 75% / 100%** 快捷键，勿超过余额。
+* **解锁日期**：选择未来的日期与时间；到期前无法领取。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-01-13_15-37-57.png" alt=""><figcaption><p>选择代币</p></figcaption></figure>
+{% hint style="warning" %}
+仔细核对本地时区下的解锁时间。锁仓无法缩短或取消；操作前请再确认数量与资产类型（代币 vs LP）。
+{% endhint %}
 
-### 3. 填写必要参数
+### 4. 签名部署
 
-**锁名称：**&#x4E3A;你的锁取一个名称。
+确认费用行 **费用: 0.02 SOL** 后提交，在钱包中支付服务费、网络费与租金。代币/LP 转入锁仓账户。保存交易签名。
 
-**锁定数量：**&#x8BBE;置锁定代币数量（不能超过钱包余额）。
+### B. 管理锁（到期领取）
 
-**解锁日期：**&#x8BBE;置解锁的日期。
+### 5. 打开管理锁并连接**同一**创建钱包
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-01-13_15-38-41.png" alt=""><figcaption><p>填写必要参数</p></figcaption></figure>
+打开页面：[https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-### 4. 点击“创建”
+<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="管理锁空态列表"><figcaption><p>管理锁（请连接钱包 / 费用: 免费）</p></figcaption></figure>
 
-弹出钱包后，点击确认。
+换一个钱包看不到同一批记录。查看与筛选**免费**；状态一般为锁定中 / 可领取 / 已领取。
 
-创建成功后可在[管理锁](https://sol.gtokentool.com/zh-CN/locks/managementLock)页面查看。
+### 6. 查找目标锁仓
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-01-13_15-41-11.png" alt=""><figcaption><p>锁列表</p></figcaption></figure>
+可按代币或 LP 地址搜索，并按代币锁、LP 锁与状态筛选。核对锁定数量与解锁日期；只有显示「可领取」时才能领取——到期不会自动把资产转回钱包。
 
-## 常见问题 FAQ
+### 7. 到期后领取
 
-### Q: 什么是锁流动性？
+点击领取并在钱包确认。领取转账收取 **0.0001 SOL** + 网络费。资产回到该锁对应的收款钱包；保存新交易签名并刷新列表确认状态变为已领取。
 
-**A:** 将 LP 代币托管锁定，无法随意转出、撤回资金，杜绝项目方撤池跑路。
+## 结果与注意事项
 
-### Q: 锁定后还能交易吗？
+* 可锁：钱包中的任意 SPL / Token-2022，**包括 LP**（锁 LP 可证明到期前无法撤池）。
+* 解锁规则：悬崖式一次性解锁，不是线性归属。
+* 交易失败不收取创建服务费（以页面与链上结果为准）。
+* 若目标是永久放弃撤池而非定时解锁，请改用[燃烧流动性](../liquidity-management/burn-liquidity.md)。
 
-**A:** 可以，二级市场买卖正常，仅**不能移除流动性**。
+## 常见问题
 
-### Q: 锁仓可以提前解锁吗？
+### Q: 到期前可以取回吗？
 
-**A:** 支持定时锁，到期可解锁，中途不可解。
+**A:** 不可以。也不能取消或缩短锁仓。
 
-### Q: 为什么需要锁流动性？
+### Q: 解锁是分批释放的吗？
 
-**A:** 增加项目信任度、减少砸盘风险、满足大盘收录基础条件。
+**A:** 不是。到点后整笔一次开放领取。
 
-### Q: 锁错了可以撤回吗？
+### Q: 可以锁定 LP 吗？
 
-**A:** 定时锁未到期**无法撤销**，操作前需核对。
+**A:** 可以。LP 按普通 SPL 流程锁定。
 
-### Q: 不同 DEX 的 LP 都能锁吗？
+### Q: 费用多少？
 
-**A:** 主流全部支持：Raydium、CPMM、CLMM、Meteora、PumpSwap。
+**A:** 创建 **0.02 SOL** + 租金与网络费；领取 **0.0001 SOL** + 网络费。
 
-### Q: 锁定会影响代币本身吗？
+## 连接 GTokenTool
 
-**A:** 不会，只锁定 LP，代币转账、交易、持有完全不受限制。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -1,110 +1,64 @@
 ---
-description: Raydium V3 添加/移除流动性流程拆解
+description: 在 Raydium 标准/CPMM 等官方界面加撤池的辅助说明，并对照 GTokenTool CreatePool。
 icon: files
 ---
 
 # Raydium V3添加流动性 移除流动性教程
 
-## Raydium V3添加流动性 移除流动性教程视频演示
+「Raydium V3」在社区文档里常指\*\*无需自建 OpenBook、费用更低的标准池（CPMM 等）\*\*路径。具体按钮文案以 Raydium 官网当前 UI 为准；在 GTokenTool 上对应 CreatePool 的 **CPMM**（以及 CLMM 等）选项。
+
+## 视频教程
 
 {% embed url="https://youtu.be/AEkgk44asBI" %}
 
-V3是Raydium最新推出的一个流动性产品，具有以下特点：
+## 准备事项
 
-* **新的做市逻辑：**&#x91C7;用了新的 CPMM 做市模式，有别于之前V2的AMM
-* **不需要市场ID：**&#x43;PMM不再需要Openbook市场ID，可省去一笔ID创建费用
-* **创池成本更低：**&#x56;3的池子创建收费0.2 SOL，是原先V2池子的一半
-* **支持度不够：**&#x4F8B;如PEPE机器人、Ave等尚不支持V3版本，只有我们的市值机器人支持
-* **交易问题 ：**&#x52A0;了V3池子之后，可能会出现无法卖出的情况
+1. Solana 钱包；代币按 Raydium 要求处理冻结/铸币权限（常见需放弃冻结）。
+2. 预留建池费（官方 CPMM 常见约 **0.2 SOL** 量级）与网络费；GTokenTool 另收平台 **0.08 SOL / 池**。
+3. 了解：部分第三方狙击/看板工具对 CPMM/CLMM 支持不完整。
 
-## 1. 添加流动性
+## 操作步骤
 
-打开RaydiumV3的官网：[https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/)，可以点击右上角的设置切换语言：
+### 推荐：GTokenTool
 
-<figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+1. 打开 [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)。
+2. 选择 **CPMM**（标准恒定乘积）或 **CLMM 稳定池**。
+3. 填写代币对与数量/价格 → 签名。详见 [Raydium CPMM 教程](../liquidity-management/raydium-cpmm-create-liquidity.md)、[CLMM 教程](../liquidity-management/raydium-clmm-create-liquidity.md)。
 
-之后点击“`创建`”按钮。
+### 官方界面加池（辅助）
 
-<figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
+1. 打开 [https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/)（或官网导航中的流动性入口），连接钱包。
+2. 选择创建 → 标准 AMM / CPMM（集中流动性请选 CLMM，操作更复杂）。
+3. 填写代币数量、报价数量、开盘时间与初始价格 → 初始化并钱包确认。
+4. 保存成功提示中的池子信息。
 
-打开之后，选择**标准AMM池**，然后`继续`下一步。
+### 移除流动性
 
-(集中池创建麻烦，且价格不能波动太大，所以一般我们推荐创建标准AMM池)
+* 官方：在 Portfolio / 我的仓位中找到标准池，按比例移除。
+* 或使用 GTokenTool [移除流动性](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)。
 
-<figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
+若设置了未来开盘时间，开盘前可能看不到仓位。
 
-## 2. 确定价格和比例
+## 常见问题
 
-在新的页面，我们需要填写相应的代币与数量，进行流动性创建。
+### Q: V3/CPMM 相对旧 V2 的优点？
 
-<figure><img src="../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+**A:** 一般不必手建 Market ID，创池成本更低，更易支持 Token-2022。缺点是部分旧工具链可能未适配。
 
-* **代币数量：**&#x4F60;要添加到池子里面的代币数量（你发行的代币）。
-* **SOL数量：**&#x4F60;的交易对代币（报价代币）。
-* **开盘时间：**&#x4EE3;币开始交易的时间。这个时间之前，池子无法交易（UTC时间，与北京时间有8个小时时差）。
-* **开盘价格：**&#x4E5F;就是代币初始价格，取决于你的代币数量与Sol数量。例如，我初始放入1亿枚代币和1个SOL进入池子，那么我的开盘价格就是：0.00000001 SOL，换算成USDT就是0.00000182 U。
+### Q: 没有关闭冻结权限？
 
-例如：
+**A:** 到 [代币管理](https://sol.gtokentool.com/zh-CN/Token/management) 放弃冻结后再试；仍失败可清缓存或换网络重试。
 
-<figure><img src="../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+## 连接 GTokenTool
 
-关于开盘时间这一块，在设置的时候，Raydium很人性化的给予了自动转换时区的功能，UTC时间与北京时间自动转换，所以设置起来就比较方便了，例如：
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-<figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
-
-确定好没问题之后，点击初始化流动性，钱包确认支付费用就可以了。（注意：加池手续费大概0.2 SOL左右）
-
-<figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
-
-池子创建成功后，会有个提示给你，如下图所示：
-
-<figure><img src="../../.gitbook/assets/image (323).png" alt=""><figcaption></figcaption></figure>
-
-## 3. 移除流动性
-
-同样我们打开Raydium，页面链接：[https://beta.raydium.io/portfolio/](https://beta.raydium.io/portfolio/)找到“`我的投资组合`”，选择标准流动池，就可以看到自己的池子。
-
-<figure><img src="../../.gitbook/assets/image (324).png" alt=""><figcaption></figcaption></figure>
-
-* 注：如果你设置了开盘时间，那要等到开盘后，才能看到池子。
-
-此时，如果你想移除流动性，选择那个“`-`”按钮就可以了，如下所示：
-
-<figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
-
-选择你要撤池子的比例，点击`移除流动性`，然后钱包确认，就可以了。
-
-以上就是关于Raydium V3添加流动性/加池子/撤池子/移除流动性的全部教程了。
-
-## 相关问题
-
-### 1. `V3`有什么优点/缺点？
-
-答：V3的优点就是不用创建市场ID，省了笔钱。缺点就是一些狙击机器人不支持V3，没法用。
-
-### 2. 加了V3池子后能`锁池`吗？
-
-答：同样通过燃烧池子实现。
-
-### 3. 代币没有关闭冻结权限，怎么办？
-
-需要去代币管理工具那里前往权限管理放弃冻结权限：[https://sol.gtokentool.com/zh-cn/Token/management](https://sol.gtokentool.com/zh-cn/Token/management)，方可继续操作。如果还是有提示，可能是raydium有缓存，需要更换网络或者刷新重试。
-
-[_**GTokenTool | 创建代币、批量空投和做市机器人等Solana工具集**_](https://sol.gtokentool.com)
-
-**安全、开源，给Solana用户带来最便利的一站式体验。**
-
-GTokenTool社群:
-
-Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
-
-Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
-
-Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
-
-Github：[**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-
-YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)\
-\
-\
-<mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。以上信息内容仅供参考，GTokenTool对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。请谨慎投资。</mark>_
+> **风险提示与免责声明**
+>
+> GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
+>
+> 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
