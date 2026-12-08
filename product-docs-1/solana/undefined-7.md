@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # 룬
 
 {% hint style="info" %}
