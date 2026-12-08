@@ -163,17 +163,17 @@ At this point, the Solana coin issuance process has been basically created. Ever
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/fr-iMm1uAu3UcoApDpKoYMQ-image.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-5DNYOrQ4WeS0rOB3R564-image.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
 <figure><img src="https://docs.slerf.tools/~gitbook/image?url=https%3A%2F%2F4224157678-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F4xjUClsdH3VznI0Aws3J%252Fuploads%252F60ZDrvO0VnA1jOtAwlvi%252Fimage.png%3Falt%3Dmedia%26token%3D6ea135ca-037f-4519-8741-7e33c7a8f773&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=f0232ea0&#x26;sv=2" alt=""><figcaption><p>精度参数参考</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-4Z9FIOLWCNlt9zIeUNFC-image.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-H79VcelDQTFvrxaJqp12-image.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04-vanity.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-wlQE5qylrfyWto2mUyqe-image.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/fr-w7qYNPAZdfIdk8TaLHKk-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
