@@ -2,6 +2,6 @@
 icon: list
 ---
 
-# बैच ट्रांसफर
+# मल्टी-टू-मल्टी ट्रांसफर
 
 Placeholder — TOC synced from Simplified Chinese.

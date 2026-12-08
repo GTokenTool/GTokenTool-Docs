@@ -1,7 +1,7 @@
 ---
-icon: list
+icon: clock-rotate-left
 ---
 
-# मल्टी-टू-मल्टी ट्रांसफर
+# बैच कलेक्ट
 
 Placeholder — TOC synced from Simplified Chinese.
