@@ -1,7 +1,7 @@
 ---
-icon: list
+icon: clock-rotate-left
 ---
 
-# 다대다 전송
+# 일괄 수거
 
 Placeholder — TOC synced from Simplified Chinese.
