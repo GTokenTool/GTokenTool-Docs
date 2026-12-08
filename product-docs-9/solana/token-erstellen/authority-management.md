@@ -113,7 +113,7 @@ Click the corresponding button, and then click "`Confirm`". The wallet page will
 
 <figure><img src="../../.gitbook/assets/de-M0kPbE1KuEacJkqN6xj4-image.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-FkKEwVHnNMqdgxmUJmKu-image.png" alt=""><figcaption><p>输入代币信息并加载</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/de-permission-02-form.png" alt=""><figcaption><p>输入代币信息并加载</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/de-aoPWbyv4IGKvXzeugBpA-image.png" alt=""><figcaption><p>权限未放弃效果</p></figcaption></figure>
 
