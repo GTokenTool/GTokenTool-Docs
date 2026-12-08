@@ -125,17 +125,17 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/es-RHNTbiVn9hHClFSkXJWB-snip.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/es-Elf3TVMnCZ858QqBuX35-snip.png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/es-1PuN9k66KOpNz7hFdD3s-snip.png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/es-wgzRdSLqpMDwBXzwV6ch-snip.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/es-ImpplOZcsWGdMXmpzlkH-snip.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/es-wVRFOSOQNnrlY4Xvc6ap-snip.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04-vanity.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/es-Abm4aBAehIk3z40t747Q-snip.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
