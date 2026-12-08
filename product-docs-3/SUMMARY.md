@@ -9,6 +9,7 @@
 * [Tutorial resolusi domain](domain-resolution.md)
 * [Sewa Bundle / Node](bundle-node-rental/README.md)
   * [Tutorial integrasi layanan Bundle Binance](bundle-node-rental/tutorial-integrasi-layanan-bundle-binance.md)
+  * [Tutorial integrasi layanan Bundle Binance](bundle-node-rental/tutorial-integrasi-layanan-bundle-binance-1.md)
   * [Daftar ApiKey](bundle-node-rental/daftar-apikey.md)
   * [Penggunaan node](bundle-node-rental/penggunaan-node.md)
 * [Solana](solana/README.md)
