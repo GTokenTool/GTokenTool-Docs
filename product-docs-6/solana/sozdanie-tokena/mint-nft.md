@@ -101,13 +101,13 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/ru-8sBqZmSm4zuBlU2E5S0W-image.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-YaYadxgxYsHFbuFZc3QL-image.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-uzKjdMQpLKoMPU0TgcB8-image.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-KHVI0amaCQzNUGxZ2mkB-image.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ru-ElTi4356IxvzUovvS249-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 

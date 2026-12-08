@@ -82,7 +82,7 @@ After the snapshot is completed, the user can view the snapshot results on the p
 
 <figure><img src="../../.gitbook/assets/ru-9jJLg5B3oj2tKZ25KooH-image.png" alt=""><figcaption><p>打开代币快照页面并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-LdF2CQ0eqYYBK9oBeSYh-image.png" alt=""><figcaption><p>输入代币地址并显示代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ru-Snapshot-02-form.png" alt=""><figcaption><p>输入代币地址并显示代币信息</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ru-xtwyz9rtZzfqcOYkNUWm-image.png" alt=""><figcaption><p>下载快照信息</p></figcaption></figure>
 
