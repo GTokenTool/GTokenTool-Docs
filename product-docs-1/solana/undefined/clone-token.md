@@ -5,32 +5,42 @@ icon: copy
 
 # Solana 토큰 클론
 
+\<cursor\_untrusted\_data\_1337 source="CallDynamicTool">
+
+Page "Solana 토큰 클론" — id: meJ3KwwqYSZiOkLkTRkN, path: /solana/undefined/clone-token
+
+***
+
+### description: 기존 토큰 컨트랙트를 읽어 정보를 수정한 뒤 새 독립 토큰을 원클릭 생성합니다.
+
+## Solana 토큰 클론
+
 토큰 클론은 기존 Solana 토큰 파라미터를 읽어 생성 폼에 채웁니다. 필요하면 수정한 뒤 새 토큰을 만듭니다. 결과물은 완전히 독립된 새 Mint입니다.
 
-## 영상 튜토리얼
+### 영상 튜토리얼
 
 {% embed url="https://youtu.be/MtE9KJR7yBw" %}
 
-## 준비물
+### 준비물
 
 1. Solana 지갑.
 2. 0.05 SOL 이상(렌트 포함 시 더 필요할 수 있음).
 3. 클론할 토큰 Mint 주소.
 4. 안정적인 네트워크.
 
-## 단계
+### 단계
 
-### 1. 지갑 연결
+#### 1. 지갑 연결
 
 [https://sol.gtokentool.com/ko/Token/cloneToken](https://sol.gtokentool.com/ko/Token/cloneToken)에서 연결하고 **Main**을 선택합니다.
 
 <figure><img src="../../.gitbook/assets/ko-4Ep3RKSkqbwS9VIxRqlu-Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-### 2. 원본 주소 입력 및 정보 확인
+#### 2. 원본 주소 입력 및 정보 확인
 
 Mint를 붙여넣고 읽어 온 이름·티커·공급·Logo 등을 확인·수정합니다. 참고 사이트 위치 예시는 아래와 같습니다.
 
-<figure><img src="../../.gitbook/assets/ko-tQU8lpQQ62LoyQ7eJMVI-Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/ko-cloneToken-02-form.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ko-9xPf0vpWiO9gIrwDNmy4-1.png" alt=""><figcaption><p>AVE页面</p></figcaption></figure>
 
@@ -48,12 +58,12 @@ Mint를 붙여넣고 읽어 온 이름·티커·공급·Logo 등을 확인·수�
 
 <figure><img src="../../.gitbook/assets/ko-95Mc38pzz2wyZiSbz6Zx-Snipaste_2026-12-08_16-31-57.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
 
-## 결과와 주의사항
+### 결과와 주의사항
 
 * 새 Mint는 원본과 무관합니다.
 * 권한 포기는 되돌릴 수 없습니다.
 
-## GTokenTool 연결 <a href="#connect-gtokentool" id="connect-gtokentool"></a>
+### GTokenTool 연결 <a href="#connect-gtokentool" id="connect-gtokentool"></a>
 
 * **Telegram 커뮤니티**: [공식 그룹 참여](https://t.me/gtokentool)
 * **Twitter (X)**: [최신 소식 팔로우](https://x.com/gtokentool)
@@ -66,3 +76,5 @@ Mint를 붙여넣고 읽어 온 이름·티커·공급·Logo 등을 확인·수�
 > GTokenTool은 사유를 불문하고 사전 통지 없이 본 고지를 변경·수정·취소할 권리를 보유합니다.
 >
 > 위 정보는 참고용입니다. GTokenTool은 본 플랫폼의 가상자산·제품·프로모션에 대해 추천하거나 보장하지 않습니다. 가상자산 가격은 크게 변동하며 거래에는 상당한 위험이 따릅니다. **신중히 투자하세요.**
+
+\</cursor\_untrusted\_data\_1337>
