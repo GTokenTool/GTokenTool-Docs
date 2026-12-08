@@ -4,19 +4,9 @@
 * [Ringkasan fitur](functions.md)
 * [Biaya layanan](service-fees.md)
 * [Hubungi kami](contact-us.md)
-* [Welcome](<README (1).md>)
 * [Cara menambahkan logo token](how-to-add-a-token-logo.md)
 * [Buat token di TokenPocket (ponsel)](buat-token-di-tokenpocket-ponsel.md)
 * [Tutorial resolusi domain](domain-resolution.md)
-
-## Getting Started
-
-* [Getting started](getting-started/getting-started.md)
-* [Quickstart](getting-started/quickstart.md)
-* [Your first project](getting-started/your-first-project.md)
-
-***
-
 * [Sewa Bundle / Node](bundle-node-rental/README.md)
   * [Tutorial integrasi layanan Bundle Binance](bundle-node-rental/tutorial-integrasi-layanan-bundle-binance.md)
   * [Daftar ApiKey](bundle-node-rental/daftar-apikey.md)
@@ -103,27 +93,6 @@
     * [Solana Priority Fees](solana/dasar-solana/solana-priority-fees.md)
     * [Jito Bundles](solana/dasar-solana/jito-bundles.md)
   * [Rune](solana/rune.md)
-
-## Core concepts
-
-* [Core concepts](core-concepts/core-concepts.md)
-* [Workspaces and projects](core-concepts/workspaces-and-projects.md)
-* [Permissions](core-concepts/permissions.md)
-
-## Guides
-
-* [Guides](guides/guides.md)
-* [Custom domains](guides/custom-domains.md)
-* [Automations](guides/automations.md)
-
-## Reference
-
-* [Reference](reference/reference.md)
-* [Configuration](reference/configuration.md)
-* [Glossary](reference/glossary.md)
-
-***
-
 * [Soon svmBNB](soon-svmbnb.md)
 * [100 pertanyaan untuk pembuat token baru](questions.md)
 * [SVMBNB](svmbnb.md)
