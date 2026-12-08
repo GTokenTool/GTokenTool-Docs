@@ -111,7 +111,7 @@ We can view token information in the wallet or through the [Solana browser](http
 
 <figure><img src="../../.gitbook/assets/hi-OzBDggOwJ5uGdrlGJdB1-image.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-sKOJl1q18lgRgIAmJMmx-image.png" alt=""><figcaption><p>输入代币加载代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/hi-update-02-form.png" alt=""><figcaption><p>输入代币加载代币信息</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/hi-jR4QID17h6KnYJybQEzu-image.png" alt=""><figcaption><p>没有权限的效果</p></figcaption></figure>
 

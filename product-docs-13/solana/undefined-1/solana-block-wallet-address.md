@@ -94,7 +94,7 @@ To handle many addresses at once, click **Batch freeze / unfreeze**. It filters 
 
 <figure><img src="../../.gitbook/assets/hi-C8WesjnueUVsxwGmWE29-image.png" alt=""><figcaption><p>单个冻结</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-QFrgSjWDuzIxyDSaAG89-image.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/hi-freeze-02-form.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/hi-ecrv6e7CJCmd9py0O7CE-image.png" alt=""><figcaption><p>选择地址类型、输入地址并选择执行动作</p></figcaption></figure>
 
