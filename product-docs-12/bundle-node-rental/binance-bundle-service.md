@@ -1,46 +1,70 @@
 ---
-description: Call GTokenTool Binance bundle endpoint with txs and maxBlockNumber.
+description: >-
+  Integreer de Binance/BSC Bundle-API van GTokenTool—vergelijkbaar met Jito op
+  Solana, anti-MEV via tip, 0.001 BNB per hash.
 icon: book
 ---
 
 # Integratiegids Binance Bundle
 
-GTokenTool provides a bundling service similar to Jito on Solana. Attach a tip, send a bundle, reduce sandwich-bot risk. Each hash costs 0.001 BNB.
+GTokenTool biedt een dienst vergelijkbaar met Jito op Solana. Door een tip toe te voegen kun je transacties bundelen en sandwichbots bemoeilijken. Per hash kost dit slechts 0.001 BNB. Hieronder de concrete handleiding.
 
-## Voordat je begint
+## Requestparameters
 
-1. Wallet that can sign raw transactions on BNB Chain.
-2. Enough BNB for the tip (0.001 BNB per transaction in the bundle) plus gas.
-3. Fee address: `0x3Dc20503e9E423201685AeE8687c94b6C4f8D846`.
+We hebben de payload vereenvoudigd. Voor een bundle-transactie zijn slechts twee parameters nodig—eenvoudig en snel.
 
-## Parameters
+`txs` mag maximaal 50 transactiemetadata bevatten.
 
-Endpoint: https://bundle.gtokentool.com/sendBundleWithoutKey
+`maxBlockNumber` mag maximaal 100 blokken na het huidige blok liggen en mag niet kleiner zijn dan het huidige blok.
 
-| Parameter      | Required | Type      | Notes                                               |
-| -------------- | -------- | --------- | --------------------------------------------------- |
-| txs            | Yes      | \[]string | Signed raw txs; first pays the fee (0.001 BNB / tx) |
-| maxBlockNumber | Yes      | uint64    | At most 100 blocks ahead                            |
+Request-URL: https://bundle.gtokentool.com/sendBundleWithoutKey
 
-## Stappen
+| Parameter      | Verplicht | Formaat   | Voorbeeld                 | Opmerking                                                                                                                                                                         |
+| -------------- | --------- | --------- | ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| txs            | Ja        | string\[] | \["SIGNED\_RAW\_TX\_HEX"] | Metadata van ondertekende raw tx Let op: de eerste raw tx moet overmaken naar ons adres. Prijs: 0.001 BNB per transactie. Kostenadres: 0x3Dc20503e9E423201685AeE8687c94b6C4f8D846 |
+| maxBlockNumber | Ja        | uint64    | 39177941                  | Maximaal bloknummer tot wanneer deze bundle geldig blijft                                                                                                                         |
 
-1. Sign the tip first.
-2. Append the remaining raw transactions (max 50).
-3. Set maxBlockNumber.
-4. POST to the endpoint.
+### Voorbeeldrequest <a href="#qing-qiu-shi-li" id="qing-qiu-shi-li"></a>
 
-API integration page; no product UI screenshots.
+**Raw Bundle**
 
-## Verbind met GTokenTool
+```
+{
+  "txs": ["SIGNED_RAW_TX_HEX"],
+  "maxBlockNumber": 39177941
+}
+```
 
-* **Telegram-community**: [Word lid van de officiële groep](https://t.me/gtokentool)
-* **Twitter (X)**: [Volg updates](https://x.com/gtokentool)
-* **Documentatie**: [Lees op GitBook](https://docs.gtokentool.com/nl)
-* **Open source**: [GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **Videohandleidingen**: [YouTube-kanaal](https://www.youtube.com/@GTokenTool)
+Stuur deze JSON naar het endpoint hierboven met `Content-Type: application/json`.
 
-> **Risicowaarschuwing en disclaimer**
+### Voorbeeldrespons <a href="#fan-hui-shi-li" id="fan-hui-shi-li"></a>
+
+**Geslaagd**
+
+```
+{"jsonrpc":"2.0","id":1,"result": "0x11111111..."}
+```
+
+**Fout**
+
+```
+{"jsonrpc":"2.0","id":1,"jsonerror":{"code":-38000,"message":"nonce too low"}}
+```
+
+1.Veelgestelde vraag: melding `nonce too low`
+
+Oorzaak: wanneer één adres meerdere bindingdiensten tegelijk gebruikt (bijv. approve + kopen), heeft elke transactie een andere nonce nodig.
+
+### 🤝 Verbinden met GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **💬 Telegram-community**: [Word lid van de officiële groep](https://t.me/gtokentool)
+* **🐦 Twitter (X)**: [Volg updates](https://x.com/gtokentool)
+* **📚 Officiële docs**: [Bekijk GitBook-documentatie](https://docs.gtokentool.com/nl)
+* **💻 Open source**: [GitHub-repository](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **📺 Videotutorials**: [Abonneer op YouTube](https://www.youtube.com/@GTokenTool)
+
+> ⚠️ Risicowaarschuwing en disclaimer
 >
-> GTokenTool mag deze kennisgeving op elk moment en om welke reden dan ook wijzigen, aanpassen of intrekken zonder voorafgaande kennisgeving.
+> GTokenTool behoudt zich het recht voor om deze mededeling te allen tijde naar eigen goeddunken om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
-> Bovenstaande informatie is alleen ter referentie. GTokenTool beveelt geen virtuele assets, producten of promoties op dit platform aan en biedt daarvoor geen garantie. Prijzen van virtuele assets zijn zeer volatiel; handelen brengt aanzienlijk risico met zich mee. **Investeer voorzichtig.**
+> Bovenstaande informatie is uitsluitend ter referentie. GTokenTool beveelt geen virtuele activa, producten of promoties op dit platform aan en garandeert deze niet. Prijzen van virtuele activa zijn zeer volatiel; handelen brengt grote risico’s met zich mee. **Investeer voorzichtig.**
