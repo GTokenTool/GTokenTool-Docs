@@ -87,7 +87,7 @@ Before performing a token burn, please make sure you fully understand the purpos
 
 <figure><img src="../../.gitbook/assets/fr-zkewZOAnFIcllKx4elyw-image.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-Iskal7EdLsnThiQumDas-image.png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/fr-burn-token-02-form.png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/fr-WRz4R6Lb8MU8SOtRSxrd-image.png" alt=""><figcaption><p>输入或选择燃烧数量</p></figcaption></figure>
 

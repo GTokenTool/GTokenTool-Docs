@@ -82,13 +82,13 @@ Review everything, click **Confirm**, and approve payment in the wallet popup. O
 * **Open source**: [Visit the GitHub repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **Video tutorials**: [Subscribe on YouTube](https://www.youtube.com/@GTokenTool)
 
-<figure><img src="../../.gitbook/assets/fr-cRbPihsMw9XvavVNBGSk-snip.png" alt=""><figcaption><p>点击连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>点击连接钱包并选择网络</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/fr-gKjmpbHvI8fbjJsWkc1p-snip.png" alt=""><figcaption><p>选择幻影钱包</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/fr-dytbdseDabQevKWQbAhv-snip.png" alt=""><figcaption><p>右上角显示钱包地址</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-zAlpw7rDpKRSm0iQdYdz-snip.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/fr-wrMmMClitzUZ1pAs0Kh7-snip.png" alt=""><figcaption><p>上传NFT图片</p></figcaption></figure>
 
