@@ -104,7 +104,7 @@ The token creation process is greatly affected by the local network environment.
 
 <figure><img src="../../.gitbook/assets/tr-4Ep3RKSkqbwS9VIxRqlu-snip.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-tQU8lpQQ62LoyQ7eJMVI-snip.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/tr-cloneToken-02-form.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/tr-9xPf0vpWiO9gIrwDNmy4-image.png" alt=""><figcaption><p>AVE页面</p></figcaption></figure>
 
