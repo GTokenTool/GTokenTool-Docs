@@ -29,13 +29,13 @@ GTokenTool 的代币克隆工具会读取一个现有 Solana 代币的参数（�
 
 页面右上角可以切换语言。选择 **Main** 网络节点，然后点击连接钱包并在钱包中确认。下图使用测试网演示，实际操作请选择 Main。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-42-10.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### 2. 输入要克隆的代币合约地址
 
 在输入框中粘贴要克隆的代币合约地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-53-51.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
 如果还不知道合约地址，可以在第三方行情平台或链上查找。以下是几个常用平台中合约地址的位置：
 
@@ -59,7 +59,7 @@ PUMP（[https://pump.fun](https://pump.fun)）：
 
 输入地址后，工具会读取原代币的信息并自动填入表单，包括代币全称、代币简称、代币精度、总供应量、简介和 Logo。请先核对读取结果，确认是你要克隆的代币。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-55-03.png" alt=""><figcaption><p>查看代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>查看代币信息</p></figcaption></figure>
 
 ### 4. 修改克隆信息和权限配置
 
@@ -67,21 +67,15 @@ PUMP（[https://pump.fun](https://pump.fun)）：
 
 然后在权限配置中决定是否放弃更新、冻结、增发等权限。各项权限的含义与普通发币相同，可参考 [Solana一键发币教程](token-creation.md) 中的“高级选项设置”。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-56-29.png" alt=""><figcaption><p>修改代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>修改代币信息</p></figcaption></figure>
 
 ### 5. 提交，完成克隆
 
 确认信息无误后提交。钱包弹出交易确认时，点击“`Confirm`”。完成后页面会弹窗显示新代币的地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-57-53.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-30-59.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_14-58-22.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
-
-创建成功后，可以在“管理代币”页面看到这个代币，也可以在该页面直接输入代币地址搜索。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-01-28.png" alt=""><figcaption><p>代币列表</p></figcaption></figure>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-01-45.png" alt=""><figcaption><p>查询代币结果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-31-57.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
 
 ## 结果与注意事项
 

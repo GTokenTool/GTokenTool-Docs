@@ -5,9 +5,9 @@ icon: robot
 
 # Raydium市值管理机器人教程
 
-Raydium 入口打开的是同一套「市值管理」工具，只是左侧导航为 Raydium，右侧栏为「本模块 · Raydium 专区」，默认 DEX 为 Raydium AMM。页面标题仍是「市值管理」，四种模式、钱包列表和运行日志与 Jup 入口相同。完整的代币对、模式和费用说明，见 [Jup市值管理机器人教程](jup-volume-bot.md)。
+Raydium 入口打开的是同一套「市值管理」工具，只是左侧导航为 Raydium，右侧栏为「本模块 · Raydium 专区」，默认 DEX 为 Raydium AMM。页面标题仍是「市值管理」，四种模式、钱包列表和运行日志与 Jup 入口相同。完整的代币对、模式和费用说明，见 [市值管理机器人教程](jup-volume-bot.md)。
 
-旧地址 `https://sol.gtokentool.com/zh-CN/market/marketManagement` 会重定向到 Jup 入口（`/zh-CN/market/jupMarket`），不是单独的一套工具。
+
 
 ## 视频演示
 
@@ -33,13 +33,11 @@ Raydium 入口打开的是同一套「市值管理」工具，只是左侧导航
 
 <figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="代币对，DEX 选择默认为 Raydium AMM"><figcaption><p>与 Jup 入口相同的代币对区域，只是默认 DEX 为 Raydium AMM</p></figcaption></figure>
 
-页面上没有 RaydiumV2、RaydiumV3 或单独的「池子类型」控件。如需在 Raydium 家族里换池，请在「DEX 选择」中改选 Raydium AMM、Raydium CPMM 或 Raydium CLMM。完整的 11 项列表，以及页内说明里「Raydium Auto」与下拉菜单不一致的情况，见 [Jup市值管理机器人教程](jup-volume-bot.md)。
+页面上没有 RaydiumV2、RaydiumV3 或单独的「池子类型」控件。如需在 Raydium 家族里换池，请在「DEX 选择」中改选 Raydium AMM、Raydium CPMM 或 Raydium CLMM。完整的 11 项列表，以及页内说明里「Raydium Auto」与下拉菜单不一致的情况，见 [市值管理机器人教程](jup-volume-bot.md)。
 
 ### 2. 选择代币对、导入钱包并设置模式
 
 与主教程相同：在「代币对」中选择目标代币和基础代币，在「钱包列表」中点击「导入钱包」，再选择拉盘、砸盘、刷交易量或防夹刷量。「使用必看」提示同样适用：滑点不宜过高，买入不宜过快；如果有多个底池，请选择相应的 DEX。
-
-拉盘的逐步示例见 [Jup市值管理机器人教程](jup-volume-bot.md)。砸盘与多线程见 [市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)。防夹刷量见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)。若代币在 Bonk 场所，见 [Letsbonk代币使用Jup市值教程](jup-market-cap-management-robot-letsbonk.md)。
 
 ### 3. 点击「开始」，保持页面打开
 

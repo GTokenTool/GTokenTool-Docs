@@ -3,7 +3,7 @@ description: Solana 批量转代币完整步骤：一次签名最多 8 个地址
 icon: list
 ---
 
-# Solana批量转账代币教程
+# Solana批量转账教程
 
 **GTokenTool**的 **Solana 批量转账代币**工具主要用于将各种 SPL 代币高效分发至大量目标地址，极大简化了空投和结算流程。该工具具备**一键批量执行、自动化账单校验、支持自定义导入**等特点。相比同类平台，其优势在于**极高的转账吞吐量与极低的出错率**，能够智能处理关联账户（ATA）的创建，确保代币精准送达。它特别适用于需要进行大规模代币空投、推广奖励分发或多钱包资产调配的 **Solana 项目方、市场营销人员及资深社区管理员**，是提升资产分发效率的专业工具。
 
@@ -33,55 +33,55 @@ GTokenTool Sol 批量转代币工具：服务费 0.004 SOL/笔，每笔最多 8 
 
 <mark style="color:purple;">你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。如果你比较担心，可以使用新的钱包操作。</mark>
 
-## 批量转账代币操作流程
+## 批量转账操作流程
 
-### 1. 进入批量转账代币页面
+### 1. 进入批量转账页面
 
-批量转账代币页面：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token) ，
+批量转账代币页面：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer) ，
 
 右上角选择 Main 网络并连接钱包，这里使用测试网演示。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-49-08.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-16-22.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
 ### 2. 选择代币
 
-首先，我们连接钱包后，选择或输入你需要批量转账的代币。
+首先，我们连接钱包后，选择或输入你需要批量转账的代币，不填默认SOL。
 
 <mark style="color:blue;">支持SPL Token 2022手续费类型的代币。</mark>
 
-选择完代币，下面可以看到代币的余额。
+s代币，下面可以看到代币的余额。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-50-26.png" alt=""><figcaption><p>钱包代币余额</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-18-12.png" alt=""><figcaption><p>钱包代币余额</p></figcaption></figure>
 
 ### 3. 输入钱包地址
 
-在输入框中输入要转账的地址或者点击“`随机地址？点击创建`”，用英文逗号隔开（<mark style="color:purple;">每笔最多 8 个地址；超过时需多次签名</mark>）。
+在输入框中输入要转账的地址或者点击“`随机地址`”，用英文逗号隔开
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-52-34.png" alt=""><figcaption><p>输入接收地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-20-17.png" alt=""><figcaption><p>输入接收地址</p></figcaption></figure>
 
 如果选择上传文件导入地址，可点击“`上传文件`”，导入钱包地址文件。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-16_16-02-38.png" alt=""><figcaption><p>输入接收地址方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-22-23.png" alt=""><figcaption><p>输入接收地址方式</p></figcaption></figure>
 
 ### 4. 添加数量
 
 点击“`自动添加数量`”，输入转账金额。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-54-06.png" alt=""><figcaption><p>自动添加数量</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-23-37.png" alt=""><figcaption><p>自动添加数量</p></figcaption></figure>
 
-输入后，可以在下面看到要转账的总金额。
+输入后，可以在右面看到要转账的总金额。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-54-49.png" alt=""><figcaption><p>转账总金额</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-24-33.png" alt=""><figcaption><p>转账总金额</p></figcaption></figure>
 
 ### 5. 发送交易
 
-此时我们确认一下空投的数据信息是否准确，确认无误后，点击“`发送交易`”，此时会弹出钱包，点击确认即可。
+此时我们确认一下空投的数据信息是否准确，确认无误后，点击“`发送交易`”，此时会弹出钱包，点击确认即可。（<mark style="color:purple;">SPL:每笔最多 8 个地址,SOL:每笔最多19个地址</mark>）。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-57-42.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-58-17.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
 转账成功后，下面会显示“全部转账成功！”。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_15-58-01.png" alt=""><figcaption><p>转账成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-59-32.png" alt=""><figcaption></figcaption></figure>
 
 ## 常见问题 FAQ
 

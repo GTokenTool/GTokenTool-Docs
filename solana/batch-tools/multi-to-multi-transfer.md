@@ -43,7 +43,7 @@ icon: list
 
 #### 1、填入代币地址，不填默认为转账SOL。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-02-50.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_13-40-51.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
 #### 2、填发送地址（私钥）和接收地址（公钥）
 
@@ -52,7 +52,7 @@ icon: list
 * 手动输入：在表格或其他地方复制私钥后粘贴即可，每行一个。
 * 上传文件：支持 Excel 类型，每行一个地址。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-04-23.png" alt=""><figcaption><p>填写发送地址和接收地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_14-18-39.png" alt=""><figcaption><p>填写发送地址和接收地址</p></figcaption></figure>
 
 #### 3、确认所填信息无误，点击“`下一步`”。
 
