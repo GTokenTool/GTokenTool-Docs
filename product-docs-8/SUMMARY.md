@@ -52,7 +52,7 @@
     * [Vente et achat groupé Pump](solana/pump/vente-et-achat-groupe-pump.md)
     * [Migration et achat Pump](solana/pump/migration-et-achat-pump.md)
   * [Outils par lot](solana/outils-par-lot/README.md)
-    * [Transfert batch](solana/outils-par-lot/transfert-batch.md)
+    * [Tutoriel de transfert en lot Solana](solana/outils-par-lot/transfer-token.md)
     * [Transfert multi-à-multi](solana/outils-par-lot/transfert-multi-a-multi.md)
     * [Collecte batch](solana/outils-par-lot/collecte-batch.md)
   * [Gestion des portefeuilles](solana/gestion-des-portefeuilles/README.md)
