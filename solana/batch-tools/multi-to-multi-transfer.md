@@ -1,135 +1,104 @@
 ---
-description: Solana多对多转账 | 批量转账 | 气泡图规避 | 安全快捷
+description: Solana 多对多转账：多个发送钱包按行对应，向多个收款地址转账。
 icon: list
 ---
 
 # Solana多对多转账教程
 
-{% hint style="success" %}
-批量处理多个钱包资金定向转移，提升资金管理效率，配合 [批量转账](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)，安全快捷规避多地址气泡图追踪。
+GTokenTool 的多对多转账用于**多个发送钱包 → 多个收款地址**的批量定向转移：第 N 行发送私钥对应第 N 行收款地址。每对由该发送钱包自行签名并支付费用，适合多账户之间的资金调配。也可与 [批量转账](transfer-token.md)（一转多）配合使用，再按需做 [批量归集](batch-collection.md)。
 
-使用批量转账（一转多）后，再进行对多对转账，避免气泡图追踪。同时转账后空地址还可回收账户租金。
+平台服务费为 **0.001 SOL / 对**，由**该对的发送钱包**支付（另加网络费）。
 
-[批量转账-->>](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL) [租金回收-免费领取Solana教程-->>](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
-{% endhint %}
-
-## 核心摘要
-
-* **平台背景（Solana生态）**：专为 **Solana**区块链设计的高级资金管理工具，针对需要复杂资金流转路径的用户（如做市商、大户）提供多对多转账解决方案。
-* **核心功能（多对多定向转移）**：支持**批量处理多个钱包的定向资金转移**，并可与“一传多”批量转账配合使用。通过构建复杂的交易网络，打破单一的资金流向，有效提升资金管理的灵活性与效率。
-* **战略价值（规避追踪与租金回收）**：旨在**规避“气泡图”等链上分析工具的关联追踪**，增强资金流转的隐私性与安全性。同时，支持在转账后自动**回收空地址的账户租金（Rent）**，实现资金利用最大化。
-
-## 视频演示
+## 视频教程
 
 {% embed url="https://youtu.be/vBxTNOHb1wE" %}
 
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/huan-ying-qian-bao-phantom-an-zhuang-jiao-cheng)）
-3. 要转出地址的私钥信息
-4. 要接收地址的钱包地址
-5. 确保转出地址有 SOL 用于支付转账 GAS
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），用于连接页面（若页面需要）。
+2. 各**发送地址的私钥**，以及一一对应的**收款地址**（行序必须对齐：第 N 行私钥 → 第 N 行收款地址）。
+3. 每个发送钱包留够 SOL，支付 **0.001 SOL** 服务费与网络费，并覆盖要转出的资产。
+4. 网络选择 **Mainnet（Main）**。演示截图可能显示「Connect」而未连接，实际请选主网。
+5. 导入私钥仅在前端签名，不会上传；仍建议使用专用小额钱包，并确认官方网址。
 
 ## 操作步骤
 
-### 一、准备
+页面分为三步：**准备 → 确定 → 发送**。以下步骤 1 配有新平台截图；步骤 2、3 的界面未另截新图，说明依据当前页面文案整理，操作时以线上表单为准。
 
-多对多转账：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)
+### 1. 打开页面并完成「准备」
 
-进入 GTokenTool对多对转账页面，右上角支持切换语言，选择 Main 网络并连接钱包，这里使用测试网演示。
+打开页面：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-00-25.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+右上角选择 **Solana Mainnet**。在「准备」中填写：
 
-#### 1、填入代币地址，不填默认为转账SOL。
+* **代币地址**：要转的代币 Mint；**留空则转 SOL**
+* **发送地址（私钥）**：每行一个私钥；可上传文件或清空重填
+* **接收地址**：每行一个公钥地址，与左侧私钥按行一一对应
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_13-40-51.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+核对行数一致、地址无误后，点击「下一步」。页面底部会提示费用约 **0.001 SOL**（按对计）。
 
-#### 2、填发送地址（私钥）和接收地址（公钥）
+<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="多对多转账准备步骤"><figcaption><p>多对多转账 · 步骤 1 准备</p></figcaption></figure>
 
-可手动输入或者上传文件，请注意网络环境安全，请仔细核对避免出错。
+### 2. 「确定」：设置数量与间隔
 
-* 手动输入：在表格或其他地方复制私钥后粘贴即可，每行一个。
-* 上传文件：支持 Excel 类型，每行一个地址。
+进入「确定」后，页面会汇总代币信息、地址对数与预估费用。在此设置：
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_14-18-39.png" alt=""><figcaption><p>填写发送地址和接收地址</p></figcaption></figure>
+**转账数量（必选其一）：**
 
-#### 3、确认所填信息无误，点击“`下一步`”。
+* **固定金额**：每对转相同数量
+* **全部余额**：转出该代币（或 SOL）的可用余额
+* **保留固定数量**：留下指定数量，其余转出
+* **随机区间**：在最小 / 最大之间随机
+* **自定义金额**：为每一对单独指定数量
 
-### 二、确定
+**时间间隔（可选）：**
 
-#### 1、显示代币信息，转账地址数量，转账数量，预估GAS。
+* **无间隔**：尽量并发发送
+* **固定间隔 / 随机间隔**：按间隔**顺序**发送，降低短时密集请求
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-05-14.png" alt=""><figcaption><p>代币信息显示</p></figcaption></figure>
-
-#### 2、转账数量和时间间隔
-
-转账数量（五种选择：固定数量、全部余额、保留固定数量、随机数量、自定义）（必填）
-
-时间间隔（三种选择：无间隔、固定间隔、随机间隔）（选填）
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-07-46.png" alt=""><figcaption><p>设置转账数量和时间间隔</p></figcaption></figure>
-
-#### 3、复核每笔转账相关数据，然后点击“`发送交易`”。
-
-转账前请刷新余额，确保钱包内有足够的代币。
-
-_<mark style="color:purple;">**链上数据不可逆。错误的接收地址将导致资金无法找回，请务必核实无误。**</mark>_
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-08-37.png" alt=""><figcaption><p>复核发送信息</p></figcaption></figure>
-
-### 三、发送交易
-
-对多对转账地址越多，耗时越久，请耐心等待。执行过程中请勿刷新。
-
-执行完成后，状态栏会显示执行结果和转账 HASH，复制可去链上搜索查看具体信息。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_16-09-24.png" alt=""><figcaption><p>交易哈希显示</p></figcaption></figure>
-
-_<mark style="color:green;">使用便捷工具提升批量交易速度</mark>_
-
-[_<mark style="color:green;">批量转账-->></mark>_ ](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL)[_<mark style="color:green;">批量归集-->></mark>_](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+刷新余额，确认各发送钱包资产充足后，再点发送相关按钮进入下一步。
 
 {% hint style="warning" %}
-<mark style="color:red;">安全提醒：</mark>
-
-1. 保护私钥：GTokenTool只在本地计算并用于签署交易，绝不收集或上传您的私钥或敏感信息。
-2. 小额钱包推荐：建议使用小额钱包进行操作，避免存放大额资金。
-3. 安全复制私钥：复制私钥时，请打乱顺序并分段复制，以防止剪贴板数据被恶意软件监控。
-4. 官方不索要私钥：GTokenTool绝不会要求您提供私钥信息，请保持警惕。
+链上转账不可逆。错误的收款地址会导致资产无法找回，发送前请逐行核对。
 {% endhint %}
 
-## 常见问题 FAQ
+### 3. 「发送」并查看结果
 
-### Q: 什么是多对多批量转账？
+在「发送」步骤执行交易。地址对越多耗时越长，执行中请勿刷新页面。完成后可查看每笔状态与交易哈希，复制到 [Solscan](https://solscan.io) 核对。
 
-**A:** 多对多批量转账是指从多个来源地址向多个目标地址转账，适合大规模资金分发。
+{% hint style="info" %}
+私钥只在本地用于签名，平台不会收集或上传。官方不会向你索要私钥。建议使用小额专用钱包；复制私钥时注意环境安全。
+{% endhint %}
 
-### Q: 转账地址和接收地址怎么导入？
+## 结果与注意事项
 
-**A:** 支持通过文件上传或手动粘贴导入，支持文件类型:Excel/CSV。
+* 状态成功且哈希可在浏览器查到，即表示该对已上链。
+* 费用 **0.001 SOL / 对**，由对应发送钱包支付；任一发送钱包 SOL 不足都可能导致该对失败。
+* 无间隔为并发；设置间隔则为顺序发送。具体控件文案以页面为准（步骤 2、3 本次未附新截图）。
 
-### Q: 是否可以设置每一对的转账金额？
+## 常见问题
 
-**A:** 可以。你可以为每对地址配置不同的转账金额，或设定统一金额让系统批量执行。转账数量选择自定义可以单独设置每个地址的转账金额。
+### Q: 发送私钥和收款地址如何对应？
 
-### Q: 操作是否安全？会保存我的私钥吗？
+**A:** 按行对齐：第 N 行私钥转给第 N 行收款地址。两侧行数应一致。
 
-**A:** 不会。所有私钥只用于本地签名交易，不会上传或保存至任何服务器，保障用户资产安全。
+### Q: 可以每对金额不同吗？
 
-### Q: 多对多适用于哪些场景？
+**A:** 可以。选择「自定义金额」，或使用「随机区间」生成不同数量。
 
-**A:** 适用于项目方或机构在多个地址中发放薪资、空投、分红、批量返还等复杂资产分发场景。
+### Q: 私钥安全吗？
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+**A:** 私钥仅在前端签名，不会保存到服务器。仍建议专用小额钱包，并确认访问的是官方站点。
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -1,111 +1,110 @@
 ---
-description: Solana 批量转代币完整步骤：一次签名最多 8 个地址。
+description: Solana 批量转账：一次签名向多个地址发送 SOL 或 SPL 代币。
 icon: list
 ---
 
 # Solana批量转账教程
 
-**GTokenTool**的 **Solana 批量转账代币**工具主要用于将各种 SPL 代币高效分发至大量目标地址，极大简化了空投和结算流程。该工具具备**一键批量执行、自动化账单校验、支持自定义导入**等特点。相比同类平台，其优势在于**极高的转账吞吐量与极低的出错率**，能够智能处理关联账户（ATA）的创建，确保代币精准送达。它特别适用于需要进行大规模代币空投、推广奖励分发或多钱包资产调配的 **Solana 项目方、市场营销人员及资深社区管理员**，是提升资产分发效率的专业工具。
+GTokenTool 的批量转账工具用于从**一个钱包**向多个地址发送 SOL 或 SPL 代币：填写代币、粘贴或上传收款地址与数量，确认后按批签名发送。适合空投、奖励分发和多地址调配。
 
-## 核心摘要
+平台服务费为 **0.004 SOL / 笔**。SOL 每笔最多 **19** 个地址，SPL 代币每笔最多 **8** 个地址；地址较多时会拆成多笔交易，需多次签名。
 
-* **平台背景（Solana生态）**：专为 **Solana**区块链设计的高效代币分发工具，针对项目方、空投运营者或大户的资金管理需求，提供一站式的批量转账解决方案。
-* **核心功能（SPL代币批量发送）**：支持**单次交易向多个目标地址发送 SPL 代币**。无论是进行大规模空投、团队代币分配还是资金归集，均可通过一次操作完成，彻底告别繁琐的单笔转账流程。
-* **技术优势（高效与低成本）**：充分利用 Solana 链的**高吞吐量与低手续费**特性，确保批量转账的**秒级确认**与**极低 Gas 成本**。相比传统逐笔转账，该工具极大提升了资金流转效率，是 Solana 链上代币分发的最优选择。
-
-## 批量转账代币视频操作教程
+## 视频教程
 
 {% embed url="https://youtu.be/ohBvBowS-yQ" %}
 
-## 工具介绍
-
-GTokenTool Sol 批量转代币工具：服务费 0.004 SOL/笔，每笔最多 8 个地址；100 个地址约需签名 13 次。具有自动去重功能。
-
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要进行批量转账的代币
-4. 接收转账的钱包地址
-5. 一些 SOL 用于支付转账 GAS
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）。
+2. 要转出的 SOL 或 SPL 代币，以及收款地址列表。
+3. 钱包里留够 SOL：除服务费外，还需覆盖网络费；若收款地址是新地址，转 SOL 时还会占用约 **0.001 SOL** 的账户租金。
+4. 网络选择 **Mainnet（Main）**。演示截图可能显示「Connect」而未真正连接，实际操作请连接钱包并选主网。
 
-## 注意事项
+## 操作步骤
 
-<mark style="color:purple;">你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。如果你比较担心，可以使用新的钱包操作。</mark>
+### 1. 打开批量转账并连接钱包
 
-## 批量转账操作流程
+打开页面：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer)
 
-### 1. 进入批量转账页面
+右上角选择 **Solana Mainnet**，点击「Connect」连接钱包。连接成功后可在确认区看到余额等信息。
 
-批量转账代币页面：[https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer) ，
+<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="批量转账表单"><figcaption><p>批量转账表单（转账资产 / 收款地址 / 确认）</p></figcaption></figure>
 
-右上角选择 Main 网络并连接钱包，这里使用测试网演示。
+### 2. 选择要转出的资产
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-16-22.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+在「转账资产」中填写代币 Mint 地址；**留空则批量转 SOL**。填写后可看到对应余额。支持 SPL Token-2022 手续费类代币。
 
-### 2. 选择代币
+页面会提示：新地址首次收到 SOL 需约 **0.001 SOL** 租金；向新地址转 SOL 时建议金额大于 **0.002 SOL**，以免余额过低不便后续使用。
 
-首先，我们连接钱包后，选择或输入你需要批量转账的代币，不填默认SOL。
+### 3. 填写收款地址与数量
 
-<mark style="color:blue;">支持SPL Token 2022手续费类型的代币。</mark>
+在「收款地址」编辑区按行填写，格式为：
 
-s代币，下面可以看到代币的余额。
+```
+地址,数量
+```
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-18-12.png" alt=""><figcaption><p>钱包代币余额</p></figcaption></figure>
+也可只填地址，再点「自动填写数量」统一补金额。支持：
 
-### 3. 输入钱包地址
+* **上传文件**：导入地址或「地址,数量」列表
+* **清空**：清空当前编辑区
+* **+ 随机地址**：生成示例用随机地址（正式转账请换成真实收款地址）
 
-在输入框中输入要转账的地址或者点击“`随机地址`”，用英文逗号隔开
+系统会去重并显示去重后的地址数量。右侧「确认」区会汇总所需总量、余额与地址数。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-20-17.png" alt=""><figcaption><p>输入接收地址</p></figcaption></figure>
+### 4. 自动填写数量（可选）
 
-如果选择上传文件导入地址，可点击“`上传文件`”，导入钱包地址文件。
+点击「自动填写数量」，可选择：
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-22-23.png" alt=""><figcaption><p>输入接收地址方式</p></figcaption></figure>
+* **统一金额**：所有地址使用同一数量
+* **按范围随机**：在最小 / 最大之间为每个地址随机填数量
 
-### 4. 添加数量
+<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="自动填写统一金额"><figcaption><p>自动填写金额：统一金额</p></figcaption></figure>
 
-点击“`自动添加数量`”，输入转账金额。
+<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="自动填写按范围随机"><figcaption><p>自动填写金额：按范围随机</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-23-37.png" alt=""><figcaption><p>自动添加数量</p></figcaption></figure>
+### 5. 核对并发送交易
 
-输入后，可以在右面看到要转账的总金额。
+确认右侧汇总无误后，点击「Connect」旁的发送按钮（已连接时为发送交易）。钱包会弹出确认；按批签名即可。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-24-33.png" alt=""><figcaption><p>转账总金额</p></figcaption></figure>
+* SOL：每笔最多 19 个地址
+* SPL：每笔最多 8 个地址
 
-### 5. 发送交易
+地址超过单笔上限时，需分多笔签名。全部完成后，页面会提示转账结果。
 
-此时我们确认一下空投的数据信息是否准确，确认无误后，点击“`发送交易`”，此时会弹出钱包，点击确认即可。（<mark style="color:purple;">SPL:每笔最多 8 个地址,SOL:每笔最多19个地址</mark>）。
+{% hint style="info" %}
+私钥与签名均在前端完成，平台不会存储你的私钥。若仍不放心，可用金额较小的新钱包操作。
+{% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-58-17.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+## 结果与注意事项
 
-转账成功后，下面会显示“全部转账成功！”。
+* 页面提示成功，且可在 [Solscan](https://solscan.io) 用交易哈希或收款地址核对，即表示该批已上链。
+* 费用与限额以页面底部提示为准（当前为 0.004 SOL / 笔；SOL 19 地址、SPL 8 地址）。
+* 新收款地址收 SOL 会占用租金；金额过小可能导致该地址几乎无法再发起交易。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_10-59-32.png" alt=""><figcaption></figcaption></figure>
-
-## 常见问题 FAQ
-
-### Q: 地址填写正常，余额充足，但显示操作失败？
-
-**A:** 节点网络问题，换个节点或者刷新网络。
+## 常见问题
 
 ### Q: 每个地址可以转不同数量吗？
 
-**A:** 可以。你可以为每个地址设置不同的转账数量，也可以设置统一的金额分发给所有目标地址。
+**A:** 可以。按 `地址,数量` 逐行填写，或用「按范围随机」自动填充不同数量。
 
-### Q: 如何导入接收地址？
+### Q: 如何导入收款地址？
 
-**A:** 你可以手动输入地址，也可以上传 CSV 文件导入目标地址列表（支持地址+金额格式），系统会自动识别并展示预览。
+**A:** 可手动粘贴，也可点「上传文件」导入。支持纯地址列表，或「地址,数量」格式。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 地址和余额都对，为什么失败？
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+**A:** 多为节点或网络抖动。可换节点、刷新后重试；并确认 SOL 余额够付服务费与网络费。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
