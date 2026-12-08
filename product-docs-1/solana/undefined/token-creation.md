@@ -27,21 +27,21 @@ GTokenTool 원클릭 발행은 SPL 토큰 생성을 시각 폼으로 제공합�
 
 [https://sol.gtokentool.com/ko/Token/createToken](https://sol.gtokentool.com/ko/Token/createToken)을 열고 연결한 뒤 **Main**을 선택합니다.
 
-<figure><img src="../../.gitbook/assets/ko-iMm1uAu3UcoApDpKoYMQ-image.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
 
 ### 2. 표준 토큰 모드와 정보 입력
 
 「토큰 모드」에서 표준 토큰을 고르고 정보를 입력·Logo를 업로드합니다.
 
-<figure><img src="../../.gitbook/assets/ko-5DNYOrQ4WeS0rOB3R564-image.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
 <figure><img src="https://docs.slerf.tools/~gitbook/image?url=https%3A%2F%2F4224157678-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F4xjUClsdH3VznI0Aws3J%252Fuploads%252F60ZDrvO0VnA1jOtAwlvi%252Fimage.png%3Falt%3Dmedia%26token%3D6ea135ca-037f-4519-8741-7e33c7a8f773&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=f0232ea0&#x26;sv=2" alt=""><figcaption><p>精度参数参考</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ko-4Z9FIOLWCNlt9zIeUNFC-image.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ko-H79VcelDQTFvrxaJqp12-image.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04-vanity.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ko-wlQE5qylrfyWto2mUyqe-image.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/ko-w7qYNPAZdfIdk8TaLHKk-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
