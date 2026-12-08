@@ -52,7 +52,7 @@
     * [Pump satış ve bundle alım](solana/pump/pump-satis-ve-bundle-alim.md)
     * [Pump taşıma ve alım](solana/pump/pump-tasima-ve-alim.md)
   * [Toplu araçlar](solana/toplu-araclar/README.md)
-    * [Toplu transfer](solana/toplu-araclar/toplu-transfer.md)
+    * [Solana toplu transfer rehberi](solana/toplu-araclar/transfer-token.md)
     * [Çoktan çoğa transfer](solana/toplu-araclar/coktan-coga-transfer.md)
     * [Toplu toplama](solana/toplu-araclar/toplu-toplama.md)
   * [Cüzdan yönetimi](solana/cuzdan-yonetimi/README.md)
