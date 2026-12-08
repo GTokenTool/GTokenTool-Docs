@@ -1,46 +1,70 @@
 ---
-description: Call GTokenTool Binance bundle endpoint with txs and maxBlockNumber.
+description: >-
+  Интеграция Bundle API Binance/BSC от GTokenTool—аналог Jito на Solana,
+  anti-MEV с tip, 0.001 BNB за хеш.
 icon: book
 ---
 
-# Руководство по интеграции Binance Bundle
+# Интеграция Bundle-сервиса Binance
 
-GTokenTool provides a bundling service similar to Jito on Solana. Attach a tip, send a bundle, reduce sandwich-bot risk. Each hash costs 0.001 BNB.
+GTokenTool предоставляет сервис, похожий на Jito в Solana. Достаточно добавить tip, чтобы объединить транзакции в bundle и помочь защититься от sandwich-ботов. Один хеш стоит всего 0.001 BNB. Ниже — подробная инструкция.
 
-## Перед началом
+## Параметры запроса
 
-1. Wallet that can sign raw transactions on BNB Chain.
-2. Enough BNB for the tip (0.001 BNB per transaction in the bundle) plus gas.
-3. Fee address: `0x3Dc20503e9E423201685AeE8687c94b6C4f8D846`.
+Мы упростили тело запроса. Для отправки bundle-транзакции нужны всего два параметра — просто и быстро.
 
-## Параметры
+В `txs` можно передать до 50 метаданных транзакций.
 
-Endpoint: https://bundle.gtokentool.com/sendBundleWithoutKey
+`maxBlockNumber` можно задать не более чем на 100 блоков вперёд от текущего и нельзя меньше текущего блока.
 
-| Parameter      | Required | Type      | Notes                                               |
-| -------------- | -------- | --------- | --------------------------------------------------- |
-| txs            | Yes      | \[]string | Signed raw txs; first pays the fee (0.001 BNB / tx) |
-| maxBlockNumber | Yes      | uint64    | At most 100 blocks ahead                            |
+Адрес запроса: https://bundle.gtokentool.com/sendBundleWithoutKey
 
-## Шаги
+| Параметр       | Обязательно | Формат    | Пример                    | Примечание                                                                                                                                                                       |
+| -------------- | ----------- | --------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| txs            | Да          | string\[] | \["SIGNED\_RAW\_TX\_HEX"] | Метаданные подписанных raw tx Примечание: первая raw tx должна переводить на наш адрес. Цена 0.001 BNB за транзакцию. Адрес комиссии: 0x3Dc20503e9E423201685AeE8687c94b6C4f8D846 |
+| maxBlockNumber | Да          | uint64    | 39177941                  | Максимальный номер блока, до которого bundle действителен                                                                                                                        |
 
-1. Sign the tip first.
-2. Append the remaining raw transactions (max 50).
-3. Set maxBlockNumber.
-4. POST to the endpoint.
+### Пример запроса <a href="#qing-qiu-shi-li" id="qing-qiu-shi-li"></a>
 
-API integration page; no product UI screenshots.
+**Raw Bundle**
 
-## Связаться с GTokenTool
+```
+{
+  "txs": ["SIGNED_RAW_TX_HEX"],
+  "maxBlockNumber": 39177941
+}
+```
 
-* **Telegram-сообщество**: [Вступить в официальную группу](https://t.me/gtokentool)
-* **Twitter (X)**: [Следить за обновлениями](https://x.com/gtokentool)
-* **Документация**: [Читать в GitBook](https://docs.gtokentool.com/ru)
-* **Open source**: [GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **Видеоуроки**: [Канал YouTube](https://www.youtube.com/@GTokenTool)
+Отправьте этот JSON на указанный выше endpoint с заголовком `Content-Type: application/json`.
 
-> **Предупреждение о рисках и отказ от ответственности**
+### Пример ответа <a href="#fan-hui-shi-li" id="fan-hui-shi-li"></a>
+
+**Успех**
+
+```
+{"jsonrpc":"2.0","id":1,"result": "0x11111111..."}
+```
+
+**Ошибка**
+
+```
+{"jsonrpc":"2.0","id":1,"jsonerror":{"code":-38000,"message":"nonce too low"}}
+```
+
+1.Частый вопрос: сообщение `nonce too low`
+
+Причина: если один адрес использует несколько binding-сервисов одновременно (например approve + покупка), у каждой транзакции должен быть свой nonce.
+
+### 🤝 Связь с GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **💬 Сообщество Telegram**: [Вступить в официальную группу](https://t.me/gtokentool)
+* **🐦 Twitter (X)**: [Следите за новостями](https://x.com/gtokentool)
+* **📚 Официальная документация**: [Документация GitBook](https://docs.gtokentool.com/ru)
+* **💻 Открытый код**: [Репозиторий GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **📺 Видеоуроки**: [Подписка на YouTube](https://www.youtube.com/@GTokenTool)
+
+> ⚠️ Предупреждение о рисках и отказ от ответственности
 >
-> GTokenTool вправе в любой момент изменить, скорректировать или отозвать это уведомление по любой причине без предварительного предупреждения.
+> GTokenTool оставляёт за собой право в любое время по собственному усмотрению изменять, править или отменять это уведомление по любой причине без предварительного уведомления.
 >
-> Информация выше приведена только для справки. GTokenTool не рекомендует и не гарантирует какие‑либо виртуальные активы, продукты или акции на этой платформе. Цены виртуальных активов сильно колеблются, торговля ими связана с существенным риском. **Инвестируйте осторожно.**
+> Информация выше носит справочный характер. GTokenTool не рекомендует и не гарантирует какие-либо виртуальные активы, продукты или акции на платформе. Цены на виртуальные активы сильно колеблются, инвестиции и торговля связаны с высоким риском. **Инвестируйте осторожно.**
