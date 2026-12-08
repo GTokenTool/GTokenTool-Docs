@@ -29,13 +29,13 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 
 點選“連線錢包”，在錢包中確認連線，並在網路節點中選擇 **Main**（主網）。連線成功後，頁面右上角會顯示你的錢包地址。下圖使用測試網演示，實際發幣請選擇 Main。
 
-<figure><img src="../../.gitbook/assets/tw-iMm1uAu3UcoApDpKoYMQ-image.png" alt=""><figcaption><p>連線錢包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>連線錢包</p></figcaption></figure>
 
 ### 2. 選擇發幣模式，填寫代幣資訊並上傳 Logo
 
 先在“代幣模式”中選擇發幣模式（本篇建立標準 SPL 代幣，選擇“標準代幣”），然後按下列說明填寫代幣資訊：
 
-<figure><img src="../../.gitbook/assets/tw-5DNYOrQ4WeS0rOB3R564-image.png" alt=""><figcaption><p>填寫代幣資訊</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>填寫代幣資訊</p></figcaption></figure>
 
 **代幣全稱**：代幣的名稱（如 GTokenTool），支援英文、中文或中英文混合，最多 32 個字元。
 
@@ -55,7 +55,7 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 
 如需展示專案的社交連結，開啟“`新增聯絡方式`”開關，填寫需要的專案即可，不需要的可以留空。
 
-<figure><img src="../../.gitbook/assets/tw-4Z9FIOLWCNlt9zIeUNFC-image.png" alt=""><figcaption><p>新增聯絡方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>新增聯絡方式</p></figcaption></figure>
 
 **官網**：專案官網連結。
 
@@ -69,7 +69,7 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 
 **靚號合約**：如果想自定義代幣合約地址的樣式，可以使用靚號合約功能生成地址，再用它建立代幣。
 
-<figure><img src="../../.gitbook/assets/tw-H79VcelDQTFvrxaJqp12-image.png" alt=""><figcaption><p>靚號合約生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04-vanity.png" alt=""><figcaption><p>靚號合約生成</p></figcaption></figure>
 
 **許可權設定**：在這裡決定建立時是否放棄代幣的更新、凍結、增發許可權，以及是否把代幣鑄造到其他地址。
 
@@ -78,7 +78,7 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 * **放棄增發許可權**：放棄後將無法再鑄造新的代幣，總供應量就此固定。放棄增發通常能讓投資者更放心。
 * **鑄造到指定地址**：代幣會鑄造到你填寫的地址，而不是發幣錢包地址。
 
-<figure><img src="../../.gitbook/assets/tw-wlQE5qylrfyWto2mUyqe-image.png" alt=""><figcaption><p>高階設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>高階設定</p></figcaption></figure>
 
 {% hint style="warning" %}
 放棄許可權無法撤銷。如果之後打算在 Raydium 新增流動性，需要放棄凍結許可權和增發（鑄幣）許可權；更新許可權可以自行決定，放棄後就不能再修改後設資料。
