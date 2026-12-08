@@ -1,52 +1,89 @@
 ---
-description: 支持一键将钱包内所有 SOL、SPL 代币及 NFT 批量迁移至新地址。无需繁琐的手动操作，通过原子化链上指令实现资产的 100% 完整划转。
+description: 将当前钱包或导入钱包中的代币迁移到目标地址；服务费约 0.001 SOL/钱包。
 icon: hand-holding-dollar
 ---
 
 # Solana迁移资产教程
 
-## 核心摘要
+GTokenTool 的**钱包资产迁移**工具用于把源钱包中的代币转移到目标接收地址。支持**单钱包**（当前连接钱包）与**多钱包**（导入后批量迁移）。适合换钱包、归集或风险隔离。
 
-* **功能定位：**&#x53;olana 生态一站式资产调度与钱包归集引擎。支持将原钱包中的所有 SOL、SPL 代币及 NFT 完整、快速地迁移至新目标地址。
-* **技术特性：\*全资产一键覆盖：**&#x81EA;动识别钱包内全品类资产，无需逐一操作，实现资产流转的“零遗漏”。
-* **原子化交互指令：**&#x901A;过优化的链上打包技术，大幅缩减迁移步骤与 GAS 消耗，确保迁移过程极速上链。
-* **路径安全隔离：**&#x4E25;谨的签名确认流程，保障资产在不同钱包地址间迁移的安全性与私密性。
-* **应用价值：**&#x6781;大地简化了用户更换钱包、资金归集或安全避险时的操作成本，是执行钱包更替与资产重组的高效管理工具。
-* **目标受众：**&#x9700;要进行钱包升级的个人用户、需归集零散资金的资管团队，以及执行安全风险隔离的专业投资者。
+平台按页面临时显示收费：**约 0.001 SOL / 钱包**（帮助说明为每迁出一个代币账户 0.001 SOL，页面按 0.001 SOL/钱包预估）。若接收方尚无对应代币账户，发送方还需为每个账户支付约 **0.00204 SOL** 租金。本工具**不关闭**空代币账户、**不退回**租金。
 
-## Solana迁移资产流程
+## 准备事项
 
-迁移资产链接：[https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets)
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）。
+2. 源钱包中有足够 SOL：覆盖服务费、网络费，以及接收方新建代币账户的租金。
+3. 准确的接收地址（请反复核对，链上转账不可逆）。
+4. 网络选择 **Solana Mainnet**。演示截图可能显示「Connect」而未真正连接，实际请连接钱包并选主网。
 
-进入迁移资产页面，选择 Main 网络节点，并连接钱包。
+## 操作步骤
 
-### 1. 迁移当前连接钱包资产
+### 1. 打开迁移页面并连接钱包
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-12_11-21-57.png" alt=""><figcaption><p>迁移当前连接钱包资产</p></figcaption></figure>
+打开页面：[https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets)
 
-### 2. 导入钱包迁移资产
+右上角选择 **Solana Mainnet**，点击「Connect」连接钱包。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-12_11-27-16.png" alt=""><figcaption><p>导入钱包迁移资产</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-migrate-assets-form.png" alt="单钱包资产迁移"><figcaption><p>单钱包模式：刷新列表、勾选资产、填写接收地址</p></figcaption></figure>
 
-## 常见问题 FAQ
+### 2. 单钱包：勾选资产并填写接收地址
 
-### Q: Solana 资产迁移是什么？
+默认「单钱包」模式会扫描当前连接钱包。可点「刷新列表」，用「全选」或逐项勾选；需要时可打开「包含转移 SOL」。
 
-**A:** 将当前钱包内的 SOL、SPL 代币、NFT等资产，批量转移到新钱包 / 目标地址。
+在「请输入接收地址」中填入目标地址。底部会汇总已选中钱包数、Token 数量与预估费用。
 
-### Q: 迁移会影响我代币本身吗？比如权限、持币权益？
+### 3. 多钱包：导入后再迁移（可选）
 
-**A:** 不会。仅做资产地址划转，代币合约、持币分红、空投权益、LP 仓位、权限配置**完全不变**；只要不销毁 / 不卖币，持币权益正常保留。
+切换到「多钱包」，点击「导入钱包」，可选：
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+* **本地钱包助手**
+* **手动导入钱包**
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+手动导入时，按行粘贴私钥，或上传文件；系统会去重。也可勾选「同时保存到本地钱包助手」。
+
+<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="多钱包模式"><figcaption><p>多钱包模式：导入钱包后批量迁移</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="导入钱包菜单"><figcaption><p>导入菜单：本地钱包助手 / 手动导入钱包</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="导入钱包弹窗"><figcaption><p>手动导入：每行一个私钥，可上传文件</p></figcaption></figure>
+
+{% hint style="warning" %}
+私钥仅在本地用于签名。涉及私钥的操作完成后，建议更换钱包；切勿在不可信环境粘贴私钥。
+{% endhint %}
+
+### 4. 核对费用并确认迁移
+
+确认接收地址与勾选资产无误后，点击迁移相关按钮并在钱包中确认签名。实际网络费用可能略有波动，以链上结果为准。
+
+## 结果与注意事项
+
+* 目标地址能在 [Solscan](https://solscan.io) 看到对应资产到账，即表示迁移成功。
+* 费用以页面底部提示为准（约 0.001 SOL/钱包；接收方新建 ATA 约 0.00204 SOL/个，由发送方支付）。
+* 迁移只做资产划转，不改变代币合约权限；也不会关闭空账户或退租金。若要回收租金，请使用[租金回收](rent-withdrawal.md)。
+
+## 常见问题
+
+### Q: 迁移会影响代币权限或空投权益吗？
+
+**A:** 一般不会。只是把持仓转到新地址；合约与权限配置不变。只要未销毁/未卖出，持仓相关权益仍跟地址走。
+
+### Q: 为什么预估费用和实际不一致？
+
+**A:** 接收方缺少代币账户时会多付租金；网络费也会波动。请以交易执行后为准。
+
+### Q: 能顺便关掉空账户拿回租金吗？
+
+**A:** 本工具不会关闭空账户。请到租金回收页面处理。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

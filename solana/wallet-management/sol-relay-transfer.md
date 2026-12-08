@@ -1,122 +1,90 @@
 ---
+description: 通过本地生成的中转地址多次跳转发送 SOL；服务费 0.0001 SOL/中转地址。
 icon: shuffle
 ---
 
 # SOL中转转账教程
 
-{% hint style="success" %}
-**Solana中转转账 | 隐藏转账痕迹 | 提高账户隐私和安全性**中转转账功能，旨在为用户提供一种更加隐蔽和安全的转账方式。通过多次中转，用户可以有效隐藏转账路径，从而提高资金转移的隐私性和安全性。
+GTokenTool 的**中转转账**（平台侧栏在**批量工具**模块）通过本地生成的多个中转地址，将 SOL 从付款钱包经若干跳后送到最终接收地址。适合需要降低直接关联的转账路径。
 
-[立即体验>>>](https://sol.gtokentool.com/zh-CN/batchTool/relayTransfer)
+服务费为 **0.0001 SOL / 中转地址**。另有每跳基础网络费约 **0.000005 SOL**，以及可选的 Jito 贿赂小费（默认 0.0001，也可选高速 0.0003、极速 0.0008 或自定义）。到账约等于：输入金额 − 服务费 × 中转数 − 每跳基础费 − 每跳 Jito 小费。
+
+## 准备事项
+
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），或付款私钥。
+2. 最终接收地址（请反复核对；勿从不明「最近转账」记录复制）。
+3. 付款钱包 SOL 充足：覆盖转账本金、服务费、网络费与 Jito 小费。
+4. 网络选择 **Solana Mainnet**。演示截图可能未真正连接，实际请选主网。
+
+## 操作步骤
+
+### 1. 打开中转转账并选择付款来源
+
+打开页面：[https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer)
+
+付款钱包可选「钱包」或「私钥」。连接或导入后可点「刷新」。
+
+<figure><img src="../../.gitbook/assets/07-relay-transfer-form.png" alt="中转转账表单"><figcaption><p>中转转账：数量、次数、小费、生成中转钱包</p></figcaption></figure>
+
+### 2. 填写转账数量、次数与最终接收地址
+
+* **转账数量**：例如默认 0.1 SOL。
+* **最终接收钱包**：填入终点地址。
+* **转账次数**：快捷 10 / 50 / 100 / 200 / 500，或自定义（即中转地址个数）。
+
+下方会显示预估损耗 GAS、预估服务费与预估到账金额。请确保预估到账足够（过小可能导致失败）。
+
+### 3. 设置 Jito 小费与交易回滚（可选）
+
+贿赂小费可选默认 0.0001、高速 0.0003、极速 0.0008，或自定义。「交易回滚」默认关闭；开启后失败不收 Gas，但需支付更高 Jito 捆绑小费（页面提示实测约 0.0008 SOL 以上），一般建议不开启。
+
+### 4. 生成中转钱包并务必保存助记词
+
+点击「生成中转钱包」。工具在**本地**生成中转路径。
+
+{% hint style="danger" %}
+生成后请立即下载/离线保存中转钱包助记词。助记词等同私钥。未保存就继续转账，一旦中断可能导致资金滞留在中转地址且难以恢复。也可使用「已有助记词？恢复任务」在中断后继续。
 {% endhint %}
 
-## 核心摘要
+<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="恢复中断任务"><figcaption><p>恢复中断的任务：粘贴 12/24 个单词</p></figcaption></figure>
 
-* **功能定位：**&#x53;olana 链上**隐私增强型转账协议**。通过引入中转机制，打破发送方与接收方之间的直接关联，实现资金流转的深度隐匿。
-* **技术特性：\*多级中转路由：**&#x91C7;用多次自动中转逻辑，有效阻断链上追踪工具对转账路径的直接溯源。
-* **痕迹抹除技术：**&#x5728;交易执行过程中动态优化路径，最大程度降低关联账户的曝光风险。
-* **高隐私交互：**&#x4E3A;用户提供一种更加隐蔽且非线性的资金转移方式，确保护航账户的绝对私密。
-* **应用价值：**&#x5927;幅提升个人或机构的资金隐私安全，有效防范针对特定账户的恶意监控，是执行**高安全性资产调度**的必备辅助工具。
-* **目标受众：**&#x5BF9;转账隐私有极高要求的专业交易者、需隐匿资金流向的机构用户，以及注重账户安全的 Solana 资深玩家。
+### 5. 确认路径并开始转账
 
-## 准备事项 <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+路径示意：起点 → N 个中转地址 → 终点。再次确认助记词已保存、接收地址无误后发起转账，并在钱包中签名。费用行：**0.0001 SOL / 地址**。
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 要转出和接收SOL的钱包
-4. 确保转出地址有足够的SOL
+{% hint style="info" %}
+此工具在本地运行。请离线保存中转助记词；平台不会替你保管。
+{% endhint %}
 
-## SOL中转转账具体步骤
+## 结果与注意事项
 
-### 1. 连接钱包
+* 终点地址收到预估附近的 SOL，且可在 [Solscan](https://solscan.io) 追踪路径，即表示完成。
+* 实际网络费可能略有波动。
+* 丢失中转助记词且任务中断时，可能无法继续或找回滞留资金。
 
-SOL中转转账：[https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer)
+## 常见问题
 
-进入SOL中转转账页面，右上角支持切换成中文。选择 Main 网络并连接钱包。
+### Q: 和普通转账有什么区别？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-15-51.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+**A:** 普通转账直接从 A 到 B；中转转账会经过本地生成的多个中转地址再到达终点。
 
-### 2. 选择钱包操作或者私钥操作
+### Q: 要给每个中转地址预先打 SOL 吗？
 
-**钱包操作：**&#x4F7F;用当前连接的钱包进行转出操作。
+**A:** 不需要。由工具按路径执行；请保证付款钱包余额覆盖全部费用与本金。
 
-**私钥操作：**&#x5BFC;入要转出的钱包地址私钥，使用导入的钱包进行转出操作。
+### Q: 中途失败了怎么办？
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-17-21.png" alt=""><figcaption><p>钱包操作</p></figcaption></figure>
+**A:** 若已保存助记词，可用「已有助记词？恢复任务」继续。未保存则风险极高。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-18-05.png" alt=""><figcaption><p>私钥操作</p></figcaption></figure>
+## 连接 GTokenTool
 
-### 3. 设置转账数量
-
-转出的 SOL 数量，最终到账的金额需要扣除转账 GAS 和服务费。
-
-<mark style="background-color:$warning;">服务费 0.0001 SOL/地址（100 个地址合计 0.01 SOL）。</mark>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-20-22.png" alt=""><figcaption><p>设置转账数量</p></figcaption></figure>
-
-### 4. 设置转账次数
-
-支持快捷设置和自定义地址数量设置。转出金额后会经过每个中转地址，到最终接收的地址中。
-
-设置好转账数量和转账次数后，可以看到下面的预估到账金额。若金额小于0.001，转账不会成功。<mark style="color:purple;">SOL 最小转账金额为 0.001 SOL，需要确保最终到账的金额大于 0.001 SOL才可成功。</mark>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-20-57.png" alt=""><figcaption><p>设置转账次数</p></figcaption></figure>
-
-### 5. 设置最终接收地址
-
-<mark style="color:purple;">避免钓鱼，不要从最近转账记录中复制钱包地址。</mark>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-22-57.png" alt=""><figcaption><p>设置最终接收地址</p></figcaption></figure>
-
-### 6. Jito小费设置
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-24-14.png" alt=""><figcaption><p>Jitto小费设置</p></figcaption></figure>
-
-### 7. 生成中转地址并下载保存
-
-点击“`生成地址`”，会根据设置的中转地址数生成，生成完成后钱包列表里会记录生成的地址和私钥。若没有下载地址文件，可以再次点击的“`下载`”，再次下载钱包地址文件。
-
-然后点击第二步“`下载地址`”，<mark style="color:purple;">为避免中转转账造成资产损失，务必检查中转转账所需地址文件已经保存。最好打开文件检查数据是否保存完整！！！</mark>
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-40-57.png" alt=""><figcaption><p>下载中转地址</p></figcaption></figure>
-
-### 8. 点击“立即转账”
-
-点击“`立即转账`”后，会弹出提示：<mark style="color:purple;">即将开始中转转账，请再次检查中转所需地址已下载，请务必打开已下载的Excel表格，核对地址信息是否完整保存！！！</mark>请确认好后再点击“`继续转账`”。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-45-09.png" alt=""><figcaption><p>确认中转地址下载完整</p></figcaption></figure>
-
-开始交易后，可以实时看到转账的进度。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-06_10-49-18.png" alt=""><figcaption><p>转账进度</p></figcaption></figure>
-
-转账完成会显示最后一次转账的哈希，可以点击哈希值去查看交易。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-24_13-38-25.png" alt=""><figcaption><p>中转转账成功哈希</p></figcaption></figure>
-
-## 常见问题 FAQ
-
-### Q: 中转转账和普通转账有何区别？
-
-**A:** 中转转账通过在发送者和接收者之间插入一组中间钱包，实现多条转账路径，从而提升隐私性，防止链上追踪。
-
-### Q: 我需要为每个中转钱包单独准备SOL吗？
-
-**A:** 不需要，系统自动生成中转钱包并执行转账，但你的手续费钱包需预留足够 SOL 用于支付每一笔转账的手续费。
-
-### Q: 中转过程安全吗？我能控制中转钱包吗？
-
-**A:** 所有中转钱包私钥将提供给用户保存，整个过程在本地或可信环境中执行，GTokenTool 不保留用户密钥，确保安全可控。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

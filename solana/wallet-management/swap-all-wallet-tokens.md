@@ -1,54 +1,80 @@
 ---
-description: 一键卖出钱包内所有代币为 SOL ，省时省力，优化交易体验, 助你高效管理钱包资产。
+description: 一键将钱包内选中的代币卖出为 SOL；服务费按成交收到的 SOL 收取 1%。
 icon: coins
 ---
 
 # Solana一键清仓教程
 
-**GTokenTool**的 **Solana一键清仓**工具主要用于快速清空钱包内所有资产，旨在极端行情下实现资金闪电撤离。该工具具备**全资产扫描、原子化闪兑、极速成交**等特点。其优势在于能规避繁琐的单笔确认，确保在波动的市场中抢先锁定利润或止损。它特别适用于需要快速调配资金、清空僵尸钱包或进行安全防范的 **Solana 投资者及资深玩家**，是资产清算的极致效率利器。
+GTokenTool 的**一键清仓**工具用于扫描钱包持仓，勾选后把代币卖出为 SOL。支持**钱包**（当前连接）与**私钥**两种来源，并可用「自动勾选 ≥ $」按美元价值批量勾选。
 
-## 核心摘要
+平台服务费：按每笔成交收到的 SOL 收取 **1%**，随交易划转；**兑换失败不收费**。原生 SOL 留在原钱包；支持 SPL 与 Token-2022。清仓**不会**自动关闭空代币账户（每个约 0.00204 SOL 租金，需另行[租金回收](rent-withdrawal.md)）。
 
-* **功能定位：**&#x53;olana 链上极速资产清算引擎。支持一键将钱包内繁杂的 SPL 代币全数兑换为 SOL，实现资金的闪电归集。
-* **技术特性：\*全资产深度扫描：**&#x81EA;动识别并罗列钱包内所有持仓，消除手动操作的遗漏风险。
-* **原子化批量闪兑：**&#x901A;过聚合路由指令，将多笔交易合并执行，确保清仓过程的极致上链效率。
-* **极端行情优化：**&#x9488;对波动市场设计的快速成交算法，最大限度规避价格滑点风险。
-* **应用价值：**&#x5728;极端行情下提供闪电止损与获利了结通道，同时也是清理“僵尸钱包”与优化资产结构的高效工具。
-* **目标受众：**&#x9700;要进行高频资金调配的专业投资者、追求极致交易效率的项目方，以及需对钱包进行定期清算的资深玩家。
+## 准备事项
 
-## Solana 一键清仓流程
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），或待清仓钱包的私钥。
+2. 钱包留有足够 SOL 支付网络费与服务费。
+3. 确认要卖出的代币有流动性；无流动性可能导致兑换失败。
+4. 网络选择 **Solana Mainnet**。演示截图可能显示「Connect」而未真正连接，实际请连接并选主网。
 
-一键清仓链接：[https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)
+## 操作步骤
 
-进入一键清仓页面，选择 Main 网络节点，并连接钱包。
+### 1. 打开一键清仓并选择来源
 
-### 1. 卖出当前连接钱包资产
+打开页面：[https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-23_10-34-58.png" alt=""><figcaption><p>卖出当前连接钱包资产</p></figcaption></figure>
+默认「钱包」模式：连接当前钱包后点「刷新列表」。
 
-### 2. 卖出导入钱包资产
+<figure><img src="../../.gitbook/assets/06-swap-all-tokens-form.png" alt="一键清仓钱包模式"><figcaption><p>一键清仓（钱包模式）：自动勾选与代币列表</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-09-23_10-40-14.png" alt=""><figcaption><p>卖出导入钱包资产</p></figcaption></figure>
+若使用「私钥」模式，按提示导入私钥（勿在不可信环境操作）。
 
-## 常见问题 FAQ
+<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="一键清仓私钥模式"><figcaption><p>私钥模式：导入私钥后再刷新列表</p></figcaption></figure>
 
-### Q: **一键清仓会卖出钱包中的所有代币吗？A:** 系统会检测钱包中的代币列表，您可以选择需要清仓的 Token，确认后才会执行卖出操作。
+### 2. 勾选要卖出的代币
 
-### Q: **为什么清仓前需要保留一定数量的 SOL？A:** 每笔交易都需要支付 Gas 费用，同时还需要支付平台服务费，因此钱包中需要保留一定的 SOL 才能完成清仓交易。
+列表显示代币简称、地址、价值与余额。可手动勾选，或设置「自动勾选 ≥ $」后点「勾选」（演示值常见为 1，可按需改）。页面会汇总已选代币数、已选价值、钱包总价值等。
 
-### Q: **如果没有检测到代币怎么办？A:** 可以点击`刷新列表`按钮重新扫描钱包资产。如果仍未检测到，可能是该代币暂未被系统识别或没有可交易流动性。
+{% hint style="warning" %}
+清仓即卖出，存在滑点与成交失败可能。请确认列表无误后再提交；大额建议先小额试一笔。
+{% endhint %}
 
-### Q: **清仓过程中如果交易失败会扣费吗？A:** 如果交易未成功执行，平台不会收取服务费，但链上交易产生的 Gas 费用仍可能产生。
+### 3. 确认并签名
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+核对费用行（**费用: 1%**）后发起交易，在钱包中确认。失败的兑换不收平台服务费，但可能已产生网络费。
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+## 结果与注意事项
+
+* 页面显示成功且 SOL 余额增加，可在 [Solscan](https://solscan.io) 核对。
+* 服务费为成交收到 SOL 的 1%。
+* 空账户不会自动关闭；需要时请使用租金回收。
+
+## 常见问题
+
+### Q: 会强制卖出全部代币吗？
+
+**A:** 不会。需勾选后才会卖出；可用价值阈值批量勾选。
+
+### Q: 为什么要留一些 SOL？
+
+**A:** 支付网络费与 1% 服务费。余额过低可能导致无法提交。
+
+### Q: 列表是空的怎么办？
+
+**A:** 点「刷新列表」。仍为空可能是无持仓、节点延迟，或代币暂不可交易。
+
+### Q: 交易失败会扣服务费吗？
+
+**A:** 兑换失败不收平台服务费；链上 Gas 仍可能产生。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

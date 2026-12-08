@@ -1,94 +1,88 @@
 ---
-description: Solana 靓号钱包生成流程拆解
+description: 本地生成带自定义前缀或后缀的 Solana 靓号钱包地址，不收取服务费。
 icon: wallet
 ---
 
 # Solana靓号钱包生成教程
 
-## 核心摘要
+GTokenTool 的**靓号地址生成**工具在本地碰撞生成带指定前缀和/或后缀的 Solana 地址。可设置是否区分大小写与线程数，适合品牌收款地址或高辨识度展示地址。
 
-* **功能定位：**&#x53;olana 链上个性化地址定制引擎。支持用户通过自定义字符匹配，生成具备特定前缀或后缀的靓号钱包地址（Vanity Address）。
-* **技术特性：\*深度定制化：**&#x652F;持区分大小写及多种字符组合，满足从项目品牌化到个人身份标识的全场景定制需求。
-* **算力优化算法：**&#x91C7;用高性能碰撞算法，大幅缩短复杂靓号的生成耗时，提升计算效率。
-* **私密与安全：**&#x751F;成过程完全基于本地/前端逻辑，确保私钥不经过网络传输，从源头保障资产安全。
-* **应用价值：**&#x663E;著提升品牌辨识度与链上可信度，是项目方官方地址、大额资产存放或社交展示的首选品牌名片。
-* **目标受众：**&#x6CE8;重品牌建设的项目团队、追求个性化标识的资深玩家及需要高辨识度收款地址的机构用户。
+平台服务费为**无**。字符集为 Base58（共 58 个字符），**不含** `0`、`O`、`I`、`l`。
 
-{% hint style="success" %}
-为避免混淆，Solana合约地址不可使用数字"0"，字母大写"O"，字母大写"I"，和字母小写"l"
-{% endhint %}
-
-## 视频演示
+## 视频教程
 
 {% embed url="https://youtu.be/2a9Cm-SX23U" %}
 
-## 如何使用 Solana 靓号钱包生成工具
-
-1. 打开 GTokenTool 靓号地址生成页面
-2. 输入您想要自定义的靓号前缀和后缀
-3. 开始生成靓号，等待输出靓号信息
-4. 保存已生成的私钥，导入其他钱包
-
 ## 准备事项
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/huan-ying-qian-bao-phantom-an-zhuang-jiao-cheng)）
+1. 一台电脑（建议桌面浏览器；线程数越高，占用算力越大）。
+2. 可选：Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)），用于稍后导入生成的私钥。
+3. 本工具**无需连接钱包**。网络选择 **Solana Mainnet** 即可。
+4. 前缀/后缀建议控制在较短位数，位数越长耗时呈指数上升。
 
-## 具体步骤
+## 操作步骤
 
-### 1. 进入页面，选择网络节点
+### 1. 打开靓号生成页面
 
-Solana靓号地址生成：[https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao)
+打开页面：[https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao)
 
-进入GTokenTool创建靓号代币页面，在右上角选择 Main 网络 (无需连接钱包）。
+确认右上角为中文与 **Solana Mainnet**。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-12_11-05-09.png" alt=""><figcaption><p>选择Main网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-vanity-wallet-form.png" alt="靓号地址生成表单"><figcaption><p>Solana 靓号地址生成（前缀 / 后缀 / 大小写 / 线程数）</p></figcaption></figure>
 
-### 2. 输入您想要自定义的靓号前缀和后缀
+### 2. 填写前缀、后缀与选项
+
+* **靓号前缀** / **靓号后缀**：按需填写；可只填其一，也可同时填写（同时填写时需前后缀都匹配）。
+* **是否区分大小写**：默认「否」；需要精确大小写时切换为「是」。
+* **线程数**：可选 1 / 4 / 8 / 16，默认 1。机器性能允许时可提高以加快碰撞。
+
+<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="开启区分大小写"><figcaption><p>将「是否区分大小写」设为「是」</p></figcaption></figure>
 
 {% hint style="warning" %}
-建议自定义 5 位字符以内靓号，避免耗时过久。
+请勿使用 Base58 禁用字符：`0`、`O`、`I`、`l`。自定义位数过长可能导致长时间无法命中。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-12_11-06-19.png" alt=""><figcaption><p>输入前缀和后缀</p></figcaption></figure>
+### 3. 生成并保存私钥
 
-### 3. 开始生成靓号
+点击「生成」，页面会显示已生成数量、速度、难度与预估时间。命中后**立即保存私钥**，再导入 Phantom 等钱包。需要中止时点「停止」。
 
-等待输出靓号信息，<mark style="color:purple;">保存私钥</mark>。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-12_11-07-37.png" alt=""><figcaption><p>生成靓号</p></figcaption></figure>
-
-{% hint style="success" %}
-\*\*安全提醒：\*\*采用最新256位32字节随机种子进行随机生成私钥, 并通过keccak-256生成公钥根据用户设置匹配对应格式地址。无需担心被破解！
+{% hint style="danger" %}
+私钥等同资产控制权。请离线备份，勿截图发到聊天软件；丢失无法找回。靓号地址更显眼，更需严保管。
 {% endhint %}
 
-## 常见问题 FAQ
+## 结果与注意事项
 
-### Q：靓号钱包和普通钱包安全一样吗？
+* 命中后出现目标地址与私钥，即表示生成成功。
+* 服务费为无；导入钱包后的链上操作仍需自备 SOL。
+* 底层安全与普通钱包相同，但靓号更易成为钓鱼/社工目标。
 
-**A：**&#x5E95;层安全完全相同（同一种加密算法），但靓号因显眼，更易成为攻击目标，需更严格保管私钥
+## 常见问题
 
-### Q：生成靓号收费吗？
+### Q: 靓号和普通钱包安全一样吗？
 
-**A：**&#x6B63;规本地生成工具（如 SlerfTools、PandaTool）免费；付费多是第三方代生成或 “秒出” 骗局。
+**A:** 加密算法相同。靓号更显眼，请更严格保管私钥。
 
-### Q：私钥 / 助记词丢了能找回吗？
+### Q: 收费吗？
 
-**A：**&#x4E0D;能！靓号钱包和普通钱包一样，无中心化服务器，私钥 / 助记词丢失 = 资产永久丢失。
+**A:** GTokenTool 本地生成不收取服务费。警惕「秒出靓号」类代生成骗局。
 
-### Q：可以自定义任意字符吗？
+### Q: 可以自定义任意字符吗？
 
-**A：**&#x4E0D;可以，不同链有严格字符限制。Solana：排除 0、O、I、l，其余字母数字可用。
+**A:** 不可以。须符合 Base58，且不能使用 `0`、`O`、`I`、`l`。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 私钥丢了能找回吗？
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+**A:** 不能。无中心化服务保存你的私钥，丢失即永久丢失。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

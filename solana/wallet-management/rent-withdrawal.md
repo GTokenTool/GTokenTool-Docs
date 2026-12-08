@@ -1,102 +1,91 @@
 ---
+description: 关闭当前钱包的代币账户以回收租金；服务费为回收金额的 5%。
 icon: recycle
 ---
 
 # Solana租金回收教程
 
-在 Solana 网络，每个代币和 NFT 都有独立的账户，这些账户需存入一定数量的 SOL 作为租金才能正常使用。通过简单步骤，销毁不需要的 NFT 或代币，快速回收账户租金。
+在 Solana 上，每个代币账户会锁定约 **0.00204 SOL** 租金。GTokenTool 的**租金回收**工具可扫描并关闭空置或不再需要的代币账户，把租金退回钱包。支持 Token-2022。页面提供「当前钱包」与「批量导入钱包」两种模式；批量用法见[批量租金回收教程](rent-bulk-withdrawal.md)。
 
-> <mark style="color:$success;">Solana 租金回收</mark> <mark style="color:$success;">**GAS 费用较低**</mark><mark style="color:$success;">，服务费仅</mark> <mark style="color:$success;">**5%**</mark><mark style="color:$success;">， 分享赚钱还可获得</mark><mark style="color:$success;">**30%**</mark><mark style="color:$success;">服务费。</mark>
+服务费为回收金额的 **5%**（约每账户 **0.0001 SOL**）。钱包余额需大于 **0.001 SOL** 才能回收（用于支付网络费）。
 
-### Solana租金回收视频教程
+## 视频教程
 
 {% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
 
-### 核心摘要
+## 准备事项
 
-* **功能定位：**&#x53;olana 链上闲置资产清算与租金回收引擎。通过销毁（Burn）或关闭（Close）无用的代币账户及 NFT，释放并回收被锁定的 SOL 租金。
-* **技术特性：\*全量扫描识别：**&#x667A;能检索钱包内零余额账户及僵尸 NFT，精准计算可回收的 SOL 总额。
-* **极简交互流程：**&#x6253;破链上复杂指令壁垒，支持一键批量关闭账户，资金瞬时退回主钱包。
-* **经济模型优势：**&#x5168;网极低 GAS 成本，仅收取 5% 极低服务费，并配套 30% 返佣奖励机制。
-* **应用价值：**&#x5B9E;现链上资产的“断舍离”，将无价值的垃圾资产转化为流动性代币，是**提升钱包资金利用率**与清理冗余数据的核心工具。
-* **目标受众：**&#x62E5;有大量空置代币账户的项目方、资深 NFT 收藏家以及希望优化钱包资产结构的 Solana 活跃用户。
+1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）。
+2. 曾接收过代币、存在空置或可关闭账户的钱包。
+3. 钱包留有至少约 **0.001 SOL** 支付网络费。
+4. 网络选择 **Solana Mainnet**。演示截图可能显示「Connect」而未真正连接，实际请连接并选主网。
 
-### 如何使用 Solana 关闭账户，回收租金工具
+## 操作步骤
 
-1. 连接钱包
-2. 等待账户查询信息
-3. 选择要关闭并租金回收的账户
-4. 复核要燃烧并关闭的代币或 NFT 账户
-5. 确认关闭等待租金回收完成
+### 1. 打开租金回收并连接钱包
 
-### 准备事项
+打开页面：[https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
 
-1. 一台电脑或者一部手机
-2. Solana 钱包（[幻影钱包Phantom安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）
-3. 历史接收过代币的钱包
-4. 一些 SOL 用于支付链上 GAS
+选择 **Solana Mainnet**，点击「Connect」。默认在「当前钱包」页签。
 
-### Solana租金回收流程
+<figure><img src="../../.gitbook/assets/04-rent-recovery-form.png" alt="租金回收当前钱包"><figcaption><p>关闭账户-回收 Solana（当前钱包）</p></figcaption></figure>
 
-#### 1. 连接钱包
+### 2. 阅读安全须知并筛选账户
 
-Solana 租金回收：[https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
+务必先打开「安全须知，请先看一遍」：
 
-进入 GTokenTool 租金回收页面，在右上角选择 Main 网络并连接钱包，这里使用测试网演示。
+1. 回收空账户一般无影响，可放心领取对应租金。
+2. **非空账户**回收会先燃烧 Token 或 NFT 再关闭，请确认已无价值。
+3. 回收金额来自关闭账户本身，与账户内代币数量无关（持有 1 个或 10 万个，租金相同）。
+4. 预估金额可能与实际略有差异，以成交为准。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_10-19-27.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="安全须知"><figcaption><p>安全须知弹层</p></figcaption></figure>
 
-#### 2. 等待账户查询信息
+可用筛选「全部 / 空置账号」，再「全选」或逐项勾选。可打开「回收空账户」以同时关闭空置账户。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_10-21-11.png" alt=""><figcaption><p>查询账户信息</p></figcaption></figure>
+### 3. 确认并签名回收
 
-#### 3. 选择要关闭并租金回收的账户
+核对「预计回收」与待关闭账户数后，按页面按钮发起回收，并在钱包中确认。费用行提示为：全网最低服务费，仅 5%。
 
-**常见类型为空置账户和普通代币账户。空置账户：**&#x90FD;是余额为0，没有任何用处的，请放心领取。关闭不会对钱包使用有任何的影响。
-
-**普通代币：**&#x6709;代币的账户会燃烧后回收租金，燃烧过程不可逆，所以一定要确认要关闭的代币账户是否还有价值。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_10-23-52.png" alt=""><figcaption><p>选择要关闭的账户</p></figcaption></figure>
-
-#### 4. 复核要燃烧并关闭的代币或 NFT 账户
-
-燃烧过程不可逆，再次复核要燃烧并关闭的代币和 NFT 账户。
-
-#### 5. 确认关闭等待租金回收完成
-
-如果需要关闭的账户较多，需要统计账户相关信息，还请耐心等待。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_10-24-43.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
-
-租金回收成功后，会有提示显示“回收成功”。
-
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-26_10-24-53.png" alt=""><figcaption><p>回收成功提示</p></figcaption></figure>
-
-{% hint style="warning" %}
-1. 在此页面上标记的任何代币都将被销毁，无法撤销。请确保您选择了正确的子账户!
-2. 回收的SOL是通过关闭存储该代币的帐户来实现的，无论帐户持有1个还是100000个代币，回收金额都是相同的。
-3. 预估可收回金额可能与实际回收的金额有所差异，请以交易执行后的实际结果为准。
+{% hint style="danger" %}
+非空账户一旦燃烧不可撤销。请再次确认列表中没有仍有价值的代币或 NFT。
 {% endhint %}
 
-## 常见问题 FAQ
+### 4. 需要批量多个私钥时
+
+切换到「批量导入钱包」页签（URL 会变为 `rentRecovery?mode=batch`），流程见批量教程。也可从[批量入口](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)进入（会跳转到同一页面的批量模式）。
+
+<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="批量导入钱包页签"><figcaption><p>同一页面的「批量导入钱包」模式</p></figcaption></figure>
+
+## 结果与注意事项
+
+* 页面提示回收成功，且钱包 SOL 增加，可在 [Solscan](https://solscan.io) 核对交易。
+* 每个关闭账户约返还 **0.00204 SOL**，其中约 5% 为服务费。
+* USDC 等规则以批量模式页面提示为准；当前钱包模式请以列表可选账户为准。
+
+## 常见问题
 
 ### Q: Solana 账户租金是什么？
 
-**A:** 在 Solana 网络，每个代币和 NFT 都有独立的账户，这些账户需存入一定数量的 SOL 作为租金才能正常使用。
+**A:** 每个代币账户需锁定一定 SOL 才能存续；关闭账户后，该租金可退回。
 
-### Q; 如何回收租金？
+### Q: 空账户和非空账户有什么区别？
 
-**A:** 如需关闭 Solana 账户，请先清空账户内所有剩余的代币或 NFT。关闭后，用作租金的 SOL 将退还给你。
+**A:** 空账户余额为 0，关闭即可取回租金。非空账户会先销毁余额再关闭，过程不可逆。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 为什么提示余额不足？
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+**A:** 钱包需大于约 0.001 SOL 以支付网络费。可先转入少量 SOL 再试。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
