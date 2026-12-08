@@ -1,46 +1,70 @@
 ---
-description: Call GTokenTool Binance bundle endpoint with txs and maxBlockNumber.
+description: >-
+  دمج واجهة Bundle الخاصة بـ Binance/BSC من GTokenTool—مشابهة لـ Jito على
+  Solana، مضادة لـ MEV عبر tip، و0.001 BNB لكل هاش.
 icon: book
 ---
 
 # دليل تكامل خدمة Bundle Binance
 
-GTokenTool provides a bundling service similar to Jito on Solana. Attach a tip, send a bundle, reduce sandwich-bot risk. Each hash costs 0.001 BNB.
+توفر GTokenTool خدمة مشابهة لـ Jito على Solana. يكفي إضافة tip لحزم المعاملات والمساعدة في منع بوتات الساندويتش. تكلفة كل هاش 0.001 BNB فقط. فيما يلي دليل الاستخدام التفصيلي.
 
-## قبل البدء
+## معاملات الطلب
 
-1. Wallet that can sign raw transactions on BNB Chain.
-2. Enough BNB for the tip (0.001 BNB per transaction in the bundle) plus gas.
-3. Fee address: `0x3Dc20503e9E423201685AeE8687c94b6C4f8D846`.
+بسّطنا جسم الطلب. لإرسال معاملة bundle تحتاج إلى معاملين فقط—بسيط وسريع.
 
-## المعاملات
+يمكن أن يحتوي `txs` على ما يصل إلى 50 بيانات وصفية للمعاملات.
 
-Endpoint: https://bundle.gtokentool.com/sendBundleWithoutKey
+يمكن ضبط `maxBlockNumber` بحد أقصى 100 كتلة بعد الكتلة الحالية، ولا يجوز أن يكون أصغر من الكتلة الحالية.
 
-| Parameter      | Required | Type      | Notes                                               |
-| -------------- | -------- | --------- | --------------------------------------------------- |
-| txs            | Yes      | \[]string | Signed raw txs; first pays the fee (0.001 BNB / tx) |
-| maxBlockNumber | Yes      | uint64    | At most 100 blocks ahead                            |
+عنوان الطلب: https://bundle.gtokentool.com/sendBundleWithoutKey
 
-## الخطوات
+| المعامل        | مطلوب | التنسيق   | مثال                      | ملاحظات                                                                                                                                                                 |
+| -------------- | ----- | --------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| txs            | نعم   | string\[] | \["SIGNED\_RAW\_TX\_HEX"] | بيانات وصفية لمعاملات raw tx الموقَّعة ملاحظة: يجب أن تحول أول raw tx إلى عنواننا. السعر 0.001 BNB لكل معاملة. عنوان الرسوم: 0x3Dc20503e9E423201685AeE8687c94b6C4f8D846 |
+| maxBlockNumber | نعم   | uint64    | 39177941                  | أقصى رقم كتلة يبقى فيه هذا الـ bundle صالحًا                                                                                                                            |
 
-1. Sign the tip first.
-2. Append the remaining raw transactions (max 50).
-3. Set maxBlockNumber.
-4. POST to the endpoint.
+### مثال الطلب <a href="#qing-qiu-shi-li" id="qing-qiu-shi-li"></a>
 
-API integration page; no product UI screenshots.
+**Raw Bundle**
 
-## التواصل مع GTokenTool
+```
+{
+  "txs": ["SIGNED_RAW_TX_HEX"],
+  "maxBlockNumber": 39177941
+}
+```
 
-* **مجتمع Telegram**: [انضم إلى المجموعة الرسمية](https://t.me/gtokentool)
-* **Twitter (X)**: [تابع التحديثات](https://x.com/gtokentool)
-* **التوثيق**: [اقرأ على GitBook](https://docs.gtokentool.com/ar)
-* **مفتوح المصدر**: [GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **دروس الفيديو**: [قناة YouTube](https://www.youtube.com/@GTokenTool)
+أرسل هذا JSON إلى عنوان الطلب أعلاه مع `Content-Type: application/json`.
 
-> **تحذير من المخاطر وإخلاء المسؤولية**
+### مثال الاستجابة <a href="#fan-hui-shi-li" id="fan-hui-shi-li"></a>
+
+**نجاح**
+
+```
+{"jsonrpc":"2.0","id":1,"result": "0x11111111..."}
+```
+
+**خطأ**
+
+```
+{"jsonrpc":"2.0","id":1,"jsonerror":{"code":-38000,"message":"nonce too low"}}
+```
+
+1.سؤال شائع: ظهور `nonce too low`
+
+السبب: عند استخدام عنوان واحد لعدة خدمات ربط معًا (مثل approve + شراء)، تحتاج كل معاملة إلى nonce مختلف.
+
+### 🤝 تواصل مع GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **💬 مجتمع Telegram**: [انضم إلى المجموعة الرسمية](https://t.me/gtokentool)
+* **🐦 Twitter (X)**: [تابعنا لآخر التحديثات](https://x.com/gtokentool)
+* **📚 الوثائق الرسمية**: [عرض وثائق GitBook](https://docs.gtokentool.com/ar)
+* **💻 المصدر المفتوح**: [مستودع GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **📺 دروس فيديو**: [اشترك في YouTube](https://www.youtube.com/@GTokenTool)
+
+> ⚠️ تنويه بالمخاطر وإخلاء المسؤولية
 >
-> يحق لـ GTokenTool تعديل هذا الإشعار أو تغييره أو سحبه في أي وقت ولأي سبب دون إشعار مسبق.
+> تحتفظ GTokenTool بالحق في تعديل هذا الإعلان أو تغييره أو إلغائه في أي وقت وفق تقديرها المطلق ولأي سبب دون إشعار مسبق.
 >
-> المعلومات أعلاه للاطلاع فقط. لا يوصي GTokenTool بأي أصل افتراضي أو منتج أو عرض ترويجي على هذه المنصة ولا يضمنه. أسعار الأصول الافتراضية شديدة التقلب، والتداول ينطوي على مخاطر كبيرة. **استثمر بحذر.**
+> المعلومات أعلاه للرجوع فقط. لا توصي GTokenTool بأي أصول افتراضية أو منتجات أو عروض ترويجية على هذه المنصة ولا تضمنها. أسعار الأصول الافتراضية شديدة التقلب، والاستثمار والتداول ينطويان على مخاطر كبيرة. **استثمر بحذر.**
