@@ -52,7 +52,7 @@
     * [Pump verkoop & bundle-aankoop](solana/pump/pump-verkoop-and-bundle-aankoop.md)
     * [Pump migratie & aankoop](solana/pump/pump-migratie-and-aankoop.md)
   * [Batchtools](solana/batchtools/README.md)
-    * [Batchtransfer](solana/batchtools/batchtransfer.md)
+    * [Solana batchtransfer-handleiding](solana/batchtools/transfer-token.md)
     * [Multi-naar-multi-transfer](solana/batchtools/multi-naar-multi-transfer.md)
     * [Batchverzameling](solana/batchtools/batchverzameling.md)
   * [Walletbeheer](solana/walletbeheer/README.md)
