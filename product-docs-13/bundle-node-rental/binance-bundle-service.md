@@ -1,46 +1,70 @@
 ---
-description: Call GTokenTool Binance bundle endpoint with txs and maxBlockNumber.
+description: >-
+  GTokenTool की Binance/BSC Bundle API एकीकृत करें—Solana पर Jito जैसा
+  tip-आधारित anti-MEV, प्रति hash 0.001 BNB।
 icon: book
 ---
 
 # Binance Bundle एकीकरण गाइड
 
-GTokenTool provides a bundling service similar to Jito on Solana. Attach a tip, send a bundle, reduce sandwich-bot risk. Each hash costs 0.001 BNB.
+GTokenTool, Solana के Jito जैसा सेवा प्रदान करता है। Tip जोड़कर आप लेनदेन को bundle कर सकते हैं और sandwich बॉट्स से बचाव में मदद ले सकते हैं। प्रति hash केवल 0.001 BNB लगता है। नीचे विस्तृत उपयोग गाइड है।
 
-## शुरू करने से पहले
+## अनुरोध पैरामीटर
 
-1. Wallet that can sign raw transactions on BNB Chain.
-2. Enough BNB for the tip (0.001 BNB per transaction in the bundle) plus gas.
-3. Fee address: `0x3Dc20503e9E423201685AeE8687c94b6C4f8D846`.
+हमने अनुरोध बॉडी को सरल बना दिया है। Bundle लेनदेन भेजने के लिए केवल दो पैरामीटर चाहिए—सरल और तेज़।
 
-## पैरामीटर
+`txs` में अधिकतम 50 लेनदेन मेटाडेटा हो सकते हैं।
 
-Endpoint: https://bundle.gtokentool.com/sendBundleWithoutKey
+`maxBlockNumber` वर्तमान ब्लॉक के बाद अधिकतम 100 ब्लॉक तक सेट हो सकता है, और वर्तमान ब्लॉक से छोटा नहीं होना चाहिए।
 
-| Parameter      | Required | Type      | Notes                                               |
-| -------------- | -------- | --------- | --------------------------------------------------- |
-| txs            | Yes      | \[]string | Signed raw txs; first pays the fee (0.001 BNB / tx) |
-| maxBlockNumber | Yes      | uint64    | At most 100 blocks ahead                            |
+अनुरोध पता: https://bundle.gtokentool.com/sendBundleWithoutKey
 
-## चरण
+| पैरामीटर       | आवश्यक | प्रारूप   | उदाहरण                    | टिप्पणी                                                                                                                                                      |
+| -------------- | ------ | --------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| txs            | हाँ    | string\[] | \["SIGNED\_RAW\_TX\_HEX"] | हस्ताक्षरित raw tx मेटाडेटा नोट: पहली raw tx हमारे पते पर ट्रांसफर होनी चाहिए। प्रति लेनदेन 0.001 BNB। शुल्क पता: 0x3Dc20503e9E423201685AeE8687c94b6C4f8D846 |
+| maxBlockNumber | हाँ    | uint64    | 39177941                  | अधिकतम ब्लॉक नंबर जिस तक यह bundle वैध रहता है                                                                                                               |
 
-1. Sign the tip first.
-2. Append the remaining raw transactions (max 50).
-3. Set maxBlockNumber.
-4. POST to the endpoint.
+### अनुरोध उदाहरण <a href="#qing-qiu-shi-li" id="qing-qiu-shi-li"></a>
 
-API integration page; no product UI screenshots.
+**Raw Bundle**
 
-## GTokenTool से जुड़ें
+```
+{
+  "txs": ["SIGNED_RAW_TX_HEX"],
+  "maxBlockNumber": 39177941
+}
+```
 
-* **Telegram समुदाय**: [आधिकारिक ग्रुप जॉइन करें](https://t.me/gtokentool)
-* **Twitter (X)**: [अपडेट फ़ॉलो करें](https://x.com/gtokentool)
-* **दस्तावेज़**: [GitBook पर पढ़ें](https://docs.gtokentool.com/hi)
-* **ओपन सोर्स**: [GitHub](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **वीडियो ट्यूटोरियल**: [YouTube चैनल](https://www.youtube.com/@GTokenTool)
+इस JSON को ऊपर दिए गए endpoint पर `Content-Type: application/json` के साथ भेजें।
 
-> **जोखिम चेतावनी और अस्वीकरण**
+### प्रतिक्रिया उदाहरण <a href="#fan-hui-shi-li" id="fan-hui-shi-li"></a>
+
+**सफल**
+
+```
+{"jsonrpc":"2.0","id":1,"result": "0x11111111..."}
+```
+
+**त्रुटि**
+
+```
+{"jsonrpc":"2.0","id":1,"jsonerror":{"code":-38000,"message":"nonce too low"}}
+```
+
+1.अक्सर पूछे जाने वाले प्रश्न: `nonce too low` संदेश
+
+कारण: जब एक ही पता कई binding सेवाओं को साथ उपयोग करता है (जैसे approve + खरीद), प्रत्येक लेनदेन के लिए अलग nonce चाहिए।
+
+### 🤝 GTokenTool से जुड़ें <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+
+* **💬 Telegram समुदाय**: [आधिकारिक समूह में शामिल हों](https://t.me/gtokentool)
+* **🐦 Twitter (X)**: [अपडेट के लिए फ़ॉलो करें](https://x.com/gtokentool)
+* **📚 आधिकारिक दस्तावेज़**: [GitBook दस्तावेज़ देखें](https://docs.gtokentool.com/hi)
+* **💻 ओपन सोर्स**: [GitHub रिपॉज़िटरी](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **📺 वीडियो ट्यूटोरियल**: [YouTube सब्सक्राइब करें](https://www.youtube.com/@GTokenTool)
+
+> ⚠️ जोखिम सूचना और अस्वीकरण
 >
-> GTokenTool बिना पूर्व सूचना के किसी भी समय, किसी भी कारण से इस नोटिस को बदलने, संशोधित करने या वापस लेने का अधिकार रखता है।
+> GTokenTool इस सूचना को किसी भी कारण से, बिना पूर्व सूचना के, अपने पूर्ण विवेक से कभी भी संशोधित, परिवर्तित या रद्द करने का अधिकार सुरक्षित रखता है।
 >
-> ऊपर दी गई जानकारी केवल संदर्भ के लिए है। GTokenTool इस प्लेटफ़ॉर्म पर किसी भी वर्चुअल एसेट, प्रोडक्ट या प्रमोशन की सिफ़ारिश या गारंटी नहीं करता। वर्चुअल एसेट की कीमतें बहुत अस्थिर होती हैं और ट्रेडिंग में बड़ा जोखिम है। **सावधानी से निवेश करें।**
+> उपरोक्त जानकारी केवल संदर्भ के लिए है। GTokenTool इस प्लेटफ़ॉर्म पर किसी भी वर्चुअल एसेट, उत्पाद या प्रचार की अनुशंसा या गारंटी नहीं करता। वर्चुअल एसेट की कीमतें अत्यधिक अस्थिर हैं और निवेश/ट्रेडिंग में बड़ा जोखिम है। **सावधानी से निवेश करें।**
