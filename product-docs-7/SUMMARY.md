@@ -52,7 +52,7 @@
     * [بيع وشراء مجمّع على Pump](solana/pump/bya-wshraa-mjm-a-ala-pump.md)
     * [ترحيل وشراء على Pump](solana/pump/trhyl-wshraa-ala-pump.md)
   * [أدوات مجمّعة](solana/adwat-mjm-ah/README.md)
-    * [تحويل مجمّع](solana/adwat-mjm-ah/thwyl-mjm-a.md)
+    * [دليل التحويل الجماعي على Solana](solana/adwat-mjm-ah/transfer-token.md)
     * [تحويل متعدد إلى متعدد](solana/adwat-mjm-ah/thwyl-mtadd-ila-mtadd.md)
     * [تجميع مجمّع](solana/adwat-mjm-ah/tjmya-mjm-a.md)
   * [إدارة المحافظ](solana/idarh-almhafz/README.md)
