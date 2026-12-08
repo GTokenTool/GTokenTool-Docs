@@ -52,7 +52,7 @@
     * [Pump Verkauf & Bundle-Kauf](solana/pump/pump-verkauf-and-bundle-kauf.md)
     * [Pump Migration & Kauf](solana/pump/pump-migration-and-kauf.md)
   * [Batch-Tools](solana/batch-tools/README.md)
-    * [Batch-Transfer](solana/batch-tools/batch-transfer.md)
+    * [Solana-Sammeltransfer-Tutorial](solana/batch-tools/transfer-token.md)
     * [Multi-zu-Multi-Transfer](solana/batch-tools/multi-zu-multi-transfer.md)
     * [Batch-Sammlung](solana/batch-tools/batch-sammlung.md)
   * [Wallet-Verwaltung](solana/wallet-verwaltung/README.md)
