@@ -4,4 +4,4 @@ icon: book
 
 # 幣安捆綁服務使用對接教學
 
-結構同步佔位。
+Placeholder — TOC synced from Simplified Chinese.

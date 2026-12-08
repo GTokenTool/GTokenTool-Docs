@@ -12,6 +12,7 @@
 * [捆綁節點租借](bundle-node-rental/README.md)
   * [幣安捆綁服務使用對接教學](bundle-node-rental/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-xue.md)
   * [幣安捆綁服務使用對接教學](bundle-node-rental/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-xue-1.md)
+  * [幣安捆綁服務使用對接教學](bundle-node-rental/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-xue-2.md)
 * [Solana](solana/README.md)
   * [創建代幣](solana/chuang-jian-dai-bi/README.md)
     * [Solana 一鍵發幣教學（可生成靓號）](solana/chuang-jian-dai-bi/token-creation.md)
