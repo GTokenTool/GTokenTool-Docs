@@ -1,0 +1,112 @@
+---
+icon: hexagon-vertical-nft
+---
+
+# Solana पर NFT कैसे बनाएँ
+
+This guide walks through GTokenTool’s Solana create-token page in order: connect a wallet, choose NFT mode, upload an image, fill metadata, set authorities, and confirm. Each step includes a UI screenshot for first-time users.
+
+This is the same feature as [Solana NFT निर्माण गाइड](mint-nft.md), which also includes a video walkthrough.
+
+## Before you start
+
+1. A Solana wallet ([Phantom wallet installation](https://docs.gtokentool.com/en/solana/extra-guides/phantom-wallet-installation)).
+2. Platform service fee is 0.05 SOL. With account rent and network fees, the wallet needs more than 0.05 SOL — trust the amount shown before you submit.
+3. A working VPN/accelerator so the network stays reliable.
+4. The NFT image (uploaded as the Logo) and related metadata.
+5. On mobile, use Phantom or OKX Web3 wallet — not TokenPocket. TP cannot upload a Logo.
+
+## चरण
+
+### 1. Connect Phantom
+
+Open the create-token page: [https://sol.gtokentool.com/hi/Token/createToken](https://sol.gtokentool.com/hi/Token/createToken), click **Connect wallet**, and select **Main** (mainnet). Screenshots may show a test network; use Main for a real mint.
+
+After you click **Connect wallet**, pick **Phantom** and approve in the wallet. The wallet needs enough SOL for the 0.05 SOL service fee plus rent and network fees — use the amount shown before submit.
+
+When connected, your wallet address appears in the top-right corner.
+
+### 2. Choose NFT mode
+
+Open the **Token mode** dropdown and select **NFT**. The form switches to NFT fields.
+
+### 3. Upload the NFT image
+
+Click the Logo area and choose the image. Recommended size is 1000×1000 pixels; png, jpg, and gif are supported. If upload fails, switch networks and retry. After a successful upload, the image and filename appear in the upload area.
+
+### 4. Fill NFT details
+
+**NFT name**: up to 32 characters.
+
+**NFT symbol**: up to 10 characters.
+
+**NFT description**: a short intro for this NFT.
+
+### 5. Optional fields
+
+All of the following are optional — leave blank if you do not need them:
+
+**Website**: project site URL.
+
+**Telegram**: Telegram link.
+
+**Twitter**: Twitter (X) link.
+
+**Discord**: Discord link.
+
+**Tags**: up to 5. Enter a tag and click **Add**; remove any tag you do not want.
+
+### 6. Advanced options (optional)
+
+Turn on **Advanced options** to decide whether to revoke authorities at creation:
+
+**Revoke update authority**: after revoke you cannot change NFT metadata (name, symbol, image, and so on).
+
+**Revoke freeze authority**: after revoke you cannot freeze holders’ token accounts.
+
+### 7. Click Confirm to finish
+
+Review everything, click **Confirm**, and approve payment in the wallet popup. On success, a **Token created successfully** dialog shows the mint address — copy it if needed.
+
+## परिणामs and notes
+
+* The success dialog with a mint address means the NFT was created. Look it up on [Solscan](https://solscan.io).
+* Revoked authorities cannot be restored — decide before you create.
+* If the wallet does not show the image or name yet, metadata is often delayed; check a block explorer first.
+
+## Connect with GTokenTool <a href="#connect-gtokentool" id="connect-gtokentool"></a>
+
+* **Telegram community**: [Join the official group](https://t.me/gtokentool)
+* **Twitter (X)**: [Follow the latest updates](https://x.com/gtokentool)
+* **Official docs**: [Browse the GitBook docs](https://docs.gtokentool.com/)
+* **Open source**: [Visit the GitHub repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **Video tutorials**: [Subscribe on YouTube](https://www.youtube.com/@GTokenTool)
+
+<figure><img src="../../.gitbook/assets/hi-cRbPihsMw9XvavVNBGSk-snip.png" alt=""><figcaption><p>点击连接钱包并选择网络</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-gKjmpbHvI8fbjJsWkc1p-snip.png" alt=""><figcaption><p>选择幻影钱包</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-dytbdseDabQevKWQbAhv-snip.png" alt=""><figcaption><p>右上角显示钱包地址</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-zAlpw7rDpKRSm0iQdYdz-snip.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-wrMmMClitzUZ1pAs0Kh7-snip.png" alt=""><figcaption><p>上传NFT图片</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-y69TkTOGYnVhd6lrv95M-snip.png" alt=""><figcaption><p>填写NFT信息</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-vxx2lmk7SbG7gLA4c937-snip.png" alt=""><figcaption><p>填写选填信息</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-dWrgCZsTwhsugUuSLrbl-snip.png" alt=""><figcaption><p>高级选项</p></figcaption></figure>
+
+<figure><img src="../../.gitbook/assets/hi-4yzBgpgyzv6qlZgq9Ele-snip.png" alt=""><figcaption><p>创建成功，显示合约地址</p></figcaption></figure>
+
+## GTokenTool से जुड़ें
+
+* **Telegram**: [ग्रुप जॉइन करें](https://t.me/gtokentool)
+* **Twitter (X)**: [फॉलो करें](https://x.com/gtokentool)
+* **दस्तावेज़**: [docs.gtokentool.com](https://docs.gtokentool.com/)
+* **YouTube**: [GTokenTool चैनल](https://www.youtube.com/@GTokenTool)
+
+> **जोखिम अस्वीकरण**
+>
+> जानकारी केवल संदर्भ के लिए है। GTokenTool किसी संपत्ति की सिफारिश या गारंटी नहीं करता। कीमतें अस्थिर हैं — सावधानी से निवेश करें।
