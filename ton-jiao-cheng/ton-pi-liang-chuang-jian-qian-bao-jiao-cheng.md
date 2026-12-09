@@ -24,23 +24,21 @@ icon: wallet
 
 页面不需要连接钱包，填数量即可生成。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-2026-12.png" alt="批量创建钱包"><figcaption><p>批量创建钱包：输入数量后生成或导出</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="钱包生成器"><figcaption><p>钱包生成器入口</p></figcaption></figure>
 
 ### 2. 填写生成数量
 
 在「输入数量」里填要生成的钱包个数。没有 500 上限；数量越大生成时间越长。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="输入生成数量"><figcaption><p>输入数量，例如 3 个</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="输入生成数量"><figcaption><p>在输入框填数量（红框）</p></figcaption></figure>
 
 ### 3. 点击生成钱包
 
 点「生成钱包」后，页面会显示「生成中 x / 总数」和进度条，表格每 25 个更新一次。生成过程中可以随时点「停止」，已经生成的钱包会保留。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="生成进度"><figcaption><p>生成中显示进度，可随时停止（助记词已打码）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="生成进度"><figcaption><p>红框：进度和「停止」按钮；下方是已生成的钱包</p></figcaption></figure>
 
-全部生成完后，表格会列出每个钱包的地址和私钥（助记词）；截图里的助记词已打码。
-
-<figure><img src="../.gitbook/assets/ton-batch-wallets-generated-2026-12.png" alt="生成结果"><figcaption><p>生成完成：地址和私钥（截图已打码）</p></figcaption></figure>
+生成完成后，表格会列出每个钱包的地址和私钥（助记词），下一步导出 Excel。
 
 ### 4. 导出 Excel 并离线保存
 
@@ -48,7 +46,7 @@ icon: wallet
 
 如果准备生成下一批，先导出当前这批；新一批会替换当前表格，不会累加。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="导出 Excel"><figcaption><p>点「导出 Excel」导出整份钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="导出 Excel"><figcaption><p>红框：生成完成后点「导出 Excel」</p></figcaption></figure>
 
 ## 结果与注意事项
 

@@ -24,7 +24,7 @@ icon: clock-rotate-left
 
 批量归集不需要连接主钱包：资产来自下面粘贴的钱包，目标地址单独填写。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-2026-12.png" alt="批量归集页"><figcaption><p>批量归集：归集设置、费用和来源钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="归集设置"><figcaption><p>归集设置入口</p></figcaption></figure>
 
 ### 2. 设置归集目标
 
@@ -35,17 +35,17 @@ icon: clock-rotate-left
 
 归集 TON 时，平台服务费和网络 Gas 会从来源钱包里扣除；全额归集时最后一笔会带走剩余余额，因此来源钱包最终余额为 0。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="设置归集目标"><figcaption><p>填写归集地址，选择归集 TON 或 Jetton</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="设置归集目标"><figcaption><p>红框：填写归集地址</p></figcaption></figure>
 
 ### 3. 导入来源钱包
 
 在「导入来源钱包」里粘贴助记词或私钥，一行一个。密钥只保留在当前页面内存中，用于本地签名，不上传、不落盘、不发往任何服务器。
 
-导入后页面会显示「已识别 N 个钱包」和「可执行 N 个钱包」，并逐个列出地址、钱包版本和余额。截图里的助记词已打码。
+导入后页面会显示「已识别 N 个钱包」和「可执行 N 个钱包」，并逐个列出地址、钱包版本和余额。截图只截了识别结果和钱包列表，不展示助记词。
 
 新生成的钱包可能显示「未激活」：首次归集会自动部署并激活钱包，钱包里需要留够首次部署和 Gas 的 TON，页面会提示最低余额。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="导入来源钱包"><figcaption><p>导入后显示识别数量、可执行数量和每个钱包的余额</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="导入来源钱包"><figcaption><p>红框：已识别/可执行数量；下方是钱包列表</p></figcaption></figure>
 
 ### 4. 核对费用并开始归集
 
@@ -55,7 +55,7 @@ icon: clock-rotate-left
 
 确认目标地址、可执行钱包数量和服务费合计无误后，点击「开始归集」。工具会逐个钱包签名并发送，完成后页面会显示每个钱包的结果。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="开始归集"><figcaption><p>核对费用后点「开始归集」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="开始归集"><figcaption><p>红框：核对上方费用后点「开始归集」</p></figcaption></figure>
 
 ## 结果与注意事项
 

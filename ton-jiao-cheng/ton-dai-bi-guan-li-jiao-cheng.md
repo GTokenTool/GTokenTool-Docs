@@ -33,7 +33,7 @@ icon: coins
 
 代币详情页会显示代币名称、简称、总供应量、持币地址数、精度、管理员地址和元数据状态。管理员还会看到「增发」「编辑代币」「放弃所有权」等入口；右侧「我的钱包」可以直接转账。
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="代币详情页"><figcaption><p>代币详情：管理员操作、代币信息和转账入口</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="代币详情页"><figcaption><p>红框：增发、编辑代币、放弃所有权</p></figcaption></figure>
 
 ### 4. 转账
 
@@ -43,6 +43,8 @@ icon: coins
 * **转账金额**：按代币精度填写，页面会显示可用余额。
 
 点击「转账」，在 Tonkeeper 中确认交易。转账只收链上 Gas，平台不额外收费。
+
+<figure><img src="../.gitbook/assets/ton-manage-transfer-2026-12.png" alt="代币转账"><figcaption><p>红框：收款地址和转账金额，确认后点「转账」</p></figcaption></figure>
 
 ### 5. 管理员操作
 
