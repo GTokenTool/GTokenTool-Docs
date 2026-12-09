@@ -29,17 +29,20 @@ GTokenTool 的 Sui 市值机器人用批量钱包按设定间隔自动买入、�
 
 进入页面后，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-market-overview.png" alt="市值机器人页面"><figcaption><p>市值机器人：代币对、模式、机器人钱包与运行日志</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择代币对
 
+<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="代币对"><figcaption><p>代币对：基础代币与目标代币</p></figcaption></figure>
+
+
 **基础代币（价值币）：**&#x70B9;击基础代币区域，在弹窗中选择 SUI、USDC 或 USDT：
 
-<figure><img src="../.gitbook/assets/sui-market-base.png" alt="选择基础代币"><figcaption><p>选择基础代币：SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="选择基础代币"><figcaption><p>基础代币：SUI / USDC / USDT</p></figcaption></figure>
 
 **目标代币：**&#x70B9;击目标代币区域，在弹窗中输入完整的 Sui 代币类型（格式 `0x…::module::SYMBOL`，例如 `0x0eab…369c::echo::ECHO`），搜索后选择。需要先连接钱包才能搜索链上代币。
 
-<figure><img src="../.gitbook/assets/sui-market-target.png" alt="选择目标代币"><figcaption><p>选择目标代币：输入完整代币类型后搜索</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="选择目标代币"><figcaption><p>目标代币：输入完整代币类型后搜索</p></figcaption></figure>
 
 ### 3. 选择模式并设置参数
 
@@ -67,11 +70,13 @@ GTokenTool 的 Sui 市值机器人用批量钱包按设定间隔自动买入、�
 * 导入后可「刷新钱包」更新余额、「全部删除」清空；
 * 只有勾选的钱包会参与交易。
 
-<figure><img src="../.gitbook/assets/sui-market-wallet.png" alt="机器人钱包"><figcaption><p>机器人钱包：导入钱包并勾选参与交易</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="机器人钱包"><figcaption><p>机器人钱包：导入钱包并勾选参与交易</p></figcaption></figure>
 
 ### 5. 开始运行
 
 回到「市值机器人」标签，勾选钱包后点击「开始」，运行日志会实时输出；需要停止时点「停止」。每次运行会保存一条运行记录。
+
+<figure><img src="../.gitbook/assets/sui-market-log.png" alt="运行日志"><figcaption><p>运行日志：开始 / 停止、日志与当前价格</p></figcaption></figure>
 
 ## 结果与注意事项
 
