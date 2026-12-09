@@ -1,124 +1,126 @@
 ---
-description: 非常好用的Sui生态钱包Suiet
+description: Suiet 钱包安装与使用：创建、导入、导出私钥。
 icon: circle-down
 ---
 
 # Suiet钱包安装教程
 
-Suiet 钱包是Sui生态最大的去中心化开源钱包，由第三方开发。和官方钱包相比，这个钱包的使用体验更好、100%开源、默认具备加密隐私服务等优势，但是目前该钱包只要浏览器插件版本的，没有应用程序App。
+Suiet 是 Sui 生态中使用较广的去中心化开源钱包，由第三方开发。相比官方钱包，它的使用体验更好、代码 100% 开源，并默认提供加密隐私能力；目前只提供浏览器插件版，没有独立 App。
 
-如果大家觉得Sui Wallet钱包不好用，GTokenTool也推荐各位使用Suiet钱包。
+如果觉得 Sui Wallet 不好用，GTokenTool 也推荐使用 Suiet 钱包。
 
-## 一、安装Suiet钱包插件 <a href="#yi-an-zhuang-suiet-qian-bao-cha-jian" id="yi-an-zhuang-suiet-qian-bao-cha-jian"></a>
+## 视频教程
 
-首先，我们先找到Suiet的官网：[https://suiet.app](https://suiet.app) ，在首页那里点击谷歌浏览器的图标。
+{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
+
+## 准备事项
+
+1. 使用 Chrome 或基于 Chromium 的浏览器（Edge 等）。
+2. 能正常访问 Chrome 应用商店的网络环境。
+3. 准备好纸笔或离线工具备份助记词，不要截图、不要发到聊天工具。
+
+## 操作步骤
+
+### 1. 安装 Suiet 钱包插件
+
+打开 Suiet 官网：[https://suiet.app](https://suiet.app)，在首页点击谷歌浏览器的图标。
 
 <figure><img src="../.gitbook/assets/1 (14).png" alt=""><figcaption><p>点击谷歌浏览器图标</p></figcaption></figure>
 
-然后会跳转到谷歌应用商店：[https://chromewebstore.google.com/detail/Suiet%20%7C%20Sui%20Wallet/khpkpbbcccdmmclmpigdgddabeilkdpd](https://chromewebstore.google.com/detail/Suiet%20|%20Sui%20Wallet/khpkpbbcccdmmclmpigdgddabeilkdpd)，点击添加至Chrome。
+跳转到 Chrome 应用商店后，点击「添加至 Chrome」：
 
 <figure><img src="../.gitbook/assets/2 (11).png" alt=""><figcaption><p>点击添加至Chrome</p></figcaption></figure>
 
-之后弹出提示，让你添加扩展程序，点击即可。
+在弹出的提示中确认添加扩展程序：
 
 <figure><img src="../.gitbook/assets/3 (10).png" alt=""><figcaption><p>添加扩展程序</p></figcaption></figure>
 
-等待大概20秒钟，钱包插件就会自动安装完成。我们通过谷歌浏览器右上角，可以找到相应的Suiet钱包。
+等待约 20 秒安装完成，在浏览器右上角的扩展栏可以找到 Suiet：
 
 <figure><img src="../.gitbook/assets/4 (8).png" alt=""><figcaption><p>点击插件栏</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/5 (8).png" alt="" width="466"><figcaption><p>找到Suiet钱包</p></figcaption></figure>
 
-## 二、创建Suiet钱包
+### 2. 创建 Suiet 钱包
 
-当我们打开Suiet钱包时，会弹出这样一个页面。
+打开 Suiet 钱包，首页提供两个入口：`Create New`（创建新钱包）与 `Import Wallet`（导入已有钱包）。
 
 <figure><img src="../.gitbook/assets/6 (7).png" alt=""><figcaption><p>打开Suiet钱包</p></figcaption></figure>
 
-* Create New：指的就是创建一个新的钱包。
-* Import Wallet：导入已有钱包。
-
-### 1、创建新钱包
-
-当我们点击Create New的时候，会弹出一个密码配置的页面，我们需要填入密码。
+点击 `Create New`，先设置解锁密码：
 
 <figure><img src="../.gitbook/assets/7 (4).png" alt=""><figcaption><p>密码配置</p></figcaption></figure>
 
-填入好密码之后，点击下一步，进行钱包的备份，并复制钱包助记词。
+下一步备份并复制助记词，妥善保存到离线位置：
 
 <figure><img src="../.gitbook/assets/8 (3).png" alt=""><figcaption><p>备份和复制</p></figcaption></figure>
 
-确定将助记词复制到本地存储，且不会丢失后，我们点击“Yes”，进入下一步。
+确认助记词已保存后点击 `Yes`：
 
 <figure><img src="../.gitbook/assets/9 (3).png" alt=""><figcaption><p>确认并创建钱包</p></figcaption></figure>
 
-这个步骤主要是要求我们确认助记词是否牢记，他会随机给出两个空格，让你填写每个位置相应的单词。助记词的单词都是按照顺序排列的，把相应的单词填入空格中，点击确认即可。
-
-然后，我们就能看到自己的钱包主页了。
+页面会随机留出两个空格，按顺序填入对应位置的助记词单词，确认后即可进入钱包主页：
 
 <figure><img src="../.gitbook/assets/10 (2).png" alt=""><figcaption></figcaption></figure>
 
-## 三、配置并使用Suiet钱包
+### 3. 配置与使用
 
-钱包的使用是一个并不困难的过程，只是当前Suiet钱包并没有中文版本的，因此GtokenTool简单教大家了解一下该钱包的页面与使用方式。
-
-和SuiWallet相比，Suiet要简单很多，好用很多。如果你时常使用小狐狸、Phantm的话，那么使用Suiet钱包应该没什么压力的。
+Suiet 目前没有中文界面，但页面结构与常见钱包类似：
 
 <figure><img src="../.gitbook/assets/11 (39).png" alt=""><figcaption><p>配置钱包</p></figcaption></figure>
 
-通过这个页面我们大致就可以了解Suiet钱包的基本属性。如果你要想创建新的钱包，或者再导入已有钱包，应该怎么办呢?
-
-### 1、导入或创建钱包
-
-我们点击钱包名称，会出现这样的设置。
+点击钱包名称可以创建新钱包或导入已有钱包：
 
 <figure><img src="../.gitbook/assets/12 (4).png" alt=""><figcaption><p>点击钱包</p></figcaption></figure>
 
-创建新钱包的流程，与我们之前没有任何区别：复制助记词，确认助记词，即可完成。
-
-而导入钱包呢，大家可能不熟悉，其实也很简单，看下图操作就行。
+导入钱包时，粘贴助记词或私钥并按提示确认即可：
 
 <figure><img src="../.gitbook/assets/13 (2).png" alt=""><figcaption></figcaption></figure>
 
-### 2、设置及导出私钥
+### 4. 设置与导出私钥
 
-接下来我们看看设置板块。
+进入设置页面：
 
 <figure><img src="../.gitbook/assets/14 (2).png" alt=""><figcaption></figcaption></figure>
 
-这里需要注意的地方是，Reset All不要点击。点击之后将重置所有设置，谨慎操作。
-
-假如我们想修改钱包的昵称，只需要点击**Wallet**，即可进行修改页面。
+修改昵称点击 `Wallet`；导出私钥或助记词点击 `Security`，按提示输入密码后即可查看并复制：
 
 <figure><img src="../.gitbook/assets/15 (1).png" alt=""><figcaption></figcaption></figure>
 
-假如我们想导出钱包的私钥，那么需要点击Security，进入操作。
-
 <figure><img src="../.gitbook/assets/16 (1).png" alt=""><figcaption></figcaption></figure>
-
-例如我们选择显示助记词，那么会进一步要求你输入密码、确认密码，然后就会显示助记词，复制就可以了。
 
 <figure><img src="../.gitbook/assets/17 (1).png" alt=""><figcaption></figcaption></figure>
 
-到这里，整个钱包的功能就介绍完了，大家也可以自己探索探索。
+## 结果与注意事项
 
-## 四、注意事项
+* 助记词与私钥是钱包的唯一凭证，务必离线备份，不要截图或转发。
+* 设置里的 `Reset All` 会重置全部设置，**不要点击**。
+* 建议使用 Chrome 或基于 Chromium 的浏览器安装插件，并在可正常访问应用商店的网络环境下操作。
+* 插件安装完成后，回到 GTokenTool 页面点击「连接钱包」，选择 Suiet 即可连接。
 
-1、保护好自己的私钥与助记词，防止钱包被盗。
+## 常见问题
 
-2、尽量使用谷歌浏览器或者基于谷歌内核的浏览器进行插件安装。
+### Q: Suiet 有手机 App 吗？
 
-3、在科学上网的前提下操作。
+**A:** 目前只有浏览器插件版，没有独立 App；手机端可使用 Sui Wallet 等支持移动端的钱包。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 界面是英文，看不懂怎么办？
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+**A:** Suiet 暂无中文界面，常用入口为 `Create New`（新建）、`Import Wallet`（导入）、`Security`（安全/导出）。按本文步骤操作即可。
+
+### Q: 怎么导出私钥？
+
+**A:** 打开设置 → `Security`，输入密码后选择显示私钥或助记词，复制并离线保存。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

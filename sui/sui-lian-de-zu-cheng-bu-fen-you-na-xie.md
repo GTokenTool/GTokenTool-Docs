@@ -1,48 +1,70 @@
 ---
-description: Sui 链的组成部分
+description: Sui 链的组成部分：区块链、代币、共识与网络。
 icon: book-open
 ---
 
 # Sui链的组成部分有哪些
 
-Sui 这个名称在英语中发音为 `swē`，源自日语中表示水元素的一个词汇。你可以在区块链的名称、其本地代币元素 (SUI和MIST) ，以及其品牌形象中看到这种影响。
+Sui 的发音为 `swē`，源自日语中表示水元素的词汇，这种影响体现在区块链名称、代币（SUI 与 MIST）以及品牌形象中。本文介绍 Sui 平台的几个核心组成部分，帮助新手快速建立整体认知。
 
-在本文档中，当提到Sui时，指的是构成该区块链系统的所有部分。这包括区块链本身、其各种网络（例如Mainnet）、区块链上的活动（交易块）、验证此活动的分布式实体（验证器）以及执行交易块的全节点。文档将所有这些元素的整体称为Sui平台，或简称Sui。
+## 视频教程
 
-### Sui 区块链 <a href="#sui-qu-kuai-lian" id="sui-qu-kuai-lian"></a>
+{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
 
-Sui被定义为Layer 1协议的区块链。简而言之，这意味着Sui在其网络上使用自己的本地代币（在这种情况下是SUI）执行交易块（活动）的一致性和验证。以太坊（ETH）和比特币（BTC）是Layer 1区块链的其他示例。
+## 主要内容
 
-相比之下，Layer 2区块链利用Layer 1网络的基础设施，依赖于Layer 1区块链来完成交易块。Polygon (MATIC) 是扩展以太坊的Layer 2区块链的一个示例。
+在本文档中，提到 Sui 时指的是构成该区块链系统的所有部分：区块链本身、各种网络（例如 Mainnet）、链上活动（交易与对象）、验证活动的分布式实体（验证器）以及执行交易的全节点。
 
-### SUI 代币 <a href="#sui-dai-bi" id="sui-dai-bi"></a>
+### Sui 区块链
 
-Sui的本地代币是SUI。每当文档提到SUI（全大写字母），都指的是这个代币。Sui上的交易块通常涉及到一个SUI值的小部分。为了更方便地处理这些交易块，Sui提供了MIST。一亿MIST等于一个SUI。
+Sui 是 Layer 1 区块链，在自己的网络上使用本地代币 SUI 完成交易的一致性验证。以太坊（ETH）和比特币（BTC）也是 Layer 1；Polygon（MATIC）这类依赖 Layer 1 基础设施的属于 Layer 2。
 
-一切都有成本，区块链交易也不例外。提供计算能力来处理交易块并存储其结果是需要花费的。处理交易块的成本术语是“gas”。你使用区块链的本地代币，这种情况下是SUI（或MIST），支付gas和存储数据的成本。
+### SUI 代币
 
-### 委托权益证明共识 <a href="#wei-tuo-quan-yi-zheng-ming-gong-shi" id="wei-tuo-quan-yi-zheng-ming-gong-shi"></a>
+Sui 的本地代币是 SUI。链上交易通常涉及很小一部分 SUI，为了方便计价，Sui 提供 MIST：**1 SUI = 100,000,000 MIST**。处理与存储交易需要消耗 Gas，用 SUI（或 MIST）支付。
 
-Sui使用委托权益证明（DPoS）共识机制来验证链上的交易块。这意味着Sui网络上的验证器必须在Sui Mainnet上拥有一定数量的SUI，可以是他们自己的资金，也可以是与Sui基金会合作，以证明他们对区块链安全性的兴趣。这种方法使所有验证器的兴趣与Sui用户的兴趣（高效、安全的区块链）保持一致，而无需像早期区块链那样对能源资源的高需求。
+### 委托权益证明共识
 
-### Sui 网络 <a href="#sui-wang-luo" id="sui-wang-luo"></a>
+Sui 采用委托权益证明（DPoS）验证交易。验证器需要在主网持有一定数量的 SUI（自有资金或与 Sui 基金会合作），以此证明其对网络安全的责任，同时避免像早期区块链那样消耗大量能源。
 
-Sui有几个网络可用，每个网络都具有不同的用途。
+### Sui 网络
 
-* \*\*Mainnet：\*\*处理生产交易块的网络。当你交易SUI或最终基于法定货币的NFT时，你是在Sui的Mainnet网络上进行的。
-* \*\*Testnet：\*\*作为一个分阶段网络，提供质量保证，确保对Sui的任何计划更改不会对性能产生不利影响。开发人员可以使用此网络在将其代码投入生产之前测试其代码。
-* \*\*Devnet：\*\*一个更不稳定的网络，用于开发新功能。开发人员可以利用此网络编写针对Sui最新计划功能的代码。
-* \*\*Localnet：\*\*你可以在本地计算机上运行Sui网络。在受控制的环境中，使用本地网络进行开发提供了一种优化的工作流程。
+Sui 有多个用途不同的网络：
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+* **Mainnet：**&#x5904;理生产交易的网络，真实交易与资产都在主网进行。
+* **Testnet：**&#x5206;阶段网络，用于质量保证，开发者在正式上线前测试代码。
+* **Devnet：**&#x66F4;不稳定的开发网络，用于试验最新功能。
+* **Localnet：**&#x5728;本地计算机运行 Sui 网络，适合受控环境下的开发调试。
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+## 要点总结
+
+* Sui 是 Layer 1 公链，原生代币为 SUI，最小单位为 MIST（1 SUI = 1 亿 MIST）。
+* 链上操作需要支付 Gas，测试请使用 Testnet / Devnet，真实资产只在 Mainnet。
+* 发币、批量转账等实际操作请参考对应教程，本页只做概念说明。
+
+## 常见问题
+
+### Q: SUI 和 MIST 是什么关系？
+
+**A:** MIST 是 SUI 的最小单位，1 SUI 等于 100,000,000 MIST。
+
+### Q: 测试网的 SUI 有价值吗？
+
+**A:** 没有。Testnet / Devnet 的 SUI 仅用于测试，不能在主网使用。
+
+### Q: 新手应该用哪个网络？
+
+**A:** 真实操作使用 Mainnet；学习与测试使用 Testnet 或 Devnet，避免在主网误操作。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

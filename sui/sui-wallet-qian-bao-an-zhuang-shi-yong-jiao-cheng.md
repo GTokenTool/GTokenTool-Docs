@@ -1,51 +1,86 @@
 ---
-description: SUI 钱包安装使用完整步骤
+description: Sui Wallet 钱包安装与使用：插件版与手机端。
 icon: circle-down
 ---
 
 # Sui Wallet钱包安装使用教程
 
-欢迎来到 Sui钱包的未来！作为一款前沿的数字资产管理工具，Sui钱包不仅功能强大，更是安全性和易用性的完美结合。它支持多种加密货币和代币，让你轻松管理所有数字资产，一键查看余额和交易记录，简直是区块链爱好者的必备神器！
+Sui Wallet 是 Sui 官方推出的钱包，支持浏览器插件与手机 App，可用于管理 SUI 与各类 Sui 代币、连接 DApp，并内置网络切换与水龙头功能。本文以 Suiet 插件为例演示安装流程，其他 Sui 钱包的操作类似。
 
-Sui钱包的安全性无可匹敌，采用了行业领先的加密技术，确保你的资产安全无忧。同时，用户友好的界面设计，让无论是新手还是资深用户都能迅速上手。内置的DApp浏览器让你能够方便地访问各种去中心化应用，随时随地进行交易和投资。
+## 视频教程
 
-此外，Sui钱包还提供丰富的功能，如一键备份、恢复和多重签名支持，完美满足不同用户的需求。准备好体验 Sui钱包带来的便捷与安全了吗？加入我们，尽情探索加密世界的无限可能吧。
+{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
 
-## [使用浏览器插件](https://chromewebstore.google.com/search/sui?utm_source=ext_app_menu)
+## 准备事项
 
-此处示例使用`suiet`钱包，[点此安装](https://chromewebstore.google.com/detail/suiet-sui-wallet/khpkpbbcccdmmclmpigdgddabeilkdpd?utm_source=ext_app_menu) ，也可选择其他钱包 如 [sui wallet](https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil?utm_source=ext_app_menu) ， [Martian Aptos](https://chromewebstore.google.com/detail/martian-aptos-sui-wallet/efbglgofoippbgcjepnhiblaibcnclgk?utm_source=ext_app_menu) ，流程同理，如使用sui wallet 可参考下方 [手机端](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md#shi-yong-shou-ji-duan)使用。
+1. 使用 Chrome 或基于 Chromium 的浏览器，或在安卓设备上使用 Google Play。
+2. 能正常访问 Chrome 应用商店或 Google Play 的网络环境。
+3. 准备好离线方式备份助记词；密码用于解锁钱包，助记词用于恢复钱包，两者都要妥善保存。
 
-**密码和助记词都需要安全保存，确保记录在安全的地方，密码将被用于解锁钱包，而助记词将被用于恢复钱包。**
+## 操作步骤
+
+### 1. 安装浏览器插件
+
+打开 Chrome 应用商店的 Sui 钱包搜索结果：
+
+[https://chromewebstore.google.com/search/sui](https://chromewebstore.google.com/search/sui?utm_source=ext_app_menu)
+
+示例使用 Suiet 钱包，也可以选择 [Sui Wallet](https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil?utm_source=ext_app_menu) 或 [Martian Aptos](https://chromewebstore.google.com/detail/martian-aptos-sui-wallet/efbglgofoippbgcjepnhiblaibcnclgk?utm_source=ext_app_menu)，流程基本相同。
 
 <figure><img src="../.gitbook/assets/sui钱包创建.jpeg" alt=""><figcaption></figcaption></figure>
 
-对于开发者：你可以直接在钱包内部使用水龙头获取测试 Sui代币，点击右上角的`mainnet，`然后点击`Devnet`或`Testnet`切换到对应网络网，回到主页面，能看见`Faucet`按钮，点击即可获取 SUI ( 单次获得10 SUI )。
+### 2. 创建钱包并保存助记词
+
+按插件提示创建新钱包，设置密码，并把助记词记录在离线且安全的位置。
 
 <figure><img src="../.gitbook/assets/sui开发.jpeg" alt=""><figcaption></figcaption></figure>
 
-## 使用手机端
+* 开发者：可以在钱包内获取测试 SUI。点击右上角的 `mainnet`，切换到 `Devnet` 或 `Testnet`，回到主页后点击 `Faucet` 领取（单次 10 SUI）。
 
-1. 安卓使用 goole play商店搜索 sui wallet 下载。
+### 3. 使用手机端
+
+安卓用户可在 Google Play 搜索 `Sui Wallet` 下载安装：
 
 <figure><img src="../.gitbook/assets/下载 (2).png" alt="" width="375"><figcaption></figcaption></figure>
 
-2 创建钱包，选择支持的登录方式，或者使用 `Create a new passphrase accoun` ，安全保存下助记词即可。
+创建钱包时选择支持的登录方式，或使用 `Create a new passphrase account`，并安全保存助记词：
 
 <figure><img src="../.gitbook/assets/result.jpeg" alt=""><figcaption></figcaption></figure>
 
-3.对于开发者，同样可以切换网络直接在钱包内使用水龙头领取Sui ，点击主页面上右上方的齿轮按钮，接着点击`Network`选项，切换网络，然后就能在下方看见水龙头接口。
+开发者可在手机端切换网络并使用水龙头：点击主页右上角齿轮 → `Network` 切换网络，在下方领取测试 SUI：
 
 <figure><img src="../.gitbook/assets/result (1).jpeg" alt=""><figcaption></figcaption></figure>
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 结果与注意事项
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* 密码与助记词都要安全保存：密码用于解锁，助记词用于恢复，丢失后无法找回。
+* 插件安装完成后，回到 GTokenTool 页面点击「连接钱包」，选择对应钱包即可连接。
+* 水龙头仅用于测试网，领取的测试 SUI 没有真实价值。
+* 建议在可信设备上操作，不要在无痕窗口或公共电脑上创建钱包。
+
+## 常见问题
+
+### Q: 应该选哪个钱包？
+
+**A:** Suiet、Sui Wallet 都可以；插件版二者都支持，手机端建议使用 Sui Wallet。按本文流程连接 GTokenTool 均可正常使用。
+
+### Q: 助记词丢了怎么办？
+
+**A:** 助记词是恢复钱包的唯一凭证，丢失后无法找回；请务必在创建时离线备份。
+
+### Q: 水龙头领的 SUI 能用吗？
+
+**A:** 只能在 Devnet / Testnet 使用，没有真实价值，主网发币需要真实 SUI。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

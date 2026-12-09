@@ -1,11 +1,27 @@
 ---
-description: >-
-  在 Sui 上，一切都是对象。此外，在 Sui 中，一切都是非同质化代币
-  (NFT)，因为其对象是独一无二的、不可替代的，并且具有所有权。因此，从技术上讲，基本类型的发布就足以创建特定的 NFT。
+description: Sui 创建 NFT：用 Move 模块发行一个非同质化代币示例。
 icon: file-lines
 ---
 
 # Sui创建一个非同质化代币
+
+在 Sui 上，一切都是对象，而对象是独一无二、不可替代并具有所有权的，因此从技术上讲，发布一个基础类型就足以创建一个特定的 NFT。本文给出一个可直接在 Devnet 上运行的 Move 示例模块，演示 NFT 的铸造、转移、更新描述与销毁。
+
+## 视频教程
+
+{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
+
+## 准备事项
+
+1. 安装 Sui CLI 与 Move 开发环境。
+2. 切换到 Devnet 进行测试，避免在主网误操作。
+3. 准备一个用于测试的钱包地址，并领取测试 SUI 支付 Gas。
+
+## 操作步骤
+
+### 1. 编写 NFT 模块
+
+新建 Move 模块，示例代码如下：
 
 ```html
 module examples::devnet_nft {
@@ -106,15 +122,40 @@ module examples::devnet_nft {
 }
 ```
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 2. 发布模块并铸造 NFT
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+使用 Sui CLI 发布模块，然后调用 `mint_to_sender`，传入名称、描述与图片 URL 即可铸造；铸造出的 NFT 会转移到调用者地址。
+
+## 结果与注意事项
+
+* 模块发布后即可调用铸造函数，NFT 以对象形式存在，可转移、更新描述或销毁。
+* 示例中的 `url` 仅做演示，实际项目请使用可靠的图片存储地址。
+* 建议先在 Devnet 测试，确认逻辑无误后再部署主网。
+* 本示例面向开发者，需要基本的 Move 与命令行操作能力。
+
+## 常见问题
+
+### Q: 示例能直接在主网用吗？
+
+**A:** 可以，但建议先在 Devnet 验证，并替换为你自己的模块名、事件与权限设计。
+
+### Q: NFT 的图片存在哪里？
+
+**A:** 示例只保存 URL；图片需存放在可公开访问的存储（如 IPFS 或图床），链上只记录链接。
+
+### Q: 如何让 NFT 不可修改？
+
+**A:** 不暴露 `update_description` 等修改函数，或在模块中移除对应入口，即可让元数据保持不可变。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
