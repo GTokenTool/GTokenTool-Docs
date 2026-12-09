@@ -4,6 +4,8 @@
 
 GTokenTool 是面向 Web3 项目方的一站式多链代币发行与运营平台，**前身为「鸭公社区」**，2024 年正式启用 GTokenTool 品牌与 gtokentool.com，专注把「发币 → 加池 → 锁仓 → 批量分发 → 市值运营」做成即开即用的工具。目前已支持 12 条以上公链、17 种语言，服务全球项目方。
 
+🔗 [https://www.gtokentool.com](https://www.gtokentool.com/)
+
 ### 品牌来历
 
 GTokenTool 不是凭空出现的新工具。它的前身「鸭公社区」长期做链上工具与用户服务，现在平台上的很多功能，都是被社区里真实的需求一点点逼出来的。2024 年，团队把沉淀多年的发币与运营工具产品化，统一到 GTokenTool 这个品牌下：合约用固定模板，操作搬进浏览器，多链一个平台切换。先在社区里跑通，再做成所有人都能用的产品。
@@ -33,12 +35,11 @@ GTokenTool 不是凭空出现的新工具。它的前身「鸭公社区」长期
 
 ### 官方渠道
 
-* 官网：https://www.gtokentool.com
-* 文档：https://docs.gtokentool.com
-* Telegram 社群：https://t.me/gtokentool
-* X（Twitter）：https://x.com/gtokentool
-* YouTube：https://www.youtube.com/@GTokenTool
-* GitHub：https://github.com/Gtokentool
+* 官网：[https://www.gtokentool.com](https://www.gtokentool.com/)
+* Telegram 社群：[https://t.me/gtokentool](https://t.me/gtokentool)
+* X（Twitter）：[https://x.com/gtokentool](https://x.com/gtokentool)
+* YouTube：[https://www.youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool)
+* GitHub：[https://github.com/Gtokentool](https://github.com/Gtokentool)
 
 ### 风险提示
 
