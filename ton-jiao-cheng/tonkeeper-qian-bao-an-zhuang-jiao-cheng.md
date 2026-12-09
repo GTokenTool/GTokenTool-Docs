@@ -5,15 +5,19 @@ icon: wallet
 
 # Tonkeeper钱包安装教程
 
-## 什么是Tonkeeper？
+Tonkeeper 是 TON 生态最常用的钱包之一，支持浏览器插件和手机 App。用它在 GTokenTool TON 站发币、批量发送或管理流动性，都需要先装好钱包并连接。下面按安装插件、创建钱包、切换测试网的顺序说明。
 
-根据测试和用户反馈，**Tonkeeper**被认为是 TON 区块链上最好的钱包之一。同时，它也是 TON 区块链的官方钱包，集成了各种功能，提供用户友好的操作界面和高效的区块链管理体验。
+## 准备事项
 
-## 怎么安装Tonkeeper钱包？
+1. Google Chrome 浏览器（或其他 Chromium 内核浏览器）。
+2. 打开 Tonkeeper 官方 Chrome 商店页面：[https://chromewebstore.google.com/detail/omaabbefbmiijedngplfjmnooppbclkk?utm_source=tonkeeper_index](https://chromewebstore.google.com/detail/omaabbefbmiijedngplfjmnooppbclkk?utm_source=tonkeeper_index)。
+3. 准备一个离线保存助记词的位置（纸笔或离线密码管理器）。
 
-### 1、安装谷歌插件 <a href="#id-1-an-zhuang-gu-ge-cha-jian" id="id-1-an-zhuang-gu-ge-cha-jian"></a>
+## 操作步骤
 
-我们打开谷歌浏览器，点击Tonkeeper钱包插件安装页面：[https://chromewebstore.google.com/detail/omaabbefbmiijedngplfjmnooppbclkk?utm\_source=tonkeeper\_index](https://chromewebstore.google.com/detail/omaabbefbmiijedngplfjmnooppbclkk?utm_source=tonkeeper_index)，点击“添加至Chrome”。
+### 1. 安装谷歌插件
+
+打开上面的商店链接，点击“添加至Chrome”。
 
 <figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
 
@@ -27,7 +31,7 @@ icon: wallet
 
 <figure><img src="../.gitbook/assets/image (298).png" alt=""><figcaption></figcaption></figure>
 
-### 2、创建新钱包
+### 2. 创建新钱包
 
 点击钱包，然后点击开始按钮。
 
@@ -53,7 +57,9 @@ icon: wallet
 
 <figure><img src="../.gitbook/assets/image (305).png" alt=""><figcaption></figcaption></figure>
 
-## 3、如何切换测试网
+### 3. 切换测试网（可选）
+
+只在测试网测试时才需要切换，正式发币请留在主网。
 
 按照下图中标好的顺序操作：
 
@@ -65,11 +71,28 @@ icon: wallet
 
 <figure><img src="../.gitbook/assets/image (307).png" alt="" width="319"><figcaption></figcaption></figure>
 
-## 装好后怎么用
+## 结果与注意事项
 
-安装并切换到需要的网络后，回到 [ton.gtokentool.com](https://ton.gtokentool.com)，点击右上角「连接钱包」→ Wallets → Tonkeeper，即可开始发币、批量发送或管理流动性。
+* 右上角扩展栏能看到 Tonkeeper 图标，点击能打开钱包，即安装成功。
+* 助记词只保存在离线位置，不要截图、不要发到群里，也不要放在明文网盘。
+* 测试网和主网是两套网络，资产不互通；测试网只用于测试。
+* 装好后回到 [ton.gtokentool.com](https://ton.gtokentool.com)，点击右上角「连接钱包」→ Wallets → Tonkeeper，即可开始发币、批量发送或管理流动性。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 常见问题
+
+### Q: Tonkeeper 是 TON 官方钱包吗？
+
+**A:** Tonkeeper 是 TON 生态最常用的钱包之一，支持 TON Connect。GTokenTool 的发币、批量发送等工具都可以连接 Tonkeeper 使用。
+
+### Q: 助记词丢了还能找回吗？
+
+**A:** 不能。助记词是恢复钱包的唯一凭证，请离线保存；泄露助记词等于泄露钱包。
+
+### Q: 切换测试网后看不到主网资产？
+
+**A:** 测试网和主网是两套网络，资产不互通；切回主网就能看到主网资产。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
