@@ -5,9 +5,9 @@ icon: list
 
 # Sui链批量转账教程
 
-GTokenTool 的批量转账工具可从一个钱包向多个地址批量发送 SUI 或代币。支持粘贴地址或上传 Excel / CSV / TXT 名单，可统一金额或按区间随机，提交前会显示接收地址预览与总费用。
+GTokenTool 的批量分发工具包含四种模式：**一转多、多转一、多对多、中转转账**。本教程介绍最常用的「一转多」：从一个钱包向多个地址批量发送 SUI 或代币。支持粘贴地址或上传 Excel / CSV / TXT 名单，可统一金额或按区间随机。
 
-平台服务费为 **2 SUI / 笔**，网络 Gas 另付。
+平台服务费为 **2 SUI / 笔**（以页面显示为准），网络 Gas 另付。
 
 ## 视频教程
 
@@ -16,48 +16,50 @@ GTokenTool 的批量转账工具可从一个钱包向多个地址批量发送 SU
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
-2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
-3. 钱包内准备充足的 SUI：除转账金额外，还要覆盖服务费与网络 Gas。
-4. 准备收款地址清单（每行一个地址，可带金额）。
+2. 钱包内准备充足的 SUI：除转账金额外，还要覆盖服务费与网络 Gas。
+3. 准备收款地址清单（每行一个地址，可带金额）。
 
 ## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开批量转账页面
 
 批量转账：[https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)
 
-进入批量转账页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
+右上角确认网络为「主网」，点击「连接钱包」。页面右侧「本模块」可以在四种模式间切换，当前为「一转多」。
 
-<figure><img src="../.gitbook/assets/sui-batch-transfer.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-batch-turn1-empty.png" alt="一转多页面"><figcaption><p>一转多：空投对象、接收地址、金额三块设置</p></figcaption></figure>
 
-### 2. 选择代币
+### 2. 选择要发送的代币
 
-选择要发送的代币，下方会显示代币余额；**不填默认发送 SUI**。
+在「空投对象」中点击代币，选择要发送的 SUI 或具体代币；右侧会显示代币类型、精度与钱包余额。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_16-39-07.png" alt=""><figcaption><p>选择代币</p></figcaption></figure>
+### 3. 填写接收地址
 
-### 3. 输入接收地址和数量
+在「接收地址」中按行填写地址和金额（`地址,金额`），也可以：
 
-按行填写「地址,金额」，或上传 Excel / CSV / TXT 名单；地址与金额需逐行对应。也可先只填地址，再用右侧「统一金额」或「区间随机」批量补金额。
+* **上传文件**：导入 Excel / CSV / TXT（表格含地址、金额两列）；
+* **直接粘贴**：每行一个，或逗号/空格分隔；
+* 只填地址时，可先用右侧「统一金额」一次性补齐。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_14-16-23.png" alt=""><figcaption><p>输入接收地址和数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-batch-turn1-filled.png" alt="填写接收地址"><figcaption><p>填写两个地址后，右侧可「应用到全部」统一金额</p></figcaption></figure>
 
-### 4. 核对预览并发送交易
+### 4. 设置金额
 
-确认「接收地址预览」与费用区（空投总额、服务费）无误后，点击发送按钮，在钱包中确认交易。
+在「金额」区选择「统一金额」或「区间随机」，输入金额后点击「应用到全部 N 个」：
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_14-18-36.png" alt=""><figcaption><p>钱包确认交易</p></figcaption></figure>
+* **统一金额**：所有地址使用同一数量；
+* **区间随机**：在最小/最大之间为每个地址随机生成金额。
 
-交易成功后会弹出提示：
+### 5. 发送并在钱包确认
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_14-18-47.png" alt=""><figcaption><p>交易成功</p></figcaption></figure>
+核对接收地址与金额（数量必须与左侧地址逐行对应），点击发送按钮，在钱包中确认交易。
 
 ## 结果与注意事项
 
 * 页面提示成功，且能在 Suiscan 查到对应交易，即表示该批已发送。
-* 服务费为 **2 SUI / 笔**，网络 Gas 另付；发送前请确认钱包余额足够。
+* 服务费为 **2 SUI / 笔**（以页面显示为准），网络 Gas 另付。
 * 地址与金额必须逐行对应，数量不一致会导致校验失败。
-* 支持上传 Excel / CSV / TXT 名单，也可直接粘贴；提交前请在预览区核对地址。
+* 支持上传 Excel / CSV / TXT 名单，也可直接粘贴；提交前请在页面核对地址。
 * 地址较多时会按批处理，需在钱包中逐批确认。
 
 ## 常见问题
@@ -70,9 +72,9 @@ GTokenTool 的批量转账工具可从一个钱包向多个地址批量发送 SU
 
 **A:** 支持直接粘贴、Excel、CSV、TXT；表格需包含地址与金额两列，页面提供模板下载。
 
-### Q: 发送失败怎么办？
+### Q: 其他三种模式在哪里？
 
-**A:** 常见原因是 SUI 余额不足或地址格式错误。补齐余额、修正地址后重新提交即可。
+**A:** 页面右侧「本模块」可切换到「多转一、多对多转账、中转转账」。
 
 ## 连接 GTokenTool
 
