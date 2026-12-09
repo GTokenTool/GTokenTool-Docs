@@ -22,9 +22,7 @@ icon: plus
 
 打开页面：[https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-页面会显示当前可用的 DEX。TON 上的池子目前创建在 **STON.fi**。
-
-<figure><img src="../.gitbook/assets/ton-liq-create-2026-12.png" alt="创建流动性"><figcaption><p>创建流动性：钱包、DEX、Token A/B 和初始价格</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="创建流动性"><figcaption><p>创建流动性页面</p></figcaption></figure>
 
 ### 2. 准备钱包
 
@@ -33,9 +31,13 @@ icon: plus
 
 导入后页面会显示钱包地址和 TON 余额。
 
+<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="准备钱包"><figcaption><p>连接钱包或在下方导入私钥/助记词</p></figcaption></figure>
+
 ### 3. 选择 DEX
 
 在「DEX 选择」里确认 **STON.fi**。目前只支持 STON.fi，其他 DEX 还在接入中。
+
+<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="选择 DEX"><figcaption><p>红框：选择 STON.fi</p></figcaption></figure>
 
 ### 4. 设置 Token A 和 Token B
 
@@ -45,15 +47,21 @@ icon: plus
 
 第一笔存入的比例就是池子的初始价格。例如放入 100 TON 和 10,000 个代币，初始价格就是 1 TON = 100 个代币。
 
+<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="设置 Token A/B"><figcaption><p>红框：选择 Token B，再填两侧数量</p></figcaption></figure>
+
 ### 5. 核对滑点与费用
 
 * **滑点（%）**：默认 1%，预计获得的 LP 会按这个比例下调，作为最少拿到的 LP；
 * **服务费**：每个钱包操作 2 TON，另付链上 Gas；
 * 确认钱包里 TON 和 Jetton 余额充足。
 
+<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="滑点与费用"><figcaption><p>红框：滑点；下方是服务费说明</p></figcaption></figure>
+
 ### 6. 创建流动性
 
 点击「创建流动性」，在钱包里确认交易。等待上链完成后，池子会出现在 STON.fi，LP 会进入你的钱包。
+
+<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="创建流动性按钮"><figcaption><p>红框：创建流动性；连接钱包并填完信息后按钮可用</p></figcaption></figure>
 
 ## 结果与注意事项
 

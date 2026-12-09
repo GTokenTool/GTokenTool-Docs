@@ -27,23 +27,25 @@ icon: minus
 * **钱包操作**：使用已连接的钱包，一个钱包每一步签一次名；
 * **私钥操作**：导入私钥或助记词，在本地签名，适合多个钱包批量撤池。
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-2026-12.png" alt="移除流动性"><figcaption><p>移除流动性：操作模式、LP 仓位和撤出比例</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="移除流动性"><figcaption><p>移除流动性页面</p></figcaption></figure>
 
-### 2. 查找 LP 仓位
+### 2. 找到 LP 仓位并选择
 
-连接钱包或导入钱包后，点「刷新」，页面会读取地址持有的池子和 LP 余额，显示在「我的流动性」里。
+连接钱包或导入钱包后，点「刷新」，页面会在「我的流动性」里列出地址持有的池子、LP 余额、LP 占比和估值。核对池子后点「选择」。
 
-### 3. 选择仓位
+<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP 仓位"><figcaption><p>红框：选择要撤出的 LP 仓位</p></figcaption></figure>
 
-在「我的流动性」里选择要撤出的池子，核对池子地址、LP 数量和两侧储备，确认没有选错池子。
-
-### 4. 设置撤出比例
+### 3. 设置撤出比例
 
 可以选择 **25%、50%、75%、100%**，也可以输入自定义 LP 数量。页面会显示预计退回的基础代币和报价代币数量。
 
-### 5. 签名并核对
+<figure><img src="../.gitbook/assets/ton-liq-remove-percent-2026-12.png" alt="撤出比例"><figcaption><p>红框：选择 100% 或输入自定义比例</p></figcaption></figure>
 
-点击「移除流动性」，在钱包里确认交易。完成后检查钱包里的两种代币余额，并到 TON 区块浏览器核对交易结果。
+### 4. 签名并核对
+
+点击「从 N 个钱包撤池」，在钱包里确认交易。完成后检查钱包里的两种代币余额，并到 TON 区块浏览器核对交易结果。
+
+<figure><img src="../.gitbook/assets/ton-liq-remove-submit-2026-12.png" alt="撤池按钮"><figcaption><p>红框：核对后点「从 1 个钱包撤池」</p></figcaption></figure>
 
 ## 结果与注意事项
 

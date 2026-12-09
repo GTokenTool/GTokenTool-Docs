@@ -27,23 +27,25 @@ icon: flame
 * **钱包操作**：使用已连接的钱包，每一步签一次名；
 * **私钥操作**：导入私钥或助记词，在本地签名。
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-2026-12.png" alt="销毁流动性"><figcaption><p>销毁流动性：操作模式、LP 仓位和销毁数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="销毁流动性"><figcaption><p>销毁流动性页面</p></figcaption></figure>
 
-### 2. 查找 LP 仓位
+### 2. 找到 LP 仓位并选择
 
-连接钱包或导入钱包后，点「刷新」，页面会读取地址持有的池子和 LP 余额，显示在「我的流动性」里。
+连接钱包或导入钱包后，点「刷新」，页面会在「我的流动性」里列出地址持有的池子、LP 余额和占比。核对池子后点「选择」。
 
-### 3. 选择池子和销毁数量
+<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP 仓位"><figcaption><p>红框：选择要销毁的 LP 仓位</p></figcaption></figure>
 
-选择要销毁的 LP 仓位，输入销毁数量；也可以选择全部销毁。页面会显示待销毁的 LP 和对应的池子信息。
+### 3. 输入销毁数量并确认不可逆
 
-### 4. 确认不可逆提示
+选择 25%、50%、75%、100%，或输入自定义 LP 数量。页面会显示待销毁的 LP、永久锁定的价值，以及「销毁会把 LP 转到黑洞地址，没人能再取回」的提示。
 
-勾选「我明白 LP 将永久锁定」，确认这部分 LP 不再需要赎回。销毁会把 LP 转到黑洞地址，任何人都无法取回。
+<figure><img src="../.gitbook/assets/ton-liq-burn-percent-2026-12.png" alt="销毁数量"><figcaption><p>红框：选择 100% 或输入数量；下方是不可逆提示</p></figcaption></figure>
 
-### 5. 签名销毁
+### 4. 签名销毁
 
-点击「销毁 LP」，在钱包里确认交易。完成后到 TON 区块浏览器核对，LP 余额会减少。
+核对池子、LP 数量和无常损失提示后，点击「从 N 个钱包销毁 LP」，在钱包里确认交易。完成后到 TON 区块浏览器核对，LP 余额会减少。
+
+<figure><img src="../.gitbook/assets/ton-liq-burn-submit-2026-12.png" alt="销毁按钮"><figcaption><p>红框：核对后点「从 1 个钱包销毁 LP」</p></figcaption></figure>
 
 ## 结果与注意事项
 

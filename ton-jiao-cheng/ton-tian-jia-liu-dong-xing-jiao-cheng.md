@@ -22,13 +22,13 @@ icon: droplet
 
 打开页面：[https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-页面默认显示 TON / USD₮ 交易对；也可以切换成其他已存在的池子。
-
-<figure><img src="../.gitbook/assets/ton-liq-add-2026-12.png" alt="添加流动性"><figcaption><p>添加流动性：交易对、投入数量和交易预览</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="添加流动性"><figcaption><p>添加流动性页面</p></figcaption></figure>
 
 ### 2. 选择交易对
 
-在「选择交易对」里确认基础代币和报价代币，并选择对应的 STON.fi 池子。页面会显示池子地址、当前池子比例和最近价格。
+在「选择交易对」里确认基础代币和报价代币，并选择对应的 STON.fi 池子。
+
+<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="选择交易对"><figcaption><p>红框：确认 TON / USD₮ 等交易对</p></figcaption></figure>
 
 ### 3. 设置投入数量
 
@@ -39,20 +39,19 @@ icon: droplet
 
 加池后按你的 LP 份额获得 LP 代币。
 
+<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="设置投入数量"><figcaption><p>红框：在 TON 或 USD₮ 一侧填数量</p></figcaption></figure>
+
 ### 4. 核对交易预览
 
-右侧「交易预览」会显示：
+右侧「交易预览」会显示本次投入的两侧数量、预计获得的 LP、加池后的 LP 占比、滑点、服务费和网络 Gas。
 
-* 本次投入的基础代币和报价代币数量；
-* 预计获得的 LP 和加池后的 LP 占比；
-* 滑点（默认 1%）；
-* 平台服务费和网络 Gas。
-
-确认两侧数量、比例和费用无误后继续。
+<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="交易预览"><figcaption><p>交易预览：投入数量、预计 LP、滑点和服务费</p></figcaption></figure>
 
 ### 5. 添加流动性
 
 点击「添加流动性」，在钱包里确认交易。等待上链完成后，LP 会进入你的钱包，池子两侧储备同步增加。
+
+<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="添加流动性按钮"><figcaption><p>红框：连接钱包后点「添加流动性」</p></figcaption></figure>
 
 ## 结果与注意事项
 
