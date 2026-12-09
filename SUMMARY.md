@@ -110,12 +110,23 @@
 
 ## Ton教程
 
-* [Tonkeeper钱包安装教程](ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng.md)
-* [TON领取测试币教程](ton-jiao-cheng/ton-ling-qu-ce-shi-bi-jiao-cheng.md)
-* [Ton链一键发币教程](ton-jiao-cheng/ton-lian-yi-jian-fa-bi-jiao-cheng.md)
-* [TON批量发送代币教程](ton-jiao-cheng/ton-pi-liang-fa-song-dai-bi-jiao-cheng.md)
-* [STON.fi生成流动性代币教程](ton-jiao-cheng/ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md)
-* [TON锁池平台TonRaffles使用教程](ton-jiao-cheng/ton-suo-chi-ping-tai-tonraffles-shi-yong-jiao-cheng.md)
+* [TON 代币教程](ton-jiao-cheng/dai-bi/README.md)
+  * [Ton链一键发币教程](ton-jiao-cheng/ton-lian-yi-jian-fa-bi-jiao-cheng.md)
+  * [TON代币管理教程（查看、转账、增发、销毁、放弃权限）](ton-jiao-cheng/ton-dai-bi-guan-li-jiao-cheng.md)
+* [TON 批量工具教程](ton-jiao-cheng/pi-liang/README.md)
+  * [TON批量发送代币教程](ton-jiao-cheng/ton-pi-liang-fa-song-dai-bi-jiao-cheng.md)
+  * [TON批量创建钱包教程](ton-jiao-cheng/ton-pi-liang-chuang-jian-qian-bao-jiao-cheng.md)
+  * [TON批量归集教程](ton-jiao-cheng/ton-pi-liang-gui-ji-jiao-cheng.md)
+* [TON 流动性教程](ton-jiao-cheng/liu-dong-xing/README.md)
+  * [TON创建流动性教程](ton-jiao-cheng/ton-chuang-jian-liu-dong-xing-jiao-cheng.md)
+  * [TON添加流动性教程](ton-jiao-cheng/ton-tian-jia-liu-dong-xing-jiao-cheng.md)
+  * [TON移除流动性教程](ton-jiao-cheng/ton-yi-chu-liu-dong-xing-jiao-cheng.md)
+  * [TON销毁流动性教程](ton-jiao-cheng/ton-xiao-hui-liu-dong-xing-jiao-cheng.md)
+  * [STON.fi生成流动性代币教程](ton-jiao-cheng/ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md)
+* [TON 辅助教程](ton-jiao-cheng/fu-zhu/README.md)
+  * [Tonkeeper钱包安装教程](ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng.md)
+  * [TON领取测试币教程](ton-jiao-cheng/ton-ling-qu-ce-shi-bi-jiao-cheng.md)
+  * [TON锁池平台TonRaffles使用教程](ton-jiao-cheng/ton-suo-chi-ping-tai-tonraffles-shi-yong-jiao-cheng.md)
 
 ## SUI
 
