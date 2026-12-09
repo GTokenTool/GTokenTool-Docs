@@ -27,30 +27,32 @@ GTokenTool 的创建流动性工具可以在 Cetus 上为代币创建流动性�
 
 右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-create-pool.png" alt="创建流动性页面"><figcaption><p>创建流动性：代币对、开盘价格、加池数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-step1.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择基础代币与报价代币
 
 * **基础代币**：选择你发行或要加池的代币（连接钱包后从钱包代币中选择）；
 * **报价代币**：点击报价代币下拉，选择 SUI、USDC 或 USDT。
 
-<figure><img src="../.gitbook/assets/sui-cetus-quote.png" alt="选择报价代币"><figcaption><p>选择报价代币：SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="选择代币对"><figcaption><p>代币对：基础代币与报价代币</p></figcaption></figure>
 
 ### 3. 设置初始价格
 
 「开盘价格」表示 1 个基础代币等于多少个报价代币，例如填 `0.001` 表示 1 个基础代币定价 0.001 个报价代币。
 
-<figure><img src="../.gitbook/assets/sui-cetus-filled.png" alt="设置初始价格"><figcaption><p>填入初始价格后，页面会换算参考值</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="设置初始价格"><figcaption><p>开盘价格：1 个基础代币对应的报价代币数量</p></figcaption></figure>
 
 ### 4. 填写加池数量
 
 填写报价代币数量，基础代币数量会按初始价格自动计算；也可以使用 20% / 50% / 80% / 100% 快捷比例。
 
-<figure><img src="../.gitbook/assets/sui-cetus-create.png" alt="加池数量与创建"><figcaption><p>填写加池数量，核对费用后点击创建</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="填写加池数量"><figcaption><p>加池数量：填写报价代币数量，基础代币自动计算</p></figcaption></figure>
 
 ### 5. 点击「创建」并签名
 
 核对代币对、初始价格与数量，以及页面显示的「费用 1 SUI」，点击创建按钮，在钱包中确认交易并支付建池费用。
+
+<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="创建与费用"><figcaption><p>核对费用 1 SUI，点击按钮并在钱包签名</p></figcaption></figure>
 
 ## 结果与注意事项
 
