@@ -1,12 +1,13 @@
 ---
-description: Sui Wallet 钱包安装与使用：官方插件与手机端。
+description: Sui Wallet（现名 Slush）钱包安装与使用：插件与手机端。
 icon: circle-down
 ---
 
 # Sui Wallet钱包安装使用教程
 
-Sui Wallet 是 Sui 官方推出的钱包，支持浏览器插件与手机 App，可用于管理 SUI 与各类 Sui 代币、连接 DApp，并内置网络切换与水龙头功能。本文以官方 Sui Wallet 插件与手机端为例演示安装流程。
+Sui Wallet 是 Sui 官方钱包，现已更名为 **Slush**，支持浏览器插件与手机 App。它可以管理 SUI 与各类 Sui 代币、连接 DApp，并支持在主网、测试网与开发网之间切换。
 
+本文以官方插件与手机端为例演示安装流程。如果需要使用其他插件钱包，请注意 Suiet 已于 2026 年 11 月停止服务，不再推荐。
 
 ## 视频教程
 
@@ -20,36 +21,54 @@ Sui Wallet 是 Sui 官方推出的钱包，支持浏览器插件与手机 App，
 
 ## 操作步骤
 
-### 1. 安装官方 Sui Wallet 插件
+### 1. 安装官方钱包插件
 
-打开 Chrome 应用商店，搜索 `Sui Wallet`，选择官方版本并点击「添加至 Chrome」：
+打开 Chrome 应用商店，搜索 `Sui Wallet` 或 `Slush`，选择官方版本并点击「添加至 Chrome」：
 
 [https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil](https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil)
 
-安装完成后，在浏览器右上角的扩展栏打开 Sui Wallet。
+安装完成后，在浏览器右上角的扩展栏打开钱包：
 
-### 2. 创建钱包并保存助记词
+<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Slush 钱包欢迎页"><figcaption><p>Slush（原 Sui Wallet）欢迎页</p></figcaption></figure>
 
-按插件提示点击 `Create New`，先设置解锁密码：
+### 2. 创建或导入账户
 
-<figure><img src="../.gitbook/assets/sui钱包创建.jpeg" alt="设置密码与确认助记词"><figcaption><p>设置钱包密码并确认助记词</p></figcaption></figure>
+点击 `Get started` 后，可以选择用手机号/邮箱登录，或点击 `Skip` 跳过，进入账户创建方式选择：
 
-把 12 个助记词记录在离线且安全的位置，再按顺序填入确认网格，点击 `Confirm and Create` 完成创建。
+* **Social login**：使用 Google、Apple、Facebook 或 Twitch 登录
+* **Passphrase**：创建或导入 12 词恢复短语（推荐，钱包由自己掌控）
+* **Private key**：用私钥导入已有账户
+* **Ledger**：连接硬件钱包
 
-### 3. 切换网络并使用水龙头（开发者）
+<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="选择账户创建方式"><figcaption><p>选择账户创建方式：社交登录 / 12 词短语 / 私钥 / Ledger</p></figcaption></figure>
 
-创建完成后进入钱包主页，点击顶部网络名称（默认 `mainnet`）可切换网络：
+### 3. 备份助记词并设置密码
 
-<figure><img src="../.gitbook/assets/sui开发.jpeg" alt="切换网络与领取测试 SUI"><figcaption><p>切换 Mainnet / Testnet / Devnet，并在 Devnet 使用 Faucet</p></figcaption></figure>
+选择 `Passphrase → Create`，钱包会生成 12 个单词的恢复短语。请按顺序抄写到离线位置，不要截图、不要发到聊天工具；确认保存后勾选 `I saved my passphrase`，点击 `Next`。
 
-* 开发者在 `Devnet` 或 `Testnet` 下可点击 `Faucet` 领取测试 SUI（单次 10 SUI）。
-* 真实发币与交易请切回 `Mainnet`。
+<figure><img src="../.gitbook/assets/sui-wallet-passphrase.png" alt="保存 12 词恢复短语"><figcaption><p>保存 12 词恢复短语（示意图，词已遮挡）</p></figcaption></figure>
 
-### 4. 使用手机端
+随后设置钱包密码：密码用于解锁钱包与确认交易，不能代替助记词恢复钱包。
+
+### 4. 钱包主界面
+
+创建完成后进入钱包主页，左侧为 `Home / Earn / Activity / Apps / Profile`，左下角显示当前地址，点击复制图标即可复制完整地址。
+
+<figure><img src="../.gitbook/assets/sui-wallet-home.png" alt="Slush 钱包主页"><figcaption><p>钱包主界面（示意图为 Devnet 环境）</p></figcaption></figure>
+
+### 5. 切换网络（开发者）
+
+点击左下角 `Profile` → `Network`，可以在 `Mainnet / Testnet / Devnet` 之间切换：
+
+<figure><img src="../.gitbook/assets/sui-wallet-network.png" alt="切换网络"><figcaption><p>Profile → Network 切换主网 / 测试网 / 开发网</p></figcaption></figure>
+
+* 真实发币与交易请使用 `Mainnet`。
+* 测试网/开发网的测试 SUI 可通过 Sui 官方水龙头获取：[https://faucet.sui.io/](https://faucet.sui.io/)。
+
+### 6. 使用手机端
 
 安卓用户可在 Google Play 搜索 `Sui Wallet` 下载安装：
 
-<figure><img src="../.gitbook/assets/下载 (2).png" alt="" width="375"><figcaption></figcaption></figure>
 
 创建钱包时选择支持的登录方式，或使用 `Create a new passphrase account`，并安全保存助记词：
 
@@ -62,23 +81,24 @@ Sui Wallet 是 Sui 官方推出的钱包，支持浏览器插件与手机 App，
 ## 结果与注意事项
 
 * 密码与助记词都要安全保存：密码用于解锁，助记词用于恢复，丢失后无法找回。
-* 插件安装完成后，回到 GTokenTool 页面点击「连接钱包」，选择 Sui Wallet 即可连接。
-* 水龙头仅用于测试网，领取的测试 SUI 没有真实价值。
+* 插件安装完成后，回到 GTokenTool 页面点击「连接钱包」，选择 Sui Wallet（Slush）即可连接。
+* 测试网的 SUI 没有真实价值，主网发币与交易需要真实 SUI。
+* 官方钱包已更名 Slush，安装时搜索 `Sui Wallet` 或 `Slush` 均可。
 * 建议在可信设备上操作，不要在无痕窗口或公共电脑上创建钱包。
 
 ## 常见问题
 
+### Q: Sui Wallet 和 Slush 是什么关系？
+
+**A:** 同一个官方钱包，Slush 是新品牌名；插件与手机端均为同一团队维护。
+
 ### Q: Suiet 钱包还能用吗？
 
-**A:** 不能。Suiet 已于 2026 年 11 月 14 日停止服务，Chrome 扩展已下线；请改用 Sui Wallet（现名 Slush）或其他支持 Sui 的钱包。
-
-### Q: 助记词丢了怎么办？
-
-**A:** 助记词是恢复钱包的唯一凭证，丢失后无法找回；请务必在创建时离线备份。
+**A:** 不能。Suiet 已于 2026 年 11 月 14 日停止服务，Chrome 扩展已下线；请改用 Sui Wallet（Slush）或其他支持 Sui 的钱包。
 
 ### Q: 水龙头领的 SUI 能用吗？
 
-**A:** 只能在 Devnet / Testnet 使用，没有真实价值，主网发币需要真实 SUI。
+**A:** 只能在 Testnet / Devnet 使用，没有真实价值；主网发币需要真实 SUI。
 
 ## 连接 GTokenTool
 
