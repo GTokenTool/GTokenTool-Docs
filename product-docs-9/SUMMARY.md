@@ -71,8 +71,6 @@
   * [SOL-Relay-Transfer](solana/wallet-verwaltung/sol-relay-transfer.md)
   * [WSOL tauschen](solana/wallet-verwaltung/wsol-tauschen.md)
 * [Liquiditätsverwaltung](solana/liquiditatsverwaltung/README.md)
-  * [Create OpenBook Market ID](solana/liquiditatsverwaltung/create-openbook-market-id.md)
-  * [OpenBook Market ID nachschlagen](solana/liquiditatsverwaltung/openbook-market-id-nachschlagen.md)
   * [Liquiditätspool verbrennen](solana/liquiditatsverwaltung/liquiditatspool-verbrennen.md)
   * [Liquidität entfernen](solana/liquiditatsverwaltung/liquiditat-entfernen.md)
   * [Liquidität im Batch entfernen](solana/liquiditatsverwaltung/liquiditat-im-batch-entfernen.md)
