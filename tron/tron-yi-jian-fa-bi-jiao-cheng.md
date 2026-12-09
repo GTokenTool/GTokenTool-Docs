@@ -23,7 +23,7 @@ GTokenTool 的 Tron 发币工具用于在波场发行标准 TRC-20 或含税 TRC
 
 先确认右上角网络是「正式网」，再点「连接钱包」，在钱包弹窗里选 TronLink 并授权。页面顶部的「能量方案」会显示当前地址的能量与带宽；没有能量不用提前质押，点「开始创建」时会自动按市场价把缺的部分租好。
 
-<figure><img src="../.gitbook/assets/tron-create-page.png" alt="连接钱包"><figcaption><p>连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="连接钱包"><figcaption><p>右上角确认网络并连接钱包</p></figcaption></figure>
 
 ### 2. 选择代币类型
 
@@ -34,6 +34,8 @@ GTokenTool 的 Tron 发币工具用于在波场发行标准 TRC-20 或含税 TRC
 
 只想要一个普通代币，选标准代币即可。
 
+<figure><img src="../.gitbook/assets/tron-create-type.png" alt="选择代币类型"><figcaption><p>选择标准代币或含税代币</p></figcaption></figure>
+
 ### 3. 填写代币信息
 
 * **代币全称**：代币的完整名称，例如 `GToken`。
@@ -42,7 +44,7 @@ GTokenTool 的 Tron 发币工具用于在波场发行标准 TRC-20 或含税 TRC
 * **总供应量**：部署时一次性全部铸造给管理员地址，合约没有增发方法，部署后总量不会再变。
 * **管理员地址**：填将要持有代币的钱包地址，通常是当前连接的钱包。它会被记为合约 owner，只保留转权（transferOwnership）和弃权（renounceOwnership）两个权限，没有暂停、黑名单或改税率的入口。
 
-<figure><img src="../.gitbook/assets/tron-create-form.png" alt="填写代币信息"><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="填写代币信息"><figcaption><p>填写代币信息</p></figcaption></figure>
 
 ### 4. 核对费用并创建
 
@@ -53,6 +55,8 @@ GTokenTool 的 Tron 发币工具用于在波场发行标准 TRC-20 或含税 TRC
 * **带宽**：另外预留少量 TRX 支付带宽燃烧。
 
 确认「预计需要」的总额在钱包余额以内，点「开始创建」，在 TronLink 弹窗里核对交易并确认。上链确认后，页面会给出新代币的合约地址，以及这次部署使用的合约源码。
+
+<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="核对费用并创建"><figcaption><p>核对费用后点「开始创建」</p></figcaption></figure>
 
 ### 5. 需要开源时（可选）
 

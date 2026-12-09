@@ -25,8 +25,6 @@ GTokenTool 的市值机器人用于在 Tron 上批量拉盘、砸盘和刷交易
 
 页面分「市值管理」「机器人钱包」「运行记录」三个标签。
 
-<figure><img src="../.gitbook/assets/tron-market-page.png" alt="市值管理页面"><figcaption><p>市值管理页面</p></figcaption></figure>
-
 ### 2. 选择交易对
 
 页面顶部的「交易对」分两栏：
@@ -36,6 +34,8 @@ GTokenTool 的市值机器人用于在 Tron 上批量拉盘、砸盘和刷交易
 
 点代币卡片，输入合约地址搜索并选中；选好后，右侧「当前价格」会显示这条交易对在 SunSwap 上的实时价格。
 
+<figure><img src="../.gitbook/assets/tron-market-pair.png" alt="选择交易对"><figcaption><p>选择基础代币和目标代币</p></figcaption></figure>
+
 ### 3. 选择模式与目标价格
 
 * **拉盘**：机器人持续买入。目标价格必须**高于**当前价格。
@@ -44,7 +44,7 @@ GTokenTool 的市值机器人用于在 Tron 上批量拉盘、砸盘和刷交易
 
 在「目标价格」里填入你要冲到的价格；页面会提示目标价与当前价的关系是否正确。
 
-<figure><img src="../.gitbook/assets/tron-market-params.png" alt="模式与参数"><figcaption><p>模式与参数</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-market-mode.png" alt="选择模式与目标价格"><figcaption><p>选择拉盘 / 砸盘并填写目标价格</p></figcaption></figure>
 
 ### 4. 设置每轮金额
 
@@ -56,12 +56,16 @@ GTokenTool 的市值机器人用于在 Tron 上批量拉盘、砸盘和刷交易
 
 拉盘模式下，金额是花多少 TRX；砸盘模式下，金额是卖多少目标代币。页面底部会用一句话确认，例如「每次买入 0.01 TRX」「每次卖出 0.01 USDT」。
 
+<figure><img src="../.gitbook/assets/tron-market-amount.png" alt="设置每轮金额"><figcaption><p>选择全部 / 随机 / 固定</p></figcaption></figure>
+
 ### 5. 设置执行参数
 
 * **执行间隔（秒）**：填两个数，机器人在这个区间里随机取值，例如 3 和 12 表示每隔 3–12 秒执行一次。
 * **滑点（%）**：最少获得量按路由报价下调这个比例计算。
 
 机器人走 SunSwap 路由，参数改完先核对一遍。
+
+<figure><img src="../.gitbook/assets/tron-market-params.png" alt="设置执行参数"><figcaption><p>填写执行间隔和滑点</p></figcaption></figure>
 
 ### 6. 导入机器人钱包
 
@@ -74,6 +78,8 @@ GTokenTool 的市值机器人用于在 Tron 上批量拉盘、砸盘和刷交易
 ### 7. 启动与查看日志
 
 回到「市值管理」标签，点「开始」后，右侧「运行日志」会实时输出每一笔交易的执行结果。运行中可以「停止」；日志支持导出和清空。
+
+<figure><img src="../.gitbook/assets/tron-market-log.png" alt="查看运行日志"><figcaption><p>右侧运行日志和启停按钮</p></figcaption></figure>
 
 {% hint style="info" %}
 切换页面标签不会打断机器人（循环在浏览器里跑），但关闭页面或刷新会停止。

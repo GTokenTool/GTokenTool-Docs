@@ -23,8 +23,6 @@ GTokenTool 的批量归集工具用于把多个钱包里的 TRX 或 TRC-20 资�
 
 批量归集不需要连接主钱包：资产来自你下面粘贴的私钥，目标地址单独填写。
 
-<figure><img src="../.gitbook/assets/tron-collect-page.png" alt="批量归集页"><figcaption><p>批量归集页</p></figcaption></figure>
-
 ### 2. 设置归集目标
 
 * **代币合约地址**：留空就是归集 TRX；填入 TRC-20 合约地址则归集该代币。归集 TRC-20 时不会顺带转走钱包里的 TRX。
@@ -33,13 +31,15 @@ GTokenTool 的批量归集工具用于把多个钱包里的 TRX 或 TRC-20 资�
 
 归集 TRX 时，服务费和带宽手续费会从来源钱包里扣除。
 
+<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="设置归集目标"><figcaption><p>填写归集地址和每个钱包转多少</p></figcaption></figure>
+
 ### 3. 导入来源钱包
 
 在私钥框里粘贴钱包私钥，一行一个，也支持用逗号或空格分隔。
 
 私钥只在本页内存里用于本地签名：不上传、不写入浏览器存储、不发往任何服务器。请只填归集专用的临时钱包，不要贴主钱包私钥。
 
-<figure><img src="../.gitbook/assets/tron-collect-form.png" alt="输入归集信息"><figcaption><p>输入归集信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="导入来源钱包"><figcaption><p>一行一个私钥，私钥只在本地签名</p></figcaption></figure>
 
 ### 4. 核对费用与异常地址
 
@@ -47,6 +47,8 @@ GTokenTool 的批量归集工具用于把多个钱包里的 TRX 或 TRC-20 资�
 * **网络能量**：另算。源地址没有能量时，工具会先租 65,000 能量再发；归集 TRX 时这笔成本从来源钱包扣。
 
 余额不足以支付服务费的地址会先列成异常，不会直接签名。
+
+<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="核对费用"><figcaption><p>核对 2 TRX / 地址的服务费后点「开始归集」</p></figcaption></figure>
 
 ### 5. 开始归集
 

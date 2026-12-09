@@ -23,12 +23,14 @@ GTokenTool 的批量发送工具用于从**一个钱包**向多个地址发送 T
 
 点右上角「连接钱包」并授权 TronLink，网络保持在「正式网」。
 
-<figure><img src="../.gitbook/assets/tron-batch-page.png" alt="连接钱包"><figcaption><p>连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="连接钱包"><figcaption><p>右上角确认网络并连接钱包</p></figcaption></figure>
 
 ### 2. 选择要空投的资产
 
 * **代币地址留空**：发送 TRX 原生币。
 * **填入 TRC-20 合约地址**：发送该代币。第一次发送时，需要先授权本批总额给批量合约，之后一次调用把你的额度逐笔转出去，不需要每个地址签一次。
+
+<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="选择空投资产"><figcaption><p>留空发 TRX，填合约地址发 TRC-20</p></figcaption></figure>
 
 ### 3. 准备接收名单
 
@@ -39,6 +41,8 @@ GTokenTool 的批量发送工具用于从**一个钱包**向多个地址发送 T
 
 页面提供名单模板下载。计算总额前，重复地址会自动合并成一笔，并在页面上列出来。
 
+<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="准备接收名单"><figcaption><p>粘贴名单或上传 CSV / TXT / XLSX</p></figcaption></figure>
+
 ### 4. 设置金额
 
 名单填好后设置金额，两种方式：
@@ -48,7 +52,7 @@ GTokenTool 的批量发送工具用于从**一个钱包**向多个地址发送 T
 
 金额必须符合代币的小数位。
 
-<figure><img src="../.gitbook/assets/tron-batch-list.png" alt="名单、金额与费用"><figcaption><p>名单、金额与费用</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="设置金额"><figcaption><p>统一金额或区间随机</p></figcaption></figure>
 
 ### 5. 核对预览与费用
 
@@ -60,6 +64,8 @@ GTokenTool 的批量发送工具用于从**一个钱包**向多个地址发送 T
 * **网络能量**：按链上 dry-run 逐行估算，无数据时按 32,000 能量兜底，再加 10% 余量。
 
 名单超过 200 个地址会自动切成连续批次，每批各收 30 TRX。
+
+<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="核对预览与费用"><figcaption><p>核对配对预览和费用后点「开始空投」</p></figcaption></figure>
 
 ### 6. 签名发送
 

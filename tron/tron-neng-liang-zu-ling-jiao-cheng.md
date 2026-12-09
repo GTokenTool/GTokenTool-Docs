@@ -19,7 +19,7 @@ GTokenTool 的能量租赁工具用于按小时购买波场能量：选好租用
 
 页面会显示当前市场的能量价格、最小/最大下单量和支持的时长。
 
-<figure><img src="../.gitbook/assets/tron-energy-page.png" alt="能量租赁"><figcaption><p>能量租赁</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="能量租赁订单"><figcaption><p>填写租用量和时长</p></figcaption></figure>
 
 ### 2. 连接钱包
 
@@ -39,7 +39,7 @@ GTokenTool 的能量租赁工具用于按小时购买波场能量：选好租用
 
 例如：租 100,000 能量、1 小时，页面报价约 **8.75 TRX**，预计可完成 3 次普通 TRC-20 转账。
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="能量报价"><figcaption><p>能量报价</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="能量报价"><figcaption><p>订单信息、应付金额和预估可转账次数</p></figcaption></figure>
 
 ### 6. 支付并确认到账
 
