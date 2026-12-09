@@ -71,8 +71,6 @@
   * [تحويل SOL عبر وسيط](solana/idarh-almhafz/thwyl-sol-abr-wsyt.md)
   * [تبديل WSOL](solana/idarh-almhafz/tbdyl-wsol.md)
 * [إدارة السيولة](solana/idarh-alsywlh/README.md)
-  * [Create OpenBook Market ID](solana/idarh-alsywlh/create-openbook-market-id.md)
-  * [البحث عن OpenBook Market ID](solana/idarh-alsywlh/albhth-an-openbook-market-id.md)
   * [حرق مجمع السيولة](solana/idarh-alsywlh/hrq-mjma-alsywlh.md)
   * [إزالة السيولة](solana/idarh-alsywlh/izalh-alsywlh.md)
   * [إزالة السيولة بالجملة](solana/idarh-alsywlh/izalh-alsywlh-baljmlh.md)
