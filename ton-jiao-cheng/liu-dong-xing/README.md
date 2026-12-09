@@ -7,10 +7,4 @@ icon: droplet
 
 本栏目介绍 TON 流动性操作：在 STON.fi 创建、添加、移除和销毁流动性，以及直接在 STON.fi 官方界面操作的辅助教程。
 
-## 子教程
-
-* [TON创建流动性教程](../ton-chuang-jian-liu-dong-xing-jiao-cheng.md)
-* [TON添加流动性教程](../ton-tian-jia-liu-dong-xing-jiao-cheng.md)
-* [TON移除流动性教程](../ton-yi-chu-liu-dong-xing-jiao-cheng.md)
-* [TON销毁流动性教程](../ton-xiao-hui-liu-dong-xing-jiao-cheng.md)
-* [STON.fi生成流动性代币教程](../ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md)
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-plus">:plus:</i></h3></td><td><strong>TON创建流动性教程</strong></td><td></td><td><a href="../ton-chuang-jian-liu-dong-xing-jiao-cheng.md">../ton-chuang-jian-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-droplet">:droplet:</i></h3></td><td><strong>TON添加流动性教程</strong></td><td></td><td><a href="../ton-tian-jia-liu-dong-xing-jiao-cheng.md">../ton-tian-jia-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-minus">:minus:</i></h3></td><td><strong>TON移除流动性教程</strong></td><td></td><td><a href="../ton-yi-chu-liu-dong-xing-jiao-cheng.md">../ton-yi-chu-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>TON销毁流动性教程</strong></td><td></td><td><a href="../ton-xiao-hui-liu-dong-xing-jiao-cheng.md">../ton-xiao-hui-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-layer-group">:layer-group:</i></h3></td><td><strong>STON.fi生成流动性代币教程</strong></td><td></td><td><a href="../ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md">../ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md</a></td></tr></tbody></table>
