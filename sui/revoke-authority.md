@@ -1,11 +1,13 @@
 ---
-description: Sui 链放弃权限：放弃代币的增发或冻结权限。
+description: Sui 链放弃权限：在管理代币页放弃增发或冻结权限。
 icon: lock
 ---
 
 # Sui链放弃权限教程
 
-GTokenTool 的「管理代币」页面支持放弃代币权限：可以放弃增发权限或冻结权限，让代币合约不再具备对应能力。放弃权限是不可逆操作，提交前请确认代币与权限类型。
+GTokenTool 的 Sui 代币管理页内置「放弃权限」功能：打开「管理代币」，搜索或选择代币后，切换到「放弃权限」标签，勾选要放弃的权限并提交即可，不需要再进入其他页面。放弃权限是不可逆操作，提交前请确认代币与权限类型。
+
+该操作**不收取服务费（费用 0 SUI）**，只需支付网络 Gas。
 
 ## 视频教程
 
@@ -14,44 +16,50 @@ GTokenTool 的「管理代币」页面支持放弃代币权限：可以放弃增
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
-2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
-3. 钱包内至少准备 **3 SUI**，用于服务费与网络 Gas。
-4. 当前钱包需持有要放弃的权限（增发 / 冻结）。
+2. 钱包内准备少量 SUI 支付网络 Gas。
+3. 当前钱包需持有要放弃的权限（增发 / 冻结）。
 
 ## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开管理代币并连接钱包
 
 管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入管理代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
+右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-management.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
 
 ### 2. 搜索或选择代币
 
-在「管理代币」页面输入代币地址点击「搜索」，或连接钱包后从列表选择代币。选中后，页面底部会显示「更改信息 / 铸造代币 / 燃烧代币 / 冻结账户 / 解冻账户 / 放弃权限」标签。
+在「搜索代币」输入代币地址点击「搜索」，或直接在「我的代币」里点击要操作的代币。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-12-22_10-49-30.png" alt=""><figcaption><p>选择代币进行权限控制</p></figcaption></figure>
+### 3. 切换到「放弃权限」并勾选权限
 
-### 3. 放弃权限
+点击页面上方的「放弃权限」标签，页面会显示当前代币地址与两个开关：
 
-切换到「放弃权限」标签，勾选要放弃的权限（冻结权限 / 增发权限），点击「确定」。
+* **放弃冻结权限**
+* **放弃增发权限**
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-12-22_10-44-47.png" alt=""><figcaption><p>选择放弃冻结权限</p></figcaption></figure>
+按需要勾选，核对后点击「放弃选中权限」。页面会提示「此操作不可逆，请只放弃确定不再需要的权限」。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-12-22_10-44-22.png" alt=""><figcaption><p>选择放弃增发权限</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-revoke.png" alt="管理代币 · 放弃权限"><figcaption><p>管理代币 → 放弃权限：勾选要放弃的权限</p></figcaption></figure>
 
-弹出钱包后，点击确认。交易成功会弹出提示。
+### 4. 在钱包确认
+
+在钱包弹窗中确认交易。费用为 0 SUI，仅需网络 Gas。
 
 ## 结果与注意事项
 
 * 放弃权限是**不可逆操作**：放弃增发权限后无法再增发，放弃冻结权限后无法再冻结/解冻地址。
 * 只有持有对应权限的钱包才能执行；权限已转出时无法操作。
 * 提交前请确认代币与权限类型，避免误放弃影响后续运营。
-* 需支付服务费与网络 Gas，具体以页面提示为准。
+* 该操作服务费为 0 SUI，仅需网络 Gas。
 
 ## 常见问题
+
+### Q: 放弃权限入口在哪里？
+
+**A:** 打开「管理代币」，选择代币后点击「放弃权限」标签即可，无需进入单独页面。
 
 ### Q: 放弃权限后能恢复吗？
 
@@ -60,10 +68,6 @@ GTokenTool 的「管理代币」页面支持放弃代币权限：可以放弃增
 ### Q: 放弃增发权限和冻结权限有什么区别？
 
 **A:** 放弃增发后不能再铸造新代币；放弃冻结后不能再冻结或解冻地址。两者可以分别放弃。
-
-### Q: 为什么按钮不可用？
-
-**A:** 常见原因是未选择代币、未连接钱包，或当前钱包没有对应权限。
 
 ## 连接 GTokenTool
 

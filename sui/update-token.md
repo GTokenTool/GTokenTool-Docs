@@ -1,11 +1,11 @@
 ---
-description: Sui 链更新代币信息：修改名称、符号、Logo 与简介。
+description: Sui 链更新代币信息：在管理代币页修改名称、符号与 Logo。
 icon: arrows-rotate
 ---
 
 # Sui链更新代币信息教程
 
-GTokenTool 的「管理代币」页面支持更新已发行代币的元数据：修改名称、符号、Logo 与简介等。名称、符号与精度在发行时写入链上，部分字段能否修改取决于代币是否保留元数据修改权限。
+GTokenTool 的 Sui 代币管理页内置「更改信息」功能：打开「管理代币」，搜索或选择代币后，切换到「更改信息」标签即可修改名称、符号、Logo 与简介，不需要再进入其他页面。能否修改取决于代币是否保留元数据修改权限。
 
 ## 视频教程
 
@@ -14,64 +14,51 @@ GTokenTool 的「管理代币」页面支持更新已发行代币的元数据：
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
-2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
-3. 钱包内至少准备 **6 SUI**，用于服务费与网络 Gas。
-4. 当前钱包需持有该代币的元数据修改权限。
+2. 钱包内准备少量 SUI 支付网络 Gas。
+3. 当前钱包需持有该代币的元数据修改权限。
 
 ## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开管理代币并连接钱包
 
 管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入管理代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
+右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-management.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
 
 ### 2. 搜索或选择代币
 
-在「管理代币」页面输入代币地址点击「搜索」，或连接钱包后从列表选择代币。选中后默认进入「更改信息」标签。
+在「搜索代币」输入代币地址点击「搜索」，或直接在「我的代币」里点击要修改的代币。选中后，基本信息区会显示代币名称、创建地址、发行总量与各项权限。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-27-13.png" alt=""><figcaption><p>选择代币更改信息</p></figcaption></figure>
+### 3. 切换到「更改信息」
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-27-39.png" alt=""><figcaption><p>更改信息页面</p></figcaption></figure>
+点击页面上方的「更改信息」标签。如果代币的「元数据修改权」显示为未持有，该标签不会出现，无法修改。
 
-### 3. 确认代币信息
+### 4. 修改信息并确认
 
-若列表没有加载出来，请刷新页面后重试；选中代币后会显示当前的名称、符号、Logo 与简介。
+在「更改信息」中修改需要更新的内容（名称、符号、Logo、简介等），核对后点击确认，在钱包弹窗中签名并支付 Gas。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-29-23.png" alt=""><figcaption><p>选择代币</p></figcaption></figure>
+### 5. 查看结果
 
-### 4. 更改信息
-
-在「更改信息」中修改需要更新的内容，例如名称、符号、Logo 或简介。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-30-58.png" alt=""><figcaption><p>更改代币信息</p></figcaption></figure>
-
-### 5. 点击「确认」并签名
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-33-34.png" alt=""><figcaption><p>钱包确认交易</p></figcaption></figure>
-
-弹出钱包后点击确认。交易成功会有提示，下方会显示哈希值，可以点击查看交易情况：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-33-52.png" alt=""><figcaption><p>交易成功哈希</p></figcaption></figure>
+交易成功后页面会显示交易哈希，点击哈希可以前往 Suiscan 查看更新结果。
 
 ## 结果与注意事项
 
-* 页面显示交易哈希，且能在 Suiscan 查到该笔交易，即表示更新成功。
-* 能否修改取决于代币的元数据权限；权限已放弃或转出时无法更新。
+* 页面显示交易哈希，且能在 Suiscan 查到，即表示更新成功。
+* 能否修改取决于代币的元数据权限；权限已放弃或转出时，页面不会显示「更改信息」。
 * 名称、符号等元数据会同步到钱包与区块浏览器的展示，修改后可能需要刷新缓存。
-* 需支付服务费与网络 Gas，具体以页面提示为准。
+* 需支付网络 Gas，具体以页面提示为准。
 
 ## 常见问题
 
+### Q: 更改信息入口在哪里？
+
+**A:** 打开「管理代币」，选择代币后点击「更改信息」标签即可；若没有该标签，说明当前钱包不持有元数据修改权。
+
 ### Q: 可以修改哪些信息？
 
-**A:** 通常包括名称、符号、Logo 与简介，具体以「更改信息」页面可编辑的字段为准。
-
-### Q: 为什么提示没有权限？
-
-**A:** 更新元数据需要持有对应的修改权限；若发行时未保留或已放弃权限，就无法修改。
+**A:** 通常包括名称、符号、Logo 与简介，具体以「更改信息」表单里可编辑的字段为准。
 
 ### Q: 修改后钱包里没变化？
 

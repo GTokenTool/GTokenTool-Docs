@@ -1,13 +1,13 @@
 ---
-description: Sui 链拉黑与解除拉黑：把地址加入或移出代币黑名单。
+description: Sui 链拉黑与解除拉黑：在管理代币页冻结或解冻账户。
 icon: lock
 ---
 
 # Sui链拉黑&解除拉黑教程
 
-GTokenTool 的拉黑工具用于把指定地址加入代币黑名单，或把地址移出黑名单；也支持全局拉黑。被拉黑的地址无法转入或转出该代币，移出后恢复正常。前提是代币在发行时开启了黑名单功能，且管理钱包持有对应的冻结权限。
+GTokenTool 的 Sui 代币管理页内置冻结与解冻功能：打开「管理代币」，搜索或选择代币后，切换到「冻结账户 / 解冻账户」标签即可把地址加入或移出黑名单，也支持全局拉黑/解除全局拉黑，不需要再进入其他页面。
 
-平台服务费为 **1 SUI / 笔**，网络 Gas 另付。
+前提是代币在发行时开启了黑名单功能，且管理钱包持有对应的冻结权限。平台服务费为 **1 SUI / 笔**，网络 Gas 另付。
 
 ## 视频教程
 
@@ -16,80 +16,57 @@ GTokenTool 的拉黑工具用于把指定地址加入代币黑名单，或把地
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
-2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
-3. 钱包内至少准备 **2 SUI**：服务费 1 SUI，另需覆盖网络 Gas。
-4. 代币必须在发行时开启「黑名单」功能，且当前钱包持有冻结权限。
+2. 钱包内至少准备 **2 SUI**：服务费 1 SUI，另需覆盖网络 Gas。
+3. 代币必须在发行时开启「黑名单」功能，且当前钱包持有冻结权限。
 
 ## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开管理代币并连接钱包
 
-拉黑：[https://sui.gtokentool.com/zh-CN/Token/block](https://sui.gtokentool.com/zh-CN/Token/block)
+管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入拉黑页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
+右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-block.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
 
-### 2. 选择代币
+### 2. 搜索或选择代币
 
-点击下拉框选择代币；若没有找到代币，点击「重新加载代币」。
+在「搜索代币」输入代币地址点击「搜索」，或直接在「我的代币」里点击要操作的代币。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_10-27-44.png" alt=""><figcaption><p>选择代币</p></figcaption></figure>
+### 3. 冻结账户（拉黑地址）
 
-### 3. 输入要拉黑的地址
+点击「冻结账户」标签，在「地址」中输入要拉黑的地址：
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_10-29-38.png" alt=""><figcaption><p>输入拉黑地址</p></figcaption></figure>
+* **拉黑**：把该地址加入黑名单
+* **全局拉黑**：一次限制该代币的全部转账，适合紧急止损
+* **解除全局拉黑**：恢复全局转账
 
-### 4. 点击「拉黑」
+<figure><img src="../.gitbook/assets/sui-manage-freeze.png" alt="管理代币 · 冻结账户"><figcaption><p>管理代币 → 冻结账户：输入地址并选择拉黑方式</p></figcaption></figure>
 
-弹出钱包后，点击确认。
+核对地址后点击对应按钮，在钱包弹窗中确认交易（费用 1 SUI）。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-28-20.png" alt=""><figcaption><p>钱包确认交易</p></figcaption></figure>
+### 4. 解冻账户（解除拉黑）
 
-操作成功会显示交易哈希，点击哈希可以跳转浏览器查看交易情况：
+点击「解冻账户」标签，输入要解除拉黑的地址，点击「解除拉黑」，在钱包中确认。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-29-01.png" alt=""><figcaption><p>拉黑成功</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-unfreeze.png" alt="管理代币 · 解冻账户"><figcaption><p>管理代币 → 解冻账户：输入地址并解除拉黑</p></figcaption></figure>
 
-### 5. 解除拉黑
+### 5. 查看结果
 
-打开「解除拉黑」开关，下方按钮会变成「解除拉黑」。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-32-41.png" alt=""><figcaption><p>切换到解除拉黑</p></figcaption></figure>
-
-点击「解除拉黑」，弹出钱包后确认：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-33-28.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
-
-操作成功会显示交易哈希：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-33-54.png" alt=""><figcaption><p>解除拉黑成功</p></figcaption></figure>
-
-### 6. 全局拉黑与解除
-
-选择代币后，点击「全局拉黑」，弹出钱包后确认：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-37-17.png" alt=""><figcaption><p>全局拉黑钱包确认</p></figcaption></figure>
-
-操作成功会显示交易哈希：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-37-40.png" alt=""><figcaption><p>全局拉黑成功</p></figcaption></figure>
-
-想解除全局拉黑，点击「解除全局拉黑」：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-40-03.png" alt=""><figcaption><p>解除全局拉黑钱包确认</p></figcaption></figure>
-
-操作成功会显示交易哈希：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-41-35.png" alt=""><figcaption><p>解除全局拉黑成功</p></figcaption></figure>
+操作成功后页面会显示交易哈希，点击哈希可以前往 Suiscan 查看交易结果。
 
 ## 结果与注意事项
 
 * 操作成功会显示交易哈希，且能在 Suiscan 查到对应交易。
-* 被拉黑的地址无法转入或转出该代币；移出黑名单后恢复正常。
+* 被拉黑的地址无法转入或转出该代币；解除后恢复正常。
 * 只有发行时开启黑名单、且管理钱包持有冻结权限的代币才能执行。
-* 服务费为 **1 SUI / 笔**，网络 Gas 另付；全局拉黑与普通拉黑分别计费。
+* 服务费为 **1 SUI / 笔**（以页面显示为准），网络 Gas 另付；全局拉黑与普通拉黑分别计费。
 
 ## 常见问题
+
+### Q: 拉黑入口在哪里？
+
+**A:** 打开「管理代币」，选择代币后点击「冻结账户」或「解冻账户」标签即可，无需进入单独页面。
 
 ### Q: 为什么提示不能拉黑？
 
@@ -97,11 +74,7 @@ GTokenTool 的拉黑工具用于把指定地址加入代币黑名单，或把地
 
 ### Q: 拉黑后还能恢复吗？
 
-**A:** 可以。按步骤 5 打开「解除拉黑」开关，再提交一次即可。
-
-### Q: 全局拉黑有什么用？
-
-**A:** 全局拉黑会一次限制该代币的全部转账，适合紧急止损；解除后恢复正常。执行前请确认影响范围。
+**A:** 可以。切换到「解冻账户」，输入该地址提交一次即可。
 
 ## 连接 GTokenTool
 

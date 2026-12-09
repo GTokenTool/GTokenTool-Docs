@@ -1,13 +1,13 @@
 ---
-description: Sui 链铸造代币：给已发行代币增发并分发到指定地址。
+description: Sui 链铸造代币：在管理代币页给已发行代币增发。
 icon: coins
 ---
 
 # Sui链铸造代币教程
 
-GTokenTool 的铸造代币工具用于给**已经发行过**的代币增发：先在下方选中代币，再填写接收地址与数量，确认后在钱包中签名。可以给多个地址一次增发，适合奖励分发与补充流动性。
+GTokenTool 的 Sui 代币管理页内置铸造功能：打开「管理代币」，搜索或选择代币后，直接切换到「铸造代币」标签即可增发，不需要再进入其他页面。可以给多个地址一次增发，适合奖励分发与补充流动性。
 
-平台服务费为 **1 SUI / 笔**，网络 Gas 另付。
+平台服务费为 **1 SUI / 笔**（以页面显示为准），网络 Gas 另付。
 
 ## 视频教程
 
@@ -16,48 +16,49 @@ GTokenTool 的铸造代币工具用于给**已经发行过**的代币增发：�
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
-2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
-3. 钱包内至少准备 **2 SUI**：服务费 1 SUI，另需覆盖网络 Gas。
-4. 需要持有该代币的增发权限（TreasuryCap）。
+2. 钱包内至少准备 **2 SUI**：服务费 1 SUI，另需覆盖网络 Gas。
+3. 当前钱包需要持有该代币的增发权限（TreasuryCap）。
 
 ## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开管理代币并连接钱包
 
-铸造代币：[https://sui.gtokentool.com/zh-CN/Token/mint](https://sui.gtokentool.com/zh-CN/Token/mint)
+管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入铸造代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
+右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-mint.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
 
-### 2. 选择代币
+### 2. 搜索或选择代币
 
-点击下拉选择框选择代币；若没有加载出代币，请点击「重新加载代币」。
+在「搜索代币」输入代币地址，点击「搜索」；也可以直接在「我的代币」里点击要操作的代币。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-07-29.png" alt=""><figcaption><p>选择代币</p></figcaption></figure>
+### 3. 切换到「铸造代币」并填写地址与数量
 
-### 3. 输入铸币地址和数量
+选中代币后，点击页面上方的「铸造代币」标签。在编辑区按行填写「地址,数量」，也可以点「上传文件」导入；数量可以点「自动添加数量」统一补齐。
 
-按示例格式填写接收地址与数量（**注意代币精度**），每行一个地址；可以给多个地址同时增发。
+<figure><img src="../.gitbook/assets/sui-manage-mint.png" alt="管理代币 · 铸造代币"><figcaption><p>管理代币 → 铸造代币：选择代币并填写地址与数量</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-09-36.png" alt=""><figcaption><p>输入铸币地址和数量</p></figcaption></figure>
+### 4. 点击「铸造」并在钱包确认
 
-### 4. 点击「铸造」并确认
+核对地址与数量（注意代币精度），点击铸造按钮，在钱包弹窗中确认交易并支付费用。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-11-05.png" alt=""><figcaption><p>钱包确认交易</p></figcaption></figure>
+### 5. 查看结果
 
-弹出钱包后点击确认，下方出现哈希值代表交易成功，可以点击去查看交易情况：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-18-44.png" alt=""><figcaption><p>交易成功哈希</p></figcaption></figure>
+交易成功后页面会显示交易哈希，点击哈希可以前往 Suiscan 查看交易与增发结果。
 
 ## 结果与注意事项
 
 * 页面显示交易哈希，且能在 Suiscan 查到该笔交易，即表示增发成功。
 * 只有持有增发权限（TreasuryCap）的钱包才能铸造；权限已放弃或转出时无法操作。
-* 增发会按代币精度换算，数量填写前请核对精度，避免多发或少发。
-* 服务费为 **1 SUI / 笔**，网络 Gas 另付。
+* 增发数量按代币精度换算，填写前请核对精度，避免多发或少发。
+* 服务费以页面显示为准（当前 1 SUI / 笔），网络 Gas 另付。
 
 ## 常见问题
+
+### Q: 铸造入口在哪里？
+
+**A:** 打开「管理代币」，搜索或选择代币后，点击页面上方的「铸造代币」标签即可，无需进入单独页面。
 
 ### Q: 可以给多个地址一次增发吗？
 
@@ -66,10 +67,6 @@ GTokenTool 的铸造代币工具用于给**已经发行过**的代币增发：�
 ### Q: 为什么铸造按钮不可用？
 
 **A:** 常见原因是未选择代币、未连接钱包，或当前钱包没有该代币的增发权限。
-
-### Q: 增发数量怎么换算？
-
-**A:** 按代币精度换算，例如精度为 9 时，填 1 表示 1 枚代币。填写前请确认代币精度。
 
 ## 连接 GTokenTool
 
