@@ -3,11 +3,11 @@ description: 在市值管理页面选择代币对和 DEX，导入钱包后按拉
 icon: robot
 ---
 
-# Jup市值管理机器人教程
+# 市值管理机器人教程
 
-市值管理可以预设并自动执行交易指令，在所选 DEX 上批量下单。Jup 入口、Raydium 入口，以及文档里的防夹刷量、多线程砸盘、Bonk（Letsbonk）教程，指的都是同一个「市值管理」页面，只是默认 DEX 或讲解的模式不同。
+市值管理可以预设并自动执行交易指令，在所选 DEX 上批量下单。文档里的防夹刷量、多线程砸盘教程，以及 Raydium 入口，打开的都是同一个「市值管理」页面，只是默认 DEX 或讲解的模式不同。
 
-本篇从 Jup 入口讲起，打开后默认 DEX 为 PumpFun AMM，并以「拉盘」作为完整示例。防夹刷量、砸盘与多线程、Bonk 选项、Raydium 入口的说明见文末链接。
+本篇从「市值」入口进入，打开后默认 DEX 为 PumpFun AMM，并以「拉盘」作为完整示例。防夹刷量、砸盘与多线程、Raydium 入口的说明见文末链接。
 
 ## 视频演示
 
@@ -34,17 +34,17 @@ icon: robot
 
 页面上方有「市值管理」「运行历史」两个标签，以及「全屏」。其下是「数据报表」（标注「当前数据每 40 秒自动刷新」）和「校验余额」。
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="市值管理页面，左侧为市值，默认 DEX 为 PumpFun AMM"><figcaption><p>从 Jup 入口进入市值管理，连接钱包并确认网络为 Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/jup-enter.png" alt="市值管理页面，左侧为市值，默认 DEX 为 PumpFun AMM"><figcaption><p>从「市值」入口进入市值管理，连接钱包并确认网络为 Solana Mainnet</p></figcaption></figure>
 
 ### 2. 选择代币对和 DEX
 
 在「代币对」（01）中，点击「选择目标代币」填写目标代币。「基础代币（价值币）」默认是 SOL（截图中地址显示为 So11...1112）。点击后会出现「选择基础代币」窗口，列表为：SOL / Wrapped SOL、USDC / USD Coin、USDT / USDT、USD1 / USD1、ANTFUN / ANTFUN。
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="代币对：选择目标代币，基础代币为 SOL，DEX 为 PumpFun AMM"><figcaption><p>选择目标代币和基础代币。Jup 入口默认 DEX 为 PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="代币对：选择目标代币，基础代币为 SOL，DEX 为 PumpFun AMM"><figcaption><p>选择目标代币和基础代币。「市值」入口默认 DEX 为 PumpFun AMM</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="选择基础代币窗口"><figcaption><p>选择基础代币：SOL、USDC、USDT、USD1、ANTFUN</p></figcaption></figure>
 
-「DEX 选择」在 Jup 入口默认是 PumpFun AMM。下拉菜单共 11 项，菜单标签依次为：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe。菜单里没有 Letsbonk 或 LetsBonk 这个名称，也没有名为 Raydium Auto、RaydiumV2、RaydiumV3 的选项，页面上也没有单独的「池子类型」控件。
+「DEX 选择」在「市值」入口默认是 PumpFun AMM。下拉菜单共 11 项，菜单标签依次为：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe。菜单里没有 Letsbonk 或 LetsBonk 这个名称，也没有名为 Raydium Auto、RaydiumV2、RaydiumV3 的选项，页面上也没有单独的「池子类型」控件。
 
 页内说明提到，Raydium Auto 会在 AMM v4 / CPMM / CLMM 中自动选池；这是说明里的说法，下拉菜单里并没有「Raydium Auto」这一项。常见问题中写明：一次跑多个代币时，这些代币必须使用同一种池子类型。
 
@@ -81,7 +81,7 @@ icon: robot
 
 <figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="刷交易量模式默认参数"><figcaption><p>刷交易量模式一览：买入和卖出概率、买入金额区间、卖出金额百分比</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="防夹刷量模式默认参数"><figcaption><p>防夹刷量模式一览。完整步骤见 Jup 市值防夹刷量教程</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="防夹刷量模式默认参数"><figcaption><p>防夹刷量模式一览。完整步骤见市值防夹刷量教程</p></figcaption></figure>
 
 ### 5. 点击「开始」，查看运行日志
 
@@ -93,7 +93,7 @@ icon: robot
 
 ## 结果与注意事项
 
-* Jup 入口、Raydium 入口以及防夹刷量、砸盘、Bonk 相关教程，用的是同一个「市值管理」页面。
+* 「市值」入口、Raydium 入口以及防夹刷量、砸盘教程，用的是同一个「市值管理」页面。
 * 每笔钱包交易收取 0.001 SOL 平台服务费，会员价为 0.0001 SOL；另需支付网络费、Gas 优先费、交易场所费用与滑点。
 * 买入滑点不要设得过高，买入也不要过快，否则有被夹子机器人攻击的风险。如果代币有多个底池，请选择对应的 DEX。
 * 运行期间必须保持当前页面打开。关掉标签页后，不会有服务器继续下单。
@@ -124,7 +124,7 @@ icon: robot
 
 ### Q: 防夹刷量、砸盘、Bonk 和 Raydium 入口怎么用？
 
-**A:** 它们都在同一个「市值管理」页面上。见 [市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)、[市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)、[Letsbonk代币使用Jup市值教程](jup-market-cap-management-robot-letsbonk.md)、[Raydium市值管理机器人教程](raydium-volume-bot.md)。
+**A:** 它们都在同一个「市值管理」页面上。见 [市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)、[市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)、[Raydium市值管理机器人教程](raydium-volume-bot.md)。Bonk 是「DEX 选择」里的一个选项，没有单独的 Bonk 页面。
 
 ## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
