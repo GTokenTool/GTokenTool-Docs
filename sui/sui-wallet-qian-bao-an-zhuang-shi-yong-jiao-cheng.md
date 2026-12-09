@@ -74,6 +74,10 @@ Sui Wallet 是 Sui 官方钱包，现已更名为 **Slush**，支持浏览器插
 * 手机端的账户创建流程与插件一致：选择「Passphrase」创建或导入 12 词账户（也可用社交登录/私钥导入），保存助记词并设置密码。
 * 开发者在「Profile → Network」切换主网 / 测试网 / 开发网；测试 SUI 通过 Sui 官方水龙头获取：[https://faucet.sui.io/](https://faucet.sui.io/)。
 
+<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Slush 移动端欢迎页"><figcaption><p>Slush 移动端：欢迎页</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush 移动端创建账户"><figcaption><p>Slush 移动端：选择账户创建方式</p></figcaption></figure>
+
 ## 结果与注意事项
 
 * 密码与助记词都要安全保存：密码用于解锁，助记词用于恢复，丢失后无法找回。
