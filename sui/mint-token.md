@@ -27,17 +27,19 @@ GTokenTool 的 Sui 代币管理页内置铸造功能：打开「管理代币」�
 
 右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 搜索或选择代币
 
 在「搜索代币」输入代币地址，点击「搜索」；也可以直接在「我的代币」里点击要操作的代币。
 
+<figure><img src="../.gitbook/assets/sui-manage-mint-pick.png" alt="搜索或选择代币"><figcaption><p>搜索代币或从「我的代币」选择</p></figcaption></figure>
+
 ### 3. 切换到「铸造代币」并填写地址与数量
 
 选中代币后，点击页面上方的「铸造代币」标签。在编辑区按行填写「地址,数量」，也可以点「上传文件」导入；数量可以点「自动添加数量」统一补齐。
 
-<figure><img src="../.gitbook/assets/sui-manage-mint.png" alt="管理代币 · 铸造代币"><figcaption><p>管理代币 → 铸造代币：选择代币并填写地址与数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="管理代币操作"><figcaption><p>管理代币：对应标签页操作区</p></figcaption></figure>
 
 ### 4. 点击「铸造」并在钱包确认
 

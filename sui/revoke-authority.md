@@ -27,11 +27,13 @@ GTokenTool 的 Sui 代币管理页内置「放弃权限」功能：打开「管�
 
 右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 搜索或选择代币
 
 在「搜索代币」输入代币地址点击「搜索」，或直接在「我的代币」里点击要操作的代币。
+
+<figure><img src="../.gitbook/assets/sui-manage-revoke-pick.png" alt="搜索或选择代币"><figcaption><p>搜索代币或从「我的代币」选择</p></figcaption></figure>
 
 ### 3. 切换到「放弃权限」并勾选权限
 
@@ -42,7 +44,7 @@ GTokenTool 的 Sui 代币管理页内置「放弃权限」功能：打开「管�
 
 按需要勾选，核对后点击「放弃选中权限」。页面会提示「此操作不可逆，请只放弃确定不再需要的权限」。
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke.png" alt="管理代币 · 放弃权限"><figcaption><p>管理代币 → 放弃权限：勾选要放弃的权限</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="管理代币操作"><figcaption><p>管理代币：对应标签页操作区</p></figcaption></figure>
 
 ### 4. 在钱包确认
 

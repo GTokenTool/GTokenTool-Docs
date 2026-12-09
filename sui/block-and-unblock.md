@@ -27,11 +27,13 @@ GTokenTool 的 Sui 代币管理页内置冻结与解冻功能：打开「管理�
 
 右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-management.png" alt="管理代币页（未连接）"><figcaption><p>管理代币页：右上角连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 搜索或选择代币
 
 在「搜索代币」输入代币地址点击「搜索」，或直接在「我的代币」里点击要操作的代币。
+
+<figure><img src="../.gitbook/assets/sui-manage-freeze-pick.png" alt="搜索或选择代币"><figcaption><p>搜索代币或从「我的代币」选择</p></figcaption></figure>
 
 ### 3. 冻结账户（拉黑地址）
 
@@ -41,7 +43,7 @@ GTokenTool 的 Sui 代币管理页内置冻结与解冻功能：打开「管理�
 * **全局拉黑**：一次限制该代币的全部转账，适合紧急止损
 * **解除全局拉黑**：恢复全局转账
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze.png" alt="管理代币 · 冻结账户"><figcaption><p>管理代币 → 冻结账户：输入地址并选择拉黑方式</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="管理代币操作"><figcaption><p>管理代币：对应标签页操作区</p></figcaption></figure>
 
 核对地址后点击对应按钮，在钱包弹窗中确认交易（费用 1 SUI）。
 
@@ -49,7 +51,7 @@ GTokenTool 的 Sui 代币管理页内置冻结与解冻功能：打开「管理�
 
 点击「解冻账户」标签，输入要解除拉黑的地址，点击「解除拉黑」，在钱包中确认。
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze.png" alt="管理代币 · 解冻账户"><figcaption><p>管理代币 → 解冻账户：输入地址并解除拉黑</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="管理代币操作"><figcaption><p>管理代币：对应标签页操作区</p></figcaption></figure>
 
 ### 5. 查看结果
 
