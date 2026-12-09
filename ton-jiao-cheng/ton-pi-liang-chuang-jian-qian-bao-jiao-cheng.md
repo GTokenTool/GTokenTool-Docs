@@ -30,17 +30,19 @@ icon: wallet
 
 在「输入数量」里填要生成的钱包个数，单个浏览器会话最多 500 个。
 
+<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="输入生成数量"><figcaption><p>输入数量，例如 3 个</p></figcaption></figure>
+
 ### 3. 点击生成钱包
 
-点「生成钱包」，密钥对在页面内用本地随机数生成，不会上传到服务器。生成完成后，下方表格会列出每个钱包的地址和私钥。
+点「生成钱包」，密钥对在页面内用本地随机数生成，不会上传到服务器。生成完成后，下方表格会列出每个钱包的地址和私钥（助记词）；截图里的助记词已打码。
 
-### 4. 导出 Excel
+<figure><img src="../.gitbook/assets/ton-batch-wallets-generated-2026-12.png" alt="生成结果"><figcaption><p>生成完成：地址和私钥（截图已打码）</p></figcaption></figure>
 
-点「导出 Excel」，把当前生成的钱包整份导出。导出文件包含地址和私钥，属于明文敏感信息。
+### 4. 导出 Excel 并离线保存
 
-### 5. 离线保存
+点「导出 Excel」，把当前生成的钱包整份导出。导出文件包含地址和私钥，属于明文敏感信息，请保存到离线位置，不要放在网盘、聊天记录或公开仓库里。
 
-把导出文件保存到离线位置，不要放在网盘、聊天记录或公开仓库里。需要使用时再导入到批量发送、批量归集等工具。
+<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="导出 Excel"><figcaption><p>点「导出 Excel」导出整份钱包</p></figcaption></figure>
 
 ## 结果与注意事项
 
