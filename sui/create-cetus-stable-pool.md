@@ -1,13 +1,13 @@
 ---
-description: Sui 链创建 Cetus 稳定池：为代币对注入初始流动性。
+description: Sui 链创建 Cetus 流动性池：选择代币对、初始价格与加池数量。
 icon: gauge
 ---
 
 # Sui链创建 Cetus 稳定池教程
 
-GTokenTool 的创建流动性工具可以在 Cetus 上为代币创建稳定池：先选基础代币与报价代币，填入初始价格和数量，确认后在钱包中签名即可完成建池并注入流动性。
+GTokenTool 的创建流动性工具可以在 Cetus 上为代币创建流动性池：先连接钱包并选好基础代币与报价代币，填入初始价格和加池数量，确认后在钱包中签名即可完成建池并注入流动性。
 
-建池费用由 Cetus 官方收取，另需支付平台服务费与网络 Gas，具体以页面提示为准。
+平台服务费为 **1 SUI / 笔**，Cetus 官方建池费用与网络 Gas 另付。
 
 ## 视频教程
 
@@ -16,62 +16,54 @@ GTokenTool 的创建流动性工具可以在 Cetus 上为代币创建稳定池�
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
-2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
-3. 钱包内至少准备 **2 SUI**，另需覆盖建池费用与网络 Gas。
-4. 准备基础代币与报价代币，并确认钱包里两种代币都足够，否则建池会失败。
+2. 钱包内准备 **两种代币**（基础代币与报价代币）及足够的 SUI。
+3. 确认钱包里两种代币余额都足够，否则会添加失败。
 
 ## 操作步骤
 
-### 1. 连接钱包
+### 1. 打开创建流动性并连接钱包
 
 创建流动性：[https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool)
 
-进入创建流动性页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
+右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
-<figure><img src="../.gitbook/assets/sui-create-pool.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-create-pool.png" alt="创建流动性页面"><figcaption><p>创建流动性：代币对、开盘价格、加池数量</p></figcaption></figure>
 
-### 2. 选择基础代币
+### 2. 选择基础代币与报价代币
 
-选择基础代币后，下方会显示基础代币的余额。
+* **基础代币**：选择你发行或要加池的代币（连接钱包后从钱包代币中选择）；
+* **报价代币**：点击报价代币下拉，选择 SUI、USDC 或 USDT。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-26_18-07-00.png" alt=""><figcaption><p>选择基础代币</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-quote.png" alt="选择报价代币"><figcaption><p>选择报价代币：SUI / USDC / USDT</p></figcaption></figure>
 
-### 3. 选择报价代币
+### 3. 设置初始价格
 
-选择报价代币后，下方会显示报价代币的余额。
+「开盘价格」表示 1 个基础代币等于多少个报价代币，例如填 `0.001` 表示 1 个基础代币定价 0.001 个报价代币。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-26_18-12-45.png" alt=""><figcaption><p>选择报价代币</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-filled.png" alt="设置初始价格"><figcaption><p>填入初始价格后，页面会换算参考值</p></figcaption></figure>
 
-### 4. 设置初始价格
+### 4. 填写加池数量
 
-初始价格表示 1 个基础代币等于多少个报价代币。
+填写报价代币数量，基础代币数量会按初始价格自动计算；也可以使用 20% / 50% / 80% / 100% 快捷比例。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-26_18-13-53.png" alt=""><figcaption><p>设置初始价格</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-cetus-create.png" alt="加池数量与创建"><figcaption><p>填写加池数量，核对费用后点击创建</p></figcaption></figure>
 
-### 5. 填写加池的报价代币数量
+### 5. 点击「创建」并签名
 
-填写报价代币数量后，系统会按初始价格自动计算基础代币数量。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-26_18-15-51.png" alt=""><figcaption><p>填写加池的报价代币数量</p></figcaption></figure>
-
-### 6. 点击「创建」并确认
-
-弹出钱包后点击确认。交易成功后页面会显示交易哈希，点击哈希可以跳转区块链浏览器查看交易：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-26_18-23-28.png" alt=""><figcaption><p>创建稳定池成功</p></figcaption></figure>
+核对代币对、初始价格与数量，以及页面显示的「费用 1 SUI」，点击创建按钮，在钱包中确认交易并支付建池费用。
 
 ## 结果与注意事项
 
-* 页面显示交易哈希，且能在浏览器查到该笔交易，即表示建池成功。
+* 页面显示交易哈希，且能在 Suiscan / Cetus 查到池子，即表示建池成功。
 * 初始价格决定池子的开盘价，提交前请核对；建池后价格由池子交易决定。
-* 建池需要两种代币都有足够余额，任一不足都会失败。
-* Cetus 建池费用由官方收取，另需平台服务费与网络 Gas，以页面提示为准。
+* 需要两种代币都有足够余额，任一不足都会失败。
+* 平台服务费为 **1 SUI / 笔**，Cetus 官方建池费用与网络 Gas 另付，以页面提示为准。
 
 ## 常见问题
 
-### Q: 什么是稳定池？
+### Q: 创建的是哪种池子？
 
-**A:** 稳定池适合价格锚定的代币对（如稳定币之间），采用更平缓的价格曲线，降低交易滑点。
+**A:** 本工具在 Cetus 上创建流动性池；页面会显示当前费用与支持的代币对。
 
 ### Q: 初始价格怎么填？
 
