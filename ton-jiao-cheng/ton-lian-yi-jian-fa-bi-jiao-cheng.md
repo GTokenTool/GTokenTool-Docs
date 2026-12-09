@@ -27,7 +27,7 @@ icon: coins
 
 打开发币页面 [https://ton.gtokentool.com/create](https://ton.gtokentool.com/create)，点击右上角「连接钱包」。
 
-在弹出的窗口选择 **Wallets**，再选择 **Tonkeeper**，回到钱包里确认连接。不要用扫码登录，扫码登录的钱包无法签名发币。
+在弹出的窗口选择 **Wallets**，再选择 **Tonkeeper**，回到钱包里确认连接。
 
 <figure><img src="../.gitbook/assets/ton-create-connect-2026-12.png" alt=""><figcaption><p>点击右上角「连接钱包」</p></figcaption></figure>
 
@@ -74,7 +74,7 @@ icon: coins
 
 ### Q: 发币钱包需要准备多少 TON？
 
-**A:** 平台服务费 5 TON，另外还要留一点链上 Gas。建议钱包里至少准备 5.5 TON 以上。
+**A:** 平台服务费 5 TON，链上 Gas 另付。钱包里需要准备 5 TON 服务费，再留一点 Gas。
 
 ### Q: 代币名称、简称有字数限制吗？
 
