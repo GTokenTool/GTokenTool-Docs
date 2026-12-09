@@ -29,9 +29,11 @@ icon: gift
 
 <figure><img src="../.gitbook/assets/image (339).png" alt="" width="563"><figcaption></figcaption></figure>
 
-**常见问题：**\* 如果钱包里没收到测试币，请查看下有没有切换到测试网，在测试网才能看到。
+**常见问题：**
 
-* 如果不会切换测试网，可以查看这个教程：[https://www.gtokentool.com/ton/tonkeeper-qian-bao-an-zhuang-jiao-cheng](https://www.gtokentool.com/ton/tonkeeper-qian-bao-an-zhuang-jiao-cheng)
+* 如果钱包里没收到测试币，请查看下有没有切换到测试网，在测试网才能看到。
+* 如果不会切换测试网，可以查看这个教程：[Tonkeeper钱包安装教程](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)。
+* 在 GTokenTool TON 站使用测试网时，在网址后加上 `?testnet` 即可，例如 [https://ton.gtokentool.com/create?testnet](https://ton.gtokentool.com/create?testnet)；切回主网去掉这个参数。
 
 ### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

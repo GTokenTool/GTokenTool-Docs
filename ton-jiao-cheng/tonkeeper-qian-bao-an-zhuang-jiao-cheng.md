@@ -65,6 +65,10 @@ icon: wallet
 
 <figure><img src="../.gitbook/assets/image (307).png" alt="" width="319"><figcaption></figcaption></figure>
 
+## 装好后怎么用
+
+安装并切换到需要的网络后，回到 [ton.gtokentool.com](https://ton.gtokentool.com)，点击右上角「连接钱包」→ Wallets → Tonkeeper，即可开始发币、批量发送或管理流动性。
+
 ### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)

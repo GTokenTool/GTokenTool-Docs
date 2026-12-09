@@ -87,6 +87,15 @@ STON.fi 成立于 2022 年。它的目标是建立一个用户友好的加密货
 
 确认无误后，点击`Confirm`，会弹出钱包，钱包确认就可以了。
 
+## 也可以直接在 GTokenTool 里管理流动性
+
+如果你不想单独到 STON.fi 操作，GTokenTool TON 站也提供流动性工具，支持创建、添加、移除和销毁流动性，平台服务费 2 TON/次，链上 Gas 另付：
+
+* [创建流动性](https://ton.gtokentool.com/fluidity/create)
+* [添加流动性](https://ton.gtokentool.com/fluidity/add)
+* [移除流动性](https://ton.gtokentool.com/fluidity/remove)
+* [销毁流动性](https://ton.gtokentool.com/fluidity/burn)
+
 ## STON.fi生成流动性代币常见问题 FAQ
 
 ### **Q: STON上面没有代币头像怎么办？A:** 需要在STON完成申请，且池子内有超过1万U的流动性，才能进入到STON的默认列表里，从而获得头像。申请链接：[https://docs.google.com/forms/d/e/1FAIpQLScGTZjf5DVRutqykFKF477MHoFS9-qzPhkdbOKmo\_hZn66FVA/viewform](https://docs.google.com/forms/d/e/1FAIpQLScGTZjf5DVRutqykFKF477MHoFS9-qzPhkdbOKmo_hZn66FVA/viewform)

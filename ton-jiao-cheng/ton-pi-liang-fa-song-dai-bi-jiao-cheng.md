@@ -5,35 +5,67 @@ icon: paper-plane
 
 # TON批量发送代币教程
 
+用批量发送工具，一次给多个地址发 TON 主币或 Jetton 代币。每批最多 100 个地址，平台服务费 0.02 TON/地址，链上 Gas 另付。
+
 ## TON批量发送代币视频教程
 
 {% embed url="https://youtu.be/4CttLC6Gg10" %}
 
 ## TON批量发送代币具体流程
 
-### 1.点击连接钱包
+### 1. 连接钱包
 
-批量发币 [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send)
+打开批量发送页面 [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send)，点击右上角「连接钱包」，选择 Tonkeeper 并确认连接。
 
-<figure><img src="../.gitbook/assets/ton1.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-send-connect-2026-12.png" alt=""><figcaption><p>点击右上角「连接钱包」</p></figcaption></figure>
 
-### 2.填写发送信息
+### 2. 选择发送对象
 
-#### 2.1 选择发送Ton主币，还是其他代币。
+* 发 **TON 主币**：代币地址留空。
+* 发 **其他代币（Jetton）**：填入代币的主合约地址，页面会自动读取名称、简称和精度。
 
-选择发送其他代币，需要输入代币地址。
+<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>代币地址留空即发送 TON 主币</p></figcaption></figure>
 
-#### 2.2 填写收款地址和数量
+### 3. 填写接收地址
 
-每一行应包括地址和数量，逗号分隔。
+支持三种方式，任选一种：
 
-例如：0QCLBoC--JdBVhFdhhH9\_gjnlEi3xzmCAXKyLl1iOvZ5IeIG,10
+* **直接粘贴：** 每行一个地址，也支持用逗号或空格分隔。
+* **上传名单：** 支持 CSV / TXT / XLSX，两列「地址、金额」，可以点「下载模板」。
+* **先贴地址后补金额：** 地址多的时候先只填地址，再用右侧「统一金额」一次性补齐。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-21_14-47-24.png" alt=""><figcaption><p>填写发送信息</p></figcaption></figure>
+每批最多 100 个地址，超过会自动分批。
 
-### 3.点击发送
+### 4. 填写金额
 
-弹出钱包确认框，点击`确认`，完成批量发送。
+地址和金额逐行对应，数量必须相同：
+
+* **统一金额：** 整批发同一个数，填好后点「应用到全部」。
+* **区间随机：** 填最小值和最大值，随机生成每个地址的金额。
+
+两栏顶部会显示有效条数；格式不对的地址、没有填金额的行会标红，改完再继续。
+
+<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>地址、金额逐行对应，下方预览配对结果</p></figcaption></figure>
+
+### 5. 核对预览并发送
+
+「配对预览」会逐行列出地址、金额和状态。签名前核对：
+
+* 有效地址数和总金额是否正确；
+* 服务费是否和地址数对得上（0.02 TON/地址）。
+
+确认后点击「发送」，在钱包里逐批确认：
+
+* 发 TON：每批一次确认，直接发送。
+* 发 Jetton：每批两次确认，先授权批量合约使用本批额度，再发起分发。
+
+批量合约会预留 Gas，未用完的部分会自动退回。
+
+### 6. 费用说明
+
+* **平台服务费：** 0.02 TON/地址。
+* **链上 Gas：** 以钱包确认页显示的金额为准。
+* **示例：** 100 个地址 = 2 TON 服务费（不含 Gas），会自动分成一批发送。
 
 ### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
