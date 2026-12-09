@@ -112,7 +112,7 @@
 
 * [TON 代币教程](ton-jiao-cheng/dai-bi/README.md)
   * [Ton链一键发币教程](ton-jiao-cheng/ton-lian-yi-jian-fa-bi-jiao-cheng.md)
-  * [TON代币管理教程（查看、转账、增发、销毁、放弃权限）](ton-jiao-cheng/ton-dai-bi-guan-li-jiao-cheng.md)
+  * [TON代币管理教程（查看、转账、增发、销毁、放弃所有权）](ton-jiao-cheng/ton-dai-bi-guan-li-jiao-cheng.md)
 * [TON 批量工具教程](ton-jiao-cheng/pi-liang/README.md)
   * [TON批量发送代币教程](ton-jiao-cheng/ton-pi-liang-fa-song-dai-bi-jiao-cheng.md)
   * [TON批量创建钱包教程](ton-jiao-cheng/ton-pi-liang-chuang-jian-qian-bao-jiao-cheng.md)
