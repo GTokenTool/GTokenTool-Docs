@@ -13,7 +13,7 @@ GTokenTool 的「管理代币」页面支持更新已发行代币的元数据：
 
 ## 准备事项
 
-1. 安装好 Suiet 钱包或 Sui Wallet 插件：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Suiwallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
 2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
 3. 钱包内至少准备 **6 SUI**，用于服务费与网络 Gas。
 4. 当前钱包需持有该代币的元数据修改权限。
@@ -24,7 +24,7 @@ GTokenTool 的「管理代币」页面支持更新已发行代币的元数据：
 
 管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入管理代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
+进入管理代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
 <figure><img src="../.gitbook/assets/sui-management.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 

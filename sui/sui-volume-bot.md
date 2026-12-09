@@ -16,7 +16,7 @@ GTokenTool 的 Sui 市值机器人用批量钱包按设定间隔自动买入、�
 ## 准备事项
 
 1. 一台电脑或一部手机。
-2. 安装好 Suiet 钱包或 Sui Wallet 插件：[Suiet钱包安装](https://docs.gtokentool.com/sui/suiet-qian-bao-an-zhuang-jiao-cheng)、[Suiwallet钱包安装](https://docs.gtokentool.com/sui/sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng)。
+2. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](https://docs.gtokentool.com/sui/sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng)。
 3. 要进行批量交易的钱包私钥。
 4. 批量交易所需的代币。
 5. 钱包内准备充足的 SUI 与底池代币，数量不足会导致交易失败。
@@ -27,7 +27,7 @@ GTokenTool 的 Sui 市值机器人用批量钱包按设定间隔自动买入、�
 
 市值机器人：[https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool.com/zh-CN/market)
 
-进入市值机器人页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
+进入市值机器人页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
 <figure><img src="../.gitbook/assets/sui-volume-bot.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 

@@ -13,7 +13,7 @@ icon: lock
 
 ## 准备事项
 
-1. 安装好 Sui 钱包并完成备份：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Sui Wallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+1. 安装好 Sui Wallet 钱包（现名 Slush）并完成备份：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
 2. 钱包内持有要锁定的 LP 代币（添加流动性后收到的新代币）。
 3. 钱包内准备足够的 SUI 支付 Gas。
 4. 确认黑洞地址：`0x0000000000000000000000000000000000000000000000000000000000000000`

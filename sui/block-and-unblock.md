@@ -15,7 +15,7 @@ GTokenTool 的拉黑工具用于把指定地址加入代币黑名单，或把地
 
 ## 准备事项
 
-1. 安装好 Suiet 钱包或 Sui Wallet 插件：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Suiwallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
 2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
 3. 钱包内至少准备 **2 SUI**：服务费 1 SUI，另需覆盖网络 Gas。
 4. 代币必须在发行时开启「黑名单」功能，且当前钱包持有冻结权限。
@@ -26,7 +26,7 @@ GTokenTool 的拉黑工具用于把指定地址加入代币黑名单，或把地
 
 拉黑：[https://sui.gtokentool.com/zh-CN/Token/block](https://sui.gtokentool.com/zh-CN/Token/block)
 
-进入拉黑页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
+进入拉黑页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
 <figure><img src="../.gitbook/assets/sui-block.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 

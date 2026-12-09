@@ -15,7 +15,7 @@ Cetus 是 Sui 生态中较大的去中心化交易所（DEX），采用类似 Un
 
 ## 准备事项
 
-1. 安装好 Sui 钱包并完成备份：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Sui Wallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+1. 安装好 Sui Wallet 钱包（现名 Slush）并完成备份：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
 2. 钱包内准备足够的 SUI 支付 Gas。
 3. 准备要组成代币对的两种代币，并确认余额足够注入初始流动性。
 

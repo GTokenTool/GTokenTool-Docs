@@ -15,7 +15,7 @@ GTokenTool 的批量转账工具可从一个钱包向多个地址批量发送 SU
 
 ## 准备事项
 
-1. 安装好 Suiet 钱包或 Sui Wallet 插件：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Suiwallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
 2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
 3. 钱包内准备充足的 SUI：除转账金额外，还要覆盖服务费与网络 Gas。
 4. 准备收款地址清单（每行一个地址，可带金额）。
@@ -26,7 +26,7 @@ GTokenTool 的批量转账工具可从一个钱包向多个地址批量发送 SU
 
 批量转账：[https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)
 
-进入批量转账页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
+进入批量转账页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Sui Wallet（Slush）。
 
 <figure><img src="../.gitbook/assets/sui-batch-transfer.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 

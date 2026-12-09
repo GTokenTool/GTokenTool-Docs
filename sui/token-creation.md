@@ -15,7 +15,7 @@ GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与�
 
 ## 准备事项
 
-1. 安装好 Suiet 钱包或 Sui Wallet 插件：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Suiwallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
 2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
 3. 钱包内至少准备 **11 SUI**：服务费 10 SUI，另需覆盖网络 Gas；余额不足会导致发行失败。
 4. 手机发币建议使用欧易 Web3 钱包，不要用 TP 钱包，TP 不能传 Logo。
@@ -59,7 +59,7 @@ GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与�
 
 核对「部署费用：**10 SUI**」（网络 Gas 另付），点击「发行」，在钱包中确认授权并支付费用：
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="Suiet 钱包确认"><figcaption><p>在 Suiet 钱包中确认交易</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="钱包确认交易"><figcaption><p>在钱包中确认交易</p></figcaption></figure>
 
 签名成功后，页面会显示交易哈希，说明代币已经发行上链：
 

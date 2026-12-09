@@ -150,7 +150,6 @@
   * [Sui链锁定流动性教程](sui/sui-lian-suo-ding-liu-dong-xing-jiao-cheng.md)
 * [辅助教程](sui/auxiliary-tutorial/README.md)
   * [Sui Wallet钱包安装使用教程](sui/sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)
-  * [Suiet钱包安装教程](sui/suiet-qian-bao-an-zhuang-jiao-cheng.md)
   * [Sui链的组成部分有哪些](sui/sui-lian-de-zu-cheng-bu-fen-you-na-xie.md)
 
 ## TRON

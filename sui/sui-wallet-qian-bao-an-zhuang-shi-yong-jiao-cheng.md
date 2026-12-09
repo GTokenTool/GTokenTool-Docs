@@ -7,7 +7,6 @@ icon: circle-down
 
 Sui Wallet 是 Sui 官方推出的钱包，支持浏览器插件与手机 App，可用于管理 SUI 与各类 Sui 代币、连接 DApp，并内置网络切换与水龙头功能。本文以官方 Sui Wallet 插件与手机端为例演示安装流程。
 
-如果需要使用 Suiet 钱包，请参考独立的 [Suiet钱包安装教程](suiet-qian-bao-an-zhuang-jiao-cheng.md)。
 
 ## 视频教程
 
@@ -69,9 +68,9 @@ Sui Wallet 是 Sui 官方推出的钱包，支持浏览器插件与手机 App，
 
 ## 常见问题
 
-### Q: Sui Wallet 和 Suiet 有什么区别？
+### Q: Suiet 钱包还能用吗？
 
-**A:** Sui Wallet 是官方钱包，有插件与手机 App；Suiet 是第三方开源插件钱包，没有独立 App。两者都可以连接 GTokenTool，按习惯选择其一即可；Suiet 的详细安装见 [Suiet钱包安装教程](suiet-qian-bao-an-zhuang-jiao-cheng.md)。
+**A:** 不能。Suiet 已于 2026 年 11 月 14 日停止服务，Chrome 扩展已下线；请改用 Sui Wallet（现名 Slush）或其他支持 Sui 的钱包。
 
 ### Q: 助记词丢了怎么办？
 
