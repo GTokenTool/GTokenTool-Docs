@@ -10,10 +10,6 @@
 * [域名解析教學](domain-resolution.md)
 * [Uniswap 添加流動性教學](uniswap-add-liquidity.md)
 
-## 捆綁節點租借
-
-* [幣安捆綁服務使用對接教學](bundle-node-rental/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-xue.md)
-
 ## Solana
 
 * [創建代幣](solana/chuang-jian-dai-bi/README.md)

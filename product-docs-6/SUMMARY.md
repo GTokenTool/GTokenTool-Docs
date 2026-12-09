@@ -10,12 +10,6 @@
 * [Учебник по резолвингу домена](domain-resolution.md)
 * [Добавление ликвидности в Uniswap](uniswap-add-liquidity.md)
 
-## Аренда Bundle / ноды
-
-* [Интеграция Bundle-сервиса Binance](bundle-node-rental/binance-bundle-service.md)
-* [Регистрация ApiKey](bundle-node-rental/registraciya-apikey.md)
-* [Использование ноды](bundle-node-rental/ispolzovanie-nody.md)
-
 ## Solana
 
 * [Создание токена](solana/sozdanie-tokena/README.md)

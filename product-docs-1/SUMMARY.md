@@ -10,12 +10,6 @@
 * [도메인 연결 가이드](domain-resolution.md)
 * [Uniswap에 유동성 추가하기](uniswap-add-liquidity.md)
 
-## 번들 / 노드 렌탈
-
-* [Binance 번들 서비스 연동 가이드](bundle-node-rental/binance-bundle-service.md)
-* [ApiKey 등록](bundle-node-rental/apikey.md)
-* [노드 사용](bundle-node-rental/undefined.md)
-
 ## Solana
 
 * [토큰 생성](solana/undefined/README.md)

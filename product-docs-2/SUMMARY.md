@@ -10,12 +10,6 @@
 * [Hướng dẫn phân giải tên miền](domain-resolution.md)
 * [Thêm thanh khoản trên Uniswap](uniswap-add-liquidity.md)
 
-## Thuê Bundle / Node
-
-* [Hướng dẫn tích hợp dịch vụ Bundle Binance](bundle-node-rental/binance-bundle-service.md)
-* [Đăng ký ApiKey](bundle-node-rental/dang-ky-apikey.md)
-* [Cách dùng node](bundle-node-rental/cach-dung-node.md)
-
 ## Solana
 
 * [Tạo token](solana/tao-token/README.md)

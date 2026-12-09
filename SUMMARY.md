@@ -15,12 +15,6 @@
 * [svmBNB适配钱包安装与使用](soon-svmbnb/svmbnb-shi-pei-qian-bao-an-zhuang-yu-shi-yong.md)
 * [svmBNB一键创建代币教程](soon-svmbnb/svmbnb-yi-jian-chuang-jian-dai-bi-jiao-cheng.md)
 
-## 捆绑节点租借
-
-* [注册 ApiKey](kun-bang-jie-dian-zu-jie/zhu-ce-apikey.md)
-* [节点的使用](kun-bang-jie-dian-zu-jie/jie-dian-de-shi-yong.md)
-* [币安捆绑服务使用对接教程](kun-bang-jie-dian-zu-jie/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-cheng.md)
-
 ## SVMBNB
 
 * [创建代币](svmbnb/chuang-jian-dai-bi/README.md)

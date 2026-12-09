@@ -11,11 +11,6 @@
 * [Ajouter de la liquidité sur Uniswap](uniswap-add-liquidity.md)
 * [Soon svmBNB](soon-svmbnb.md)
 
-## Bundle / location de nœuds
-
-* [Guide d’intégration du service Bundle Binance](bundle-node-rental/binance-bundle-service.md)
-* [Enregistrer ApiKey](bundle-node-rental/enregistrer-apikey.md)
-* [Utilisation du nœud](bundle-node-rental/utilisation-du-noeud.md)
 * [SVMBNB](svmbnb.md)
 
 ## Solana

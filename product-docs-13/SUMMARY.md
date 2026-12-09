@@ -11,11 +11,6 @@
 * [Uniswap पर लिक्विडिटी जोड़ें](uniswap-add-liquidity.md)
 * [Soon svmBNB](soon-svmbnb.md)
 
-## Bundle / नोड किराया
-
-* [Binance Bundle एकीकरण गाइड](bundle-node-rental/binance-bundle-service.md)
-* [ApiKey पंजीकरण](bundle-node-rental/apikey.md)
-* [नोड का उपयोग](bundle-node-rental/undefined.md)
 * [SVMBNB](svmbnb.md)
 
 ## Solana

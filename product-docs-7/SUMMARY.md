@@ -11,11 +11,6 @@
 * [إضافة سيولة على Uniswap](uniswap-add-liquidity.md)
 * [Soon svmBNB](soon-svmbnb.md)
 
-## Bundle / تأجير العقدة
-
-* [دليل تكامل خدمة Bundle Binance](bundle-node-rental/binance-bundle-service.md)
-* [تسجيل ApiKey](bundle-node-rental/tsjyl-apikey.md)
-* [استخدام العقدة](bundle-node-rental/astkhdam-alaqdh.md)
 * [SVMBNB](svmbnb.md)
 
 ## Solana

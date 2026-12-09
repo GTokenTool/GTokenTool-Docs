@@ -10,12 +10,6 @@
 * [Tutorial de resolución de dominio](domain-resolution.md)
 * [Añadir liquidez en Uniswap](uniswap-add-liquidity.md)
 
-## Alquiler de Bundle / Nodo
-
-* [Guía de integración Bundle de Binance](bundle-node-rental/binance-bundle-service.md)
-* [Registrar ApiKey](bundle-node-rental/registrar-apikey.md)
-* [Uso del nodo](bundle-node-rental/uso-del-nodo.md)
-
 ## Solana
 
 * [Crear token](solana/crear-token/README.md)

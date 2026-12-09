@@ -11,11 +11,6 @@
 * [Uniswap'ta likidite ekleme](uniswap-add-liquidity.md)
 * [Soon svmBNB](soon-svmbnb.md)
 
-## Bundle / düğüm kiralama
-
-* [Binance Bundle entegrasyon kılavuzu](bundle-node-rental/binance-bundle-service.md)
-* [ApiKey kaydı](bundle-node-rental/apikey-kaydi.md)
-* [Node kullanımı](bundle-node-rental/node-kullanimi.md)
 * [SVMBNB](svmbnb.md)
 
 ## Solana
