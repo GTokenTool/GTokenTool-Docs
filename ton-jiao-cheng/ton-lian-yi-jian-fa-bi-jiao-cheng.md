@@ -29,7 +29,7 @@ icon: coins
 
 在弹出的窗口选择 **Wallets**，再选择 **Tonkeeper**，回到钱包里确认连接。
 
-<figure><img src="../.gitbook/assets/ton-create-connect-2026-12.png" alt=""><figcaption><p>点击右上角「连接钱包」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>点击右上角「连接钱包」</p></figcaption></figure>
 
 ### 2. 填写代币信息
 

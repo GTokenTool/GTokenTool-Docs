@@ -17,7 +17,7 @@ icon: paper-plane
 
 打开批量发送页面 [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send)，点击右上角「连接钱包」，选择 Tonkeeper 并确认连接。
 
-<figure><img src="../.gitbook/assets/ton-send-connect-2026-12.png" alt=""><figcaption><p>点击右上角「连接钱包」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>点击右上角「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择发送对象
 
