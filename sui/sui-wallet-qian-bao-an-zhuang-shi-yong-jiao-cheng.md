@@ -67,16 +67,12 @@ Sui Wallet 是 Sui 官方钱包，现已更名为 **Slush**，支持浏览器插
 
 ### 6. 使用手机端
 
-安卓用户可在 Google Play 搜索 `Sui Wallet` 下载安装：
+官方钱包已全面更名为 **Slush**（原名 Sui Wallet）：
 
-
-创建钱包时选择支持的登录方式，或使用 `Create a new passphrase account`，并安全保存助记词：
-
-<figure><img src="../.gitbook/assets/result.jpeg" alt=""><figcaption></figcaption></figure>
-
-开发者可在手机端切换网络并使用水龙头：点击主页右上角齿轮 → `Network` 切换网络，在下方领取测试 SUI：
-
-<figure><img src="../.gitbook/assets/result (1).jpeg" alt=""><figcaption></figcaption></figure>
+* 安卓用户在 Google Play 搜索「Slush」下载；iOS 用户在 App Store 搜索「Slush」下载。
+* 旧版 Sui Wallet 将于 **2026 年 2 月 17 日** 停止支持，请使用新版 Slush。
+* 手机端的账户创建流程与插件一致：选择「Passphrase」创建或导入 12 词账户（也可用社交登录/私钥导入），保存助记词并设置密码。
+* 开发者在「Profile → Network」切换主网 / 测试网 / 开发网；测试 SUI 通过 Sui 官方水龙头获取：[https://faucet.sui.io/](https://faucet.sui.io/)。
 
 ## 结果与注意事项
 
