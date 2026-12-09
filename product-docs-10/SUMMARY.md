@@ -71,8 +71,6 @@
   * [SOL aktarma transferi](solana/cuzdan-yonetimi/sol-aktarma-transferi.md)
   * [WSOL takası](solana/cuzdan-yonetimi/wsol-takasi.md)
 * [Likidite yönetimi](solana/likidite-yonetimi/README.md)
-  * [Create OpenBook Market ID](solana/likidite-yonetimi/create-openbook-market-id.md)
-  * [OpenBook Market ID sorgulama](solana/likidite-yonetimi/openbook-market-id-sorgulama.md)
   * [Likidite havuzunu yakma](solana/likidite-yonetimi/likidite-havuzunu-yakma.md)
   * [Likidite kaldırma](solana/likidite-yonetimi/likidite-kaldirma.md)
   * [Toplu likidite kaldırma](solana/likidite-yonetimi/toplu-likidite-kaldirma.md)
