@@ -51,7 +51,7 @@ icon: coins
 
 页面底部「费用明细」会列出平台服务费 **5 TON**，链上 Gas 以钱包确认页显示的金额为准。
 
-确认信息无误后点击「部署」，在 Tonkeeper 中确认交易并支付费用，等待上链完成。
+确认信息无误后点击「部署」，在 Tonkeeper 中确认交易并支付费用，等待上链完成。（还没连接钱包时，按钮会显示为「连接钱包」；连接成功后才会变成「部署」。）
 
 <figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>在钱包里确认交易</p></figcaption></figure>
 
