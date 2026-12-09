@@ -1,5 +1,6 @@
 ---
 description: 在市值管理页面的 DEX 选择中选用 Bonk。现网没有单独的 Letsbonk 界面。
+hidden: true
 icon: robot
 ---
 
