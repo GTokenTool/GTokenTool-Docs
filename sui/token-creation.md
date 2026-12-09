@@ -28,7 +28,7 @@ GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与�
 
 进入页面后，右上角确认网络为 **主网**，点击「连接钱包」，在弹出的钱包插件里授权。连接成功后，右上角会显示你的钱包地址。
 
-<figure><img src="../.gitbook/assets/sui-create-token-form.png" alt="SUI 创建代币页（未连接）"><figcaption><p>创建代币页：右上角选择主网并连接钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/token-step1.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2、填写基础信息
 
@@ -39,7 +39,7 @@ GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与�
 * **代币精度：**&#x63A8;荐 9；精度 9 时总量上限 10,000,000,000。
 * **发行总量：**&#x53EA;填整数，全部铸到当前连接的钱包。
 
-<figure><img src="../.gitbook/assets/sui-create-token-filled.png" alt="填写基础信息与代币标识"><figcaption><p>填写名称、符号、精度、总量并上传 Logo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/token-step2.png" alt="填写基础信息"><figcaption><p>基础信息：名称、符号、精度、发行总量</p></figcaption></figure>
 
 ### 3、上传 Logo 与简介（可选）
 
@@ -53,11 +53,13 @@ GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与�
 * **开启黑名单：**&#x53D1;行后可在「代币管理 → 拉黑」里把指定地址加入黑名单。
 * **自定义尾号：**&#x5C3E;号会作为模块名的一部分写进合约，只能用小写字母。
 
-<figure><img src="../.gitbook/assets/sui-create-token-options.png" alt="功能选项与发行区"><figcaption><p>功能选项、部署费用与发行按钮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/token-step4.png" alt="功能选项"><figcaption><p>功能选项：黑名单、自定义尾号</p></figcaption></figure>
 
 ### 5、确认发行并签名
 
 核对「部署费用：**10 SUI**」（网络 Gas 另付），点击「发行」，在钱包中确认授权并支付费用：
+
+<figure><img src="../.gitbook/assets/token-step5.png" alt="发行按钮与费用"><figcaption><p>发行区：部署费用 10 SUI</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="钱包确认交易"><figcaption><p>在钱包中确认交易</p></figcaption></figure>
 
