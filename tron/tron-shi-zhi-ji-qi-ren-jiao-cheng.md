@@ -4,71 +4,116 @@ description: Tron 市值机器人完整步骤
 
 # Tron市值机器人教程
 
-## 1.打开市值管理页面 <a href="#id-1.-lian-jie-qian-bao" id="id-1.-lian-jie-qian-bao"></a>
+GTokenTool 的市值机器人用于在 Tron 上批量拉盘、砸盘和刷交易量：导入一组机器人钱包，选好交易对和模式，机器人按设定价格、金额和执行间隔通过 SunSwap 自动买卖。
 
-进入Tron市值管理页面 [https://tron.gtokentool.com/#/market](https://tron.gtokentool.com/#/market)，
+{% hint style="warning" %}
+当前页面显示「市值机器人暂时关闭：交易执行问题修复前，不会发起任何买卖」。下面的参数可以先照着熟悉，等页面恢复后再实际启动。
+{% endhint %}
 
-## 2.输入要进行批量交易的币种 <a href="#id-2.-shu-ru-yao-jin-xing-pi-liang-jiao-yi-de-bi-zhong" id="id-2.-shu-ru-yao-jin-xing-pi-liang-jiao-yi-de-bi-zhong"></a>
+## 准备事项
 
-通过输入代币合约来对代币进行搜索,并选择对应的目标代币。
+1. 基础代币（如 TRX、USDT）和目标代币；目标代币需要在 SunSwap 上有可交易的交易对。
+2. 一批专门跑机器人的钱包私钥，建议不要使用主钱包。
+3. 钱包里有 TRX 支付网络费和买卖金额。
+4. 想好要跑的模式、目标价格、每轮金额、执行间隔和滑点。
 
-<figure><img src="../.gitbook/assets/image (354).png" alt=""><figcaption><p>输入兑换代币</p></figcaption></figure>
+## 操作步骤
 
-## 3.查看交易池代币的当前价格 <a href="#id-3.-cha-kan-jiao-yi-chi-dai-bi-de-dang-qian-jia-ge" id="id-3.-cha-kan-jiao-yi-chi-dai-bi-de-dang-qian-jia-ge"></a>
+### 1. 打开市值管理页面
 
-选择完代币之后滑动到屏幕最下方的日志，查看当前的交易池代币的当前价格。点击清空日志则可以将日志信息清除。
+打开页面：[https://tron.gtokentool.com/market](https://tron.gtokentool.com/market)
 
-<figure><img src="../.gitbook/assets/image (355).png" alt=""><figcaption><p>查看当前价格</p></figcaption></figure>
+页面分「市值管理」「机器人钱包」「运行记录」三个标签。
 
-## 4.导入批量钱包 <a href="#id-4.-dao-ru-pi-liang-qian-bao" id="id-4.-dao-ru-pi-liang-qian-bao"></a>
+<figure><img src="../.gitbook/assets/tron-market-page.png" alt="市值管理页面"><figcaption><p>市值管理页面</p></figcaption></figure>
 
-导入批量钱包，查询钱包余额，点击刷新钱包可刷新钱包的余额，点击删除操作按钮可删除钱包。
+### 2. 选择交易对
 
-<figure><img src="../.gitbook/assets/image (356).png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+页面顶部的「交易对」分两栏：
 
-## 5.设置相关配置参数 <a href="#id-5.-she-zhi-xiang-guan-pei-zhi-can-shu" id="id-5.-she-zhi-xiang-guan-pei-zhi-can-shu"></a>
+* **基础代币**：用来买卖的价值币，常见是 TRX 或 USDT。
+* **目标代币**：这次要拉盘、砸盘或刷量的代币。
 
-**交易模式：**&#x62C9;盘→买入代币；砸盘→卖出代币；刷交易量→随机买入和卖出。
+点代币卡片，输入合约地址搜索并选中；选好后，右侧「当前价格」会显示这条交易对在 SunSwap 上的实时价格。
 
-**目标价格：**&#x62C9;盘模式下，目标价格要高于当前代币价格。砸盘模式下，目标价格要低于当前代币价格。
+### 3. 选择模式与目标价格
 
-**金额：**&#x5728;拉盘模式下，这里的金额就是你所花费的TRX数量。在砸盘模式下，这里的金额就是你要出售的代币数量。
+* **拉盘**：机器人持续买入。目标价格必须**高于**当前价格。
+* **砸盘**：机器人持续卖出。目标价格必须**低于**当前价格。
+* **刷交易量**：随机买入和卖出，不设目标价格。
 
-**全部：**&#x4E00;次性卖出所有代币，无视价格与滑点。
+在「目标价格」里填入你要冲到的价格；页面会提示目标价与当前价的关系是否正确。
 
-**随机：**&#x6839;据设置的金额范围，随机买入/卖出代币。
+<figure><img src="../.gitbook/assets/tron-market-params.png" alt="模式与参数"><figcaption><p>模式与参数</p></figcaption></figure>
 
-**固定：**&#x6309;照固定数额的TRX买入，或者按照固定数量的代币进行卖出。
+### 4. 设置每轮金额
 
-**刷交易量：**&#x4E70;入概率就是执行买入操作的概率，反之卖出，买入金额为TRX的数量，卖出金额为代币的数量，卖出代币最小阈值是目标代币还剩多少就不会卖出只会买入。
+「金额」决定机器人每一轮交易用多少：
 
-**执行间隔：**&#x6BCF;次买入或者卖出之间的执行间隔时间，以秒为单位。
+* **全部**：一次性用完全部余额，不考虑价格与滑点。
+* **随机**：在设定的最小值和最大值之间随机。
+* **固定**：每轮都用固定数量。
 
-### 拉盘参数展示：
+拉盘模式下，金额是花多少 TRX；砸盘模式下，金额是卖多少目标代币。页面底部会用一句话确认，例如「每次买入 0.01 TRX」「每次卖出 0.01 USDT」。
 
-<figure><img src="../.gitbook/assets/image (357).png" alt=""><figcaption><p>拉盘参数展示</p></figcaption></figure>
+### 5. 设置执行参数
 
-### 砸盘参数展示：
+* **执行间隔（秒）**：填两个数，机器人在这个区间里随机取值，例如 3 和 12 表示每隔 3–12 秒执行一次。
+* **滑点（%）**：最少获得量按路由报价下调这个比例计算。
 
-<figure><img src="../.gitbook/assets/image (358).png" alt=""><figcaption><p>砸盘参数展示</p></figcaption></figure>
+机器人走 SunSwap 路由，参数改完先核对一遍。
 
-### 刷交易量参数展示：
+### 6. 导入机器人钱包
 
-<figure><img src="../.gitbook/assets/image (359).png" alt=""><figcaption><p>刷交易量参数展示</p></figcaption></figure>
+切到「机器人钱包」标签，点「导入钱包」，一行一个私钥，点确定。导入后可以点「刷新钱包」查余额，也可以逐个删除。
 
-## 6.开始批量交易 <a href="#id-6.-kai-shi-pi-liang-jiao-yi" id="id-6.-kai-shi-pi-liang-jiao-yi"></a>
+私钥仅用于机器人签名。建议只导入专门跑机器人的小号钱包，不要用主钱包。
 
-可实时查看交易日志。
+<figure><img src="../.gitbook/assets/tron-market-wallets.png" alt="导入机器人钱包"><figcaption><p>导入机器人钱包</p></figcaption></figure>
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### 7. 启动与查看日志
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+回到「市值管理」标签，点「开始」后，右侧「运行日志」会实时输出每一笔交易的执行结果。运行中可以「停止」；日志支持导出和清空。
+
+{% hint style="info" %}
+切换页面标签不会打断机器人（循环在浏览器里跑），但关闭页面或刷新会停止。
+{% endhint %}
+
+## 结果与注意事项
+
+* 当前市值机器人暂时关闭，点击启动不会发起任何买卖；恢复后以页面提示为准。
+* 每次拉盘、砸盘前要仔细核对金额，滑点和金额设置错误会造成实际损失。
+* 运行日志会记录每笔交易的执行结果，可导出留档。
+* 关闭页面或刷新会停止机器人；切换标签不会。
+* 机器人钱包的私钥仅用于签名，建议只使用专门的小号钱包。
+
+## 常见问题
+
+### Q: 拉盘和砸盘的目标价格怎么填？
+
+**A:** 拉盘的目标价格必须高于当前价格，砸盘的目标价格必须低于当前价格；页面会校验两者关系。
+
+### Q: 关闭页面后机器人还会继续跑吗？
+
+**A:** 不会。机器人的循环在浏览器里运行，关闭页面或刷新会停止；只切换标签不受影响。
+
+### Q: 金额选「全部」是什么意思？
+
+**A:** 一次性用完全部余额，不考虑价格与滑点。想控制每轮成本，选「固定」或「随机」。
+
+### Q: 现在可以使用市值机器人吗？
+
+**A:** 当前页面显示暂时关闭，交易执行问题修复前不会发起买卖。参数可以先熟悉，等功能恢复后再启动。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

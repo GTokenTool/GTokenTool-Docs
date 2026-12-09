@@ -1,42 +1,102 @@
 # Tron批量归集教程
 
-## Tron批量归集视频教程 <a href="#id-1.-dian-ji-lian-jie-qian-bao" id="id-1.-dian-ji-lian-jie-qian-bao"></a>
+GTokenTool 的批量归集工具用于把多个钱包里的 TRX 或 TRC-20 资产集中到一个地址：粘贴来源钱包私钥，设好归集目标和金额，工具逐笔签名并发送。
+
+平台服务费为 **2 TRX / 每个被归集地址**，网络能量另算；源地址没有能量时，工具会先租 **65,000** 能量再发。私钥只在本页内存里用于本地签名。
+
+## 视频教程
 
 {% embed url="https://youtu.be/yYtEoT5L_wA" %}
 
-## Tron批量归集具体流程
+## 准备事项
 
-### 1.点击连接钱包 <a href="#id-1.-dian-ji-lian-jie-qian-bao" id="id-1.-dian-ji-lian-jie-qian-bao"></a>
+1. 一个接收资产的目标地址。
+2. 来源钱包的私钥列表，一行一个；建议只使用归集专用的临时钱包，不要贴主钱包私钥。
+3. 每个来源钱包自己支付网络费；余额不足以支付服务费的地址会被列为异常。
+4. 归集 TRC-20 时准备代币合约地址；归集 TRX 时留空即可。
 
-批量归集 [https://tron.gtokentool.com/#/collect](https://tron.gtokentool.com/#/collect)
+## 操作步骤
 
-<figure><img src="../.gitbook/assets/image (351).png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+### 1. 打开归集页
 
-### 2.输入归集信息 <a href="#id-2.-tian-xie-xin-xi" id="id-2.-tian-xie-xin-xi"></a>
+打开页面：[https://tron.gtokentool.com/collect](https://tron.gtokentool.com/collect)
 
-#### 2.1 选择归集Trx主币，还是其他代币
+批量归集不需要连接主钱包：资产来自你下面粘贴的私钥，目标地址单独填写。
 
-选择归集其他代币，需要输入代币地址。
+<figure><img src="../.gitbook/assets/tron-collect-page.png" alt="批量归集页"><figcaption><p>批量归集页</p></figcaption></figure>
 
-#### 2.2 输入归集地址
+### 2. 设置归集目标
 
-#### 2.3 填写钱包小号私钥
+* **代币合约地址**：留空就是归集 TRX；填入 TRC-20 合约地址则归集该代币。归集 TRC-20 时不会顺带转走钱包里的 TRX。
+* **归集到**：填接收资产的地址，所有来源钱包都会转到这个地址。
+* **每个钱包转多少**：留空表示归集当前资产的**全部余额**；也可以填固定数量。
 
-<figure><img src="../.gitbook/assets/image (353).png" alt=""><figcaption><p>输入归集信息</p></figcaption></figure>
+归集 TRX 时，服务费和带宽手续费会从来源钱包里扣除。
 
-### 3.点击归集 <a href="#id-3.-dian-ji-fa-song" id="id-3.-dian-ji-fa-song"></a>
+### 3. 导入来源钱包
 
-钱包开始执行归集。
+在私钥框里粘贴钱包私钥，一行一个，也支持用逗号或空格分隔。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+私钥只在本页内存里用于本地签名：不上传、不写入浏览器存储、不发往任何服务器。请只填归集专用的临时钱包，不要贴主钱包私钥。
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+<figure><img src="../.gitbook/assets/tron-collect-form.png" alt="输入归集信息"><figcaption><p>输入归集信息</p></figcaption></figure>
+
+### 4. 核对费用与异常地址
+
+* **服务费**：每个被归集的地址收 2 TRX，页面会先汇总。
+* **网络能量**：另算。源地址没有能量时，工具会先租 65,000 能量再发；归集 TRX 时这笔成本从来源钱包扣。
+
+余额不足以支付服务费的地址会先列成异常，不会直接签名。
+
+### 5. 开始归集
+
+点「开始归集」，按提示确认。交易每 5 笔一批发出，查余额时每 4 个地址并发。
+
+「每个钱包转多少」留空就是全部余额；填写固定数量时，每个来源钱包只转这个数量，剩下的留在原钱包。
+
+{% hint style="warning" %}
+不填数量时，这个工具会把钱包里的资产全部转走。第一次使用，建议先用一个小钱包跑一遍，确认目标地址和金额都没设错，再放量。
+{% endhint %}
+
+## 结果与注意事项
+
+* 服务费为每个被归集地址 2 TRX，网络能量另算。
+* 归集 TRC-20 不会同时转走钱包里的 TRX；归集 TRX 会扣服务费和带宽手续费。
+* 「每个钱包转多少」留空表示全部余额；填写固定数量时，剩余部分留在原钱包。
+* 源地址没有能量时会先租 65,000 能量；归集 TRX 时这笔成本从来源钱包扣除。
+* 私钥只在本页内存中用于签名，不会上传到服务器，也不会写入浏览器存储。
+
+## 常见问题
+
+### Q: 私钥会被上传吗？
+
+**A:** 不会。私钥只存在于页面内存里，交易在浏览器中构造并签名，广播出去的只有签名后的交易。
+
+### Q: 为什么要先用一个小地址试？
+
+**A:** 归集是按你粘贴的私钥转移真实资产。先用一个小地址跑一遍，能确认目标地址和金额都没设错，再跑整份名单。
+
+### Q: 2 TRX 是付什么的？
+
+**A:** 这是归集一个地址的服务费。转账所需的网络能量是另一笔，源地址没有能量时会临时租。
+
+### Q: 可以留一点余额吗？
+
+**A:** 可以，在「每个钱包转多少」里填固定数量，剩余部分会留在原钱包。
+
+### Q: 归集 TRC-20 会顺带转走 TRX 吗？
+
+**A:** 不会。归集 TRC-20 只转该代币；归集 TRX 时才会动到钱包里的 TRX。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

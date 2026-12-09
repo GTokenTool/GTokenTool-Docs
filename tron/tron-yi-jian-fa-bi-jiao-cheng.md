@@ -1,44 +1,106 @@
 # Tron一键发币教程
 
-## Tron一键发币视频教程
+GTokenTool 的 Tron 发币工具用于在波场发行标准 TRC-20 或含税 TRC-20 代币：填好名称、简称、精度、总供应量和管理员地址，用钱包签名部署，不需要写代码。
+
+平台部署费固定 **500 TRX**。发币所需的能量在点击创建时按市场价自动租用，不需要提前质押：标准代币约需 **720,000** 能量，含税代币约需 **950,000** 能量，页面会按实时报价显示预计总额。
+
+## 视频教程
 
 {% embed url="https://youtu.be/MRlMsS9LBxg" %}
 
-## Tron一键发币具体流程
+## 准备事项
 
-### 1.点击连接钱包 <a href="#id-1.-dian-ji-lian-jie-qian-bao" id="id-1.-dian-ji-lian-jie-qian-bao"></a>
+1. TronLink，或任意会注入波场对象的浏览器钱包。
+2. 钱包里有足够的 TRX：平台费 500 TRX + 能量租金 + 少量带宽，具体以页面报价为准。
+3. 想好代币名称、简称、精度和总供应量；精度支持 0–18 的整数，默认 6。
+4. 网络选「正式网」。想先熟悉流程可以切到测试网，但测试网发的币没有价值，和正式网不是同一本账。
 
-发币官网 [https://tron.gtokentool.com/](https://tron.gtokentool.com/)
+## 操作步骤
 
-<figure><img src="../.gitbook/assets/image (347).png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+### 1. 打开发币页并连接钱包
 
-### 2.填写代币信息 <a href="#id-2.-tian-xie-dai-bi-xin-xi" id="id-2.-tian-xie-dai-bi-xin-xi"></a>
+打开页面：[https://tron.gtokentool.com/createToken](https://tron.gtokentool.com/createToken)
 
-**代币名称：**&#x4EE3;币的名称信息（如GToken）
+先确认右上角网络是「正式网」，再点「连接钱包」，在钱包弹窗里选 TronLink 并授权。页面顶部的「能量方案」会显示当前地址的能量与带宽；没有能量不用提前质押，点「开始创建」时会自动按市场价把缺的部分租好。
 
-**代币简称：**&#x4EE3;币的简称信息（如GGG）
+<figure><img src="../.gitbook/assets/tron-create-page.png" alt="连接钱包"><figcaption><p>连接钱包</p></figcaption></figure>
 
-**代币精度：**&#x4EE3;币的精度位数
+### 2. 选择代币类型
 
-**总供应量：**&#x4EE3;币的总供应量
+页面提供两种 TRC-20 合约：
 
-**管理员地址：**&#x4EE3;币的所有权地址
+* **标准代币**：普通 TRC-20，转账不扣税，部署约需 720,000 能量。
+* **含税代币**：每笔转账扣市场费与销毁费，两个比例在部署时填好（各 0–100），部署后不能再改；销毁部分转入 `0xdead`。部署约需 950,000 能量。
 
-<figure><img src="../.gitbook/assets/image (348).png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+只想要一个普通代币，选标准代币即可。
 
-### 3.点击"确认创建"，创建代币 <a href="#id-3.-dian-ji-bu-shu-chuang-jian-dai-bi" id="id-3.-dian-ji-bu-shu-chuang-jian-dai-bi"></a>
+### 3. 填写代币信息
 
-确认信息之后，点击"`确认创建`"按钮，之后会跳出钱包提示，点击去"`确认`"支付费用，即可完成创建。
+* **代币全称**：代币的完整名称，例如 `GToken`。
+* **代币简称**：钱包和行情站显示的符号，例如 `GT`。
+* **代币精度**：0 到 18 的整数，默认 6。
+* **总供应量**：部署时一次性全部铸造给管理员地址，合约没有增发方法，部署后总量不会再变。
+* **管理员地址**：填将要持有代币的钱包地址，通常是当前连接的钱包。它会被记为合约 owner，只保留转权（transferOwnership）和弃权（renounceOwnership）两个权限，没有暂停、黑名单或改税率的入口。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+<figure><img src="../.gitbook/assets/tron-create-form.png" alt="填写代币信息"><figcaption><p>填写代币信息</p></figcaption></figure>
 
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+### 4. 核对费用并创建
+
+表单底部会实时显示这笔部署的费用：
+
+* **部署费用**：固定 500 TRX，由平台合约收取。
+* **能量租金**：发币所需的能量按市场实时价自动租用，标准代币约 63 TRX 起，含税代币更高，以页面报价为准。
+* **带宽**：另外预留少量 TRX 支付带宽燃烧。
+
+确认「预计需要」的总额在钱包余额以内，点「开始创建」，在 TronLink 弹窗里核对交易并确认。上链确认后，页面会给出新代币的合约地址，以及这次部署使用的合约源码。
+
+### 5. 需要开源时（可选）
+
+页面提供部署时使用的那份 Solidity 源码（Solidity v0.8.6、开启优化器、200 轮、MIT 授权）。把这份源码提交到 TronScan 验证，就能把合约标记为开源，具体步骤见「代币开源」教程。
+
+{% hint style="info" %}
+能量租金会随市场行情变化，提交前请以页面显示的「预计需要」总额为准。
+{% endhint %}
+
+## 结果与注意事项
+
+* 页面给出合约地址，并能在 [TronScan](https://tronscan.org) 查到，即表示部署成功。
+* 总供应量在部署时一次性铸造，部署后不能增发。
+* 含税代币的市场费和销毁费在部署时固定，之后不能修改；销毁部分转入 `0xdead`。
+* owner 只有转权和弃权两个权限，没有暂停、黑名单或改费率的入口。
+* 测试网和正式网是两条独立的链，测试网发的币不会出现在正式网。
+
+## 常见问题
+
+### Q: 发币需要提前质押能量吗？
+
+**A:** 不需要。点击「开始创建」时会按市场价自动租用缺少的能量，钱包里只要留够 TRX 支付平台费、租金和带宽即可。
+
+### Q: 发币一共要准备多少 TRX？
+
+**A:** 平台费固定 500 TRX，再加能量租金和少量带宽。页面会显示「预计需要」的总额，没有固定的 TRX 门槛。
+
+### Q: 部署后还能增发吗？
+
+**A:** 不能。标准代币和含税代币都只在构造函数里铸造全部供应量，合约没有 mint 方法。
+
+### Q: 标准代币和含税代币怎么选？
+
+**A:** 不需要转账税就选标准代币。需要每笔转账扣市场费和销毁费，选含税代币；两个比例在部署时填好，部署后不可修改。
+
+### Q: 怎么让合约在 TronScan 上开源？
+
+**A:** 使用页面提供的 Solidity 源码（v0.8.6、优化器 200 轮、MIT 授权）提交到 TronScan 验证，验证通过后合约会显示为开源。
+
+## 连接 GTokenTool
+
+* **Telegram 社群**：[加入官方群组](https://t.me/gtokentool)
+* **Twitter (X)**：[关注最新动态](https://x.com/gtokentool)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
