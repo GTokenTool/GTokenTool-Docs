@@ -1,6 +1,6 @@
 ---
 description: 把 LP 代币发送到黑洞地址，永久销毁这部分流动性。
-icon: trash-2
+icon: fire
 ---
 
 # TON销毁流动性教程
