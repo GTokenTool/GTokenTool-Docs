@@ -144,7 +144,8 @@
 * [Tron一键发币教程](tron/tron-yi-jian-fa-bi-jiao-cheng.md)
 * [Tron批量发送代币教程](tron/tron-pi-liang-fa-song-dai-bi-jiao-cheng.md)
 * [Tron批量归集教程](tron/tron-pi-liang-gui-ji-jiao-cheng.md)
-* [Tron市值机器人教程](tron/tron-shi-zhi-ji-qi-ren-jiao-cheng.md)
+* [Tron批量生成钱包教程](tron/tron-pi-liang-sheng-cheng-qian-bao-jiao-cheng.md)
+* [Tron能量租赁教程](tron/tron-neng-liang-zu-ling-jiao-cheng.md)
 * [代币开源](tron/dai-bi-kai-yuan.md)
 
 ## 预售
