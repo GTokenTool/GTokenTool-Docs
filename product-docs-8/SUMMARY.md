@@ -71,8 +71,6 @@
   * [Transfert SOL via relais](solana/gestion-des-portefeuilles/transfert-sol-via-relais.md)
   * [Échange WSOL](solana/gestion-des-portefeuilles/echange-wsol.md)
 * [Gestion de la liquidité](solana/gestion-de-la-liquidite/README.md)
-  * [Create OpenBook Market ID](solana/gestion-de-la-liquidite/create-openbook-market-id.md)
-  * [Rechercher un Market ID OpenBook](solana/gestion-de-la-liquidite/rechercher-un-market-id-openbook.md)
   * [Brûler un pool de liquidité](solana/gestion-de-la-liquidite/bruler-un-pool-de-liquidite.md)
   * [Retirer la liquidité](solana/gestion-de-la-liquidite/retirer-la-liquidite.md)
   * [Retirer la liquidité en batch](solana/gestion-de-la-liquidite/retirer-la-liquidite-en-batch.md)
