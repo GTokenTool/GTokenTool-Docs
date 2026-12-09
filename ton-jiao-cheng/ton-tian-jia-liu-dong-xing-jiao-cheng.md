@@ -1,6 +1,6 @@
 ---
 description: 给已有的 STON.fi 资金池添加流动性，按池子比例自动匹配另一侧。
-icon: droplet
+icon: droplets
 ---
 
 # TON添加流动性教程

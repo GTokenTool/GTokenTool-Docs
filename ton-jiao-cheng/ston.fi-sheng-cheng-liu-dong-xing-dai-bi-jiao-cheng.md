@@ -1,6 +1,6 @@
 ---
 description: 在 STON.fi 为 TON 代币添加流动性，生成 LP Token 的完整步骤。
-icon: droplet
+icon: arrow-left-right
 ---
 
 # STON.fi生成流动性代币教程
