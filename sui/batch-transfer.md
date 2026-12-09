@@ -27,11 +27,13 @@ GTokenTool 的批量分发工具包含四种模式：**一转多、多转一、�
 
 右上角确认网络为「主网」，点击「连接钱包」。页面右侧「本模块」可以在四种模式间切换，当前为「一转多」。
 
-<figure><img src="../.gitbook/assets/sui-batch-turn1-empty.png" alt="一转多页面"><figcaption><p>一转多：空投对象、接收地址、金额三块设置</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择要发送的代币
 
 在「空投对象」中点击代币，选择要发送的 SUI 或具体代币；右侧会显示代币类型、精度与钱包余额。
+
+<figure><img src="../.gitbook/assets/batch1-token.png" alt="选择空投代币"><figcaption><p>空投对象：选择代币并查看余额</p></figcaption></figure>
 
 ### 3. 填写接收地址
 
@@ -41,7 +43,7 @@ GTokenTool 的批量分发工具包含四种模式：**一转多、多转一、�
 * **直接粘贴**：每行一个，或逗号/空格分隔；
 * 只填地址时，可先用右侧「统一金额」一次性补齐。
 
-<figure><img src="../.gitbook/assets/sui-batch-turn1-filled.png" alt="填写接收地址"><figcaption><p>填写两个地址后，右侧可「应用到全部」统一金额</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch1-address.png" alt="填写接收地址"><figcaption><p>接收地址：上传文件或按行填写地址与金额</p></figcaption></figure>
 
 ### 4. 设置金额
 
@@ -50,9 +52,13 @@ GTokenTool 的批量分发工具包含四种模式：**一转多、多转一、�
 * **统一金额**：所有地址使用同一数量；
 * **区间随机**：在最小/最大之间为每个地址随机生成金额。
 
+<figure><img src="../.gitbook/assets/batch1-amount.png" alt="设置金额"><figcaption><p>金额：统一金额或区间随机，并应用到全部</p></figcaption></figure>
+
 ### 5. 发送并在钱包确认
 
 核对接收地址与金额（数量必须与左侧地址逐行对应），点击发送按钮，在钱包中确认交易。
+
+<figure><img src="../.gitbook/assets/batch1-send.png" alt="费用与发送"><figcaption><p>费用区：核对总额、服务费后发送</p></figcaption></figure>
 
 ## 结果与注意事项
 

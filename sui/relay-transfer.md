@@ -28,7 +28,7 @@ GTokenTool 批量分发的「中转转账」模式通过**多级新钱包中转*
 
 右上角确认网络为「主网」，也可以从右侧「本模块」切换过来。页面按「生成 → 复核 → 中转」三步进行。
 
-<figure><img src="../.gitbook/assets/sui-batch-relay.png" alt="中转转账设置"><figcaption><p>设置中转：来源、金额、中转次数、最终接收地址</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择来源与代币
 
@@ -44,11 +44,13 @@ GTokenTool 批量分发的「中转转账」模式通过**多级新钱包中转*
 
 输入最终接收地址（接收剩余 SUI 的最终地址），页面会显示预估：
 
+<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="中转设置与预估"><figcaption><p>中转设置：来源、金额、次数、接收地址与预估</p></figcaption></figure>
+
 * **服务费**：按中转地址与跳数计；
 * **Gas 扣除**：按链上实际 Gas；
 * **最高到账金额**：每次中转扣除实际 Gas 后的到账金额。
 
-<figure><img src="../.gitbook/assets/sui-batch-relay-confirm.png" alt="中转预估与生成"><figcaption><p>查看服务费、Gas 扣除与最高到账金额</p></figcaption></figure>
+
 
 ### 5. 生成中转地址并逐级中转
 

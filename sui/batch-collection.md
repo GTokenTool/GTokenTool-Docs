@@ -28,7 +28,7 @@ GTokenTool 批量分发的「多转一」模式用于把**多个钱包**里的�
 
 右上角确认网络为「主网」，也可以在右侧「本模块」从其他模式切换过来。
 
-<figure><img src="../.gitbook/assets/sui-batch-many1.png" alt="多转一归集设置"><figcaption><p>归集设置：代币、归集接收地址、每个钱包归集数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择代币并填写归集接收地址
 
@@ -36,15 +36,19 @@ GTokenTool 批量分发的「多转一」模式用于把**多个钱包**里的�
 * **归集接收地址**：所有钱包归集的代币都会发送到这里；
 * **每个钱包归集数量**：不填默认全部；留空时原生 SUI 会先扣掉 Gas。
 
+<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="归集设置"><figcaption><p>归集设置：代币、接收地址、每个钱包数量</p></figcaption></figure>
+
 ### 3. 确认服务费
 
 服务费按源钱包收取（0.1 SUI / 个），并随该钱包的归集交易一起支付。页面会显示预计服务费总额；余额不足、被跳过或失败的钱包不收费。
+
+<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="服务费"><figcaption><p>服务费：0.1 SUI / 源钱包</p></figcaption></figure>
 
 ### 4. 导入来源钱包
 
 在「导入来源钱包」中每行粘贴一个私钥，或上传文件；支持 `suiprivkey…`、Base64 或 Hex 格式。私钥只在本地内存中用于签名，不上传、不写入浏览器存储。
 
-<figure><img src="../.gitbook/assets/sui-batch-many1-import.png" alt="导入来源钱包"><figcaption><p>导入来源钱包：私钥仅本地签名，开始归集</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="导入来源钱包"><figcaption><p>导入来源钱包：私钥仅本地签名</p></figcaption></figure>
 
 ### 5. 开始归集
 

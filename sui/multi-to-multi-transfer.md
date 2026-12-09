@@ -28,7 +28,7 @@ GTokenTool 批量分发的「多对多转账」模式支持**多个发送钱包�
 
 右上角确认网络为「主网」，也可以从右侧「本模块」切换过来。页面按「准备 → 确定 → 批量发送」三步进行。
 
-<figure><img src="../.gitbook/assets/sui-batch-manyMany.png" alt="多对多转账设置"><figcaption><p>多对多转账：金额模式、发送钱包、接收地址</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择代币与金额模式
 
@@ -43,7 +43,9 @@ GTokenTool 批量分发的「多对多转账」模式支持**多个发送钱包�
 * **发送钱包（私钥）**：每行粘贴一个私钥，或上传文件；仅支持 Ed25519 Sui 私钥；
 * **接收地址**：每行一个地址，或上传文件；地址会自动去重。
 
-<figure><img src="../.gitbook/assets/sui-batch-manyMany-amount.png" alt="发送钱包与接收地址"><figcaption><p>填写发送钱包私钥与接收地址，并设置每个接收地址数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="多对多设置"><figcaption><p>金额模式、发送钱包与接收地址</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="数量与发送"><figcaption><p>每个接收地址数量、余额查询与收发映射</p></figcaption></figure>
 
 ### 4. 设置每个接收地址数量
 
