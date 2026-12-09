@@ -24,13 +24,15 @@ GTokenTool 的**钱包资产迁移**工具用于把源钱包中的代币转移�
 
 右上角选择 **Solana Mainnet**，点击「Connect」连接钱包。
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-form.png" alt="单钱包资产迁移"><figcaption><p>单钱包模式：刷新列表、勾选资产、填写接收地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="单钱包资产迁移"><figcaption><p>来源钱包：单钱包 / 多钱包</p></figcaption></figure>
 
 ### 2. 单钱包：勾选资产并填写接收地址
 
 默认「单钱包」模式会扫描当前连接钱包。可点「刷新列表」，用「全选」或逐项勾选；需要时可打开「包含转移 SOL」。
 
 在「请输入接收地址」中填入目标地址。底部会汇总已选中钱包数、Token 数量与预估费用。
+
+<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="代币列表"><figcaption><p>刷新列表、勾选资产与「包含转移 SOL」</p></figcaption></figure>
 
 ### 3. 多钱包：导入后再迁移（可选）
 
@@ -54,6 +56,8 @@ GTokenTool 的**钱包资产迁移**工具用于把源钱包中的代币转移�
 ### 4. 核对费用并确认迁移
 
 确认接收地址与勾选资产无误后，点击迁移相关按钮并在钱包中确认签名。实际网络费用可能略有波动，以链上结果为准。
+
+<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="接收地址与费用"><figcaption><p>接收地址、汇总与费用，Connect 后签名</p></figcaption></figure>
 
 ## 结果与注意事项
 

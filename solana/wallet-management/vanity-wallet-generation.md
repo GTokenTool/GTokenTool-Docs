@@ -28,13 +28,15 @@ GTokenTool 的**靓号地址生成**工具在本地碰撞生成带指定前缀�
 
 确认右上角为中文与 **Solana Mainnet**。
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-form.png" alt="靓号地址生成表单"><figcaption><p>Solana 靓号地址生成（前缀 / 后缀 / 大小写 / 线程数）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="靓号地址生成页面"><figcaption><p>靓号地址生成（Base58，58 个字符）</p></figcaption></figure>
 
 ### 2. 填写前缀、后缀与选项
 
 * **靓号前缀** / **靓号后缀**：按需填写；可只填其一，也可同时填写（同时填写时需前后缀都匹配）。
 * **是否区分大小写**：默认「否」；需要精确大小写时切换为「是」。
 * **线程数**：可选 1 / 4 / 8 / 16，默认 1。机器性能允许时可提高以加快碰撞。
+
+<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="前缀与后缀"><figcaption><p>填写靓号前缀与后缀</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="开启区分大小写"><figcaption><p>将「是否区分大小写」设为「是」</p></figcaption></figure>
 
@@ -45,6 +47,8 @@ GTokenTool 的**靓号地址生成**工具在本地碰撞生成带指定前缀�
 ### 3. 生成并保存私钥
 
 点击「生成」，页面会显示已生成数量、速度、难度与预估时间。命中后**立即保存私钥**，再导入 Phantom 等钱包。需要中止时点「停止」。
+
+<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="生成与停止"><figcaption><p>线程数与「生成 / 停止」</p></figcaption></figure>
 
 {% hint style="danger" %}
 私钥等同资产控制权。请离线备份，勿截图发到聊天软件；丢失无法找回。靓号地址更显眼，更需严保管。

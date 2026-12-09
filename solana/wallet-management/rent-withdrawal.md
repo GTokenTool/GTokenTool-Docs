@@ -28,7 +28,7 @@ icon: recycle
 
 选择 **Solana Mainnet**，点击「Connect」。默认在「当前钱包」页签。
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-form.png" alt="租金回收当前钱包"><figcaption><p>关闭账户-回收 Solana（当前钱包）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="租金回收当前钱包"><figcaption><p>关闭账户-回收 Solana（当前钱包）</p></figcaption></figure>
 
 ### 2. 阅读安全须知并筛选账户
 
@@ -46,6 +46,8 @@ icon: recycle
 ### 3. 确认并签名回收
 
 核对「预计回收」与待关闭账户数后，按页面按钮发起回收，并在钱包中确认。费用行会提示本笔服务费为 5%。
+
+<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="代币列表与回收空账户"><figcaption><p>代币列表与「回收空账户」开关</p></figcaption></figure>
 
 {% hint style="danger" %}
 非空账户一旦燃烧不可撤销。请再次确认列表中没有仍有价值的代币或 NFT。

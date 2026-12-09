@@ -32,7 +32,7 @@ icon: recycle
 
 确认已落在「批量导入钱包」页签，标题仍为「关闭账户-回收 Solana」，副文案为批量关闭闲置账户、取回租金。
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-form.png" alt="批量租金回收表单"><figcaption><p>批量导入钱包：导入、代付 Gas、接收地址、回收</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="批量租金回收表单"><figcaption><p>批量导入钱包：服务费、导入钱包与关闭所有账户</p></figcaption></figure>
 
 也可从[租金回收](rent-withdrawal.md)页切换页签进入。
 
@@ -61,6 +61,8 @@ icon: recycle
 ### 5. 确认回收
 
 核对汇总（全部账户数量、可领取 SOL、选中数量等）后点击「回收」，并完成签名。完成后点「刷新钱包」核对状态。
+
+<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="批量钱包列表"><figcaption><p>钱包列表：地址、账户数、可领取 SOL 与状态</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. 关闭非空账户会销毁代币/NFT，不可撤销。

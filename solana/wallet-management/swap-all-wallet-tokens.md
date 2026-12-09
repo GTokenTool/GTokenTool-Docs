@@ -24,7 +24,7 @@ GTokenTool 的**一键清仓**工具用于扫描钱包持仓，勾选后把代�
 
 默认「钱包」模式：连接当前钱包后点「刷新列表」。
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-form.png" alt="一键清仓钱包模式"><figcaption><p>一键清仓（钱包模式）：自动勾选与代币列表</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="一键清仓钱包模式"><figcaption><p>来源钱包：钱包 / 私钥两种模式</p></figcaption></figure>
 
 若使用「私钥」模式，按提示导入私钥（勿在不可信环境操作）。
 
@@ -34,6 +34,8 @@ GTokenTool 的**一键清仓**工具用于扫描钱包持仓，勾选后把代�
 
 列表显示代币简称、地址、价值与余额。可手动勾选，或设置「自动勾选 ≥ $」后点「勾选」（演示值常见为 1，可按需改）。页面会汇总已选代币数、已选价值、钱包总价值等。
 
+<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="代币列表与自动勾选"><figcaption><p>代币列表、自动勾选阈值与汇总</p></figcaption></figure>
+
 {% hint style="warning" %}
 清仓即卖出，存在滑点与成交失败可能。请确认列表无误后再提交；大额建议先小额试一笔。
 {% endhint %}
@@ -41,6 +43,8 @@ GTokenTool 的**一键清仓**工具用于扫描钱包持仓，勾选后把代�
 ### 3. 确认并签名
 
 核对费用行（**费用: 1%**）后发起交易，在钱包中确认。失败的兑换不收平台服务费，但可能已产生网络费。
+
+<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="确认与费用行"><figcaption><p>汇总与费用行：Connect 后签名提交</p></figcaption></figure>
 
 ## 结果与注意事项
 

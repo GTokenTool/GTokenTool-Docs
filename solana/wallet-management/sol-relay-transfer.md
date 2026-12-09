@@ -24,7 +24,7 @@ GTokenTool 的**中转转账**（平台侧栏在**批量工具**模块）通过�
 
 付款钱包可选「钱包」或「私钥」。连接或导入后可点「刷新」。
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-form.png" alt="中转转账表单"><figcaption><p>中转转账：数量、次数、小费、生成中转钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="付款来源"><figcaption><p>付款来源：钱包或私钥；右侧为转账路径</p></figcaption></figure>
 
 ### 2. 填写转账数量、次数与最终接收地址
 
@@ -34,9 +34,13 @@ GTokenTool 的**中转转账**（平台侧栏在**批量工具**模块）通过�
 
 下方会显示预估损耗 GAS、预估服务费与预估到账金额。请确保预估到账足够（过小可能导致失败）。
 
+<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="转账参数"><figcaption><p>转账数量、最终接收钱包与转账次数</p></figcaption></figure>
+
 ### 3. 设置 Jito 小费与交易回滚（可选）
 
 贿赂小费可选默认 0.0001、高速 0.0003、极速 0.0008，或自定义。「交易回滚」默认关闭；开启后失败不收 Gas，但需支付更高 Jito 捆绑小费（页面提示实测约 0.0008 SOL 以上），一般建议不开启。
+
+<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="高级设置"><figcaption><p>交易回滚与贿赂小费</p></figcaption></figure>
 
 ### 4. 生成中转钱包并务必保存助记词
 
@@ -46,11 +50,15 @@ GTokenTool 的**中转转账**（平台侧栏在**批量工具**模块）通过�
 生成后请立即下载/离线保存中转钱包助记词。助记词等同私钥。未保存就继续转账，一旦中断可能导致资金滞留在中转地址且难以恢复。也可使用「已有助记词？恢复任务」在中断后继续。
 {% endhint %}
 
+<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="生成中转钱包"><figcaption><p>生成中转钱包；也可用「恢复任务」继续中断的转账</p></figcaption></figure>
+
 <figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="恢复中断任务"><figcaption><p>恢复中断的任务：粘贴 12/24 个单词</p></figcaption></figure>
 
 ### 5. 确认路径并开始转账
 
 路径示意：起点 → N 个中转地址 → 终点。再次确认助记词已保存、接收地址无误后发起转账，并在钱包中签名。费用行：**0.0001 SOL / 地址**。
+
+<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="转账路径与费用预估"><figcaption><p>转账路径与费用预估</p></figcaption></figure>
 
 {% hint style="info" %}
 此工具在本地运行。请离线保存中转助记词；平台不会替你保管。

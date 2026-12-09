@@ -23,11 +23,13 @@ GTokenTool 的 **WSOL 兑换**工具用于原生 SOL 与 Wrapped SOL（WSOL）�
 
 默认方向为 **SOL → WSOL**。
 
-<figure><img src="../../.gitbook/assets/08-wsol-form.png" alt="WSOL 包装表单"><figcaption><p>SOL 与 WSOL 互转（包装方向）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL 包装表单"><figcaption><p>包装方向：SOL 在上、WSOL 在下</p></figcaption></figure>
 
 ### 2. 输入数量并确认包装
 
 输入金额，或使用 **25% / 50% / 75% / MAX**。核对汇率为 1:1 后，点击连接/确认并在钱包签名。
+
+<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="确认包装"><figcaption><p>1 SOL = 1 WSOL；确认后签名</p></figcaption></figure>
 
 ### 3. 切换为解包（WSOL → SOL）
 
