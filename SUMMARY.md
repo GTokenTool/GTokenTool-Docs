@@ -135,7 +135,6 @@
 * [Sui链 cetus 添加和移除流动性教程](sui/sui-lian-cetus-tian-jia-he-yi-chu-liu-dong-xing-jiao-cheng.md)
 * [Sui链锁定流动性教程](sui/sui-lian-suo-ding-liu-dong-xing-jiao-cheng.md)
 * [Sui链的组成部分有哪些](sui/sui-lian-de-zu-cheng-bu-fen-you-na-xie.md)
-* [Sui创建一个非同质化代币](sui/sui-chuang-jian-yi-ge-fei-tong-zhi-hua-dai-bi.md)
 
 ## TRON
 
