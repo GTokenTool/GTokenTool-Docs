@@ -29,9 +29,9 @@ icon: coins
 
 铸造代币：[https://sui.gtokentool.com/zh-CN/Token/mint](https://sui.gtokentool.com/zh-CN/Token/mint)
 
-进入铸造代币页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。这里使用测试网演示。
+进入铸造代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-03-22.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-mint.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
 ### 2. 选择代币
 

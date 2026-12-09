@@ -18,9 +18,9 @@ icon: list
 
 批量转账：[https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)
 
-进入批量转账页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。这里使用测试网演示。
+进入批量转账页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_14-11-25.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-batch-transfer.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
 ### 2. 选择代币
 

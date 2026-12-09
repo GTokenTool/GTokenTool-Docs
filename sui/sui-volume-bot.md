@@ -18,9 +18,9 @@ icon: robot
 
 市值机器人：[https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool.com/zh-CN/market)
 
-进入市值机器人页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。
+进入市值机器人页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-12-01_10-26-59.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-volume-bot.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
 ### 2. 输入要进行批量交易的币种 <a href="#id-2.-shu-ru-yao-jin-xing-pi-liang-jiao-yi-de-bi-zhong" id="id-2.-shu-ru-yao-jin-xing-pi-liang-jiao-yi-de-bi-zhong"></a>
 

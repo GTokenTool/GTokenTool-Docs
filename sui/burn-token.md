@@ -28,9 +28,9 @@ icon: circle-minus
 
 燃烧代币：[https://sui.gtokentool.com/zh-CN/Token/burn](https://sui.gtokentool.com/zh-CN/Token/burn)
 
-进入燃烧代币页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。
+进入燃烧代币页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-07_14-01-15.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-burn.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
 ### 2. 选择代币
 

@@ -17,9 +17,9 @@ icon: gauge
 
 创建流动性：[https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool)
 
-进入创建流动性页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。
+进入创建流动性页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-26_18-01-12.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-create-pool.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
 ### 2. 选择基础代币
 

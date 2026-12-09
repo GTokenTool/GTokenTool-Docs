@@ -17,23 +17,21 @@ icon: arrows-rotate
 
 管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入管理代币信息页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。这里使用测试网演示。
+进入管理代币信息页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-24-53.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-management.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
-### 2. 点击代币列表里的“更新信息”
+### 2. 搜索或选择代币
 
-随便选择一个代币点击“`更新信息`”，进入更新信息页面。
+在「管理代币」页面输入代币地址点击「搜索」，或连接钱包后从列表选择代币。选中后默认进入「更改信息」标签。
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-27-13.png" alt=""><figcaption><p>选择代币更改信息</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-27-39.png" alt=""><figcaption><p>更改信息页面</p></figcaption></figure>
 
-### 3. 选择代币
+### 3. 确认代币信息
 
-选择需要更新代币信息的代币，若没有加载出来，请点击“`重新加载代币`”。
-
-选择代币后会显示当前的代币信息。
+若列表没有加载出来，请刷新页面后重试；选中代币后会显示当前的名称、符号、Logo 与简介。
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_13-29-23.png" alt=""><figcaption><p>选择代币</p></figcaption></figure>
 

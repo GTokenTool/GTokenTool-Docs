@@ -17,9 +17,9 @@ icon: lock
 
 拉黑：[https://sui.gtokentool.com/zh-CN/Token/block](https://sui.gtokentool.com/zh-CN/Token/block)
 
-进入拉黑页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。
+进入拉黑页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-04_11-26-14.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-block.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
 ### 2. 选择代币
 

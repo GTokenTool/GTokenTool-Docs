@@ -17,19 +17,19 @@ icon: lock
 
 管理代币：[https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-进入管理代币信息页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。
+进入管理代币信息页面，右上角确认网络为「主网」，点击「连接钱包」，建议使用 Suiet 钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-12-22_10-48-22.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-management.png" alt=""><figcaption><p>连接钱包（右上角确认主网）</p></figcaption></figure>
 
-### 2. 选择代币并点击“权限控制”
+### 2. 搜索或选择代币
+
+在「管理代币」页面输入代币地址点击「搜索」，或连接钱包后从列表选择代币。选中后，页面底部会显示「更改信息 / 铸造代币 / 燃烧代币 / 冻结账户 / 解冻账户 / 放弃权限」标签。
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-12-22_10-49-30.png" alt=""><figcaption><p>选择代币进行权限控制</p></figcaption></figure>
 
-点击“`权限控制`”后，进入代币权限页面。
-
 ### 3. 放弃权限
 
-进入页面后，选择对应的权限，点击“`确定`”。
+切换到「放弃权限」标签，勾选要放弃的权限（冻结权限 / 增发权限），点击“`确定`”。
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-12-22_10-44-47.png" alt=""><figcaption><p>选择放弃冻结权限</p></figcaption></figure>
 

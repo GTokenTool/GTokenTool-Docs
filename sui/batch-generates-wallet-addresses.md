@@ -18,19 +18,15 @@ Sui 链官网链接：[https://sui.gtokentool.com](https://sui.gtokentool.com/)
 
 首先我们进入到`批量创建钱包`的界面。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-08-06_10-47-40.png" alt=""><figcaption><p>进入批量创建钱包页面</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt=""><figcaption><p>进入批量创建钱包页面</p></figcaption></figure>
 
 然后输入要创建的钱包数量。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-08-06_10-48-37.png" alt=""><figcaption><p>输入创建数量</p></figcaption></figure>
-
 之后点击“`生成钱包`”。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-08-06_10-49-27.png" alt=""><figcaption><p>生成钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt=""><figcaption><p>生成钱包</p></figcaption></figure>
 
 生成之后会出现钱包地址和私钥，如果你需要保存到本地这可以点击“`导出Excel`”，即可保存本地。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-08-06_10-50-09.png" alt=""><figcaption><p>导出Excel文件</p></figcaption></figure>
 
 ### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

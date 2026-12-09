@@ -4,61 +4,69 @@ icon: coins
 
 # Sui链代币创建教程
 
-Sui代币作为Sui Network的原生加密货币，在网络生态系统中发挥着举足轻重的作用。Sui于2023年5月3日与Sui主网同步上线，迅速获得市场关注。基于这个因素，GtokenTool开发了Sui链发币工具，实现无代码开发Sui链MEME币，让任何人都能尽快参与到Sui的生态中。
+Sui 是主打对象模型与并行执行的公链，发币门槛低、确认快。GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写参数、上传 Logo，签名一次即可把代币发到链上。
 
 ## 准备事项
 
-1. 安装好Suiet钱包或者SuiWallet插件：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Suiwallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)
-2. 如果没有安装这两个钱包，欧易Web3钱包也是支持的
-3. 钱包内最少准备11个SUI，如果数量不够，会导致发币失败
-4. 手机发币建议使用欧易Web3钱包，不要用TP钱包，TP不能传logo
+1. 安装好 Suiet 钱包或 Sui Wallet 插件：[Suiet钱包安装](suiet-qian-bao-an-zhuang-jiao-cheng.md)、[Suiwallet钱包安装](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
+2. 没有安装这两个钱包时，欧易 Web3 钱包也支持。
+3. 钱包内至少准备 **11 SUI**：服务费 10 SUI，另需覆盖网络 Gas；余额不足会导致发行失败。
+4. 手机发币建议使用欧易 Web3 钱包，不要用 TP 钱包，TP 不能传 Logo。
 
 ## Sui链发币流程
 
-### 1、连接Sui钱包
+### 1、打开创建代币页并连接钱包
 
 创建代币：[https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gtokentool.com/zh-CN/Token/createToken)
 
-进入创建代币页面，右上角选择 Main 网络并连接钱包，建议使用 Suiet 钱包。
+进入页面后，右上角确认网络为 **主网**，点击「连接钱包」，在弹出的钱包插件里授权。连接成功后，右上角会显示你的钱包地址。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-08-20_13-07-49.png" alt=""><figcaption><p>连接钱包并选择Main网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-create-token-form.png" alt="SUI 创建代币页（未连接）"><figcaption><p>创建代币页：右上角选择主网并连接钱包</p></figcaption></figure>
 
-连接成功后，右上角会显示你的钱包地址，如下图所示：
+### 2、填写基础信息
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-27-23.png" alt=""><figcaption><p>钱包连接成功</p></figcaption></figure>
+页面「基础信息」区需要填四项，名称、符号与精度会写进链上元数据，发行后无法修改：
 
-### 2、输入代币参数
+* **代币名称：**&#x6700;多 32 个字符，只能用英文、数字与英文标点。
+* **代币符号：**&#x38; 个字符以内，且首字符不能是数字。
+* **代币精度：**&#x63A8;荐 9；精度 9 时总量上限 10,000,000,000。
+* **发行总量：**&#x53EA;填整数，全部铸到当前连接的钱包。
 
-相比较 Solana 来说，Sui的代币参数比较简单，但是要求比较多，有以下几项：
+<figure><img src="../.gitbook/assets/sui-create-token-filled.png" alt="填写基础信息与代币标识"><figcaption><p>填写名称、符号、精度、总量并上传 Logo</p></figcaption></figure>
 
-* **代币全称：**&#x4E0D;支持中文或符号，最多32个字符。
-* **代币简称：**&#x4E0D;支持中文或符号，需要2\~8个字符。
-* **代币精度：**&#x9ED8;认填9，精度与你能填写的最大供应量有关。
-* **总供应量：**&#x5F53;精度为9时，供应量最大不能超过100亿。当精度为8时，不能超过1000亿，以此类推。
-* **Logo：**&#x56FE;片小于100k，尺寸建议256x256像素（正方形）。
-* **简介：**&#x9009;填，且不支持中文。
+### 3、上传 Logo 与简介（可选）
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-30-51.png" alt=""><figcaption><p>输入代币参数</p></figcaption></figure>
+* **代币 Logo（必填）：**&#x652F;持 PNG / JPG / GIF / WebP，可上传图片或直接粘贴图片链接；建议使用正方形图（1000×1000），Logo 会显示在钱包与区块浏览器里。
+* **代币简介（可选）：**&#x5199;一段项目介绍，最多 320 个字符，会连同 Logo 一起写进元数据。
 
-### 3、点击“创建代币”
+### 4、选择功能选项
 
-确定好信息无误之后，点击“`创建代币`”按钮，这时候会跳出 Suiet 钱包，我们确认授权，并支付费用，如下图所示：
+「功能选项」会改变链上合约的能力，发行之后不能追加，请按需要选择：
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+* **开启黑名单：**&#x53D1;行后可在「代币管理 → 拉黑」里把指定地址加入黑名单。
+* **自定义尾号：**&#x5C3E;号会作为模块名的一部分写进合约，方便在浏览器里辨认，只能用小写字母。
 
-当页面出现代币合约地址哈希值的时候，就是告诉你代币已经发布完成了。
+<figure><img src="../.gitbook/assets/sui-create-token-options.png" alt="功能选项与发行区"><figcaption><p>功能选项、部署费用与发行按钮</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-47.png" alt=""><figcaption><p>创建成功</p></figcaption></figure>
+### 5、确认发行并签名
 
-点击哈希值就可以在[Sui浏览器](https://suiscan.xyz/)查看到交易信息，也可以去查看代币信息。
+核对「部署费用：**10 SUI**」（网络 Gas 另付），点击「发行」，在钱包中确认授权并支付费用：
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>代币信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="Suiet 钱包确认"><figcaption><p>在 Suiet 钱包中确认交易</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>代币信息</p></figcaption></figure>
+签名成功后，页面会显示交易哈希，说明代币已经发行上链：
 
-此时我们打开自己的 Suiet 钱包或者 Suiwallet，应该也可以看到代币的 Logo。
+<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-47.png" alt="创建成功"><figcaption><p>发行成功，页面显示交易哈希</p></figcaption></figure>
 
-至此，整个 Sui 链发币工作就算是完成了。
+点击哈希可以在 [Sui 浏览器](https://suiscan.xyz/) 查看交易与代币信息：
+
+<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan 中的代币页面</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Suiscan 中的代币信息</p></figcaption></figure>
+
+此时打开 Suiet 或 Sui Wallet，也能看到代币的 Logo。发行完成后，可以在「代币管理」里继续增发或修改元数据。
+
+至此，整个 Sui 链发币流程就完成了。
 
 ## **常见问题 FAQ**### **Q: 代币部署后如何验证？A:** 使用 Sui Explorer（如 [Suiscan](https://suiscan.xyz/)）查询交易哈希或模块地址。通过命令行工具 `sui client object <ID>` 查看代币元数据。
 
