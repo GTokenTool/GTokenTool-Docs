@@ -28,7 +28,7 @@ GTokenTool 批量分发的「多转一」模式用于把**多个钱包**里的�
 
 右上角确认网络为「主网」，也可以在右侧「本模块」从其他模式切换过来。
 
-<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/token-step1.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择代币并填写归集接收地址
 

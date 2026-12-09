@@ -28,7 +28,7 @@ GTokenTool 批量分发的「中转转账」模式通过**多级新钱包中转*
 
 右上角确认网络为「主网」，也可以从右侧「本模块」切换过来。页面按「生成 → 复核 → 中转」三步进行。
 
-<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/token-step1.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择来源与代币
 
@@ -49,8 +49,6 @@ GTokenTool 批量分发的「中转转账」模式通过**多级新钱包中转*
 * **服务费**：按中转地址与跳数计；
 * **Gas 扣除**：按链上实际 Gas；
 * **最高到账金额**：每次中转扣除实际 Gas 后的到账金额。
-
-
 
 ### 5. 生成中转地址并逐级中转
 

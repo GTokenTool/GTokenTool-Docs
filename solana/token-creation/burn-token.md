@@ -29,7 +29,7 @@ GTokenTool 的代币燃烧工具用于销毁你钱包中的代币：燃烧后，
 
 在代币地址输入框中填入要燃烧的代币地址。加载完成后，页面会显示该代币的相关信息，请确认是你要操作的代币。
 
-<figure><img src="../../.gitbook/assets/image (524).png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
 
 ### 3. 设置燃烧数量
 

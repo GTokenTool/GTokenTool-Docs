@@ -65,11 +65,11 @@ icon: lock
 
 **③ 设置筛选条件（选填）**：可填写“持仓价值”（≥ 多少 SOL）和“代币余额”（≥ 多少）。持仓价值会按当前价格折算成持币数量；两项都填时，满足任一条件的地址都会保留。
 
-<figure><img src="../../.gitbook/assets/image (518).png" alt=""><figcaption><p>持仓价值、代币余额选填</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>持仓价值、代币余额选填</p></figcaption></figure>
 
 **④ 填写白名单（选填）**：每行一个钱包地址。白名单里的地址不会被冻结。
 
-<figure><img src="../../.gitbook/assets/image (520).png" alt=""><figcaption><p>白名单（排除项）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>白名单（排除项）</p></figcaption></figure>
 
 **⑤ 生成冻结清单**：点击“查询持币钱包地址”，符合条件的地址会列入“黑名单”，并显示地址数量。请逐一核对清单，然后提交批量操作，并在钱包中确认交易。
 

@@ -31,7 +31,7 @@ Cetus 是 Sui 生态中较大的去中心化交易所（DEX），采用类似 Un
 
 选择你使用的钱包 App：
 
-<figure><img src="../.gitbook/assets/image (447).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
 
 连接成功后，右上角会显示钱包地址。点击左上角的 **Earn** → **Pools**，或直接打开 [https://app.cetus.zone/pools](https://app.cetus.zone/pools)：
 

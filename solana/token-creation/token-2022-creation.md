@@ -34,7 +34,7 @@ Token-2022 是 Solana 的新一代代币标准。和普通 SPL 代币不同，�
 
 先在“代币模式”中选择“手续费代币”，然后填写代币基础信息：
 
-<figure><img src="../../.gitbook/assets/image (345).png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
 **代币名称**：代币的名称（如 GTOKENTOOL），支持英文、中文或中英文混合，最多 32 个字符。
 

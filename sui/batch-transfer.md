@@ -27,7 +27,7 @@ GTokenTool 的批量分发工具包含四种模式：**一转多、多转一、�
 
 右上角确认网络为「主网」，点击「连接钱包」。页面右侧「本模块」可以在四种模式间切换，当前为「一转多」。
 
-<figure><img src="../.gitbook/assets/batch-connect.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/token-step1.png" alt="右上角连接钱包"><figcaption><p>右上角确认主网并点击「连接钱包」</p></figcaption></figure>
 
 ### 2. 选择要发送的代币
 

@@ -10,7 +10,7 @@
 * [域名解析教程](yu-ming-jie-xi-jiao-cheng.md)
 * [Uniswap添加流动性教程](uniswap-tian-jia-liu-dong-xing-jiao-cheng.md)
 
-## Soon svmBNB
+## <i class="fa-cc-visa">:cc-visa:</i> Soon svmBNB
 
 * [svmBNB适配钱包安装与使用](soon-svmbnb/svmbnb-shi-pei-qian-bao-an-zhuang-yu-shi-yong.md)
 * [svmBNB一键创建代币教程](soon-svmbnb/svmbnb-yi-jian-chuang-jian-dai-bi-jiao-cheng.md)
@@ -20,7 +20,7 @@
 * [创建代币](svmbnb/chuang-jian-dai-bi/README.md)
   * [SVMBNB一键发币教程](svmbnb/chuang-jian-dai-bi/svmbnb-yi-jian-fa-bi-jiao-cheng.md)
 
-## Solana
+## <i class="fa-circle-nodes">:circle-nodes:</i> Solana
 
 * [符文](solana/rune/README.md)
   * [⏰ Solana预售创建](solana/rune/pre-sale-creation.md)
@@ -108,7 +108,7 @@
   * [Solana 优先级费用](solana/solana-basic-knowledge/solana-priority-cost.md)
   * [Jito 捆绑包](solana/solana-basic-knowledge/jito-bundle.md)
 
-## Ton教程
+## <i class="fa-shield-halved">:shield-halved:</i> Ton教程
 
 * [TON 代币教程](ton-jiao-cheng/dai-bi/README.md)
   * [Ton链一键发币教程](ton-jiao-cheng/ton-lian-yi-jian-fa-bi-jiao-cheng.md)
@@ -128,7 +128,7 @@
   * [TON领取测试币教程](ton-jiao-cheng/ton-ling-qu-ce-shi-bi-jiao-cheng.md)
   * [TON锁池平台TonRaffles使用教程](ton-jiao-cheng/ton-suo-chi-ping-tai-tonraffles-shi-yong-jiao-cheng.md)
 
-## SUI
+## <i class="fa-cube">:cube:</i> SUI
 
 * [代币管理](sui/token-management/README.md)
   * [Sui链代币创建教程](sui/token-creation.md)
@@ -166,7 +166,7 @@
 * [Tron能量租赁教程](tron/tron-neng-liang-zu-ling-jiao-cheng.md)
 * [代币开源](tron/dai-bi-kai-yuan.md)
 
-## 预售
+## <i class="fa-wagon-covered">:wagon-covered:</i> 预售
 
 * [1️⃣ 创建普通预售](yu-shou/chuang-jian-pu-tong-yu-shou.md)
 * [2️⃣ 创建超募预售](yu-shou/chuang-jian-chao-mu-yu-shou.md)
@@ -174,7 +174,7 @@
 * [4️⃣ 完成预售](yu-shou/wan-cheng-yu-shou.md)
 * [5️⃣ 取消预售](yu-shou/qu-xiao-yu-shou.md)
 
-## 创建代币
+## <i class="fa-box">:box:</i> 创建代币
 
 * [Base一键发币教程](chuang-jian-dai-bi/base-yi-jian-fa-bi-jiao-cheng.md)
 * [以太坊 ETH（ERC20）一键发币教程](chuang-jian-dai-bi/yi-tai-lian-eth-yi-jian-fa-bi-jiao-cheng.md)
@@ -215,7 +215,7 @@
 * [NFT铸造](ming-xing-chan-pin/nft-minting.md)
 * [创建质押NFT挖矿](ming-xing-chan-pin/create-staking-nft.md)
 
-## 锁
+## <i class="fa-lock">:lock:</i> 锁
 
 * [创建代币锁教程](suo/token-lock.md)
 * [锁定流动性教程](suo/liquidity-lock.md)
