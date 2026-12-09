@@ -38,7 +38,7 @@ icon: robot
 
 ### 3. 按市值管理的常规步骤开始
 
-核对参数后，在「运行日志」中点击「开始」，并保持当前页面打开。拉盘示例见 [Jup市值管理机器人教程](jup-volume-bot.md)，防夹刷量见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)，砸盘与多线程见 [市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)。
+核对参数后，在「运行日志」中点击「开始」，并保持当前页面打开。拉盘示例见 [Jup市值管理机器人教程](jup-volume-bot.md)，防夹刷量见 [市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)，砸盘与多线程见 [市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)。
 
 ## 结果与注意事项
 

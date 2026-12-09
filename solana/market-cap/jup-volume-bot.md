@@ -69,7 +69,7 @@ icon: robot
 * **拉盘：** 默认金额为「固定」0.01 SOL，也可以选「全部」「随机」「随机百分比」。执行间隔（秒）默认 0 到 1，滑点 (%) 默认 10，GAS 默认选中「默认」且数值为 500000（不是「快速」）。高级设置默认关闭：多线程、多币同刷、最高买入限额、刷单轮数、即买即卖。没有「目标价格」字段。
 * **砸盘：** 默认金额为「固定」1000（截图中没有 SOL 后缀）。执行间隔、滑点和 GAS 与拉盘相同。高级设置默认关闭：多线程、多币同刷、刷单轮数。详细步骤见 [市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)。
 * **刷交易量：** 买入概率 (%) 默认 50，卖出概率 (%) 默认 50，买入金额（SOL）默认 0.01 到 0.02，卖出金额百分比 (%) 默认 40 到 60，卖出代币最小阈值（）默认 1。执行参数同上。高级设置默认关闭：多线程、多币同刷、刷单轮数。
-* **防夹刷量：** 金额选项与拉盘相同，默认也是「固定」0.01 SOL。高级设置默认关闭：多线程、多币同刷、代币作为手续费、闪电贷、刷单轮数。详见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)。
+* **防夹刷量：** 金额选项与拉盘相同，默认也是「固定」0.01 SOL。高级设置默认关闭：多线程、多币同刷、代币作为手续费、闪电贷、刷单轮数。详见 [市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)。
 
 高级设置的说明是：「可选功能都收在这里，默认折叠；不需要就别动它。」
 
@@ -124,7 +124,7 @@ icon: robot
 
 ### Q: 防夹刷量、砸盘、Bonk 和 Raydium 入口怎么用？
 
-**A:** 它们都在同一个「市值管理」页面上。见 [Jup市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)、[市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)、[Letsbonk代币使用Jup市值教程](jup-market-cap-management-robot-letsbonk.md)、[Raydium市值管理机器人教程](raydium-volume-bot.md)。
+**A:** 它们都在同一个「市值管理」页面上。见 [市值防夹刷量教程](pump.fun-market-cap-anti-pinch-brush-amount.md)、[市值多线程快速砸盘教程](market-cap-multi-threaded-rapid-market-dumping.md)、[Letsbonk代币使用Jup市值教程](jup-market-cap-management-robot-letsbonk.md)、[Raydium市值管理机器人教程](raydium-volume-bot.md)。
 
 ## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

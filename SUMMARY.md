@@ -45,7 +45,7 @@
   * [Raydium市值管理机器人教程](solana/market-cap/raydium-volume-bot.md)
   * [Pump.fun市值管理机器人教程](solana/market-cap/pump.fun-volume-bot.md)
   * [市值管理机器人教程](solana/market-cap/jup-volume-bot.md)
-  * [Jup市值防夹刷量教程](solana/market-cap/pump.fun-market-cap-anti-pinch-brush-amount.md)
+  * [市值防夹刷量教程](solana/market-cap/pump.fun-market-cap-anti-pinch-brush-amount.md)
   * [📤 Solana自动卖教程](solana/market-cap/solana-automatic-sell.md)
   * [市值多线程快速砸盘教程](solana/market-cap/market-cap-multi-threaded-rapid-market-dumping.md)
   * [Letsbonk代币使用Jup市值教程](solana/market-cap/jup-market-cap-management-robot-letsbonk.md)
