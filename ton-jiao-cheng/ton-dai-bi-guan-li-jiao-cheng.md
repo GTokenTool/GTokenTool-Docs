@@ -31,9 +31,9 @@ icon: coins
 
 ### 3. 查看代币信息
 
-代币详情页会显示代币名称、简称、总供应量、持币地址数、精度、管理员地址和元数据状态。页面顶部还会提示管理员权限风险：管理员尚未放弃所有权时，代币可以被增发或修改信息。
+代币详情页会显示代币名称、简称、总供应量、持币地址数、精度、管理员地址和元数据状态。管理员还会看到「增发」「编辑代币」「放弃所有权」等入口；右侧「我的钱包」可以直接转账。
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="代币详情页"><figcaption><p>代币详情：总供应量、管理员、精度和持币地址</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="代币详情页"><figcaption><p>代币详情：管理员操作、代币信息和转账入口</p></figcaption></figure>
 
 ### 4. 转账
 
@@ -46,12 +46,29 @@ icon: coins
 
 ### 5. 管理员操作
 
-代币详情页下方会根据钱包权限显示可用操作：
+代币详情页会根据当前钱包权限显示操作入口。不是管理员时，增发、编辑代币和放弃所有权不会出现。
 
-* **增发**：增加总供应量，平台服务费 2 TON，Gas 另付。
-* **销毁**：减少代币供应量，只需要链上 Gas。
-* **更新元数据**：修改代币名称、简称、简介或 Logo，只需要链上 Gas。
-* **放弃所有权**：平台服务费 2 TON，Gas 另付；执行后无法再增发或修改代币信息，操作不可逆。
+#### 增发
+
+点击顶部「增发」，输入要增加的数量，页面会提示平台服务费 2 TON，Gas 另付。点「提交」并在钱包确认后，总供应量增加。
+
+<figure><img src="../.gitbook/assets/ton-manage-mint-2026-12.png" alt="增发代币"><figcaption><p>增发：输入数量，平台服务费 2 TON</p></figcaption></figure>
+
+#### 更新元数据
+
+点击「编辑代币」，可以替换 Logo、修改代币全称、简称和简介。确认无误后点「保存」，在钱包里确认交易。
+
+<figure><img src="../.gitbook/assets/ton-manage-edit-2026-12.png" alt="编辑代币"><figcaption><p>编辑代币：替换 Logo、修改名称/简称/简介</p></figcaption></figure>
+
+#### 放弃所有权
+
+点击管理员地址旁的「放弃所有权」，弹窗会列出放弃后不能做的操作：修改 Logo、继续增发、修改名称和简介。确认后点「放弃」，平台服务费 2 TON，Gas 另付，操作不可逆。
+
+<figure><img src="../.gitbook/assets/ton-manage-revoke-2026-12.png" alt="放弃所有权"><figcaption><p>放弃所有权：确认后不可撤销</p></figcaption></figure>
+
+#### 销毁
+
+销毁会减少代币供应量，只需要链上 Gas；确认数量和代币合约后再签名。
 
 ## 结果与注意事项
 
