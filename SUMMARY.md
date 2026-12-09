@@ -176,7 +176,7 @@
 
 ## <i class="fa-box">:box:</i> 创建代币
 
-* [各链一键发币教程](chuang-jian-dai-bi/README.md)
+* [各链一键发币教程](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [Base一键发币教程](chuang-jian-dai-bi/base-yi-jian-fa-bi-jiao-cheng.md)
   * [以太坊 ETH（ERC20）一键发币教程](chuang-jian-dai-bi/yi-tai-lian-eth-yi-jian-fa-bi-jiao-cheng.md)
   * [ARB一键发币教程](chuang-jian-dai-bi/arb-yi-jian-fa-bi-jiao-cheng.md)
