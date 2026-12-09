@@ -1,0 +1,5 @@
+# 代币管理
+
+Sui 链代币的创建、增发、燃烧、更新与权限管理。
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-coins">:coins:</i></h3></td><td><strong>Sui链代币创建教程</strong></td><td></td><td><a href="../token-creation.md">token-creation.md</a></td></tr><tr><td><h3><i class="fa-plus">:plus:</i></h3></td><td><strong>Sui链铸造代币教程</strong></td><td></td><td><a href="../mint-token.md">mint-token.md</a></td></tr><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>Sui链燃烧代币教程</strong></td><td></td><td><a href="../burn-token.md">burn-token.md</a></td></tr><tr><td><h3><i class="fa-pen">:pen:</i></h3></td><td><strong>Sui链更新代币信息教程</strong></td><td></td><td><a href="../update-token.md">update-token.md</a></td></tr><tr><td><h3><i class="fa-lock-open">:lock-open:</i></h3></td><td><strong>Sui链放弃权限教程</strong></td><td></td><td><a href="../revoke-authority.md">revoke-authority.md</a></td></tr><tr><td><h3><i class="fa-ban">:ban:</i></h3></td><td><strong>Sui链拉黑&解除拉黑教程</strong></td><td></td><td><a href="../block-and-unblock.md">block-and-unblock.md</a></td></tr></tbody></table>
