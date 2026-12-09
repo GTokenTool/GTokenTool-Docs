@@ -157,11 +157,9 @@
 
 ## 创建代币
 
-* [标准代币](chuang-jian-dai-bi/biao-zhun-dai-bi.md)
 * [Base一键发币教程](chuang-jian-dai-bi/base-yi-jian-fa-bi-jiao-cheng.md)
-* [以太链ETH一键发币教程](chuang-jian-dai-bi/yi-tai-lian-eth-yi-jian-fa-bi-jiao-cheng.md)
+* [以太坊 ETH（ERC20）一键发币教程](chuang-jian-dai-bi/yi-tai-lian-eth-yi-jian-fa-bi-jiao-cheng.md)
 * [ARB一键发币教程](chuang-jian-dai-bi/arb-yi-jian-fa-bi-jiao-cheng.md)
-* [ERC20一键发币教程](chuang-jian-dai-bi/erc20-yi-jian-fa-bi-jiao-cheng.md)
 * [BSC一键发币教程](chuang-jian-dai-bi/bsc-yi-jian-fa-bi-jiao-cheng.md)
 * [‌‌Core链一键发币教程](chuang-jian-dai-bi/core-lian-yi-jian-fa-bi-jiao-cheng.md)
 * [TRC20一键发币教程](chuang-jian-dai-bi/trc20-yi-jian-fa-bi-jiao-cheng.md)

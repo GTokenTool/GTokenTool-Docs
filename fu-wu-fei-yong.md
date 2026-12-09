@@ -159,10 +159,6 @@ icon: coins
 * [创建锁](https://sol.gtokentool.com/zh-CN/locks/createLock)：0.02 SOL
 * [解锁代币](https://sol.gtokentool.com/zh-CN/locks/managementLock)：免费
 
-### 其他EVM链
-
-* 创建代币：1
-
 ### 连接 GTokenTool
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
