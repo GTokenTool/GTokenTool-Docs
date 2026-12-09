@@ -1,5 +1,4 @@
 ---
-description: TON 代币发行和管理教程入口。
 icon: coins
 ---
 

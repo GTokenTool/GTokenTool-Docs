@@ -1,5 +1,4 @@
 ---
-description: TON 钱包安装、测试币和第三方平台教程入口。
 icon: wallet
 ---
 

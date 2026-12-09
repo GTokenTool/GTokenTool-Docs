@@ -1,5 +1,4 @@
 ---
-description: TON 创建、添加、移除和销毁流动性教程入口。
 icon: droplet
 ---
 

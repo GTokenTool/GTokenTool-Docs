@@ -1,5 +1,4 @@
 ---
-description: TON 批量发送、批量创建钱包和批量归集教程入口。
 icon: paper-plane
 ---
 
