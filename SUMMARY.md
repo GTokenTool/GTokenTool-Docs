@@ -13,7 +13,7 @@
 * [开始使用](evm/start/README.md)
   * [小狐狸 MetaMask 钱包安装教程](fu-zhu-xin-xi/metamask-installation.md)
   * [测试币水龙头](fu-zhu-xin-xi/ce-shi-bi-shui-long-tou.md)
-  * [多链支持](evm/start/duo-lian-zhi-chi.md)
+  * [多链一键发币](evm/start/duo-lian-zhi-chi.md)
 * [创建代币](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [代币类型对比](chuang-jian-dai-bi/dai-bi-lei-xing.md)
   * [标准代币](chuang-jian-dai-bi/standard-token.md)
