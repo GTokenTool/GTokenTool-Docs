@@ -8,20 +8,6 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 适合已经毕业到 PancakeSwap V2、或本来就在 V2 池子里交易的代币。还在 FOUR.MEME 内盘的代币请用 [FOUR一键卖出教程](four-sell.md)；PancakeSwap V3 集中流动性池请用 [PancakeSwap V3一键卖出教程](pancakeswap-v3-sell.md)。
 
-## 核心摘要
-
-* **入口**：`https://www.gtokentool.com/FourSell`，DEX 选择 **SWAP(V2)**。
-* **底池币可选**：默认 WBNB，也可以从常用币里选，或直接粘贴底池币合约地址。
-* **多钱包同区块**：最多支持 46 个钱包，每个钱包的卖出数量单独填写。
-* **自动授权**：没有授权过的代币会先自动授权给 V2 路由，再卖出。
-* **收费**：0.008 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付。
-
-{% hint style="success" %}
-**PancakeSwap V2 一键卖出 | 多地址同区块打包 | 每条哈希可查**
-
-[立即体验>>>](https://www.gtokentool.com/FourSell)
-{% endhint %}
-
 ## 准备事项
 
 1. 一台电脑或者一部手机。
@@ -29,9 +15,9 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 3. 要卖出的代币地址，以及它在 PancakeSwap V2 对应的底池币（通常是 WBNB 或 USDT）。
 4. 要卖出代币的钱包私钥，以及每个钱包预留的 BNB Gas。
 
-## PancakeSwap V2一键卖出具体流程
+## 操作步骤
 
-### 第1步，打开页面并确认网络
+### 1. 打开页面并确认网络
 
 进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。
 
@@ -39,23 +25,23 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 <figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 
-### 第2步，填写代币地址并选择 SWAP(V2)
+### 2. 填写代币地址并选择 SWAP(V2)
 
 填入代币合约地址，确认下方显示的代币名称、简称和精度是否正确，然后在「DEX 选择」里点 **SWAP(V2)**。
 
 <figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>选择 SWAP(V2)，填写代币地址和底池币</p></figcaption></figure>
 
-### 第3步，选择底池币
+### 3. 选择底池币
 
 「选择底池币」默认 WBNB，也可以从下拉里选常用币，或直接粘贴底池币合约地址。
 
 底池币选错会导致读不到池子：页面会提示「报价读不出来」。这时先确认这个代币在 PancakeSwap V2 上到底和哪个币组池（WBNB、USDT、BUSD 等），换成正确的底池币即可。看到「SWAP(V2) 上已找到这个代币的池子」说明路线可用。
 
-### 第4步，设置滑点
+### 4. 设置滑点
 
 「滑点设置」默认 10%，按每个钱包实际卖出数量的报价打折，作为最低成交额。滑点太小容易失败，太大则可能接受较差的价格。
 
-### 第5步，导入或生成钱包
+### 5. 导入或生成钱包
 
 点「生成钱包」或「导入钱包」打开钱包管理：
 
@@ -66,7 +52,7 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 <figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>钱包管理：导入私钥或生成新钱包</p></figcaption></figure>
 
-### 第6步，逐行填写卖出数量
+### 6. 逐行填写卖出数量
 
 在「卖出数量（代币简称）」列里为每个钱包填写数量：
 
@@ -76,7 +62,7 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 <figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>三个钱包分别填写卖出数量，服务费按阶梯价汇总</p></figcaption></figure>
 
-### 第7步，点击「一键卖出」
+### 7. 点击「一键卖出」
 
 点击后页面会依次**取报价 → 取 nonce → 模拟整批交易 → 本地签名 → 提交 bundle → 等待打包**。任何一笔模拟不过都会在签名前停下，不花钱。
 
@@ -84,7 +70,15 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 <figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>卖出成功：授权、卖出和服务费都已打包上链</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 结果与注意事项
+
+* 多地址同区块卖出，降低单笔大额卖出对价格的冲击；不保证卖在最高价。
+* 服务费 0.008 BNB/地址（≤10 个），>10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付；每个钱包另留约 0.001 BNB Gas。
+* 底池币必须和代币在 V2 的池子一致，否则读不到报价；V2 是固定费率标准池。
+* 模拟不通过时不上链、不扣服务费；先修正余额、授权或报价问题。
+* 私钥只在本地签名，使用专门的新钱包，卖完及时更换。
+
+## 常见问题
 
 ### Q: V2 和 V3 怎么选？
 
@@ -111,7 +105,7 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
 * **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
 > 风险提示与免责声明

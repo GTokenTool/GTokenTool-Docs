@@ -11,21 +11,6 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 整个流程**不需要连接浏览器钱包**，付款和创建由页面里导入或生成的钱包完成，私钥只在本地签名。
 
-## 核心摘要
-
-* **入口**：`https://www.gtokentool.com/flap`，仅 BNB Chain 主网。
-* **四步向导**：准备钱包 → 填写代币 → 设置买入 → 检查并创建。
-* **发射方式**：只捆绑内盘 / 创建并直发外盘。
-* **代币信息**：Logo、名称、简称、描述、底池币、社交链接。
-* **可选功能**：税收分配、金库（Vault）、靓号地址（工具自动生成）。
-* **收费**：0.03 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包支付。
-
-{% hint style="success" %}
-**Flap 创建代币并买入 | 创建与内盘首买同区块 | 多钱包批量买入**
-
-[立即体验>>>](https://www.gtokentool.com/flap)
-{% endhint %}
-
 ## 视频教程
 
 {% embed url="https://youtu.be/_ojrVjQIZ9g" %}
@@ -42,9 +27,9 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 本文截图中的代币名称、地址和余额仅作演示，操作时请换成你自己的代币和钱包。
 {% endhint %}
 
-## Flap 创建并捆绑买入步骤
+## 操作步骤
 
-### 第1步，打开蝴蝶内盘并选择发射方式
+### 1. 打开蝴蝶内盘并选择发射方式
 
 进入 `https://www.gtokentool.com/flap`，确认右上角网络是 **BNB Chain**。
 
@@ -57,7 +42,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>发射方式：只捆绑内盘 / 创建并直发外盘</p></figcaption></figure>
 
-### 第2步，01 准备钱包
+### 2. 准备钱包
 
 在「批量钱包」里点「生成钱包」或「导入钱包」：
 
@@ -68,7 +53,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 准备钱包：生成或导入钱包，第一个负责创建和付款</p></figcaption></figure>
 
-### 第3步，02 填写代币信息
+### 3. 填写代币信息
 
 在「代币信息」里填写：
 
@@ -81,7 +66,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 填写代币：Logo、名称、简称、描述、底池币和社交链接</p></figcaption></figure>
 
-### 第4步，设置税收（可选）
+### 4. 设置税收（可选）
 
 不需要交易税可以直接跳过。需要含税代币时勾选「启用税收」，然后填写：
 
@@ -96,7 +81,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>税收分配四项合计必须 100%</p></figcaption></figure>
 
-### 第5步，启用金库（可选）
+### 5. 启用金库（可选）
 
 需要按金库规则配置税收时，勾选「显示更多设置」下的「启用金库」。金库要求先开启税收并使用 BNB 底池。
 
@@ -104,7 +89,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>金库（Vault）为可选功能，需要先开启税收并使用 BNB 底池</p></figcaption></figure>
 
-### 第6步，03 设置买入
+### 6. 设置买入
 
 进入「设置买入」后，页面会把钱包分成内盘和外盘两组（选择「只捆绑内盘」时只有内盘）：
 
@@ -118,7 +103,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 设置买入：逐行填写买入金额，页面汇总手续费</p></figcaption></figure>
 
-### 第7步，04 检查并创建
+### 7. 检查并创建
 
 进入「检查并创建」后，先点 **检查配置**：
 
@@ -134,7 +119,15 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 
 <figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>创建成功：显示代币地址和已完成步骤</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 结果与注意事项
+
+* 「只捆绑内盘」只做创建 + 内盘买入；「创建并直发外盘」会继续 PancakeSwap 首买，至少需要 3 个钱包。
+* 标准代币单钱包约 2% 总量上限，想买满内盘需要多个钱包分摊；含税代币没有这个限制。
+* 靓号后缀由工具自动生成：含税 7777、标准 8888；检查配置只做计算和模拟，不发送交易也不扣费。
+* 服务费 ≤10 个 0.03 BNB/地址，>10 个 0.005 BNB/地址，由第 1 个钱包支付；Gas 和各钱包买入金额另计。
+* 私钥只在本地签名，使用全新钱包，创建完成后及时更换。
+
+## 常见问题
 
 ### Q: 两种发射方式怎么选？
 
@@ -169,7 +162,7 @@ description: 在 Flap 创建代币并用多个钱包在同一区块完成首买�
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
 * **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
 > 风险提示与免责声明

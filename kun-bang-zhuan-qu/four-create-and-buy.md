@@ -8,21 +8,6 @@ description: 在 Four.meme 创建代币的同时，用多个钱包在同一区�
 
 整个过程**不需要连接浏览器钱包**，付款和创建都由你在页面里导入或生成的钱包完成，私钥只在本地签名。
 
-## 核心摘要
-
-* **入口**：`https://www.gtokentool.com/bundle`，仅 BNB Chain 主网。
-* **同一区块**：创建代币、服务费和各钱包买入一起提交，通常 1–2 分钟确认。
-* **代币信息**：Logo（上传或链接）、名称、简称、描述，官网/X/Telegram 选填。
-* **底池币**：默认 BNB，也可选 USDT、USD1、BUSD、U、DOGE、FIST，或粘贴代币地址。
-* **税收可选**：买入/卖出税率 1%–10%，税收分配合计必须 100%。
-* **收费**：0.03 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包支付。
-
-{% hint style="success" %}
-**Four.meme 创建代币并买入 | 创建与首买同区块 | 多钱包批量首买**
-
-[立即体验>>>](https://www.gtokentool.com/bundle)
-{% endhint %}
-
 ## 视频教程
 
 {% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
@@ -39,9 +24,9 @@ description: 在 Four.meme 创建代币的同时，用多个钱包在同一区�
 本文截图中的代币名称、地址和余额仅作演示，操作时请换成你自己的代币和钱包。
 {% endhint %}
 
-## FOUR.MEME 创建并捆绑买入步骤
+## 操作步骤
 
-### 第1步，打开 Four 专区并确认网络
+### 1. 打开 Four 专区并确认网络
 
 进入 `https://www.gtokentool.com/bundle`，确认右上角网络是 **BNB Chain**。
 
@@ -49,7 +34,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four 专区：创建 Four.meme 代币并用多个钱包同区块首买</p></figcaption></figure>
 
-### 第2步，填写代币信息并上传 Logo
+### 2. 填写代币信息并上传 Logo
 
 在「代币信息」里填写：
 
@@ -61,7 +46,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>填写代币信息、上传 Logo，社交链接选填</p></figcaption></figure>
 
-### 第3步，选择底池币
+### 3. 选择底池币
 
 「底池币」默认 **BNB**，直接用 BNB 买入；也可以从下拉里选 USDT、USD1、BUSD、U、DOGE、FIST，或直接粘贴代币合约地址。
 
@@ -69,7 +54,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>选择底池币，右侧显示募捐总额和价格阶梯</p></figcaption></figure>
 
-### 第4步，设置税率（选填）
+### 4. 设置税率（选填）
 
 不启用税收就是标准代币，买卖不扣税。需要含税代币时勾选「启用税收」，然后填写：
 
@@ -82,7 +67,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>启用税收后，四项分配合计必须 100%</p></figcaption></figure>
 
-### 第5步，导入或生成钱包
+### 5. 导入或生成钱包
 
 在「批量钱包」里点「生成钱包」或「导入钱包」：
 
@@ -98,7 +83,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>钱包管理：导入私钥或直接生成新钱包</p></figcaption></figure>
 
-### 第6步，设置每个钱包的买入金额
+### 6. 设置每个钱包的买入金额
 
 在表格的「买入金额（BNB）」列里逐行填写。数量相同可以用「统一买入金额」+「应用到全部」；想按余额买满点该行「最大」。
 
@@ -106,7 +91,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>生成 3 个钱包，逐行填写买入金额</p></figcaption></figure>
 
-### 第7步，点击「创建并首买」
+### 7. 点击「创建并首买」
 
 确认服务费和买入合计无误后，点「创建并首买」。页面会依次执行：
 
@@ -123,7 +108,15 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>创建成功：显示代币地址和已完成步骤</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 结果与注意事项
+
+* 创建、服务费和各钱包首买尽量落在同一个区块；通常 1–2 分钟确认，但不保证买到最低价。
+* 服务费按地址阶梯收：≤10 个 0.03 BNB/地址，>10 个 0.005 BNB/地址，由第 1 个钱包统一支付；创建费、买入金额和各钱包 Gas 另计。
+* 整束模拟任一笔不通过就停下、不花钱；成功后保存页面显示的子币合约地址。
+* 含税代币的税收四项分配合计必须 100%，创建后很难再改，提交前再核对。
+* 私钥只在本地签名，使用全新钱包，创建完成后及时更换。
+
+## 常见问题
 
 ### Q: 这个功能怎么收费？
 
@@ -154,7 +147,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
 * **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
 > 风险提示与免责声明

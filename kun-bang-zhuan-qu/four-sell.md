@@ -6,20 +6,6 @@ description: 通过多个地址同步卖出持有的 FOUR.MEME 内盘代币，�
 
 **GTokenTool 一键卖出**把多个钱包里的代币放到同一批交易里卖出：每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。本文以 FOUR.MEME 内盘代币为例；已经毕业到 PancakeSwap 的代币，请改用 [PancakeSwap V2 一键卖出教程](pancakeswap-v2-sell.md) 或 [PancakeSwap V3 一键卖出教程](pancakeswap-v3-sell.md)。
 
-## 核心摘要
-
-* **入口**：`https://www.gtokentool.com/FourSell`，DEX 选择 **FOUR.MEME**。
-* **多钱包同区块**：最多支持 46 个钱包；每个钱包的卖出数量单独填写。
-* **自动授权**：没有授权过的代币会先自动发一笔授权交易，再发卖出交易。
-* **本地签名**：私钥只在本机签名，不上传、不落盘。
-* **收费**：0.008 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付。
-
-{% hint style="success" %}
-**FOUR 一键卖出 | 多地址同区块打包 | 每条哈希可查**
-
-[立即体验>>>](https://www.gtokentool.com/FourSell)
-{% endhint %}
-
 ## 准备事项
 
 1. 一台电脑或者一部手机。
@@ -27,9 +13,9 @@ description: 通过多个地址同步卖出持有的 FOUR.MEME 内盘代币，�
 3. 要卖出的 FOUR.MEME 代币地址，且代币仍在内盘交易。
 4. 要卖出代币的钱包私钥，以及每个钱包预留的 BNB Gas。
 
-## FOUR一键卖出具体流程
+## 操作步骤
 
-### 第1步，打开页面并确认网络
+### 1. 打开页面并确认网络
 
 进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。
 
@@ -37,7 +23,7 @@ description: 通过多个地址同步卖出持有的 FOUR.MEME 内盘代币，�
 
 <figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 
-### 第2步，填写代币地址并选择 FOUR.MEME
+### 2. 填写代币地址并选择 FOUR.MEME
 
 在「代币地址」里填入要卖的代币合约地址。读到合约后，下方会显示**代币名称、代币简称和精度**，用来确认填的是不是你要卖的那个币。
 
@@ -47,13 +33,13 @@ description: 通过多个地址同步卖出持有的 FOUR.MEME 内盘代币，�
 
 <figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>填写代币地址、选择 FOUR.MEME 并确认池子可用</p></figcaption></figure>
 
-### 第3步，设置滑点
+### 3. 设置滑点
 
 「滑点设置」默认 10%，它决定每个钱包最低能接受多少成交额：系统按报价打折后的金额作为最低成交额，低于这个数就不成交。
 
 Meme 币价格波动大，滑点太小容易失败；但也不要为了成交把滑点拉到接近 100%，否则可能按很差的价格成交。
 
-### 第4步，导入或生成钱包
+### 4. 导入或生成钱包
 
 点「生成钱包」或「导入钱包」打开钱包管理。
 
@@ -64,7 +50,7 @@ Meme 币价格波动大，滑点太小容易失败；但也不要为了成交把
 
 <figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>钱包管理：可以导入私钥，也可以直接生成新钱包</p></figcaption></figure>
 
-### 第5步，逐行填写卖出数量
+### 5. 逐行填写卖出数量
 
 在表格的「卖出数量（代币简称）」列里，为每个钱包单独填写要卖的数量。
 
@@ -76,7 +62,7 @@ Meme 币价格波动大，滑点太小容易失败；但也不要为了成交把
 
 <figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>三个钱包分别填写卖出数量，服务费按阶梯价汇总</p></figcaption></figure>
 
-### 第6步，点击「一键卖出」
+### 6. 点击「一键卖出」
 
 点「一键卖出」后，页面会按顺序执行：
 
@@ -90,7 +76,15 @@ Meme 币价格波动大，滑点太小容易失败；但也不要为了成交把
 
 <figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>卖出成功：授权、卖出和服务费都已打包上链</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 结果与注意事项
+
+* 多地址同区块卖出，降低单笔大额卖出对价格的冲击；这是降低冲击，不保证卖在最高价。
+* 服务费 0.008 BNB/地址（≤10 个），>10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付；每个钱包另留约 0.001 BNB Gas。
+* 模拟不通过时不会上链、不扣服务费；先按页面提示修正余额、授权或报价问题。
+* FOUR 内盘代币用 FOUR 页；毕业到 PancakeSwap V2/V3 后代币，用对应的 V2/V3 一键卖出。
+* 私钥只在本地签名，使用专门的新钱包，卖完及时更换。
+
+## 常见问题
 
 ### Q: 需要先连接钱包吗？
 
@@ -121,7 +115,7 @@ Meme 币价格波动大，滑点太小容易失败；但也不要为了成交把
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
 * **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
 > 风险提示与免责声明
