@@ -241,6 +241,7 @@
 
 ## 科普文章（归档）
 
+* [全部文章索引](qu-kuai-lian/README.md)
 * [钱包与安全（104）](qu-kuai-lian/cat-wallet-security.md)
   * [TRC20钱包地址是什么？TRC20为什么不用手续费？](qu-kuai-lian/trc20-qian-bao-di-zhi-shi-shen-me-trc20-wei-shen-me-bu-yong-shou-xu-fei.md)
   * [TP钱包怎么取消合约授权？TP钱包取消合约授权全教程](qu-kuai-lian/tp-qian-bao-zen-me-qu-xiao-he-yue-shou-quan-tp-qian-bao-qu-xiao-he-yue-shou-quan-quan-jiao-cheng.md)
@@ -817,7 +818,6 @@
 ## 更多
 
 * [新闻](xin-wen/README.md)
-* [区块链科普](qu-kuai-lian/README.md)
 * [服务条款](xiang-guan-sheng-ming/fu-wu-tiao-kuan.md)
 * [免责声明](xiang-guan-sheng-ming/mian-ze-sheng-ming.md)
 
