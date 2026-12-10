@@ -8,13 +8,13 @@ description: 官方渠道、社群入口与防诈骗提醒。
 
 ## 官方渠道
 
-| 渠道 | 用途 | 入口 |
-| --- | --- | --- |
-| 官网 | 全部工具入口 | [gtokentool.com](https://www.gtokentool.com) |
-| Telegram | 唯一官方社群 / 问题反馈 | [t.me/gtokentool](https://t.me/gtokentool) |
-| X (Twitter) | 最新动态 | [x.com/GTokenTool](https://x.com/GTokenTool) |
-| YouTube | 视频教程 | [youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool) |
-| GitHub | 合约与开源代码 | [github.com/GTokenTool](https://github.com/GTokenTool) |
+| 渠道 | 入口 |
+| --- | --- |
+| **官网**<br>全部工具入口 | [gtokentool.com](https://www.gtokentool.com) |
+| **Telegram**<br>唯一官方社群 / 问题反馈 | [t.me/gtokentool](https://t.me/gtokentool) |
+| **X (Twitter)**<br>最新动态 | [x.com/GTokenTool](https://x.com/GTokenTool) |
+| **YouTube**<br>视频教程 | [youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool) |
+| **GitHub**<br>合约与开源代码 | [github.com/GTokenTool](https://github.com/GTokenTool) |
 
 ## 安全提醒
 
