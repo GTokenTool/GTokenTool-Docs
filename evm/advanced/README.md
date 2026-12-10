@@ -1,6 +1,8 @@
-# 高级产品
+---
+description: IDO、质押挖矿、NFT、符文等进阶功能。
+---
 
-IDO、质押挖矿、NFT、符文等进阶功能。
+# 高级产品
 
 - [创建打新（符文 / 铭文）](../../ming-xing-chan-pin/create-runes.md)
 - [创建 IDO](../../ming-xing-chan-pin/create-ido.md)
