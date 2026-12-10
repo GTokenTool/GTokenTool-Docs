@@ -14,9 +14,11 @@ description: 将多个钱包地址中的 BNB 或 BEP20 代币，一键批量汇�
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-collection.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
+
 
 ### 1. 连接钱包
+
+<figure><img src="../.gitbook/assets/batch-batch-collection-1.png" alt=""><figcaption><p>导入来源钱包</p></figcaption></figure>
 
 批量归集：[https://www.gtokentool.com/collection](https://www.gtokentool.com/collection)
 
@@ -24,9 +26,13 @@ description: 将多个钱包地址中的 BNB 或 BEP20 代币，一键批量汇�
 
 ### 2. 输入代币地址
 
+<figure><img src="../.gitbook/assets/batch-batch-collection-2.png" alt=""><figcaption><p>填写目标地址</p></figcaption></figure>
+
 输入代币地址，不填默认归集BNB。
 
 ### 3. 输入归集地址
+
+<figure><img src="../.gitbook/assets/batch-batch-collection-3.png" alt=""><figcaption><p>核对并执行归集</p></figcaption></figure>
 
 输入归集地址，将代币或BNB归集到指定地址。
 

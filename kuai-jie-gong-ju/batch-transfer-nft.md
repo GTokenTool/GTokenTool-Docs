@@ -15,15 +15,18 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-sendernft.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 连接钱包
+
+<figure><img src="../.gitbook/assets/batch-batch-sendernft-1.png" alt=""><figcaption><p>填写 NFT 合约</p></figcaption></figure>
 
 进入页面：[https://gtokentool.com/sendernft ](https://gtokentool.com/sendernft)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
 ### 2. 输入转账信息
+
+<figure><img src="../.gitbook/assets/batch-batch-sendernft-2.png" alt=""><figcaption><p>填写地址与 tokenId</p></figcaption></figure>
 
 假设我们给两个地址发送NFT，输入如下：
 
@@ -35,6 +38,8 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 （注：不明白可以点击右下角 “查看例子”）
 
 ### 3. 完成
+
+<figure><img src="../.gitbook/assets/batch-batch-sendernft-3.png" alt=""><figcaption><p>确认并发送</p></figcaption></figure>
 
 输入完成后，确认无误再点击 “`发送`” 按钮。
 

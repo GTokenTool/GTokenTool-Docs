@@ -13,9 +13,10 @@ description: 完全免费，高效便捷的一站式工具，支持同时查询�
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-check-balance.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 连接钱包
+
+<figure><img src="../.gitbook/assets/batch-batch-check-balance-1.png" alt=""><figcaption><p>粘贴地址列表</p></figcaption></figure>
 
 批量检查钱包余额：[https://www.gtokentool.com/batchCheckBalance](https://www.gtokentool.com/batchCheckBalance)
 
@@ -23,9 +24,13 @@ description: 完全免费，高效便捷的一站式工具，支持同时查询�
 
 ### 2. 选择公链
 
+<figure><img src="../.gitbook/assets/batch-batch-check-balance-2.png" alt=""><figcaption><p>开始查询</p></figcaption></figure>
+
 这里选择BSC，不同的链选择对应的公链。
 
 ### 3. 输入RPC节点
+
+<figure><img src="../.gitbook/assets/batch-batch-check-balance-3.png" alt=""><figcaption><p>查看/导出余额</p></figcaption></figure>
 
 默认使用我们提供的节点，若有自己的节点可以自行更换。
 

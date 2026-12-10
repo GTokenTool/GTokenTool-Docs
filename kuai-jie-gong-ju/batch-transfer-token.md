@@ -15,15 +15,18 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-sendertoken.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 连接钱包
+
+<figure><img src="../.gitbook/assets/batch-batch-sendertoken-1.png" alt=""><figcaption><p>选择空投对象</p></figcaption></figure>
 
 进入GTokenTool批量转账页面：[https://gtokentool.com/sendertoken](https://gtokentool.com/sendertoken)，点击右上角，连接小狐狸钱包，并切换到主网。
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
 ### 2. 输入转账信息
+
+<figure><img src="../.gitbook/assets/batch-batch-sendertoken-2.png" alt=""><figcaption><p>填写地址与金额</p></figcaption></figure>
 
 假设我们给三个地址发送不同数量的代币，输入如下：
 
@@ -36,6 +39,8 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 （不明白可以点击右下角 “查看例子”）
 
 ### 3. 完成
+
+<figure><img src="../.gitbook/assets/batch-batch-sendertoken-3.png" alt=""><figcaption><p>核对费用并提交</p></figcaption></figure>
 
 输入完成后，点击 “`下一步`” 按钮。
 

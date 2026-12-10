@@ -15,15 +15,18 @@ description: 项目生态持续发力，持币地址数量稳步增加，社区�
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-increase-holders.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 连接钱包
+
+<figure><img src="../.gitbook/assets/batch-batch-increase-holders-1.png" alt=""><figcaption><p>填写代币与数量</p></figcaption></figure>
 
 进入页面：[https://gtokentool.com/increaseAddr](https://gtokentool.com/increaseAddr)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
 ### 2. 输入配置信息
+
+<figure><img src="../.gitbook/assets/batch-batch-increase-holders-2.png" alt=""><figcaption><p>设置地址数量</p></figcaption></figure>
 
 假设我们增加20个持币地址，输入如下：
 
@@ -38,6 +41,8 @@ description: 项目生态持续发力，持币地址数量稳步增加，社区�
 {% endhint %}
 
 ### 3. 完成
+
+<figure><img src="../.gitbook/assets/batch-batch-increase-holders-3.png" alt=""><figcaption><p>核对服务费并执行</p></figcaption></figure>
 
 点击 “`增加持币地址`” 按钮，会弹出两次钱包确认，第一次授权代币支出上限，第二次确认交易。在小狐狸上支付gas费点击“`确认`”，就完成了。
 

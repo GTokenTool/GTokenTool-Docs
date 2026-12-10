@@ -11,17 +11,22 @@ description: https://www.gtokentool.com/
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-upload-images.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 进入页面
+
+<figure><img src="../.gitbook/assets/batch-batch-upload-images-1.png" alt=""><figcaption><p>打开上传工具</p></figcaption></figure>
 
 进入页面：[https://gtokentool.com/tool](https://gtokentool.com/tool) ，点击 “批量上传图片” 切换页面。
 
 ### 2. 上传图片
 
+<figure><img src="../.gitbook/assets/batch-batch-upload-images-2.png" alt=""><figcaption><p>上传图片</p></figcaption></figure>
+
 假设我们上传两张GTokenTool 标志图片，先点击上传--->选择图片，如下：
 
 ### 3. 完成
+
+<figure><img src="../.gitbook/assets/batch-batch-upload-images-3.png" alt=""><figcaption><p>复制图片链接</p></figcaption></figure>
 
 点击 “批量上传图片” 按钮，就完成了。
 

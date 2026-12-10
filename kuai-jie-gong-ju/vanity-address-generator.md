@@ -14,9 +14,10 @@ description: https://www.gtokentool.com/
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-vanity.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 连接钱包
+
+<figure><img src="../.gitbook/assets/batch-batch-vanity-1.png" alt=""><figcaption><p>填写靓号条件</p></figcaption></figure>
 
 进入页面：[https://gtokentool.com/tool](https://gtokentool.com/tool)，点击右上角，连接小狐狸钱包，并切换到主网。
 
@@ -24,9 +25,13 @@ description: https://www.gtokentool.com/
 
 ### 2. 切换页面
 
+<figure><img src="../.gitbook/assets/batch-batch-vanity-2.png" alt=""><figcaption><p>扫描地址</p></figcaption></figure>
+
 点击 “合约靓号工具” 切换页面。
 
 ### 3. 复制Bytecode
+
+<figure><img src="../.gitbook/assets/batch-batch-vanity-3.png" alt=""><figcaption><p>复制结果</p></figcaption></figure>
 
 进入这个页面：[https://remix.ethereum.org/#lang=en\&optimize=true\&runs=200\&evmVersion=null\&version=soljson-v0.8.25+commit.b61c2a91.js](https://remix.ethereum.org/#lang=en\&optimize=true\&runs=200\&evmVersion=null\&version=soljson-v0.8.25+commit.b61c2a91.js) 复制Bytecode
 

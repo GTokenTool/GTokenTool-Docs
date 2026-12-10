@@ -14,15 +14,20 @@ description: 代币持有者快速筛选快照，数据参考，更好的进行�
 
 ## 操作步骤
 
-<figure><img src="../.gitbook/assets/batch-snapshot.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
 ### 1. 连接主网 <a href="#id-1.-lian-jie-zhu-wang" id="id-1.-lian-jie-zhu-wang"></a>
+
+<figure><img src="../.gitbook/assets/batch-batch-snapshot-1.png" alt=""><figcaption><p>填写代币与区块</p></figcaption></figure>
 
 进入[代币快照](https://www.gtokentool.com/tool?current=6)页面，选择 Main 网络节点，无需连接钱包。
 
 ### 2. 输入代币地址
 
+<figure><img src="../.gitbook/assets/batch-batch-snapshot-2.png" alt=""><figcaption><p>执行快照</p></figcaption></figure>
+
 ### 3. 点击“查询”
+
+<figure><img src="../.gitbook/assets/batch-batch-snapshot-3.png" alt=""><figcaption><p>导出持币名单</p></figcaption></figure>
 
 点击“`查询`”后，会显示代币的简称以及历史持币人数。
 
