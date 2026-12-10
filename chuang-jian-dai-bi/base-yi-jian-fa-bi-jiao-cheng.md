@@ -1,66 +1,98 @@
 ---
-description: Base 一键发币完整步骤
+description: Base 一键发币流程拆解
+icon: coins
 ---
 
-# Base一键发币教程
+# Base链一键发币教程
 
-## 1、介绍 <a href="#id-1-jie-shao" id="id-1-jie-shao"></a>
+GTokenTool 的 Base 一键发币工具用于在 Coinbase 基于 OP Stack 的以太坊 L2（Base）上部署标准代币（ERC-20）：填写名称、符号、精度和总量，用钱包签名一次完成部署，不需要写代码。
 
-Base链是由加密货币交易所Coinbase开发的以太坊二层（Layer 2）网络，基于Optimism的OP Stack技术构建。它旨在提供低成本、高效率的以太坊扩展解决方案，同时保持与以太坊主网的安全性和兼容性。
+Base 是 Coinbase 基于 OP Stack 构建的以太坊 L2，Gas 用 ETH 支付，Gas 价格比以太坊主网低，适合新项目先在 L2 上发行。
 
-## 2、Base一键发币步骤 <a href="#id-2-cao-zuo-bu-zhou" id="id-2-cao-zuo-bu-zhou"></a>
+本教程只讲标准代币；需要税费、分红等玩法，可以在同一页的其他代币类型里选，操作步骤类似。
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+## 准备事项
 
-### **(1) 打开发币页并选择 Base**打开 Base 发币页：[https://www.gtokentool.com/tokenfactory?chainId=8453](https://www.gtokentool.com/tokenfactory?chainId=8453)。也可先打开 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，再在右上角网络选择里点选「Base」。可从左侧导航的「发币」进入，页面标题为「一键发币（创建代币）」。
+1. 一个 EVM 钱包：MetaMask（小狐狸）或任意支持 Base 的浏览器钱包。安装教程见 [小狐狸钱包安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)。
+2. 费用：平台部署服务费 **0.02 ETH**，链上 Gas 另付，最终金额以钱包确认页为准。钱包里准备 ETH 支付平台费，再留一点 ETH 支付 Gas。
+3. 代币信息：全称、符号、精度（0–18，默认 18）和发行总量。精度和总量上链后不能改。
+4. 所有者地址：默认自动填当前连接的钱包，也可以改成别的地址；这个地址会成为代币的所有者。
+5. 合约地址：部署前页面就会显示默认合约地址；想要更好记的地址，可以在部署前换成靓号地址。
 
-右上角语言显示为「中文」，网络显示为「Base」。点击右上角「连接钱包」，按提示连接小狐狸等钱包。
+## 操作步骤
 
-未连接钱包时，底部「部署」区域的按钮是「请先连接钱包」，状态为「待操作」，此时不能部署。连接后，「所有者地址」会自动填入当前钱包地址。
+### 1. 选择网络并连接钱包
 
-<figure><img src="../.gitbook/assets/select-base.png" alt="在右上角网络列表中选择 Base"><figcaption><p>在右上角选择网络「Base」</p></figcaption></figure>
+打开发币页：[https://www.gtokentool.com/tokenfactory?chainId=8453](https://www.gtokentool.com/tokenfactory?chainId=8453)
 
-<figure><img src="../.gitbook/assets/page-overview-filled.png" alt="现行 Base 发币页，已填写 G TOKEN 示例，尚未连接钱包"><figcaption><p>发币页：语言为「中文」，网络为「Base」，尚未连接钱包</p></figcaption></figure>
+先在页面顶部确认当前网络是 **Base**；不是的话，点顶部网络名，在列表里选中它。
 
-### **(2) 选择标准代币并填写信息**在「选择代币类型」中点击「标准代币」。类型是一排选项，不是下拉框。现行可选类型为：标准代币、黑洞分红、营销回流代币、持币分红、加池（LP 分红代币）、持币生息（复利）代币、NFT 分红 + LP 分红。本教程只讲在 Base 上创建标准代币。
+然后点击右上角「连接钱包」，弹窗里选 **Injected**（浏览器扩展钱包，如 MetaMask），回到钱包里确认连接。连接成功后，右上角会显示钱包地址。
 
-在「基础信息」中填写（本例为 “G TOKEN”）：
+<figure><img src="../.gitbook/assets/base-network-2026-12.png" alt=""><figcaption><p>在顶部网络菜单里选择 Base</p></figcaption></figure>
 
-* \*\*代币名称：\*\*G TOKEN
-* \*\*代币符号：\*\*GT
-* \*\*精度：\*\*18（可填 0 到 18）
-* \*\*发行总量：\*\*1000000
-* \*\*所有者地址：\*\*连接钱包后自动填入当前地址，也可按需修改
+<figure><img src="../.gitbook/assets/base-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-「合约地址」在部署前就会显示一个默认地址。如需更好记的地址，可展开「想要靓号地址？」进行扫描。扫描在本地完成，不消耗 Gas。
+### 2. 选择代币类型并填写信息
 
-类型旁会显示「部署费用：0.02 ETH」（标准代币）。部署卡片中的说明为：
+在「选择代币类型」里点 **标准代币**，然后填写基础信息：
 
-> 本次平台部署服务费 **0.02 ETH**。钱包网络手续费另计，最终费用以签名时为准。
+* **代币名称**：全称，例如 `GToken 示例`，钱包和区块浏览器里显示的名称。
+* **代币符号**：简称，例如 `GTD`，通常 3–5 个大写字母。
+* **精度**：小数位数，默认 18；填 18 兼容性最好。
+* **发行总量**：部署时一次性铸造给所有者地址的数量。
+* **所有者地址**：默认是当前连接的钱包，也可以填其他地址。
 
-页面汇总为「Base · 0.02–0.03 ETH / 次（按代币类型）」。查看明细：标准代币 0.02 ETH；黑洞分红 0.02 ETH，另加 0.25% 交易额；营销回流代币 0.02 ETH；持币分红 0.02 ETH；加池（LP 分红代币） 0.02 ETH；持币生息（复利）代币 0.03 ETH；NFT 分红 + LP 分红 0.02 ETH。请以页面实时显示为准。
+<figure><img src="../.gitbook/assets/base-form-2026-12.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
-页面副标题里可能仍会出现「查看 BNB Chain 发币指南」，本教程只讲 Base。
+### 3. 核对费用并部署
 
-<figure><img src="../.gitbook/assets/form-stack-filled.png" alt="已填写 G TOKEN / GT 示例的代币信息、部署费用与请先连接钱包"><figcaption><p>填写代币信息</p></figcaption></figure>
+页面往下到「部署」区域：
 
-### **(3) 完成**未连接钱包时，不要寻找「创建」或「确认创建」按钮。连接钱包并核对上述信息后，在「部署」区域按页面提示完成部署，并在钱包中确认交易、支付网络手续费（Gas）。平台部署服务费按上面的说明收取，网络手续费另计。
+* **合约地址**默认已经生成，可以直接用；想要更好记的地址，点「想要靓号地址？」再换。
+* 确认 **本次平台部署服务费** 是 0.02 ETH，钱包网络手续费另计，以签名时为准。
 
-（注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+点「创建代币」，在你的钱包里核对网络（Base）、平台费和 Gas，确认交易后等待上链。还没连接钱包时，按钮处会提示先连接。
 
-## 常见问题 FAQ
+<figure><img src="../.gitbook/assets/base-fee-2026-12.png" alt=""><figcaption><p>核对平台费后点「创建代币」</p></figcaption></figure>
 
-### Q: 什么是 Coinbase Base Chain，什么是 ERC20 代币？
+### 4. 部署完成后
 
-**A:** Base是以太坊第 2 层 (L2) 链，它提供了一种安全、低成本、开发人员友好的链上构建方式。Base 是与 Optimism 合作在 OP Stack 上构建的 L2。Base 具有为去中心化应用提供支持所需的安全性和可扩展性。它利用以太坊的底层安全性以及 Coinbase 的最佳实践。ERC20 代表“以太坊征求意见 20”，它是用于在以太坊区块链上创建和实施代币的最常见代币标准。ERC20 代币是可互换的，这意味着每个代币都与另一个代币相同，并且可以轻松地以一对一的方式进行交换。
+交易确认后，页面会给出新代币的合约地址，以及「代币管理」入口，之后的改名、增发等管理操作都在那里。
 
-### Q: 如何使用 Base 上的代币生成器创建 ERC20 代币？
+复制合约地址，到 BaseScan 搜索，就能看到这个代币和部署交易。新代币不会自动出现在钱包资产列表里，需要在钱包里手动「添加代币 / 导入代币」，粘贴合约地址。
 
-**A:** 您无需在 Base 链上编写自己的智能合约，只需使用 ERC20 代币生成器即可。它要求您拥有一个 web3 钱包（例如Coinbase Wallet）和足够的资金来支付代币创建费用。我们的代币生成器使创建 ERC20 代币的过程变得轻松而轻松。
+## 结果与注意事项
 
-GTokenTool 是一个代币生成器，只需连接到 Coinbase Base 链并定义各种参数（名称、符号、发行总量和其他可自定义功能）即可实现无缝代币创建。然后，代币生成器会为您生成智能合约代码。代币会自动部署到 Base 网络上，交易处理完成后，您的数字资产就会成功发行。
+* 页面给出合约地址，并且能在 BaseScan 查到，即表示部署完成。
+* 平台服务费 0.02 ETH，链上 Gas 另付；具体金额以钱包确认页为准。
+* 名称、符号、精度、总量和合约地址上链后都不能改，填写前确认好。
+* 部署失败不扣平台费：参数有问题会在钱包签名前提示，不会发起交易。
+* 发币只是第一步，代币要能买卖，还需要自己建池、添加流动性。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 常见问题
+
+### Q: 在 Base 上发一个币要多少钱？
+
+**A:** 平台部署服务费 0.02 ETH，另外支付 ETH 的链上 Gas，金额以钱包确认页显示的为准。
+
+### Q: 精度和总量怎么填？
+
+**A:** 精度默认 18，兼容钱包、DEX 和交易所；总量没有固定限制，但上链后不能改，常用 10 亿、100 亿这类整数。
+
+### Q: 部署失败会扣平台费吗？
+
+**A:** 不会。参数有问题会在钱包签名前提示，不会发起交易。
+
+### Q: 创建完就能交易吗？
+
+**A:** 不能。代币只是合约，买卖需要你到建池工具里添加流动性（建池）。
+
+### Q: 钱包里看不到新代币怎么办？
+
+**A:** 复制合约地址，在钱包里手动添加代币即可。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

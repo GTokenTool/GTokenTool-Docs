@@ -1,86 +1,98 @@
-# CFX一键发币教程
+---
+description: CFX 一键发币流程拆解
+icon: coins
+---
 
-**GTokenTool**的 **CFX一键发币工具**专为 Conflux 树图链设计，用于实现代币的极速发行。该工具具备**全图形化配置、零代码部署、合约安全纯净**等特点。其优势在于深度适配 CFX 生态协议，发币成本低廉且能有效提升项目上线效率。它特别适用于需在 Conflux 布局、进行资产数字化的 **Web3 创业团队、个人开发者及项目运营者**，是降低技术门槛、快速启动项目的理想选择。
+# CFX链一键发币教程
 
-## 核心摘要
+GTokenTool 的 CFX 一键发币工具用于在 Conflux 的 EVM 兼容空间 eSpace 上部署标准代币（ERC-20 兼容）：填写名称、符号、精度和总量，用钱包签名一次完成部署，不需要写代码。
 
-* **功能定位：**&#x4E13;为 \*\*Conflux (树图链)\*\*生态打造的极速资产发行引擎。旨在实现代币合约的分钟级部署，彻底消除编程门槛。
-* **核心特性：\*零代码可视化：**&#x901A;过全图形化表单配置代币参数，无需编写任何代码即可完成链上部署。
-* **纯净合约逻辑：**&#x751F;成的合约安全、标准且透明，深度适配 Conflux 生态协议。
-* **高效成本优化：**&#x6781;低的发币费用与极简的操作流程，极大提升了项目上线的周转效率。
-* **应用价值：**&#x4F5C;为进入 Conflux 生态的**快速准入通道**，助力用户实现资产数字化，降低技术冷启动门槛。
-* **目标受众：**&#x57;eb3 创业团队、个人开发者、需在 Conflux 布局的资产运营者及创意人。
+Conflux 的 eSpace 是以太坊兼容空间，可以用同一套 EVM 工具发币，Gas 用 CFX 支付。注意别把网络选成 Conflux 原生空间。
 
-### 什么是CFX？ <a href="#shen-me-shi-bep20" id="shen-me-shi-bep20"></a>
+Conflux 有原生空间和 eSpace 两个环境，本教程用的是 EVM 兼容的 eSpace，Gas 用 CFX 支付。本教程只讲标准代币；需要税费、分红等玩法，可以在同一页的其他代币类型里选，操作步骤类似。
 
-CFX 链通常指的是 Conflux Network 的主网，其原生代币称为 CFX。它是一个高性能、可扩展的公有区块链平台，以其独特的树图（Tree-Graph）共识算法而闻名。
+## 准备事项
 
-<figure><img src="../.gitbook/assets/Screenshot (1).png" alt="CFX"><figcaption><p>CFX</p></figcaption></figure>
+1. 一个 EVM 钱包：MetaMask（小狐狸）或任意支持 Conflux eSpace 的浏览器钱包。安装教程见 [小狐狸钱包安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)。
+2. 费用：平台部署服务费 **200 CFX**，链上 Gas 另付，最终金额以钱包确认页为准。钱包里准备 CFX 支付平台费，再留一点 CFX 支付 Gas。
+3. 代币信息：全称、符号、精度（0–18，默认 18）和发行总量。精度和总量上链后不能改。
+4. 所有者地址：默认自动填当前连接的钱包，也可以改成别的地址；这个地址会成为代币的所有者。
+5. 合约地址：部署前页面就会显示默认合约地址；想要更好记的地址，可以在部署前换成靓号地址。
 
-### CFX一键发币流程 <a href="#bep20-yi-jian-fa-bi-liu-cheng" id="bep20-yi-jian-fa-bi-liu-cheng"></a>
+## 操作步骤
 
-#### **(1) 连接钱包** <a href="#id-1-lian-jie-qian-bao" id="id-1-lian-jie-qian-bao"></a>
+### 1. 选择网络并连接钱包
 
-进入[GTokenTool](https://www.gtokentool.com/tokenfactory)，点击右上角选择，CFX链。
+打开发币页：[https://www.gtokentool.com/tokenfactory?chainId=1030](https://www.gtokentool.com/tokenfactory?chainId=1030)
 
-<figure><img src="../.gitbook/assets/Screenshot.png" alt="cfx"><figcaption><p>选择CFX</p></figcaption></figure>
+先在页面顶部确认当前网络是 **Conflux eSpace**；不是的话，点顶部网络名，在列表里选中它。
 
-点击连接钱包，选择小狐狸钱包。
+然后点击右上角「连接钱包」，弹窗里选 **Injected**（浏览器扩展钱包，如 MetaMask），回到钱包里确认连接。连接成功后，右上角会显示钱包地址。
 
-<figure><img src="../.gitbook/assets/Screenshot (2).png" alt="连接钱包"><figcaption><p>连接小狐狸钱包</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/cfx-network-2026-12.png" alt=""><figcaption><p>在顶部网络菜单里选择 Conflux eSpace</p></figcaption></figure>
 
-连接成功后，就可以看到钱包地址。
+<figure><img src="../.gitbook/assets/cfx-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Screenshot (3).png" alt="显示钱包地址"><figcaption><p>连接钱包成功</p></figcaption></figure>
+### 2. 选择代币类型并填写信息
 
-#### **(2) 填写您的**CFX**代币信息** <a href="#id-2-tian-xie-nin-de-bep20-dai-bi-xin-xi" id="id-2-tian-xie-nin-de-bep20-dai-bi-xin-xi"></a>
+在「选择代币类型」里点 **标准代币**，然后填写基础信息：
 
-点击下面的链接进入CFX发币工具界面。
+* **代币名称**：全称，例如 `GToken 示例`，钱包和区块浏览器里显示的名称。
+* **代币符号**：简称，例如 `GTD`，通常 3–5 个大写字母。
+* **精度**：小数位数，默认 18；填 18 兼容性最好。
+* **发行总量**：部署时一次性铸造给所有者地址的数量。
+* **所有者地址**：默认是当前连接的钱包，也可以填其他地址。
 
-发币工具：[https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)
+<figure><img src="../.gitbook/assets/cfx-form-2026-12.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Screenshot (4).png" alt="cfx发币界面"><figcaption><p>进入创建代币</p></figcaption></figure>
+### 3. 核对费用并部署
 
-依次填写代币信息，假设我们创建一个代币叫——“GTokenTool”，填写如下：
+页面往下到「部署」区域：
 
-* **代币全称：**&#x47;TokenTool
-* **代币简称：**&#x47;T
-* **代币精度：**&#x31;8（小数点后的位数）
-* **总供应量：**&#x31;000000（代币数量）
+* **合约地址**默认已经生成，可以直接用；想要更好记的地址，点「想要靓号地址？」再换。
+* 确认 **本次平台部署服务费** 是 200 CFX，钱包网络手续费另计，以签名时为准。
 
-<figure><img src="../.gitbook/assets/Screenshot (5).png" alt="填写CFX代币信息"><figcaption><p>填写代币参数</p></figcaption></figure>
+点「创建代币」，在你的钱包里核对网络（Conflux eSpace）、平台费和 Gas，确认交易后等待上链。还没连接钱包时，按钮处会提示先连接。
 
-填写完成后，点击“`创建`”。
+<figure><img src="../.gitbook/assets/cfx-fee-2026-12.png" alt=""><figcaption><p>核对平台费后点「创建代币」</p></figcaption></figure>
 
-#### **(3) 完成CFX发币流程** <a href="#id-3-wan-cheng-bep20-fa-bi-liu-cheng" id="id-3-wan-cheng-bep20-fa-bi-liu-cheng"></a>
+### 4. 部署完成后
 
-点击 “`确认创建`” ，在小狐狸钱包支付gas费，就完成了。
+交易确认后，页面会给出新代币的合约地址，以及「代币管理」入口，之后的改名、增发等管理操作都在那里。
 
-（注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+复制合约地址，到 ConfluxScan（eSpace） 搜索，就能看到这个代币和部署交易。新代币不会自动出现在钱包资产列表里，需要在钱包里手动「添加代币 / 导入代币」，粘贴合约地址。
 
-<figure><img src="../.gitbook/assets/Screenshot (6).png" alt=""><figcaption><p>确认创建</p></figcaption></figure>
+## 结果与注意事项
 
-以上就是关于CFX发币的整个流程。
+* 页面给出合约地址，并且能在 ConfluxScan（eSpace） 查到，即表示部署完成。
+* 平台服务费 200 CFX，链上 Gas 另付；具体金额以钱包确认页为准。
+* 名称、符号、精度、总量和合约地址上链后都不能改，填写前确认好。
+* 部署失败不扣平台费：参数有问题会在钱包签名前提示，不会发起交易。
+* 发币只是第一步，代币要能买卖，还需要自己建池、添加流动性。
 
-## 常见问题 FAQ
+## 常见问题
 
-### Q: 代币小数位填多少合适？
+### Q: 在 CFX 上发一个币要多少钱？
 
-**A:** 通用默认 **18 位**，全网 DEX、钱包、交易所全部兼容；不建议修改为 6/9 位，容易导致交易、添加流动性出错。
+**A:** 平台部署服务费 200 CFX，另外支付 CFX 的链上 Gas，金额以钱包确认页显示的为准。
 
-### Q: 代币总量怎么设置？
+### Q: 精度和总量怎么填？
 
-**A:** 无固定限制，常用：1 万亿 / 100 万亿 / 10 亿；总量一旦部署**不可随意修改**，填写前确认好。
+**A:** 精度默认 18，兼容钱包、DEX 和交易所；总量没有固定限制，但上链后不能改，常用 10 亿、100 亿这类整数。
 
-### Q: 可以预留团队币、销毁部分初始代币吗？
+### Q: 部署失败会扣平台费吗？
 
-**A:** 可以。部署后可手动转账销毁、锁定团队份额；也可部署时直接写入销毁地址，减少流通量。
+**A:** 不会。参数有问题会在钱包签名前提示，不会发起交易。
 
-### Q: 创建完代币怎么导入钱包？
+### Q: 创建完就能交易吗？
 
-**A:** 复制代币合约地址，在 TP、小狐狸、Bitget 钱包内**自定义添加代币**，BSC 网络下粘贴地址即可自动识别余额。
+**A:** 不能。代币只是合约，买卖需要你到建池工具里添加流动性（建池）。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 钱包里看不到新代币怎么办？
+
+**A:** 复制合约地址，在钱包里手动添加代币即可。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
