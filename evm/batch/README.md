@@ -1,4 +1,5 @@
 ---
+icon: layers
 description: 一个钱包发往多个地址：批量转账、空投、批量 NFT、增加持币地址。
 ---
 

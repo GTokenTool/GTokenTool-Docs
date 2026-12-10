@@ -1,4 +1,5 @@
 ---
+icon: star
 description: 打新、IDO、质押挖矿与 NFT 等明星产品。
 ---
 

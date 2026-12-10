@@ -1,4 +1,5 @@
 ---
+icon: fire
 description: FOUR 与 Flap 内盘的创建、捆绑买入和一键卖出，仅 BNB Chain 支持。
 ---
 
