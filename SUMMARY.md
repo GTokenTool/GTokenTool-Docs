@@ -249,14 +249,8 @@
 * [常见术语表](fu-zhu-xin-xi/glossary.md)
 * [合约开源（EVM）](chuang-jian-dai-bi/open-source.md)
 
-## <i class="fa-newspaper">:newspaper:</i> 新闻与科普
-
-* [新闻](xin-wen/README.md)
-* [区块链科普](qu-kuai-lian/README.md)
-
 ## <i class="fa-book">:book:</i> 科普文章（归档）
 
-* [区块链](qu-kuai-lian/README.md)
 * [币圈散户如何防止被割韭菜？](qu-kuai-lian/bi-quan-san-hu-ru-he-fang-zhi-bei-ge-jiu-cai.md)
 * [什么是闪电网络？闪电网络是如何工作的？](qu-kuai-lian/shen-me-shi-shan-dian-wang-luo-shan-dian-wang-luo-shi-ru-he-gong-zuo-de.md)
 * [权益证明共识算法是什么？权益证明共识算法是如何工作的？](qu-kuai-lian/quan-yi-zheng-ming-gong-shi-suan-fa-shi-shen-me-quan-yi-zheng-ming-gong-shi-suan-fa-shi-ru-he-gong-z.md)
@@ -822,8 +816,10 @@
 * [什么是BNB销毁？一文搞懂币安币BNB销毁机制](qu-kuai-lian/shen-me-shi-bnb-xiao-hui-yi-wen-gao-dong-bi-an-bi-bnb-xiao-hui-ji-zhi.md)
 * [ton 钱包如何不验证使用？](qu-kuai-lian/ton-qian-bao-ru-he-bu-yan-zheng-shi-yong.md)
 
-## <i class="fa-scale-balanced">:scale-balanced:</i> 相关声明
+## <i class="fa-ellipsis">:ellipsis:</i> 更多
 
+* [新闻](xin-wen/README.md)
+* [区块链科普](qu-kuai-lian/README.md)
 * [服务条款](xiang-guan-sheng-ming/fu-wu-tiao-kuan.md)
 * [免责声明](xiang-guan-sheng-ming/mian-ze-sheng-ming.md)
 
