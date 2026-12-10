@@ -63,13 +63,16 @@
   * [市值会员](shi-zhi-ji-qi-ren/market-cap-membership.md)
   * [市值机器人](shi-zhi-ji-qi-ren/market-cap-robot.md)
   * [市值机器人（老版）](shi-zhi-ji-qi-ren/market-cap-robot-legacy.md)
-* [高级产品](evm/advanced/README.md)
+* [明星产品](evm/advanced/README.md)
   * [创建打新（符文 / 铭文）](ming-xing-chan-pin/create-runes.md)
   * [创建 IDO](ming-xing-chan-pin/create-ido.md)
   * [创建质押挖矿](ming-xing-chan-pin/create-mining.md)
   * [NFT 铸造](ming-xing-chan-pin/nft-minting.md)
   * [NFT 发售](ming-xing-chan-pin/nft-sale.md)
   * [创建质押 NFT 挖矿](ming-xing-chan-pin/create-staking-nft.md)
+* [官网](evm/site/README.md)
+  * [创建官网](evm/site/create-site.md)
+  * [我的官网](evm/site/my-sites.md)
 
 ## Solana
 
