@@ -29,6 +29,8 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 
 ### 2. 填写挖矿参数
 
+<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>填写质押代币、奖励代币与每日奖励</p></figcaption></figure>
+
 * **开始时间**：到点才开始计息，可以设为将来。
 * **挖矿时长（天）**：矿池运行多少天。
 * **质押代币**：用户质押进来的 ERC-20 代币地址。
@@ -37,6 +39,8 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 * **每日奖励**：每天发放多少奖励代币，支持小数。
 
 ### 3. 可选限制
+
+<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>设置锁仓期与单地址上限等可选限制</p></figcaption></figure>
 
 * **最大质押**：限制每个地址最多质押多少。
 * **最小质押**：限制每个地址至少质押多少。
@@ -48,6 +52,8 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 ### 4. 核对费用并创建
 
 页面底部会显示部署服务费。确认参数后点 `确认创建质押挖矿`，在钱包里完成奖励代币授权并支付部署费和 Gas。授权额度足够时会跳过授权，直接部署。
+
+<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>核对部署费后创建矿池</p></figcaption></figure>
 
 ## 结果与注意事项
 

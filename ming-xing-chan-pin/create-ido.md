@@ -28,12 +28,16 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 ### 2. 设置起止时间
 
+<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>设置认购开始与结束时间</p></figcaption></figure>
+
 * **开始时间**：到点后用户才能认购。
 * **结束时间**：必须晚于开始时间。
 
 创建后这两个时间都能在控制台再改。
 
 ### 3. 选择用户支付什么、按什么汇率兑换
+
+<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>选择支付币种与兑换汇率</p></figcaption></figure>
 
 * **用户支付的币（募集币）**：决定用户拿什么来买，可以选 BNB，也可以填任意 ERC-20 地址。这里选的不是用户最后领到的项目代币。
 * **最小购买 / 最大购买**：单个地址的最低和最高投入。留空表示不限。
@@ -57,6 +61,8 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 ### 6. 选择项目网站模板
 
+<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>选择项目网站模板</p></figcaption></figure>
+
 创建时可以为这期 IDO 选一套项目网站模板，创建后控制台默认沿用同一套：
 
 * **#1 经典单列**：纯黑极简。
@@ -72,6 +78,8 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 页面底部会显示部署服务费和「按募资金额收取 2% 平台手续费」。确认参数后点 `确认创建 IDO`，在钱包里支付部署费和 Gas。
 
 创建成功后页面会给这期 IDO 分配一个临时域名，可以直接打开查看项目网站。
+
+<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>核对费用后创建 IDO</p></figcaption></figure>
 
 ## 结果与注意事项
 

@@ -35,6 +35,10 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 
 ### 2. 填写打新参数
 
+<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>填写代币地址、单价、每份数量与收款地址</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>普通打新或币安 AI 专属</p></figcaption></figure>
+
 以 BNB Chain 为例，填写：
 
 * **代币地址（BNB 计价）**：要发行的 ERC-20 代币合约地址。填入后页面会自动读取名称、简称和精度。
@@ -60,6 +64,8 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 * **打新要准备的代币数量**：按当前总量和每份数量计算。
 
 确认无误后点击 `确认创建`，在钱包里支付部署费和 Gas。部署成功后打新会立即开放铸造。
+
+<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>核对部署费后点提交，在钱包里确认</p></figcaption></figure>
 
 ## 结果与注意事项
 

@@ -27,6 +27,8 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 
 ### 2. 填写集合信息
 
+<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>填写名称、简称、数量、所有权地址与封面</p></figcaption></figure>
+
 * **NFT名称**：集合名称，例如 `G Token Pass`。
 * **NFT简称**：集合符号，例如 `GTP`。
 * **NFT描述**：会写进合约，可以留空。
@@ -39,6 +41,8 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 ### 3. 创建
 
 核对部署费用后点 `创建 NFT`，在钱包里支付费用和 Gas。创建成功后页面会显示 NFT 合约地址。
+
+<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>核对部署费后点「创建 NFT」</p></figcaption></figure>
 
 ## 结果与注意事项
 

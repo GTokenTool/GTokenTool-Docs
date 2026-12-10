@@ -28,16 +28,22 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 
 ### 2. 填写基础信息
 
+<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>填写发售名称、NFT 合约与支付币种</p></figcaption></figure>
+
 * **发售名称**：例如 `G Token Pass`。
 * **发售简称**：例如 `GTP`。
 * **发售描述**：会展示在铸造页上。
 
 ### 3. 填展示素材
 
+<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>上传封面与展示素材</p></figcaption></figure>
+
 * **NFT图片**：铸造页展示的图片，可以上传或粘贴链接。
 * **群链接**：Telegram 群链接，例如 `https://t.me/gtoken`，会展示给参与者。
 
 ### 4. 设置发售规则
+
+<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>设置价格、限购与时间</p></figcaption></figure>
 
 * **铸造价格**：用户铸造一个 NFT 要支付多少。
 * **支付币种**：可以选择该链常用支付币，也可以手动填 ERC-20 地址。
@@ -57,6 +63,8 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 * **平台手续费**：按 NFT 销售额收取 2%。
 
 确认后点 `创建 NFT 发售`，在钱包里支付费用和 Gas。创建成功后页面会显示发售合约地址。
+
+<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>核对费用后创建发售</p></figcaption></figure>
 
 ## 结果与注意事项
 

@@ -27,6 +27,8 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 ### 2. 填写挖矿参数
 
+<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>填写 NFT 合约、奖励代币与每日奖励</p></figcaption></figure>
+
 * **开始时间**：到点才开始计息。
 * **挖矿时长（天）**：矿池运行多少天。
 * **NFT 合约地址**：只接受这个集合里的 NFT。
@@ -35,6 +37,8 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 * **每日奖励**：每天发放多少奖励代币，支持小数。
 
 ### 3. 可选限制
+
+<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>设置锁仓期与单地址上限等可选限制</p></figcaption></figure>
 
 打开对应的开关后可以设置：
 
@@ -47,6 +51,8 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 ### 4. 核对费用并创建
 
 确认参数后点 `确认创建质押 NFT`，在钱包里完成奖励代币授权并支付部署费和 Gas。部署成功后矿池会立即出现在 [质押 NFT 列表](https://www.gtokentool.com/miningListnft)。
+
+<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>核对费用后确认创建质押 NFT</p></figcaption></figure>
 
 ## 结果与注意事项
 
