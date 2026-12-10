@@ -1,93 +1,113 @@
 ---
-description: 通过多个地址同步卖出持有的代币，避免单笔大额交易对价格造成冲击。支持自定义卖出数量，一键捆绑卖出，实现平稳止盈策略。
+description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，每个地址单独设定卖出数量，一次性打包进同一个区块，避免单笔大额卖出砸盘。
 icon: upload
 ---
 
 # PancakeSwap V2一键卖出教程
 
-**GTokenTool**的 **PancakeSwap V2一键卖出工具**专为 BSC 生态设计，助力用户极速出清资产。该工具具备**全币种自动识别、秒级链上交互、支持多地址同步**等特点。其优势在于能规避手动交易的繁琐延迟，在剧烈波动中精准锁定利润。它特别适用于追求操作效率的 **Web3 交易员、模因币玩家及项目运营团队**，是玩家在 PancakeSwap 市场博弈中抢占先机、快速落袋为安的必备神器。
+**GTokenTool 一键卖出**支持 PancakeSwap V2 流动性池：导入多个钱包后，每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。
+
+适合已经毕业到 PancakeSwap V2、或本来就在 V2 池子里交易的代币。还在 FOUR.MEME 内盘的代币请用 [FOUR一键卖出教程](four-sell.md)；PancakeSwap V3 集中流动性池请用 [PancakeSwap V3一键卖出教程](pancakeswap-v3-sell.md)。
 
 ## 核心摘要
 
-* **功能定位：**&#x4E13;为 **BSC (币安智能链)交易者打造的资产极速套现引擎**。支持通过多个钱包地址同步执行卖出操作，实现持仓资产的批量、平稳清退。
-* **技术特性：\*全币种自动识别：**&#x667A;能扫描并列出钱包内持有的代币，无需繁琐的手动添加，大幅缩短交易准备时间。
-* **多地址同步抛售：**&#x652F;持一键控制多个关联地址同步卖出，有效分散交易压力，规避单笔大额卖单对币价造成的剧烈负面冲击。
-* **秒级链上交互：**&#x6DF1;度优化合约交互路径，提供毫秒级的响应速度，确保在行情波动剧烈时能够精准锁定目标收益。
-* **用户价值：**&#x5F7B;底告别了手动切换地址、逐一授权、重复输入数量的低效模式。通过**自动化、捆绑式**的清仓操作，助您在分秒必争的市场博弈中抢先落袋为安，显著降低因操作延迟导致的利润回撤。
-* **适用群体：**&#x8FFD;求极致操作效率的 **Web3 活跃交易员**、深度参与 BSC 生态的 **Meme/模因币玩家**，以及需统筹管理多个持仓钱包的**项目运营团队**。
+* **入口**：`https://www.gtokentool.com/FourSell`，DEX 选择 **SWAP(V2)**。
+* **底池币可选**：默认 WBNB，也可以从常用币里选，或直接粘贴底池币合约地址。
+* **多钱包同区块**：最多支持 46 个钱包，每个钱包的卖出数量单独填写。
+* **自动授权**：没有授权过的代币会先自动授权给 V2 路由，再卖出。
+* **收费**：0.008 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付。
 
-## **准备事项** <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+{% hint style="success" %}
+**PancakeSwap V2 一键卖出 | 多地址同区块打包 | 每条哈希可查**
 
-1. 一台电脑或者一部手机
-2. BSC 钱包（[小狐狸MetaMask钱包安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)）
-3. 要交易的代币地址
-4. 要卖出代币的钱包私钥和充足的BNB
+[立即体验>>>](https://www.gtokentool.com/FourSell)
+{% endhint %}
+
+## 准备事项
+
+1. 一台电脑或者一部手机。
+2. BSC 钱包（[小狐狸 MetaMask 钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
+3. 要卖出的代币地址，以及它在 PancakeSwap V2 对应的底池币（通常是 WBNB 或 USDT）。
+4. 要卖出代币的钱包私钥，以及每个钱包预留的 BNB Gas。
 
 ## PancakeSwap V2一键卖出具体流程
 
-### 1. 连接钱包
+### 第1步，打开页面并确认网络
 
-进入页面：[https://www.gtokentool.com/FourSell](https://www.gtokentool.com/FourSell)，点击右上角，连接[小狐狸钱包](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)，并切换到币安链主网。完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-03-34.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+这个页面不需要连接钱包：后面的钱包通过导入私钥或直接生成来添加。
 
-### 2. 输入代币地址
+<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 
-输入代币地址后，选择对应的DEX，否则可能导致交易失败。
+### 第2步，填写代币地址并选择 SWAP(V2)
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-04-35.png" alt=""><figcaption><p>输入代币地址并选择对应DEX</p></figcaption></figure>
+填入代币合约地址，确认下方显示的代币名称、简称和精度是否正确，然后在「DEX 选择」里点 **SWAP(V2)**。
 
-### 3. 选择对应的底池代币
+<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>选择 SWAP(V2)，填写代币地址和底池币</p></figcaption></figure>
 
-可选择已提供的代币，也可自行输入底池代币地址。
+### 第3步，选择底池币
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-05-31.png" alt=""><figcaption><p>选择对应底池</p></figcaption></figure>
+「选择底池币」默认 WBNB，也可以从下拉里选常用币，或直接粘贴底池币合约地址。
 
-### 4. 设置滑点
+底池币选错会导致读不到池子：页面会提示「报价读不出来」。这时先确认这个代币在 PancakeSwap V2 上到底和哪个币组池（WBNB、USDT、BUSD 等），换成正确的底池币即可。看到「SWAP(V2) 上已找到这个代币的池子」说明路线可用。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-05-40.png" alt=""><figcaption><p>设置滑点</p></figcaption></figure>
+### 第4步，设置滑点
 
-### 5. 导入钱包
+「滑点设置」默认 10%，按每个钱包实际卖出数量的报价打折，作为最低成交额。滑点太小容易失败，太大则可能接受较差的价格。
 
-导入钱包后请刷新钱包，以获取最新的钱包余额以及代币余额。
+### 第5步，导入或生成钱包
 
-{% hint style="success" %}
-**注意：**<mark style="color:$success;">全部费用由导入的第一个钱包支付。</mark>阶梯收费低至 0.005 BNB/地址。10 个以下地址 0.008 BNB/地址，10 个钱包以上 0.005 BNB/地址。
-{% endhint %}
+点「生成钱包」或「导入钱包」打开钱包管理：
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-06-33.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+* **生成钱包**：填数量后点「生成」，钱包会加密保存在本机浏览器；生成后请立刻导出私钥备份。
+* **导入钱包**：每个私钥一行粘贴即可。
 
-### 6. 设置卖出数量
+每个钱包至少保留 0.001 BNB 作为 Gas。
 
-可手动输入也可批量添加。
+<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>钱包管理：导入私钥或生成新钱包</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-07-04.png" alt=""><figcaption><p>设置卖出数量</p></figcaption></figure>
+### 第6步，逐行填写卖出数量
 
-### 7. 点击“确认”
+在「卖出数量（代币简称）」列里为每个钱包填写数量：
 
-点击“`确认`”后，交易成功会弹出成功提示。你也可以点击`刷新`，获取钱包最新代币余额。
+* 数量相同时，在「统一卖出数量」里填一个数，点「应用到全部」；
+* 想全部卖完，点该行「最大」；
+* 每一行都要填，留空会点名提示。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-09_10-24-00.png" alt=""><figcaption><p>确认交易</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>三个钱包分别填写卖出数量，服务费按阶梯价汇总</p></figcaption></figure>
+
+### 第7步，点击「一键卖出」
+
+点击后页面会依次**取报价 → 取 nonce → 模拟整批交易 → 本地签名 → 提交 bundle → 等待打包**。任何一笔模拟不过都会在签名前停下，不花钱。
+
+成功后「状态」显示 **已上链**，下方列出每个钱包的授权、卖出和第 1 个钱包支付的服务费，哈希可点「区块浏览器」查看。
+
+<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>卖出成功：授权、卖出和服务费都已打包上链</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
-### Q: 什么是多地址捆绑卖出？
+### Q: V2 和 V3 怎么选？
 
-**A:** 指多个钱包同时卖出同一代币，以批量执行交易，提高交易成功率与速度。
+**A:** 看代币的流动性在哪种池子里。PancakeSwap V2 是固定费率的标准池，V3 是集中流动性池、按费率档区分；页面里选错 DEX 会读不到报价。
 
-### Q: 为什么卖出地址的BNB余额必须大于 0.001？
+### Q: 底池币填什么？
 
-**A:** 每个钱包至少保留 0.001 BNB 以上余额，以确保足够支付交易 Gas 费用。
+**A:** 填这个代币在 V2 池子里配对的另一个币。最常见的是 WBNB，也有 USDT、BUSD 等；不确定时去 PancakeSwap 的代币页面看交易对。
 
-### Q: 代币地址输入错误怎么办？
+### Q: 为什么有授权交易？
 
-**A:** 请在执行前确认代币合约地址正确无误。
+**A:** 钱包之前没把代币授权给 V2 路由时，系统会先自动授权，再卖出；授权和卖出都会出现在结果列表里。
 
-### Q: 是否支持自定义卖出金额？
+### Q: 服务费怎么算？
 
-**A:** 支持。你可以为不同钱包单独设定卖出金额，也可以统一设定同样的卖出数额。
+**A:** 10 个及以下地址 0.008 BNB/地址，超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付；每个钱包另留约 0.001 BNB Gas。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 私钥安全吗？
+
+**A:** 私钥只在本地签名，不上传服务器。建议使用专门的新钱包，卖完及时更换。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

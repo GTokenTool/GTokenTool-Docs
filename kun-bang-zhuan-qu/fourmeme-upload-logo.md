@@ -20,9 +20,13 @@ icon: truck
 
 最后获取出来：[https://static.four.meme/market/a4dd9906-e894-4954-98f0-219f23231c3312588615720517745396.png](https://static.four.meme/market/a4dd9906-e894-4954-98f0-219f23231c3312588615720517745396.png)
 
-### 4.输入系统
+### 4.把图片链接填到 GTokenTool
 
-<figure><img src="../.gitbook/assets/image (434).png" alt=""><figcaption></figcaption></figure>
+复制上一步得到的 `https://static.four.meme/...` 图片链接，打开 GTokenTool 的 [Four 专区](https://www.gtokentool.com/bundle)，在「代币信息 → Logo URL」里把链接粘贴到「粘贴图片链接」框（也可以直接点「上传图片」选本地文件）。
+
+确认左侧预览图正常显示后，继续填写代币名称、简称和描述，再按 [FOUR创建代币并捆绑买入教程](four-create-and-buy.md) 完成创建。
+
+<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>把 static.four.meme 图片链接粘贴到 Four 专区的 Logo URL</p></figcaption></figure>
 
 ### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

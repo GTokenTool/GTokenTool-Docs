@@ -1,122 +1,156 @@
 ---
-description: 在FourMeme创建代币的同时进行代币买入操作，保证100%最早买入，有效简化交易流程并加速市场参与，快人一步，抢得先机，从而更早获得潜在的收益。
+description: 在 Four.meme 创建代币的同时，用多个钱包在同一区块完成首买。支持上传 Logo、自定义税收和每个钱包单独设置买入金额。
 icon: link
 ---
 
 # FOUR创建代币并捆绑买入教程
 
-**GTokenTool**的 **FOUR创建代币并捆绑买入**工具专为 FOUR/Pump 生态设计，实现发币与初始吸筹的同步执行。该工具具备**一键捆绑交易、多地址自动买入、防御机器人狙击**等特点。其优势在于能确保项目方在零区块获取底仓，优化持币分布并大幅降低运营成本。它特别适用于追求极致开盘掌控、需快速构建市场热度的 **Web3 初创团队及资深模因币运营者**，是安全、高效启动项目的进阶利器。
+**GTokenTool Four 专区**把「创建 Four.meme 代币」和「多个钱包首买」编成一批交易：创建那笔和各钱包的买入会尽量落在同一个区块里，减少建币与首买之间的抢跑窗口。
+
+整个过程**不需要连接浏览器钱包**，付款和创建都由你在页面里导入或生成的钱包完成，私钥只在本地签名。
 
 ## 核心摘要
 
-* **功能定位：**&#x4E13;为 FourMeme生态打造的“**发币+吸筹**”一体化进阶工具。支持在创建代币的同一瞬间完成初始买入，实现真正意义上的“开盘即持仓”。
-* **技术特性：\*原子化捆绑交易：**&#x5C06;发币与买入指令打包在同一区块执行，确保项目方获得 100% 最早买入权，锁定极低初始成本。
-* **多地址协同吸筹：**&#x652F;持自动化配置多个钱包地址同步买入，优化持币分布结构，模拟真实的社区热度。
-* **智能防夹/防狙击：**&#x901A;过捆绑机制有效规避外部 MEV 机器人狙击，保障项目启动初期筹码的安全性。
-* **用户价值：**&#x901A;过极简的可视化操作代替复杂的脚本编写，助您在分秒必争的 Meme 市场中抢占先机，大幅提升持仓安全性并降低后期运营成本。
-* **适用群体：**&#x8FFD;求开盘极致掌控力的 **Web3 初创团队、资深模因币（Meme）运营者**，以及希望通过“快人一步”获得潜在收益的专业玩家。
+* **入口**：`https://www.gtokentool.com/bundle`，仅 BNB Chain 主网。
+* **同一区块**：创建代币、服务费和各钱包买入一起提交，通常 1–2 分钟确认。
+* **代币信息**：Logo（上传或链接）、名称、简称、描述，官网/X/Telegram 选填。
+* **底池币**：默认 BNB，也可选 USDT、USD1、BUSD、U、DOGE、FIST，或粘贴代币地址。
+* **税收可选**：买入/卖出税率 1%–10%，税收分配合计必须 100%。
+* **收费**：0.03 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包支付。
 
 {% hint style="success" %}
-**Four.Meme创建代币并买入 | 简化交易流程 | 抢得交易先机**币安 BSC 内盘创建代币的同时进行代币买入操作，有效简化交易流程并加速市场参与，快人一步，抢得先机，从而更早获得潜在的收益。
+**Four.meme 创建代币并买入 | 创建与首买同区块 | 多钱包批量首买**
 
 [立即体验>>>](https://www.gtokentool.com/bundle)
 {% endhint %}
-
-## **Four.Meme是什么**Four.Meme 是BSC 上首个Meme 代币公平发布平台，旨在为部署者和投资者提供一种无缝且低成本的启动Meme 代币的方式。 其核心功能是帮助用户创建和发行Meme 代币。
 
 ## 视频教程
 
 {% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
 
-## **准备事项**1. 一台电脑或者一部手机
+## 准备事项
 
-2. BSC 钱包（[小狐狸MetaMask钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）
-3. 钱包最少准备 0.031 BNB
-4. 要买入的地址私钥和一些 BNB
+1. 一台电脑或者一部手机。
+2. BSC 钱包（[小狐狸 MetaMask 钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
+3. 多个**全新的**钱包地址：至少 1 个（负责创建和付款）；想让多个钱包参与首买就准备多个。
+4. 第 1 个钱包准备足够的 BNB：服务费 + 创建费用 + Gas；其余钱包各自预留约 0.001 BNB Gas。
+5. 每个钱包的买入金额（BNB 或所选底池币）。
 
-## **FOUR.MEME创建并捆绑买入步骤**### 第1步，连接钱包
-
-进入页面：[https://www.gtokentool.com/bundle](https://www.gtokentool.com/bundle)，点击右上角，连接[小狐狸钱包](../fu-zhu-xin-xi/metamask-installation.md)，并切换到币安链主网。完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-11_10-44-54.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
-
-### 第2步，填写信息并上传图片
-
-假设我们创建一个代币名称为“FOUR有税代币”的代币，填写信息如下：
-
-**Logo：**&#x56FE;片最大不能超过1M
-
-**代币名称：**&#x46;OUR有税代币
-
-**代币简称：**&#x46;OUR有税
-
-**描述：**&#x47;TokenTool 发币工具示例
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-37-45.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
-
-### 第3步，选择募捐币种
-
-这里我选择BNB，也可以选择其他的币种（USDT、USD1、BUSD、U、DOGE、FIST）。
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-47-32.png" alt=""><figcaption><p>选择募捐币种</p></figcaption></figure>
-
-### 第4步，添加联系方式（选填）
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-11_10-33-08.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
-
-### 第5步，设置税率（选填）
-
-税收分配总计要为100%，可设置分红资格最低余额（最小：1000000 代币）以及接收钱包。
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-37-03.png" alt=""><figcaption><p>设置税率</p></figcaption></figure>
-
-### 第6步，导入钱包
-
-手动复制填写，一行一个。
-
-{% hint style="success" %}
-**买入参数设置**\* 导入的钱包请全部使用新地址。
-
-* 所有服务费以及创建代币的费用由导入的钱包第一个钱包进行支付，请保证余额充足。
-* 每个钱包预留 0.001 BNB 作为买入 Gas。
-* <mark style="color:red;">建议您在使用涉及私钥的功能后，及时更换钱包。</mark>
+{% hint style="info" %}
+本文截图中的代币名称、地址和余额仅作演示，操作时请换成你自己的代币和钱包。
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-41-23.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+## FOUR.MEME 创建并捆绑买入步骤
 
-### 第7步，设置买入金额
+### 第1步，打开 Four 专区并确认网络
 
-可单独设置，也可批量添加。
+进入 `https://www.gtokentool.com/bundle`，确认右上角网络是 **BNB Chain**。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-38-38.png" alt=""><figcaption><p>设置买入金额</p></figcaption></figure>
+Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Chain」的提示，先切换网络。
 
-### 第8步，点击“创建”
+<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four 专区：创建 Four.meme 代币并用多个钱包同区块首买</p></figcaption></figure>
 
-点击“`创建`”，等待一会。创建成功后，下方会显示代币地址，可点击代币地址查看代币信息。
+### 第2步，填写代币信息并上传 Logo
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-39-01.png" alt=""><figcaption><p>创建成功显示代币地址</p></figcaption></figure>
+在「代币信息」里填写：
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-02-03_16-39-36.png" alt=""><figcaption><p>FOUR官网代币页</p></figcaption></figure>
+* **Logo URL**：点「上传图片」选本地图片，或直接把图片链接粘贴到「粘贴图片链接」框里。支持 JPG / PNG / GIF / SVG，建议图片不超过 1 MB。
+* **代币名称**：例如 `Four 专区演示币`。
+* **代币简称**：例如 `FOURDEMO`。
+* **描述**：一句话介绍这个币。
+* **官网 / X / Telegram**：选填，填了会写进创建参数。
 
-这样Four.meme整个流程就结束了，后面大家就可以自行操作啦！
+<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>填写代币信息、上传 Logo，社交链接选填</p></figcaption></figure>
+
+### 第3步，选择底池币
+
+「底池币」默认 **BNB**，直接用 BNB 买入；也可以从下拉里选 USDT、USD1、BUSD、U、DOGE、FIST，或直接粘贴代币合约地址。
+
+右侧会显示这个底池的募捐总额、首档金额和价格阶梯；不同底池的参数不同，以页面显示为准。
+
+<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>选择底池币，右侧显示募捐总额和价格阶梯</p></figcaption></figure>
+
+### 第4步，设置税率（选填）
+
+不启用税收就是标准代币，买卖不扣税。需要含税代币时勾选「启用税收」，然后填写：
+
+* **买入税率 / 卖出税率**：1%–10%。
+* **税的去向**：钱包（营销/捐赠）、销毁、分红、回流（加流动性）四项，**合计必须等于 100%**。
+* **钱包分成接收地址**：钱包分成不为 0 时必填。
+* **最小分红持仓**：持有超过这个数量才能拿分红，最低 10000 枚。
+
+页面会实时显示「当前合计 x%」，只有等于 100% 才能提交。
+
+<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>启用税收后，四项分配合计必须 100%</p></figcaption></figure>
+
+### 第5步，导入或生成钱包
+
+在「批量钱包」里点「生成钱包」或「导入钱包」：
+
+* **生成钱包**：填数量后点「生成」，钱包会加密保存在本机浏览器；生成后请立刻导出私钥备份。
+* **导入钱包**：每个私钥一行粘贴。
+
+注意事项：
+
+* 所有钱包请使用**全新地址**；
+* 第 1 个钱包负责创建和支付全部服务费，余额要充足；
+* 每个钱包预留约 0.001 BNB 作为买入 Gas；
+* 私钥只在本地签名，不上传、不落盘；用完建议更换钱包。
+
+<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>钱包管理：导入私钥或直接生成新钱包</p></figcaption></figure>
+
+### 第6步，设置每个钱包的买入金额
+
+在表格的「买入金额（BNB）」列里逐行填写。数量相同可以用「统一买入金额」+「应用到全部」；想按余额买满点该行「最大」。
+
+页面会汇总「买入合计」和服务费。以 3 个钱包为例，将发 **5 笔**：创建 + 服务费 + 3 笔买入。
+
+<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>生成 3 个钱包，逐行填写买入金额</p></figcaption></figure>
+
+### 第7步，点击「创建并首买」
+
+确认服务费和买入合计无误后，点「创建并首买」。页面会依次执行：
+
+1. 签名登录 Four 接口；
+2. 上传 Logo（如果选的是本地图片）；
+3. 准备创建参数；
+4. 计算这次创建会生成的代币地址；
+5. 整束模拟：任一笔不通过就停下，不花钱；
+6. 本地签名并提交交易。
+
+成功后下方会显示这次创建的**代币合约地址**，可以直接复制，也可以点「去市值机器人」带着这个地址继续操作。
+
+<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>确认服务费和买入合计，点击创建并首买</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>创建成功：显示代币地址和已完成步骤</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
-### Q: 这个功能是怎么收费的？
+### Q: 这个功能怎么收费？
 
-**A:** 阶梯收费低至 0.005 BNB/每地址。10 个以下地址 0.03 BNB/每地址，10 个钱包以上仅需 0.005 BNB/每地址。
+**A:** 阶梯收费：10 个及以下地址 **0.03 BNB/地址**，超过 10 个全部按 **0.005 BNB/地址**，由第 1 个钱包统一支付。创建费用、买入金额和各钱包 Gas 另计。
 
-### Q: **BNB 作为 LP 时，我需要准备多少余额？A:** 建议每个用于买入的钱包预留 0.001 BNB，以支付 Gas Fee。所有服务费以及创建代币的费用由导入的钱包第一个钱包进行支付，请保证余额充足。
+### Q: 需要准备多少 BNB？
 
-### Q: **创建成功后是否自动出现在 PancakeSwap？A:** 在 BNB 模式下，FourMeme 会在代币创建后开始播种流程，并将 100% 的流动性注入 PancakeSwap 并销毁 LP 代币。一旦联合曲线达到 100%（约 18.18 BNB），代币即可直接在 PancakeSwap 搜索或通过合约地址进行交易。
+**A:** 第 1 个钱包要覆盖「全部服务费 + 创建费用 + 自己的买入金额 + Gas」，其余钱包各自准备「买入金额 + 约 0.001 BNB Gas」。页面上的「服务费合计」和「买入合计」可以直接核对。
 
-### Q: **BNB 模式是否容易被狙击？A:** 由于价格更易波动，建议搭配冷分仓等控盘机制提升安全性。
+### Q: 为什么提示「模拟失败」？
 
-### Q: 我如何知道自己是否抢到“最早买入”？
+**A:** 常见原因是某个钱包 BNB 不够、底池币余额不够，或税收分配不等于 100%。页面会指出是第几笔没过；按提示补齐后重试，模拟阶段不会花钱。
 
-**A:** GTokenTool 在执行“创建并买入”时，将优先按顺序执行你的地址交易，保障你获得“图表前排”持仓。
+### Q: 创建成功后在哪里看代币？
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+**A:** 页面会显示代币合约地址，可复制到 Four.meme 或区块浏览器查看。Four.meme 的联合曲线达到 100% 后会迁移到 PancakeSwap，具体规则以 Four.meme 官方为准。
+
+### Q: 标准代币和含税代币怎么选？
+
+**A:** 不需要交易税就保持「启用税收」不勾选；需要营销、分红、销毁或回流机制时再启用。税收分配四项合计必须是 100%。
+
+### Q: 私钥安全吗？
+
+**A:** 私钥只在浏览器本地签名，不会上传服务器。请使用专门的新钱包，创建完成后及时更换，不要在长期存放资产的钱包上操作。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

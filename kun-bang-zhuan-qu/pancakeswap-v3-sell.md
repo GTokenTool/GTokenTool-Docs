@@ -1,97 +1,115 @@
 ---
-description: 通过多个地址同步卖出持有的代币，避免单笔大额交易对价格造成冲击。支持自定义卖出数量，一键捆绑卖出，实现平稳止盈策略。
+description: 通过多个地址同步卖出 PancakeSwap V3 集中流动性池里的代币，每个地址单独设定卖出数量，一次性打包进同一个区块，避免单笔大额卖出砸盘。
 icon: upload
 ---
 
 # PancakeSwap V3一键卖出教程
 
-**GTokenTool**的 **PancakeSwap V3一键卖出工具**专为 BSC 高阶玩家设计，支持 V3 协议资产的秒级清仓。该工具具备**智能头寸识别、多地址同步抛售、极速链上交互**等特点。其优势在于能高效处理 V3 集中流动性资产，在剧烈波动中精准锁利。它特别适用于追求极致效率的 **Web3 交易员、专业模因币玩家及项目团队**，是管理 V3 持仓、实现快速止盈的必备神器。
+**GTokenTool 一键卖出**支持 PancakeSwap V3 集中流动性池：导入多个钱包后，每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。
+
+V3 和 V2 的区别是**同一个代币对会有多个费率档**（0.01%、0.05%、0.25%、1%），卖出时要选和实际池子一致的 Fee Tier，否则读不到报价。还在 FOUR.MEME 内盘的代币请用 [FOUR一键卖出教程](four-sell.md)；V2 标准池请用 [PancakeSwap V2一键卖出教程](pancakeswap-v2-sell.md)。
 
 ## 核心摘要
 
-* **功能定位：**&#x4E13;为 \*\*BSC (币安智能链)\*\*高阶玩家打造的 **V3 协议资产极速清仓引擎**。支持对 PancakeSwap V3 集中流动性头寸及代币进行批量、同步的卖出操作。
-* **技术特性：\*智能头寸识别：**&#x6DF1;度适配 V3 协议底层逻辑，能够自动识别并解析钱包内的 V3 流动性头寸，告别手动查找的繁琐流程。
-* **多地址同步抛售：**&#x652F;持一键操控多个钱包地址同步执行卖出指令。通过分散交易流量，有效平滑大额操作对价格造成的负面冲击（Price Impact）。
-* **极速链上交互：**&#x4F18;化合约调用路径，实现毫秒级的链上响应。确保在价格瞬息万变的市场环境中，能够以极高的成功率锁定目标价位。
-* **用户价值：**&#x9488;对 V3 协议操作复杂、流动性集中的特点，提供了**自动化、捆绑式**的止盈止损方案。助您在面临行情波动时，能彻底消除手动操作的延迟风险，实现资产的快速安全撤离与利润锁定。
-* **适用群体：**&#x8FFD;求极致交易时效与操作效率的 **Web3 专业交易员**、深度参与 V3 生态的 **专业模因币（Meme）玩家**，以及需要高效管理多地址持仓的**项目运营团队**。
+* **入口**：`https://www.gtokentool.com/FourSell`，DEX 选择 **SWAP(V3)**。
+* **要选 Fee Tier**：0.01% / 0.05% / 0.25% / 1%，必须和代币实际所在的 V3 池子一致。
+* **底池币可选**：默认 WBNB，也可以选常用币或粘贴底池币地址。
+* **多钱包同区块**：最多支持 46 个钱包，每个钱包单独填写数量。
+* **收费**：0.008 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付。
 
-## **准备事项** <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+{% hint style="success" %}
+**PancakeSwap V3 一键卖出 | 多地址同区块打包 | 每条哈希可查**
 
-1. 一台电脑或者一部手机
-2. BSC 钱包（[小狐狸MetaMask钱包安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)）
-3. 要交易的代币地址
-4. 要卖出代币的钱包私钥和充足的BNB
+[立即体验>>>](https://www.gtokentool.com/FourSell)
+{% endhint %}
+
+## 准备事项
+
+1. 一台电脑或者一部手机。
+2. BSC 钱包（[小狐狸 MetaMask 钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
+3. 要卖出的代币地址、对应的底池币，以及代币所在 V3 池子的费率档。
+4. 要卖出代币的钱包私钥，以及每个钱包预留的 BNB Gas。
 
 ## PancakeSwap V3一键卖出具体流程
 
-### 1. 连接钱包
+### 第1步，打开页面并确认网络
 
-进入页面：[https://www.gtokentool.com/FourSell](https://www.gtokentool.com/FourSell)，点击右上角，连接[小狐狸钱包](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)，并切换到币安链主网。完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。这个页面不需要连接钱包。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-09-32.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 
-### 2. 输入代币地址
+### 第2步，填写代币地址，选择 SWAP(V3)
 
-输入代币地址后，选择对应的DEX，否则可能导致交易失败。
+填入代币合约地址，确认代币名称、简称和精度；在「DEX 选择」里点 **SWAP(V3)**。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-10-23.png" alt=""><figcaption><p>输入代币地址并选择对应DEX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>选择 SWAP(V3)，选择底池币和 Fee Tier</p></figcaption></figure>
 
-### 3. 选择对应的底池代币
+### 第3步，选择底池币
 
-可选择已提供的代币，也可自行输入底池代币地址。
+「选择底池币」默认 WBNB，也可以从下拉里选常用币，或直接粘贴底池币地址。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-11-05.png" alt=""><figcaption><p>选择对应的底池</p></figcaption></figure>
+底池币要和代币实际所在的 V3 池子一致；选错时页面会提示读不到报价。
 
-### 4. 选择对应池子费率
+### 第4步，选择 Fee Tier
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-11-59.png" alt=""><figcaption><p>选择对应池子费率</p></figcaption></figure>
+在「Fee Tier」里选池子的费率档：**0.01% / 0.05% / 0.25% / 1%**。
 
-### 5. 设置滑点
+同一个代币对可能在不同费率档都有池子，但流动性通常集中在其中一档。选错档会读不到报价；页面看到「SWAP(V3) 上已找到这个代币的池子」才说明路线可用。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-12-22.png" alt=""><figcaption><p>设置滑点</p></figcaption></figure>
+不确定费率档时，去 PancakeSwap 的代币页面看池子的手续费率。
 
-### 6. 导入钱包
+### 第5步，设置滑点
 
-导入钱包后请刷新钱包，以获取最新的钱包余额以及代币余额。
+「滑点设置」默认 10%，按每个钱包实际卖出数量的报价打折，作为最低成交额。V3 集中流动性池的价格变化可能更快，薄池建议适当放宽，但不要为了成交把滑点拉到极高。
 
-{% hint style="success" %}
-**注意：**<mark style="color:$success;">全部费用由导入的第一个钱包支付。</mark>阶梯收费低至 0.005 BNB/地址。10 个以下地址 0.008 BNB/地址，10 个钱包以上 0.005 BNB/地址。
-{% endhint %}
+### 第6步，导入或生成钱包
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-12-44.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+点「生成钱包」或「导入钱包」：
 
-### 7. 设置卖出数量
+* **生成钱包**：填数量后点「生成」，钱包加密保存在本机，生成后立刻导出私钥备份；
+* **导入钱包**：每个私钥一行。
 
-可手动输入也可批量添加。
+每个钱包至少保留 0.001 BNB 作为 Gas。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-13-06.png" alt=""><figcaption><p>设置卖出数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>钱包管理：导入私钥或生成新钱包</p></figcaption></figure>
 
-### 8. 点击“确认”
+### 第7步，逐行填写卖出数量
 
-点击“`确认`”后，交易成功会弹出成功提示。你也可以点击`刷新`，获取钱包最新代币余额。
+在「卖出数量（代币简称）」列里为每个钱包填写数量；数量相同可「应用到全部」，想全部卖完可点该行「最大」。每一行都要填。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-13_10-15-24.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>三个钱包分别填写卖出数量，服务费按阶梯价汇总</p></figcaption></figure>
+
+### 第8步，点击「一键卖出」
+
+点击后页面依次**取报价 → 取 nonce → 模拟整批交易 → 本地签名 → 提交 bundle → 等待打包**。模拟不过会在签名前停下，不花钱。
+
+成功后「状态」显示 **已上链**，下方列出每个钱包的授权、卖出和第 1 个钱包支付的服务费。
+
+<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>卖出成功：授权、卖出和服务费都已打包上链</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
-### Q: 什么是多地址捆绑卖出？
+### Q: Fee Tier 怎么确定？
 
-**A:** 指多个钱包同时卖出同一代币，以批量执行交易，提高交易成功率与速度。
+**A:** 去 PancakeSwap 打开这个代币的池子页面，看它的手续费率（0.01%、0.05%、0.25% 或 1%），在页面里选同一档。选错档通常表现为「报价读不出来」。
 
-### Q: 为什么卖出地址的BNB余额必须大于 0.001？
+### Q: V3 和 V2 怎么选？
 
-**A:** 每个钱包至少保留 0.001 BNB 以上余额，以确保足够支付交易 Gas 费用。
+**A:** 看代币的流动性在哪种池子里。V3 是集中流动性池、按费率档区分；V2 是固定费率的标准池。选错 DEX 会读不到报价。
 
-### Q: 代币地址输入错误怎么办？
+### Q: 为什么有授权交易？
 
-**A:** 请在执行前确认代币合约地址正确无误。
+**A:** 钱包之前没把代币授权给 V3 路由时，系统会先自动授权，再卖出；授权和卖出都会出现在结果列表里。
 
-### Q: 是否支持自定义卖出金额？
+### Q: 服务费怎么算？
 
-**A:** 支持。你可以为不同钱包单独设定卖出金额，也可以统一设定同样的卖出数额。
+**A:** 10 个及以下地址 0.008 BNB/地址，超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付；每个钱包另留约 0.001 BNB Gas。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 私钥安全吗？
+
+**A:** 私钥只在本地签名，不上传服务器。建议使用专门的新钱包，卖完及时更换。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

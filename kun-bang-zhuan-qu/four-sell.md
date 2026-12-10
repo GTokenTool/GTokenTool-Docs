@@ -1,87 +1,123 @@
 ---
-description: 通过多个地址同步卖出持有的代币，避免单笔大额交易对价格造成冲击。支持自定义卖出数量，一键捆绑卖出，实现平稳止盈策略。
+description: 通过多个地址同步卖出持有的 FOUR.MEME 内盘代币，每个地址单独设定卖出数量，一次性打包进同一个区块，避免单笔大额卖出砸盘。
 icon: upload
 ---
 
 # FOUR一键卖出教程
 
-**GTokenTool**的 **FOUR一键卖出工具**专为 FourMeme 生态设计，旨在协助用户实现资产的极速清仓。该工具具备**全币种覆盖、毫秒级响应、一键授权卖出**等特点。其优势在于能彻底告别手动操作的延迟，在波动剧烈的市场中锁定利润或及时止损。它特别适用于追求极致操作时效的 **Web3 活跃交易员、Meme 玩家及项目运营团队**，是玩家在复杂链上博弈中立于不败之地的必备效率利器。
+**GTokenTool 一键卖出**把多个钱包里的代币放到同一批交易里卖出：每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。本文以 FOUR.MEME 内盘代币为例；已经毕业到 PancakeSwap 的代币，请改用 [PancakeSwap V2 一键卖出教程](pancakeswap-v2-sell.md) 或 [PancakeSwap V3 一键卖出教程](pancakeswap-v3-sell.md)。
 
 ## 核心摘要
 
-* **功能定位：**&#x4E13;为 **FourMeme**玩家打造的**资产极速止盈止损引擎**。支持通过多个钱包地址同步执行卖出指令，实现大额持仓的平稳、快速退出。
-* **技术特性：\*多地址同步抛售：**&#x652F;持一键控制多个关联地址同步卖出，有效分散交易压力，规避单笔大额交易对币价造成的剧烈冲击（Price Impact）。
-* **毫秒级响应机制：**&#x9488;对波动剧烈的 Meme 市场优化，提供极速的链上交互响应，确保在目标价位精准执行。
-* **自定义卖出配置：**&#x652F;持自主设定卖出数量与比例，助力用户灵活实施分批止盈或全量清仓策略。
-* **用户价值：**&#x5F7B;底终结了手动逐个切换钱包、重复授权卖出的低效模式。通过**自动化、捆绑式**的操作，助您在分秒必争的行情波动中锁住利润，显著提升交易成功率。
-* **适用群体：**&#x8FFD;求极致操作时效的 **Web3 活跃交易员**、深度参与 FourMeme 生态的 **Meme 玩家**，以及需管理多个持仓地址的**项目运营团队**。
+* **入口**：`https://www.gtokentool.com/FourSell`，DEX 选择 **FOUR.MEME**。
+* **多钱包同区块**：最多支持 46 个钱包；每个钱包的卖出数量单独填写。
+* **自动授权**：没有授权过的代币会先自动发一笔授权交易，再发卖出交易。
+* **本地签名**：私钥只在本机签名，不上传、不落盘。
+* **收费**：0.008 BNB/地址（10 个及以下），超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付。
 
-## **准备事项** <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
+{% hint style="success" %}
+**FOUR 一键卖出 | 多地址同区块打包 | 每条哈希可查**
 
-1. 一台电脑或者一部手机
-2. BSC 钱包（[小狐狸MetaMask钱包安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)）
-3. 要交易的代币地址
-4. 要卖出代币的钱包私钥和充足的BNB
+[立即体验>>>](https://www.gtokentool.com/FourSell)
+{% endhint %}
+
+## 准备事项
+
+1. 一台电脑或者一部手机。
+2. BSC 钱包（[小狐狸 MetaMask 钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
+3. 要卖出的 FOUR.MEME 代币地址，且代币仍在内盘交易。
+4. 要卖出代币的钱包私钥，以及每个钱包预留的 BNB Gas。
 
 ## FOUR一键卖出具体流程
 
-### 1. 连接钱包
+### 第1步，打开页面并确认网络
 
-进入页面：[https://www.gtokentool.com/FourSell](https://www.gtokentool.com/FourSell)，点击右上角，连接[小狐狸钱包](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)，并切换到币安链主网。完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-07_14-24-15.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+这个页面**不需要连接钱包**：后面的钱包通过导入私钥或直接生成来添加，私钥只在本机使用。
 
-### 2. 输入代币地址
+<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 
-输入代币地址后，选择对应的DEX，否则可能导致交易失败。
+### 第2步，填写代币地址并选择 FOUR.MEME
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-02_15-21-38.png" alt=""><figcaption><p>输入代币地址并选择对应的DEX</p></figcaption></figure>
+在「代币地址」里填入要卖的代币合约地址。读到合约后，下方会显示**代币名称、代币简称和精度**，用来确认填的是不是你要卖的那个币。
 
-### 3. 设置滑点
+然后在「DEX 选择」里点 **FOUR.MEME**。页面会检查这个代币在 FOUR.MEME 上有没有仍在交易的内盘池子；看到「FOUR.MEME 上已找到这个代币的池子」才说明路线可用。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-02_15-21-54.png" alt=""><figcaption><p>设置滑点</p></figcaption></figure>
+如果提示「这个代币已经从 FOUR.MEME 毕业」，说明内盘已经关闭，请改选 **SWAP(V2)** 或 **SWAP(V3)**。
 
-### 4. 导入钱包
+<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>填写代币地址、选择 FOUR.MEME 并确认池子可用</p></figcaption></figure>
 
-导入钱包后请刷新钱包，以获取最新的钱包余额以及代币余额。
+### 第3步，设置滑点
 
-{% hint style="success" %}
-**注意：**<mark style="color:$success;">全部费用由导入的第一个钱包支付。</mark>阶梯收费低至 0.005 BNB/地址。10 个以下地址 0.008 BNB/地址，10 个钱包以上 0.005 BNB/地址。
-{% endhint %}
+「滑点设置」默认 10%，它决定每个钱包最低能接受多少成交额：系统按报价打折后的金额作为最低成交额，低于这个数就不成交。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-07_14-23-26.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
+Meme 币价格波动大，滑点太小容易失败；但也不要为了成交把滑点拉到接近 100%，否则可能按很差的价格成交。
 
-### 5. 设置卖出数量
+### 第4步，导入或生成钱包
 
-可手动输入也可批量添加。
+点「生成钱包」或「导入钱包」打开钱包管理。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-07_14-24-51.png" alt=""><figcaption><p>设置卖出数量</p></figcaption></figure>
+* **生成钱包**：填数量后点「生成」，新钱包会加密保存在本机浏览器里。生成后请立刻「导出私钥」并备份，清缓存、换设备或重装浏览器后无法找回。
+* **导入钱包**：每个私钥一行，粘贴到「导入私钥」框里。
 
-### 6. 点击“确认”
+导入完成后关掉弹窗，钱包会出现在下方表格里。每个钱包都要保留一点 BNB 作为 Gas，建议至少 0.001 BNB。
 
-点击“`确认`”后，交易成功会弹出成功提示。你也可以点击`刷新`，获取钱包最新代币余额。
+<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>钱包管理：可以导入私钥，也可以直接生成新钱包</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-07_14-25-23.png" alt=""><figcaption><p>确认交易</p></figcaption></figure>
+### 第5步，逐行填写卖出数量
+
+在表格的「卖出数量（代币简称）」列里，为每个钱包单独填写要卖的数量。
+
+* 数量相同时，可以在「统一卖出数量」里填一个数，再点「应用到全部」。
+* 想把某个钱包全部卖完，点该行的「最大」，会按当前代币余额填入。
+* 每一行都要填；留空的那一行会点名提示是哪个钱包没填。
+
+表格上方的「卖出合计」会汇总所有钱包的数量，确认总数量没有填错。
+
+<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>三个钱包分别填写卖出数量，服务费按阶梯价汇总</p></figcaption></figure>
+
+### 第6步，点击「一键卖出」
+
+点「一键卖出」后，页面会按顺序执行：
+
+1. **取报价**：读取每个钱包卖出数量的当前报价，作为最低成交额；
+2. **取 nonce**：读取每个钱包的下一笔 nonce；
+3. **模拟整批交易**：先模拟一遍，任一笔不通过就停下，不花钱；
+4. **本地签名**：在本机给每笔交易签名；
+5. **提交 bundle / 等待打包**：把整批交易交给捆绑节点，等待进块。
+
+成功后「状态」会变成 **已上链**，下方会列出这一束的每一笔交易（每个钱包的授权、卖出，以及第 1 个钱包支付的服务费），每条哈希都可以点「区块浏览器」查看。
+
+<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>卖出成功：授权、卖出和服务费都已打包上链</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
-### Q: 什么是多地址捆绑卖出？
+### Q: 需要先连接钱包吗？
 
-**A:** 指多个钱包同时卖出同一代币，以批量执行交易，提高交易成功率与速度。
+**A:** 不需要。一键卖出用的是导入的私钥（或在本机生成的钱包），不依赖浏览器钱包连接。
 
-### Q: 为什么卖出地址的BNB余额必须大于 0.001？
+### Q: 为什么成功列表里还有「授权交易」？
 
-**A:** 每个钱包至少保留 0.001 BNB 以上余额，以确保足够支付交易 Gas 费用。
+**A:** 如果某个钱包之前没有把该代币授权给卖出合约，系统会先自动发一笔授权，再发卖出交易。授权和卖出都会列在结果里，这是正常流程。
 
-### Q: 代币地址输入错误怎么办？
+### Q: 服务费怎么算？
 
-**A:** 请在执行前确认代币合约地址正确无误。
+**A:** 10 个及以下地址 0.008 BNB/地址，超过 10 个全部按 0.005 BNB/地址，由第 1 个钱包统一支付。每个钱包还要自己留 0.001 BNB 左右的 Gas。
 
-### Q: 是否支持自定义卖出金额？
+### Q: 私钥安全吗？
 
-**A:** 支持。你可以为不同钱包单独设定卖出金额，也可以统一设定同样的卖出数额。
+**A:** 私钥只在浏览器本地签名，不上传服务器。仍建议使用专门的新钱包，卖完及时更换，不要在长期存放资产的钱包上操作。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 提示「报价读不出来」怎么办？
+
+**A:** 先确认 DEX 选对了：还在内盘的 FOUR 代币用 **FOUR.MEME**，已毕业的用 **SWAP(V2)/(V3)**。如果 DEX 没错，多半是池子太薄或节点暂时读不到，稍后重试。
+
+### Q: 最多支持多少个钱包？
+
+**A:** 最多 46 个钱包。数量越多，一次打包的交易笔数越多，建议先小批量试一笔。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

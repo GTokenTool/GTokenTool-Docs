@@ -1,79 +1,104 @@
 ---
-description: 搭建 V3 稳定池，优化稳定币兑换深度与价格稳定性。
+description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/USDC/DAI 底池币，填交易价格与加池数量，链上一步完成建池。
 icon: water
 ---
 
 # 创建 V3 稳定池教程
 
-GTokenTool V3 稳定池搭建工具适配 PancakeSwap‑V3，底池固定选用 USDT等稳定币，池子手续费锁定 0.01%，专为稳定币、同质化代币创建窄区间集中流动性；可自定义初始开盘价，资金集中锚定平价位置，资金利用率远高于 V2 池子，降低交易滑点、积攒交易手续费收益。
+**GTokenTool 创建 V3 稳定池**只存入项目代币，按你填的价格把流动性放到「项目币 × 稳定币」的一侧窄区间里。适配 PancakeSwap V3、费率档固定 0.01%，适合稳定币、同质化代币等价格波动较小的资产。
+
+稳定池只支持**标准代币**；带税收或其他机制的代币请走 V2 加池。
 
 ## 核心摘要
 
-* **功能定位**：搭建 USDT等稳定币交易对的 V3 集中流动性池，适配平价类代币。
-* **技术特性**：流动性区间可控、固定 0.01% 超低费率、集中流动性资本效率更高。
-* **用户价值**：压低大额交易滑点，依靠高频交易赚取手续费，稳住代币市价。
-* **适用人群**：稳定币项目方、流动性运维人员、链上做市商。
+* **入口**：`https://www.gtokentool.com/stableSwap`。
+* **需要连接钱包**：建池交易由连接的钱包发起。
+* **底池币**：USDT / USDC / DAI 等稳定币（以页面下拉为准）。
+* **单币建池**：只存项目代币，系统按价格把流动性放到稳定币对的一侧窄区间。
+* **费率档**：PancakeSwap V3 的 0.01%。
+* **费用**：建池手续费 0.02 BNB + Gas。
 
-**备注：**&#x5E26;税费机制代币仅支持 V2 流动池，创建池子需要 0.02 BNB 手续费。
+## 准备事项
 
-## **准备事项** <a href="#zhun-bei-shi-xiang" id="zhun-bei-shi-xiang"></a>
-
-1. 一台电脑或者一部手机
-2. BSC 钱包（[小狐狸MetaMask钱包安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)）
-3. 钱包最少准备 0.021 BNB
-4. 要创建流动性的代币地址
+1. 一台电脑或者一部手机。
+2. BSC 钱包（[小狐狸 MetaMask 钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
+3. 要建池的项目代币地址，且必须是标准代币（无税收/无转账机制）。
+4. 钱包里准备：项目代币 + 0.02 BNB 手续费 + Gas。
 
 ## 创建 V3 稳定池具体流程
 
-### 1. 连接钱包
+### 第1步，连接钱包并确认网络
 
-进入[创建 V3 稳定池](https://www.gtokentool.com/stableSwap)页面，右上角点击`连接钱包`并选择 BSC 主网。
+进入 `https://www.gtokentool.com/stableSwap`，点右上角「连接钱包」，选择浏览器钱包（如 Injected / MetaMask）并切换到 **BNB Chain**。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-16_09-46-37.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+连接成功后，右上角会显示你的钱包地址。
 
-### 2. 选择DEX并选择底池代币
+<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>创建 V3 稳定池页面</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-16_09-47-41.png" alt=""><figcaption><p>选择DEX并选择底池代币</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>连接钱包：选择浏览器钱包，并切换到 BNB Chain</p></figcaption></figure>
 
-### 3. 输入代币地址
+### 第2步，选择底池币
 
-输入代币地址后，下面会显示代币简称以及代币余额。
+「选择交易所」固定为 **PancakeSwap V3**；在「选择底池币」里选 USDT、USDC 或 DAI（以页面下拉为准）。
 
-{% hint style="success" %}
-\*\*注 :\*\*稳定池只支持标准代币，有机制的代币，请创建V2流动性池。
+底池币就是池子另一侧的稳定币，后面填的价格都按这个币计价。
+
+<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>选择交易所和底池币</p></figcaption></figure>
+
+### 第3步，输入项目代币地址
+
+把项目代币合约地址填进「代币地址」。读到合约后，下方会显示「代币简称 · 精度」和钱包余额。
+
+{% hint style="info" %}
+稳定池只支持标准代币。有税收、转账扣费或其他机制的代币，请创建 V2 流动性池，不要用稳定池。
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-16_09-48-35.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>输入项目代币地址，确认简称、精度和余额</p></figcaption></figure>
 
-### 4. 输入交易价格和加池数量
+### 第4步，填写交易价格和加池数量
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-16_09-49-17.png" alt=""><figcaption><p>输入交易价格和加池数量</p></figcaption></figure>
+* **交易价格**：`1 项目币 = ? 底池币`。例如填 1，就是 1 个项目币 = 1 USDT。
+* **加池数量**：要放进池子的项目币数量；点「全部」会按当前余额填入。
 
-### 5. 点击“立即加池”
+页面按 0.01% 费率只把流动性放在项目币这一侧：项目币是 token0 时区间开在现价之上，是 token1 时开在现价之下。填价格前先确认项目币和底池币的排序，避免把区间开反。
 
-首次交易需要授权，弹出钱包后点击确认。交易成功后弹出成功提示。
+<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>选择底池币、填写代币地址、价格和加池数量</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-16_10-18-42.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+### 第5步，点击「立即加池」
+
+确认「手续费 : 0.02 BNB」和加池数量后，点「立即加池」。
+
+首次使用该代币时需要先授权给建池路由，钱包会弹两次确认：**授权**和**建池**。交易成功后页面显示「建池成功」和交易哈希。
+
+<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>建池成功：显示交易哈希</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
 ### Q: 什么是 V3 单币稳定池？
 
-**A:** PancakeSwap V3 专为稳定币设计，可**只存一种币**做市，窄价格区间、低滑点、低无常损失。
+**A:** PancakeSwap V3 的集中流动性池，可以只存项目币这一侧，把流动性集中在稳定币对的一个窄价格区间里。资金利用率比 V2 高，滑点也更低。
 
 ### Q: 只能稳定币用吗？
 
-**A:** 是的，适合 USDT/USDC 等 1:1 锚定资产，波动币不适用。
+**A:** 稳定池适合价格接近 1:1 的锚定资产交易对；波动大的代币更适合 V2 或普通 V3 区间池。
 
-### Q: 建池要双币吗？
+### Q: 建池要两种币吗？
 
-**A:** 不用，可**单币存入**，系统自动配比。
+**A:** 不需要。页面只要求存入项目代币，按你填的价格换算另一侧；底池币只作为计价和交易对。
 
-### Q: 池子安全吗？
+### Q: 有税收的代币能建稳定池吗？
 
-**A:** 合约安全；风险主要看项目方是否锁仓、放弃权限。
+**A:** 不能。稳定池只支持标准代币；带税收或其他机制的代币请创建 V2 流动性池。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 价格填 1 是什么意思？
+
+**A:** 表示 1 个项目币 = 1 个底池币。价格决定流动性区间的位置，填错方向会导致区间开在现价的另一侧，需要撤池重来。
+
+### Q: 费用是多少？
+
+**A:** 建池手续费 0.02 BNB，另加授权和建池的 Gas。页面「手续费」一行会直接显示当前费用。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
