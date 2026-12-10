@@ -8,7 +8,7 @@ description: 输入目标储备总量，合约只补差额，把 V2 池子调回
 
 ## 准备事项
 
-1. 打开修复流动性工具：[https://www.gtokentool.com/tool/liquidity](https://www.gtokentool.com/tool/liquidity)，顶栏切到池子所在网络。
+1. 打开修复流动性工具：[https://www.gtokentool.com/tool/liquidity?chainId=56](https://www.gtokentool.com/tool/liquidity?chainId=56)，顶栏切到池子所在网络。
 2. 准备代币地址，并确认池子所在工厂与另一侧货币：`V2 工厂` 可选 PancakeSwap V2 / FistSwap，`货币` 可选 BNB（原生币）、USDT、USD1、BUSD、U、DOGE、FIST。
 3. 钱包里备好**两边代币**（差额部分）和 Gas；原生币侧用 `msg.value` 支付，代币侧会在交易前自动授权，额度按本次差额给。
 

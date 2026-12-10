@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: GTokenTool 免责声明与风险提示
 ---
 
 # 免责声明

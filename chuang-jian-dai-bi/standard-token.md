@@ -24,7 +24,7 @@ description: 标准代币创建流程：选网络、连接钱包、填写名称�
 
 ### 1. 选择网络并连接钱包
 
-打开 [创建代币页](https://www.gtokentool.com/tokenfactory)，在顶部网络菜单里选择要部署的网络，也可以在地址栏加 `?chainId=` 直接打开对应网络。
+打开 [创建代币页](https://www.gtokentool.com/tokenfactory?chainId=56)，在顶部网络菜单里选择要部署的网络，也可以在地址栏加 `?chainId=` 直接打开对应网络。
 
 点击右上角「连接钱包」，弹窗里选 **Injected**（浏览器扩展钱包，如 MetaMask），并确认钱包当前网络与页面一致。
 

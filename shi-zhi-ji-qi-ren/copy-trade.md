@@ -21,7 +21,7 @@ description: 跟单交易：盯住一个代币的 V2/V3 池子，按白名单、
 
 ### 1. 打开跟单页面并连接钱包
 
-打开 [跟单交易](https://www.gtokentool.com/bot/follow)，在顶部网络菜单里确认是 BNB Chain，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。连接后才能看到执行钱包、发交易。
+打开 [跟单交易](https://www.gtokentool.com/bot/follow?chainId=56)，在顶部网络菜单里确认是 BNB Chain，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。连接后才能看到执行钱包、发交易。
 
 <figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 

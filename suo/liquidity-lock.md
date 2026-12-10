@@ -24,7 +24,7 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/lplock](https://www.gtokentool.com/lplock)，连接钱包并选择网络。
+打开 [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/lplock?chainId=56)，连接钱包并选择网络。
 
 如果你是从代币控制台的流动性入口进来的，页面会自动预填当前池子的 LP 代币地址，可以直接跳到第 3 步。
 
@@ -52,13 +52,13 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 首次锁定需要先授权 LP 代币给锁仓合约；授权额度足够时会跳过授权。
 
-点 `确认锁定流动性`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条 LP 锁。
+点 `确认锁定流动性`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56) 看到这条 LP 锁。
 
 <figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>核对无误后点「提交」，在钱包里授权并锁定</p></figcaption></figure>
 
 ## 结果与注意事项
 
-* 在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 里，代币锁和 LP 锁会一起列出，可以查看锁定量、已解锁数量、解锁时间和状态。
+* 在 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56) 里，代币锁和 LP 锁会一起列出，可以查看锁定量、已解锁数量、解锁时间和状态。
 * 到期后点 `解锁` 取回 LP 代币。
 * 未到期时可以 `增加锁的时长` 或 `加锁量`；合约不支持减少锁定量。
 * 锁仓不影响交易，用户仍可正常买卖，只是池子的流动性在解锁前无法被撤走。
@@ -89,7 +89,7 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 ### Q: 忘记解锁时间怎么办？
 
-**A:** 连接当时锁仓的钱包，打开 [我的锁定记录](https://www.gtokentool.com/lockrecords)，每条记录都会显示解锁时间和当前状态。
+**A:** 连接当时锁仓的钱包，打开 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56)，每条记录都会显示解锁时间和当前状态。
 
 ## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

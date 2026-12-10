@@ -16,7 +16,7 @@ description: 将多个钱包地址中的 BNB 或 BEP20 代币，一键批量汇�
 
 ### 1. 填写归集设置
 
-打开 [批量归集](https://gtokentool.com/collection)，代币地址留空就是归集原生币；填「归集到」的目标地址，「每个钱包转多少」留空表示留够 Gas 后全部转走。
+打开 [批量归集](https://gtokentool.com/collection?chainId=56)，代币地址留空就是归集原生币；填「归集到」的目标地址，「每个钱包转多少」留空表示留够 Gas 后全部转走。
 
 <figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>代币地址、归集目标与每个钱包的数量</p></figcaption></figure>
 

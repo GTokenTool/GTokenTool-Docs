@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: 2024 年值得关注的 5 种 RWA 加密资产
 ---
 
 # 2024 年最值得购买的 5 种 RWA 加密货币

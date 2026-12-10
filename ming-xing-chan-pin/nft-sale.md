@@ -22,7 +22,7 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/nft/sale](https://www.gtokentool.com/nft/sale)，连接钱包。页面会检查当前网络是否部署了 NFT 发售工厂。
+打开 [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56)，连接钱包。页面会检查当前网络是否部署了 NFT 发售工厂。
 
 <figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>填写 NFT 发售参数</p></figcaption></figure>
 
@@ -60,7 +60,7 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 
 ## 结果与注意事项
 
-* 在 [我的 NFT 发售](https://www.gtokentool.com/nft/sales) 可以看到自己创建过的全部发售合约，点「控制台」进入管理。
+* 在 [我的 NFT 发售](https://www.gtokentool.com/nft/sales?chainId=56) 可以看到自己创建过的全部发售合约，点「控制台」进入管理。
 * 控制台里可以修改铸造价格、邀请返利、铸造额度，也可以继续铸造。
 * 把发售链接发给用户，用户即可按你设定的规则参与铸造。
 

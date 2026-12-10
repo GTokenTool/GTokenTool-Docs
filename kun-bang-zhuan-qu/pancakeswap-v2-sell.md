@@ -19,7 +19,7 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 ### 1. 打开页面并确认网络
 
-进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。
+进入 `https://www.gtokentool.com/FourSell?chainId=56`，确认右上角网络是 **BNB Chain**。
 
 这个页面不需要连接钱包：后面的钱包通过导入私钥或直接生成来添加。
 

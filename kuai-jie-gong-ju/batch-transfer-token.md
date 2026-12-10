@@ -17,7 +17,7 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 ### 1. 连接钱包
 
-打开 [批量空投](https://gtokentool.com/sendertoken)，连接钱包并确认网络。
+打开 [批量空投](https://gtokentool.com/sendertoken?chainId=56)，连接钱包并确认网络。
 
 <figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>连接钱包并确认网络</p></figcaption></figure>
 

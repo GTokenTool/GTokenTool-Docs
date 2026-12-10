@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: 探索 DePIN 项目 Peak：复刻型 NFT 与数字资产管理平台
 ---
 
 # 探索DePIN项目Peak：颠覆性的NFT与数字资产管理平台

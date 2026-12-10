@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: 批量上传图片：一次上传多张图片，返回可直接写进合约的图片链接
 ---
 
 # 批量上传图片
@@ -13,7 +13,7 @@ description: https://www.gtokentool.com/
 
 ### 1. 进入工具并选择图片
 
-打开 [批量上传图片](https://gtokentool.com/tool/upload)，点上传选择本地图片，支持常见图片格式。
+打开 [批量上传图片](https://gtokentool.com/tool/upload?chainId=56)，点上传选择本地图片，支持常见图片格式。
 
 <figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>批量上传图片工具</p></figcaption></figure>
 

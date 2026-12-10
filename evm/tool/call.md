@@ -8,7 +8,7 @@ description: 粘贴合约地址与 ABI，读写任意合约方法，可单次也
 
 ## 准备事项
 
-1. 打开合约调用工具：[https://www.gtokentool.com/tool/call](https://www.gtokentool.com/tool/call)，顶栏切到合约所在网络。
+1. 打开合约调用工具：[https://www.gtokentool.com/tool/call?chainId=56](https://www.gtokentool.com/tool/call?chainId=56)，顶栏切到合约所在网络。
 2. 准备合约地址，以及 **JSON 格式的 ABI**：区块浏览器的 Contract 页签可以整段复制，别手改格式。
 3. 只读方法不需要钱包；写方法要连接钱包（每笔确认）或填本地私钥（不逐笔确认），并准备足够的原生币付 Gas。
 

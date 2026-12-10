@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com
+description: 创建普通预售：在 GTokenTool 填写预售参数并发布的操作步骤
 ---
 
 # 1️⃣ 创建普通预售

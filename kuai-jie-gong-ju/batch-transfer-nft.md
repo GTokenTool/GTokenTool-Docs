@@ -17,7 +17,7 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 ### 1. 连接钱包并填写 NFT 合约
 
-打开 [批量发送 NFT](https://gtokentool.com/sendernft)，连接钱包，填入要发送的 ERC-721 合约地址。
+打开 [批量发送 NFT](https://gtokentool.com/sendernft?chainId=56)，连接钱包，填入要发送的 ERC-721 合约地址。
 
 <figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>填写 NFT 合约地址</p></figcaption></figure>
 

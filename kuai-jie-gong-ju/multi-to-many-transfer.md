@@ -8,7 +8,7 @@ description: 每个发送钱包对应一个接收地址，逐对本地签名、�
 
 ## 准备事项
 
-1. 一个多对多转账页面：[https://www.gtokentool.com/sendertoken/many-to-many](https://www.gtokentool.com/sendertoken/many-to-many)。
+1. 一个多对多转账页面：[https://www.gtokentool.com/sendertoken/many-to?chainId=56-many?chainId=56](https://www.gtokentool.com/sendertoken/many-to?chainId=56-many?chainId=56)。
 2. 发送钱包的私钥，一行一个。每个钱包里留够「转出金额 + 服务费 + Gas」。
 3. 接收地址，一行一个，行数必须和私钥数量一致：第 1 行私钥对应第 1 行地址。
 4. 要发代币就准备 ERC-20 / BEP-20 合约地址；代币地址留空就发当前链的主币。

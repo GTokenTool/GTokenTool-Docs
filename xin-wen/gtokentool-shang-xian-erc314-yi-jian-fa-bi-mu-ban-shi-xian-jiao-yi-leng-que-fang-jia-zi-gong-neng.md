@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: GTokenTool 上线 ERC314 一键发币模板：交易冷却与防夹子功能
 ---
 
 # GTokenTool上线 ERC314 一键发币模板：实现交易冷却防夹子功能

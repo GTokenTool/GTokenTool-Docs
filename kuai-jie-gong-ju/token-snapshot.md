@@ -16,7 +16,7 @@ description: 代币持有者快速筛选快照，数据参考，更好的进行�
 
 ### 1. 连接主网并填写代币
 
-打开 [代币快照](https://gtokentool.com/tool/snapshot)，连接钱包，填入要快照的代币合约地址；需要按历史区块快照时再填区块号。
+打开 [代币快照](https://gtokentool.com/tool/snapshot?chainId=56)，连接钱包，填入要快照的代币合约地址；需要按历史区块快照时再填区块号。
 
 <figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>填写代币地址，区块号可选</p></figcaption></figure>
 

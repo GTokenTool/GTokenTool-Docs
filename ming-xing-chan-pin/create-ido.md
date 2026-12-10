@@ -22,7 +22,7 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/idov2](https://www.gtokentool.com/idov2)，连接钱包并选择网络。部署费与平台手续费都按当前网络显示。
+打开 [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56)，连接钱包并选择网络。部署费与平台手续费都按当前网络显示。
 
 <figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>填写 IDO 参数</p></figcaption></figure>
 
@@ -75,7 +75,7 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 ## 结果与注意事项
 
-进入 [我的 IDO](https://www.gtokentool.com/idov2/list)，选中这期 IDO 打开控制台，可以继续：
+进入 [我的 IDO](https://www.gtokentool.com/idov2/list?chainId=56)，选中这期 IDO 打开控制台，可以继续：
 
 * **补项目信息**：项目名称、简介、Logo、Banner、官网、Telegram、Twitter 等，会展示在项目网站上。
 * **改时间与额度**：开始/结束时间、单地址最小/最大购买、收款地址都可以再调整。

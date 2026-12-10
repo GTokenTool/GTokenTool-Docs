@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com
+description: 创建超募预售：在 GTokenTool 设置预售目标与时间，超额部分按规则处理
 ---
 
 # 2️⃣ 创建超募预售

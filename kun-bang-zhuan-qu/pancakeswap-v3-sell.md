@@ -19,7 +19,7 @@ V3 和 V2 的区别是**同一个代币对会有多个费率档**（0.01%、0.05
 
 ### 1. 打开页面并确认网络
 
-进入 `https://www.gtokentool.com/FourSell`，确认右上角网络是 **BNB Chain**。这个页面不需要连接钱包。
+进入 `https://www.gtokentool.com/FourSell?chainId=56`，确认右上角网络是 **BNB Chain**。这个页面不需要连接钱包。
 
 <figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 

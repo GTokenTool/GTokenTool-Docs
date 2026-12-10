@@ -20,7 +20,7 @@ GTokenTool 的 V3 稳定池只存入项目代币，按你填的价格把流动�
 
 ### 1. 连接钱包并确认网络
 
-进入 [https://www.gtokentool.com/stableSwap](https://www.gtokentool.com/stableSwap)，点右上角「连接钱包」，选择浏览器钱包（如 Injected / MetaMask）并切换到 **BNB Chain**。
+进入 [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.com/stableSwap?chainId=56)，点右上角「连接钱包」，选择浏览器钱包（如 Injected / MetaMask）并切换到 **BNB Chain**。
 
 连接成功后，右上角会显示你的钱包地址。
 

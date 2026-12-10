@@ -1,6 +1,6 @@
 # TRC20钱包地址是什么？TRC20为什么不用手续费？
 
-2020年10月1日波场TRON生态网络中发行了第一批500枚[TRC20](../chuang-jian-dai-bi/trc20-yi-jian-fa-bi-jiao-cheng.md)-BTC，价格与BTC锚定，投资者可在波场TRON网络中使用TRC20-USDT直接换购TRC20-BTC，无需繁琐跨链交易，因此TRC20一词再一次出现在大众眼中，不过大多数投资者对于TRC20一词并不了解，自然也就不用说TRC20钱包地址，其实TRC20是基于波场网络协议，那么，TRC20钱包地址是什么呢？下面[**GTokenTool**](https://docs.gtokentool.com)小编就给大家详细说说TRC20钱包地址是什么？
+2020年10月1日波场TRON生态网络中发行了第一批500枚[TRC20](../tron/tron-yi-jian-fa-bi-jiao-cheng.md)-BTC，价格与BTC锚定，投资者可在波场TRON网络中使用TRC20-USDT直接换购TRC20-BTC，无需繁琐跨链交易，因此TRC20一词再一次出现在大众眼中，不过大多数投资者对于TRC20一词并不了解，自然也就不用说TRC20钱包地址，其实TRC20是基于波场网络协议，那么，TRC20钱包地址是什么呢？下面[**GTokenTool**](https://docs.gtokentool.com)小编就给大家详细说说TRC20钱包地址是什么？
 
 ## TRC20钱包地址是什么？
 

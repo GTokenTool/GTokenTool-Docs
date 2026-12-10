@@ -19,7 +19,7 @@ description: 市值会员：在 BNB Chain 开通，开通后市值机器人在�
 
 ### 1. 连接钱包并确认在 BNB Chain
 
-打开 [市值会员](https://www.gtokentool.com/bot)，在 BNB Chain 下连接钱包。页面会显示「到期时间」和「交易状态」，钱包地址默认填入当前钱包。
+打开 [市值会员](https://www.gtokentool.com/bot?chainId=56)，在 BNB Chain 下连接钱包。页面会显示「到期时间」和「交易状态」，钱包地址默认填入当前钱包。
 
 <figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>连接钱包后填写要开通的地址</p></figcaption></figure>
 

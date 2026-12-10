@@ -19,7 +19,7 @@ description: 市值机器人：用自己的批量钱包刷量、买入、卖出�
 
 ### 1. 选择网络并连接钱包
 
-打开 [市值机器人](https://www.gtokentool.com/bot/robot)，在顶部网络菜单里选链，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
+打开 [市值机器人](https://www.gtokentool.com/bot/robot?chainId=56)，在顶部网络菜单里选链，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
 
 <figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 

@@ -8,7 +8,7 @@ description: 在浏览器本机一次生成多个全新 EVM 钱包（地址 + �
 
 ## 准备事项
 
-1. 一个钱包工具页面：[https://www.gtokentool.com/wallet/generate](https://www.gtokentool.com/wallet/generate)。
+1. 一个钱包工具页面：[https://www.gtokentool.com/wallet/generate?chainId=56](https://www.gtokentool.com/wallet/generate?chainId=56)。
 2. 想好生成多少个：只能填 1 以上的整数，页面不设上限；一次填太多表格会拉得很长，建议按批生成。
 3. 准备一个离线保存的位置：本地文件夹或密码管理器。别用聊天工具传私钥。
 4. 这些是新生成的热钱包，只放当下要用的资金；生成本身不收费，往地址里转币才需要 Gas。

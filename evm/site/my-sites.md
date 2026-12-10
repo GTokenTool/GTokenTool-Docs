@@ -16,7 +16,7 @@ description: 我的官网：查看、编辑、重新发布和删除自己创建�
 
 ### 1. 连接钱包
 
-打开 [我的官网](https://www.gtokentool.com/site) 并连接钱包。没连接时页面只显示说明和「连接钱包」按钮，看不到站点列表。
+打开 [我的官网](https://www.gtokentool.com/site?chainId=56) 并连接钱包。没连接时页面只显示说明和「连接钱包」按钮，看不到站点列表。
 
 <figure><img src="../../.gitbook/assets/site-my-2026-12.png" alt=""><figcaption><p>先连接钱包才能看到自己的官网</p></figcaption></figure>
 

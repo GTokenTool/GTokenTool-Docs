@@ -8,7 +8,7 @@ description: 读取链上 owner()，把合约所有权转给新地址，或永�
 
 ## 准备事项
 
-1. 打开所有权工具：[https://www.gtokentool.com/tool/ownership](https://www.gtokentool.com/tool/ownership)，顶栏切到代币所在网络。
+1. 打开所有权工具：[https://www.gtokentool.com/tool/ownership?chainId=56](https://www.gtokentool.com/tool/ownership?chainId=56)，顶栏切到代币所在网络。
 2. 准备**合约所有者钱包**：转移和放弃都只能由当前所有者发起，换成别的钱包页面不会放行。
 3. 转移前想好新所有者地址（必须是能长期管理的钱包），放弃前确认营销钱包、分红都已经正常到账。
 

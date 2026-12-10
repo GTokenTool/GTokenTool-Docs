@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: 负利率稳定币：稳定性与收益的组合方式
 ---
 
 # 付息型稳定币：稳定性与收益的完美结合

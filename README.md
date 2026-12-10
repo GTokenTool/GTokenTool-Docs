@@ -2,7 +2,7 @@
 
 发一个代币，本该是件简单的事。过去它意味着几周——写合约、找开发、部署、开池、锁池，每一步都要专业的人。GTokenTool 把这一整套流程收进一个网页：不写一行代码，连钱包、填参数、点几下，代币就上线了。
 
-GTokenTool 是面向 Web3 项目方的一站式多链代币发行与运营平台，**前身为「鸭公社区」**，2024 年正式启用 GTokenTool 品牌与 gtokentool.com，专注把「发币 → 加池 → 锁仓 → 批量分发 → 市值运营」做成即开即用的工具。目前已支持 12 条以上公链、17 种语言，服务全球项目方。
+GTokenTool 是面向 Web3 项目方的一站式多链代币发行与运营平台，**前身为「鸭公社区」**，2024 年正式启用 GTokenTool 品牌与 gtokentool.com，专注把「发币 → 加池 → 锁仓 → 批量分发 → 市值运营」做成即开即用的工具。目前已支持 14 条 EVM 公链（含测试网），Solana、TON、Sui、Tron 另有专属站点，官网支持 17 种语言。
 
 🔗 [https://www.gtokentool.com](https://www.gtokentool.com/)
 
@@ -25,13 +25,13 @@ GTokenTool 不是凭空出现的新工具。它的前身「鸭公社区」长期
 
 ### 支持的公链
 
-* **EVM 链**：BSC、Ethereum、Arbitrum、Base、Core、OKB（X Layer）、HECO、PEGO 等；
+* **EVM 链**：BSC、Ethereum、Arbitrum、Base、Polygon、opBNB、Core、X Layer、Conflux eSpace、ApeChain、Morph、ARC、Robinhood 等 13 条主网，另有 BNB Chain 测试网；
 * **非 EVM 链**：TON、TRON、SUI、SOL；
 * 未单列的 EVM 链，大多可用「其他 EVM」发币。
 
 ### 全部功能
 
-从发币到运营的完整工具清单，见 [功能总览](https://docs.gtokentool.com/chuang-jian-dai-bi/gong-neng-zong-lan)。
+从发币到运营的完整工具清单，见 [功能总览](functions.md)。
 
 ### 官方渠道
 

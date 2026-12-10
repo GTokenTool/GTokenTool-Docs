@@ -17,7 +17,7 @@ description: 项目生态持续发力，持币地址数量稳步增加，社区�
 
 ### 1. 连接钱包
 
-打开 [增加持币地址](https://gtokentool.com/increaseAddr)，连接钱包并确认网络。
+打开 [增加持币地址](https://gtokentool.com/increaseAddr?chainId=56)，连接钱包并确认网络。
 
 <figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 

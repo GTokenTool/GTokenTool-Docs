@@ -8,7 +8,7 @@ description: 把多个旧钱包的原生币和代币一次搬到新地址，先�
 
 ## 准备事项
 
-1. 一个 EVM 钱包工具页面：[https://www.gtokentool.com/wallet/migrate](https://www.gtokentool.com/wallet/migrate)。
+1. 一个 EVM 钱包工具页面：[https://www.gtokentool.com/wallet/migrate?chainId=56](https://www.gtokentool.com/wallet/migrate?chainId=56)。
 2. 源钱包私钥，一行一个，可一次搬多个旧钱包。
 3. 目标地址：所有源钱包的资产都汇到这里。
 4. 源钱包只剩代币、没有主币时，准备一个代付 Gas 的钱包。

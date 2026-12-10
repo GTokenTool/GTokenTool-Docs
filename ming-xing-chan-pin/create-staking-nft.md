@@ -21,7 +21,7 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/pledgeNFT](https://www.gtokentool.com/pledgeNFT)，连接钱包并选择网络。
+打开 [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56)，连接钱包并选择网络。
 
 <figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>填写质押 NFT 挖矿参数</p></figcaption></figure>
 
@@ -52,7 +52,7 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 * 用户在 [质押 NFT 列表](https://www.gtokentool.com/miningListnft) 找到矿池，进入后可以一次质押多个 NFT、解押和领取收益。
 * 矿池页会展示参与人数、总质押量、起止时间、总发放量、锁仓时长，以及接受的 NFT 集合和奖励代币。
-* 所有者在 [矿池管理](https://www.gtokentool.com/mining/info) 里可以修改项目名称、简介、社媒链接和锁仓时长；奖励、时长、额度等参数创建后不可修改。
+* 所有者在 [矿池管理](https://www.gtokentool.com/mining/info?chainId=56) 里可以修改项目名称、简介、社媒链接和锁仓时长；奖励、时长、额度等参数创建后不可修改。
 * 质押期间 NFT 由矿池保管，解押时返回同一批 tokenId。
 
 ## 常见问题

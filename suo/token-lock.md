@@ -6,7 +6,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 代币锁是把指定数量的代币放进锁仓合约，在解锁时间之前任何人都不能提前取出。常用于团队份额、社区金库、投资者额度等需要公开承诺的场景。
 
-锁定记录会写在链上，社区可以在区块浏览器上核对。到期后回到 [我的锁定记录](https://www.gtokentool.com/lockrecords) 解锁即可取回。
+锁定记录会写在链上，社区可以在区块浏览器上核对。到期后回到 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56) 解锁即可取回。
 
 
 
@@ -26,7 +26,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/tokenlock](https://www.gtokentool.com/tokenlock)，连接钱包并选择网络。
+打开 [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56)，连接钱包并选择网络。
 
 <figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
@@ -47,11 +47,11 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 <figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>点「确认锁定」，在钱包里完成授权和锁定</p></figcaption></figure>
 
-点 `确认锁定`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条锁。
+点 `确认锁定`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56) 看到这条锁。
 
 ## 结果与注意事项
 
-* 在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 里可以查看锁定中、可解锁、已解锁的数量和解锁时间。
+* 在 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56) 里可以查看锁定中、可解锁、已解锁的数量和解锁时间。
 * 到期后点 `解锁` 取回代币。
 * 未到期时还能：
   * `增加锁的时长`：把解锁时间改到更晚；
@@ -85,7 +85,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 ### Q: 忘记解锁时间怎么办？
 
-**A:** 连接当时锁仓的钱包，打开 [我的锁定记录](https://www.gtokentool.com/lockrecords)，每条记录都会显示解锁时间和当前状态。
+**A:** 连接当时锁仓的钱包，打开 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56)，每条记录都会显示解锁时间和当前状态。
 
 ## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

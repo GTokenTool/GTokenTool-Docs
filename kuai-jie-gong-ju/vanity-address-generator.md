@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: 合约靓号工具：扫 CREATE2 salt，让合约地址带指定前后缀，部署前查看结果
 ---
 
 # 合约靓号工具
@@ -16,7 +16,7 @@ description: https://www.gtokentool.com/
 
 ### 1. 进入工具并连接钱包
 
-打开 [合约靓号工具](https://gtokentool.com/tool/vanity)，连接钱包并确认网络。
+打开 [合约靓号工具](https://gtokentool.com/tool/vanity?chainId=56)，连接钱包并确认网络。
 
 <figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>连接钱包后进入合约靓号工具</p></figcaption></figure>
 

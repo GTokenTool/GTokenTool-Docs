@@ -10,7 +10,7 @@ description: 通过多个中转钱包分批、随机间隔发放启动资金，�
 
 ## 准备事项
 
-1. 一个 EVM 钱包工具页面：[https://www.gtokentool.com/wallet/distribute](https://www.gtokentool.com/wallet/distribute)。
+1. 一个 EVM 钱包工具页面：[https://www.gtokentool.com/wallet/distribute?chainId=56](https://www.gtokentool.com/wallet/distribute?chainId=56)。
 2. 出钱钱包的私钥，钱包里准备足够的 BNB 付转出金额、服务费和每一跳 Gas。
 3. 要接收启动资金的地址。
 4. 中转数量：一般 1–5 个；金额大、想更稳可以多填，但每多一个中转就多一次 Gas 和等待。

@@ -33,7 +33,7 @@ description: 一键卖出总览：FOUR.MEME、PancakeSwap V2、PancakeSwap V3 �
 
 ### 2. 打开一键卖出页面，选择 DEX
 
-打开 [https://www.gtokentool.com/FourSell](https://www.gtokentool.com/FourSell)，确认右上角网络是 **BNB Chain**。页面不需要连接钱包。
+打开 [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56)，确认右上角网络是 **BNB Chain**。页面不需要连接钱包。
 
 <figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>一键卖出页面：右上角确认 BNB Chain</p></figcaption></figure>
 

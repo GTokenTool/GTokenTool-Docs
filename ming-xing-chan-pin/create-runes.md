@@ -27,7 +27,7 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/createInscription](https://www.gtokentool.com/createInscription)，在右上角连接钱包。页面顶部的网络就是本次部署使用的链，切换网络后服务费与可用功能会跟着变化。
+打开 [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56)，在右上角连接钱包。页面顶部的网络就是本次部署使用的链，切换网络后服务费与可用功能会跟着变化。
 
 <figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>填写打新参数</p></figcaption></figure>
 
@@ -64,7 +64,7 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 ## 结果与注意事项
 
 * 每个打新都有自己的详情页，可以直接把链接发给用户参与。
-* 在 [我的打新](https://www.gtokentool.com/createInscription/list) 可以查看已售进度，并随时 `关闭铸造` 或 `开启铸造`。关闭后不再接受新的铸造，已经发出去的代币不受影响。
+* 在 [我的打新](https://www.gtokentool.com/createInscription/list?chainId=56) 可以查看已售进度，并随时 `关闭铸造` 或 `开启铸造`。关闭后不再接受新的铸造，已经发出去的代币不受影响。
 * 全部项目会出现在 [打新列表](https://www.gtokentool.com/fwlist)，用户可以按代币地址搜索。
 
 <figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>在「我的打新」管理铸造状态</p></figcaption></figure>

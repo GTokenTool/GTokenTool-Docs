@@ -26,7 +26,7 @@ GTokenTool 的 V2 加池工具把「建池」和「撤池」放在同一个页�
 
 ### 1. 打开页面并连接钱包
 
-打开：[https://www.gtokentool.com/addliquidity](https://www.gtokentool.com/addliquidity)
+打开：[https://www.gtokentool.com/addliquidity?chainId=56](https://www.gtokentool.com/addliquidity?chainId=56)
 
 在右上角连接钱包，并确认网络是你要加池的那条链。页面顶部有「添加流动性」和「撤除流动性」两个页签。
 

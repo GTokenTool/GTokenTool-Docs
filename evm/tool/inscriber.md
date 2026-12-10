@@ -8,7 +8,7 @@ description: 把文本或十六进制数据写进交易 calldata，单钱包铭�
 
 ## 准备事项
 
-1. 打开铭刻工具：[https://www.gtokentool.com/tool/inscriber](https://www.gtokentool.com/tool/inscriber)，顶栏切到要落数据的网络。
+1. 打开铭刻工具：[https://www.gtokentool.com/tool/inscriber?chainId=56](https://www.gtokentool.com/tool/inscriber?chainId=56)，顶栏切到要落数据的网络。
 2. 准备要写入的内容：普通文本、BSC-20 风格的 JSON，或直接是十六进制 calldata。单条上限 64 KB，内容越长约消耗越多 Gas。
 3. 单钱包铭刻连接钱包即可；多钱包批量需要先用本机钱包保险箱导入或生成钱包。费用只有链上 Gas，不收平台服务费。
 

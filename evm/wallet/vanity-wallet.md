@@ -8,7 +8,7 @@ description: 在浏览器本地扫私钥，生成尾号 8888 这类好记的普�
 
 ## 准备事项
 
-1. 一个 EVM 钱包工具页面：[https://www.gtokentool.com/wallet/vanity](https://www.gtokentool.com/wallet/vanity)。
+1. 一个 EVM 钱包工具页面：[https://www.gtokentool.com/wallet/vanity?chainId=56](https://www.gtokentool.com/wallet/vanity?chainId=56)。
 2. 想好的前缀或后缀。十六进制只有 `0-9` 和 `a-f`，例如 `8888`、`6666`、`abcd`。
 3. 位数越多扫描越慢：3 位约几秒，4 位约半分钟，5 位可能要十几分钟。
 

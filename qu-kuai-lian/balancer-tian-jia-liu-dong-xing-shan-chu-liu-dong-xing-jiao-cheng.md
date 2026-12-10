@@ -8,7 +8,7 @@
 
 #### **1. 准备工作**
 
-* **钱包连接**：确保你已安装 Web3 钱包（如 [MetaMask](../fu-zhu-xin-xi/metamask-installation.md)、WalletConnect），并连接到 Balancer 支持的区块链网络（如 [Ethereum、Arbitrum](../../evm/start/duo-lian-yi-jian-fa-bi.md)、[Polygon](polygon-shi-shen-me-polygon-qu-zhong-xin-hua-shen-me-yi-si.md) 等）。
+* **钱包连接**：确保你已安装 Web3 钱包（如 [MetaMask](../fu-zhu-xin-xi/metamask-installation.md)、WalletConnect），并连接到 Balancer 支持的区块链网络（如 [Ethereum、Arbitrum](../evm/start/duo-lian-zhi-chi.md)、[Polygon](polygon-shi-shen-me-polygon-qu-zhong-xin-hua-shen-me-yi-si.md) 等）。
 * **资金准备**：准备好要存入[流动性池](../qu-zhong-xin-hua-jiao-yi/create-liquidity.md)的代币。Balancer 支持 **加权池**（不同代币权重不同）和 **稳定池**（如稳定币池），需按池要求的比例存入代币。
 
 ***

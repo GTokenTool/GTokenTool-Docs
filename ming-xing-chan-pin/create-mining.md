@@ -23,7 +23,7 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 
 ### 1. 连接钱包并选择网络
 
-打开 [https://www.gtokentool.com/mining](https://www.gtokentool.com/mining)，连接钱包并选择网络。部署费按当前网络显示。
+打开 [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56)，连接钱包并选择网络。部署费按当前网络显示。
 
 <figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>填写挖矿参数</p></figcaption></figure>
 
@@ -58,7 +58,7 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 
 <figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>用户质押与领取收益</p></figcaption></figure>
 
-* 所有者在 [矿池管理](https://www.gtokentool.com/mining/info) 里可以：
+* 所有者在 [矿池管理](https://www.gtokentool.com/mining/info?chainId=56) 里可以：
   * 修改项目名称、简介、官网、Telegram、Twitter、YouTube，质押页会展示这些信息；
   * 修改锁仓时长，修改后从用户最后一次质押开始计算；
   * 查看质押量、奖励余额等链上信息。

@@ -15,7 +15,7 @@ description: 完全免费，高效便捷的一站式工具，支持同时查询�
 
 ### 1. 粘贴地址并选择查询对象
 
-打开 [批量检查余额](https://gtokentool.com/batchCheckBalance)，把地址粘贴到列表里，支持换行、逗号、分号或空格分隔，重复地址会自动去重。代币地址留空就是查原生币。
+打开 [批量检查余额](https://gtokentool.com/batchCheckBalance?chainId=56)，把地址粘贴到列表里，支持换行、逗号、分号或空格分隔，重复地址会自动去重。代币地址留空就是查原生币。
 
 <figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>粘贴地址，确认有效数量；代币地址可留空</p></figcaption></figure>
 

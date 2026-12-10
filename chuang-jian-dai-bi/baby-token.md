@@ -20,7 +20,7 @@ description: 持币分红代币：交易税兑换成分红币按持仓发放，B
 
 ### 1. 选择网络并连接钱包
 
-打开发币页 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，在顶部网络菜单里选择网络，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
+打开发币页 [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56)，在顶部网络菜单里选择网络，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
 
 <figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>在顶部网络菜单里选择网络</p></figcaption></figure>
 

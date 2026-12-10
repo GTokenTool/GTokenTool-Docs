@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: GTokenTool 服务条款：使用平台工具前请先阅读
 ---
 
 # 服务条款

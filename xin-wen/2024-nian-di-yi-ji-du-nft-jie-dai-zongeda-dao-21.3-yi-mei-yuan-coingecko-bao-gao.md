@@ -1,5 +1,5 @@
 ---
-description: https://www.gtokentool.com/
+description: 2024 年第一季度 NFT 借贷市场报告：总规模达 21.3 亿美元（CoinGecko）
 ---
 
 # 2024 年第一季度 NFT 借贷总额达到 21.3 亿美元 — CoinGecko 报告
