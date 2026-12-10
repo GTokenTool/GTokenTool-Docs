@@ -29,3 +29,5 @@ redirects:
   chuang-jian-dai-bi/cfx: evm/start/duo-lian-zhi-chi.md
   chuang-jian-dai-bi/biao-zhun-dai-bi/cfx: evm/start/duo-lian-zhi-chi.md
   chuang-jian-dai-bi/erc314-token: chuang-jian-dai-bi/dai-bi-lei-xing.md
+  evm/site: evm/site/create-site.md
+  evm/site/my-sites: evm/site/create-site.md

@@ -74,9 +74,7 @@
   * [NFT 铸造](ming-xing-chan-pin/nft-minting.md)
   * [NFT 发售](ming-xing-chan-pin/nft-sale.md)
   * [创建质押 NFT 挖矿](ming-xing-chan-pin/create-staking-nft.md)
-* [官网](evm/site/README.md)
   * [创建官网](evm/site/create-site.md)
-  * [我的官网](evm/site/my-sites.md)
 
 ## Solana
 
