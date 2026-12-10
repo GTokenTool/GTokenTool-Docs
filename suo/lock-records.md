@@ -18,7 +18,7 @@ description: 查看钱包创建过的代币锁与 LP 锁：解锁、延长锁期
 
 打开 [https://www.gtokentool.com/lockrecords](https://www.gtokentool.com/lockrecords)，连接创建锁时的钱包，并选择对应网络。
 
-<figure><img src="../.gitbook/assets/mx-lockrecords.png" alt=""><figcaption><p>我的锁定记录</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock-records-list.png" alt=""><figcaption><p>我的锁定记录</p></figcaption></figure>
 
 列表会同时显示代币锁和 LP 锁，包含记录编号、类型、代币或 LP 地址、锁名称、锁定量、已解锁数量、解锁时间和状态。
 
@@ -35,6 +35,9 @@ description: 查看钱包创建过的代币锁与 LP 锁：解锁、延长锁期
 还没到期时不会出现解锁入口，合约也不支持提前解锁。
 
 ### 4. 延长锁期
+
+<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>点「增加锁的时长」后填写更晚的解锁时间</p></figcaption></figure>
+
 
 在记录右侧点 `增加锁的时长`，选一个比当前解锁时间更晚的时间。确认后，锁定量保持不变，只把解锁时间往后延。
 

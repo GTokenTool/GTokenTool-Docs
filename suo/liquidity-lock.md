@@ -28,6 +28,8 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 如果你是从代币控制台的流动性入口进来的，页面会自动预填当前池子的 LP 代币地址，可以直接跳到第 3 步。
 
+<figure><img src="../.gitbook/assets/lock-connect.png" alt=""><figcaption><p>右上角连接钱包并确认网络</p></figcaption></figure>
+
 ### 2. 解析 LP 代币地址
 
 * **DEX 路由**：选择创建流动性时用的 DEX，例如 PancakeSwap V2。
@@ -56,6 +58,8 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 * 到期后点 `解锁` 取回 LP 代币。
 * 未到期时可以 `增加锁的时长` 或 `加锁量`；合约不支持减少锁定量。
 * 锁仓不影响交易，用户仍可正常买卖，只是池子的流动性在解锁前无法被撤走。
+
+<figure><img src="../.gitbook/assets/lock-records-list.png" alt=""><figcaption><p>创建后可在「我的锁定记录」查看</p></figcaption></figure>
 
 ## 常见问题
 

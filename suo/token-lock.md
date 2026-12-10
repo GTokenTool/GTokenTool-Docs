@@ -28,6 +28,8 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 打开 [https://www.gtokentool.com/tokenlock](https://www.gtokentool.com/tokenlock)，连接钱包并选择网络。
 
+<figure><img src="../.gitbook/assets/lock-connect.png" alt=""><figcaption><p>右上角连接钱包并确认网络</p></figcaption></figure>
+
 ### 2. 填写锁定信息
 
 * **代币地址**：要锁定的 ERC-20 代币合约地址。填入后会读取代币名称、简称、精度和钱包余额。
@@ -52,6 +54,8 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
   * `加锁量`：追加代币。合约只支持增加锁定量，不支持减少。
 
 更完整的操作说明见 [我的锁定记录：解锁、延期与加锁](lock-records.md)。
+
+<figure><img src="../.gitbook/assets/lock-records-list.png" alt=""><figcaption><p>创建后可在「我的锁定记录」查看</p></figcaption></figure>
 
 ## 常见问题
 
