@@ -26,21 +26,29 @@ description: 在任意 EVM 链上创建代币：字节码直接由钱包部署�
 ### 1. 打开页面并连接钱包
 
 打开 [token.gtokentool.com](https://token.gtokentool.com/)，点击右上角「连接钱包」，在钱包里切换到要部署的网络。页面顶部的「当前网络」会显示钱包所在网络。
+<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>连接钱包后顶部显示地址，FEE 和当前网络在创建区上方</p></figcaption></figure>
+
 
 ### 2. 选择代币模式
 
 - **标准代币**：只有名称、符号、精度、总量和所有者，合约干净。
 - **纯手续费代币**：在标准代币基础上增加营销税、销毁税和营销钱包。
+<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>选「纯手续费代币」会多出营销税、销毁税和营销钱包</p></figcaption></figure>
+
 
 ### 3. 填写代币信息
 
 依次填写代币名称、符号、精度、供应总量和管理员地址。选择纯手续费代币时，再填写营销税、销毁税和接收税款的营销钱包。
 
 「开源参数」默认收起，需要一并设置时再展开填写。
+<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>填写代币名称、符号、精度、总量和管理员地址</p></figcaption></figure>
+
 
 ### 4. 核对费用并部署
 
 页面会在 FEE 区域显示本次部署费用，链上 Gas 另付。确认信息后点「创建代币」，在钱包弹窗里核对网络和金额，再确认交易。
+<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>部署后可在「代币工具」里放弃合约所有权</p></figcaption></figure>
+
 
 ## 部署完成后
 
@@ -49,6 +57,14 @@ description: 在任意 EVM 链上创建代币：字节码直接由钱包部署�
 3. 需要行情工具显示图标，按 [代币怎么上头像 logo](../dai-bi-zen-me-shang-tou-xiang-logo.md) 提交资料。
 4. 页面下方的「代币工具」填入代币地址，可以放弃该合约的所有权。
 5. 需要交易时先创建流动性，见 [流动性与兑换](../evm/liquidity/README.md)。
+
+## 结果与注意事项
+
+* 页面给出交易后，在目标网络的区块浏览器查到合约地址即部署完成。
+* FEE 是平台部署费，链上 Gas 由网络另收；不同链的 FEE 以页面显示为准。
+* 名称、符号、精度、总量写入合约后不能修改。
+* 放弃所有权不可撤销，确认不再修改后再操作。
+* 发币只是第一步，交易前还需要自己建池、添加流动性。
 
 ## 常见问题
 
