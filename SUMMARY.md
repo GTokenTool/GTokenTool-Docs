@@ -1,6 +1,6 @@
 # Table of contents
 
-## <i class="fa-book-open">:book-open:</i> 入门
+## 入门
 
 * [GTokenTool 品牌介绍](README.md)
 * [功能总览](functions.md)
@@ -8,7 +8,7 @@
 * [新人发币 100 问：打破壁垒，避开坑](questions.md)
 * [联系我们](lian-xi-wo-men.md)
 
-## <i class="fa-ethereum">:ethereum:</i> BNB Chain 与 EVM 链
+## BNB Chain 与 EVM 链
 
 * [开始使用](evm/start/README.md)
   * [小狐狸 MetaMask 钱包安装教程](fu-zhu-xin-xi/metamask-installation.md)
@@ -82,7 +82,7 @@
   * [完成预售](yu-shou/wan-cheng-yu-shou.md)
   * [取消预售](yu-shou/qu-xiao-yu-shou.md)
 
-## <i class="fa-circle-nodes">:circle-nodes:</i> Solana
+## Solana
 
 * [符文](solana/rune/README.md)
 * [Solana预售创建](solana/rune/pre-sale-creation.md)
@@ -170,7 +170,7 @@
 * [Solana 优先级费用](solana/solana-basic-knowledge/solana-priority-cost.md)
 * [Jito 捆绑包](solana/solana-basic-knowledge/jito-bundle.md)
 
-## <i class="fa-bolt">:bolt:</i> Tron
+## Tron
 
 * [SUNswap添加流动性教程](tron/sunswap-tian-jia-liu-dong-xing-jiao-cheng.md)
 * [波宝TronLink钱包安装教程](tron/tronlink.md)
@@ -181,7 +181,7 @@
 * [Tron能量租赁教程](tron/tron-neng-liang-zu-ling-jiao-cheng.md)
 * [代币开源](tron/dai-bi-kai-yuan.md)
 
-## <i class="fa-telegram">:telegram:</i> TON
+## TON
 
 * [TON 代币教程](ton-jiao-cheng/dai-bi/README.md)
 * [Ton链一键发币教程](ton-jiao-cheng/ton-lian-yi-jian-fa-bi-jiao-cheng.md)
@@ -201,7 +201,7 @@
 * [TON领取测试币教程](ton-jiao-cheng/ton-ling-qu-ce-shi-bi-jiao-cheng.md)
 * [TON锁池平台TonRaffles使用教程](ton-jiao-cheng/ton-suo-chi-ping-tai-tonraffles-shi-yong-jiao-cheng.md)
 
-## <i class="fa-cube">:cube:</i> Sui
+## Sui
 
 * [代币管理](sui/token-management/README.md)
 * [Sui链代币创建教程](sui/token-creation.md)
@@ -228,7 +228,7 @@
 * [Sui Wallet钱包安装使用教程](sui/sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)
 * [Sui链的组成部分有哪些](sui/sui-lian-de-zu-cheng-bu-fen-you-na-xie.md)
 
-## <i class="fa-cc-visa">:cc-visa:</i> SVMBNB
+## SVMBNB
 
 * [svmBNB适配钱包安装与使用](soon-svmbnb/svmbnb-shi-pei-qian-bao-an-zhuang-yu-shi-yong.md)
 * [svmBNB一键创建代币教程](soon-svmbnb/svmbnb-yi-jian-chuang-jian-dai-bi-jiao-cheng.md)
@@ -238,7 +238,7 @@
 * [节点的使用](kun-bang-jie-dian-zu-jie/jie-dian-de-shi-yong.md)
 * [币安捆绑服务使用对接教程](kun-bang-jie-dian-zu-jie/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-cheng.md)
 
-## <i class="fa-circle-info">:circle-info:</i> 辅助信息
+## 辅助信息
 
 * [代币怎么上头像 logo？](dai-bi-zen-me-shang-tou-xiang-logo.md)
 * [域名解析教程](yu-ming-jie-xi-jiao-cheng.md)
@@ -249,7 +249,7 @@
 * [常见术语表](fu-zhu-xin-xi/glossary.md)
 * [合约开源（EVM）](chuang-jian-dai-bi/open-source.md)
 
-## <i class="fa-book">:book:</i> 科普文章（归档）
+## 科普文章（归档）
 
 * [币圈散户如何防止被割韭菜？](qu-kuai-lian/bi-quan-san-hu-ru-he-fang-zhi-bei-ge-jiu-cai.md)
 * [什么是闪电网络？闪电网络是如何工作的？](qu-kuai-lian/shen-me-shi-shan-dian-wang-luo-shan-dian-wang-luo-shi-ru-he-gong-zuo-de.md)
@@ -816,7 +816,7 @@
 * [什么是BNB销毁？一文搞懂币安币BNB销毁机制](qu-kuai-lian/shen-me-shi-bnb-xiao-hui-yi-wen-gao-dong-bi-an-bi-bnb-xiao-hui-ji-zhi.md)
 * [ton 钱包如何不验证使用？](qu-kuai-lian/ton-qian-bao-ru-he-bu-yan-zheng-shi-yong.md)
 
-## <i class="fa-ellipsis">:ellipsis:</i> 更多
+## 更多
 
 * [新闻](xin-wen/README.md)
 * [区块链科普](qu-kuai-lian/README.md)
