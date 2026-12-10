@@ -14,41 +14,23 @@ description: 将多个钱包地址中的 BNB 或 BEP20 代币，一键批量汇�
 
 ## 操作步骤
 
+### 1. 填写归集设置
 
+打开 [批量归集](https://gtokentool.com/collection)，代币地址留空就是归集原生币；填「归集到」的目标地址，「每个钱包转多少」留空表示留够 Gas 后全部转走。
 
-### 1. 连接钱包
+<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>代币地址、归集目标与每个钱包的数量</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-batch-collection-1.png" alt=""><figcaption><p>导入来源钱包</p></figcaption></figure>
+### 2. 导入来源钱包
 
-批量归集：[https://www.gtokentool.com/collection](https://www.gtokentool.com/collection)
+每个钱包一行私钥，或逗号/空格分隔。私钥只在页面内存里用于本地签名，不上传、不落盘；导入后会列出识别到的钱包和余额。
 
-进入页面后，选择币安链并点击连接钱包。这里我用测试网演示。
+<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>导入后显示识别到的钱包与余额</p></figcaption></figure>
 
-### 2. 输入代币地址
+### 3. 开始归集并在钱包确认
 
-<figure><img src="../.gitbook/assets/batch-batch-collection-2.png" alt=""><figcaption><p>填写目标地址</p></figcaption></figure>
+核对目标地址和钱包数量，点「开始归集」；每个钱包自己付 Gas，余额不够的会被跳过并说明原因。
 
-输入代币地址，不填默认归集BNB。
-
-### 3. 输入归集地址
-
-<figure><img src="../.gitbook/assets/batch-batch-collection-3.png" alt=""><figcaption><p>核对并执行归集</p></figcaption></figure>
-
-输入归集地址，将代币或BNB归集到指定地址。
-
-### 4. 导入钱包
-
-导入成功后，下面可以看到导入钱包的余额以及代币数量。
-
-### 5. 输入归集数量
-
-输入要归集的数量，不填默认归集全部。
-
-### 6. 点击“归集”
-
-确认无误后，点击”归集“。
-
-然后会弹出成功提示，点击“刷新”可以获取最新余额。
+<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>核对后开始归集</p></figcaption></figure>
 
 ## 结果与注意事项
 

@@ -14,28 +14,29 @@ description: 代币持有者快速筛选快照，数据参考，更好的进行�
 
 ## 操作步骤
 
+### 1. 连接主网并填写代币
 
-### 1. 连接主网 <a href="#id-1.-lian-jie-zhu-wang" id="id-1.-lian-jie-zhu-wang"></a>
+打开 [代币快照](https://gtokentool.com/tool/snapshot)，连接钱包，填入要快照的代币合约地址；需要按历史区块快照时再填区块号。
 
-<figure><img src="../.gitbook/assets/batch-batch-snapshot-1.png" alt=""><figcaption><p>填写代币与区块</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>填写代币地址，区块号可选</p></figcaption></figure>
 
-进入[代币快照](https://www.gtokentool.com/tool?current=6)页面，选择 Main 网络节点，无需连接钱包。
+### 2. 点「查询」
 
-### 2. 输入代币地址
+查询会读取持币地址与余额，结果在下方列表里显示。
 
-<figure><img src="../.gitbook/assets/batch-batch-snapshot-2.png" alt=""><figcaption><p>执行快照</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>查询结果：持币地址与余额</p></figcaption></figure>
 
-### 3. 点击“查询”
+### 3. 筛选名单
 
-<figure><img src="../.gitbook/assets/batch-batch-snapshot-3.png" alt=""><figcaption><p>导出持币名单</p></figcaption></figure>
+按持仓数量、地址等条件筛选，去掉不需要的地址。
 
-点击“`查询`”后，会显示代币的简称以及历史持币人数。
+<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>筛选持币名单</p></figcaption></figure>
 
-### 4. 快照数据筛选
+### 4. 立即快照并导出
 
-### 5. 点击“立即快照”
+确认名单后点「立即快照」，可导出表格用于后续空投或分红。
 
-点击后会下载筛选好的数据的EXCEL文件。
+<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>立即快照并导出名单</p></figcaption></figure>
 
 ## 结果与注意事项
 

@@ -13,38 +13,21 @@ description: 完全免费，高效便捷的一站式工具，支持同时查询�
 
 ## 操作步骤
 
+### 1. 粘贴地址并选择查询对象
 
-### 1. 连接钱包
+打开 [批量检查余额](https://gtokentool.com/batchCheckBalance)，把地址粘贴到列表里，支持换行、逗号、分号或空格分隔，重复地址会自动去重。代币地址留空就是查原生币。
 
-<figure><img src="../.gitbook/assets/batch-batch-check-balance-1.png" alt=""><figcaption><p>粘贴地址列表</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>粘贴地址，确认有效数量；代币地址可留空</p></figcaption></figure>
 
-批量检查钱包余额：[https://www.gtokentool.com/batchCheckBalance](https://www.gtokentool.com/batchCheckBalance)
+### 2. 点「查询余额」
 
-进入页面后，选择币安链并点击连接钱包。
+一批地址走一次批量请求，结果会列出每个地址的原生币或代币余额。
 
-### 2. 选择公链
+<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>查询结果：地址、余额与总计</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-batch-check-balance-2.png" alt=""><figcaption><p>开始查询</p></figcaption></figure>
+### 3. 导出或继续操作
 
-这里选择BSC，不同的链选择对应的公链。
-
-### 3. 输入RPC节点
-
-<figure><img src="../.gitbook/assets/batch-batch-check-balance-3.png" alt=""><figcaption><p>查看/导出余额</p></figcaption></figure>
-
-默认使用我们提供的节点，若有自己的节点可以自行更换。
-
-### 4. 输入代币地址
-
-输入要查询的代币地址，不填默认查询BNB余额。
-
-### 5. 输入钱包地址
-
-输入包含要查询代币的钱包地址，一行一个。
-
-### 6. 点击“查询”
-
-点击“查询”后，下方会显示对应钱包里的代币余额。
+结果可以导出成表格，也可以直接带去批量转账继续分发。
 
 ## 结果与注意事项
 

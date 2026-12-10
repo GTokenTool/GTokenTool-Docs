@@ -14,46 +14,21 @@ description: https://www.gtokentool.com/
 
 ## 操作步骤
 
+### 1. 进入工具并连接钱包
 
-### 1. 连接钱包
+打开 [合约靓号工具](https://gtokentool.com/tool/vanity)，连接钱包并确认网络。
 
-<figure><img src="../.gitbook/assets/batch-batch-vanity-1.png" alt=""><figcaption><p>填写靓号条件</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>连接钱包后进入合约靓号工具</p></figcaption></figure>
 
-进入页面：[https://gtokentool.com/tool](https://gtokentool.com/tool)，点击右上角，连接小狐狸钱包，并切换到主网。
+### 2. 设置前后缀并扫描
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+填写想要的地址前缀或后缀，点开始扫描；扫描在本地计算，不收费。
 
-### 2. 切换页面
+<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>设置靓号条件并扫描</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-batch-vanity-2.png" alt=""><figcaption><p>扫描地址</p></figcaption></figure>
+### 3. 复制 Bytecode 部署
 
-点击 “合约靓号工具” 切换页面。
-
-### 3. 复制Bytecode
-
-<figure><img src="../.gitbook/assets/batch-batch-vanity-3.png" alt=""><figcaption><p>复制结果</p></figcaption></figure>
-
-进入这个页面：[https://remix.ethereum.org/#lang=en\&optimize=true\&runs=200\&evmVersion=null\&version=soljson-v0.8.25+commit.b61c2a91.js](https://remix.ethereum.org/#lang=en\&optimize=true\&runs=200\&evmVersion=null\&version=soljson-v0.8.25+commit.b61c2a91.js) 复制Bytecode
-
-在此处粘贴输入，点击 “`提交`” 按钮。
-
-### 4. 完成
-
-点击 “`确认创建`”，在小狐狸上支付gas费点击“`确认`”，就完成了。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
-
-* **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
-* **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
-* **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
-
-> 风险提示与免责声明
->
-> GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
->
-> 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+扫到满意地址后复制页面给出的 Bytecode，到部署工具里使用（部署仍需付 Gas）。
 
 ## 结果与注意事项
 

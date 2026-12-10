@@ -15,38 +15,23 @@ description: 项目生态持续发力，持币地址数量稳步增加，社区�
 
 ## 操作步骤
 
-
 ### 1. 连接钱包
 
-<figure><img src="../.gitbook/assets/batch-batch-increase-holders-1.png" alt=""><figcaption><p>填写代币与数量</p></figcaption></figure>
+打开 [增加持币地址](https://gtokentool.com/increaseAddr)，连接钱包并确认网络。
 
-进入页面：[https://gtokentool.com/increaseAddr](https://gtokentool.com/increaseAddr)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+### 2. 填写代币与数量
 
-### 2. 输入配置信息
+填写代币地址、每个地址发放数量、要生成的地址数量；一笔最多 200 个地址，超出自动分批。
 
-<figure><img src="../.gitbook/assets/batch-batch-increase-holders-2.png" alt=""><figcaption><p>设置地址数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>填写代币、每地址数量和地址总数</p></figcaption></figure>
 
-假设我们增加20个持币地址，输入如下：
+### 3. 核对服务费并发送
 
-* 代币地址：0x0b29b9959e315e68c007b2cc376ea16f3c850951
-* 单地址发放数量：120
-* 总发放多少地址：30
+服务费按批收取，核对后点发送，在钱包里确认。
 
-输入完成后，下方会显示总分配代币数量和预估总费用。
-
-{% hint style="warning" %}
-若提示“增加持币地址失败”，请优先查看钱包中代币数量和BNB余额是否充足。
-{% endhint %}
-
-### 3. 完成
-
-<figure><img src="../.gitbook/assets/batch-batch-increase-holders-3.png" alt=""><figcaption><p>核对服务费并执行</p></figcaption></figure>
-
-点击 “`增加持币地址`” 按钮，会弹出两次钱包确认，第一次授权代币支出上限，第二次确认交易。在小狐狸上支付gas费点击“`确认`”，就完成了。
-
-（注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>核对服务费后发送</p></figcaption></figure>
 
 ## 结果与注意事项
 

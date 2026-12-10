@@ -11,24 +11,17 @@ description: https://www.gtokentool.com/
 
 ## 操作步骤
 
+### 1. 进入工具并选择图片
 
-### 1. 进入页面
+打开 [批量上传图片](https://gtokentool.com/tool/upload)，点上传选择本地图片，支持常见图片格式。
 
-<figure><img src="../.gitbook/assets/batch-batch-upload-images-1.png" alt=""><figcaption><p>打开上传工具</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>批量上传图片工具</p></figcaption></figure>
 
-进入页面：[https://gtokentool.com/tool](https://gtokentool.com/tool) ，点击 “批量上传图片” 切换页面。
+### 2. 上传并复制链接
 
-### 2. 上传图片
+图片上传完成后会返回可直接写进合约的链接，逐条复制使用。
 
-<figure><img src="../.gitbook/assets/batch-batch-upload-images-2.png" alt=""><figcaption><p>上传图片</p></figcaption></figure>
-
-假设我们上传两张GTokenTool 标志图片，先点击上传--->选择图片，如下：
-
-### 3. 完成
-
-<figure><img src="../.gitbook/assets/batch-batch-upload-images-3.png" alt=""><figcaption><p>复制图片链接</p></figcaption></figure>
-
-点击 “批量上传图片” 按钮，就完成了。
+<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>上传完成后复制图片链接</p></figcaption></figure>
 
 ## 结果与注意事项
 

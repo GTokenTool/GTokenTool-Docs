@@ -15,35 +15,23 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 ## 操作步骤
 
+### 1. 连接钱包并填写 NFT 合约
 
-### 1. 连接钱包
+打开 [批量发送 NFT](https://gtokentool.com/sendernft)，连接钱包，填入要发送的 ERC-721 合约地址。
 
-<figure><img src="../.gitbook/assets/batch-batch-sendernft-1.png" alt=""><figcaption><p>填写 NFT 合约</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>填写 NFT 合约地址</p></figcaption></figure>
 
-进入页面：[https://gtokentool.com/sendernft ](https://gtokentool.com/sendernft)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+### 2. 授权并填写接收地址
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+先把该 NFT 合约的转账权限授权给批量工具合约（只需一次），再按「接收地址,TokenID」逐行填写，一批最多 200 条。
 
-### 2. 输入转账信息
+<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>填写接收地址与 TokenID</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-batch-sendernft-2.png" alt=""><figcaption><p>填写地址与 tokenId</p></figcaption></figure>
+### 3. 核对并发送
 
-假设我们给两个地址发送NFT，输入如下：
+核对服务费后点发送，在钱包里确认交易。
 
-* NFT地址：0xC9745672A752Db64E6352e679D18AD88C9D220e5
-* 收款地址和TokenID（逗号分隔）：
-* 0x13FC5BD0A0ee0E1DD30176b833D436B95c9E2cD2,1
-* 0x697FfC45A1bF65ca69601F06743219E86B94B0B1,2
-
-（注：不明白可以点击右下角 “查看例子”）
-
-### 3. 完成
-
-<figure><img src="../.gitbook/assets/batch-batch-sendernft-3.png" alt=""><figcaption><p>确认并发送</p></figcaption></figure>
-
-输入完成后，确认无误再点击 “`发送`” 按钮。
-
-弹出钱包后，在小狐狸上支付gas费（确认），就完成了。
+<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>核对后发送</p></figcaption></figure>
 
 ## 结果与注意事项
 

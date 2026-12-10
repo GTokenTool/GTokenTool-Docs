@@ -15,47 +15,23 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 ## 操作步骤
 
-
 ### 1. 连接钱包
 
-<figure><img src="../.gitbook/assets/batch-batch-sendertoken-1.png" alt=""><figcaption><p>选择空投对象</p></figcaption></figure>
+打开 [批量空投](https://gtokentool.com/sendertoken)，连接钱包并确认网络。
 
-进入GTokenTool批量转账页面：[https://gtokentool.com/sendertoken](https://gtokentool.com/sendertoken)，点击右上角，连接小狐狸钱包，并切换到主网。
+<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>连接钱包并确认网络</p></figcaption></figure>
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+### 2. 填写空投对象和名单
 
-### 2. 输入转账信息
+代币地址留空就是空投原生币；填 ERC-20 地址会先按总额授权一次。地址和金额可以上传 CSV/TXT，也可以直接粘贴，一行一条。
 
-<figure><img src="../.gitbook/assets/batch-batch-sendertoken-2.png" alt=""><figcaption><p>填写地址与金额</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>填好地址与金额，右侧会显示有效条数</p></figcaption></figure>
 
-假设我们给三个地址发送不同数量的代币，输入如下：
+### 3. 核对服务费并发送
 
-* 代币地址：BNB
-* 收款地址和数量（逗号分隔）：
-* 0x13FC5BD0A0ee0E1DD30176b833D436B95c9E2cD2,0.01
-* 0x697FfC45A1bF65ca69601F06743219E86B94B0B1,0.02
-* 0xAb8dF92b986b91A4964339BD044849DFfEA71AA8,0.03
+超过 200 个地址会自动分批，服务费按批收取；核对金额后点发送，在钱包里逐批确认。
 
-（不明白可以点击右下角 “查看例子”）
-
-### 3. 完成
-
-<figure><img src="../.gitbook/assets/batch-batch-sendertoken-3.png" alt=""><figcaption><p>核对费用并提交</p></figcaption></figure>
-
-输入完成后，点击 “`下一步`” 按钮。
-
-确认无误后，点击 “`发送`” 按钮，在小狐狸上支付gas费，就完成了。
-
-（注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
-
-### 优势
-
-| **特性** | **传统手动转账** | **GTokenTool 批量转账** |
-| ------ | ---------- | ------------------- |
-| 效率     | 极低（一个一个转）  | 极高（一键分发数千人）         |
-| 错误率    | 高（手动复制易出错） | 低（系统自动核验地址）         |
-| 成本     | 费时费力       | 节省时间与人力成本           |
-| 门槛     | 需要耐心       | 零代码基础，小白即用          |
+<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>核对服务费后发送</p></figcaption></figure>
 
 ## 结果与注意事项
 
