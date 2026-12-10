@@ -1,82 +1,103 @@
 ---
-description: 在Uniswap V3添加/移除流动性
+description: 在 Uniswap V3 集中流动性里添加或移除仓位，设置费率与价格区间。
 ---
 
-# Uniswap V3添加/移除流动性教程？
+# Uniswap V3 添加 / 移除流动性教程
 
-Uniswap v3 通过「集中流动性」功能，允许 LP（流动性提供者） 为特定的价格区间提供流动性，并将不同用户对同一交易对提供的流动性汇总到一个池子里（形成一条综合曲线）供用户交易，从而提高资金利用率。
+Uniswap V3 使用「集中流动性」：你可以只在某个价格区间内提供流动性，资金效率比 V2 高，但价格走出区间后会停止赚手续费。带分红、转账税等机制的代币只能加 V2，不要加 V3。
 
-## Uniswap V3添加流动性
+## 准备事项
 
-### 1. 添加代币设置手续费
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），并切换到对应网络。
+2. 钱包里准备原生币支付 Gas，以及要加池的两种代币。
+3. 确认交易对、费率档位和价格区间。
+4. 带机制的代币（分红、转账税等）不要在 V3 加池。
 
-点击「资金池」-「+ New Position」，选择要添加的代币并设置手续费费率。0.05% 适合稳定币交易对，0.3% 适合常规资产交易对，1% 适合小众资产交易对。
+## 操作步骤
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption></figcaption></figure>
+### 1. 打开资金池，新建仓位
 
-### 2. 设置价格区间
+点「资金池」→「+ New Position」，选择两个代币。
 
-Min Price 是最低价，Max Price 是最高价，Current Price 是当前该资金池中的成交价（即当前汇率）。根据自己想要提供流动性的价格区间设置对应的 Min Price 和 Max Price 即可。
+<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>新建 V3 仓位</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption></figcaption></figure>
+### 2. 选择手续费费率
 
-### 3. 设置要投入的代币数量
+0.05% 适合稳定币对，0.3% 适合常规资产，1% 适合小众资产。费率越高，单笔手续费收入越高，但成交可能更少。
 
-如果你是第一次提供某币种的流动性，则需要先对该币种进行授权。图中以 USDT 为例，点击「Approve USDT」进行授权，授权成功后再点击「Add」进入下一步。
+### 3. 设置价格区间
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption></figcaption></figure>
+Min Price 是最低价，Max Price 是最高价，Current Price 是当前成交价。价格区间越窄，资金效率越高，但越容易走出区间停止赚费。
 
-### 4. 添加流动性
+<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>设置价格区间</p></figcaption></figure>
 
-再次点击「Add」确认提供流动性，当交易发出后需要等待处理。成功后，即可在 Uniswap 的资金池页面看到添加的流动性。
+### 4. 输入数量并授权
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption></figcaption></figure>
+第一次提供某币种流动性需要先授权。以 USDT 为例，点「Approve USDT」，授权成功后再点「Add」。
 
-### 5. 查看添加流动性信息
+<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>授权并输入数量</p></figcaption></figure>
 
-点击「In range」即可查看在 Uniswap v3 存入流动性获取的 NFT（即流动性凭证），该 NFT 是一张动态的图片，展示了交易对、手续费率、ID 和价格区间等信息。
+### 5. 确认添加
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption></figcaption></figure>
+再次点「Add」确认，等待交易上链。成功后可以在资金池页面看到仓位。
 
-## Uniswap V3移除流动性
+<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>确认添加流动性</p></figcaption></figure>
 
-### 1. 找到上面添加的流动性
+### 6. 查看仓位凭证
 
-在 DApp 浏览页面找到并打开 Uniswap，切换至资金池页面。接着点击「Remove Liquidity」，输入要退出流动性的资金数额，如果要全部退出，点击「Max」即可，然后点击「Remove」。
+点「In range」可以查看代表该仓位的 NFT。它会显示交易对、费率、ID 和价格区间。
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>V3 仓位 NFT</p></figcaption></figure>
 
-### 2. 移除流动性
+### 7. 移除流动性
 
-在弹出的流动性移除详情页中再次点击「Remove」-「确认」，交易发出后需要等待处理。成功后，即可在 Uniswap 的资金池页面看到提示。回到 imToken 资产页面也会看到同步更新的资产数额。
+在资金池页面点「Remove Liquidity」，输入要撤出的数量；全部撤出点 `Max`，再点「Remove」。
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>移除流动性</p></figcaption></figure>
 
-流动性移除后，LP 仍能在 Uniswap 和 imToken 看到代表仓位的 NFT，但此时该仓位会在 Uniswap 上显示为 Inactive（非活跃）的状态。
+再次确认后等待上链。撤出后仓位 NFT 仍会保留，但在 Uniswap 上会显示为 Inactive（非活跃）。
 
-## Uniswap V3资金池的特点：
+<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>确认移除</p></figcaption></figure>
 
-**1、V3池子不支持分红合约**\
-和V2相比，V3不支持LP分红、持币分红等复杂的分红合约，只能支持标准合约。如果您在 GTokenTool 创建的是分红合约，必须在V2添加流动性，以确保功能的稳定运行，不能在V3加池。
+## 结果与注意事项
 
-**2、V3锁池麻烦**\
-很多人习惯通过 Pinksales 等平台锁池，一次锁个三年、五年的。但是V3的池子是无法这样锁的，至少在粉红平台并不支持，需要注意。
+* V3 仓位是一个 NFT，代表你在某个价格区间的流动性；撤出后 NFT 仍可能保留，但状态变为非活跃。
+* V3 不支持 LP 分红、持币分红等复杂合约，只支持标准币；带机制的代币必须加 V2。
+* 价格走出区间后仓位停止赚手续费，可能只剩单边资产，需要主动调整区间。
+* V3 池子不容易像 V2 那样在第三方锁仓平台锁定，做长期流动性承诺前先确认。
+* Arbitrum 上 Uniswap 只有 V3；需要 V2 机制时用 SushiSwap V2。
 
-**3、Arb链不支持Uniswap V2**\
-目前，Uniswap只在Arb链上部署V3合约。如果要想在Arb链上实现代币的复杂功能，需要通过SushiSwap V2做资金池。
+## 常见问题
 
-**4、V3支持单边流动性**\
-在一个成熟的资金池里，用户可以通过V3增加单边流动性，即只增加同一个代币，无需以交易对的形式添加流动性。
+### Q: V3 和 V2 怎么选？
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+**A:** 标准币、想提高资金效率，用 V3；带分红、转账税或其它机制的代币，用 V2。
+
+### Q: 价格区间设窄一点是不是更好？
+
+**A:** 区间越窄，资金效率越高，但价格越容易走出区间停止赚费。按自己的价格判断设置，不要只看最高收益。
+
+### Q: 撤出后为什么还看到仓位 NFT？
+
+**A:** V3 的仓位是 NFT。撤出流动性后 NFT 可能仍保留，但在 Uniswap 上会标记为非活跃，不再产生手续费。
+
+### Q: V3 池子能锁仓吗？
+
+**A:** 第三方锁仓平台对 V3 的支持有限。需要长期锁仓承诺时，先用 V2 建池，再使用锁仓工具。
+
+### Q: 为什么带分红代币不能加 V3？
+
+**A:** V3 只支持标准 ERC-20，分红、转账税等机制在 V3 池子中可能无法正常工作，甚至导致交易失败。
+
+## 连接 GTokenTool
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -84,7 +84,7 @@ V2 是 Uniswap 的老版本，界面和操作都比较简单，适合第一次�
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
 * **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
 > **风险提示与免责声明**

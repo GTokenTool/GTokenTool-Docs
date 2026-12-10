@@ -35,7 +35,7 @@
   * [Arbitrum 添加流动性](solana-basic/arbitrum.md)
   * [SushiSwap 添加/移除流动性](solana-basic/sushiswap.md)
   * [兑换](qu-zhong-xin-hua-jiao-yi/swap.md)
-  * [创建流动性（建池）](qu-zhong-xin-hua-jiao-yi/create-liquidity.md)
+  * [添加 / 撤除 V2 流动性（GTokenTool）](qu-zhong-xin-hua-jiao-yi/create-liquidity.md)
   * [Uniswap 添加流动性（通用）](uniswap-tian-jia-liu-dong-xing-jiao-cheng.md)
 * [捆绑与内盘（仅 BNB）](evm/bundle/README.md)
   * [FOUR创建代币并捆绑买入教程](kun-bang-zhuan-qu/four-create-and-buy.md)

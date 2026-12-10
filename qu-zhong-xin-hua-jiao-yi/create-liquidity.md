@@ -1,107 +1,108 @@
 ---
-description: 创建流动性教程
-coverY: 0
-coverHeight: 10
+description: 在 GTokenTool 给代币添加或撤除 V2 流动性，池子不存在时会按存入比例创建。
 ---
 
-# 创建流动性 (建池)
+# 添加 / 撤除 V2 流动性（建池）
 
-**GTokenTool**的 **BSC 创建流动性工具**是链接代币与市场的桥梁，旨在为项目开启去中心化交易通道。该工具具备**主流 DEX 同步部署、双币比例自由设定、资金池实时激活**等特点。其优势在于全自动化流程，无需手动编写合约即可完成池子搭建。特别适用于需要提升代币流通性、构建交易底池的 **Web3 项目方、开发者及流动性做市商**，是激活项目盘面、开启生态流转的关键入口。
+GTokenTool 的 V2 加池工具把「建池」和「撤池」放在同一个页面：输入平台代币地址后自动读取底池币和路由，填好两边数量就能加池；之后也可以在同一个页面撤出 LP。池子不存在时，加池会按你存入的比例创建交易对。
 
-## 核心摘要
-
-* **功能定位：**&#x8BE5;工具是连接代币资产与去中心化交易市场的核心桥梁。通过集成主流 DEX 交互协议，帮助项目方快速搭建交易底池，为代币赋予市场流通性与价格发现功能。
-* **功能特点：\*主流 DEX 同步部署：**&#x652F;持与 PancakeSwap 等主流去中心化交易所无缝对接，实现资产的一键上链与交易池自动生成，省去繁琐的合约调用过程。
-* **双币比例自由设定：**&#x63D0;供灵活的参数配置界面，用户可根据项目市值规划，自主设定代币与配对资产（如 BNB/USDT）的注入比例，精准把控初始定价。
-* **资金池实时激活：**&#x91C7;用全自动合约执行机制，资金注入后立即激活盘面，确保全球投资者能够第一时间进行买卖交互。
-* **用户价值：**&#x5B83;将原本复杂的技术部署简化为直观的图形化操作，让项目方能够在无需技术团队干预的情况下，以极低成本完成代币的“市场化”转型。通过高效构建流动性底池，为项目的生态增长与社区交易奠定坚实的底层基础。
-* **适用群体：**&#x6025;需开启代币交易通道的 **Web3 项目方**、负责资产发行的 **技术开发者**以及致力于盘面维护的 **流动性做市商**。
-
-## 创建流动性视频教程
+## 视频教程
 
 {% embed url="https://youtu.be/Nb99gG_TFDY" %}
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+## 准备事项
 
-## 创建流动性步骤
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），并准备好原生币支付平台费和 Gas。
+2. 已经发行好的代币合约地址。
+3. 底池币：优先选 USDT、USDC、WBNB 等标准无税代币。
+4. 两边代币的数量。V2 池子按比例定价，第一次加池时两种代币的比例就是初始价格。
+5. 平台费（以页面显示为准）：BSC 加池 0.01 BNB；撤池不收平台费，只付 Gas。
 
-### 第1步，连接钱包
+{% hint style="warning" %}
+带转账税、回调、分红或单地址持仓限制的代币，可能让加池、退款或分红处理失败。底池币不要选这类代币；平台代币本身有机制时，先用小额测试。
+{% endhint %}
 
-进入页面：[https://www.gtokentool.com/liquidity](https://www.gtokentool.com/liquidity)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+## 操作步骤
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+### 1. 打开页面并连接钱包
 
-<figure><img src="../.gitbook/assets/image (225).png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+打开：[https://www.gtokentool.com/addliquidity](https://www.gtokentool.com/addliquidity)
 
-### 第2步，选择有效对
+在右上角连接钱包，并确认网络是你要加池的那条链。页面顶部有「添加流动性」和「撤除流动性」两个页签。
 
-点击 “`创建流动性`” 按钮。
+### 2. 填写代币地址并读取底池 / 路由
 
-<figure><img src="../.gitbook/assets/8 (9).png" alt=""><figcaption><p>点击去创建流动性</p></figcaption></figure>
+在「代币地址」里粘贴你的 ERC-20 代币地址，点 `读取底池 / 路由`。
 
-选择有效对。
+* 平台创建的标准代币如果记录了底池币，会自动带出底池币与路由。
+* 没有记录底池币时，页面会提示你自己选择底池币与路由。
+* 已有交易对会直接显示交易对地址；没有的话，加池时会按比例创建。
 
-<figure><img src="../.gitbook/assets/11 (45).png" alt=""><figcaption><p>选择有效对</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>添加 V2 流动性：代币地址、路由、两边数量与平台费</p></figcaption></figure>
 
-输入代币地址，点 “`导入`” 按钮。
+### 3. 选择底池币，填写数量与滑点
 
-<figure><img src="../.gitbook/assets/9 (9).png" alt=""><figcaption><p>导入代币</p></figcaption></figure>
+* **底池币地址**：从下拉选常用币，也可以直接填 ERC-20 合约地址。
+* **代币数量 / 底池币数量**：填你要存入的两边数量。已有池子时，改一边会按链上储备比例自动算另一边。
+* **滑点（%）**：留空或填 0 表示不设最低数量；一般填 1 即可。
 
-<figure><img src="../.gitbook/assets/image (120).png" alt=""><figcaption><p>确认导入</p></figcaption></figure>
+页面会显示当前价格和预估获得的 LP。
 
-### 第3步，输入加池信息
+### 4. 授权并添加流动性
 
-输入代币数量，点击 “`批准`” 按钮。
+第一次为某个 ERC-20 加池时需要先授权；原生币一侧不需要授权，直接随加池交易支付。授权完成后点 `添加流动性`，在钱包里确认交易。加池成功后 LP 代币会进入你的钱包。
 
-TBNB: 0.01
+### 5. 撤除流动性（可选）
 
-G T: 100000
+切到「撤除流动性」页签：
 
-（意思是0.01 TBNB = 100000 G T）
+1. 填 LP（交易对）地址，点 `读取池子`，页面会读出两边的币、你的 LP 余额和按占比应取回的数量。
+2. 填撤除的 LP 数量；点 `全部` 可以撤出全部。
+3. 首次撤池需要先授权 LP 代币，然后点 `撤除流动性`，在钱包里确认。
 
-<figure><img src="../.gitbook/assets/000 (2).jpg" alt="" width="563"><figcaption><p>输入加池信息</p></figcaption></figure>
+原生币那一侧会由路由解成 BNB 退回给你。
 
-### 第4步，完成
+<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>撤除 V2 流动性：读取 LP 后按比例取回两边资产</p></figcaption></figure>
 
-在小钱包上支付gas费，就完成了。
+## 结果与注意事项
 
-（注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+* 加池成功后你会拿到 LP 代币，它代表你在池子里的份额；撤池时销毁 LP，按当前比例取回两种代币。
+* 池子不存在时加池会创建交易对，第一次存入的比例决定初始价格，提交前再核对一次。
+* BSC 加池平台费为 0.01 BNB；其它链按页面显示，撤池不收平台费。
+* 撤池拿回的数量会随价格和池子手续费变化，价值大致不变，可能出现无常损失。
+* 每一步都要付 Gas；带税或带分红的代币，先确认底池币是标准币，避免加池失败或分红异常。
 
-<figure><img src="../.gitbook/assets/image (121).png" alt=""><figcaption><p>交易完成</p></figcaption></figure>
+## 常见问题
 
-到此创建流动性就结束了。
+### Q: 加池需要准备多少两种代币？
 
-## 常见问题 FAQ
+**A:** 已有池子时，两边按链上储备比例匹配；新池子则按你填的比例创建。页面会提示期望数量，按页面计算填即可。
 
-### Q: 初始价格怎么定？
+### Q: 加池后能马上撤吗？
 
-**A:** 由存入的代币与 BNB 比例自动决定。
+**A:** 可以，撤池没有平台费，只付 Gas。拿回的是当下比例下的两种代币，数量可能和存入时不同。
 
-### Q: 加池影响交易吗？
+### Q: 为什么底池币推荐 USDT、USDC、WBNB？
 
-**A:** 不影响，加池后用户即可正常买卖。
+**A:** 这些是标准无税代币，加池和后续兑换最稳定。带转账税、回调或单地址限制的代币，可能导致加池、退款或分红处理失败。
 
-### Q: 可以只加一种币吗？
+### Q: 加池后代币就会自动有价格吗？
 
-**A:** 不可以，V2 必须双币等值添加。
+**A:** 会。V2 池子按两种代币的储备比例定价，第一次加池的比例就是开盘价。池子越深，交易滑点越小。
 
-### Q: 加池后能撤回吗？
+### Q: 平台费和 Gas 是一回事吗？
 
-**A:** 可以，通过移除流动性赎回资产。
+**A:** 不是。平台费是 GTokenTool 收的加池服务费，Gas 是链上打包交易的手续费；两笔都要准备。
 
-### Q: 为什么加池失败？
-
-**A:** 余额不足、Gas 过低、比例错误或合约限制。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >

@@ -1,120 +1,142 @@
 ---
-description: 在PancakeSwap添加流动性资金池
+description: 在 PancakeSwap 添加或撤除 V2 流动性，包含连接钱包、选交易对、授权与撤池步骤。
 ---
 
-# PancakeSwap薄饼添加/移除流动性教程
+# PancakeSwap 添加 / 移除流动性教程
 
-## PancakeSwap薄饼介绍
+PancakeSwap 是 BSC 上最常用的 DEX。这篇按 V2 的标准流程，把代币和 BNB、USDT 等底池币组成交易对并添加流动性；撤池也在同一个流动性页面完成。
 
-PancakeSwap的诞生源于Uniswap的成功。Uniswap是以太坊生态系统中最大的去中心化交易所，采用了创新的自动做市商模型。然而，随着以太坊网络的拥堵和交易费用的上升，许多用户和项目开始寻找替代方案。Binance智能链作为一个高性能、低成本的区块链平台，成为了一个理想的选择。PancakeSwap就是在这样的背景下应运而生的。
+## 准备事项
 
-## PancakeSwap添加流动性
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），并切换到 BSC。
+2. 钱包里准备少量 BNB 支付 Gas，以及要加池的两种代币。
+3. 代币合约地址。避免选到同名假币。
+4. 想好初始价格：V2 池子按两边存入数量的比例定价。
+5. 带转账税、分红或单地址限制的代币只能加 V2，不要加 V3。
 
-### 1、连接钱包
+## 操作步骤
 
-访问PancakeSwap官网：[https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc) ,点击右上角连接钱包。
+### 1. 连接钱包
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption></figcaption></figure>
+访问 PancakeSwap：[https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc)，点右上角连接钱包。
 
-此时会跳出提示，选择Metamask，右上角会出现钱包地址。
+<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>打开 PancakeSwap</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption></figcaption></figure>
+选择 MetaMask 并在钱包里确认。
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>选择钱包</p></figcaption></figure>
 
-### 2、添加流动性(加池子)
+<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>连接成功</p></figcaption></figure>
 
-在菜单栏找到“赚取”，然后选择“农场/流动性”。
+### 2. 打开流动性页面并选择 V2
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption></figcaption></figure>
+在菜单里找到「赚取」→「农场 / 流动性」，或直接打开 [流动性持仓页](https://pancakeswap.finance/liquidity/positions)。
 
-在打开的新页面里，选择“我的持仓”或者直接进入链接：[https://pancakeswap.finance/liquidity/positions](https://pancakeswap.finance/liquidity/positions)
+<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>进入流动性</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>流动性持仓页</p></figcaption></figure>
 
-此时在右边可以看到添加流动性的按钮。
+点「添加流动性」。
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>添加流动性</p></figcaption></figure>
 
-然后会看到两个代币对提示框，在两个选择您想要添加流动性的交易对中的两个代币。
+### 3. 选择交易对
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption></figcaption></figure>
+选择两个代币：一般左边选 BNB 或 USDT，右边选你自己的代币。
 
-一般来说，左边选择BNB或者USDT，右边搜索选择你自己的代币。
+<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>选择交易对</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>搜索自己的代币</p></figcaption></figure>
 
-我选择的交易对：USDT-GToken。选择好交易对之后，记得选择“添加V2流动性”，这一步非常重要请谨记。V3流动性只适合标准币，除此之外，必须都加V2的流动性。
+选择好交易对后，务必选择「添加 V2 流动性」。V3 只适合标准币，带机制的代币必须加 V2。
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>选择 V2</p></figcaption></figure>
 
-之后，我们根据自己的需求，填写注入流动性资金池的代币数量。两个代币数量的比例，决定了代币的初始价格。例如，我添加1000 USDT和1000个GTOKEN，说明代币的上线价格是1U。
+### 4. 输入数量、授权并添加
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption></figcaption></figure>
+按你的规划填写两边代币数量。两个数量的比例就是初始价格：例如 1000 USDT + 1000 个代币，说明上线价格为 1U。
 
-然后依次授权USDT和你自己发行的代币。
+<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>输入两边数量</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption></figcaption></figure>
+依次授权 USDT 和你的代币。
 
-授权成功后点击“添加”，完成后，返回上一页，就能看到池子信息。
+<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>授权代币</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/14.jpg" alt=""><figcaption></figcaption></figure>
+授权成功后点「添加」，在钱包里确认。完成后回到流动性页面就能看到池子信息。
 
-## PancakeSwap移除出流动性（撤池子）
+<figure><img src="../.gitbook/assets/14.jpg" alt=""><figcaption><p>添加完成</p></figcaption></figure>
 
-在流动性页面找到自己的流动性，点击管理此币对。
+### 5. 撤除流动性（撤池子）
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption></figcaption></figure>
+在流动性页面找到自己的仓位，点「管理此币对」。
 
-跳转到一个新的页面，点击“移除”。
+<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>管理仓位</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption></figcaption></figure>
+点「移除」。
 
-选择撤出流动性比例，选择50%就是撤出一半的流动性。选择最大，就是移除100%流动性。
+<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>移除流动性</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption></figcaption></figure>
+选择撤出比例：50% 撤一半，`最大` 撤 100%。
 
-添好了撤出的流动性比例之后，点击授权，小狐狸钱包批准。
+<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>选择撤出比例</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption></figcaption></figure>
+点击授权，在钱包里批准。
 
-<figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>授权</p></figcaption></figure>
 
-再点击移除，小狐狸钱包逐步确认，就可以将流动性全部移除了。
+<figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption></figcaption></figure>
+再点「移除」，逐步确认交易，就能把流动性撤出。回到流动性页面后，仓位会消失。
 
-<figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>确认移除</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/22.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>等待上链</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/23.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/22.jpg" alt=""><figcaption><p>完成</p></figcaption></figure>
 
-回到流动性页面，已经没有流动性信息了。
+<figure><img src="../.gitbook/assets/23.jpg" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/24.jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/24.jpg" alt=""><figcaption><p>仓位已撤出</p></figcaption></figure>
 
-## 常见问题 FAQ <a href="#id-4-xiang-guan-wen-da" id="id-4-xiang-guan-wen-da"></a>
+## 结果与注意事项
 
-### **Q: 第一次加池要加多少币？加多少钱？A:** 没有要求，可以根据你的代币经济学和价格需求，添加适当比例的代币。一般来说，要求池子尽量大于300U或1个BNB。
+* 加池成功后你会拿到 LP 代币，按份额赚取该交易对的手续费。
+* 撤池只能撤自己的份额，撤不走别人加的流动性。
+* 不要直接把代币转到池子地址，想加池只能用「添加流动性」。
+* 池子越大交易越顺畅。薄饼单笔交易通常不能超过池子储备的 25%，池子太小时容易出现「流动性不足」。
+* 带转账税、分红或回调的代币只能加 V2；加 V3 可能无法正常工作。
 
-### **Q: 交易时提示流动性不足，是什么意思？A:** 说明池子里的流动性不够。薄饼有规定，单次交易的数量/金额，一般不能超过池子里的25%。假设你池子里有100U和100个币，如果你买币，不能买超过25个。如果你卖币，也不能卖超过25U。以此类推，池子越大，交易越顺畅。
+## 常见问题
 
-### **Q: 撤池子能把别人加的池子撤走吗？A:** 不能。撤池子，只能撤出自己的流动性比例。假设自始至终只有你一个人加池子，那你撤出100%，就可以把池子全撤走。假设也有其他人在加池子，那他们的流动性你是撤不走的。
+### Q: 第一次加池要加多少币？
 
-### **Q: 能不能直接往池子里转币？A: 坚决不能。**&#x5982;果你想让池子变大，只能在薄饼以添加流动性的方式增大池子，千万不能直接往池子地址里转币，不然会被套利机器人把池子掏走。
+**A:** 没有硬性要求，按代币经济学和价格规划决定。一般建议池子不低于 300U 或 1 个 BNB，交易会更顺畅。
 
-### **Q: V2和V3有什么区别？A:** 带功能/机制的币，只能加V2。目前V3的池子只支持标准币。
+### Q: 提示流动性不足是什么意思？
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+**A:** 池子太小，单笔交易数量超过了池子能承受的比例。减小金额，或继续加池把池子做大。
+
+### Q: 撤池能把别人的流动性也撤走吗？
+
+**A:** 不能。只能撤出自己持有的 LP 份额；池子里其他人的部分不受影响。
+
+### Q: 能直接往池子地址转币吗？
+
+**A:** 不能。直接转账会被套利机器人利用，正确做法是在薄饼里「添加流动性」。
+
+### Q: V2 和 V3 怎么选？
+
+**A:** 带转账税、分红或其它机制的代币只能加 V2；V3 目前只适合标准币。
+
+## 连接 GTokenTool
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
