@@ -20,7 +20,7 @@ site:
       title: English 🇺🇸
       path: en
       content:
-        directory: null
+        directory: ./en
     - type: space
       key: space-3
       title: 日本語 🇯🇵
