@@ -4,13 +4,8 @@ description: FOUR 与 Flap 内盘的创建、捆绑买入和一键卖出，仅 B
 
 # 捆绑与内盘（仅 BNB）
 
-FOUR 与 Flap 内盘的创建、捆绑买入和一键卖出，仅 BNB Chain 支持。
+FOUR 与 Flap 内盘的创建、捆绑买入和一键卖出，以及 PancakeSwap 的一键卖出和流动性提前买入。这些功能只在 BNB Chain 开放，其他网络会提示不支持。
 
-- [FOUR创建代币并捆绑买入教程](../../kun-bang-zhuan-qu/four-create-and-buy.md)
-- [FOUR一键卖出教程](../../kun-bang-zhuan-qu/four-sell.md)
-- [PancakeSwap V2一键卖出教程](../../kun-bang-zhuan-qu/pancakeswap-v2-sell.md)
-- [PancakeSwap V3一键卖出教程](../../kun-bang-zhuan-qu/pancakeswap-v3-sell.md)
-- [FOURMEME上传logo教程](../../kun-bang-zhuan-qu/fourmeme-upload-logo.md)
-- [Flap创建代币并捆绑买入教程](../../kun-bang-zhuan-qu/flap-create-and-buy.md)
-- [创建 V3 稳定池教程](../../kun-bang-zhuan-qu/create-v3-stable-pool.md)
-- [币安链（BSC）创建流动性并100%提前买入](../../kun-bang-zhuan-qu/create-liquidity-and-buy.md)
+每篇教程按「准备事项 → 操作步骤 → 结果与注意事项 → 常见问题」的顺序编写。操作前准备好钱包、BNB 和目标代币，具体参数以各篇说明为准。
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>FOUR创建代币并捆绑买入教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/four-create-and-buy.md">../../kun-bang-zhuan-qu/four-create-and-buy.md</a></td></tr><tr><td><h3><i class="fa-right-left">:right-left:</i></h3></td><td><strong>FOUR一键卖出教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/four-sell.md">../../kun-bang-zhuan-qu/four-sell.md</a></td></tr><tr><td><h3><i class="fa-shuffle">:shuffle:</i></h3></td><td><strong>PancakeSwap V2一键卖出教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/pancakeswap-v2-sell.md">../../kun-bang-zhuan-qu/pancakeswap-v2-sell.md</a></td></tr><tr><td><h3><i class="fa-shuffle">:shuffle:</i></h3></td><td><strong>PancakeSwap V3一键卖出教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/pancakeswap-v3-sell.md">../../kun-bang-zhuan-qu/pancakeswap-v3-sell.md</a></td></tr><tr><td><h3><i class="fa-camera-viewfinder">:camera-viewfinder:</i></h3></td><td><strong>FOURMEME上传logo教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/fourmeme-upload-logo.md">../../kun-bang-zhuan-qu/fourmeme-upload-logo.md</a></td></tr><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>Flap创建代币并捆绑买入教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/flap-create-and-buy.md">../../kun-bang-zhuan-qu/flap-create-and-buy.md</a></td></tr><tr><td><h3><i class="fa-cube">:cube:</i></h3></td><td><strong>创建 V3 稳定池教程</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/create-v3-stable-pool.md">../../kun-bang-zhuan-qu/create-v3-stable-pool.md</a></td></tr><tr><td><h3><i class="fa-coins">:coins:</i></h3></td><td><strong>币安链（BSC）创建流动性并100%提前买入</strong></td><td></td><td><a href="../../kun-bang-zhuan-qu/create-liquidity-and-buy.md">../../kun-bang-zhuan-qu/create-liquidity-and-buy.md</a></td></tr></tbody></table>
