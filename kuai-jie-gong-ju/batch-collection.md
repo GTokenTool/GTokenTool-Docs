@@ -76,7 +76,7 @@ description: 将多个钱包地址中的 BNB 或 BEP20 代币，一键批量汇�
 
 ### Q: 手续费是多少？
 
-**A:** 批量归集是免费使用的，只需要支付Gas。因此，每个钱包需保留一些 BNB 用于支付 Gas，否则交易会失败。
+**A:** EVM 站（BNB Chain、Ethereum、Base 等）的批量归集目前不收平台服务费，只付每个钱包的链上 Gas，所以每个钱包要留一点原生币，否则交易会失败。Solana、TON、Sui、Tron 站点的归集按各自标准收费，见 [服务费用](../fu-wu-fei-yong.md)。
 
 ### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
