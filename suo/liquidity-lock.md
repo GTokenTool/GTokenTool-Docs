@@ -28,7 +28,7 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 如果你是从代币控制台的流动性入口进来的，页面会自动预填当前池子的 LP 代币地址，可以直接跳到第 3 步。
 
-<figure><img src="../.gitbook/assets/lock-connect.png" alt=""><figcaption><p>右上角连接钱包并确认网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
 ### 2. 解析 LP 代币地址
 
@@ -44,13 +44,15 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 * **解锁时间**：必须是将来的时间。
 * **锁名称**：会写进合约，可留空，例如「流动性锁定 2 年」。
 
-<figure><img src="../.gitbook/assets/mx-lplock-params.png" alt=""><figcaption><p>填写锁定量、解锁时间与锁名称</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>选择交易对、解析 LP 地址并填写锁定参数</p></figcaption></figure>
 
 ### 4. 提交
 
 首次锁定需要先授权 LP 代币给锁仓合约；授权额度足够时会跳过授权。
 
 点 `确认锁定流动性`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条 LP 锁。
+
+<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>核对无误后点「提交」，在钱包里授权并锁定</p></figcaption></figure>
 
 ## 结果与注意事项
 
@@ -59,7 +61,7 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 * 未到期时可以 `增加锁的时长` 或 `加锁量`；合约不支持减少锁定量。
 * 锁仓不影响交易，用户仍可正常买卖，只是池子的流动性在解锁前无法被撤走。
 
-<figure><img src="../.gitbook/assets/lock-records-list.png" alt=""><figcaption><p>创建后可在「我的锁定记录」查看</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>创建后可在「我的锁定记录」查看</p></figcaption></figure>
 
 ## 常见问题
 

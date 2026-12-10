@@ -28,7 +28,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 打开 [https://www.gtokentool.com/tokenlock](https://www.gtokentool.com/tokenlock)，连接钱包并选择网络。
 
-<figure><img src="../.gitbook/assets/lock-connect.png" alt=""><figcaption><p>右上角连接钱包并确认网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
 ### 2. 填写锁定信息
 
@@ -37,11 +37,13 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 * **解锁时间**：必须是将来的时间，到期后才能解锁。
 * **锁名称**：会写进合约，可留空，例如「团队锁仓」，最多 200 字。
 
+<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>填写代币地址、锁定量、解锁时间和锁名称</p></figcaption></figure>
+
 ### 3. 提交
 
 首次锁定需要先授权代币给锁仓合约；授权额度足够时会跳过授权，直接锁定。
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-submit.png" alt=""><figcaption><p>确认锁定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>点「确认锁定」，在钱包里完成授权和锁定</p></figcaption></figure>
 
 点 `确认锁定`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条锁。
 
@@ -55,7 +57,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 更完整的操作说明见 [我的锁定记录：解锁、延期与加锁](lock-records.md)。
 
-<figure><img src="../.gitbook/assets/lock-records-list.png" alt=""><figcaption><p>创建后可在「我的锁定记录」查看</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>创建后可在「我的锁定记录」查看</p></figcaption></figure>
 
 ## 常见问题
 
