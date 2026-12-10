@@ -230,16 +230,6 @@
   * [Sui Wallet錢包安裝使用教程](sui/sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)
   * [Sui鏈的組成部分有哪些](sui/sui-lian-de-zu-cheng-bu-fen-you-na-xie.md)
 
-## SVMBNB
-
-* [svmBNB適配錢包安裝與使用](soon-svmbnb/svmbnb-shi-pei-qian-bao-an-zhuang-yu-shi-yong.md)
-* [svmBNB一鍵建立代幣教程](soon-svmbnb/svmbnb-yi-jian-chuang-jian-dai-bi-jiao-cheng.md)
-* [建立代幣](svmbnb/chuang-jian-dai-bi/README.md)
-  * [SVMBNB一鍵發幣教程](svmbnb/chuang-jian-dai-bi/svmbnb-yi-jian-fa-bi-jiao-cheng.md)
-* [註冊 ApiKey（捆綁節點租借）](kun-bang-jie-dian-zu-jie/zhu-ce-apikey.md)
-* [節點的使用](kun-bang-jie-dian-zu-jie/jie-dian-de-shi-yong.md)
-* [幣安捆綁服務使用對接教程](kun-bang-jie-dian-zu-jie/bi-an-kun-bang-fu-wu-shi-yong-dui-jie-jiao-cheng.md)
-
 ## 輔助資訊
 
 * [代幣怎麼上頭像 logo？](dai-bi-zen-me-shang-tou-xiang-logo.md)
