@@ -1,5 +1,4 @@
 ---
-icon: robot
 description: 市值会员与市值机器人：会员仅 BNB 开通，机器人支持多条 EVM 链。
 ---
 

@@ -1,5 +1,4 @@
 ---
-icon: rocket
 description: 在任意 EVM 链发币前，先把钱包和测试币准备好。
 ---
 

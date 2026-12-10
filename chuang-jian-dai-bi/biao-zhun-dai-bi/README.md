@@ -1,5 +1,4 @@
 ---
-icon: coins
 description: 创建代币：支持多条 EVM 链和 7 种代币类型
 ---
 

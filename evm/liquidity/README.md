@@ -1,5 +1,4 @@
 ---
-icon: droplet
 description: 各 DEX 的添加/移除流动性与建池教程
 ---
 

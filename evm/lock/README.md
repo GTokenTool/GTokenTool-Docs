@@ -1,5 +1,4 @@
 ---
-icon: lock
 description: 把代币或流动性锁进合约，向用户证明不会撤池。
 ---
 
