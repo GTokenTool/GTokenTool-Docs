@@ -10,7 +10,7 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 <figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>填写质押 NFT 挖矿参数</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
 2. 要接受的 **NFT 合约地址**。矿池只接受这一个集合里的 NFT，质押前用户需要先授权 NFT。
@@ -46,14 +46,14 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 确认参数后点 `确认创建质押 NFT`，在钱包里完成奖励代币授权并支付部署费和 Gas。部署成功后矿池会立即出现在 [质押 NFT 列表](https://www.gtokentool.com/miningListnft)。
 
-## 创建之后
+## 结果与注意事项
 
 * 用户在 [质押 NFT 列表](https://www.gtokentool.com/miningListnft) 找到矿池，进入后可以一次质押多个 NFT、解押和领取收益。
 * 矿池页会展示参与人数、总质押量、起止时间、总发放量、锁仓时长，以及接受的 NFT 集合和奖励代币。
 * 所有者在 [矿池管理](https://www.gtokentool.com/mining/info) 里可以修改项目名称、简介、社媒链接和锁仓时长；奖励、时长、额度等参数创建后不可修改。
 * 质押期间 NFT 由矿池保管，解押时返回同一批 tokenId。
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 哪些 NFT 能质押？
 

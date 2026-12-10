@@ -4,38 +4,26 @@ description: 可同时从一个地址向多个接收者发送代币。支持导�
 
 # 代币批量转账-批量发送空投代币
 
-{% hint style="success" %}
-批量给多个地址发代币，用 GTokenTool 批量转账：粘贴地址和金额（或导入 CSV），一笔交易最多 200 个地址，每笔 0.01 BNB，与地址数量无关；超过 200 个地址会自动拆成多笔，每批点一次确认。\
-工具入口：https://www.gtokentool.com/sendertoken
-{% endhint %}
-
 批量转账工具专为需要高频、大批量处理代币分发的开发者及项目方设计。通过简洁的交互界面，用户可在一分钟内完成从地址导入到转账确认的全流程。
 
-## 批量转账工具介绍
+## 准备事项
 
-GTokenTool多链批量转账工具，支持ETH、BSC、Base、Arbitrum等多条EVM公链，大大的简化了转账与空投流程，可以快速实现代币空投与转账等多种操作。
+* 连接钱包并确认网络，钱包里准备原生币付 Gas 和服务费。
+* 准备要发的资产：留空代币地址发原生币，或填 ERC-20 / BEP-20 代币地址。
+* 整理地址和金额：CSV / TXT 文件，或直接粘贴「地址,金额」，一行一条。
+* 服务费 0.01 原生币 / 200 个地址一批，按批收。
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+## 操作步骤
 
-## 注意事项 <a href="#chang-jian-wen-ti-jie-da" id="chang-jian-wen-ti-jie-da"></a>
+<figure><img src="../.gitbook/assets/batch-sendertoken.png" alt=""><figcaption><p>当前界面</p></figcaption></figure>
 
-* 收款地址和数量必须用英文逗号分隔。
-* 推荐使用PC端操作，更加方便快捷。
-* 如往交易所地址进行转账，请务必确认交易所是否支持合约转账，否则你的转账将无法到账。
-* 为保证转账顺利，一次转账的地址数请勿超过100个。
-* 支持大部分EVM公链，切换到哪个钱包，就自动在哪个链上转账。
-
-## 批量转账工具使用流程
-
-### 第1步，连接钱包
+### 1. 连接钱包
 
 进入GTokenTool批量转账页面：[https://gtokentool.com/sendertoken](https://gtokentool.com/sendertoken)，点击右上角，连接小狐狸钱包，并切换到主网。
 
 完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-04_14-50-09.png" alt=""><figcaption><p>连接钱包并选择公链</p></figcaption></figure>
-
-### 第2步，输入转账信息
+### 2. 输入转账信息
 
 假设我们给三个地址发送不同数量的代币，输入如下：
 
@@ -45,15 +33,11 @@ GTokenTool多链批量转账工具，支持ETH、BSC、Base、Arbitrum等多条E
 * 0x697FfC45A1bF65ca69601F06743219E86B94B0B1,0.02
 * 0xAb8dF92b986b91A4964339BD044849DFfEA71AA8,0.03
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-04_14-55-29.png" alt=""><figcaption><p>输入转账信息</p></figcaption></figure>
-
 （不明白可以点击右下角 “查看例子”）
 
-### 第3步，完成
+### 3. 完成
 
 输入完成后，点击 “`下一步`” 按钮。
-
-<figure><img src="../.gitbook/assets/1 (69).png" alt=""><figcaption><p>发送交易</p></figcaption></figure>
 
 确认无误后，点击 “`发送`” 按钮，在小狐狸上支付gas费，就完成了。
 
@@ -68,7 +52,14 @@ GTokenTool多链批量转账工具，支持ETH、BSC、Base、Arbitrum等多条E
 | 成本     | 费时费力       | 节省时间与人力成本           |
 | 门槛     | 需要耐心       | 零代码基础，小白即用          |
 
-## 常见问题 FAQ
+## 结果与注意事项
+
+* 每批最多 200 个地址，超过会自动拆批，每批点一次确认。
+* ERC-20 只在第 1 批授权一次，之后几批复用；原生币不需要授权。
+* 服务费按批收，与地址数量无关；Gas 另付。
+* 发送前会先校验地址和金额，格式不对会在付款前标出来。
+
+## 常见问题
 
 ### Q: 批量转账是什么？
 
@@ -93,7 +84,7 @@ GTokenTool 是一款高效、安全的 Solana 链上自动化工具，旨在帮�
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
 * **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
 > 风险提示与免责声明

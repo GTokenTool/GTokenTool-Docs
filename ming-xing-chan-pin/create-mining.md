@@ -10,7 +10,7 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 
 <figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>填写挖矿参数</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
 2. 确定两个代币：
@@ -47,7 +47,7 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 
 页面底部会显示部署服务费。确认参数后点 `确认创建质押挖矿`，在钱包里完成奖励代币授权并支付部署费和 Gas。授权额度足够时会跳过授权，直接部署。
 
-## 创建之后
+## 结果与注意事项
 
 * 矿池会出现在 [质押挖矿列表](https://www.gtokentool.com/miningList)，用户可以按质押代币地址搜索并进入质押页。
 * 矿池页会展示参与人数、总质押量、起止时间、总发放量、锁仓时长和质押/奖励代币。用户在这里质押、解押和领取收益。
@@ -64,7 +64,7 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 
 <figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>矿池管理页</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 奖励是怎么计算的？
 

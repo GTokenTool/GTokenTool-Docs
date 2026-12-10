@@ -10,7 +10,7 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 
 <figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>填写 NFT 发售参数</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
 2. 发售名称、简称和描述。
@@ -56,13 +56,13 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 
 确认后点 `创建 NFT 发售`，在钱包里支付费用和 Gas。创建成功后页面会显示发售合约地址。
 
-## 创建之后
+## 结果与注意事项
 
 * 在 [我的 NFT 发售](https://www.gtokentool.com/nft/sales) 可以看到自己创建过的全部发售合约，点「控制台」进入管理。
 * 控制台里可以修改铸造价格、邀请返利、铸造额度，也可以继续铸造。
 * 把发售链接发给用户，用户即可按你设定的规则参与铸造。
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: NFT 发售和创建 NFT 有什么区别？
 

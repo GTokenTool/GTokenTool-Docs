@@ -10,7 +10,7 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 
 <figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>填写 NFT 集合信息</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
 2. NFT 的名称、简称和描述。
@@ -38,13 +38,13 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 
 核对部署费用后点 `创建 NFT`，在钱包里支付费用和 Gas。创建成功后页面会显示 NFT 合约地址。
 
-## 创建之后
+## 结果与注意事项
 
 * 在 [我的 NFT](https://www.gtokentool.com/nft/mine) 可以看到自己创建过的全部集合，点「控制台」进入管理。
 * 控制台里可以修改名称、封面，也可以继续向任意地址铸造。
 * 如果要带价格、限购和推荐返利，使用 [NFT 发售](nft-sale.md) 单独部署一个发售合约。
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 创建 NFT 和 NFT 发售有什么区别？
 

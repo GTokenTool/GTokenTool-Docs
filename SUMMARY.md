@@ -59,10 +59,7 @@
   * [批量检查钱包余额](kuai-jie-gong-ju/check-balance.md)
   * [批量归集](kuai-jie-gong-ju/batch-collection.md)
   * [代币快照](kuai-jie-gong-ju/token-snapshot.md)
-  * [代币批量转账](kuai-jie-gong-ju/batch-transfer.md)
-  * [ERC20批量转账](kuai-jie-gong-ju/erc-20-batch-transfer.md)
-  * [代币批量归集](kuai-jie-gong-ju/token-batch-collection.md)
-* [市值机器人](evm/market/README.md)
+* [市值机器人（仅 BNB）](evm/market/README.md)
   * [市值会员](shi-zhi-ji-qi-ren/market-cap-membership.md)
   * [市值机器人](shi-zhi-ji-qi-ren/market-cap-robot.md)
   * [市值机器人（老版）](shi-zhi-ji-qi-ren/market-cap-robot-legacy.md)
@@ -73,7 +70,6 @@
   * [NFT 铸造](ming-xing-chan-pin/nft-minting.md)
   * [NFT 发售](ming-xing-chan-pin/nft-sale.md)
   * [创建质押 NFT 挖矿](ming-xing-chan-pin/create-staking-nft.md)
-  * [创建 NFT 合约](chuang-jian-dai-bi/create-nft.md)
 
 ## Solana
 

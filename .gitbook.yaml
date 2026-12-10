@@ -1,6 +1,11 @@
 redirects:
   bnb-chain-yu-evm-lian/market/springboard-market-cap-robot: shi-zhi-ji-qi-ren/market-cap-robot.md
   shi-zhi-ji-qi-ren/springboard-market-cap-robot: shi-zhi-ji-qi-ren/market-cap-robot.md
+  kuai-jie-gong-ju/batch-transfer: kuai-jie-gong-ju/batch-transfer-token.md
+  kuai-jie-gong-ju/erc-20-batch-transfer: kuai-jie-gong-ju/batch-transfer-token.md
+  kuai-jie-gong-ju/token-batch-collection: kuai-jie-gong-ju/batch-collection.md
+  chuang-jian-dai-bi/create-nft: ming-xing-chan-pin/nft-minting.md
+  bnb-chain-yu-evm-lian/advanced/create-nft: ming-xing-chan-pin/nft-minting.md
   bnb-chain-yu-evm-lian/liquidity/swap: evm/liquidity/README.md
   evm/liquidity/swap: evm/liquidity/README.md
   bnb-chain-yu-evm-lian/batch/batch-swap: evm/batch/README.md

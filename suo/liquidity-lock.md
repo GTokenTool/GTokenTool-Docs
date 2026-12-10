@@ -10,7 +10,7 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 <figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>选择交易对并解析 LP 代币地址</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付 Gas。
 2. 已经创建好的流动性池，以及对应的 LP 代币。
@@ -50,14 +50,14 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 点 `确认锁定流动性`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条 LP 锁。
 
-## 创建之后
+## 结果与注意事项
 
 * 在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 里，代币锁和 LP 锁会一起列出，可以查看锁定量、已解锁数量、解锁时间和状态。
 * 到期后点 `解锁` 取回 LP 代币。
 * 未到期时可以 `增加锁的时长` 或 `加锁量`；合约不支持减少锁定量。
 * 锁仓不影响交易，用户仍可正常买卖，只是池子的流动性在解锁前无法被撤走。
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 锁的是代币还是 BNB？
 

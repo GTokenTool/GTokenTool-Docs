@@ -10,7 +10,7 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 <figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>填写 IDO 参数</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
 2. 决定用户用什么币参与（BNB 或某个 ERC-20）。
@@ -71,7 +71,7 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 创建成功后页面会给这期 IDO 分配一个临时域名，可以直接打开查看项目网站。
 
-## 创建之后
+## 结果与注意事项
 
 进入 [我的 IDO](https://www.gtokentool.com/idov2/list)，选中这期 IDO 打开控制台，可以继续：
 
@@ -82,7 +82,7 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 * **改推荐奖励**：推荐阶梯可以继续调整。
 * **绑定自己的域名**：在域名服务商购买域名并按控制台提示解析，绑定后项目网站用你的域名访问。不会解析可以联系管理员协助。
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 用户投入的钱会先到平台吗？
 

@@ -10,14 +10,11 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 
 <figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>填写打新参数</p></figcaption></figure>
 
-## 两种参与方式
-
-* **普通打新**：任何钱包都可以参与，保持“转账即铸造”的体验。
-* **币安 AI 专属**：部署后普通钱包会被合约拒绝，网页不再显示直接铸造按钮，用户需要复制提示词交给币安 AI。参与资格由官方 Binance Agent ID 在链上验证，目前仅支持 BNB Chain 主网和测试网。
+支持两种参与方式：**普通打新**任何钱包都可以参与；**币安 AI 专属**只接受持有 Binance Agent ID 的钱包，网页只提供复制给币安 AI 的指令，目前仅支持 BNB Chain 主网和测试网。
 
 <figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>选择币安 AI 专属</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备少量原生币支付部署费与 Gas。
 2. 要用来发行的 ERC-20 代币，并且创建者钱包持有足够数量：
@@ -60,7 +57,7 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 
 确认无误后点击 `确认创建`，在钱包里支付部署费和 Gas。部署成功后打新会立即开放铸造。
 
-## 创建之后
+## 结果与注意事项
 
 * 每个打新都有自己的详情页，可以直接把链接发给用户参与。
 * 在 [我的打新](https://www.gtokentool.com/createInscription/list) 可以查看已售进度，并随时 `关闭铸造` 或 `开启铸造`。关闭后不再接受新的铸造，已经发出去的代币不受影响。
@@ -72,7 +69,7 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 
 <figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>用户看到的打新详情页</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 打新、符文、铭文是同一个东西吗？
 

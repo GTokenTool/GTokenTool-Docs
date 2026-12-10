@@ -10,7 +10,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 <figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>填写代币锁参数</p></figcaption></figure>
 
-## 开始前准备
+## 准备事项
 
 1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付 Gas。
 2. 要锁定的 ERC-20 代币，以及足够支付锁定量的余额。
@@ -43,7 +43,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 点 `确认锁定`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条锁。
 
-## 创建之后
+## 结果与注意事项
 
 * 在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 里可以查看锁定中、可解锁、已解锁的数量和解锁时间。
 * 到期后点 `解锁` 取回代币。
@@ -53,7 +53,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 更完整的操作说明见 [我的锁定记录：解锁、延期与加锁](lock-records.md)。
 
-## 常见问题 FAQ
+## 常见问题
 
 ### Q: 锁仓后能提前解锁吗？
 
