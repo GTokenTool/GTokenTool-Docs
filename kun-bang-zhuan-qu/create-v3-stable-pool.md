@@ -1,34 +1,26 @@
 ---
-description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/USDC/DAI 底池币，填交易价格与加池数量，链上一步完成建池。
+description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选底池币，填交易价格与加池数量，链上一步完成建池。
 ---
 
-# 创建 V3 稳定池教程
+# 创建 V3 稳定池
 
-**GTokenTool 创建 V3 稳定池**只存入项目代币，按你填的价格把流动性放到「项目币 × 稳定币」的一侧窄区间里。适配 PancakeSwap V3、费率档固定 0.01%，适合稳定币、同质化代币等价格波动较小的资产。
+GTokenTool 的 V3 稳定池只存入项目代币，按你填的价格把流动性放到「项目币 × 稳定币」的一侧窄区间里。适配 PancakeSwap V3，费率档固定 0.01%，适合稳定币、同质化代币等价格波动较小的资产。
 
 稳定池只支持**标准代币**；带税收或其他机制的代币请走 V2 加池。
-
-## 核心摘要
-
-* **入口**：`https://www.gtokentool.com/stableSwap`。
-* **需要连接钱包**：建池交易由连接的钱包发起。
-* **底池币**：USDT / USDC / DAI 等稳定币（以页面下拉为准）。
-* **单币建池**：只存项目代币，系统按价格把流动性放到稳定币对的一侧窄区间。
-* **费率档**：PancakeSwap V3 的 0.01%。
-* **费用**：建池手续费 0.02 BNB + Gas。
 
 ## 准备事项
 
 1. 一台电脑或者一部手机。
-2. BSC 钱包（[小狐狸 MetaMask 钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
+2. BSC 钱包（[小狐狸 MetaMask 安装教程](../fu-zhu-xin-xi/metamask-installation.md)）。
 3. 要建池的项目代币地址，且必须是标准代币（无税收/无转账机制）。
 4. 钱包里准备：项目代币 + 0.02 BNB 手续费 + Gas。
+5. 底池币：USDT / USDC / DAI 等稳定币，以页面下拉为准。
 
-## 创建 V3 稳定池具体流程
+## 操作步骤
 
-### 第1步，连接钱包并确认网络
+### 1. 连接钱包并确认网络
 
-进入 `https://www.gtokentool.com/stableSwap`，点右上角「连接钱包」，选择浏览器钱包（如 Injected / MetaMask）并切换到 **BNB Chain**。
+进入 [https://www.gtokentool.com/stableSwap](https://www.gtokentool.com/stableSwap)，点右上角「连接钱包」，选择浏览器钱包（如 Injected / MetaMask）并切换到 **BNB Chain**。
 
 连接成功后，右上角会显示你的钱包地址。
 
@@ -36,7 +28,7 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/
 
 <figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>连接钱包：选择浏览器钱包，并切换到 BNB Chain</p></figcaption></figure>
 
-### 第2步，选择底池币
+### 2. 选择底池币
 
 「选择交易所」固定为 **PancakeSwap V3**；在「选择底池币」里选 USDT、USDC 或 DAI（以页面下拉为准）。
 
@@ -44,7 +36,7 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/
 
 <figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>选择交易所和底池币</p></figcaption></figure>
 
-### 第3步，输入项目代币地址
+### 3. 输入项目代币地址
 
 把项目代币合约地址填进「代币地址」。读到合约后，下方会显示「代币简称 · 精度」和钱包余额。
 
@@ -54,7 +46,7 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/
 
 <figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>输入项目代币地址，确认简称、精度和余额</p></figcaption></figure>
 
-### 第4步，填写交易价格和加池数量
+### 4. 填写交易价格和加池数量
 
 * **交易价格**：`1 项目币 = ? 底池币`。例如填 1，就是 1 个项目币 = 1 USDT。
 * **加池数量**：要放进池子的项目币数量；点「全部」会按当前余额填入。
@@ -63,7 +55,7 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/
 
 <figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>选择底池币、填写代币地址、价格和加池数量</p></figcaption></figure>
 
-### 第5步，点击「立即加池」
+### 5. 点击「立即加池」
 
 确认「手续费 : 0.02 BNB」和加池数量后，点「立即加池」。
 
@@ -71,7 +63,15 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/
 
 <figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>建池成功：显示交易哈希</p></figcaption></figure>
 
-## 常见问题 FAQ
+## 结果与注意事项
+
+* 建池成功后你会拿到 V3 仓位，价格落在你设置的窄区间内；项目币和稳定币的排序决定区间方向。
+* 稳定池只支持标准代币，带税收或其他机制的代币请走 V2，不要强行建稳定池。
+* 价格填错会把区间开在现价另一侧，需要撤池重来；提交前再核对一次方向和数量。
+* 费率档固定 0.01%；价格走出区间后停止赚手续费，只适合价格波动较小的资产。
+* 平台费 0.02 BNB，另加授权和建池的 Gas；页面「手续费」一行会显示当前费用。
+
+## 常见问题
 
 ### Q: 什么是 V3 单币稳定池？
 
@@ -97,15 +97,15 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/
 
 **A:** 建池手续费 0.02 BNB，另加授权和建池的 Gas。页面「手续费」一行会直接显示当前费用。
 
-## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
-* **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
+* **开源代码**：[访问 GitHub 仓库](https://github.com/GTokenTool/GTokenTool-Docs)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 
-> 风险提示与免责声明
+> **风险提示与免责声明**
 >
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
