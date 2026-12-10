@@ -1,5 +1,5 @@
 ---
-description: GTokenTool 支持的 EVM 网络、非 EVM 站点，以及哪些功能支持多链、哪些仅限特定链
+description: GTokenTool 支持的 14 条 EVM 网络，以及哪些功能支持多链、哪些仅限特定链
 ---
 
 # 多链支持
@@ -29,17 +29,6 @@ GTokenTool 的大部分功能跟随页面顶部的网络切换：在 BNB Chain �
 
 各链标准代币的部署费不同（BSC 0.05 BNB、ETH/Base/ARB 0.02 ETH、Core 1 CORE、X Layer 0.2 OKB、Conflux 200 CFX），其余网络和代币类型以创建页显示的为准；链上 Gas 另付。
 
-## 非 EVM 平台（独立站点）
-
-从左侧「多链」入口或网络菜单底部可以进入这四个站点：
-
-| 平台 | 站点 | 能做什么 |
-| --- | --- | --- |
-| Solana | [sol.gtokentool.com](https://sol.gtokentool.com/) | SPL 代币发行、批量转账、市值机器人与建池工具 |
-| TON | [ton.gtokentool.com](https://ton.gtokentool.com/) | Jetton 发行、代币信息修改、批量工具与权限放弃 |
-| Sui | [sui.gtokentool.com](https://sui.gtokentool.com/) | 一键发币与代币工具 |
-| Tron | [tron.gtokentool.com](https://tron.gtokentool.com/) | TRC-20 发币、批量转账与合约工具 |
-
 ## 哪些功能支持多链
 
 下面这些功能都跟随顶部网络切换，换链后直接使用：
@@ -62,7 +51,6 @@ GTokenTool 的大部分功能跟随页面顶部的网络切换：在 BNB Chain �
 | --- | --- | --- |
 | V3 稳定池 | 仅 BNB Chain 主网与测试网 | 「当前网络没有部署 V3 建池路由」 |
 | 内盘与捆绑（FOUR / Flap 的创建、捆绑买入与一键卖出） | 仅 BNB Chain 主网 | 「仅在 BNB Chain 正式网提供服务」「当前网络不支持一键卖出」 |
-| FOUR 一键卖出 | 仅 BNB Chain 主网 | 「当前网络不支持一键卖出」 |
 | 市值机器人 / 跟单交易 / VIP 开通 | 会员需在 BNB Chain 正式网开通，开通后其他链可用 | 未开通时提示先切换到 BNB Chain |
 
 ## 常见问题
@@ -70,10 +58,6 @@ GTokenTool 的大部分功能跟随页面顶部的网络切换：在 BNB Chain �
 ### Q: 为什么有的功能切到其他链就用不了？
 
 **A:** 这些功能只在 BNB Chain 开放，见上面「仅限特定链的功能」。其余功能跟随网络切换，切错链时页面会给出提示。
-
-### Q: 非 EVM 链能用到全部功能吗？
-
-**A:** 不能。Solana、TON、Sui、Tron 是独立站点，只提供各自站点上的工具，完整功能以 EVM 网络为主。
 
 ### Q: 换网络后费用一样吗？
 
