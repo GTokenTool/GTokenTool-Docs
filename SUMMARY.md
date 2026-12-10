@@ -27,7 +27,6 @@
   * [加池（LP 分红代币）](chuang-jian-dai-bi/add-pool-lp-dividend-token.md)
   * [持币生息（复利）代币](chuang-jian-dai-bi/interest-bearing-token.md)
   * [NFT 分红 + LP 分红代币](chuang-jian-dai-bi/nft-dividend-token.md)
-  * [ERC314 代币](chuang-jian-dai-bi/erc314-token.md)
 * [流动性与兑换](evm/liquidity/README.md)
   * [PancakeSwap 添加/移除流动性](solana-basic/pancakeswap.md)
   * [Uniswap V2 添加/移除流动性](solana-basic/uniswapv2.md)
