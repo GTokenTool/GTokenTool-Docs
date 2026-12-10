@@ -1,145 +1,94 @@
 ---
-description: 交易手续费打入黑洞地址销毁，间接为持币者分红的通缩型代币
+description: 黑洞分红代币：交易税部分销毁、部分奖励销毁者，BSC 部署费 0.01 BNB
 ---
 
 # 黑洞分红代币发币教程
 
-## 黑洞分红视频教程
+黑洞分红代币会从买卖交易中收取手续费，一部分转入黑洞地址销毁，一部分奖励主动把代币转入黑洞地址的持币者。分红用什么币、税率怎么分，都在部署时选定；分红币部署后不能修改。
+
+分红依赖真实交易量和用户主动销毁，不会凭空产生。这类合约逻辑复杂，交易 Gas 偏高，不建议在 ETH 等 Gas 昂贵的链上使用。
+
+## 视频教程
 
 {% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
 
-## 1、介绍
+## 准备事项
 
-* **分红权重**：转入黑洞地址的代币将转换为分红权重，让您的每一笔投入都能带来更多回报。
-* **免费发币**：我们为用户提供免费发币服务，助您轻松发行自己的代币，无需任何费用。
-* **透明收费**：我们的手续费与 PancakeSwap 一致，保证透明、公平的交易环境。
+1. 一个 EVM 钱包：MetaMask 或任意支持目标网络的浏览器钱包。安装步骤见 [小狐狸钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)。
+2. 费用：BSC 上黑洞分红代币的平台部署费为 **0.01 BNB**；其他网络以创建页显示的为准。链上 Gas 另付。
+3. 代币信息：名称、符号、精度（默认 18）和发行总量。精度和总量上链后不能改。
+4. 营销钱包：接收营销手续费的地址，可以点「使用当前钱包」快速填入。
+5. 分红设置：交易所/路由、底池币和分红币。底池币、分红币请使用标准无税 ERC-20；分红币部署后不可改。
 
-需要注意的是, 由于逻辑复杂, 此类模版交易时使用的gas费较高, 不建议在ETH等过于昂贵的链上使用。
+## 操作步骤
 
-## 2、操作步骤
+### 1. 选择网络并连接钱包
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+打开发币页 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，在顶部网络菜单里选择网络，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
 
-### (1) 连接钱包
+<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>在顶部网络菜单里选择网络</p></figcaption></figure>
 
-进入创建页面：[https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+### 2. 选择黑洞分红并填写基础信息
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+在「选择代币类型」里点 **黑洞分红**，然后填写代币名称、符号、精度、发行总量和营销钱包地址。
 
-### (2) 选择代币模式
+<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>选择黑洞分红并填写基础信息</p></figcaption></figure>
 
-点击下拉框，选择 “黑洞分红”。
+### 3. 填写交易对与分红
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_11-21-31.png" alt=""><figcaption><p>选择黑洞分红</p></figcaption></figure>
+在「交易对与分红」里选择交易所/路由、底池币和分红币，例如 PancakeSwap V2 + BNB + BNB。
 
-### (3) 填写您的代币信息
+下面的「功能选项」按需打开，每个开关展开后是它自己的详细设置：
 
-依次填写代币信息，假设我们创建一个代币叫——“G TOKEN”，填写如下：
+* **开盘设置**：立即开盘或预约时间；不开时发币后交易保持关闭，可稍后在控制台开启。
+* **买卖手续费设置**：买入/卖出税分别设置，按比例分到营销钱包、黑洞、流动性池和分红。
+* **杀机器人**：开盘后指定秒数内交易的地址会被拉黑。
+* **增加持币地址**：每笔交易向若干随机地址分发最小单位代币。
+* **开启限购**：限制单笔买卖和单地址最大持仓。
+* **转账手续费**：钱包之间转账也扣税（默认只对 DEX 买卖扣税）。
+* **推荐返利**：用户转 1 枚本代币绑定上级，按级返利。
 
-* **代币全称：**&#x47; TOKEN
-* **代币简称：**&#x47;T
-* **供应总量：**&#x31;000000（代币数量）
-* **代币精度：**&#x31;8（小数点后的位数）
-* **管理员地址：**&#x9ED8;认为连接钱包地址
-* **营销钱包地址：**&#x8BBE;置营销钱包地址
-* **选择池底：**&#x42;NB
-* **选择交易所：**&#x70;ancakeSwapTest V2
-* **黑洞分红阈值：**&#x31;0000（用户转入黑洞地址达到这个数量开始分红（首次转入黑洞数量必须要达到这个值，不然后续无累加））
-* **分红的代币：**&#x42;NB
+<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>选择交易对与分红币，按需打开功能选项</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/000 (12).jpg" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+### 4. 核对费用并部署
 
-### (4) 杀机器人（可选）
+页面往下到「部署」区域，确认平台部署服务费为 **0.01 BNB**，钱包网络手续费另计。点「创建代币」，在钱包里核对网络、平台费和 Gas，确认交易后等待上链。
 
-将对开启交易后在n秒内交易的地址全部拉入黑名单, 用于防止机器人抢跑买入，小于30秒。
+<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>核对平台费后点「创建代币」</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-36-14.png" alt=""><figcaption><p>设置杀机器人时间</p></figcaption></figure>
+### 5. 部署完成后
 
-### (5) 开启限购（可选）
+页面给出合约地址和「代币管理」入口。代币创建后只能转账，还不能交易，需要到建池工具添加流动性后才能买卖。
 
-加池子后会立即开启交易，如果关闭交易，最大持有设置为0(限购全部设置成0)。
+## 结果与注意事项
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-41-16.png" alt=""><figcaption><p>开启限购</p></figcaption></figure>
+* 分红币在部署时固定，之后不能修改。
+* 黑洞地址没有私钥（`0x000000000000000000000000000000000000dEaD`），销毁不可逆。
+* 默认只对 DEX 买卖扣税；开启转账手续费后，钱包互转也会扣。
+* 分红依赖真实交易量和销毁行为，交易量低时分红很少。
+* 逻辑复杂，交易 Gas 比标准代币高；不建议在 Gas 昂贵的链上使用。
 
-### (6) 买卖手续费设置（可选）
+## 常见问题
 
-根据自己的需求设置买卖手续费。
+### Q: 分红怎么计算？
 
-* 营销手续费：交易中指定额度的代币将会自动转入营销钱包中, 用于项目方做其他营销。
-* 销毁手续费：交易中指定额度的代币将会被打入黑洞地址, 变相实现通缩机制。
-* 回流手续费：交易中指定额度的代币将会自动添加到流动池内, 保证交易始终存在流动性。
-* 黑洞分红手续费：交易中指定额度的代币, 用来购买分红代币, 并发送给持有者。
+**A:** 按用户销毁数量占全网销毁量的比例加权分配，销毁越多份额越高；分红币和分配比例在部署时设定。
 
-<mark style="color:violet;">注：最低填写0.01，不能超过两位小数。</mark>
+### Q: 分红币可以换吗？
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_13-26-19.png" alt=""><figcaption><p>设置买卖手续费</p></figcaption></figure>
+**A:** 不能。分红币在部署时写入合约，部署后不可修改。
 
-### (7) 增加持币地址（可选）
+### Q: 转账会扣税吗？
 
-用户交易时, 将会向随机地址空投最小单位代币以增加持币地址，不得超过10个。
+**A:** 默认只在 DEX 买卖时扣税，钱包之间转账不扣；如果在「转账手续费」里开启，转账也会扣。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-39-48.png" alt=""><figcaption><p>增加持币地址</p></figcaption></figure>
+### Q: 发完就能交易吗？
 
-### (8) 转账手续费（可选）
+**A:** 不能。需要先到建池工具添加流动性，代币才能买卖。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-45-37.png" alt=""><figcaption><p>转账手续费设置</p></figcaption></figure>
-
-### (9) 推荐返利（可选）
-
-1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
-2.推荐返利只能新增至3级；推荐返利税单位为 %
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-48-25.png" alt=""><figcaption><p>推荐返利设置</p></figcaption></figure>
-
-### (10) 完成
-
-点击 “`创建`” ，弹出窗口后可以设置靓号合约。设置完成后，点击”`确认创建`“，在小狐狸钱包支付gas费，就完成了。
-
-<figure><img src="https://lh7-us.googleusercontent.com/2gPB4235RA3JrxC7b2iAyy4Catfo71ipNYMGr_eKbHXgo6DmWEGozyuW-e7MgEyjbwFY2GmzgERXwGC-bwJkpapgVVb6pHep93nyDNYoxHq9q46sBgH-DDu1diIIRMlI3dN2yuJZxHe2x36mItxy6H8" alt=""><figcaption><p>确认创建</p></figcaption></figure>
-
-<mark style="background-color:red;">玩法：</mark>玩家买币之后将代币转入黑洞地址，可享受分红权益，自此，静待分红即可（黑洞地址：**0x000000000000000000000000000000000000dEaD**）。
-
-<mark style="background-color:red;">注意：</mark>
-
-代币创建完成之后，只能转账，还不能交易。要想使代币可以交易，需要前往PancakeSwap创建一个流动性资金池才可以。教程：[https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity](https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity)
-
-## 常见问题 FAQ
-
-### Q: 什么是 BSC 黑洞分红代币？
-
-**A:** 黑洞分红代币是用户将持有的代币转入黑洞地址后，才能获得分红资格。具体分红哪种代币，可以在创建合约的时候填写。
-
-### Q: 黑洞代币和普通代币有什么区别？
-
-**A:** 普通 BEP20 无手续费、无销毁、无分红；黑洞分红代币**每笔链上交易自动扣税**，自带销毁通缩、持币躺赚，适合长效持仓模式。
-
-### Q: 分红是如何计算的？
-
-**A:** 按照**用户销毁数量占全网总销毁量的比例**加权分配，销毁越多，分红份额越高，每日 / 每周期自动结算发放。
-
-### Q: 黑洞分红代币会不会每笔交易都扣税？
-
-**A:** 是的，**仅 DEX 买卖交易扣税**，钱包点对点转账一般不扣税，不影响正常互转。若开启了转账手续费，转账也需要扣税。
-
-### Q: 税费如何分配？
-
-**A: 营销手续费：**&#x4EA4;易中指定额度的代币将会自动转入营销钱包中, 用于项目方做其他营销；**销毁手续费：**&#x4EA4;易中指定额度的代币将会被打入黑洞地址, 变相实现通缩机制；**回流手续费：**&#x4EA4;易中指定额度的代币将会自动添加到流动池内, 保证交易始终存在流动性；\*\*黑洞分红手续费:\*\*交易中指定额度的代币, 用来购买分红代币, 并发送给持有者。
-
-### Q: 可以更换分红币种吗？
-
-**A: 合约部署完成后，分红币种不可修改**，保证公平防后台篡改。
-
-### Q: 黑洞销毁是永久的吗？
-
-**A:** 完全永久。黑洞地址无私钥、无法转账、无法找回，销毁后永久减少流通量，降低抛压。
-
-### Q: 销毁多少代币才有分红门槛？
-
-**A:** 可设置黑洞分红阈值，也可设置分红时间（默认一小时）。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

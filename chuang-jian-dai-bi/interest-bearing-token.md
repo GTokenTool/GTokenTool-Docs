@@ -1,135 +1,82 @@
 ---
-description: 持币自动生息、代币资产累积、打造去中心化银行
+description: 持币生息（复利）代币：持币余额按每日利率复利增长，BSC 部署费 0.05 BNB
 ---
 
 # 持币生息（复利）代币
 
-## 1、介绍
+持币生息（复利）代币在设定的时间内，让持币余额按每日利率持续复利增长：余额随时间自动变多，到期后停止增长并保持最终值，不会回落到本金。
 
-持币复利，钱包内持有代币，即可自动复利生息，代币资产越来越多。
+适合有明确长期持有激励的项目。复利参数可以部署时就设，也可以先不开、之后在代币控制台补设；开始复利之后参数锁定。
 
-## 2、操作步骤
+## 准备事项
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+1. 一个 EVM 钱包：MetaMask 或任意支持目标网络的浏览器钱包。安装步骤见 [小狐狸钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)。
+2. 费用：BSC 上持币生息代币的平台部署费为 **0.05 BNB**；其他网络以创建页显示的为准。链上 Gas 另付。
+3. 代币信息：名称、符号、精度（默认 18）和发行总量。精度和总量上链后不能改。
+4. 营销钱包：接收营销手续费的地址，可以点「使用当前钱包」快速填入。
+5. 复利参数：每日利率、生效起始时间和有效天数；不开启时部署后不产生利息。
 
-### (1) 连接钱包
+## 操作步骤
 
-进入创建页面：[https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+### 1. 选择网络并连接钱包
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+打开发币页 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，在顶部网络菜单里选择网络，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>在顶部网络菜单里选择网络</p></figcaption></figure>
 
-### (2) 选择代币模式
+<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-点击下拉框，选择 “持币生息（复利）代币”。
+### 2. 选择持币生息并填写基础信息
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_11-36-22.png" alt=""><figcaption><p>选择持币生息（复利）代币</p></figcaption></figure>
+在「选择代币类型」里点 **持币生息（复利）代币**，填写代币名称、符号、精度、发行总量和营销钱包地址。
 
-### (3) 填写您的代币信息
+<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>选择持币生息并填写基础信息</p></figcaption></figure>
 
-依次填写代币信息，假设我们创建一个代币叫——“G TOKEN”，填写如下：
+### 3. 设置复利与手续费
 
-* **代币全称：**&#x47; TOKEN
-* **代币简称：**&#x47;T
-* **总供应量：**&#x31;000000（代币数量）
-* **代币精度：**&#x31;8（小数点后的位数）
-* **管理员地址：**&#x9ED8;认为连接钱包地址
-* **营销钱包地址：**&#x8BBE;置营销钱包地址
-* **选择池底：**&#x42;NB
-* **选择交易所：**&#x70;ancakeSwapTest V2
+在「功能选项」里打开「复利设置」：填写每日复利利率、生效起始时间和有效天数；到期后余额停止增长并保持最终值。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_11-38-39.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+再按需设置买入/卖出税和营销回流等参数。复利类代币的交易逻辑更复杂，Gas 也会比标准代币高。
 
-### (4) 复利设置（可选）
+<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>设置复利参数和手续费</p></figcaption></figure>
 
-根据自己的需求设置复利开始时间、复利有效期以及每天复利百分比。
+### 4. 核对费用并部署
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_11-40-05.png" alt=""><figcaption></figcaption></figure>
+确认「本次平台部署服务费」为 **0.05 BNB**，钱包网络手续费另计。点「创建代币」，在钱包里核对网络、平台费和 Gas，确认交易后等待上链。
 
-### (5) 买卖手续费设置（可选）
+<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>核对平台费后点「创建代币」</p></figcaption></figure>
 
-根据自己的需求设置买卖手续费。
+### 5. 部署完成后
 
-* 营销手续费：交易中指定额度的代币将会自动转入营销钱包中, 用于项目方做其他营销。
-* 销毁手续费：交易中指定额度的代币将会被打入黑洞地址, 变相实现通缩机制。
-* 回流手续费：交易中指定额度的代币将会自动添加到流动池内, 保证交易始终存在流动性。
+页面给出合约地址和「代币管理」入口。代币要能买卖，还需要到建池工具添加流动性。
 
-<mark style="color:violet;">注：最低填写0.01，不能超过两位小数。</mark>
+## 结果与注意事项
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-31-33.png" alt=""><figcaption><p>设置买卖手续费</p></figcaption></figure>
+* 开始复利之前可以修改参数；一旦开始复利就锁定，不能再改。
+* 关闭复利只是停止产生利息，之后仍可重新开启。
+* 到期后余额停止增长并保持最终值，不会回落到本金。
+* 部署时不开复利，之后可以在代币控制台补设。
+* 复利类合约 Gas 偏高，不适合在 Gas 昂贵的链上频繁交易。
 
-### (6) 杀机器人（可选）
+## 常见问题
 
-将对开启交易后在n秒内交易的地址全部拉入黑名单, 用于防止机器人抢跑买入，小于30秒。
+### Q: 复利开始后还能改利率吗？
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-36-14.png" alt=""><figcaption><p>设置杀机器人时间</p></figcaption></figure>
+**A:** 不能。开始复利前可以改，开始后参数锁定。
 
-### (7) 增加持币地址（可选）
+### Q: 关闭复利会怎样？
 
-用户交易时, 将会向随机地址空投最小单位代币以增加持币地址，不得超过10个。
+**A:** 只是停止产生利息，余额保持当前值，之后还能重新开启。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-39-48.png" alt=""><figcaption><p>增加持币地址</p></figcaption></figure>
+### Q: 到期后会怎样？
 
-### (8) 开启限购（可选）
+**A:** 到期后停止增长，余额保持最终值，不会回落到本金。
 
-加池子后会立即开启交易，如果关闭交易，最大持有设置为0(限购全部设置成0)。
+### Q: 发完就能交易吗？
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-41-16.png" alt=""><figcaption><p>开启限购</p></figcaption></figure>
+**A:** 不能。需要先到建池工具添加流动性，代币才能买卖。
 
-### (9) 转账手续费（可选）
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-45-37.png" alt=""><figcaption><p>转账手续费设置</p></figcaption></figure>
-
-### (10) 推荐返利（可选）
-
-1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
-2.推荐返利只能新增至3级；推荐返利税单位为 %
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-48-25.png" alt=""><figcaption><p>推荐返利设置</p></figcaption></figure>
-
-### (11) 完成
-
-点击 “`创建`” ，弹出窗口后可以设置靓号合约。设置完成后，点击”`确认创建`“，在小狐狸钱包支付gas费，就完成了。
-
-<figure><img src="https://lh7-us.googleusercontent.com/3eSt_L0zGqXUEbhWI-lJyYXc8S4djDYTft72b1PXKuPZuyY1frPMD2Ur5q5Xm8LlUhQfDzwA9heu8sScBSMraeb1UIajv1rnfHNUy9jEqh1tMx6dBED39pzO8QmnZVm_Di7tcY41G2hAEWGj8yhJdBw" alt=""><figcaption><p>确认创建</p></figcaption></figure>
-
-<mark style="background-color:red;">注意：</mark>
-
-* 能转账不能交易
-* 代币创建完成之后，只能转账，还不能交易。要想使代币可以交易，需要前往PancakeSwap创建一个流动性资金池才可以。教程：[https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity](https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity)
-
-## 常见问题 FAQ
-
-### Q: 持币生息排除地址有哪些？
-
-**A:** 合约权限地址、合约地址、资金池地址均被排除，不会进行持币生息。
-
-### Q: 复利如何实现？复利的代币从哪里来？
-
-**A:** 增发而来，代币复利以增发的形式实现。
-
-### Q: 复利代币和普通分红币有什么区别？
-
-**A:** 普通分红是单次分发奖励；**复利生息会自动利滚利**，产生的收益会持续叠加本金，持仓时间越久，收益增速越快。
-
-### Q: 卖出或转账后还会有利息吗？
-
-**A:** 不会。转出、卖出代币后，持仓余额减少或清空，即刻停止生息；重新持有代币后，自动恢复利息计算。
-
-### Q: 我持有代币，为什么没有看到收益？
-
-**A:** 持仓数量过低，复利收益微小不明显；链上区块结算延迟，刷新钱包或重新添加代币即可；合约收益池未充值，暂无生息奖励来源。
-
-### Q: 频繁交易会影响复利收益吗？
-
-**A:** 会。频繁买卖、转入转出会中断持续持仓周期，破坏复利叠加效果，长期持有收益最大化。
-
-### Q: 可以多钱包分散持仓累计收益吗？
-
-**A:** 支持。多个钱包独立计算生息，各地址复利单独结算，互不影响。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)

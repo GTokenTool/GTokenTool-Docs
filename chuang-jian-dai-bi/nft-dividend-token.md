@@ -1,128 +1,84 @@
 ---
-description: 同时为 NFT 持有者和 LP 提供双重分红的复合型代币
+description: NFT 分红 + LP 分红代币：交易税同时分给 NFT 持有者和 LP，BSC 部署费 0.05 BNB
 ---
 
 # NFT分红+ LP分红代币
 
-**GTokenTool**的 **创建NFT分红+ LP分红代币**工具主要用于发行具备双重激励机制的资产，通过交易税收同时奖励 NFT 持有者与流动性提供者。该工具具备**分红权重可调、自动化双重派发、多维激励配置**等特点。其优势在于能同时锁定流动性并提升 NFT 价值，通过复合收益模型构建极强的社区凝聚力。它特别适用于需深度绑定核心粉丝、追求生态长期稳健发展的 **Web3 初创项目、NFT 艺术团队及高阶模因币运营方**。
+NFT 分红 + LP 分红代币会把买卖手续费同时分给两部分人：持有指定 NFT 集合的地址，和往池子里加过流动性的 LP。适合已经有 NFT 社区、想把 NFT 和代币绑定的项目。
 
-## 核心摘要
+NFT 合约只能是平台发行、不可销毁的集合；用其他 ERC-721 可能导致卡牌漏扫或分红发不出去。
 
-* **功能定位：**&#x4E00;站式多维复合激励代币发行引擎。通过创新的智能合约逻辑，将交易税收转化为双重奖励流，同步回馈给 NFT 持有者与流动性提供者（LP）。
-* **技术特性：\*分红权重自定义：**&#x652F;持灵活调节 NFT 与 LP 之间的收益分配比例，满足项目不同阶段的激励侧重。
-* **自动化双路派发：**&#x5185;置双重自动结算机制，奖励资产无需手动领取，由链上合约精准、高效地分发至合格地址。
-* **多维激励配置：**&#x63D0;供丰富的参数化设置，涵盖分红币种选择、持仓阈值限定等，确保激励精准触达核心用户。
-* **应用价值：**&#x901A;过“资产+权益”的双重绑定，在锁定深厚流动性的同时，大幅提升项目关联 NFT 的实用价值与持有意愿。这种复合收益模型能构建极强的社区归属感，有效降低核心资产抛压。
-* **目标受众：**&#x9700;深度绑定核心粉丝群体的 Web3 初创项目、寻求资产价值最大化的 NFT 艺术团队，以及追求长效稳健生态布局的高阶模因币（Meme）运营方。
+## 准备事项
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+1. 一个 EVM 钱包：MetaMask 或任意支持目标网络的浏览器钱包。安装步骤见 [小狐狸钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)。
+2. 费用：BSC 上 NFT 分红 + LP 分红代币的平台部署费为 **0.05 BNB**；其他网络以创建页显示的为准。链上 Gas 另付。
+3. 代币信息：名称、符号、精度（默认 18）和发行总量。精度和总量上链后不能改。
+4. NFT 合约地址：只支持平台发行的不可销毁 NFT 集合。
+5. 分红设置：每张 NFT 每次分红（按分红币计价，默认 0.005）、最低加池金额、交易所/路由、底池币和分红币。
 
-## 创建NFT分红代币流程
+## 操作步骤
 
-### (1) 连接钱包
+### 1. 选择网络并连接钱包
 
-进入创建页面：[https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+打开发币页 [https://www.gtokentool.com/tokenfactory](https://www.gtokentool.com/tokenfactory)，在顶部网络菜单里选择网络，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>在顶部网络菜单里选择网络</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-22-31.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-### (2) 选择代币模式
+### 2. 选择 NFT 分红 + LP 分红并填写基础信息
 
-点击下拉框，选择 “NFT分红+LP分红代币”。
+在「选择代币类型」里点 **NFT 分红 + LP 分红**，填写代币名称、符号、精度、发行总量和营销钱包地址。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-04-22_16-49-20.png" alt=""><figcaption><p>选择NFT分红+LP分红</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>选择 NFT 分红 + LP 分红并填写基础信息</p></figcaption></figure>
 
-### (3) 填写您的代币信息
+### 3. 填写 NFT、交易对与分红设置
 
-依次填写代币信息，假设我们创建一个代币叫——“G TOKEN”，填写如下：
+依次填写：
 
-* **代币全称：**&#x47; TOKEN
-* **代币简称：**&#x47;T
-* **总供应量：**&#x31;000000（代币数量）
-* **代币精度：**&#x31;8（小数点后的位数）
-* **管理员地址：**&#x9ED8;认为连接钱包地址
-* **营销钱包地址：**&#x8BBE;置营销钱包地址
-* **NFT地址：**&#x8BBE;置NFT地址
-* **选择池底：**&#x42;NB
-* **选择交易所：**&#x70;ancakeSwapTest V2
-* **分红的代币：**&#x42;NB
+* **NFT 合约地址**：仅支持平台发行、不可销毁的 NFT 集合。
+* **每张 NFT 每次分红**：按分红币计价，默认 0.005；买卖或普通转账时检查分红路由余额并自动发放。
+* **最低加池金额**：按交易对币实际转入 Pair 的数量填写，低于该金额的加池交易会回滚。
+* **交易所/路由、底池币、分红币**。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_11-49-59.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>填写 NFT 合约、分红金额与交易对</p></figcaption></figure>
 
-### (4) 买卖手续费设置（可选）
+### 4. 核对费用并部署
 
-根据自己的需求设置买卖手续费。
+确认「本次平台部署服务费」为 **0.05 BNB**，钱包网络手续费另计。点「创建代币」，在钱包里核对网络、平台费和 Gas，确认交易后等待上链。
 
-* 营销手续费：交易中指定额度的代币将会自动转入营销钱包中, 用于项目方做其他营销。
-* 销毁手续费：交易中指定额度的代币将会被打入黑洞地址, 变相实现通缩机制。
-* 回流手续费：交易中指定额度的代币将会自动添加到流动池内, 保证交易始终存在流动性。
-* NFT分红手续费：交易中指定额度的代币将会归集至专项分红池，按规则分配给持有项目指定 NFT 的钱包，赋能 NFT 生态持有价值。
-* 加池分红手续费：交易中指定额度的代币将会用于购买分红代币，按持仓占比发送给 LP 持有者，激励用户添加流动性。
+<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>核对平台费后点「创建代币」</p></figcaption></figure>
 
-<mark style="color:violet;">注：最低填写0.01，不能超过两位小数。</mark>
+### 5. 部署完成后
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_13-31-22.png" alt=""><figcaption><p>设置买卖手续费</p></figcaption></figure>
+页面给出合约地址和「代币管理」入口。代币要能买卖，还需要到建池工具添加流动性；有交易量后才会产生 NFT 和 LP 分红。
 
-### (5) 杀机器人（可选）
+## 结果与注意事项
 
-将对开启交易后在n秒内交易的地址全部拉入黑名单, 用于防止机器人抢跑买入，小于30秒。
+* NFT 合约必须是平台发行、不可销毁的集合，否则可能漏扫或发不出分红。
+* NFT 分红和 LP 分红同时发放，两部分比例在手续费设置里配置。
+* 分红来自买卖手续费，交易量低时分红很少。
+* 默认只对 DEX 买卖扣税；开启转账手续费后，钱包互转也会扣。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-36-14.png" alt=""><figcaption><p>设置杀机器人时间</p></figcaption></figure>
+## 常见问题
 
-### (6) 增加持币地址（可选）
+### Q: 可以用自己的 NFT 合约吗？
 
-用户交易时, 将会向随机地址空投最小单位代币以增加持币地址，不得超过10个。
+**A:** 不建议。只支持平台发行、不可销毁的 NFT 集合；使用其他 ERC-721 可能导致卡牌漏扫或分红无法正常发放。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-39-48.png" alt=""><figcaption><p>增加持币地址</p></figcaption></figure>
+### Q: NFT 分红怎么发？
 
-### (7) 开启限购（可选）
+**A:** 买卖或普通转账时检查分红路由余额，按每张 NFT 的设定金额自动发放给 NFT 持有者。
 
-加池子后会立即开启交易，如果关闭交易，最大持有设置为0(限购全部设置成0)。
+### Q: NFT 和 LP 的分红比例能调吗？
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-41-16.png" alt=""><figcaption><p>开启限购</p></figcaption></figure>
+**A:** 在「买卖手续费设置」里分别配置 NFT 分红和 LP 分红的比例。
 
-### (8) 转账手续费（可选）
+### Q: 发完就能交易吗？
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-45-37.png" alt=""><figcaption><p>转账手续费设置</p></figcaption></figure>
+**A:** 不能。需要先到建池工具添加流动性，代币才能买卖。
 
-### (9) 推荐返利（可选）
-
-1.用户通过空投可绑定上下级关系，下级交易时，上级可获得推荐费用。\
-2.推荐返利只能新增至3级；推荐返利税单位为 %
-
-<figure><img src="../.gitbook/assets/Snipaste_2026-07-17_10-48-25.png" alt=""><figcaption><p>推荐返利设置</p></figcaption></figure>
-
-### (10) 完成
-
-点击 “`创建`” ，弹出窗口后可以设置靓号合约。设置完成后，点击”`确认创建`“，在小狐狸钱包支付gas费，就完成了。
-
-<figure><img src="https://lh7-us.googleusercontent.com/VWQRjkhiVXn5n9Rlq1lwSb_dbpEBA8kipX_KdCqX29L4uusWW3wxcNGZL0g7co_QsNK0CsdSIOkk6dI8kUp3JwY4XahFEWFtho_dtvxyirmIEai6pJu773nAZ1ztsoHygYjjqXLzPki0dhaRmbarZG4" alt=""><figcaption><p>确认创建</p></figcaption></figure>
-
-<mark style="background-color:red;">注意：</mark>
-
-* 代币创建完成之后，只能转账，还不能交易。要想使代币可以交易，需要前往PancakeSwap创建一个流动性资金池才可以。教程：[https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity](https://docs.gtokentool.com/qu-zhong-xin-hua-jiao-yi/create-liquidity)
-* 暂不支持其他平台创建的NFT
-
-## 常见问题 FAQ
-
-### Q: 什么是 NFT 分红+ LP 分红？
-
-**A:** 同时满足两个条件就能拿双重分红：持有指定 NFT + 为池子提供流动性（持有 LP），缺一个就少一份收益。LP 占比分基础收益，NFT 给收益加成，两个乘起来就是你到手的分红。总分红 = LP 分红 + NFT 分红（含加成）
-
-### Q: 转出或卖掉 NFT 后，还能享受分红吗？
-
-**A:** 不能。一旦 NFT 转出、出售、转移至其他钱包，立即失去分红资格，重新购入持有后自动恢复权益。
-
-### Q: 我有代币也有 NFT，为什么没有分红？
-
-**A:** NFT 合约未绑定白名单、不属于指定合集；NFT 暂时托管 / 质押在第三方平台，不在本地钱包；分红资金池暂无充值资产，无收益可分发；钱包缓存延迟，重新连接钱包刷新即可。
-
-### Q: 代币持仓数量会影响分红高低吗？
-
-**A:** 核心权重以**NFT 为主**，代币仅作为生态通行证；不会因为代币持仓少，就限制 NFT 对应的基础分红权益。
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
