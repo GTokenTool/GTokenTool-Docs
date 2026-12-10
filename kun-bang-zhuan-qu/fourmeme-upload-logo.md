@@ -1,12 +1,15 @@
 ---
-description: 在 Four 专区给代币设置 Logo：直接上传图片，或粘贴 Four.meme 返回的 static 图片链接。
+description: 在 Four 专区给代币设置 Logo：直接选本地图片（自动上传到 Four.meme），或粘贴 Four.meme 返回的 static 图片链接。
 ---
 
 # FOUR.MEME 上传 Logo 教程
 
-在 GTokenTool 的 Four 专区创建代币时，Logo 有两种填法：直接上传本地图片，或者粘贴一个可公开访问的图片链接。Four.meme 创建页返回的 `https://static.four.meme/...` 链接也可以直接用。
+在 GTokenTool 的 Four 专区创建代币时，Logo 有两种填法，**最终图片都存在 Four.meme，不是传到 GTokenTool 图床**：
 
-一般优先用「上传图片」，少一步，也不受第三方页面改版影响。下面把两种方式都写清楚。
+* 在 Four 专区直接选本地图片：创建时会自动上传到 Four.meme 的 `uploadFile` 接口，拿回 `https://static.four.meme/...` 链接；
+* 先在 Four.meme 创建页上传，再从 Network 面板复制 static 链接，粘回 Four 专区。
+
+不想开 F12 就用第一种。下面把两种方式都写清楚。
 
 ## 准备事项
 
@@ -23,11 +26,13 @@ description: 在 Four 专区给代币设置 Logo：直接上传图片，或粘�
 
 <figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>在 Four 专区的「Logo URL」里上传图片或粘贴链接</p></figcaption></figure>
 
-### 2. 直接上传图片（推荐）
+### 2. 直接选本地图片（推荐）
 
-在「代币信息 → Logo URL」里点「上传图片」，选择本地图片。上传完成后左侧会显示预览，确认图片正常显示再继续。
+在「代币信息 → Logo URL」里点「上传图片」，选择本地图片。页面会先在本地预览；点「创建并首买」时，工具会先登录 Four.meme，把图片上传到 Four.meme 的上传接口，拿回 `static.four.meme` 链接后再创建。
 
-### 3. 或使用 Four.meme 的 static 链接
+图片仍然由 Four.meme 托管，不经过 GTokenTool 的图床。
+
+### 3. 或先传 Four.meme，再粘 static 链接
 
 如果图片已经在 Four.meme 上传过，可以复制它的 `https://static.four.meme/...` 链接，粘贴到「粘贴图片链接」框。
 
@@ -45,17 +50,21 @@ Four.meme 页面可能改版，找不到 Network 里的图片地址时，直接�
 
 ## 结果与注意事项
 
-* 推荐直接用「上传图片」，不依赖 Four.meme 页面结构，也不会因为第三方链接失效导致 Logo 空白。
+* 两种方式最终都使用 Four.meme 的 `static.four.meme` 链接；直接选图只是省掉手动 F12 的步骤，图片仍由 Four.meme 托管。
+* 直接选图时，真正上传发生在点「创建并首买」之后；页面里的预览只是本地预览。
 * 粘贴的链接必须是公开可访问的 `https://` 地址；`blob:`、本地文件路径或需要登录的链接都不行。
 * 图片建议不超过 1 MB，格式支持 JPG / PNG / GIF / SVG。
 * Logo 会写进创建参数，提交前再核对一次预览；创建后修改 Logo 可能受 Four.meme 规则限制。
-* 页面截图里的图片和链接仅作演示，操作时换成你自己的 Logo。
 
 ## 常见问题
 
 ### Q: 必须用 Four.meme 上传拿链接吗？
 
-**A:** 不需要。GTokenTool Four 专区支持直接上传图片，推荐用这个方式。
+**A:** 不必须手动拿链接。Four 专区可以直接选本地图片，创建时自动上传到 Four.meme 并换成 `static.four.meme` 链接；不想开 F12 就用这个方式。
+
+### Q: 直接上传是传到 GTokenTool 吗？
+
+**A:** 不是。图片会传到 Four.meme 的上传接口，最终链接仍是 `static.four.meme`，GTokenTool 只负责发起上传和带入创建参数。
 
 ### Q: 粘贴 static.four.meme 链接后预览不显示？
 
