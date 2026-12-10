@@ -173,14 +173,6 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 * **Token lock / LP lock / unlock**: free, gas only.
 * **Swap / remove liquidity**: no platform fee; DEX fees and gas are separate.
 
-## Retired or no longer offered
-
-* **ERC-314**: hidden from the token types, no new deployments.
-* **ERC-404**: retired.
-* **EVM presale**: retired (the Solana site still offers presales).
-* **HECO, PEGO**: retired and no longer in the network menu.
-* The old **Mint NFT** entry has been split into two tools, **NFT collection** and **NFT sale**.
-
 ## TON
 
 * [Create a token](https://ton.gtokentool.com/create): 5 TON
