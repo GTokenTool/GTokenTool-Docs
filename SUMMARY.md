@@ -21,6 +21,7 @@
 * [创建代币](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [代币类型对比](chuang-jian-dai-bi/dai-bi-lei-xing.md)
   * [标准代币](chuang-jian-dai-bi/standard-token.md)
+  * [任意链创建代币](chuang-jian-dai-bi/any-chain-token.md)
   * [黑洞分红代币](chuang-jian-dai-bi/black-hole-dividends.md)
   * [营销回流代币](chuang-jian-dai-bi/liquidity-generator-token.md)
   * [持币分红代币](chuang-jian-dai-bi/baby-token.md)
