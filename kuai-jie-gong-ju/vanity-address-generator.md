@@ -24,7 +24,7 @@ description: https://www.gtokentool.com/
 
 填写想要的地址前缀或后缀，点开始扫描；扫描在本地计算，不收费。
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>设置靓号条件并扫描</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. 复制 Bytecode 部署
 
