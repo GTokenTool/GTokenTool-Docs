@@ -4,6 +4,8 @@ description: 开通市值会员体系，提升持有权益，强化长期价值�
 
 # 市值会员
 
+市值会员只能在 BNB Chain 开通；开通后，[市值机器人](market-cap-robot.md)在其他链也能使用公用节点、不按笔收费。
+
 ## 操作步骤
 
 提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)

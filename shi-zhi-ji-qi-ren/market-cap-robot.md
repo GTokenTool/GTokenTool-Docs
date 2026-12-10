@@ -1,247 +1,85 @@
 ---
-description: 市值机器人流程拆解，支持多种类型的 Swap
+description: 市值机器人：用自己的批量钱包刷量、买入、卖出、高抛低吸，支持多条 EVM 链
 ---
 
 # 市值机器人
 
-## 市值机器人视频教程
+市值机器人用你生成或导入的一批钱包去买卖自己的代币：交易量和持币活跃度都来自你控制的钱包，而不是租来的。策略有买入、卖出、刷交易量、高抛低吸（含防夹刷量），金额区间、间隔和滑点都可以调，每笔交易都记进运行日志。
 
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
+机器人跑在你自己的浏览器标签页里，不上传服务器；网络跟随页面顶部的网络菜单，主站支持的 EVM 链都能用。
 
-## 市值机器人支持以下链及Swap
+## 准备事项
 
-* ETH: Uniswap V2、Uniswap V3
-* BSC: PancakeSwap V2、PancakeSwap V3、PancakeSwap V4(CLAMM)、FOUR、Flap
-* ARB: Uniswap V2、Uniswap V3
-* BASE: Uniswap V2、Uniswap V3
-* Polygon: QuickSwap V2、Uniswap V2、Uniswap V3
-* X Layer: PotatoSwap V2
-* Robinhood: Uniswap V2、Uniswap V3、Flap
+1. 一个浏览器钱包：MetaMask 或任意 EVM 钱包，用来连接页面主钱包。安装步骤见 [小狐狸钱包安装教程](../fu-zhu-xin-xi/metamask-installation.md)。
+2. 运行钱包：在「机器人钱包」里一次生成一批，或导入已有私钥。私钥只保存在本机浏览器，可以设置解锁方式；每个钱包要单独充值：单笔买入金额 + 一点 Gas。
+3. 费用：每笔服务费按链不同（BSC 上 0.0001 BNB/笔，Ethereum 上 0.00003 ETH/笔，以页面显示为准）；开通市值会员后使用平台公用节点不再按笔收费。**市值会员只能在 BNB Chain 开通**，开通后其他链也能用。
+4. 代币已经建池：填入合约地址后，面板会自动列出能刷的池子（池子类型、计价币、费率档位）。
 
-## 市值机器人具体操作流程
+## 操作步骤
 
-### 1. 连接钱包
+### 1. 选择网络并连接钱包
 
-市值机器人：[https://robotv2.gtokentool.com/#/marketbot](https://robotv2.gtokentool.com/#/marketbot)
+打开 [市值机器人](https://www.gtokentool.com/bot/robot)，在顶部网络菜单里选链，点右上角「连接钱包」，选 **Injected**（浏览器扩展钱包，如 MetaMask）。
 
-进入市值机器人页面，点击右上角连接钱包（选择小狐狸钱包），然后选择公链，我用 BSC 测试网演示。注意连接钱包内的网络要与选择的公链一致，以免出现不必要的损失。
+<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
 
-<mark style="color:purple;">非会员费用：0.0001 BNB/ 笔交易，不同链收费不同，以实际标注为准。</mark>点击”`解锁会员权益`“可跳转至会员开通页面。
+### 2. 填写代币地址并选择池子
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>连接钱包</p></figcaption></figure>
+在「1 · 交易标的」里粘贴代币合约地址，面板会自动读取可交易的池子。节点默认是平台节点（会员用公用节点不收费）；池子可以选「自动按流动性」或「手动指定」。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>选择公链</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>填写代币地址，选择节点和池子</p></figcaption></figure>
 
-### 2. 基础配置
+### 3. 选择策略并设置参数
 
-选择交易所，输入代币地址，并选择或输入对应的池子类型。选择 PancakeSwap V3 还需要选择对应的池子费用级别。
+在「2 · 运行策略」里选一种策略：买入、卖出、刷交易量、高抛低吸或防夹刷量。然后设置每笔金额区间、每一批之间的间隔和滑点；「高级设置」里可以配置目标价和钱包分配。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-01-29.png" alt=""><figcaption><p>配置代币信息</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>选择策略，设置金额、间隔和滑点</p></figcaption></figure>
 
-配置好后，点击“`查池子`”，确认池子信息是否正确。若查池子失败，请检查池子信息是否有误。
+### 4. 准备钱包并开始运行
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-04-32.png" alt=""><figcaption><p>查池子</p></figcaption></figure>
+在「3 · 运行」里点「管理钱包」，生成或导入运行钱包；先做「钱包准备」（给每个钱包补 Gas 和买入金额），再点「提前授权」。
 
-### 3. 选择交易模式并配置参数
+执行方式选「稳妥」或「快速」，设置每轮钱包数。第一次运行建议每轮 1 个钱包、小额试跑，确认日志里的成交和失败原因正常后再放大。
 
-这里有四种模式可以选择：拉盘、砸盘、刷交易量、高抛低吸。
+<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>机器人钱包：生成或导入批量钱包</p></figcaption></figure>
 
-#### 拉盘模式：
+<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>设置执行方式和每轮钱包数，开始运行</p></figcaption></figure>
 
-* **买入计算方式：**&#x91D1;额、数量（两边输入一样数值就是固定值）
-* **时间间隔：**&#x9ED8;认 8\~15 秒，可自行修改
-* **滑点：**&#x5FC5;填，根据自己的需求设置
-* **高级设置：**&#x975E;必填
-* **钱包使用方式：**&#x987A;序、随机
-* **目标价格：**&#x8FBE;到目标价格时停止程序（<mark style="color:purple;">拉盘模式目标价格必须大于当前价格</mark>）
-* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">拉盘模式只支持一键买入，买入计算方式必须选择金额</mark>），可设置执行次数（默认一次）
+### 5. 查看运行记录与停止
 
-若使用钱包同时交易，需先点击”`授权`“，再点击“`一键买入`”。
+运行日志按每轮、每笔显示，交易哈希可以直接点开看区块浏览器。切换页面不会停止机器人，关闭或刷新页面才会停止；停止后在同一页把代币和原生币归集到一个地址。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>拉盘模式参数配置</p></figcaption></figure>
+## 结果与注意事项
 
-#### 砸盘模式 ：
+* 每一轮「买 + 卖」的固定损耗是：买入税 + 卖出税 + 池子手续费 × 2 + 价格冲击 × 2 + Gas × 2。零税池子大约 0.6%–1%，5%/5% 的税币一次来回就超过 10%。
+* 刷得过快容易被三明治攻击（夹子），建议先用每轮 1 个钱包并适当拉长间隔。
+* 私钥只在本机浏览器，导出件要自己保管好，拿到它的人就能拿走里面的币。
+* 机器人跟着标签页运行，关闭或刷新页面会停止正在运行的任务。
+* 市值会员只能在 BNB Chain 开通；开通后其他链的机器人也能用公用节点、不按笔收费。
 
-* **卖出计算方式：**&#x767E;分比、金额、数量（两边输入一样数值就是固定值）
-* **时间间隔：**&#x9ED8;认 8\~15 秒，可自行修改
-* **滑点：**&#x5FC5;填，根据自己的需求设置
-* **高级设置：**&#x975E;必填
-* **钱包使用方式：**&#x987A;序、随机
-* **目标价格：**&#x8FBE;到目标价格时停止程序（<mark style="color:purple;">砸盘模式目标价格必须小于当前价格</mark>）
-* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">砸盘模式只支持一键卖出，卖出计算方式必须选择数量或百分比</mark>），可设置执行次数（默认一次）
+## 常见问题
 
-若使用钱包同时交易，需先点击”`授权`“，再点击“`一键卖出`”。
+### Q: 一定要开通会员才能用吗？
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>砸盘模式参数配置</p></figcaption></figure>
+**A:** 不开也能跑，但额度更低、每笔服务费更高；开通会员后使用公用节点不再按笔收费。会员只能在 BNB Chain 开通，开通后各链通用。
 
-#### 刷交易量模式：
+### Q: 钱包私钥存在哪？
 
-* **买入概率：**&#x8F93;入后卖出概率自动算出（买入概率为40%，卖出概率就是60%）
-* **买入计算方式：**&#x91D1;额、数量（两边输入一样数值就是固定值）
-* **卖出计算方式：**&#x767E;分比、金额、数量（两边输入一样数值就是固定值）
-* **时间间隔：**&#x9ED8;认 8\~15 秒，可自行修改
-* **最低价格：**&#x5728;执行过程中，当前价格比最低价格低，停止执行，默认是0（非必填）
-* **最高价格：**&#x5728;执行过程中，当前价格比最高价格高，停止执行，默认无穷大（非必填）
-* **滑点：**&#x5FC5;填，根据自己的需求设置
-* **高级设置：**&#x975E;必填
-* **钱包使用方式：**&#x987A;序、随机
-* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">刷交易量模式不支持</mark>），可设置执行次数（默认一次）
+**A:** 生成的钱包存在你的浏览器里，刷新不会丢，也可以随时导出；可以设置解锁方式加密保存。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>刷交易量模式参数配置</p></figcaption></figure>
+### Q: 支持哪些链？
 
-#### 高抛低吸模式：
+**A:** 跟随顶部网络菜单，主站支持的 EVM 链（BNB Chain、Ethereum、Base、Arbitrum、Polygon、opBNB、Core、X Layer、Conflux eSpace、ApeChain、Morph、ARC、Robinhood 等）都能用。
 
-* **买入计算方式：**&#x91D1;额、数量（两边输入一样数值就是固定值）
-* **卖出计算方式：**&#x767E;分比、金额、数量（两边输入一样数值就是固定值）
-* **时间间隔：**&#x9ED8;认 8\~15 秒，可自行修改
-* **最低价格：**&#x4F4E;于某个价格开始吸货买入，用于市值管理价格托底
-* **最高价格：**&#x9AD8;于某个价格开始抛售，用于市值管理最高价格限制
-* **滑点：**&#x5FC5;填，根据自己的需求设置
-* **高级设置：**&#x975E;必填
-* **钱包使用方式：**&#x987A;序、随机
-* **gasLimit**_**gasPrice**_**钱包同时交易：**&#x591A;钱包同时买入卖出（<mark style="color:purple;">高抛低吸模式不支持</mark>），可设置执行次数（默认一次）
+### Q: 为什么会被夹？
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>高抛低吸模式参数配置</p></figcaption></figure>
+**A:** 夹子（三明治攻击）是别人看到你的买单后抢在你前后各插一笔吃掉差价。可以选「防夹刷量」策略，或把间隔拉长、每轮钱包数调小。
 
-### 4. 导入钱包
+### Q: 刷量要花多少成本？
 
-点击“`导入钱包`”，输入钱包私钥，点击“`导入`”。
+**A:** 每轮买卖的固定损耗见上面「结果与注意事项」；刷量的目标是把固有亏损压到最小，而不是赚钱。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-12-47.png" alt=""><figcaption><p>导入钱包</p></figcaption></figure>
-
-导入成功后，下方会显示钱包余额、底池代币余额以及代币余额。若没有显示，点击“刷新”获取最近钱包余额。<mark style="color:purple;">建议每次交易之前刷新一次，以免因余额不足导致交易失败。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-16-03.png" alt=""><figcaption><p>导入钱包成功</p></figcaption></figure>
-
-### 5. 开始交易
-
-点击“`开始`”，开始执行交易。没有设置目标价格或者打开钱包同时交易，需要自己手动点击“`停止`”去停止交易。交易成功后，会显示交易哈希。点击哈希可以跳转到对应的区块链浏览器，查看具体的交易情况。
-
-#### 拉盘模式：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-23-16.png" alt=""><figcaption><p>拉盘模式交易日志</p></figcaption></figure>
-
-点击“`刷新`”，可以查看是否买入成功。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-29-57.png" alt=""><figcaption><p>拉盘模式交易结果</p></figcaption></figure>
-
-#### 砸盘模式：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-31-34.png" alt=""><figcaption><p>砸盘模式交易日志</p></figcaption></figure>
-
-点击“`刷新`”，可以查看是否卖出成功。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-32-22.png" alt=""><figcaption><p>砸盘模式交易结果</p></figcaption></figure>
-
-#### 刷交易量模式：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-52-06.png" alt=""><figcaption><p>刷交易量模式交易日志</p></figcaption></figure>
-
-点击“`刷新`”，可以查看是否交易成功。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-41-33.png" alt=""><figcaption><p>刷交易量模式交易结果</p></figcaption></figure>
-
-#### 高抛低吸模式：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-56-42.png" alt=""><figcaption><p>高抛低吸模式交易日志</p></figcaption></figure>
-
-点击“`刷新`”，可以查看是否交易成功。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-56-57.png" alt=""><figcaption><p>高抛低吸模式交易结果</p></figcaption></figure>
-
-### 6. 其他功能
-
-#### 生成钱包：
-
-点击“`生成钱包`”，输入生成钱包数量，点击“`确定`”。<mark style="color:purple;">注意：生成钱包会覆盖已存在的钱包，并无法找回。请务必保存好已存在的钱包私钥。</mark><mark style="color:purple;background-color:purple;">免费使用。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-00-32.png" alt=""><figcaption><p>生成钱包</p></figcaption></figure>
-
-生成成功后，点击“`导出私钥`"。<mark style="color:purple;">请务必确认钱包信息是否下载完整，以免造成不必要的损失。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-08-04.png" alt=""><figcaption><p>导出私钥</p></figcaption></figure>
-
-#### 转账：
-
-点击对应代币边上的`转账`按钮，可以连接钱包内的代币转给每个钱包。<mark style="color:purple;">每次转账费用0.02 BNB，由连接钱包支付，会员减半。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-10-37.png" alt=""><figcaption><p>批量转账</p></figcaption></figure>
-
-转账成功后会弹出成功提示，也可以点击”`刷新`“查看转账情况。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-15-05.png" alt=""><figcaption><p>批量转账成功</p></figcaption></figure>
-
-#### 单钱包卖出：
-
-点击对应钱包后的`卖出`按钮，可以单独卖出钱包内的所有代币。<mark style="color:purple;">费用与砸盘模式一致，</mark><mark style="color:purple;background-color:purple;">会员免费。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-17-41.png" alt=""><figcaption><p>单钱包卖出</p></figcaption></figure>
-
-#### 一键清仓：
-
-点击”`一键清仓`“，可以卖出所有钱包内的代币。<mark style="color:purple;">费用与砸盘模式一致，</mark><mark style="color:purple;background-color:purple;">会员免费。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-20-45.png" alt=""><figcaption><p>一键清仓</p></figcaption></figure>
-
-#### 归集：
-
-点击对应代币边上的归集按钮，可以将所有钱包内的代币归集到指定钱包。<mark style="color:purple;background-color:purple;">免费使用。</mark>
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-23-01.png" alt=""><figcaption><p>批量归集</p></figcaption></figure>
-
-## 常见问题 FAQ
-
-### Q: 批量买入/卖出的钱包，会被识别为夹子或者机器人吗？
-
-**A:** 不会，夹子以及机器人利用的是抢跑区块的原理，很容易判断。而市值管理系统的所有买卖都是正常的交易，不会被识别为机器人。
-
-### Q: 平台会拿到你的私钥吗？
-
-**A:** 绝对不可能，你的私钥不会存储在平台上，所有操作都是基于前端执行的，请放心使用。
-
-### Q: 最多可以导入多少钱包？
-
-**A:** 为了确保操作的稳定性和流畅性，一次性导入的钱包数量最好低于100个。
-
-### Q: 不同链转账费用（会员减半）?
-
-**A:** 不同公链转账费用不同，以页面标注为准。
-
-* Ethereum: 0.002 ETH
-* BSC: 0.02 BNB
-* Arbitrum: 0.002 ETH
-* Base: 0.002 BSAE
-* Polygon: 0 POL
-* X Layer: 0.05 OKB
-* Robinhood: 0.002 ETH
-
-### Q: 不同链非会员费用？
-
-**A:** 不同公链非会员费用不同，以页面标注为准。
-
-* Ethereum: 0.00003 ETH
-* BSC: 0.0001 BNB
-* Arbitrum: 0.00003 ETH
-* Base: 0.00003 BSAE
-* Polygon: 0.2 POL
-* X Layer: 0.001 OKB
-* Robinhood: 0.00003 ETH
-
-### Q: 有哪些常见报错？
-
-* 有Gas但底池代币不足
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-24_10-08-38.png" alt=""><figcaption></figcaption></figure>
-
-* 底池代币充足但Gas不足
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-24_10-13-20.png" alt=""><figcaption></figcaption></figure>
-
-* Gas 和底池代币均不足
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-24_10-10-19.png" alt=""><figcaption></figcaption></figure>
-
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
