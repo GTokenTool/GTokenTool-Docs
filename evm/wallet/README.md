@@ -9,3 +9,4 @@ description: 在浏览器本地生成靓号钱包、隐匿转账和迁移钱包�
 - [靓号钱包](vanity-wallet.md)
 - [隐匿转账](distribute.md)
 - [迁移钱包资产](migrate.md)
+- [批量生成钱包](generate-wallet.md)
