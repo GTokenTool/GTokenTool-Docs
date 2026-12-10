@@ -8,11 +8,11 @@ description: 用固定单价发行打新，支持转账即铸造，或只允许�
 
 GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址、单价、每份数量和收款地址即可部署。支持**普通打新**和**币安 AI 专属**两种参与方式，并可选设置总铸造数量与单地址上限。
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>填写打新参数</p></figcaption></figure>
+
 
 支持两种参与方式：**普通打新**任何钱包都可以参与；**币安 AI 专属**只接受持有 Binance Agent ID 的钱包，网页只提供复制给币安 AI 的指令，目前仅支持 BNB Chain 主网和测试网。
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>选择币安 AI 专属</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -28,6 +28,10 @@ GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址
 ### 1. 连接钱包并选择网络
 
 打开 [https://www.gtokentool.com/createInscription](https://www.gtokentool.com/createInscription)，在右上角连接钱包。页面顶部的网络就是本次部署使用的链，切换网络后服务费与可用功能会跟着变化。
+
+<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>填写打新参数</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>选择币安 AI 专属</p></figcaption></figure>
 
 ### 2. 填写打新参数
 

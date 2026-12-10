@@ -8,7 +8,7 @@ description: 创建质押挖矿矿池：设置每日奖励、挖矿时长、锁�
 
 GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、挖矿时长、每日奖励和锁仓期即可。创建后用户可以在矿池页质押、解押和领取收益，项目方可以在管理页补项目资料、调整锁仓时长。
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>填写挖矿参数</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -24,6 +24,8 @@ GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、
 ### 1. 连接钱包并选择网络
 
 打开 [https://www.gtokentool.com/mining](https://www.gtokentool.com/mining)，连接钱包并选择网络。部署费按当前网络显示。
+
+<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>填写挖矿参数</p></figcaption></figure>
 
 ### 2. 填写挖矿参数
 

@@ -8,7 +8,7 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 
 锁定的是 LP 代币本身，不是池子里的两种资产；锁仓期间用户仍然可以正常买卖，只是流动性无法被撤走。
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>选择交易对并解析 LP 代币地址</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -29,6 +29,8 @@ description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺�
 如果你是从代币控制台的流动性入口进来的，页面会自动预填当前池子的 LP 代币地址，可以直接跳到第 3 步。
 
 <figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>选择交易对并解析 LP 代币地址</p></figcaption></figure>
 
 ### 2. 解析 LP 代币地址
 

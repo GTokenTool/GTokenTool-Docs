@@ -8,7 +8,7 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 锁定记录会写在链上，社区可以在区块浏览器上核对。到期后回到 [我的锁定记录](https://www.gtokentool.com/lockrecords) 解锁即可取回。
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>填写代币锁参数</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -29,6 +29,8 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 打开 [https://www.gtokentool.com/tokenlock](https://www.gtokentool.com/tokenlock)，连接钱包并选择网络。
 
 <figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>连接钱包时选择 Injected</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>填写代币锁参数</p></figcaption></figure>
 
 ### 2. 填写锁定信息
 

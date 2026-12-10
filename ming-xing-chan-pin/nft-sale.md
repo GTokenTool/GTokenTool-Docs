@@ -8,7 +8,7 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 
 如果只是想要一个可以持续铸造的 NFT 集合，不需要价格和返利，用 [创建 NFT](nft-minting.md) 即可。
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>填写 NFT 发售参数</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -23,6 +23,8 @@ NFT 发售是在链上部署一个带付费铸造的合约：用户按你设定�
 ### 1. 连接钱包并选择网络
 
 打开 [https://www.gtokentool.com/nft/sale](https://www.gtokentool.com/nft/sale)，连接钱包。页面会检查当前网络是否部署了 NFT 发售工厂。
+
+<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>填写 NFT 发售参数</p></figcaption></figure>
 
 ### 2. 填写基础信息
 

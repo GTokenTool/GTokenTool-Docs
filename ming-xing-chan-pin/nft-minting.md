@@ -8,7 +8,7 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 
 这个页面只负责创建集合，不带付费发售和邀请返利。想做付费铸造，请看 [NFT 发售](nft-sale.md)。
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>填写 NFT 集合信息</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -22,6 +22,8 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 ### 1. 连接钱包并选择网络
 
 打开 [https://www.gtokentool.com/nft](https://www.gtokentool.com/nft)，连接钱包。当前网络必须已经部署 NFT 集合工厂，页面会直接提示是否支持。
+
+<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>填写 NFT 集合信息</p></figcaption></figure>
 
 ### 2. 填写集合信息
 

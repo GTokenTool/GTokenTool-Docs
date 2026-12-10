@@ -8,7 +8,7 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 
 创建 IDO 时完成时间、额度、汇率和推荐奖励等基础设置；项目名称、Logo、Banner、社媒链接和项目代币，创建后在控制台补。平台按募资金额收取 2% 手续费。
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>填写 IDO 参数</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -23,6 +23,8 @@ IDO 是项目方在链上公开认购代币的方式：用户用指定币种按�
 ### 1. 连接钱包并选择网络
 
 打开 [https://www.gtokentool.com/idov2](https://www.gtokentool.com/idov2)，连接钱包并选择网络。部署费与平台手续费都按当前网络显示。
+
+<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>填写 IDO 参数</p></figcaption></figure>
 
 ### 2. 设置起止时间
 

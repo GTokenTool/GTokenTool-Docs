@@ -8,7 +8,7 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 创建流程和 [创建质押挖矿](create-mining.md) 基本一致，区别是质押物从 ERC-20 换成了 NFT 集合。
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>填写质押 NFT 挖矿参数</p></figcaption></figure>
+
 
 ## 准备事项
 
@@ -22,6 +22,8 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 ### 1. 连接钱包并选择网络
 
 打开 [https://www.gtokentool.com/pledgeNFT](https://www.gtokentool.com/pledgeNFT)，连接钱包并选择网络。
+
+<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>填写质押 NFT 挖矿参数</p></figcaption></figure>
 
 ### 2. 填写挖矿参数
 
