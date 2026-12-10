@@ -230,16 +230,6 @@
   * [Sui Wallet setup and usage](sui/sui-wallet-setup-and-usage.md)
   * [How Sui is structured](sui/how-sui-is-structured.md)
 
-## SVMBNB
-
-* [Set up a wallet for svmBNB](soon-svmbnb/set-up-a-wallet-for-svmbnb.md)
-* [Create a token on svmBNB](soon-svmbnb/create-a-token-on-svmbnb.md)
-* [Create a token](svmbnb/chuang-jian-dai-bi/README.md)
-  * [Create a token on SVMBNB](svmbnb/chuang-jian-dai-bi/create-a-token-on-svmbnb.md)
-* [Register an API key](kun-bang-jie-dian-zu-jie/register-an-api-key.md)
-* [Using the node](kun-bang-jie-dian-zu-jie/using-the-node.md)
-* [Binance bundle service integration guide](kun-bang-jie-dian-zu-jie/binance-bundle-service-integration-guide.md)
-
 ## Additional info
 
 * [How do I add a logo to my token?](how-do-i-add-a-logo-to-my-token.md)
