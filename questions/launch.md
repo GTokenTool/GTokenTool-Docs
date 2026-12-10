@@ -8,7 +8,7 @@ description: 上 logo、加池、锁仓、市值运营，以及上线后常见�
 
 ## 相关教程
 
-- [流动性与兑换](../evm/liquidity/README.md)
+- [流动性与建池](../evm/liquidity/README.md)
 - [锁](../evm/lock/README.md)
 - [市值机器人](../evm/market/README.md)
 

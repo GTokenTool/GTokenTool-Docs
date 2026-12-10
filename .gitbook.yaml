@@ -1,6 +1,10 @@
 redirects:
   bnb-chain-yu-evm-lian/market/springboard-market-cap-robot: shi-zhi-ji-qi-ren/market-cap-robot.md
   shi-zhi-ji-qi-ren/springboard-market-cap-robot: shi-zhi-ji-qi-ren/market-cap-robot.md
+  bnb-chain-yu-evm-lian/liquidity/swap: evm/liquidity/README.md
+  evm/liquidity/swap: evm/liquidity/README.md
+  bnb-chain-yu-evm-lian/batch/batch-swap: evm/batch/README.md
+  evm/batch/batch-swap: evm/batch/README.md
   bnb-chain-yu-evm-lian/start/duo-lian-yi-jian-fa-bi: evm/start/duo-lian-zhi-chi.md
   evm/start/duo-lian-yi-jian-fa-bi: evm/start/duo-lian-zhi-chi.md
   chuang-jian-dai-bi/bep20-yi-jian-fa-bi-jiao-cheng: evm/start/duo-lian-zhi-chi.md
