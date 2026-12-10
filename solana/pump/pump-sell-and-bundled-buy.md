@@ -1,6 +1,5 @@
 ---
 description: 用一个钱包卖出，并用多个钱包在同一 Jito Bundle 中买入。
-icon: arrows-up-down
 ---
 
 # Pump卖出并捆绑买入教程

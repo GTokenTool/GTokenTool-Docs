@@ -1,6 +1,5 @@
 ---
 description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，每个地址单独设定卖出数量，一次性打包进同一个区块，避免单笔大额卖出砸盘。
-icon: upload
 ---
 
 # PancakeSwap V2一键卖出教程

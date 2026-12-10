@@ -1,6 +1,5 @@
 ---
 description: Sui 链批量生成钱包：本地生成地址与私钥，导出 Excel 备份。
-icon: wallet
 ---
 
 # Sui链批量创建钱包教程

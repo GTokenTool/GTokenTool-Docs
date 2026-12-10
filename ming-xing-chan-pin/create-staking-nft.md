@@ -1,6 +1,5 @@
 ---
 description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖奖励，支持锁仓期与推荐返利。
-icon: hexagon
 ---
 
 # 创建质押 NFT 挖矿

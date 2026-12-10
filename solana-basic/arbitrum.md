@@ -1,6 +1,5 @@
 ---
 description: 在Arbitrum添加流动性
-icon: droplet
 ---
 
 # Arbitrum添加流动性教程

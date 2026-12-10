@@ -1,6 +1,5 @@
 ---
 description: Sui 链燃烧代币：在管理代币页销毁持有的代币。
-icon: circle-minus
 ---
 
 # Sui链燃烧代币教程

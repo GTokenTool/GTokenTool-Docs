@@ -1,6 +1,5 @@
 ---
 description: Solana / GTokenTool 使用中常见 Program Error 提示及对应处理思路。
-icon: triangle-exclamation
 ---
 
 # Solana链上常见报错信息整理

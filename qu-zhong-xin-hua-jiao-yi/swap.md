@@ -1,6 +1,5 @@
 ---
 description: https://www.gtokentool.com/
-icon: right-left
 ---
 
 # 兑换

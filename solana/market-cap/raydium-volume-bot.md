@@ -1,6 +1,5 @@
 ---
 description: 从 Raydium 入口进入同一套市值管理工具，默认 DEX 为 Raydium AMM。
-icon: robot
 ---
 
 # Raydium市值管理机器人教程

@@ -1,5 +1,4 @@
 ---
-icon: book-open
 ---
 
 # 什么是 STON.fi (STON)： TON 上的 STON 加密货币完整指南

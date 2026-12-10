@@ -1,6 +1,5 @@
 ---
 description: Sui Wallet（现名 Slush）钱包安装与使用：插件与手机端。
-icon: circle-down
 ---
 
 # Sui Wallet钱包安装使用教程

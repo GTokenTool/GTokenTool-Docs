@@ -1,6 +1,5 @@
 ---
 description: Sui 链创建 Cetus 流动性池：选择代币对、初始价格与加池数量。
-icon: gauge
 ---
 
 # Sui链创建 Cetus 稳定池教程

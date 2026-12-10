@@ -1,5 +1,4 @@
 ---
-icon: paper-plane
 ---
 
 # 代币批量转账

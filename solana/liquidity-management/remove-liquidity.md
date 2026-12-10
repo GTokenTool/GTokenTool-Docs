@@ -1,6 +1,5 @@
 ---
 description: 从 Raydium / PumpSwap / Meteora 等直连池撤出流动性，服务费 0.005 SOL / 次。
-icon: water
 ---
 
 # Solana移除流动性教程

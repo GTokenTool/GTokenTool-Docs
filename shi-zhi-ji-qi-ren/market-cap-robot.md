@@ -1,6 +1,5 @@
 ---
 description: 市值机器人流程拆解，支持多种类型的 Swap
-icon: robot
 ---
 
 # 市值机器人

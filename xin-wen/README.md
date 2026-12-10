@@ -1,6 +1,5 @@
 ---
 description: GTokenTool 平台动态、活动公告与行业资讯
-icon: newspaper
 ---
 
 # 新闻

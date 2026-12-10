@@ -1,6 +1,5 @@
 ---
 description: 在 Orca 官方或 GTokenTool 创建/撤除流动性的辅助说明。
-icon: files
 ---
 
 # Orca创建/撤除流动性(加池子)教程

@@ -1,6 +1,5 @@
 ---
 hidden: true
-icon: plug
 ---
 
 # 节点的使用

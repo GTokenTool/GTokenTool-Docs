@@ -1,5 +1,4 @@
 ---
-icon: droplet
 ---
 
 # TON 流动性教程

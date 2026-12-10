@@ -1,6 +1,5 @@
 ---
 description: CFX 一键发币流程拆解
-icon: coins
 ---
 
 # CFX链一键发币教程

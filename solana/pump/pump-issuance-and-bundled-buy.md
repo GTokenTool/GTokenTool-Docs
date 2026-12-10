@@ -1,6 +1,5 @@
 ---
 description: 在 Pump.fun 创建代币，并把创建钱包首买与导入钱包的买入放进同一个 Jito Bundle。
-icon: coins
 ---
 
 # PUMP发币和捆绑买入教程

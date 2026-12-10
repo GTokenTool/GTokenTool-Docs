@@ -1,6 +1,5 @@
 ---
 description: 从 STON.fi 池子撤出流动性，按 LP 份额赎回两种资产。
-icon: circle-arrow-up
 ---
 
 # TON移除流动性教程

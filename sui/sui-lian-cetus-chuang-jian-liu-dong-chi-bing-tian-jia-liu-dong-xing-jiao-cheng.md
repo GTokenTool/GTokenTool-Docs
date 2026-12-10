@@ -1,6 +1,5 @@
 ---
 description: Sui 链 Cetus 创建流动池：CLMM 池创建并注入初始流动性。
-icon: droplet
 ---
 
 # Sui链 cetus 创建流动池并添加流动性教程

@@ -1,6 +1,5 @@
 ---
 description: 按自定义规则监控代币买单，并通过 Telegram 提醒或自动执行冻结。
-icon: user-lock
 ---
 
 # Solana自动冻结教程

@@ -1,6 +1,5 @@
 ---
 description: 在统一创建流动性页选择 Raydium CLMM 集中流动性；平台服务费 0.08 SOL/池。
-icon: scale-balanced
 ---
 
 # Solana 添加稳定币（CLMM）流动性教程

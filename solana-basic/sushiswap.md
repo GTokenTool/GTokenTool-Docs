@@ -1,6 +1,5 @@
 ---
 description: 在SushiSwap添加流动性资金池
-icon: droplet
 ---
 
 # SushiSwap添加/移除流动性(加池子)教程

@@ -1,6 +1,5 @@
 ---
 description: 在浏览器本地批量生成 TON V4R2 钱包地址和私钥，并导出 Excel。
-icon: wallet
 ---
 
 # TON批量创建钱包教程

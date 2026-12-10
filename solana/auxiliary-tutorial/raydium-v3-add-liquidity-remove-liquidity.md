@@ -1,6 +1,5 @@
 ---
 description: 在 Raydium 标准/CPMM 等官方界面加撤池的辅助说明，并对照 GTokenTool CreatePool。
-icon: files
 ---
 
 # Raydium V3添加流动性 移除流动性教程

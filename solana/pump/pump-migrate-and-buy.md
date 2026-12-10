@@ -1,6 +1,5 @@
 ---
 description: 在 pump.fun 联合曲线上先买入，再迁移到 PumpSwap，并在同一 Jito Bundle 中从新池继续买入。
-icon: chart-line
 ---
 
 # Pump迁移并买入教程

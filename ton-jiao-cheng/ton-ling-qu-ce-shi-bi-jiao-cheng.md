@@ -1,6 +1,5 @@
 ---
 description: TON 领取测试币完整步骤
-icon: gift
 ---
 
 # TON领取测试币教程

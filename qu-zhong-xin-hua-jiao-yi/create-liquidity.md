@@ -1,6 +1,5 @@
 ---
 description: 创建流动性教程
-icon: droplet
 coverY: 0
 coverHeight: 10
 ---

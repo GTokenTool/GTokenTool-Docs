@@ -1,5 +1,4 @@
 ---
-icon: robot
 ---
 
 # Springboard市值机器人

@@ -1,6 +1,5 @@
 ---
 description: 在 SOL 与 WSOL 之间 1:1 互转；页面标注限时免费，解包仅支持全额。
-icon: right-left
 ---
 
 # WSOL兑换教程

@@ -1,5 +1,4 @@
 ---
-icon: right-left
 ---
 
 # 批量兑换(Swap)

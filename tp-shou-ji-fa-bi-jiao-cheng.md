@@ -1,6 +1,5 @@
 ---
 description: TP 手机发币完整步骤
-icon: mobile-screen
 ---
 
 # TP手机发币教程

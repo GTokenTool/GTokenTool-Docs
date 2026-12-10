@@ -1,6 +1,5 @@
 ---
 description: 在 GoDaddy 购买域名并解析到 IDO 站点
-icon: globe
 ---
 
 # 域名解析教程

@@ -1,6 +1,5 @@
 ---
 description: Sui 链市值管理机器人：批量钱包自动买卖、刷量、拉盘。
-icon: robot
 ---
 
 # Sui链市值管理机器人教程

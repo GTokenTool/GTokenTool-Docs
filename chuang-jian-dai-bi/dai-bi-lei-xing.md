@@ -1,6 +1,5 @@
 ---
 description: GTokenTool 7 种代币类型的机制差异与选择建议：标准、黑洞分红、营销回流、持币分红、LP 分红、持币生息、NFT 分红
-icon: layer-group
 ---
 
 # 代币类型（7 种）

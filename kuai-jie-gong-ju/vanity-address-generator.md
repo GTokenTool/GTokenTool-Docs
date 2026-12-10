@@ -1,6 +1,5 @@
 ---
 description: https://www.gtokentool.com/
-icon: hashtag
 ---
 
 # 合约靓号工具

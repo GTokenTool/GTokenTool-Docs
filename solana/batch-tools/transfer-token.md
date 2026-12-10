@@ -1,6 +1,5 @@
 ---
 description: Solana 批量转账：一次签名向多个地址发送 SOL 或 SPL 代币。
-icon: list
 ---
 
 # Solana批量转账教程

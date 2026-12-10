@@ -1,6 +1,5 @@
 ---
 description: 在 Meteora 官方界面或 GTokenTool 创建 DLMM / DAMM 流动性并撤出的辅助教程。
-icon: layer-group
 ---
 
 # Meteora swap加池子/撤池子教程

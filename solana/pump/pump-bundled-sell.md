@@ -1,6 +1,5 @@
 ---
 description: 用多个钱包在同一区块内捆绑卖出 pump.fun 仓位。
-icon: inbox
 ---
 
 # Pump一键卖出教程

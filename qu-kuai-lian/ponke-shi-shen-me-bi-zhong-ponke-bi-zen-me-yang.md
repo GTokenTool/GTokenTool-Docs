@@ -1,7 +1,6 @@
 ---
 description: >-
   PONKE币是一种基于Solana的模因币，围绕猴子的形象，没有具体的实用价值,PONKE币作为一个新兴的模因币项目，不断上涨的市场价格也使其拥有一批忠实粉丝,那么，究竟PONKE是什么币种？PONKE币怎么样？在哪买？下文将为大家详细介绍
-icon: book-open
 ---
 
 # PONKE是什么币种？PONKE币怎么样？

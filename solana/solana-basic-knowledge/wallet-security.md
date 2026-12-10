@@ -1,6 +1,5 @@
 ---
 description: 使用 GTokenTool 时的钱包与私钥安全实践。
-icon: wallet
 ---
 
 # 钱包安全

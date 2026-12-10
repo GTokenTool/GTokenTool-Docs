@@ -1,6 +1,5 @@
 ---
 description: 免费导出 Solana 代币的持币地址和持仓数据，可按持仓排名或最低持仓量筛选，无需连接钱包。
-icon: camera
 ---
 
 # Solana代币快照教程

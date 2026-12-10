@@ -1,6 +1,5 @@
 ---
 description: 批量转账、归集、快照、余额检查等运营工具。
-icon: wand-magic-sparkles
 ---
 
 # 批量工具

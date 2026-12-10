@@ -1,7 +1,6 @@
 ---
 description: 理解 Solana 常见链上地址类型，并用浏览器/工具核对 mint、ATA、池子与交易签名。
 hidden: true
-icon: files
 ---
 
 # solana获取链上地址工具映射使用教程

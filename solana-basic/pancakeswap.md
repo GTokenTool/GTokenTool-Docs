@@ -1,6 +1,5 @@
 ---
 description: 在PancakeSwap添加流动性资金池
-icon: droplet
 ---
 
 # PancakeSwap薄饼添加/移除流动性教程

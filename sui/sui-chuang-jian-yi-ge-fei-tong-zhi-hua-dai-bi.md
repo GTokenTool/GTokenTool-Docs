@@ -1,6 +1,5 @@
 ---
 description: Sui 创建 NFT：用 Move 模块发行一个非同质化代币示例。
-icon: file-lines
 ---
 
 # Sui创建一个非同质化代币

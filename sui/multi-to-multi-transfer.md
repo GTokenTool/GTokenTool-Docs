@@ -1,6 +1,5 @@
 ---
 description: Sui 链多对多转账：发送钱包与接收地址自由组合。
-icon: arrows-left-right
 ---
 
 # Sui链多对多转账教程

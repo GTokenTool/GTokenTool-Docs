@@ -1,6 +1,5 @@
 ---
 description: Sui 链批量归集：多个钱包的资产归集到一个地址。
-icon: inbox
 ---
 
 # Sui链批量归集教程

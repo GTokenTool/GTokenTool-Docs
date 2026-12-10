@@ -1,6 +1,5 @@
 ---
 description: 为什么操作 GTokenTool 必须准备 SOL，以及费用由哪些部分组成。
-icon: coins
 ---
 
 # 准备 SOL

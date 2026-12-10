@@ -1,6 +1,5 @@
 ---
 description: Sui 链放弃权限：在管理代币页放弃增发或冻结权限。
-icon: lock
 ---
 
 # Sui链放弃权限教程

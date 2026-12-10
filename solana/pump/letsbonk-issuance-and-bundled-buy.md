@@ -1,6 +1,5 @@
 ---
 description: LetsBonk 发币并捆绑买入流程；保留原视频并说明费用与地址上限。
-icon: rocket
 ---
 
 # Letsbonk发币并捆绑买入教程

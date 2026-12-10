@@ -1,6 +1,5 @@
 ---
 description: 批量移除钱包内 PumpSwap LP 仓位；每个所选仓位服务费 0.001 SOL。
-icon: trash-can
 ---
 
 # Solana批量移除流动性教程

@@ -1,6 +1,5 @@
 ---
 description: Suiet 钱包安装与使用：创建、导入、导出私钥。
-icon: circle-down
 ---
 
 # Suiet钱包安装教程

@@ -1,6 +1,5 @@
 ---
 description: 部署带付费铸造与最多 8 级邀请返利的 NFT 发售合约，设置价格、支付币种与单地址限额。
-icon: hexagon
 ---
 
 # NFT 发售

@@ -3,7 +3,6 @@ description: >-
   Ton Raffles 是TON区块链上首个也是最大的Grow
   Community生态系统。它提供一套Web3工具，旨在赋予用户启动和发展自己项目的能力，或者为其他创新产品的开发做出贡献。在生态系统的发展阶段，Ton
   Raffles为团队提供了一系列项目开发模块，如Jetton和NFT发射平台、代币交换、Jetton质押、可扩展空投、Jetton铸造和锁定等。
-icon: lock
 ---
 
 # TON锁池平台TonRaffles使用教程

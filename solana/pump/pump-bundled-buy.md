@@ -1,6 +1,5 @@
 ---
 description: 用多个导入钱包在同一笔 Jito Bundle 里买入 pump.fun 代币。
-icon: inbox
 ---
 
 # Pump一键买入教程

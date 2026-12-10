@@ -1,5 +1,4 @@
 ---
-icon: coins
 ---
 
 # TON 代币教程

@@ -1,6 +1,5 @@
 ---
 description: Sui 链的组成部分：区块链、代币、共识与网络。
-icon: book-open
 ---
 
 # Sui链的组成部分有哪些

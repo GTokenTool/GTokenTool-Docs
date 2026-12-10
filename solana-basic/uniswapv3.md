@@ -1,6 +1,5 @@
 ---
 description: 在Uniswap V3添加/移除流动性
-icon: droplet
 ---
 
 # Uniswap V3添加/移除流动性教程？

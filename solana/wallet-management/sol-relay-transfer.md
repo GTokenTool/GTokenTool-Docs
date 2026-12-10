@@ -1,6 +1,5 @@
 ---
 description: 通过本地生成的中转地址多次跳转发送 SOL；服务费 0.0001 SOL/中转地址。
-icon: shuffle
 ---
 
 # SOL中转转账教程

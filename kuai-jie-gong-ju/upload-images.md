@@ -1,6 +1,5 @@
 ---
 description: https://www.gtokentool.com/
-icon: image
 ---
 
 # 批量上传图片

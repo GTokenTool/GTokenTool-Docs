@@ -1,6 +1,5 @@
 ---
 description: Sui 链中转转账：多级新钱包中转，隐藏链上资金路径。
-icon: route
 ---
 
 # Sui链中转转账教程

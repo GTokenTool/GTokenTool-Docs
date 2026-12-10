@@ -1,6 +1,5 @@
 ---
 description: 把多个 TON 钱包里的 TON 或 Jetton 集中到一个地址。
-icon: clock-rotate-left
 ---
 
 # TON批量归集教程

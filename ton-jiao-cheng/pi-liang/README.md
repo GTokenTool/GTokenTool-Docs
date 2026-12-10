@@ -1,5 +1,4 @@
 ---
-icon: paper-plane
 ---
 
 # TON 批量工具教程

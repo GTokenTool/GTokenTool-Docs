@@ -1,6 +1,5 @@
 ---
 description: 一键将钱包内选中的代币卖出为 SOL；服务费按成交收到的 SOL 收取 1%。
-icon: coins
 ---
 
 # Solana一键清仓教程

@@ -1,6 +1,5 @@
 ---
 description: 销毁 Raydium / PumpSwap / Meteora 等池的 LP 或仓位 NFT，永久放弃撤池权益；服务费 0.01 SOL。
-icon: circle-minus
 ---
 
 # Solana燃烧流动性池教程

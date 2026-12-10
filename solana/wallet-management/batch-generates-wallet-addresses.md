@@ -1,6 +1,5 @@
 ---
 description: 在本地批量生成 Solana 钱包地址与私钥，可导出 Excel，不收取服务费。
-icon: wallet
 ---
 
 # Solana批量创建钱包地址

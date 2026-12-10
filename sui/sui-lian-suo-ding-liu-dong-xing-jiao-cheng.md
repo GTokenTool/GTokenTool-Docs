@@ -1,6 +1,5 @@
 ---
 description: Sui 链锁定流动性：把 LP 代币发送到黑洞地址永久锁定。
-icon: lock
 ---
 
 # Sui链锁定流动性教程

@@ -1,6 +1,5 @@
 ---
 description: 无需连接钱包，输入代币地址即可查看权限、元数据、持币集中度和流动性池等风险信息。
-icon: shield-check
 ---
 
 # Solana合约安全分析教程

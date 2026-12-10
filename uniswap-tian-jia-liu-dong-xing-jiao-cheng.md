@@ -1,6 +1,5 @@
 ---
 description: 在 Uniswap V2 为代币交易对添加流动性
-icon: droplet
 ---
 
 # Uniswap添加流动性教程

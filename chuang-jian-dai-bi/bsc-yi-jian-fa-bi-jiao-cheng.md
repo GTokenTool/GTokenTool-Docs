@@ -1,6 +1,5 @@
 ---
 description: BSC 一键发币流程拆解
-icon: coins
 ---
 
 # BSC链一键发币教程

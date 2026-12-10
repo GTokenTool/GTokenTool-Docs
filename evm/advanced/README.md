@@ -1,6 +1,5 @@
 ---
 description: IDO、质押挖矿、NFT、符文和预售等进阶功能。
-icon: gem
 ---
 
 # 高级产品

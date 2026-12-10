@@ -1,6 +1,5 @@
 ---
 description: 无需编写代码，在 Solana 上一键创建 SPL 代币，支持生成靓号合约地址。
-icon: coins
 ---
 
 # Solana一键发币教程（可生成靓号）

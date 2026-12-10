@@ -1,6 +1,5 @@
 ---
 description: 在 STON.fi 为 TON 代币创建流动性池并设置初始价格。
-icon: circle-plus
 ---
 
 # TON创建流动性教程

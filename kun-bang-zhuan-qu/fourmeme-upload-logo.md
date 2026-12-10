@@ -1,5 +1,4 @@
 ---
-icon: truck
 ---
 
 # FOURMEME上传logo教程

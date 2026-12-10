@@ -1,6 +1,5 @@
 ---
 description: 锁定 DEX 流动性凭证（LP 代币），公开流动性承诺，到期解锁取回。
-icon: lock
 ---
 
 # 锁定流动性（LP Lock）

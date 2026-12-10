@@ -1,6 +1,5 @@
 ---
 description: GTokenTool官网：https://www.gtokentool.com
-icon: envelope
 ---
 
 # 联系我们

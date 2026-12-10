@@ -1,6 +1,5 @@
 ---
 description: 在统一创建流动性页选择 Raydium AMM V4，自动创建 OpenBook 市场并注入流动性；平台服务费 0.08 SOL/池。
-icon: building
 ---
 
 # Raydium AMM 创建流动性（加池子）教程

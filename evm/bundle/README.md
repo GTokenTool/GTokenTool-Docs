@@ -1,6 +1,5 @@
 ---
 description: FOUR 与 Flap 内盘的创建、捆绑买入和一键卖出，仅 BNB Chain 支持。
-icon: layer-group
 ---
 
 # 捆绑与内盘（仅 BNB）

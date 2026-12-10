@@ -1,6 +1,5 @@
 ---
 description: LetsBonk 一键卖出教程；产品页为多钱包批量卖出，保留原视频。
-icon: inbox
 ---
 
 # Letsbonk一键卖出教程

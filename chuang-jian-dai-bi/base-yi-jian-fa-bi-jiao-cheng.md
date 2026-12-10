@@ -1,6 +1,5 @@
 ---
 description: Base 一键发币流程拆解
-icon: coins
 ---
 
 # Base链一键发币教程

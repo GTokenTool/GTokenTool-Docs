@@ -1,6 +1,5 @@
 ---
 description: 在统一创建流动性页选择 Meteora DAMM V2；平台服务费 0.08 SOL/池。
-icon: diagram-project
 ---
 
 # Meteora DAMM V2 创建流动性教程

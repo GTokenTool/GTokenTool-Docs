@@ -1,6 +1,5 @@
 ---
 description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选 USDT/USDC/DAI 底池币，填交易价格与加池数量，链上一步完成建池。
-icon: water
 ---
 
 # 创建 V3 稳定池教程

@@ -1,6 +1,5 @@
 ---
 description: Solana 地址几乎没有校验和，转账前必须完整核对，防止转到「黑洞地址」。
-icon: circle-info
 ---
 
 # Solana地址使用注意事项

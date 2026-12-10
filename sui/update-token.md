@@ -1,6 +1,5 @@
 ---
 description: Sui 链更新代币信息：在管理代币页修改名称、符号与 Logo。
-icon: arrows-rotate
 ---
 
 # Sui链更新代币信息教程

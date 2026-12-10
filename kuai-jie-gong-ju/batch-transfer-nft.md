@@ -1,6 +1,5 @@
 ---
 description: 可同时从一个地址向多个接收者发送代币。支持导入 CSV 文件。在单笔交易中完成多次转账，节省高达 90% 的 Gas 费用。
-icon: paper-plane
 ---
 
 # 批量发送NFT

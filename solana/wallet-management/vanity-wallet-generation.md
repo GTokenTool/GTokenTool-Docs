@@ -1,6 +1,5 @@
 ---
 description: 本地生成带自定义前缀或后缀的 Solana 靓号钱包地址，不收取服务费。
-icon: wallet
 ---
 
 # Solana靓号钱包生成教程

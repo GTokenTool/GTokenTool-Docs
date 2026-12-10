@@ -1,7 +1,6 @@
 ---
 description: 按界面顺序逐步演示在 Solana 上创建 NFT：连接钱包、上传图片、填写信息、设置权限并确认。
 hidden: true
-icon: hexagon-vertical-nft
 ---
 
 # 如何在Solana上创建NFT

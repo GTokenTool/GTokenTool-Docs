@@ -1,6 +1,5 @@
 ---
 description: 创建一期 IDO：设置时间、额度、汇率与最多 8 级推荐奖励，并选择项目网站模板。
-icon: coins
 ---
 
 # 创建 IDO

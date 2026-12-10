@@ -1,6 +1,5 @@
 ---
 description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量与封面，创建后可持续铸造。
-icon: hexagon
 ---
 
 # 创建 NFT

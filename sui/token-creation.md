@@ -1,6 +1,5 @@
 ---
 description: Sui 链一键发币：连接钱包填写参数，签名即可发行。
-icon: coins
 ---
 
 # Sui链代币创建教程

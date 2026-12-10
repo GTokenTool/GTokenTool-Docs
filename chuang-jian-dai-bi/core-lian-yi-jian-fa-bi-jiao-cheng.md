@@ -1,6 +1,5 @@
 ---
 description: Core 链一键发币流程拆解
-icon: coins
 ---
 
 # Core链一键发币教程

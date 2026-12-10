@@ -1,6 +1,5 @@
 ---
 description: 在 Solana 上锁定 SPL / Token-2022 或 LP 至指定时间；创建费 0.02 SOL，到期领取 0.0001 SOL。
-icon: lock
 ---
 
 # 创建锁教程

@@ -1,6 +1,5 @@
 ---
 description: Sui 链铸造代币：在管理代币页给已发行代币增发。
-icon: coins
 ---
 
 # Sui链铸造代币教程

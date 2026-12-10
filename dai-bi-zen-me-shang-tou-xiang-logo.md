@@ -1,6 +1,5 @@
 ---
 description: 代币添加头像完整步骤
-icon: image
 ---
 
 # 代币怎么上头像logo？

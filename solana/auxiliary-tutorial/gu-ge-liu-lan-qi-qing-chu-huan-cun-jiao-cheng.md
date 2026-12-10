@@ -1,6 +1,5 @@
 ---
 description: 清除 Chrome 中单个网站的站点数据，排查 GTokenTool 或钱包扩展的缓存异常。
-icon: broom
 ---
 
 # 谷歌浏览器清除缓存教程

@@ -1,7 +1,6 @@
 ---
 description: 基于 Token-2022 创建持币分红代币：按设定费率收取转账手续费，并按比例分配给持币者。
 hidden: true
-icon: coins
 ---
 
 # Solana 持币分红代币创建教程

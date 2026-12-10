@@ -1,6 +1,5 @@
 ---
 hidden: true
-icon: key
 ---
 
 # 注册 ApiKey

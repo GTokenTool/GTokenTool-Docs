@@ -1,6 +1,5 @@
 ---
 description: Solana 优先级费用如何影响上链速度，以及 GTokenTool 中的档位概念。
-icon: gauge
 ---
 
 # Solana 优先级费用

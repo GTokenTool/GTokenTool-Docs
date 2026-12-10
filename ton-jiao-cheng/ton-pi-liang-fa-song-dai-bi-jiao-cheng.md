@@ -1,6 +1,5 @@
 ---
 description: TON 批量转账完整步骤
-icon: paper-plane
 ---
 
 # TON批量发送代币教程

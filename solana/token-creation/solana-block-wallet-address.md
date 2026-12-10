@@ -1,6 +1,5 @@
 ---
 description: 使用代币的冻结权限，冻结或解冻单个或批量持币账户。
-icon: lock
 ---
 
 # Solana冻结账户教程

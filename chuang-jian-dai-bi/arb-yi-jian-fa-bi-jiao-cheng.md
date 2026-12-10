@@ -1,6 +1,5 @@
 ---
 description: ARB 一键发币流程拆解
-icon: coins
 ---
 
 # ARB链一键发币教程

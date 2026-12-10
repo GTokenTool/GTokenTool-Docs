@@ -1,6 +1,5 @@
 ---
 description: Solana 账户租金是什么，为何可退，以及和 ATA、工具服务费的关系。
-icon: coins
 ---
 
 # Solana 租金

@@ -1,6 +1,5 @@
 ---
 description: 用导入钱包对 pump.fun 代币持续下小额买单，自行控制金额区间、顺序与间隔。
-icon: inbox
 ---
 
 # Pump微量刷单教程

@@ -1,6 +1,5 @@
 ---
 description: Sui 链批量转账：一个钱包向多个地址分发 SUI 或代币。
-icon: list
 ---
 
 # Sui链批量转账教程

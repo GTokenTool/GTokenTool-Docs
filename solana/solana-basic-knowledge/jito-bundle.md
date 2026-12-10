@@ -1,6 +1,5 @@
 ---
 description: Jito Bundle（捆绑包）如何让多笔交易原子执行，以及在 GTokenTool 中的用途。
-icon: boxes-stacked
 ---
 
 # Jito 捆绑包

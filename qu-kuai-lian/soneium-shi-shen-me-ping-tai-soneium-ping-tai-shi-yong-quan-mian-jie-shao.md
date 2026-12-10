@@ -2,7 +2,6 @@
 description: >-
   Soneium平台是由日本索尼公司和新加坡Web3基础建设开发商Startale
   Labs合作推出的，并且已经于8月23日正式上线测试网，下面就跟随GTokenTool一起深入了解一下Soneium的具体应用吧。
-icon: book-open
 ---
 
 # Soneium是什么平台?Soneium平台使用全面介绍

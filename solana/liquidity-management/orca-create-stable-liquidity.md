@@ -1,6 +1,5 @@
 ---
 description: 在统一创建流动性页选择 Orca；平台服务费 0.08 SOL/池。
-icon: water
 ---
 
 # Orca 创建稳定池教程

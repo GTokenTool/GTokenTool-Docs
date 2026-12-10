@@ -1,5 +1,4 @@
 ---
-icon: paper-plane
 ---
 
 # ERC20批量转账

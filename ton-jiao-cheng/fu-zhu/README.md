@@ -1,5 +1,4 @@
 ---
-icon: wallet
 ---
 
 # TON 辅助教程

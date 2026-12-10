@@ -1,6 +1,5 @@
 ---
 description: Solana 批量归集：把多个钱包里的 SOL 或代币集中到一个收款地址。
-icon: clock-rotate-left
 ---
 
 # Solana批量归集教程

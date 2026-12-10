@@ -1,6 +1,5 @@
 ---
 description: 用资金钱包批量创建新地址并顺序买入代币；默认开启「买入后转回主钱包」。
-icon: coins
 ---
 
 # Pump新地址买入(↑Makers)教程

@@ -1,6 +1,5 @@
 ---
 description: 在 Raydium 旧版（V2 / AMM）官方界面创建与移除流动性的辅助说明；推荐优先用 GTokenTool CreatePool。
-icon: files
 ---
 
 # Raydium V2创建流动性 移除流动性教程

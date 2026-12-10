@@ -1,6 +1,5 @@
 ---
 description: 在统一创建流动性页选择 Raydium CPMM，无需 OpenBook，支持 Token-2022；平台服务费 0.08 SOL/池。
-icon: landmark
 ---
 
 # Raydium CPMM 创建流动性（加池子）教程

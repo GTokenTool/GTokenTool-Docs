@@ -1,6 +1,5 @@
 ---
 description: Solana 发币与加池新手需要先搞清的池类型、权限、内盘与一键发币差异。
-icon: book-open
 ---
 
 # Solana小白必备常识

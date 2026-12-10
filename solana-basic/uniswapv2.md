@@ -1,6 +1,5 @@
 ---
 description: 在Uniswap V2添加流动性资金池
-icon: droplet
 ---
 
 # Uniswap V2添加流动性教程

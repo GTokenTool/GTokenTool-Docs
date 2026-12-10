@@ -1,6 +1,5 @@
 ---
 description: 关闭当前钱包的代币账户以回收租金；服务费为回收金额的 5%。
-icon: recycle
 ---
 
 # Solana租金回收教程

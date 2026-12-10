@@ -1,5 +1,4 @@
 ---
-icon: circle-minus
 ---
 
 # 池子、燃烧、KOL喊单、老鼠仓是什么意思？

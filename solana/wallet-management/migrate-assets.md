@@ -1,6 +1,5 @@
 ---
 description: 将当前钱包或导入钱包中的代币迁移到目标地址；服务费约 0.001 SOL/钱包。
-icon: hand-holding-dollar
 ---
 
 # Solana迁移资产教程

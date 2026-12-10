@@ -1,6 +1,5 @@
 ---
 description: 在创建 PancakeSwap V2 流动性池的同时，用多个钱包完成首笔买入：建池与买入打包进同一个区块，拿到最早买入位。
-icon: arrow-down
 ---
 
 # 币安链（BSC）创建流动性并100%提前买入

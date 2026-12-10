@@ -1,6 +1,5 @@
 ---
 description: 在统一创建流动性页选择 PumpSwap 创建池；平台服务费 0.08 SOL/池，链上约 0.01 SOL 量级。
-icon: capsules
 ---
 
 # PumpSwap 创建流动性并买入教程

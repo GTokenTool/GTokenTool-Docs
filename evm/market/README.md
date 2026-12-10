@@ -1,6 +1,5 @@
 ---
 description: 市值会员、市值机器人和 Springboard 市值管理，仅 BNB Chain 支持。
-icon: chart-line
 ---
 
 # 市值机器人（仅 BNB）

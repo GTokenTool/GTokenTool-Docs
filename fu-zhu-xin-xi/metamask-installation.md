@@ -1,6 +1,5 @@
 ---
 description: 小狐狸 MetaMask 钱包安装完整步骤
-icon: globe
 ---
 
 # 小狐狸MetaMask钱包安装教程

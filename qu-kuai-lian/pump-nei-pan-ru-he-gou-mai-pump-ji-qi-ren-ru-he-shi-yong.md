@@ -1,7 +1,6 @@
 ---
 description: >-
   pump内盘如何购买，pump机器人的优势就在于，一定程度上解放双手，让你可以自动化在Pump内盘刷交易量、进行市值管理，从而保证了代币在raydium发射前的各项准备工作。
-icon: robot
 ---
 
 # pump内盘如何购买，pump机器人如何使用？

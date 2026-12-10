@@ -1,6 +1,5 @@
 ---
 description: 幻影钱包 Phantom 官方下载与安装完整步骤
-icon: wallet
 ---
 
 # 幻影钱包Phantom安装教程

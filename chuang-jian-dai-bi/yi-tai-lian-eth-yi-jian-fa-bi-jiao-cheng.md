@@ -1,6 +1,5 @@
 ---
 description: 以太坊一键发币流程拆解
-icon: coins
 ---
 
 # 以太坊链一键发币教程

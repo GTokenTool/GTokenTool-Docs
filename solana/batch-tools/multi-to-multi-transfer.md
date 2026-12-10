@@ -1,6 +1,5 @@
 ---
 description: Solana 多对多转账：多个发送钱包按行对应，向多个收款地址转账。
-icon: list
 ---
 
 # Solana多对多转账教程

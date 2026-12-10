@@ -1,6 +1,5 @@
 ---
 description: Sui 链拉黑与解除拉黑：在管理代币页冻结或解冻账户。
-icon: lock
 ---
 
 # Sui链拉黑&解除拉黑教程
