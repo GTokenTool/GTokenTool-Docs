@@ -38,7 +38,7 @@ Four 专区只在 BNB Chain 主网可用；页面顶部如果出现「仅 BNB Ch
 
 在「代币信息」里填写：
 
-* **Logo URL**：点「上传图片」选本地图片（创建时会自动上传到 Four.meme，并换成 `static.four.meme` 链接），或直接把图片链接粘贴到「粘贴图片链接」框。支持 JPG / PNG / GIF / SVG，建议图片不超过 1 MB。
+* **Logo URL**：粘贴在 Four.meme 上传后拿到的 `static.four.meme` 图片链接，见 [FOURMEME 上传 Logo 教程](fourmeme-upload-logo.md)。支持 JPG / PNG / GIF / SVG，建议图片不超过 1 MB。
 * **代币名称**：例如 `Four 专区演示币`。
 * **代币简称**：例如 `FOURDEMO`。
 * **描述**：一句话介绍这个币。
