@@ -1,87 +1,109 @@
 ---
-description: 创建符文资产，发行链上标识，拓展生态应用与流通场景
+description: 用固定单价发行打新，支持转账即铸造，或只允许币安 AI 专属钱包参与。
 icon: scroll
 ---
 
-# 创建符文
+# 创建打新（符文 / 铭文）
 
-**GTokenTool**的 **BSC创建符文工具**专为 BSC 生态符文协议开发，支持用户极速发行符文资产。该工具具备**参数全自定义、一键自动化部署、链上实时存证**等特点。其优势在于完全免代码操作，大幅降低发行成本与技术门槛。它特别适用于需快速布局符文赛道的 **Web3 开发者、铭文社区创作者及加密艺术玩家**，是探索 BSC 符文生态、实现资产创新的高效入口。
+打新（也常被叫作符文、铭文）是一种“转账即铸造”的发行方式：用户给合约地址转一笔原生币，合约按「单价 × 份数」立刻把代币发到用户地址，不用授权、不用等第二笔。
 
-## 核心摘要
+GTokenTool 的打新工具把这个过程做成了一张表单：填代币地址、单价、每份数量和收款地址即可部署。支持**普通打新**和**币安 AI 专属**两种参与方式，并可选设置总铸造数量与单地址上限。
 
-* **功能定位：**&#x4E13;为 **BSC (币安智能链)符文协议打造的一站式资产发行引擎**。支持用户在链上快速创建符文资产，生成独特的链上标识并拓展其流通场景。
-* **技术特性：\*参数全自定义：**&#x63D0;供深度定制化选项，允许用户自主设定符文的核心参数，确保资产属性精准匹配项目需求。
-* **一键自动化部署：**&#x901A;过预设的智能合约模版，将复杂的符文铸造逻辑简化为一键式操作，实现资产的分钟级上链。
-* **链上实时存证：**&#x786E;保每一条符文发行记录均透明、不可篡改地记录于 BSC 公链，为资产提供坚实的底层信任背书。
-* **用户价值：**&#x5B9E;现了**完全免代码化**的发行流程，极大降低了进入符文赛道的技术门槛与操作成本。助您在瞬息万变的生态博弈中，以最快速度完成资产布局与应用拓展。
-* **适用群体：**&#x9700;快速抢占符文市场红利的 **Web3 开发者**、致力于资产创新的 **铭文社区创作者**，以及寻求链上新机遇的 **加密艺术玩家**。
+<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>填写打新参数</p></figcaption></figure>
 
-## 创建符文视频教程
+## 两种参与方式
 
-{% embed url="https://youtu.be/LmbIoquW78c" %}
+* **普通打新**：任何钱包都可以参与，保持“转账即铸造”的体验。
+* **币安 AI 专属**：部署后普通钱包会被合约拒绝，网页不再显示直接铸造按钮，用户需要复制提示词交给币安 AI。参与资格由官方 Binance Agent ID 在链上验证，目前仅支持 BNB Chain 主网和测试网。
 
-## 1、介绍
+<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>选择币安 AI 专属</p></figcaption></figure>
 
-符文是最新的协议，在铭文铸造的基础上，我们实现了向合约地址转账即可实时获得Token的协议，简化用户操作。
+## 开始前准备
 
-## 2、操作步骤
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备少量原生币支付部署费与 Gas。
+2. 要用来发行的 ERC-20 代币，并且创建者钱包持有足够数量：
+   * 打新会按用户铸造的份数把代币发给用户，创建者需要先授权代币给即将部署的合约。
+   * 建议按「总铸造数量 × 每份数量」准备，未设置总量时至少准备足够覆盖实际售卖的数量。
+3. 代币交易需要关闭。否则用户可以先把打新里的代币加池套利，再回来参与。
+4. 代币所有权不能丢失，否则合约可能无法正常发放。
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+## 操作步骤
 
-### (1) 连接钱包
+### 1. 连接钱包并选择网络
 
-进入创建页面：[https://www.gtokentool.com/createInscription](https://www.gtokentool.com/createInscription)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+打开 [https://www.gtokentool.com/createInscription](https://www.gtokentool.com/createInscription)，在右上角连接钱包。页面顶部的网络就是本次部署使用的链，切换网络后服务费与可用功能会跟着变化。
 
-完成后，会看到您的 “链名称” 和 “钱包地址” ，如下图：
+### 2. 填写打新参数
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_10-30-12.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+以 BNB Chain 为例，填写：
 
-### (2) 输入符文信息
+* **代币地址（BNB 计价）**：要发行的 ERC-20 代币合约地址。填入后页面会自动读取名称、简称和精度。
+* **单价**：用户铸造一份需要支付多少 BNB。
+* **每份数量**：一份对应多少个代币。按代币精度换算，例如代币精度为 18，填 `10000` 表示一份 1 万个。
+* **收款地址**：用户铸造时支付的 BNB 会实时进入这个地址。
 
-假设我们创建一个符文，填写如下：
+### 3. 高级设置（可选）
 
-* **代币地址：**&#x30;x5B81C9bfFa3BF83D889809B97923aF76f5065b29
-* **单份价格：**&#x30;.01
-* **单份数量：**&#x31;
-* **收款地址：**&#x30;x85165281fF434E7971fA6e41d3EE03353AD2Cf0F
-* **总铸造份数：**&#x31;00
-* **单地址限铸：**&#x31;
+打开「高级：设置总铸造数量与单地址上限」后，可以限制：
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_10-34-19.png" alt=""><figcaption><p>输入符文信息</p></figcaption></figure>
+* **总铸造数量（份）**：一共能铸造多少份。
+* **单地址铸造上限（份）**：每个地址最多能铸造多少份，用来防止单个地址抢完。
 
-输入完成后，点击 “`确认创建`” 按钮。
+<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>设置总量与单地址上限</p></figcaption></figure>
 
-### (3) 完成
+### 4. 核对费用并创建
 
-点击 “`确认创建`” ，在小狐狸钱包上支付gas费，就完成了。
+页面底部会显示：
 
-（注：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+* **部署服务费**：按当前链计价，以页面显示为准。
+* **平台手续费**：按打新销售额收取 2%。
+* **打新要准备的代币数量**：按当前总量和每份数量计算。
 
-<figure><img src="https://lh7-us.googleusercontent.com/SiwI7-oW6L08cPzf4OAJN5swmoPb3nXsAS_pLrEyPyjV7P4UdK7PouhSDPS7T9aEf7c8hfFGo7ZsdP5sju-paLYFe96_ZK7ZOMURx0E6ph1Cefp9z1zKITw7vGm6zBJEeELG-g_3jXNT6i_KAup5aEE" alt=""><figcaption><p>确认创建</p></figcaption></figure>
+确认无误后点击 `确认创建`，在钱包里支付部署费和 Gas。部署成功后打新会立即开放铸造。
+
+## 创建之后
+
+* 每个打新都有自己的详情页，可以直接把链接发给用户参与。
+* 在 [我的打新](https://www.gtokentool.com/createInscription/list) 可以查看已售进度，并随时 `关闭铸造` 或 `开启铸造`。关闭后不再接受新的铸造，已经发出去的代币不受影响。
+* 全部项目会出现在 [打新列表](https://www.gtokentool.com/fwlist)，用户可以按代币地址搜索。
+
+<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>在「我的打新」管理铸造状态</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>打新列表</p></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>用户看到的打新详情页</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
-### Q: 什么是 BSC 符文？
+### Q: 打新、符文、铭文是同一个东西吗？
 
-**A:** 基于 BSC 的铭文类代币标准，类似 BRC-20，通过链上交易铭刻发行。
+**A:** 在本平台里指的是同一类产品：固定单价、转账即铸造。页面统一叫“打新”，老用户也常叫“符文”或“铭文”。
 
-### Q: 单地址能铸多少？
+### Q: 用户支付的钱会经过平台吗？
 
-**A:** 可设置单地址 mint 上限，防止抢购。
+**A:** 不会。用户铸造时支付的原生币会实时进入你填的收款地址，平台只按销售额收取 2% 手续费。
 
-### Q: 创建后能改参数吗？
+### Q: 创建后还能改单价、每份数量或总量吗？
 
-**A:** 不能，需谨慎设置总量、单价、上限。
+**A:** 不能。这些参数写在合约里，创建后只能开关铸造。需要改参数只能重新创建一个打新。
 
-### Q: 创建失败怎么办？
+### Q: 为什么一定要关闭代币交易？
 
-**A:** 检查钱包 BNB 余额、Gas、参数合规，重试或提高 Gas。
+**A:** 打新合约按固定单价发币。如果代币已经在池子里交易，用户可以先在池子买入再参与打新，或把打新拿到的代币立刻砸回池子套利，打新价格就失去意义。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 普通打新和币安 AI 专属有什么区别？
+
+**A:** 普通打新任何钱包都能直接转账参与；币安 AI 专属在合约层只接受持有 Binance Agent ID 的钱包，网页只提供复制给币安 AI 的指令，不显示直接铸造按钮。
+
+### Q: 创建失败一般是什么原因？
+
+**A:** 常见原因是钱包原生币不够支付部署费、代币余额或授权不足、代币仍可交易，或填写的地址不是 ERC-20 合约。页面会在提交前直接列出原因。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 

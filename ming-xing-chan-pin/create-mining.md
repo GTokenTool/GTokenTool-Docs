@@ -1,81 +1,97 @@
 ---
-description: 搭建质押挖矿系统，丰富通证应用场景，增强用户粘性。
+description: 创建质押挖矿矿池：设置每日奖励、挖矿时长、锁仓期与推荐返利，用户质押代币按秒挖奖励。
 icon: coins
 ---
 
 # 创建质押挖矿
 
-## 视频教程
+质押挖矿是把代币放进矿池，按时间持续产出另一种代币的玩法。用户质押得越多、质押得越久，累计的奖励越多；奖励按秒累计，可以随时领取，解押时拿回原来的代币。
 
-{% embed url="https://youtu.be/GxNX4P1c1iU" %}
+GTokenTool 的质押挖矿工具可以一键部署矿池：设置开始时间、挖矿时长、每日奖励和锁仓期即可。创建后用户可以在矿池页质押、解押和领取收益，项目方可以在管理页补项目资料、调整锁仓时长。
 
-## 1、介绍
+<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>填写挖矿参数</p></figcaption></figure>
 
-质押挖矿指的是用户将其所持有的数字货币质押在某个项目中，以此换取新的数字货币作为收益。类似于银行存款，用户通过质押获得利息。在质押挖矿中，用户可以获得新的代币或保留原有代币并获得收益，整个过程不消耗能源，且原代币可以赎回。
+## 开始前准备
 
-## 2、操作步骤
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
+2. 确定两个代币：
+   * **质押代币**：用户质押进来的代币。
+   * **奖励代币**：用户挖到的奖励，由创建者钱包发放。
+3. 奖励代币要准备足额：**总奖励 = 每日奖励 × 挖矿天数**。部署时会先授权给即将创建的矿池，再由矿池从创建者钱包拉取。
+4. 决定是否设置单地址最小/最大质押量、推荐返利和锁仓期。
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+## 操作步骤
 
-### (1) 连接钱包
+### 1. 连接钱包并选择网络
 
-进入创建页面：[https://www.gtokentool.com/mining](https://www.gtokentool.com/mining)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+打开 [https://www.gtokentool.com/mining](https://www.gtokentool.com/mining)，连接钱包并选择网络。部署费按当前网络显示。
 
-完成后，会看到您的 “链名称” 和 “钱包地址” ，如下图：
+### 2. 填写挖矿参数
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_10-53-41.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+* **开始时间**：到点才开始计息，可以设为将来。
+* **挖矿时长（天）**：矿池运行多少天。
+* **质押代币**：用户质押进来的 ERC-20 代币地址。
+* **奖励代币**：用户挖到的奖励代币地址。页面会自动读取名称与精度。
+* **所有者地址**：矿池管理员，可以修改项目资料与锁仓时长。默认是当前钱包。
+* **每日奖励**：每天发放多少奖励代币，支持小数。
 
-### (2) 输入质押挖矿信息
+### 3. 可选限制
 
-假设我们创建一个15天的质押挖矿，填写如下：
+* **最大质押**：限制每个地址最多质押多少。
+* **最小质押**：限制每个地址至少质押多少。
+* **推荐返利（%）**：邀请人可以从下级的挖矿收益里分成。
+* **锁仓期（天）**：用户质押后要等这么多天才能解押；填 0 表示不锁仓。
 
-* **开始：**&#x32;024-10-24 11:00:00
-* **时长：**&#x31;5（天）
-* **质押代币(LP代币)：**&#x30;x5B81C9bfFa3BF83D889809B97923aF76f5065b29
-* **奖励代币：**&#x30;x54E2294950B350e59Fa8fee5056811960623224d
-* **所有权地址：**&#x9ED8;认为钱包地址
-* **每日奖励数量：**&#x30;.05
-* **最大质押数量：**&#x31;000
-* **最小质押数量：**&#x31;00
-* **邀请奖励(%)：**&#x31;
+页面会实时计算「总奖励数量」，提交前核对它和钱包里的奖励代币余额是否匹配。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_11-02-29.png" alt=""><figcaption><p>输入质押挖矿信息</p></figcaption></figure>
+### 4. 核对费用并创建
 
-输入完成后，点击 “`确认创建`” 按钮。
+页面底部会显示部署服务费。确认参数后点 `确认创建质押挖矿`，在钱包里完成奖励代币授权并支付部署费和 Gas。授权额度足够时会跳过授权，直接部署。
 
-### (3) 完成
+## 创建之后
 
-点击 “`确认创建`” ，在小狐狸钱包上支付gas费，就完成了。
+* 矿池会出现在 [质押挖矿列表](https://www.gtokentool.com/miningList)，用户可以按质押代币地址搜索并进入质押页。
+* 矿池页会展示参与人数、总质押量、起止时间、总发放量、锁仓时长和质押/奖励代币。用户在这里质押、解押和领取收益。
 
-<figure><img src="../.gitbook/assets/image (124).png" alt=""><figcaption><p>确认创建</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>矿池页展示的链上数据</p></figcaption></figure>
 
-（注意：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>用户质押与领取收益</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (125).png" alt=""><figcaption><p>创建成功</p></figcaption></figure>
+* 所有者在 [矿池管理](https://www.gtokentool.com/mining/info) 里可以：
+  * 修改项目名称、简介、官网、Telegram、Twitter、YouTube，质押页会展示这些信息；
+  * 修改锁仓时长，修改后从用户最后一次质押开始计算；
+  * 查看质押量、奖励余额等链上信息。
+* 除项目资料和锁仓时长外，奖励、时长、额度等参数在创建后不可修改。
+
+<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>矿池管理页</p></figcaption></figure>
 
 ## 常见问题 FAQ
 
-### Q: 质押后什么时候开始计息？
+### Q: 奖励是怎么计算的？
 
-**A:** 一般质押上链后立即或次日 0 点开始计息。
+**A:** 按秒累计。矿池的每日奖励固定，用户按自己的质押量占全网质押量的比例瓜分；页面显示的待领取收益是链上实时快照，可以随时领取。
 
-### Q: 收益是什么代币？
+### Q: 用户质押的代币会被拿走吗？
 
-**A:** 可设置为项目币、BNB、USDT 等，创建时自定义。
+**A:** 不会。质押期间代币由矿池合约保管，解押后返回给用户。创建者需要准备的是奖励代币，不是用户的质押代币。
 
-### Q: 收益多久发放一次？
+### Q: 锁仓期内能解押吗？
 
-**A:** 按天自动发放，可以实时提取。
+**A:** 不能。锁仓期从用户最后一次质押开始计算，到期后才能解押。锁仓期内仍可领取已产出的奖励。
 
-### Q: 质押有锁仓吗？
+### Q: 创建后还能改每日奖励或挖矿时长吗？
 
-**A:** 可自定义锁仓时间。
+**A:** 不能。这两个参数写在合约里。所有者可以修改项目资料与锁仓时长，其他参数需要重新创建矿池。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 奖励池发完了会怎样？
+
+**A:** 矿池仍可质押，但不再产生新的奖励，需要项目方补充奖励代币后才会继续发放。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 

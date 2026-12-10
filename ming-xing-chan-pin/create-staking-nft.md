@@ -1,75 +1,86 @@
 ---
-description: 创建 NFT 质押矿池，赋能 NFT 持有价值，长期质押享多重收益
+description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖奖励，支持锁仓期与推荐返利。
 icon: hexagon
 ---
 
-# 创建质押NFT挖矿
+# 创建质押 NFT 挖矿
 
-## 创建质押NFT挖矿视频教程
+质押 NFT 挖矿是把 NFT 放进矿池，按时间持续产出奖励代币。用户一次可以质押多个 NFT，奖励按秒累计、随时领取，解押时拿回同一批 NFT。
 
-{% embed url="https://youtu.be/sDeYe53aCTI" %}
+创建流程和 [创建质押挖矿](create-mining.md) 基本一致，区别是质押物从 ERC-20 换成了 NFT 集合。
 
-## 1、介绍
+<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>填写质押 NFT 挖矿参数</p></figcaption></figure>
 
-质押NFT挖矿指的是用户将其所持有的NFT质押在某个项目中，以此换取新的数字货币作为收益。类似于银行存款，用户通过质押获得利息。在质押NFT挖矿中，用户可以获得新的代币或保留原有NFT并获得收益，整个过程不消耗能源，且原NFT可以赎回。
+## 开始前准备
 
-## 2、操作步骤
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付部署费与 Gas。
+2. 要接受的 **NFT 合约地址**。矿池只接受这一个集合里的 NFT，质押前用户需要先授权 NFT。
+3. **奖励代币**：用户挖到的奖励，由创建者钱包发放。按「每日奖励 × 天数」准备足额奖励代币。
+4. 决定是否设置锁仓期与推荐返利。
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+## 操作步骤
 
-### (1) 连接钱包
+### 1. 连接钱包并选择网络
 
-进入创建页面：[https://www.gtokentool.com/pledgeNFT](https://www.gtokentool.com/pledgeNFT)，点击右上角，连接小狐狸钱包，并切换到主网（这里以BSC测试网为例)。
+打开 [https://www.gtokentool.com/pledgeNFT](https://www.gtokentool.com/pledgeNFT)，连接钱包并选择网络。
 
-完成后，会看到您的 “链名称” 和 “钱包地址” ，如下图：
+### 2. 填写挖矿参数
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_13-15-34.png" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+* **开始时间**：到点才开始计息。
+* **挖矿时长（天）**：矿池运行多少天。
+* **NFT 合约地址**：只接受这个集合里的 NFT。
+* **奖励代币**：用户挖到的奖励代币地址。
+* **所有者地址**：矿池管理员，可以修改项目资料与锁仓时长，默认当前钱包。
+* **每日奖励**：每天发放多少奖励代币，支持小数。
 
-### (2) 输入质押NFT挖矿信息
+### 3. 可选限制
 
-假设我们创建一个15天的质押NFT挖矿，填写如下：
+打开对应的开关后可以设置：
 
-* **开始时间：**&#x32;025-10-24 14:00:00
-* **时长：**&#x31;5（天）
-* **质押NFT：**&#x30;x68689Ffeec81748b977aA9c62B5B7b3c60e853c1
-* **奖励代币：**&#x30;x5B81C9bfFa3BF83D889809B97923aF76f5065b29
-* **每日奖励数量：**&#x31;0
+* **最大质押 / 最小质押**：限制每个地址的质押数量。
+* **推荐返利（%）**：邀请人可以从下级的挖矿收益里分成。
+* **锁仓期（天）**：质押后要等这么多天才能解押；填 0 表示不锁仓。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_13-18-37.png" alt=""><figcaption><p>输入质押NFT挖矿信息</p></figcaption></figure>
+页面会实时计算总奖励数量，提交前核对奖励代币余额。
 
-输入完成后，点击 “`确认创建`” 按钮。
+### 4. 核对费用并创建
 
-### (3) 完成
+确认参数后点 `确认创建质押 NFT`，在钱包里完成奖励代币授权并支付部署费和 Gas。部署成功后矿池会立即出现在 [质押 NFT 列表](https://www.gtokentool.com/miningListnft)。
 
-点击 “`确认创建`” ，在小狐狸钱包上支付gas费，就完成了。
+## 创建之后
 
-<figure><img src="../.gitbook/assets/image (124).png" alt=""><figcaption><p>确认创建</p></figcaption></figure>
-
-（注意：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
+* 用户在 [质押 NFT 列表](https://www.gtokentool.com/miningListnft) 找到矿池，进入后可以一次质押多个 NFT、解押和领取收益。
+* 矿池页会展示参与人数、总质押量、起止时间、总发放量、锁仓时长，以及接受的 NFT 集合和奖励代币。
+* 所有者在 [矿池管理](https://www.gtokentool.com/mining/info) 里可以修改项目名称、简介、社媒链接和锁仓时长；奖励、时长、额度等参数创建后不可修改。
+* 质押期间 NFT 由矿池保管，解押时返回同一批 tokenId。
 
 ## 常见问题 FAQ
 
-### Q: 什么是质押 NFT 挖矿？
+### Q: 哪些 NFT 能质押？
 
-**A:** 质押指定 NFT 获得收益，无需锁币。
+**A:** 只能是矿池部署时指定的那个集合。矿池页会显示集合地址，质押前先核对。
 
-### Q: 收益是什么代币？
+### Q: 一次可以质押几个 NFT？
 
-**A:** 可自定义 BNB、USDT 或项目代币。
+**A:** 可以一次选多个。页面上限取决于你持有的该集合 NFT 数量；每个地址仍受最大/最小质押设置限制。
 
-### Q: 质押后多久开始计息？
+### Q: 拿回来的还是原来那批 NFT 吗？
 
-**A:** 上链确认后立即计息。
+**A:** 是。质押期间 NFT 由矿池合约保管，解押时返回同一批 tokenId。
 
-### Q: 质押有锁仓吗？
+### Q: 锁仓期内能解押吗？
 
-**A:** 可自定义锁仓时间。
+**A:** 不能。锁仓期从最后一次质押开始计算，到期后才能解押；锁仓期内仍可领取已产出的奖励。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+### Q: 奖励池空了会怎样？
+
+**A:** 还能质押，但不再产生新的收益，需要项目方补充奖励代币后才会继续发放。
+
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 

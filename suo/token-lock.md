@@ -1,89 +1,90 @@
 ---
-description: 开启代币锁仓，夯实项目长期价值，稳定流通盘面
+description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支持延期与追加锁定量。
 icon: lock
 ---
 
-# 创建代币锁教程
+# 创建代币锁
 
-**GTokenTool**的 **BSC 创建代币锁工具**专为提升项目公信力打造，提供安全透明的链上锁仓方案。该工具具备**到期自主解锁、可视化合约存证、操作简便高效**等特点。它能有效规避团队抛压疑虑，通过公开不可篡改的锁仓记录快速建立社区信任。特别适用于需要保障资金安全的 **Web3 项目方、开发者及社区治理团队**，是项目稳健运营与信誉背书的必备管理神器。
+代币锁是把指定数量的代币放进锁仓合约，在解锁时间之前任何人都不能提前取出。常用于团队份额、社区金库、投资者额度等需要公开承诺的场景。
 
-## 核心摘要
+锁定记录会写在链上，社区可以在区块浏览器上核对。到期后回到 [我的锁定记录](https://www.gtokentool.com/lockrecords) 解锁即可取回。
 
-* **功能定位：**&#x8BE5;工具是专为 BSC 生态项目方设计的链上资产安全锁仓引擎，通过将代币锁定在经过审计的智能合约中并公示锁仓周期，为项目提供公开透明的信用背书。
-* **功能特点：\*到期自主解锁：**&#x652F;持设置精确的锁仓截止日期，合约时间生效后，锁仓人可自主触发提取指令，确保资金在非解锁期内的绝对安全。
-* **可视化合约存证：**&#x9501;仓状态与时间全量记录于区块链，生成可查询、不可篡改的存证凭证，方便社区成员随时监督代币流向。
-* **极简操作流程：**&#x5168;图形化交互界面，无需编写代码即可快速配置锁仓参数，显著提升资产安全管理的运营效率。
-* **用户价值：**&#x901A;过建立透明的锁仓机制，项目方能有效消除社区对团队“砸盘抛压”的疑虑，在项目启动初期快速凝聚共识，夯实长期价值基础。
-* **适用群体：**&#x9700;为代币流通提供信誉背书的 **Web3 项目方**、负责资金安全管控的 **技术开发者**以及追求项目透明化的 **社区治理团队**。
+<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>填写代币锁参数</p></figcaption></figure>
 
-## 视频教程
+## 开始前准备
 
-{% embed url="https://youtu.be/9cuCGIi_Vgc" %}
+1. 一个 EVM 钱包（[小狐狸 MetaMask 安装教程](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)），钱包里准备原生币支付 Gas。
+2. 要锁定的 ERC-20 代币，以及足够支付锁定量的余额。
+3. 一个将来的解锁时间。
 
-## 1、介绍
+{% hint style="warning" %}
+如果代币带有转账税、分红（包括 LP 分红）或单地址最大持币限制，请先把当前网络的锁仓合约地址加入白名单或排除名单。否则锁仓转账可能被扣税、分红可能异常，或者因为超过单地址持仓上限导致锁仓失败。
+{% endhint %}
 
-创建代币锁其实就是锁定代币，它是指将特定数额的代币存放在特定地址中，限制其交易和转移的过程。这种设置可以用来保护投资者的利益，防止代币市场波动带来的风险。比如，在ICO阶段，项目方会放出一定比例的代币供投资者购买，而这些代币通常会被锁定一段时间，以防止过早地卖出，引发代币价格的暴跌。
+页面会显示当前网络的锁仓合约地址，不同网络地址不同。
 
-## 2、操作步骤
+## 操作步骤
 
-提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
+### 1. 连接钱包并选择网络
 
-### (1) 连接钱包
+打开 [https://www.gtokentool.com/tokenlock](https://www.gtokentool.com/tokenlock)，连接钱包并选择网络。
 
-进入页面：[https://www.gtokentool.com/createlock](https://www.gtokentool.com/createlock)，点击右上角，连接小狐狸钱包，并切换到主网。
+### 2. 填写锁定信息
 
-完成后，会看到 “链名称” 和 您的“钱包地址” ，如下图：
+* **代币地址**：要锁定的 ERC-20 代币合约地址。填入后会读取代币名称、简称、精度和钱包余额。
+* **锁定量**：要锁定的代币数量，不能超过钱包余额。旁边的 `最大` 可以一键填入全部余额。
+* **解锁时间**：必须是将来的时间，到期后才能解锁。
+* **锁名称**：会写进合约，可留空，例如「团队锁仓」，最多 200 字。
 
-<figure><img src="https://lh7-us.googleusercontent.com/KsYB6bS_7cNY-4HDpKem3n-hW3qjLTjxa22okCQpTFh3cljYnvkPe7ihscp-fQuGbhDMn7SpI6ZgncxuP5XdO1sQQ_HThJre-pFm05InnAZSkY9pwCkGMFIYUcl3VGsX1v4lXTsUWUArznjPz6E7y_U" alt=""><figcaption><p>连接钱包并选择BSC链</p></figcaption></figure>
+### 3. 提交
 
-### (2) 输入代币锁信息
+首次锁定需要先授权代币给锁仓合约；授权额度足够时会跳过授权，直接锁定。
 
-假设我们创建一个叫 “G TOKEN” 的代币锁，输入如下：
+<figure><img src="../.gitbook/assets/mx-tokenlock-submit.png" alt=""><figcaption><p>确认锁定</p></figcaption></figure>
 
-* **代币地址：**&#x30;x9cB153F97fBC6f9B34D6727E9a3F7efc7dF4120B
-* **锁的名称：**&#x47; TOKEN
-* **数量：**&#x31;00000
-* **解锁日期：**&#x32;024-06-08 08:30
+点 `确认锁定`，在钱包里完成授权和锁定交易。成功后可以在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 看到这条锁。
 
-<figure><img src="https://lh7-us.googleusercontent.com/WdEOOeykQAjmcHjK5Xs7q7Se9aRwOEdkeYd_AThaYrfEFHhYXUIlSZpylvESgHpQy1XhmPab7kNJvdpgagOUivOD8FAYfPectwTTx8vtuArvZXOkf1yDUbFbmwMY6aNxonUiz3XCSMU14pvTirXjl5M" alt=""><figcaption><p>输入代币锁信息</p></figcaption></figure>
+## 创建之后
 
-### (3)完成
+* 在 [我的锁定记录](https://www.gtokentool.com/lockrecords) 里可以查看锁定中、可解锁、已解锁的数量和解锁时间。
+* 到期后点 `解锁` 取回代币。
+* 未到期时还能：
+  * `增加锁的时长`：把解锁时间改到更晚；
+  * `加锁量`：追加代币。合约只支持增加锁定量，不支持减少。
 
-输入完成后，点击 “`审批`” 按钮，并在小狐狸上支付gas费用，就完成了。
-
-（注意：因为每个用户网络速度不同，支付gas费用时可能会延迟1、2秒，属正常现象。）
-
-<figure><img src="https://lh7-us.googleusercontent.com/Wo4S4LNoMNr2T4CjDccplHFK8ExHRihXoIItSIx6wo-HEgLpJXp0i-fD3QRd-sYJ6W8zEHdg6E5D3TdbQcGo3WTS6O8sBebtsF_cBuFvR22GvH3GxcFwU-d_zNtr_TtJpFk9rw15eG2SDSnNIXis4ww" alt=""><figcaption><p>创建代币锁成功</p></figcaption></figure>
-
-现在您可以在 “代币锁>我的锁”中查看和管理了。
+更完整的操作说明见 [我的锁定记录：解锁、延期与加锁](lock-records.md)。
 
 ## 常见问题 FAQ
 
-### Q: 代币锁仓是什么？
-
-**A:** 将代币锁定一段时间，到期才能提取。
-
 ### Q: 锁仓后能提前解锁吗？
 
-**A:** 不能提前解锁。
+**A:** 不能。解锁时间写在锁仓合约里，到期前任何人都无法提前取出——这正是锁仓对社区有说服力的原因。
 
-### Q: 锁仓时间能修改吗？
+### Q: 锁仓时间能改吗？
 
-**A:** 可以延长锁仓时间。
+**A:** 可以延长，不能提前。在「我的锁定记录」里点「增加锁的时长」，选一个更晚的时间即可。
+
+### Q: 可以分多次锁吗？
+
+**A:** 可以。每次锁定会生成一条独立记录；也可以在已有记录上点「加锁量」追加数量。
 
 ### Q: 锁仓数据公开吗？
 
-**A:** 链上可查，支持浏览器核验。
+**A:** 公开。锁仓合约地址、解锁时间和数量都写在链上，社区可以在区块浏览器上核对。
+
+### Q: 为什么提示代币带税或分红要先加白名单？
+
+**A:** 因为锁仓合约会被当作一个普通地址接收代币。如果代币在转账时扣税、分红或限制单地址持仓，锁仓可能被扣税、分红异常或直接失败。把锁仓合约加入白名单或排除名单后再锁。
 
 ### Q: 忘记解锁时间怎么办？
 
-**A:** 连接对应钱包，在代币锁页面可以看到全部的代币锁以及解锁倒计时。
+**A:** 连接当时锁仓的钱包，打开 [我的锁定记录](https://www.gtokentool.com/lockrecords)，每条记录都会显示解锁时间和当前状态。
 
-### 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
+## 连接 GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Telegram社群**：[点击加入官方群组](https://t.me/gtokentool)
 * **Twitter (X)**：[关注我们获取最新动态](https://x.com/gtokentool)
-* **官方文档**：[查看 Gitbook 文档](https://docs.gtokentool.com/)
+* **官方文档**：[查看 GitBook 文档](https://docs.gtokentool.com/)
 * **开源代码**：[访问 GitHub 仓库](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **视频教程**：[订阅 YouTube 频道](https://www.youtube.com/@GTokenTool)
 

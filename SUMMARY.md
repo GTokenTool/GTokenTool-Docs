@@ -208,16 +208,18 @@
 
 ## 明星产品
 
-* [创建符文](ming-xing-chan-pin/create-runes.md)
-* [创建IDO](ming-xing-chan-pin/create-ido.md)
+* [创建打新（符文 / 铭文）](ming-xing-chan-pin/create-runes.md)
+* [创建 IDO](ming-xing-chan-pin/create-ido.md)
 * [创建质押挖矿](ming-xing-chan-pin/create-mining.md)
-* [NFT铸造](ming-xing-chan-pin/nft-minting.md)
-* [创建质押NFT挖矿](ming-xing-chan-pin/create-staking-nft.md)
+* [创建 NFT](ming-xing-chan-pin/nft-minting.md)
+* [NFT 发售](ming-xing-chan-pin/nft-sale.md)
+* [创建质押 NFT 挖矿](ming-xing-chan-pin/create-staking-nft.md)
 
 ## <i class="fa-lock">:lock:</i> 锁
 
-* [创建代币锁教程](suo/token-lock.md)
-* [锁定流动性教程](suo/liquidity-lock.md)
+* [创建代币锁](suo/token-lock.md)
+* [锁定流动性（LP Lock）](suo/liquidity-lock.md)
+* [我的锁定记录：解锁、延期与加锁](suo/lock-records.md)
 
 ## 去中心化交易
 
