@@ -5,8 +5,12 @@
 * [GTokenTool 品牌介绍](README.md)
 * [功能总览](functions.md)
 * [服务费用](fu-wu-fei-yong.md)
-* [新人发币 100 问：打破壁垒，避开坑](questions.md)
 * [联系我们](lian-xi-wo-men.md)
+* [新人常见问题](questions.md)
+  * [基础认知](questions/basics.md)
+  * [发币实操](questions/practice.md)
+  * [上币与流通](questions/launch.md)
+  * [常用工具](questions/tools.md)
 
 ## BNB Chain 与 EVM 链
 
