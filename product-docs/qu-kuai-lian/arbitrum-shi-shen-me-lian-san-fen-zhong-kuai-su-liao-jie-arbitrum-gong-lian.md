@@ -1,0 +1,25 @@
+# Arbitrum是什麼鏈？三分鐘快速瞭解Arbitrum公鏈
+
+Arbitrum其實就是一套以太坊的擴充套件解決方案，該方案不僅能夠能夠實現更高的吞吐量，更低的成本，並且它還是一個能夠同時保持無信任和安全性的智慧合約。Arbitrum這一方案共有三種模式，分別是AnyTrustChannels、AnyTrustSidechains和ArbitrrumRollup。Arbitrum可以說是現在第2層領域的市場領導者，它的鎖定總價值已經達到了33億美元，該專案還能夠在一週內增長17.78%。很多投資者想要深入瞭解這個Arbitrum是什麼鏈？下面就讓[**GTokenTool**](https://docs.gtokentool.com/tw/)小編帶大家三分鐘快速瞭解Arbitrum公鏈。
+
+## Arbitrum是什麼鏈？
+
+Arbitrum是一個Optimistic Rollup，鞏固了其作為以太坊頂級第2層解決方案的地位。就鎖定在第2層領域的總價值而言，Arbitrum繼續成為市場領導者。
+
+根據L2 Beat，Arbitrum目前凍結的總價值為33億美元。這項措施在上週增加了17%，今年增加了23%。相比之下，Starkware上的鏈上衍生品交易系統dYdX的TVL為9.76億美元，是以太坊上的第二大Layer 2產品。換句話說，Arbitrum比其最接近的競爭對手擁有23億美元的TVL優勢。
+
+上週，Arbitrum的鏈上活動也有所增加，根據關鍵措施。根據Arbitrum的官方區塊瀏覽器Arbiscan的資料，上週網路上的每日總交易量翻了一番，從2月5日的32,113個增加到今天的73,845個。此外，在第2層上進行交易的唯一以太坊地址現在也增加了站在383,720並且每天都在增長。
+
+## Arbitrum公鏈怎麼樣？
+
+由Offchain Labs開發的Arbitrum有助於減少以太坊智慧合約主網擁塞。Arbitrum的總價值鎖定(TVL)為33億美元，這得益於其快速擴充套件的DeFi生態系統，其中包括SushiSwap、Uniswap等DeFi中堅力量的健康組合、Curve等原生專案直接在其上引導。
+
+最初於2021年5月推出的大型去中心化交易所SushiSwap是Arbitrum上最大的dApp。自2022年初以來，SushiSwap在Arbitrum上的鎖定價值翻了一番多。據DeFiLlama稱，該金額已從1月3日的2.88億美元增加到目前的700萬美元。
+
+這表明SushiSwap使用者繼續將資產新增到其第2層流動性池中，從而提升了Arbitrum的整體價值。其他以DeFi為重點的dApp，例如Curve、Abracadabra、GMX、Balancer和Uniswap，在上週也出現了流入量的增加，從而提升了Arbitrum的網路價值。
+
+近期的其他有利事件也可能發揮了作用。FTX和Bybit這兩家大型集中式加密交易所剛剛推出了Arbitrum功能，允許使用者在Rollup上存入和提取ERC-20代幣。整合可能會促進第2層網路上的更多活動。
+
+希望大家能夠通過這篇文章三分鐘快速瞭解Arbitrum公鏈，GTokenTool小編在這裡提醒各位投資者，Arbitrum這一專案之所以能夠吸引大量的加密資產鎖倉，其實主要是因為它的鏈上生態非常的繁榮。去年9月該專案的主網Arbitrum One就上線了，而自此以後，以太坊Layer 1主網上的頂級DeFi協議紛紛在Arbitrum One上進行了整合部署，還有一些知名DeFi應用的開發者也對Arbitrum專案的擴容方案非常看好。Rollup技術是該專案，繞不開的核心，所以Arbitrum保留了這一技術。
+
+如有不明白或者不清楚的地方，請加入官方電報群：[**https://t.me/gtokentool**](https://t.me/gtokentool)
