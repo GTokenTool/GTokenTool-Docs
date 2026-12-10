@@ -1,5 +1,5 @@
 ---
-description: Add and remove liquidity on Cetus for Sui tokens: grow or shrink a position in an existing pool.
+description: "Add and remove liquidity on Cetus for Sui tokens: grow or shrink a position in an existing pool."
 ---
 
 # Add and remove Cetus liquidity on Sui

@@ -1,5 +1,5 @@
 ---
-description: A screen-by-screen walkthrough of creating an NFT on Solana: connect a wallet, upload the image, fill in the details, set authorities, and confirm.
+description: "A screen-by-screen walkthrough of creating an NFT on Solana: connect a wallet, upload the image, fill in the details, set authorities, and confirm."
 hidden: true
 ---
 

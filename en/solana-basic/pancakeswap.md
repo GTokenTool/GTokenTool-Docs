@@ -1,5 +1,5 @@
 ---
-description: Add or remove V2 liquidity on PancakeSwap: connect a wallet, pick the pair, approve, and pull your liquidity.
+description: "Add or remove V2 liquidity on PancakeSwap: connect a wallet, pick the pair, approve, and pull your liquidity."
 ---
 
 # How to add / remove liquidity on PancakeSwap

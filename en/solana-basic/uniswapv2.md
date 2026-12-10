@@ -1,5 +1,5 @@
 ---
-description: Create or add liquidity on Uniswap V2: set both amounts, approve, and confirm.
+description: "Create or add liquidity on Uniswap V2: set both amounts, approve, and confirm."
 ---
 
 # How to add / remove liquidity on Uniswap V2

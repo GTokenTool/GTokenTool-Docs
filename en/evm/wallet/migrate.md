@@ -1,5 +1,5 @@
 ---
-description: Move native coins and tokens from several old wallets to a new address in one go: tokens first, native coin last.
+description: "Move native coins and tokens from several old wallets to a new address in one go: tokens first, native coin last."
 ---
 
 # Migrate wallet assets

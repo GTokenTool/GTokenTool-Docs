@@ -1,5 +1,5 @@
 ---
-description: Solana batch collect: pull SOL or tokens out of many wallets into a single receiving address.
+description: "Solana batch collect: pull SOL or tokens out of many wallets into a single receiving address."
 ---
 
 # Solana batch collect

@@ -1,5 +1,5 @@
 ---
-description: Create a Raydium AMM V4 pool in one flow: the OpenBook market is built for you and liquidity goes in with it. Platform fee 0.08 SOL per pool.
+description: "Create a Raydium AMM V4 pool in one flow: the OpenBook market is built for you and liquidity goes in with it. Platform fee 0.08 SOL per pool."
 ---
 
 # Create Raydium AMM liquidity (create a pool)

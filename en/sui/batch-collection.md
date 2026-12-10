@@ -1,5 +1,5 @@
 ---
-description: Batch collect on Sui: sweep assets from many wallets into a single address.
+description: "Batch collect on Sui: sweep assets from many wallets into a single address."
 ---
 
 # Batch collect on Sui

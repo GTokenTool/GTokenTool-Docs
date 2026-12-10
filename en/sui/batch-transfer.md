@@ -1,5 +1,5 @@
 ---
-description: Batch transfer on Sui: send SUI or tokens from one wallet to many addresses.
+description: "Batch transfer on Sui: send SUI or tokens from one wallet to many addresses."
 ---
 
 # Batch transfer on Sui

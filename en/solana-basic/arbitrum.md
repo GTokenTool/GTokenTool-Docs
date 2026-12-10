@@ -1,5 +1,5 @@
 ---
-description: Add liquidity on Arbitrum's Uniswap V3: set the fee tier and price range, then confirm the position.
+description: "Add liquidity on Arbitrum's Uniswap V3: set the fee tier and price range, then confirm the position."
 ---
 
 # How to add liquidity on Arbitrum

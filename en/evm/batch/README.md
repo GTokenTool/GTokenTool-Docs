@@ -1,5 +1,5 @@
 ---
-description: One wallet sending to many addresses: batch transfers, airdrops, batch NFTs, and more holder addresses.
+description: "One wallet sending to many addresses: batch transfers, airdrops, batch NFTs, and more holder addresses."
 ---
 
 # Batch tools

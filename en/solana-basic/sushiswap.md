@@ -1,5 +1,5 @@
 ---
-description: Add or remove liquidity on SushiSwap: pick the pair and fee tier, approve, and pull your liquidity.
+description: "Add or remove liquidity on SushiSwap: pick the pair and fee tier, approve, and pull your liquidity."
 ---
 
 # How to add / remove liquidity on SushiSwap

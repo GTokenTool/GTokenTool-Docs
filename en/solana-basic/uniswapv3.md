@@ -1,5 +1,5 @@
 ---
-description: Add or remove a position in Uniswap V3 concentrated liquidity: set the fee tier and price range.
+description: "Add or remove a position in Uniswap V3 concentrated liquidity: set the fee tier and price range."
 ---
 
 # How to add / remove liquidity on Uniswap V3

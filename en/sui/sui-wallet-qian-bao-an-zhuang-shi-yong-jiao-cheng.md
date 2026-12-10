@@ -1,5 +1,5 @@
 ---
-description: Install and use Sui Wallet (now Slush): browser extension and mobile app.
+description: "Install and use Sui Wallet (now Slush): browser extension and mobile app."
 ---
 
 # Sui Wallet setup and usage

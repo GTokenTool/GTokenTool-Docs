@@ -1,5 +1,5 @@
 ---
-description: Solana many-to-many transfer: several sending wallets matched row by row to several recipients.
+description: "Solana many-to-many transfer: several sending wallets matched row by row to several recipients."
 ---
 
 # Solana many-to-many transfer

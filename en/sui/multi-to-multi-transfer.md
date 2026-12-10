@@ -1,5 +1,5 @@
 ---
-description: Many-to-many transfer on Sui: pair sending wallets and recipient addresses freely.
+description: "Many-to-many transfer on Sui: pair sending wallets and recipient addresses freely."
 ---
 
 # Many-to-many transfer on Sui

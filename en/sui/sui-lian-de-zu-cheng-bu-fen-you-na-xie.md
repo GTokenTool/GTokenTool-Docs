@@ -1,5 +1,5 @@
 ---
-description: The parts of Sui: blockchain, token, consensus, and networks.
+description: "The parts of Sui: blockchain, token, consensus, and networks."
 ---
 
 # How Sui is structured

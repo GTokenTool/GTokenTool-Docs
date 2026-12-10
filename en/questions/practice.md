@@ -1,5 +1,5 @@
 ---
-description: From opening the creation page to a successful deploy: connecting a wallet, filling in the fields, and confirming fees
+description: "From opening the creation page to a successful deploy: connecting a wallet, filling in the fields, and confirming fees"
 ---
 
 # Creating a token

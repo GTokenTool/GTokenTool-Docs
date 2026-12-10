@@ -1,5 +1,5 @@
 ---
-description: Create a Cetus pool on Sui: set up a CLMM pool and seed it with initial liquidity.
+description: "Create a Cetus pool on Sui: set up a CLMM pool and seed it with initial liquidity."
 ---
 
 # Create a Cetus pool and add liquidity on Sui

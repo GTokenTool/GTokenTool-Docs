@@ -1,5 +1,5 @@
 ---
-description: Relay transfer on Sui: route funds through layers of new wallets to break the on-chain link.
+description: "Relay transfer on Sui: route funds through layers of new wallets to break the on-chain link."
 ---
 
 # Relay transfer on Sui

@@ -1,5 +1,5 @@
 ---
-description: Vanity contract address tool: scan CREATE2 salts for an address with a prefix or suffix you choose, and see the result before you deploy
+description: "Vanity contract address tool: scan CREATE2 salts for an address with a prefix or suffix you choose, and see the result before you deploy"
 ---
 
 # Vanity contract address tool

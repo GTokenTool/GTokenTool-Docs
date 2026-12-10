@@ -1,5 +1,5 @@
 ---
-description: Create a holder dividend token on Token-2022: charge a transfer fee at a rate you set and share it out to holders.
+description: "Create a holder dividend token on Token-2022: charge a transfer fee at a rate you set and share it out to holders."
 hidden: true
 ---
 

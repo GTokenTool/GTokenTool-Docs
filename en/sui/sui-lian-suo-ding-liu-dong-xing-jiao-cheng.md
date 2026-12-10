@@ -1,5 +1,5 @@
 ---
-description: Lock liquidity on Sui: send LP tokens to the burn address to lock them permanently.
+description: "Lock liquidity on Sui: send LP tokens to the burn address to lock them permanently."
 ---
 
 # Lock liquidity on Sui

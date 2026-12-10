@@ -1,5 +1,5 @@
 ---
-description: Create a stablecoin pair on PancakeSwap V3 with a single token: pick the base asset, set the price and the amount, and build the pool in one on-chain step.
+description: "Create a stablecoin pair on PancakeSwap V3 with a single token: pick the base asset, set the price and the amount, and build the pool in one on-chain step."
 ---
 
 # Create a V3 stable pool

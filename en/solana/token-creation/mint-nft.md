@@ -1,5 +1,5 @@
 ---
-description: Create an NFT on Solana: choose NFT mode, upload the image, enter the name and description, and set authorities.
+description: "Create an NFT on Solana: choose NFT mode, upload the image, enter the name and description, and set authorities."
 ---
 
 # Create a Solana NFT

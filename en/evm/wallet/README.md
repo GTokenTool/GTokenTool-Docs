@@ -1,5 +1,5 @@
 ---
-description: Working on the wallets themselves: batch generation, vanity addresses, balance checks, collection, private transfers, and migration.
+description: "Working on the wallets themselves: batch generation, vanity addresses, balance checks, collection, private transfers, and migration."
 ---
 
 # Wallet tools

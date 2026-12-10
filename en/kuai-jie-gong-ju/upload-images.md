@@ -1,5 +1,5 @@
 ---
-description: Batch upload images: upload several images at once and get back links you can write straight into a contract
+description: "Batch upload images: upload several images at once and get back links you can write straight into a contract"
 ---
 
 # Batch upload images

@@ -1,5 +1,5 @@
 ---
-description: Overview of sell all: how to pick between FOUR.MEME, PancakeSwap V2, and PancakeSwap V3, plus fees and private key safety.
+description: "Overview of sell all: how to pick between FOUR.MEME, PancakeSwap V2, and PancakeSwap V3, plus fees and private key safety."
 ---
 
 # Sell all (FOUR / V2 / V3)

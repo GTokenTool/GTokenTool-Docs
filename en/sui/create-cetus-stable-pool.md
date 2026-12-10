@@ -1,5 +1,5 @@
 ---
-description: Create a Cetus liquidity pool on Sui: pick the token pair, initial price, and deposit amount.
+description: "Create a Cetus liquidity pool on Sui: pick the token pair, initial price, and deposit amount."
 ---
 
 # Create a Cetus stable pool on Sui

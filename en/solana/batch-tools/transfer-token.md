@@ -1,5 +1,5 @@
 ---
-description: Solana batch transfer: send SOL or SPL tokens to many addresses in one go.
+description: "Solana batch transfer: send SOL or SPL tokens to many addresses in one go."
 ---
 
 # Solana batch transfer
