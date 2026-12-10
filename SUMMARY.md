@@ -14,11 +14,11 @@
 
 ## BNB Chain 与 EVM 链
 
-* 开始使用
+* [开始使用](evm/start/README.md)
   * [小狐狸 MetaMask 钱包安装教程](fu-zhu-xin-xi/metamask-installation.md)
   * [测试币水龙头](fu-zhu-xin-xi/ce-shi-bi-shui-long-tou.md)
   * [多链支持](evm/start/duo-lian-zhi-chi.md)
-* 创建代币
+* [创建代币](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [代币类型对比](chuang-jian-dai-bi/dai-bi-lei-xing.md)
   * [标准代币](chuang-jian-dai-bi/standard-token.md)
   * [任意链创建代币](chuang-jian-dai-bi/any-chain-token.md)
@@ -28,7 +28,7 @@
   * [加池（LP 分红代币）](chuang-jian-dai-bi/add-pool-lp-dividend-token.md)
   * [持币生息（复利）代币](chuang-jian-dai-bi/interest-bearing-token.md)
   * [NFT 分红 + LP 分红代币](chuang-jian-dai-bi/nft-dividend-token.md)
-* 流动性与建池
+* [流动性与建池](evm/liquidity/README.md)
   * [PancakeSwap 添加/移除流动性](solana-basic/pancakeswap.md)
   * [Uniswap V2 添加/移除流动性](solana-basic/uniswapv2.md)
   * [Uniswap V3 添加/移除流动性](solana-basic/uniswapv3.md)
@@ -39,30 +39,30 @@
   * [建池同时抢买（仅 BNB）](kun-bang-zhuan-qu/create-liquidity-and-buy.md)
   * [一键卖出（FOUR / V2 / V3）](qu-zhong-xin-hua-jiao-yi/one-click-sell.md)
   * [Uniswap 添加流动性（通用）](uniswap-tian-jia-liu-dong-xing-jiao-cheng.md)
-* 捆绑与内盘（仅 BNB）
+* [捆绑与内盘（仅 BNB）](evm/bundle/README.md)
   * [FOUR创建代币并捆绑买入教程](kun-bang-zhuan-qu/four-create-and-buy.md)
   * [FOUR一键卖出教程](kun-bang-zhuan-qu/four-sell.md)
   * [PancakeSwap V2一键卖出教程](kun-bang-zhuan-qu/pancakeswap-v2-sell.md)
   * [PancakeSwap V3一键卖出教程](kun-bang-zhuan-qu/pancakeswap-v3-sell.md)
   * [FOURMEME上传logo教程](kun-bang-zhuan-qu/fourmeme-upload-logo.md)
   * [Flap创建代币并捆绑买入教程](kun-bang-zhuan-qu/flap-create-and-buy.md)
-* 锁
+* [锁](evm/lock/README.md)
   * [创建代币锁](suo/token-lock.md)
   * [锁定流动性（LP Lock）](suo/liquidity-lock.md)
   * [我的锁定记录：解锁、延期与加锁](suo/lock-records.md)
-* 批量工具
+* [批量工具](evm/batch/README.md)
   * [批量转账 / 空投](kuai-jie-gong-ju/batch-transfer-token.md)
   * [多对多转账](kuai-jie-gong-ju/multi-to-many-transfer.md)
   * [批量发送NFT](kuai-jie-gong-ju/batch-transfer-nft.md)
   * [批量增加持币地址](kuai-jie-gong-ju/increase-holding-address.md)
-* 钱包工具
+* [钱包工具](evm/wallet/README.md)
   * [批量生成钱包](evm/wallet/generate-wallet.md)
   * [靓号钱包](evm/wallet/vanity-wallet.md)
   * [批量检查钱包余额](kuai-jie-gong-ju/check-balance.md)
   * [批量归集](kuai-jie-gong-ju/batch-collection.md)
   * [隐匿转账](evm/wallet/distribute.md)
   * [迁移钱包资产](evm/wallet/migrate.md)
-* 工具
+* [工具](evm/tool/README.md)
   * [合约靓号工具](kuai-jie-gong-ju/vanity-address-generator.md)
   * [代币快照](kuai-jie-gong-ju/token-snapshot.md)
   * [批量上传图片](kuai-jie-gong-ju/upload-images.md)
@@ -70,12 +70,12 @@
   * [合约调用工具：粘贴 ABI 读写任意合约](evm/tool/call.md)
   * [EVM 铭文铭刻](evm/tool/inscriber.md)
   * [修复流动性](evm/tool/repair-liquidity.md)
-* 市值机器人
+* [市值机器人](evm/market/README.md)
   * [市值会员（仅 BNB）](shi-zhi-ji-qi-ren/market-cap-membership.md)
   * [市值机器人](shi-zhi-ji-qi-ren/market-cap-robot.md)
   * [跟单交易](shi-zhi-ji-qi-ren/copy-trade.md)
   * [市值机器人（老版）](shi-zhi-ji-qi-ren/market-cap-robot-legacy.md)
-* 明星产品
+* [明星产品](evm/advanced/README.md)
   * [创建打新（符文 / 铭文）](ming-xing-chan-pin/create-runes.md)
   * [创建 IDO](ming-xing-chan-pin/create-ido.md)
   * [创建质押挖矿](ming-xing-chan-pin/create-mining.md)
@@ -88,7 +88,7 @@
 
 * [符文](solana/rune/README.md)
   * [Solana预售创建](solana/rune/pre-sale-creation.md)
-* 创建代币
+* [创建代币](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [Solana一键发币教程（可生成靓号）](solana/token-creation/token-creation.md)
   * [Solana SPL Token 2022手续费代币创建教程](solana/token-creation/token-2022-creation.md)
   * [Solana 持币分红代币创建教程](solana/token-creation/dividend-token-creation.md)
@@ -126,7 +126,7 @@
   * [Pump新地址买入(↑Holders)教程](solana/pump/pump-new-address-buy-holders.md)
   * [Pump卖出并捆绑买入教程](solana/pump/pump-sell-and-bundled-buy.md)
   * [Pump迁移并买入教程](solana/pump/pump-migrate-and-buy.md)
-* 批量工具
+* [批量工具](evm/batch/README.md)
   * [Solana批量转账教程](solana/batch-tools/transfer-token.md)
   * [Solana多对多转账教程](solana/batch-tools/multi-to-multi-transfer.md)
   * [Solana批量归集教程](solana/batch-tools/batch-collection.md)
@@ -150,7 +150,7 @@
   * [Meteora DLMM 创建流动性教程](solana/liquidity-management/meteora-dlmm-create-liquidity.md)
   * [Meteora DAMM V2 创建流动性教程](solana/liquidity-management/meteora-damm-v2-create-liquidity.md)
   * [Orca 创建稳定池教程](solana/liquidity-management/orca-create-stable-liquidity.md)
-* 锁
+* [锁](evm/lock/README.md)
   * [创建锁教程](solana/lock/create-lock.md)
 * [辅助教程](solana/auxiliary-tutorial/README.md)
   * [幻影钱包Phantom安装教程](solana/auxiliary-tutorial/phantom-wallet-installation.md)
@@ -214,7 +214,7 @@
   * [Sui链拉黑&解除拉黑教程](sui/block-and-unblock.md)
 * [市值](sui/market-cap/README.md)
   * [Sui链市值管理机器人教程](sui/sui-volume-bot.md)
-* 批量工具
+* [批量工具](evm/batch/README.md)
   * [Sui链批量转账教程](sui/batch-transfer.md)
   * [Sui链批量归集教程](sui/batch-collection.md)
   * [Sui链多对多转账教程](sui/multi-to-multi-transfer.md)
@@ -234,7 +234,7 @@
 
 * [svmBNB适配钱包安装与使用](soon-svmbnb/svmbnb-shi-pei-qian-bao-an-zhuang-yu-shi-yong.md)
 * [svmBNB一键创建代币教程](soon-svmbnb/svmbnb-yi-jian-chuang-jian-dai-bi-jiao-cheng.md)
-* 创建代币
+* [创建代币](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [SVMBNB一键发币教程](svmbnb/chuang-jian-dai-bi/svmbnb-yi-jian-fa-bi-jiao-cheng.md)
 * [注册 ApiKey（捆绑节点租借）](kun-bang-jie-dian-zu-jie/zhu-ce-apikey.md)
 * [节点的使用](kun-bang-jie-dian-zu-jie/jie-dian-de-shi-yong.md)
