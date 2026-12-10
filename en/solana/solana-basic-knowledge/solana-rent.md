@@ -10,7 +10,7 @@ Solana stores data in accounts. Using that storage means putting down **rent**, 
 
 * The first time you receive a new mint, an **ATA (associated token account)** is usually created for you and locks up roughly **0.00204 SOL** in rent (the exact figure depends on the network and the account type).
 * In most cases the rent is **refunded to the account owner when the account is closed**.
-* Tools such as GTokenTool's [rent recovery](../wallet-management/rent-withdrawal.md) scan for token accounts you no longer need and close them to get the rent back (the platform service fee is charged on top).
+* Tools such as GTokenTool's [rent recovery](../wallet-management/solana-reclaim-rent.md) scan for token accounts you no longer need and close them to get the rent back (the platform service fee is charged on top).
 
 ## How it differs from the platform service fee
 

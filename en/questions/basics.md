@@ -8,9 +8,9 @@ What creating a token means, which chain to choose, and whether you need code. T
 
 ## Related guides
 
-- [Tools overview](../functions.md)
-- [Multi-chain support](../evm/start/duo-lian-zhi-chi.md)
-- [Comparing token types](../chuang-jian-dai-bi/dai-bi-lei-xing.md)
+- [Tools overview](../tools-overview.md)
+- [Multi-chain support](../evm/start/multi-chain-support.md)
+- [Comparing token types](../chuang-jian-dai-bi/token-types.md)
 
 This section focuses on the core concepts behind creating a token and how the mechanics work, so newcomers start with the right mental model and avoid the usual mix-ups. The key questions:
 
@@ -32,7 +32,7 @@ This section focuses on the core concepts behind creating a token and how the me
 
 ### 5. How much does creating a token cost?
 
-* Fees differ by chain and are usually paid in that chain's own coin. Creating a token on BNB Chain costs BNB; on Solana it costs SOL. See the [fee page](../fu-wu-fei-yong.md) for pricing on each chain.
+* Fees differ by chain and are usually paid in that chain's own coin. Creating a token on BNB Chain costs BNB; on Solana it costs SOL. See the [fee page](../service-fees.md) for pricing on each chain.
 
 ### 6. Can I trade the token once it exists?
 

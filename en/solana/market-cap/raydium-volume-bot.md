@@ -14,7 +14,7 @@ The Raydium entry opens the same volume tool. Only the left nav says Raydium, th
 
 ## Before you start
 
-1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-installation.md)).
+1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
 2. The target token address, and the wallets that will trade.
 3. Imported wallets need their own SOL for the platform service fee, network fees, and priority fees; for buys they also need enough of the base token.
 4. Fees are the same as the Jup entry: 0.001 SOL platform service fee per wallet transaction, 0.0001 SOL on a membership; network fees, priority fees, venue fees, and slippage are on top.

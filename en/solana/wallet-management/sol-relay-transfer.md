@@ -10,7 +10,7 @@ The service fee is **0.0001 SOL per relay address**. There's also a base network
 
 ## Before you start
 
-1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), or the paying private key.
+1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-setup-guide.md)), or the paying private key.
 2. The final recipient address. Check it more than once, and never copy it from a "recent transfers" entry you don't recognize.
 3. Enough SOL in the paying wallet to cover the principal, the service fee, network fees, and the Jito tip.
 4. Set the network to **Mainnet**. The screenshots here may not show a live connection; pick mainnet when you run it.

@@ -15,7 +15,7 @@ The platform fee is **0.02 SUI per on-chain transaction**, and you pay network g
 ## Before you start
 
 1. A computer or a phone.
-2. Install Sui Wallet (now called Slush): [Sui Wallet setup guide](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
+2. Install Sui Wallet (now called Slush): [Sui Wallet setup guide](sui-wallet-setup-and-usage.md).
 3. The private keys of the wallets you'll trade from.
 4. The tokens those trades need.
 5. Plenty of SUI and quote token in the wallets. Running short makes trades fail.

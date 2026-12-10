@@ -6,7 +6,7 @@ description: "Standard token creation: pick a network, connect your wallet, ente
 
 Standard token is the type most projects use: a clean contract with no trading tax and no extra mechanics that works in wallets, DEXes, and block explorers as soon as it is deployed. It runs on 14 EVM networks, and the form and steps are identical everywhere; only the token standard and the platform deployment fee change.
 
-If you want a trading tax or dividends, start with [Token types](dai-bi-lei-xing.md). For the network list and fees, see [Multi-chain token creation](../evm/start/duo-lian-zhi-chi.md).
+If you want a trading tax or dividends, start with [Token types](token-types.md). For the network list and fees, see [Multi-chain token creation](../evm/start/multi-chain-support.md).
 
 ## Video tutorial
 
@@ -14,7 +14,7 @@ If you want a trading tax or dividends, start with [Token types](dai-bi-lei-xing
 
 ## Before you start
 
-1. An EVM wallet: MetaMask or any browser wallet that supports your target network. For setup, see [Install MetaMask](../fu-zhu-xin-xi/metamask-installation.md).
+1. An EVM wallet: MetaMask or any browser wallet that supports your target network. For setup, see [Install MetaMask](../fu-zhu-xin-xi/install-metamask.md).
 2. The native coin of your target network, to pay the platform deployment fee and gas. BNB on BSC, ETH on Ethereum / Base / Arbitrum, each chain's own coin elsewhere.
 3. Token details: name, symbol, decimals (0-18, 18 by default), and total supply. Decimals and supply cannot be changed once on-chain.
 4. Owner address: defaults to the connected wallet, but you can enter another address, and that address becomes the token owner.
@@ -73,7 +73,7 @@ Copy the contract address and search it on a block explorer for that network to 
 
 ### Q: How much does a standard token cost on BSC
 
-**A:** A 0.05 BNB platform fee plus gas; your wallet confirmation shows the total. For fees on other networks, see [Multi-chain token creation](../evm/start/duo-lian-zhi-chi.md).
+**A:** A 0.05 BNB platform fee plus gas; your wallet confirmation shows the total. For fees on other networks, see [Multi-chain token creation](../evm/start/multi-chain-support.md).
 
 ### Q: What should I enter for decimals and total supply
 
@@ -89,7 +89,7 @@ Copy the contract address and search it on a block explorer for that network to 
 
 ### Q: How do I add a logo or open source the contract
 
-**A:** For a logo, see [Add a logo to your token](../dai-bi-zen-me-shang-tou-xiang-logo.md). For source verification, see [Open source](open-source.md).
+**A:** For a logo, see [Add a logo to your token](../how-do-i-add-a-logo-to-my-token.md). For source verification, see [Open source](open-sourcing-your-contract.md).
 
 ## Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

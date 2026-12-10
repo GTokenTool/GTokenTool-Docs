@@ -14,7 +14,7 @@ This guide starts from the **Volume** entry, where the default DEX is PumpFun AM
 
 ## Before you start
 
-1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-installation.md)).
+1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
 2. The target token address. The base token (quote token) defaults to SOL when the page opens.
 3. The wallets that will trade. Add them with **Import wallet** in **Wallet list**. Never send your private key to anyone, and never expose it in chats or screenshots.
 4. Imported wallets need their own SOL for the platform service fee, network fees, and priority fees; for buys they also need enough of the base token.
@@ -66,9 +66,9 @@ In **Wallet list** (06) the buttons are **Import wallet**, **Refresh wallets**, 
 **Mode** (02) has four options: pump, dump, volume, and anti-MEV volume. The Raydium entry has the same four.
 
 * **Pump:** the default amount is **Fixed** 0.01 SOL, and you can switch to **All**, **Random**, or **Random %**. Execution interval (seconds) defaults to 0 to 1, slippage (%) to 10, and GAS is set to **Default** with 500000 (not **Fast**). Advanced settings are off by default: multi-threaded, multiple tokens in one run, max buy limit, rounds, buy and sell immediately. There is no **Target price** field.
-* **Dump:** the default amount is **Fixed** 1000 (no SOL suffix in the screenshot). Execution interval, slippage, and GAS match pump. Advanced settings are off by default: multi-threaded, multiple tokens in one run, rounds. Full walkthrough: [Multi-threaded rapid dump tutorial](market-cap-multi-threaded-rapid-market-dumping.md).
+* **Dump:** the default amount is **Fixed** 1000 (no SOL suffix in the screenshot). Execution interval, slippage, and GAS match pump. Advanced settings are off by default: multi-threaded, multiple tokens in one run, rounds. Full walkthrough: [Multi-threaded rapid dump tutorial](multi-threaded-rapid-dump.md).
 * **Volume:** buy chance (%) defaults to 50, sell chance (%) to 50, buy amount (SOL) to 0.01 to 0.02, sell amount (%) to 40 to 60, and the minimum sell threshold () to 1. Execution parameters are the same as above. Advanced settings are off by default: multi-threaded, multiple tokens in one run, rounds.
-* **Anti-MEV volume:** the amount options match pump, and the default is **Fixed** 0.01 SOL. Advanced settings are off by default: multi-threaded, multiple tokens in one run, token as fee, flash loan, rounds. Details: [Anti-MEV volume tutorial](pump.fun-market-cap-anti-pinch-brush-amount.md).
+* **Anti-MEV volume:** the amount options match pump, and the default is **Fixed** 0.01 SOL. Advanced settings are off by default: multi-threaded, multiple tokens in one run, token as fee, flash loan, rounds. Details: [Anti-MEV volume tutorial](anti-mev-volume.md).
 
 The advanced settings note reads: "All the optional features live here, collapsed by default; leave it alone unless you need it."
 
@@ -123,7 +123,7 @@ After you click **Start**, keep the page open, and click **Stop** when you are d
 
 ### Q: How do I use anti-MEV volume, dump, Bonk, and the Raydium entry?
 
-**A:** They all live on the same **Volume** page. See [Anti-MEV volume tutorial](pump.fun-market-cap-anti-pinch-brush-amount.md), [Multi-threaded rapid dump tutorial](market-cap-multi-threaded-rapid-market-dumping.md), and [Raydium volume bot tutorial](raydium-volume-bot.md). Bonk is one option inside **DEX selection**; there is no separate Bonk page.
+**A:** They all live on the same **Volume** page. See [Anti-MEV volume tutorial](anti-mev-volume.md), [Multi-threaded rapid dump tutorial](multi-threaded-rapid-dump.md), and [Raydium volume bot tutorial](raydium-volume-bot.md). Bonk is one option inside **DEX selection**; there is no separate Bonk page.
 
 ## Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

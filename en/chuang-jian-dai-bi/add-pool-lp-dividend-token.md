@@ -10,7 +10,7 @@ Dividends go to LPs only, so liquidity has to exist first. The **minimum add-poo
 
 ## Before you start
 
-1. An EVM wallet: MetaMask or any browser wallet that supports your target network. For setup, see [Install MetaMask](../fu-zhu-xin-xi/metamask-installation.md).
+1. An EVM wallet: MetaMask or any browser wallet that supports your target network. For setup, see [Install MetaMask](../fu-zhu-xin-xi/install-metamask.md).
 2. Cost: the platform deployment fee for an add pool (LP dividend) token on BSC is **0.05 BNB**; on other networks, go by the create page. Gas is extra.
 3. Token details: name, symbol, decimals (18 by default), and total supply. Decimals and supply cannot be changed once on-chain.
 4. Marketing wallet: the address that receives the marketing fee. Click **Use current wallet** to fill it in.

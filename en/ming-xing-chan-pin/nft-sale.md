@@ -6,13 +6,13 @@ description: "Deploy an NFT sale contract with paid minting and up to 8 referral
 
 An NFT sale deploys an on-chain contract with paid minting: users mint at the price and in the payment currency you set, and referrers earn payouts by level. Price, payment currency, max supply, and the per-address limit are all set at creation and stay adjustable in the console.
 
-If you just want a collection you can keep minting from, with no price or referral payouts, use [Create an NFT](nft-minting.md).
+If you just want a collection you can keep minting from, with no price or referral payouts, use [Create an NFT](mint-an-nft.md).
 
 
 
 ## Before you start
 
-1. An EVM wallet ([MetaMask install guide](../fu-zhu-xin-xi/metamask-installation.md)) with native coin for the deployment fee and gas.
+1. An EVM wallet ([MetaMask install guide](../fu-zhu-xin-xi/install-metamask.md)) with native coin for the deployment fee and gas.
 2. A name, symbol, and description for the sale.
 3. An NFT image, uploaded or given as an `ipfs://` or `https://` link.
 4. A mint price, payment currency, max supply, and per-address limit in mind.

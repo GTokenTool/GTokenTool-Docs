@@ -31,7 +31,7 @@ Creating a token, opening a pool, locking the pool, airdropping, market making: 
 
 ### All features
 
-For the full list of tools, from creating a token to running it, see [Tools overview](functions.md).
+For the full list of tools, from creating a token to running it, see [Tools overview](tools-overview.md).
 
 ### Official channels
 
