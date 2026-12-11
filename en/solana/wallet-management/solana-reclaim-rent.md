@@ -27,7 +27,7 @@ Open [https://sol.gtokentool.com/en/walletManagement/rentRecovery](https://sol.g
 
 Choose **Solana Mainnet** and click **Connect**. You land on the **Current wallet** tab.
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Rent reclaim, current wallet"><figcaption><p>Close accounts - reclaim Solana (current wallet)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Rent reclaim, current wallet"><figcaption><p>Current wallet tab on the Close Accounts - Reclaim SOL page</p></figcaption></figure>
 
 ### 2. Read the safety notice and filter accounts
 
@@ -38,7 +38,7 @@ Open **Safety notice, read this first** before anything else:
 3. The amount you get back comes from closing the account itself, not from how many tokens it holds (1 token or 100,000, the rent is the same).
 4. The estimate may differ slightly from the actual payout; the transaction is what counts.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Safety notice"><figcaption><p>The safety notice dialog</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Safety notice"><figcaption><p>The Safety reminder, must read! popover</p></figcaption></figure>
 
 Filter with **All / Empty accounts**, then **Select all** or tick items one by one. Turn on **Reclaim empty accounts** to close empty ones in the same run.
 
@@ -46,7 +46,7 @@ Filter with **All / Empty accounts**, then **Select all** or tick items one by o
 
 Check **Estimated reclaim** and the number of accounts to close, start the reclaim with the page button, and confirm in your wallet. The fee line shows the 5% service fee for this transaction.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Token list and reclaim empty accounts"><figcaption><p>Token list and the Reclaim empty accounts toggle</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Token list and reclaim empty accounts"><figcaption><p>Token List and the Close Vacant Account toggle</p></figcaption></figure>
 
 {% hint style="danger" %}
 Burning a non-empty account can't be undone. Check once more that the list holds no tokens or NFTs you still want.
@@ -56,7 +56,7 @@ Burning a non-empty account can't be undone. Check once more that the list holds
 
 Switch to the **Batch import wallets** tab (the URL becomes `rentRecovery?mode=batch`); the workflow is in the batch guide. You can also start from the [batch entry point](https://sol.gtokentool.com/en/walletManagement/batchRentRecovery), which redirects to the batch mode of the same page.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Batch import wallets tab"><figcaption><p>The Batch import wallets mode on the same page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Batch import wallets tab"><figcaption><p>Switched to the Imported wallets mode on the same page</p></figcaption></figure>
 
 ## Results and notes
 
