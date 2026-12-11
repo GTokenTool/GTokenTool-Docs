@@ -1,7 +1,3 @@
----
-icon: book
----
-
 # GTokenTool marka tanıtımı
 
 Bir token çıkarmak aslında basit bir iş olmalı. Eskiden bu iş haftalar sürerdi: sözleşme yazmak, geliştirici bulmak, dağıtım yapmak, havuz açmak, havuzu kilitlemek... Her adım için uzman birine ihtiyaç vardı. GTokenTool bu akışın tamamını tek bir web sayfasına taşıyor: tek satır kod yazmadan cüzdanınızı bağlıyor, parametreleri giriyor ve birkaç tıklamayla tokenınızı zincire çıkarıyorsunuz.
