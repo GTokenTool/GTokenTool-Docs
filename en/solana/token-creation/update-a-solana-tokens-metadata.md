@@ -26,17 +26,17 @@ Open the token update page: [https://sol.gtokentool.com/en/Token/management/acti
 
 Connect your wallet and select **Main** as the network.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Connect a wallet on Solana to continue, with Phantom detected</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Token Update with Solana Mainnet selected and the wallet connected</p></figcaption></figure>
 
 ### 2. Enter the token and check the update authority
 
 Enter the token address and the page loads the token's current details.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>Load the token address to fill Name and Symbol from the chain</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Token loaded with the name, symbol and description filled in</p></figcaption></figure>
 
 If the connected wallet doesn't hold the update authority, the page shows at the bottom that changes aren't possible. Switch to a wallet that holds it. If the update authority was revoked, the token's info can't be changed at all.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>Update authority revoked blocks Save metadata changes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Save metadata changes reports no update permission</p></figcaption></figure>
 
 ### 3. Fill in the new token details
 
