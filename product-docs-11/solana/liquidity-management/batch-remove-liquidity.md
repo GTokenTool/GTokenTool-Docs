@@ -20,7 +20,7 @@ La commissione di servizio è di **0.001 SOL per ogni posizione selezionata** (r
 
 Apri: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Rimozione in blocco vuota"><figcaption><p>Rimuovere liquidità in blocco (posizioni 0 / commissione 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Rimozione in blocco vuota"><figcaption><p>Rimuovere liquidità in blocco (posizioni 0 / commissione 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Guarda il riepilogo e l'elenco delle posizioni
 

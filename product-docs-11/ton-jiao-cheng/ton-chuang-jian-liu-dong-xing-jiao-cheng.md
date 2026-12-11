@@ -21,7 +21,7 @@ La commissione di servizio è di **2 TON per operazione di portafoglio**, il gas
 
 Apri la pagina: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Creazione liquidità"><figcaption><p>Pagina di creazione liquidità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Creazione liquidità"><figcaption><p>Pagina di creazione liquidità</p></figcaption></figure>
 
 ### 2. Prepara il portafoglio
 
@@ -30,13 +30,13 @@ Apri la pagina: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokent
 
 Dopo l'importazione la pagina mostra indirizzo del portafoglio e saldo in TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Preparazione del portafoglio"><figcaption><p>Collega il portafoglio oppure importa chiave privata o frase di recupero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Preparazione del portafoglio"><figcaption><p>Collega il portafoglio oppure importa chiave privata o frase di recupero</p></figcaption></figure>
 
 ### 3. Scegli il DEX
 
 In "Scelta DEX" verifica **STON.fi**. Al momento è l'unico supportato, gli altri DEX sono in fase di integrazione.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Scelta del DEX"><figcaption><p>Riquadro rosso: scegli STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Scelta del DEX"><figcaption><p>Riquadro rosso: scegli STON.fi</p></figcaption></figure>
 
 ### 4. Imposta Token A e Token B
 
@@ -46,7 +46,7 @@ In "Scelta DEX" verifica **STON.fi**. Al momento è l'unico supportato, gli altr
 
 La proporzione del primo deposito è il prezzo iniziale del pool. Per esempio, con 100 TON e 10.000 token il prezzo iniziale è 1 TON = 100 token.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Impostazione Token A e B"><figcaption><p>Riquadro rosso: scegli il Token B e compila le due quantità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Impostazione Token A e B"><figcaption><p>Riquadro rosso: scegli il Token B e compila le due quantità</p></figcaption></figure>
 
 ### 5. Controlla slippage e costi
 
@@ -54,13 +54,13 @@ La proporzione del primo deposito è il prezzo iniziale del pool. Per esempio, c
 * **Commissione**: 2 TON per operazione di portafoglio, più il gas on-chain;
 * verifica che TON e Jetton nel portafoglio siano sufficienti.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage e costi"><figcaption><p>Riquadro rosso: slippage; sotto la spiegazione della commissione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage e costi"><figcaption><p>Riquadro rosso: slippage; sotto la spiegazione della commissione</p></figcaption></figure>
 
 ### 6. Crea la liquidità
 
 Clicca "Crea liquidità" e conferma la transazione nel portafoglio. Attesa la conferma on-chain, il pool compare su STON.fi e gli LP arrivano nel tuo portafoglio.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Pulsante di creazione liquidità"><figcaption><p>Riquadro rosso: crea liquidità; il pulsante si attiva dopo aver collegato il portafoglio e compilato i campi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Pulsante di creazione liquidità"><figcaption><p>Riquadro rosso: crea liquidità; il pulsante si attiva dopo aver collegato il portafoglio e compilato i campi</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

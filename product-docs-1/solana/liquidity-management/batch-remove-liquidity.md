@@ -20,7 +20,7 @@ GTokenTool의 **유동성 일괄 제거** 도구는 현재 지갑의 **PumpSwap*
 
 페이지 [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)을 엽니다.
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="유동성 일괄 제거 빈 화면"><figcaption><p>유동성 일괄 제거(포지션 0 / 서비스 요금 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="유동성 일괄 제거 빈 화면"><figcaption><p>유동성 일괄 제거(포지션 0 / 서비스 요금 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. 포지션 개요와 목록 확인
 

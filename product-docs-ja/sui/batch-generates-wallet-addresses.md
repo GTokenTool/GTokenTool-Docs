@@ -25,13 +25,13 @@ description: Sui ウォレットの一括生成：ローカルでアドレスと
 
 開きます：[https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="ウォレット一括作成ページ"><figcaption><p>ウォレット一括作成ページ：数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="ウォレット一括作成ページ"><figcaption><p>ウォレット一括作成ページ：数量を入力</p></figcaption></figure>
 
 ### 2. 数量を入力してウォレットを生成
 
 生成するウォレット数を入力し、「ウォレットを生成」をクリックします。ブラウザがローカルでアドレスと秘密鍵を生成し、下の表に表示します。
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="ウォレット生成結果"><figcaption><p>ウォレット生成：アドレスと秘密鍵の一覧</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="ウォレット生成結果"><figcaption><p>ウォレット生成：アドレスと秘密鍵の一覧</p></figcaption></figure>
 
 ### 3. Excel にエクスポートしてバックアップ
 

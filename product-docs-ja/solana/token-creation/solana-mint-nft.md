@@ -23,31 +23,31 @@ hidden: true
 
 発行ページを開きます：[https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)。「ウォレットを接続」をクリックし、ネットワークノードで **Main**（メインネット）を選択します。下図はテストネットでの例です。実際の作成では Main を選んでください。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>ウォレット接続をクリックしてネットワークを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>ウォレット接続をクリックしてネットワークを選択</p></figcaption></figure>
 
 「ウォレットを接続」をクリックするとウォレット選択ウィンドウが表示されるので、Phantom を選び、ウォレットで接続を確認します。ウォレットには 0.05 SOL のサービス料と、アカウントレント・ネットワーク費などの諸費用を支払える SOL が必要です。具体的な金額は送信前にページに表示されます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Phantom ウォレットを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Phantom ウォレットを選択</p></figcaption></figure>
 
 接続に成功すると、右上にウォレットアドレスが表示されます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>右上にウォレットアドレスを表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>右上にウォレットアドレスを表示</p></figcaption></figure>
 
 ### 2. NFT モードを選択
 
 「トークンモード」のドロップダウンで「NFT」を選びます。ページが NFT 用の入力項目に切り替わります。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>NFT モードを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT モードを選択</p></figcaption></figure>
 
 ### 3. NFT 画像をアップロード
 
 ロゴ領域をクリックし、NFT にする画像を選択します。推奨サイズは 1000×1000 ピクセルで、png、jpg、gif に対応します。アップロードできない場合はネットワークを切り替えて再試行してください。成功すると画像とファイル名がアップロード領域に表示されます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>NFT 画像をアップロード</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>NFT 画像をアップロード</p></figcaption></figure>
 
 ### 4. NFT 情報を入力
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>NFT 情報を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>NFT 情報を入力</p></figcaption></figure>
 
 **NFT 名称**：NFT の名称。最大 32 文字。
 
@@ -59,7 +59,7 @@ hidden: true
 
 以下はすべて任意です。不要な項目は空欄でかまいません。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>任意項目を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>任意項目を入力</p></figcaption></figure>
 
 **公式サイト**：プロジェクトの公式サイトリンク。
 
@@ -75,7 +75,7 @@ hidden: true
 
 「詳細オプション」をオンにすると、作成時に以下の権限を放棄するか決められます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>詳細オプション</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>詳細オプション</p></figcaption></figure>
 
 **更新権限を放棄**：放棄後は NFT のメタデータ（名称、シンボル、画像など）を変更できなくなります。
 

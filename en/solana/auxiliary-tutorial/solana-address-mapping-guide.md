@@ -47,7 +47,7 @@ Paste the address or signature into the Solscan search box:
 
 ### 4. Local wallet assistant (optional)
 
-If you use the [local wallet assistant](https://sol.gtokentool.com/zh-CN/walletManagement/walletAssistant), keep the encrypted private key on a trusted device only. It saves you from re-entering the key across tools, but you still need your own backup.
+If you use the [local wallet assistant](https://sol.gtokentool.com/en/walletManagement/walletAssistant), keep the encrypted private key on a trusted device only. It saves you from re-entering the key across tools, but you still need your own backup.
 
 ## Results and notes
 

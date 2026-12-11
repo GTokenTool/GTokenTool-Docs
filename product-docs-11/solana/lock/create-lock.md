@@ -29,7 +29,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtokentool
 
 In alto a destra verifica la lingua e **Solana Mainnet**, poi clicca "Connect".
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Modulo di creazione blocco vuoto"><figcaption><p>Crea blocco (non connesso / commissione: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Modulo di creazione blocco vuoto"><figcaption><p>Crea blocco (non connesso / commissione: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Scegli il token o l'LP
 
@@ -55,7 +55,7 @@ Verifica la riga **Commissione: 0.02 SOL** e invia: nel portafoglio paghi commis
 
 Apri: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Elenco Gestisci blocchi vuoto"><figcaption><p>Gestisci blocchi (collega il portafoglio / commissione: gratuita)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Elenco Gestisci blocchi vuoto"><figcaption><p>Gestisci blocchi (collega il portafoglio / commissione: gratuita)</p></figcaption></figure>
 
 Con un altro portafoglio gli stessi blocchi non compaiono. Consultazione e filtri sono **gratuiti**; lo stato è di solito bloccato / ritirabile / ritirato.
 

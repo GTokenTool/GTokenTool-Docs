@@ -79,7 +79,7 @@ description: 커뮤니티에서 블록체인 관련 모든 질문을 상담하�
 
 ## **개발자? 커뮤니티가 기반으로 하는 GTokenTool 도구 플랫폼은 커뮤니티 관리자가 직접 개발했으며 전문적인 기술 답변을 제공합니다.**## 채널
 
-<figure><img src=".gitbook/assets/Snipaste_2025-10-24_13-58-46.png" alt="" width="438"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_13-58-46.png" alt="" width="438"><figcaption></figcaption></figure>
 
 ### GTokenTool 연결 <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -13,13 +13,13 @@ description: >-
 
 Tonraffles 公式サイトを開きます：[https://tonraffles.app/lock](https://tonraffles.app/lock)。右上の`Connect Wallet`をクリックしてウォレットを接続します。
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 ウォレット選択画面が表示されるので、Tonkeeper をインストールしている場合は Tonkeeper を選びます。他のウォレット拡張をインストールしている場合は、その拡張を選びます。
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 接続が完了すると、右上にウォレットアドレスが表示されます。
 
@@ -29,11 +29,11 @@ Tonraffles 公式サイトを開きます：[https://tonraffles.app/lock](https:
 
 ページ中央の`Add lock`をクリックします。
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. ロック情報を入力
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address：**ロックするコントラクトアドレスです。
 

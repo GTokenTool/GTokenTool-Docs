@@ -23,13 +23,13 @@ GTokenTool のトークンスナップショットツールは、あるトーク
 
 [トークンスナップショット](https://sol.gtokentool.com/zh-CN/Token/Snapshot) ページを開き、ネットワークノードで **Main**（メインネット）を選択します。この機能にウォレット接続は不要です。
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>トークンスナップショットページを開いてメインネットを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>トークンスナップショットページを開いてメインネットを選択</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力
 
 「トークンアドレス」にスナップショット対象のトークンアドレスを貼り付けます。認識に成功すると下にトークンの名称とアイコンが表示されるので、目的のトークンか確認してください。
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>トークンアドレスを入力して情報を表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>トークンアドレスを入力して情報を表示</p></figcaption></figure>
 
 ### 3. 絞り込み条件を設定して「すぐにスナップショット」をクリック
 

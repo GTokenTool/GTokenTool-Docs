@@ -36,7 +36,7 @@ GTokenTool の多対多送金は、**複数の送信ウォレット → 複数�
 
 行数が一致し、アドレスに誤りがないことを確認して「次へ」をクリックします。ページ下部に費用が約 **0.001 SOL**（ペア単位）と表示されます。
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="多対多送金の準備ステップ"><figcaption><p>多対多送金 · ステップ 1 準備</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="多対多送金の準備ステップ"><figcaption><p>多対多送金 · ステップ 1 準備</p></figcaption></figure>
 
 ### 2. 「確定」：数量と間隔を設定
 

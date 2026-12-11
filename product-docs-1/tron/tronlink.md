@@ -19,13 +19,13 @@ TronLink에는 앱과 브라우저 확장이 있으며 앱은 앱 스토어에�
 
 TronLink 공식 웹사이트 [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/)를 열고 Chrome 아이콘을 클릭하면 확장 설치 주소로 이동합니다.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Chrome 아이콘 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Chrome 아이콘 클릭</p></figcaption></figure>
 
 또는 링크로 설치 화면에 들어가 'Add To Chrome'을 클릭합니다.
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu)
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Chrome에 추가</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Chrome에 추가</p></figcaption></figure>
 
 팝업에서 확장 프로그램 추가를 클릭합니다.
 

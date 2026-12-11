@@ -22,19 +22,19 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https://sol
 
 Hướng mặc định là **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Biểu mẫu gói WSOL"><figcaption><p>Hướng gói: SOL ở trên, WSOL ở dưới</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Biểu mẫu gói WSOL"><figcaption><p>Hướng gói: SOL ở trên, WSOL ở dưới</p></figcaption></figure>
 
 ### 2. Nhập số lượng và xác nhận gói
 
 Nhập số tiền, hoặc dùng **25% / 50% / 75% / MAX**. Kiểm tra tỷ giá 1:1 rồi bấm kết nối/xác nhận và ký trong ví.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Xác nhận gói"><figcaption><p>1 SOL = 1 WSOL; xác nhận rồi ký</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Xác nhận gói"><figcaption><p>1 SOL = 1 WSOL; xác nhận rồi ký</p></figcaption></figure>
 
 ### 3. Chuyển sang mở gói (WSOL → SOL)
 
 Bấm mũi tên 「Đổi」ở giữa để chuyển sang WSOL → SOL. Các nút phần trăm sẽ ẩn đi; trang luôn nhắc: đổi WSOL sang SOL chỉ được toàn bộ.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Hướng mở gói WSOL"><figcaption><p>Chuyển sang WSOL → SOL (chỉ toàn bộ)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Hướng mở gói WSOL"><figcaption><p>Chuyển sang WSOL → SOL (chỉ toàn bộ)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Mở gói chỉ được toàn bộ. Nếu chỉ muốn chuyển ra một phần WSOL, hãy xử lý ở công cụ khác trước, hoặc chỉ gói đúng lượng cần dùng.

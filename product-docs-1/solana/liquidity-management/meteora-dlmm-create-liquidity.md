@@ -22,7 +22,7 @@ GTokenTool의 **유동성 풀 생성** 도구는 여러 플랫폼 풀 생성을 
 
 오른쪽 위 언어가 한국어이고 네트워크가 **Solana Mainnet**인지 확인하고 'Connect'로 토큰을 보유한 지갑을 연결합니다.
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="CreatePool DLMM 빈 화면"><figcaption><p>유동성 풀 생성 · Meteora DLMM 스테이블 풀(요금: 풀 생성 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="CreatePool DLMM 빈 화면"><figcaption><p>유동성 풀 생성 · Meteora DLMM 스테이블 풀(요금: 풀 생성 0.08 SOL)</p></figcaption></figure>
 
 ### 2. 풀 유형 'DLMM 스테이블 풀' 선택
 

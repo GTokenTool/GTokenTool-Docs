@@ -22,7 +22,7 @@ Al momento la pubblicazione è gratuita; il dominio personalizzato lo compri e l
 
 Apri la pagina di pubblicazione e connetti il portafoglio; quando in alto a destra compare l'indirizzo, anche «Portafoglio di proprietà» mostra quello e tutti i salvataggi e le pubblicazioni successive firmeranno con quello.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Dati a sinistra, anteprima in tempo reale a destra</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Dati a sinistra, anteprima in tempo reale a destra</p></figcaption></figure>
 
 ### 2. Compila i dati del progetto
 
@@ -32,7 +32,7 @@ In ordine: nome del progetto, indirizzo del contratto (facoltativo), rete, tipo 
 
 In «Template» tocca un template e in «Tema» scegli la combinazione di colori. La checklist del controllo qualità a destra ricontrolla in parallelo template, testi, nome del progetto, conformità e SEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 template e 3 temi, si cambiano con un clic</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 template e 3 temi, si cambiano con un clic</p></figcaption></figure>
 
 ### 4. Ritocca testi, SEO e contatti
 
@@ -44,7 +44,7 @@ In «Pubblica» controlla il prefisso del sottodominio; se vuoi usare un tuo dom
 
 Tocca «Pubblica sito» (o prima «Salva bozza») e firma nel portafoglio. Conviene pubblicare solo con il controllo qualità tutto verde: dopo la pubblicazione l'indirizzo è `{prefisso}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Sottodominio, dominio personalizzato e pulsante di pubblicazione</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Sottodominio, dominio personalizzato e pulsante di pubblicazione</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

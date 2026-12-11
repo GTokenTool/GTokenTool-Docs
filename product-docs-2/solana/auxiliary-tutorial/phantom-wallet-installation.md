@@ -16,11 +16,11 @@ Hiện nay Phantom đã là lựa chọn đầu tiên của người dùng khi t
 
 1. Trước tiên mở trang chính thức của Phantom: [https://phantom.app/download](https://phantom.app/download), chọn trình duyệt “`Chrome`”.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Như ảnh dưới, nhấp “`Thêm vào Chrome`”.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Sau đó sẽ hiện hộp thoại “`Thêm tiện ích`”, nhấp thêm.
 

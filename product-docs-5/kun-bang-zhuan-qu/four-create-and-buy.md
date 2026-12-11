@@ -106,7 +106,7 @@ Quando dá certo, a página mostra o **endereço do contrato do token** criado, 
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Confira a taxa e o total de compra e clique em criar com a primeira compra</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Criação concluída: endereço do token e etapas realizadas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Criação concluída: endereço do token e etapas realizadas</p></figcaption></figure>
 
 ## Resultado e cuidados
 

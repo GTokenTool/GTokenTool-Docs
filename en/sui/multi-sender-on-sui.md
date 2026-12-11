@@ -23,11 +23,11 @@ The platform fee is shown on the page, and network gas is extra.
 
 ### 1. Open the multi-sender page
 
-Multi-sender: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany)
+Multi-sender: [https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany)
 
 Check that the network in the top right is **Mainnet**; you can also switch over from the **This module** panel on the right. The page runs in three stages: prepare, confirm, send.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Confirm Mainnet in the top right and click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connect wallet in the top right"><figcaption><p>Main network and Connect in the top right</p></figcaption></figure>
 
 ### 2. Choose the token and amount mode
 
@@ -42,9 +42,9 @@ Check that the network in the top right is **Mainnet**; you can also switch over
 * **Sending wallets (private keys)**: one key per line, or upload a file; Ed25519 Sui keys only.
 * **Recipient addresses**: one address per line, or upload a file; duplicates are removed automatically.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Multi-sender settings"><figcaption><p>Amount mode, sending wallets, and recipient addresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Multi-sender settings"><figcaption><p>Fixed amount mode, sender wallets and receiver addresses</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Amounts and send"><figcaption><p>Amount per recipient, balance check, and send/receive mapping</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Amounts and send"><figcaption><p>Amount per receiver, the balance check, and the send/receive mapping</p></figcaption></figure>
 
 ### 4. Set the amount per recipient
 

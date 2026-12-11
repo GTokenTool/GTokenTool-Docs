@@ -23,14 +23,14 @@ Apri la pagina: [https://tron.gtokentool.com/batchSender](https://tron.gtokentoo
 
 Clicca "Collega portafoglio" in alto a destra, autorizza TronLink e resta sulla rete "Mainnet".
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Collegamento del portafoglio"><figcaption><p>In alto a destra controlla la rete e collega il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Collegamento del portafoglio"><figcaption><p>In alto a destra controlla la rete e collega il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli l'asset dell'airdrop
 
 * **Indirizzo del token vuoto**: invii TRX nativo.
 * **Indirizzo del contratto TRC-20**: invii quel token. Al primo invio devi prima autorizzare il contratto del batch per il totale del lotto; da lì una sola chiamata trasferisce il tuo importo riga per riga, senza firmare un indirizzo alla volta.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Scelta dell'asset"><figcaption><p>Lascia vuoto per TRX, inserisci l'indirizzo del contratto per TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Scelta dell'asset"><figcaption><p>Lascia vuoto per TRX, inserisci l'indirizzo del contratto per TRC-20</p></figcaption></figure>
 
 ### 3. Prepara la lista dei destinatari
 
@@ -41,7 +41,7 @@ Due modi:
 
 In pagina trovi il modello da scaricare. Prima di calcolare il totale gli indirizzi duplicati vengono accorpati in un unico invio e mostrati in elenco.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Preparazione della lista"><figcaption><p>Incolla la lista oppure carica CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Preparazione della lista"><figcaption><p>Incolla la lista oppure carica CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Imposta gli importi
 
@@ -52,7 +52,7 @@ Con la lista pronta imposti l'importo in due modi:
 
 L'importo deve rispettare i decimali del token.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Impostazione degli importi"><figcaption><p>Importo uniforme o casuale nell'intervallo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Impostazione degli importi"><figcaption><p>Importo uniforme o casuale nell'intervallo</p></figcaption></figure>
 
 ### 5. Ricontrolla l'anteprima e i costi
 
@@ -65,7 +65,7 @@ I costi sono due:
 
 Oltre 200 indirizzi la lista viene divisa automaticamente in lotti consecutivi, ognuno con 30 TRX di commissione.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Anteprima e costi"><figcaption><p>Controlla l'anteprima e i costi, poi clicca "Avvia airdrop"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Anteprima e costi"><figcaption><p>Controlla l'anteprima e i costi, poi clicca "Avvia airdrop"</p></figcaption></figure>
 
 ### 6. Firma e invia
 

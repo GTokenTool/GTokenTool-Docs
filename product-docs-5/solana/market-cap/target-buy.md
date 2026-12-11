@@ -22,7 +22,7 @@ Abra a página de compra direcionada: [https://sol.gtokentool.com/zh-CN/market/b
 
 Clique em **Connect** no canto superior direito e confirme a rede **Solana Mainnet**. As capturas deste guia são do estado vazio, sem carteira conectada.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Página de compra direcionada, com Connect e Solana Mainnet no canto superior direito"><figcaption><p>Entre na página de compra direcionada, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Página de compra direcionada, com Connect e Solana Mainnet no canto superior direito"><figcaption><p>Entre na página de compra direcionada, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
 
 ### 2. Informe o token, a moeda de pagamento e a DEX
 
@@ -34,9 +34,9 @@ A “escolha de DEX” vem em Raydium CLMM ao abrir a página. O menu tem 10 ite
 
 A descrição da página informa: o slippage é fixo em 10% (1000 bps). Não há campo para alterar slippage.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Moeda de pagamento e escolha de DEX, primeira metade do menu"><figcaption><p>Moeda de pagamento padrão SOL; DEX padrão Raydium CLMM. A primeira metade do menu tem Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk e Pump (site oficial)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Moeda de pagamento e escolha de DEX, primeira metade do menu"><figcaption><p>Moeda de pagamento padrão SOL; DEX padrão Raydium CLMM. A primeira metade do menu tem Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk e Pump (site oficial)</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Segunda metade do menu de escolha de DEX"><figcaption><p>A segunda metade do menu tem PumpFun Swap, BoopFun, Moonit, Meteora (Believe) e Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Segunda metade do menu de escolha de DEX"><figcaption><p>A segunda metade do menu tem PumpFun Swap, BoopFun, Moonit, Meteora (Believe) e Orca</p></figcaption></figure>
 
 ### 3. Importe a carteira de fundos
 
@@ -46,23 +46,23 @@ Preencha a chave privada apenas na página oficial e nunca a envie a ninguém. A
 
 Todas as taxas saem da carteira de fundos: 0.001 SOL por compra, a tarifa de rede e o aluguel quando o destino ainda não tem a conta do token.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Carteira de fundos: chave privada, ainda não importada, ler carteira"><figcaption><p>A carteira de fundos é importada por “chave privada”. Sem importação aparece “ainda não importada” e “ler carteira” fica indisponível</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Carteira de fundos: chave privada, ainda não importada, ler carteira"><figcaption><p>A carteira de fundos é importada por “chave privada”. Sem importação aparece “ainda não importada” e “ler carteira” fica indisponível</p></figcaption></figure>
 
 ### 4. Informe os endereços que vão receber o token
 
 Em “03 parâmetros de compra”, preencha “endereços que vão receber o token” com os destinos; a dica é “um endereço de carteira por linha”. Abaixo aparece “um endereço por linha · quantidade após remover duplicados”, que começa em 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Endereços que vão receber o token, estado vazio"><figcaption><p>Preencha um endereço de recebimento por linha; a quantidade sem duplicados aparece abaixo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Endereços que vão receber o token, estado vazio"><figcaption><p>Preencha um endereço de recebimento por linha; a quantidade sem duplicados aparece abaixo</p></figcaption></figure>
 
 ### 5. Defina o valor da compra
 
 Por padrão, “valor da compra · aleatório” está desligado e o campo único “valor da compra” vem com 0.00001 SOL (valor fixo). Ajuste conforme a necessidade real e não fique no padrão da página, a menos que você realmente queira comprar tão pouco.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Valor fixo padrão de 0.00001 SOL"><figcaption><p>“Valor da compra · aleatório” vem desligado e o “valor da compra” é 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Valor fixo padrão de 0.00001 SOL"><figcaption><p>“Valor da compra · aleatório” vem desligado e o “valor da compra” é 0.00001 SOL</p></figcaption></figure>
 
 Se quiser valor aleatório, ative “valor da compra · aleatório” e preencha “mínimo” e “máximo”. A página explica: o valor aleatório é sorteado uma única vez e todos os endereços usam o mesmo número nesta rodada; para valor exato, use o valor fixo.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Mínimo e máximo depois de ativar o valor aleatório"><figcaption><p>Com “valor da compra · aleatório” ativado, preencha mínimo e máximo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Mínimo e máximo depois de ativar o valor aleatório"><figcaption><p>Com “valor da compra · aleatório” ativado, preencha mínimo e máximo</p></figcaption></figure>
 
 ### 6. Clique em “Iniciar” e acompanhe o log
 
@@ -70,7 +70,7 @@ Em “04 parâmetros de execução”, o botão em repouso é “Iniciar”, com
 
 Depois de clicar em “Iniciar”, os endereços são comprados um a um, em sequência. O bot para sozinho no último endereço; a página explica que também dá para parar no meio. Uma linha que falha vai para o log e o bot segue para o próximo endereço. Mantenha a página aberta até a tarefa terminar. Este guia não tem captura de resultado.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Parâmetros de execução: iniciar, taxa de 0.001 SOL, log vazio"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL e o log vazio mostra o texto explicativo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Parâmetros de execução: iniciar, taxa de 0.001 SOL, log vazio"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL e o log vazio mostra o texto explicativo</p></figcaption></figure>
 
 ## Resultado e cuidados
 

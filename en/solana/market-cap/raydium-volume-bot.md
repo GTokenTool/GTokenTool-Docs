@@ -24,13 +24,13 @@ The Raydium entry opens the same volume tool. Only the left nav says Raydium, th
 
 ### 1. Open volume from the Raydium entry
 
-Open the Raydium entry: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0)
+Open the Raydium entry: [https://sol.gtokentool.com/en/market/jupMarket?dex=0](https://sol.gtokentool.com/en/market/jupMarket?dex=0)
 
 Check that the left nav says Raydium, the right panel says "This module · Raydium zone", and **DEX selection** defaults to Raydium AMM. Click **Connect** in the top right and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Opening volume from the Raydium entry, with Raydium AMM as the default DEX"><figcaption><p>The Raydium entry still shows the Volume page title, with Raydium AMM as the default DEX</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Raydium entry in English, with Raydium in the left nav and Raydium AMM as the default DEX"><figcaption><p>The Raydium entry in English: <strong>Raydium</strong> in the left nav, <strong>Module · Raydium Zone</strong> on the right, and <strong>DEX SELECTION</strong> set to Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Token pair, with Raydium AMM as the default DEX"><figcaption><p>The same token pair area as the Jup entry, only with Raydium AMM as the default DEX</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Token Pair on the Raydium entry, with Raydium AMM as the default DEX"><figcaption><p>The same <strong>Token Pair</strong> as the Jup entry, only with <strong>Raydium AMM</strong> as the default DEX and the same "Keep slippage low and buy slowly" notice</p></figcaption></figure>
 
 There is no RaydiumV2, RaydiumV3, or separate **Pool type** control on the page. To switch pools within the Raydium family, pick Raydium AMM, Raydium CPMM, or Raydium CLMM in **DEX selection**. For the full list of 11 items, and the case where "Raydium Auto" in the in-page notes does not match the dropdown, see [Volume bot tutorial](jup-volume-bot.md).
 
@@ -42,7 +42,7 @@ Same as the main tutorial: pick the target and base token in **Token pair**, cli
 
 The buttons under **Run log** are **Start**, **Stop**, **Clear log**, and **Check liquidity pool**; the right side shows "Fee: 0.001 SOL". After you click **Start**, keep the page open, and click **Stop** when you are done. This guide has no screenshots of run results, and does not click **Check liquidity pool** or **Sell all**.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Run log: Start, Stop, fee 0.001 SOL"><figcaption><p>The run log on the Raydium entry matches the Jup entry, with a 0.001 SOL fee</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Run Log on the Raydium entry"><figcaption><p>The <strong>Run Log</strong> on the Raydium entry matches the Jup entry: <strong>Start</strong>, <strong>Stop</strong>, <strong>Clear Log</strong> and <strong>Check Pool</strong>, with <strong>Fee: 0.001 SOL</strong></p></figcaption></figure>
 
 ## Results and notes
 
@@ -55,7 +55,7 @@ The buttons under **Run log** are **Start**, **Stop**, **Clear log**, and **Chec
 
 ### Q: Where does the old marketManagement address point now?
 
-**A:** `https://sol.gtokentool.com/zh-CN/market/marketManagement` redirects to the Jup entry at `https://sol.gtokentool.com/zh-CN/market/jupMarket`. To start from the Raydium entry with Raydium AMM selected by default, use `https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0`.
+**A:** `https://sol.gtokentool.com/en/market/marketManagement` redirects to the Jup entry at `https://sol.gtokentool.com/en/market/jupMarket`. To start from the Raydium entry with Raydium AMM selected by default, use `https://sol.gtokentool.com/en/market/jupMarket?dex=0`.
 
 ### Q: Can I still pick Raydium V2 or V3?
 

@@ -25,19 +25,19 @@ Acesse: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.c
 
 O título da página é «Compra em lote com carteiras importadas». Clique em **Connect** para conectar a carteira.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Página inteira de compra em lote, sem carteira conectada"><figcaption><p>Tela completa sem conexão: token da compra, lista de carteiras e gorjeta de aceleração</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Página inteira de compra em lote, sem carteira conectada"><figcaption><p>Tela completa sem conexão: token da compra, lista de carteiras e gorjeta de aceleração</p></figcaption></figure>
 
 ### 2. Informe o token da compra
 
 Em «01 Token da compra», preencha ou selecione o token conforme o texto «selecione ou informe o endereço do token».
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Campo do token da compra vazio"><figcaption><p>Selecione ou informe o endereço do token a comprar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Campo do token da compra vazio"><figcaption><p>Selecione ou informe o endereço do token a comprar</p></figcaption></figure>
 
 ### 3. (Opcional) Compre para um endereço específico
 
 O campo «Comprar os tokens para um endereço específico (opcional)」 explica: os tokens comprados vão para o endereço informado; se ficar em branco, vão para a própria conta. Há o botão «Carteira atual» (conforme a dica da página).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Campo opcional de endereço de recebimento"><figcaption><p>Preencha um endereço de recebimento se quiser; em branco, a compra vai para a carteira importada correspondente</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Campo opcional de endereço de recebimento"><figcaption><p>Preencha um endereço de recebimento se quiser; em branco, a compra vai para a carteira importada correspondente</p></figcaption></figure>
 
 ### 4. Importe as carteiras e defina as quantidades
 
@@ -47,13 +47,13 @@ Em «02 Lista de carteiras», clique em «Importar carteiras». O estado vazio a
 As chaves privadas são usadas apenas localmente, para assinar. Não as envie para ninguém. Depois de importar, use «Atualizar carteiras» para conferir o saldo e só então preencha a quantidade de cada linha.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Lista de carteiras de compra em lote vazia"><figcaption><p>Depois de importar, preencha a quantidade de cada linha; sem importação, a lista fica vazia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Lista de carteiras de compra em lote vazia"><figcaption><p>Depois de importar, preencha a quantidade de cada linha; sem importação, a lista fica vazia</p></figcaption></figure>
 
 ### 5. Defina a gorjeta e envie
 
 Em «03 Gorjeta de aceleração», escolha padrão / rápido / turbo ou um valor personalizado. Sem conexão, o botão é **Connect**; conectado e com o total da compra conferido, envie pelo botão da página e confirme na carteira. Se o bundle não for on-chain, segundo o guia não há cobrança de taxa de serviço nem de gorjeta (este tutorial não mostra captura de hash de sucesso).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Gorjeta de aceleração e taxa de 0.005 SOL"><figcaption><p>Escolha a faixa de gorjeta; a taxa aparece como 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Gorjeta de aceleração e taxa de 0.005 SOL"><figcaption><p>Escolha a faixa de gorjeta; a taxa aparece como 0.005 SOL</p></figcaption></figure>
 
 ## Resultado e cuidados
 

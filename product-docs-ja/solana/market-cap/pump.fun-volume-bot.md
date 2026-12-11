@@ -37,29 +37,29 @@ Pump.fun 時価総額ボットの一括取引ツールで、複数アカウン�
 
 Pump.fun 時価総額管理ボットのページへ：[https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket)。右上のウォレット接続をクリックし、Main ネットワークを選択します。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. 一括取引するトークンを入力
 
 トークンのコントラクトを入力して検索し、対象トークンを選択します。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 取引プールの現在価格を確認
 
 トークンを選んだら画面最下部のログまでスクロールし、現在の取引プールのトークン価格を確認します。`ログをクリア`をクリックするとログ情報を消せます。消去後に再度プールの現在価格を確認したい場合は、`プールを確認`ボタンをクリックします。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. 一括ウォレットをインポート
 
 一括ウォレットをインポートし、ウォレット残高を照会します。`ウォレットを更新`で残高を更新できます。`すべて削除`で全ウォレットを削除できます。ウォレットをチェックして`すべて売却`をクリックすると、選択したウォレット内の対象トークンをすべて直接売却できます。`削除`操作ボタンでウォレットを個別に削除できます。`売却`で該当ウォレット内の対象トークンをすべて売却できます。対象トークン横の更新アイコンで、ウォレット内の対象トークン残高を更新できます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. 関連パラメータを設定
 
@@ -105,15 +105,15 @@ Pump.fun 時価総額管理ボットのページへ：[https://sol.gtokentool.co
 
 **価格押し上げモードのパラメータ例：**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **売り崩しモードのパラメータ例：**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **出来高生成モードのパラメータ例：**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. 一括取引を開始
 

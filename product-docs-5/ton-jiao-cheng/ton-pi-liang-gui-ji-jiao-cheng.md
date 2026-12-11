@@ -23,7 +23,7 @@ Abra: [https://ton.gtokentool.com/collection](https://ton.gtokentool.com/collect
 
 A coleta em lote não exige conectar a carteira principal: os ativos vêm das carteiras coladas abaixo, e o endereço de destino é informado à parte.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Configurações da coleta"><figcaption><p>Entrada das configurações de coleta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Configurações da coleta"><figcaption><p>Entrada das configurações de coleta</p></figcaption></figure>
 
 ### 2. Defina o destino da coleta
 
@@ -34,7 +34,7 @@ A coleta em lote não exige conectar a carteira principal: os ativos vêm das ca
 
 Na coleta de TON, a taxa da plataforma e o Gas da rede saem da carteira de origem; na coleta total, a última transação leva o saldo restante, deixando a carteira de origem zerada.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Definição do destino da coleta"><figcaption><p>Em destaque: informe o endereço de coleta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Definição do destino da coleta"><figcaption><p>Em destaque: informe o endereço de coleta</p></figcaption></figure>
 
 ### 3. Importe as carteiras de origem
 
@@ -44,7 +44,7 @@ Depois de importar, a página mostra «N carteiras reconhecidas» e «N carteira
 
 Carteiras recém-criadas podem aparecer como «não ativadas»: a primeira coleta implanta e ativa a carteira automaticamente, então ela precisa ter TON suficiente para a implantação inicial e o Gas — a página indica o saldo mínimo.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Importação das carteiras de origem"><figcaption><p>Em destaque: quantidades reconhecidas/executáveis; abaixo, a lista de carteiras</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Importação das carteiras de origem"><figcaption><p>Em destaque: quantidades reconhecidas/executáveis; abaixo, a lista de carteiras</p></figcaption></figure>
 
 ### 4. Confira as taxas e comece a coleta
 
@@ -54,7 +54,7 @@ Carteiras recém-criadas podem aparecer como «não ativadas»: a primeira colet
 
 Confira o endereço de destino, a quantidade de carteiras executáveis e o total da taxa e clique em «Iniciar coleta». A ferramenta assina e envia carteira por carteira e, no fim, mostra o resultado de cada uma.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Início da coleta"><figcaption><p>Em destaque: confira as taxas acima e clique em «Iniciar coleta»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Início da coleta"><figcaption><p>Em destaque: confira as taxas acima e clique em «Iniciar coleta»</p></figcaption></figure>
 
 ## Resultado e cuidados
 

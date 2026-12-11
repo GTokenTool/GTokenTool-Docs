@@ -26,7 +26,7 @@ Gestione token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.
 
 In alto a destra controlla che la rete sia "Mainnet" e clicca "Collega portafoglio"; meglio usare Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Cerca o seleziona il token
 
@@ -43,7 +43,7 @@ Clicca la scheda "Rinuncia autorità": la pagina mostra l'indirizzo del token e 
 
 Spunta quello che serve e clicca "Rinuncia alle autorità selezionate". La pagina avvisa che l'operazione è irreversibile e che conviene cedere solo le autorità di cui non hai più bisogno.
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
 
 ### 4. Conferma nel portafoglio
 

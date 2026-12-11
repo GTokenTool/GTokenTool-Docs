@@ -24,14 +24,14 @@ The batch transfer tool sends TON or Jettons to many addresses in one go. Enter 
 
 Open the batch transfer page at [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), click **Connect wallet** in the top right, choose Tonkeeper and confirm.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Click Connect wallet in the top right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Click Connect wallet in the top right to open Connect your TON wallet</p></figcaption></figure>
 
 ### 2. Choose what to send
 
 * **TON:** leave the token address empty.
 * **Other tokens (Jettons):** enter the token's master contract address and the page reads its name, symbol and decimals automatically.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Leave the token address empty to send TON</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Asset to send: paste a Jetton master address in TOKEN ADDRESS (OPTIONAL) and TOKEN INFO reads back Name, Symbol and Decimals</p></figcaption></figure>
 
 ### 3. Enter the recipient addresses
 
@@ -52,7 +52,7 @@ Addresses and amounts line up row by row and must match in number:
 
 The valid row count shows at the top of both columns; addresses in the wrong format and rows without an amount are flagged in red. Fix them before continuing.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Addresses and amounts line up row by row; the paired result previews below</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Recipient addresses and Amounts line up row by row, both showing Valid 3, with Uniform amount and Apply to all 3</p></figcaption></figure>
 
 ### 5. Check the preview and send
 

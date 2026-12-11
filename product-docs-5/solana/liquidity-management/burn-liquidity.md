@@ -25,7 +25,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken]
 
 Confirme a rede **Solana Mainnet** e clique em “Connect”.
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Formulário de queima de liquidez vazio"><figcaption><p>Queima de liquidez (desconectado / taxa de 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Formulário de queima de liquidez vazio"><figcaption><p>Queima de liquidez (desconectado / taxa de 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Informe o token e escolha a cotação e o tipo de pool
 

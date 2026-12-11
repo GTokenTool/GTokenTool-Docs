@@ -8,33 +8,33 @@ Documentazione ufficiale: [https://docs-zh.sun.io/GETSTART/Exchange/LiquidityPoo
 
 1. Clicca "Guadagna" → "Pool di liquidità", entra nella pagina dei pool e scegli "V3"; poi clicca "Aggiungi liquidità" oppure il pulsante "Deposita" in fondo alla riga del pool.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-20-17.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v3.png" alt=""><figcaption></figcaption></figure>
 
 2. Cliccando "Aggiungi liquidità" o "Deposita" arrivi alla pagina di aggiunta: livello di commissione e intervallo di prezzo non sono modificabili, puoi solo inserire la quantità di token da aggiungere e poi cliccare "Fornisci".
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-21-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. Confermando e firmando la liquidità viene aggiunta ed esce la finestra "Liquidità aggiunta". Dopo l'aggiunta, nella pagina di dettaglio della posizione vedi aggiornati il valore della liquidità e la quantità di token.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-22-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-preview.png" alt=""><figcaption></figcaption></figure>
 
 ### V1/V2 <a href="#v1-v2" id="v1-v2"></a>
 
 1. Clicca "Guadagna" → "Pool di liquidità", entra nella pagina dei pool e scegli "V1" o "V2"; poi clicca "Aggiungi liquidità" oppure "Deposita" in fondo alla riga del pool.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-23-32.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-20.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v1.png" alt=""><figcaption></figcaption></figure>
 
 2. Scegli i due token con cui vuoi aggiungere liquidità (in V1 uno dei due deve essere TRX), inserisci le quantità e clicca "Fornisci".
 
 > Nota: in base al prezzo relativo della coppia nel pool, la piattaforma calcola la quantità necessaria dell'altro token a partire da quella che inserisci.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-58.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. Nella finestra di conferma clicca "Conferma fornitura".
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-25-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-confirm.png" alt=""><figcaption></figcaption></figure>
 
 4. La pagina avvisa che l'aggiunta attende la conferma nel portafoglio: nella richiesta di firma di TronLink clicca "Accetta".
 

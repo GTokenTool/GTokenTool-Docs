@@ -27,7 +27,7 @@ GTokenTool의 **배니티 주소 생성** 도구는 로컬에서 충돌 탐색�
 
 오른쪽 위가 한국어와 **Solana Mainnet**인지 확인합니다.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="배니티 주소 생성 페이지"><figcaption><p>배니티 주소 생성(Base58, 58자)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="배니티 주소 생성 페이지"><figcaption><p>배니티 주소 생성(Base58, 58자)</p></figcaption></figure>
 
 ### 2. 접두사, 접미사, 옵션 입력
 
@@ -35,9 +35,9 @@ GTokenTool의 **배니티 주소 생성** 도구는 로컬에서 충돌 탐색�
 * **대소문자 구분 여부**: 기본 '아니요'; 정확한 대소문자가 필요하면 '예'로 전환.
 * **스레드 수**: 1 / 4 / 8 / 16 선택, 기본 1. 기기 성능이 허락하면 높여 충돌 탐색을 빠르게 할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="접두사와 접미사"><figcaption><p>배니티 접두사와 접미사 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="접두사와 접미사"><figcaption><p>배니티 접두사와 접미사 입력</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="대소문자 구분 켜기"><figcaption><p>'대소문자 구분 여부'를 '예'로 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="대소문자 구분 켜기"><figcaption><p>'대소문자 구분 여부'를 '예'로 설정</p></figcaption></figure>
 
 {% hint style="warning" %}
 Base58 금지 문자 `0`, `O`, `I`, `l`을 사용하지 마세요. 사용자 정의 자릿수가 너무 길면 오랫동안 찾지 못할 수 있습니다.
@@ -47,7 +47,7 @@ Base58 금지 문자 `0`, `O`, `I`, `l`을 사용하지 마세요. 사용자 정
 
 '생성'을 누르면 페이지에 생성 수, 속도, 난이도, 예상 시간이 표시됩니다. 일치하면 **즉시 개인키를 저장**한 뒤 Phantom 등 지갑으로 가져옵니다. 중단하려면 '중지'를 누릅니다.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="생성과 중지"><figcaption><p>스레드 수와 '생성 / 중지'</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="생성과 중지"><figcaption><p>스레드 수와 '생성 / 중지'</p></figcaption></figure>
 
 {% hint style="danger" %}
 개인키는 자산 통제권과 같습니다. 오프라인으로 백업하고 스크린샷을 메신저로 보내지 마세요. 잃으면 되찾을 수 없습니다. 배니티 주소는 눈에 띄므로 더 엄격히 보관해야 합니다.

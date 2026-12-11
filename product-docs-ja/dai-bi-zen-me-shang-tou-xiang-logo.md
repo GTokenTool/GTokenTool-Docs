@@ -20,7 +20,7 @@ Solana チェーンのトークンコントラクト（Mint Address）自体は�
 
 Ave のトークンロゴは、通貨情報や SNS リンクと一緒に申請します。現在は費用を払えば対応してもらえます。
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Ave のアイコン表示</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Ave のアイコン表示</p></figcaption></figure>
 
 | 項目 | 説明 |
 | --- | --- |
@@ -36,7 +36,7 @@ Ave のトークンロゴは、通貨情報や SNS リンクと一緒に申請�
 
 TP ウォレットのトークンロゴは、公式 GitHub ページで所定の流れに従って申請します。費用を払えば済むものではありません。具体的な方法はこちらのドキュメントを参照：[https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>TP ウォレットのロゴ</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>TP ウォレットのロゴ</p></figcaption></figure>
 
 | 項目 | 説明 |
 | --- | --- |
@@ -54,7 +54,7 @@ Bitget ウォレット（旧 BK ウォレット）のトークンアイコンは
 
 申請リンク：[https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>BK のアイコン</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>BK のアイコン</p></figcaption></figure>
 
 | 項目 | 説明 |
 | --- | --- |
@@ -83,7 +83,7 @@ OKX Web3 ウォレットのトークンアイコンは、主に OKLink エクス
 
 エクスプローラーのアイコンは、各トークンが所属チェーンのエクスプローラーで申請するものです。たとえば BNB Chain で発行済みなら、BNB Chain のエクスプローラーでアイコンや公式サイトなどの資料を申請できます。
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>エクスプローラーのトークンページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>エクスプローラーのトークンページ</p></figcaption></figure>
 
 | 項目 | 説明 |
 | --- | --- |
@@ -98,7 +98,7 @@ OKX Web3 ウォレットのトークンアイコンは、主に OKLink エクス
 
 CoinMarketCap（CMC）と CoinGecko（CG）は、暗号資産業界で有名なデータ集約プラットフォームです。CMC と CG に掲載されると、プロジェクトに一定の認知があることを示せ、マーケティングにも役立ちます。
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>CoinMarketCap のトークンページ</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>CoinMarketCap のトークンページ</p></figcaption></figure>
 
 | 項目 | 説明 |
 | --- | --- |

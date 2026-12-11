@@ -23,7 +23,7 @@ Open the page: [https://ton.gtokentool.com/collection](https://ton.gtokentool.co
 
 Batch sweep doesn't need your main wallet connected: the assets come from the wallets you paste below, and you enter the receiving address separately.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Collection settings"><figcaption><p>Where the collection settings start</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Collection settings"><figcaption><p>Wallet sweeper: the Sweep settings card with Token contract address, Send to, Amount per wallet and Asset</p></figcaption></figure>
 
 ### 2. Set the collection target
 
@@ -34,7 +34,7 @@ Batch sweep doesn't need your main wallet connected: the assets come from the wa
 
 When collecting TON, the platform service fee and network gas come out of the source wallets; with a full-balance collect, the last transaction takes the remaining balance, so the source wallets end at 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Set the collection target"><figcaption><p>Red box: enter the receiving address</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Set the collection target"><figcaption><p>Receiving address entered in Send to, with a fixed Amount per wallet and the service fee summary</p></figcaption></figure>
 
 ### 3. Import the source wallets
 
@@ -44,7 +44,7 @@ After importing, the page shows "N wallets detected" and "N wallets ready" and l
 
 Freshly generated wallets may show **Not activated**: the first collect deploys and activates the wallet automatically, so the wallet needs enough TON for that deployment plus gas, and the page shows the minimum balance.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Import source wallets"><figcaption><p>Red boxes: detected and ready counts; the wallet list sits below</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Import source wallets"><figcaption><p>Import source wallets: Recognized and Executable wallet counts above the list of addresses, wallet versions and balances</p></figcaption></figure>
 
 ### 4. Check the fees and start collecting
 
@@ -54,7 +54,7 @@ Freshly generated wallets may show **Not activated**: the first collect deploys 
 
 Once the receiving address, the number of ready wallets and the total service fee all look right, click **Start collecting**. The tool signs and sends for each wallet in turn, and the page shows the result for each one when it finishes.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Start collecting"><figcaption><p>Red box: check the fees above, then click Start collecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Start collecting"><figcaption><p>The wallet list with the fee notice and the Sweep wallets button under Import source wallets</p></figcaption></figure>
 
 ## Results and notes
 

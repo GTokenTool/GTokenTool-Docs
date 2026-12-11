@@ -23,7 +23,7 @@ GTokenTool의 **중계 전송**(플랫폼 사이드바의 **일괄 도구** 모�
 
 결제 지갑은 '지갑' 또는 '개인키'를 선택할 수 있습니다. 연결하거나 가져온 뒤 '새로고침'을 누릅니다.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="결제 소스"><figcaption><p>결제 소스: 지갑 또는 개인키. 오른쪽은 전송 경로</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="결제 소스"><figcaption><p>결제 소스: 지갑 또는 개인키. 오른쪽은 전송 경로</p></figcaption></figure>
 
 ### 2. 전송 수량, 횟수, 최종 수취 주소 입력
 
@@ -33,13 +33,13 @@ GTokenTool의 **중계 전송**(플랫폼 사이드바의 **일괄 도구** 모�
 
 아래에 예상 Gas 손실, 예상 서비스 요금, 예상 도착액이 표시됩니다. 예상 도착액이 너무 작으면 실패할 수 있으니 충분한지 확인하세요.
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="전송 파라미터"><figcaption><p>전송 수량, 최종 수취 지갑, 전송 횟수</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="전송 파라미터"><figcaption><p>전송 수량, 최종 수취 지갑, 전송 횟수</p></figcaption></figure>
 
 ### 3. Jito 팁과 거래 롤백 설정(선택)
 
 뇌물 팁은 기본 0.0001, 고속 0.0003, 초고속 0.0008 또는 사용자 정의입니다. '거래 롤백'은 기본 꺼짐이며 켜면 실패 시 Gas를 받지 않지만 더 높은 Jito 번들 팁(페이지 실측 약 0.0008 SOL 이상)을 내야 하므로 일반적으로 켜지 않는 것을 권장합니다.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="고급 설정"><figcaption><p>거래 롤백과 뇌물 팁</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="고급 설정"><figcaption><p>거래 롤백과 뇌물 팁</p></figcaption></figure>
 
 ### 4. 중계 지갑 생성 후 니모닉 반드시 저장
 
@@ -49,15 +49,15 @@ GTokenTool의 **중계 전송**(플랫폼 사이드바의 **일괄 도구** 모�
 생성 후 즉시 중계 지갑 니모닉을 다운로드하거나 오프라인 저장하세요. 니모닉은 개인키와 같습니다. 저장하지 않고 전송하면 중단 시 자금이 중계 주소에 남아 복구가 어려울 수 있습니다. '기존 니모닉이 있나요? 작업 복구'로 중단 후 이어갈 수도 있습니다.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="중계 지갑 생성"><figcaption><p>중계 지갑 생성. '작업 복구'로 중단된 전송을 이어갈 수 있음</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="중계 지갑 생성"><figcaption><p>중계 지갑 생성. '작업 복구'로 중단된 전송을 이어갈 수 있음</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="중단 작업 복구"><figcaption><p>중단 작업 복구: 12/24단어 붙여 넣기</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="중단 작업 복구"><figcaption><p>중단 작업 복구: 12/24단어 붙여 넣기</p></figcaption></figure>
 
 ### 5. 경로 확인 후 전송 시작
 
 경로 예시: 시작 → N개 중계 주소 → 종점. 니모닉을 저장했고 수취 주소가 맞는지 다시 확인한 뒤 전송을 시작하고 지갑에서 서명합니다. 요금 행: **0.0001 SOL/주소**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="전송 경로와 예상 요금"><figcaption><p>전송 경로와 예상 요금</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="전송 경로와 예상 요금"><figcaption><p>전송 경로와 예상 요금</p></figcaption></figure>
 
 {% hint style="info" %}
 이 도구는 로컬에서 실행됩니다. 중계 니모닉을 오프라인으로 저장하세요. 플랫폼이 대신 보관하지 않습니다.

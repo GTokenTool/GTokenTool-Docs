@@ -20,7 +20,7 @@ Di chuyển tài sản ví chuyển token và coin chính trong ví cũ sang đ�
 
 Trong 「Khóa riêng ví nguồn」mỗi dòng một khóa; trong 「Địa chỉ đích」điền địa chỉ ví mới. Địa chỉ sao chép từ trang rút tiền Binance không có `0x` vẫn dán được.
 
-<figure><img src="../../.gitbook/assets/en-wallet-migrate-form.png" alt=""><figcaption><p>Điền khóa riêng ví nguồn và địa chỉ đích</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Điền khóa riêng ví nguồn và địa chỉ đích</p></figcaption></figure>
 
 ### 2. Bật trả Gas hộ khi cần
 
@@ -35,7 +35,7 @@ Ví nguồn chỉ còn token, không có coin chính trả Gas thì bật 「Ví
 
 Nhấp 「Quét tài sản」, trang liệt kê token, số dư, độ chính xác và phí dịch vụ.
 
-<figure><img src="../../.gitbook/assets/en-wallet-migrate-scan.png" alt=""><figcaption><p>Quét xong kiểm tra danh sách tài sản</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Quét xong kiểm tra danh sách tài sản</p></figcaption></figure>
 
 ### 4. Kiểm tra và di chuyển
 

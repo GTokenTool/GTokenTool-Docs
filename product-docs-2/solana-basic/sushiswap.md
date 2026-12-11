@@ -19,51 +19,51 @@ SushiSwap là sàn phi tập trung dùng mô hình AMM; trang gom thêm và rút
 
 Truy cập [https://www.sushi.com/pools](https://www.sushi.com/pools), nhấp `Create Position` và kết nối ví.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>Mở pool SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>Mở pool SushiSwap</p></figcaption></figure>
 
 ### 2. Chọn mạng và cặp giao dịch
 
 Xác nhận mạng ở góc phải trên đúng, rồi chọn hai token muốn thêm thanh khoản.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Chọn mạng và cặp giao dịch</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Chọn mạng và cặp giao dịch</p></figcaption></figure>
 
 ### 3. Chọn phí và dải giá
 
 Chọn mức phí theo loại tài sản và đặt dải giá.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Chọn phí và dải giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Chọn phí và dải giá</p></figcaption></figure>
 
 ### 4. Nhập số lượng thanh khoản và approve
 
 Điền số lượng hai bên, làm theo hướng dẫn trên trang để approve.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Nhập số lượng và approve</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Nhập số lượng và approve</p></figcaption></figure>
 
 ### 5. Xem trước và xác nhận
 
 Nhấp `Preview` để xem chi tiết.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Xem trước</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Xem trước</p></figcaption></figure>
 
 Xác nhận rồi nhấp `Add Liquidity`, xác nhận giao dịch trong ví. Xong, token LP vào ví bạn.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Thêm thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Thêm thanh khoản</p></figcaption></figure>
 
 ### 6. Rút thanh khoản
 
 Nhấp `Pools` → `My Positions`, tìm vị thế và mở ra.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Vị thế của tôi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Vị thế của tôi</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Chi tiết vị thế</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Chi tiết vị thế</p></figcaption></figure>
 
 Nhấp `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Giảm thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Giảm thanh khoản</p></figcaption></figure>
 
 Điền số lượng rút, nhấp `Remove`, xác nhận trong ví.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

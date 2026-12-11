@@ -18,7 +18,7 @@ Primeiro, entre na página de gerenciamento de tokens: [https://www.gtokentool.c
 
 Na página, selecione a rede X Layer e conecte a carteira.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Conecte a carteira e selecione a rede X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Conecte a carteira e selecione a rede X Layer</p></figcaption></figure>
 
 ### 2. Escolha o token e abra o console
 
@@ -38,7 +38,7 @@ Na página, selecione a rede X Layer e conecte a carteira.
 
 Com tudo preenchido, clique em "`Avançar`".
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Preencha os parâmetros</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Preencha os parâmetros</p></figcaption></figure>
 
 ### 7. Selecione os parâmetros
 
@@ -52,7 +52,7 @@ Com tudo preenchido, clique em "`Avançar`".
 
 **Versão da EVM:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Selecione os parâmetros</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Selecione os parâmetros</p></figcaption></figure>
 
 ### 8. Copie o código-fonte
 
@@ -62,11 +62,11 @@ Volte ao console do GTokenTool e clique em "`Copiar código-fonte`".
 
 Depois de copiar, cole o código na página de verificação.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Cole o código-fonte do contrato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Cole o código-fonte do contrato</p></figcaption></figure>
 
 ### 9. Clique em "Enviar"
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Clique em "Enviar"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Clique em "Enviar"</p></figcaption></figure>
 
 Espere alguns instantes e a verificação é concluída.
 
@@ -74,7 +74,7 @@ Espere alguns instantes e a verificação é concluída.
 
 Clique no endereço do contrato e depois em "`Contrato`" para confirmar que o código-fonte já está publicado.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Código-fonte do contrato verificado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Código-fonte do contrato verificado</p></figcaption></figure>
 
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -22,13 +22,13 @@ STON.fi は TON の主要な AMM 分散型取引所の 1 つで、TON と任意�
 
 STON.fi 公式サイトを開きます：[https://app.ston.fi/pools](https://app.ston.fi/pools)。右上の`Connect Wallet`をクリックしてウォレットを接続します。
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 ウォレット一覧が表示されるので、Tonkeeper を選び、ウォレット拡張のダイアログで接続をクリックします。
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ STON.fi 公式サイトを開きます：[https://app.ston.fi/pools](https://app
 
 ページの`Add liquidity`をクリックし、プールに追加するトークンを選びます。
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 トークンコントラクトアドレスを入力し、追加するトークン数量を決定します。
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 取引を確認
 

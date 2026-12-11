@@ -25,23 +25,23 @@ This guide starts from the **Volume** entry, where the default DEX is PumpFun AM
 
 ### 1. Open the Volume page and check the network
 
-Open the Volume page: [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)
+Open the Volume page: [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket)
 
-The left nav says **Volume** and the right panel says "This module · Volume". The page title is **Volume**, and the default DEX is PumpFun AMM. The old address `https://sol.gtokentool.com/zh-CN/market/marketManagement` redirects here.
+The left nav says **Volume** and the right panel says "This module · Volume". The page title is **Volume**, and the default DEX is PumpFun AMM. The old address `https://sol.gtokentool.com/en/market/marketManagement` redirects here.
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
 
 At the top of the page are the **Volume** and **Run history** tabs, plus **Full screen**. Below them are **Data report** (marked "current data refreshes every 40 seconds") and **Check balances**.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Volume page with Volume in the left nav and PumpFun AMM as the default DEX"><figcaption><p>Open Volume from the Volume entry, connect a wallet, and confirm the network is Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Volume page in English with Volume selected in the left nav and pump.fun AMM as the default DEX"><figcaption><p>The page opens in English: <strong>Volume</strong> in the left nav, <strong>Module · Volume Bot</strong> on the right, <strong>Volume Bot</strong> and <strong>Run History</strong> tabs, <strong>Full Screen</strong>, the <strong>Live data report</strong> with <strong>Verify Balance</strong>, and <strong>Solana Mainnet</strong> with <strong>Connect</strong> in the header</p></figcaption></figure>
 
 ### 2. Pick the token pair and DEX
 
 In **Token pair** (01), click **Select target token** and enter the target token. **Base token** defaults to SOL (the address in the screenshot reads So11...1112). Click it to open **Select base token**, which lists: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Token pair: select the target token, base token SOL, DEX PumpFun AMM"><figcaption><p>Pick the target and base token. The Volume entry defaults to PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Token Pair with an empty target token slot, SOL as the base token, and pump.fun AMM as the DEX"><figcaption><p><strong>Token Pair</strong> (01): click <strong>Select Target Token</strong>, <strong>BASE TOKEN</strong> is SOL with So11...1112, and <strong>DEX SELECTION</strong> defaults to pump.fun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Select base token window"><figcaption><p>Select base token: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Select Base Token window listing SOL, USDC, USDT, USD1 and ANTFUN"><figcaption><p><strong>Select Base Token</strong>: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN</p></figcaption></figure>
 
 **DEX selection** defaults to PumpFun AMM on the **Volume** entry. The dropdown holds 11 items, in this order: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. There is no Letsbonk or LetsBonk in the menu, no option called Raydium Auto, RaydiumV2, or RaydiumV3, and no separate **Pool type** control on the page.
 
@@ -49,9 +49,9 @@ The in-page notes say Raydium Auto picks a pool automatically among AMM v4 / CPM
 
 Below the token pair is a **Read before use** notice: don't set buy slippage too high and don't buy too fast, or you risk sandwich bot attacks; if the token has several pools, pick the matching DEX. The platform is not responsible for losses caused by settings or by picking the wrong pool. Treat the on-page notices as authoritative.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="First half of the DEX selection dropdown"><figcaption><p>First half of DEX selection: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX selection menu, first part"><figcaption><p><strong>DEX selection</strong>, first part: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, and pump.fun AMM as the selected value</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Second half of the DEX selection dropdown"><figcaption><p>Second half of DEX selection: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="DEX selection menu scrolled to the end"><figcaption><p><strong>DEX selection</strong>, scrolled to the end: pump.fun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Import wallets
 
@@ -59,7 +59,7 @@ In **Wallet list** (06) the buttons are **Import wallet**, **Refresh wallets**, 
 
 **Sell all** sells the target token held in the selected wallets. This guide only describes the button and does not run **Sell all**. Click **Refresh wallets** before each run to see current balances. Do not paste private keys into tutorials or chats.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Wallet list, empty state"><figcaption><p>Click Import wallet to add wallets. The list is empty until you do</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Wallet List in English, empty state"><figcaption><p><strong>Wallet List</strong> (06): <strong>Import Wallet</strong>, <strong>Refresh wallets</strong>, <strong>Delete all</strong>, <strong>Sell All</strong>, the <strong>SOL</strong> balance box with <strong>Transfer</strong> and <strong>Sweep</strong>, and the empty state "No wallets imported yet. Use Import Wallet to add them."</p></figcaption></figure>
 
 ### 4. Read the four modes, then set up pump as the example
 
@@ -74,13 +74,13 @@ The advanced settings note reads: "All the optional features live here, collapse
 
 This guide uses pump: confirm the mode is **Pump**, check the amount, execution interval, slippage, and GAS, then turn on advanced settings if you need them.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Pump mode default amount, execution parameters, and advanced settings"><figcaption><p>Pump as the example: default fixed 0.01 SOL, interval 0 to 1 second, slippage 10%, GAS default 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Buy mode amount and execution settings"><figcaption><p><strong>Buy</strong> is the mode this guide calls pump: <strong>Mode</strong> (02) shows <strong>Buy / Sell / Wash Trading / Snipe protection</strong>, <strong>Amount</strong> (03) is <strong>Fixed</strong> 0.01 SOL, and <strong>Execution</strong> (04) shows interval 0 to 1 second, slippage 10 and <strong>GAS Default</strong> 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Dump mode default parameters"><figcaption><p>Dump mode at a glance. Full walkthrough in the multi-threaded rapid dump tutorial</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Sell mode amount and execution settings"><figcaption><p><strong>Sell</strong> is the mode this guide calls dump: <strong>Amount</strong> (03) is <strong>Fixed</strong> 1000 with no SOL suffix, and <strong>Execution</strong> (04) is interval 0 to 1 second, slippage 10, <strong>GAS Default</strong> 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Volume mode default parameters"><figcaption><p>Volume mode at a glance: buy and sell chance, buy amount range, sell amount percentage</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Wash Trading mode parameters"><figcaption><p><strong>Wash Trading</strong> is the mode this guide calls volume: <strong>BUY PROBABILITY (%)</strong> 50, <strong>SELL PROBABILITY (%)</strong> 50, <strong>BUY AMOUNT (SOL)</strong> 0.01 to 0.02, <strong>SELL AMOUNT PERCENTAGE (%)</strong> 40 to 60, <strong>MINIMUM SELL THRESHOLD</strong> 1</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Anti-MEV volume mode default parameters"><figcaption><p>Anti-MEV volume mode at a glance. Full walkthrough in the anti-MEV volume tutorial</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Snipe protection mode with Advanced Settings expanded"><figcaption><p><strong>Snipe protection</strong> is the mode this guide calls anti-MEV volume: <strong>Amount</strong> (03) is <strong>Fixed</strong> 0.01 SOL like Buy, and <strong>Advanced Settings</strong> (05) adds <strong>Pay the fee with the token</strong> and <strong>Flash Loan</strong>, all off by default</p></figcaption></figure>
 
 ### 5. Click **Start** and watch the run log
 
@@ -88,7 +88,7 @@ In **Run log** (07) the buttons are **Start** and **Stop**. Before a token is se
 
 After you click **Start**, keep the page open, and click **Stop** when you are done. Results appear in the log. This guide has no screenshots of run results.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Run log: Start, Stop, fee 0.001 SOL"><figcaption><p>Click Start. The fee is 0.001 SOL. Before a token is selected, current price may show $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Run Log with Start, Stop, Clear Log and Check Pool"><figcaption><p><strong>Run Log</strong> (07): <strong>Current Price</strong>, <strong>Start</strong>, <strong>Stop</strong>, <strong>Clear Log</strong> and <strong>Check Pool</strong>, with the pool check result and <strong>Fee: 0.001 SOL</strong> on the right</p></figcaption></figure>
 
 ## Results and notes
 

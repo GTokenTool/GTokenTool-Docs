@@ -21,33 +21,33 @@ This is the same feature as [Create a Solana NFT](create-a-solana-nft.md), which
 
 ### 1. Connect Phantom
 
-Open the token creation page: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), click **Connect wallet**, and select **Main** as the network. The screenshot uses testnet; use Main for a real NFT.
+Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](https://sol.gtokentool.com/en/Token/createToken), click **Connect wallet**, and select **Main** as the network. The screenshot uses testnet; use Main for a real NFT.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Clicking connect wallet and choosing the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connect a wallet with Solana Mainnet selected</p></figcaption></figure>
 
 Clicking **Connect wallet** opens a wallet picker. Choose Phantom and approve the connection in your wallet. The wallet needs enough SOL for the 0.05 SOL service fee plus account rent, network fees, and other extras; the page shows the exact amount before you submit.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Choosing Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Phantom in the wallet picker</p></figcaption></figure>
 
 Once connected, your wallet address appears in the top right corner.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Wallet address in the top right corner</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>The connected address shows in the top right</p></figcaption></figure>
 
 ### 2. Choose NFT mode
 
 Open the Token mode dropdown and choose **NFT**. The page switches to the NFT fields.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Choosing NFT mode</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Choose NFT under Select Token Type</p></figcaption></figure>
 
 ### 3. Upload the NFT image
 
 Click the logo area and pick the image for your NFT. The page recommends 1000×1000 pixels, and png, jpg, and gif are supported. If the upload fails, switch networks and try again. Once uploaded, the image and file name show in the upload area.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Uploading the NFT image</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Icon ready once the image is uploaded</p></figcaption></figure>
 
 ### 4. Enter the NFT details
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Entering the NFT details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>NFT name, symbol and description filled in</p></figcaption></figure>
 
 **NFT name**: the name of the NFT, up to 32 characters.
 
@@ -59,7 +59,7 @@ Click the logo area and pick the image for your NFT. The page recommends 1000×1
 
 Everything here is optional, so leave blank whatever you don't need:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Filling in the optional fields</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Add Social Links filled with website, Telegram, Twitter and Discord</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -73,9 +73,9 @@ Everything here is optional, so leave blank whatever you don't need:
 
 ### 6. Set the advanced options (optional)
 
-Switch on Advanced options to decide which authorities to revoke at creation:
+Switch on Advanced Options holds Revoke Update, Revoke Freeze and Revoke Mint to decide which authorities to revoke at creation:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Advanced options</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Advanced options</p></figcaption></figure>
 
 **Revoke update authority**: the NFT's metadata (name, symbol, image, and so on) can no longer be changed.
 

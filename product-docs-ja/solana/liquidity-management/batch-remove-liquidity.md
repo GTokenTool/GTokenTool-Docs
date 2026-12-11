@@ -20,7 +20,7 @@ GTokenTool の**流動性一括削除**ツールは、現在のウォレット�
 
 開きます：[https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="流動性一括削除の空状態"><figcaption><p>流動性の一括削除（ポジション 0 / サービス料 0.001 SOL × 0）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="流動性一括削除の空状態"><figcaption><p>流動性の一括削除（ポジション 0 / サービス料 0.001 SOL × 0）</p></figcaption></figure>
 
 ### 2. ポジション概要とリストを確認
 

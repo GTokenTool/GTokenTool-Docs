@@ -25,7 +25,7 @@ On Raydium / GTokenTool the mapping is roughly:
 
 ### Q: Should I pick CPMM or CLMM?
 
-**A:** For a first meme token or standard pool, most people start with **CPMM or AMM V4**. Move to CLMM once you have a clear market-making range and some experience. You can switch between them on [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) to compare the fee notes.
+**A:** For a first meme token or standard pool, most people start with **CPMM or AMM V4**. Move to CLMM once you have a clear market-making range and some experience. You can switch between them on [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool) to compare the fee notes.
 
 ## Connect with GTokenTool
 

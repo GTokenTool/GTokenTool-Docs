@@ -106,7 +106,7 @@ Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token**
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Xác nhận phí dịch vụ và tổng mua, nhấp tạo và mua đầu</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Tạo thành công: hiển thị địa chỉ token và các bước đã xong</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Tạo thành công: hiển thị địa chỉ token và các bước đã xong</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

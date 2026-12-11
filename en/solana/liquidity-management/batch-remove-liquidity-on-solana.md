@@ -18,9 +18,9 @@ The platform fee is **0.001 SOL per selected position** (the page summary reads 
 
 ### 1. Open the batch remove page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
+Open [https://sol.gtokentool.com/en/liquidityManagement/batchRemove](https://sol.gtokentool.com/en/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Batch remove liquidity with no wallet connected"><figcaption><p>Batch remove liquidity (0 positions / service fee 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Batch remove liquidity with no wallet connected"><figcaption><p>Batch remove liquidity: position list and remove summary before connecting (service fee 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Review the overview and the position list
 
@@ -37,7 +37,7 @@ Check **Selected** and **Service fee 0.001 SOL × N**, click the action button, 
 ## Results and notes
 
 * The withdrawn SOL and tokens go back to the connected wallet.
-* Locked LP has to be claimed or handled in [Lock management](https://sol.gtokentool.com/zh-CN/locks/managementLock) after it matures.
+* Locked LP has to be claimed or handled in [Lock management](https://sol.gtokentool.com/en/locks/managementLock) after it matures.
 
 ## FAQ
 

@@ -22,7 +22,7 @@ GTokenTool의 **유동성 제거** 도구는 '토큰 컨트랙트 + 기준 코�
 
 페이지 [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)을 엽니다.
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="유동성 제거 빈 양식"><figcaption><p>Solana 유동성 제거(미연결 / 요금 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="유동성 제거 빈 양식"><figcaption><p>Solana 유동성 제거(미연결 / 요금 0.005 SOL)</p></figcaption></figure>
 
 ### 2. 토큰, 기준 코인, 풀 유형 입력
 

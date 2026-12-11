@@ -21,7 +21,7 @@ Check two things first:
 
 Open **Fee withdrawal** and pick a Token-2022 token from the wallet's token list, or paste the address directly. The page reads the mint on-chain and checks whether it carries a transfer fee config.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Enter a Token-2022 token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Paste the token address and click Load Token</p></figcaption></figure>
 
 ### 2. Connect the wallet that holds the withdraw authority
 

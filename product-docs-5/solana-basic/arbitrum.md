@@ -19,37 +19,37 @@ A Arbitrum é uma Layer 2 da Ethereum, com Gas bem mais barato que o da rede pri
 
 Abra a [página de swap da Uniswap](https://app.uniswap.org/swap?chain=arbitrum), troque a rede da carteira para a Arbitrum, conecte a carteira e abra a página de pools V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Conecte na rede Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Conecte na rede Arbitrum</p></figcaption></figure>
 
 ### 2. Crie uma posição
 
 Clique em “New Position” e escolha as duas moedas que vão receber a liquidez.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Crie uma posição</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Crie uma posição</p></figcaption></figure>
 
 ### 3. Defina a faixa de preço
 
 Preencha Min Price e Max Price. Faixa mais estreita rende mais por capital, mas o preço sai dela com mais facilidade.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Defina a faixa de preço</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Defina a faixa de preço</p></figcaption></figure>
 
 ### 4. Escolha a faixa de taxa
 
 0,05% para pares de stablecoin, 0,3% para ativos comuns e 1% para ativos de nicho.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Escolha a taxa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Escolha a taxa</p></figcaption></figure>
 
 ### 5. Informe as quantidades dos dois lados
 
 Preencha as quantidades conforme a página pede e confira a proporção e a prévia da posição.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Informe as quantidades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Informe as quantidades</p></figcaption></figure>
 
 ### 6. Aprove e envie
 
 Na primeira vez com uma moeda é preciso aprovar antes; depois confirme a entrada na carteira. Quando a transação passa, o NFT da posição aparece na página de pools.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Confirme a entrada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Confirme a entrada</p></figcaption></figure>
 
 Para remover a liquidez, use o gerenciamento de posições na mesma página de pools.
 

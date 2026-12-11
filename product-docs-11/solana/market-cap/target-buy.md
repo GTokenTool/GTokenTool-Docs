@@ -22,7 +22,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress](https://s
 
 Clicca **Connect** in alto a destra e verifica che la rete sia **Solana Mainnet** e la lingua quella corretta. Gli screenshot di questa guida mostrano lo stato vuoto senza portafoglio collegato.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Pagina Acquisto mirato con Connect e Solana Mainnet in alto a destra"><figcaption><p>Entra nella pagina, collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Pagina Acquisto mirato con Connect e Solana Mainnet in alto a destra"><figcaption><p>Entra nella pagina, collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
 
 ### 2. Indica il token, la valuta di pagamento e il DEX
 
@@ -34,9 +34,9 @@ Il "DEX" all'apertura è Raydium CLMM. Il menu ha 10 voci, nell'ordine: Raydium 
 
 La nota in pagina precisa che lo slippage è fisso al 10% (1000 bps). Qui non c'è un campo per modificarlo.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Valuta di pagamento e DEX, prima parte del menu"><figcaption><p>Valuta di pagamento predefinita SOL; DEX predefinito Raydium CLMM. Prima parte del menu: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump official</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Valuta di pagamento e DEX, prima parte del menu"><figcaption><p>Valuta di pagamento predefinita SOL; DEX predefinito Raydium CLMM. Prima parte del menu: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump official</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Seconda parte del menu DEX"><figcaption><p>Seconda parte del menu: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Seconda parte del menu DEX"><figcaption><p>Seconda parte del menu: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
 
 ### 3. Importa il portafoglio dei fondi
 
@@ -46,23 +46,23 @@ Inserisci la chiave privata solo nella pagina ufficiale e non mandarla a nessuno
 
 Tutte le spese sono a carico del portafoglio dei fondi: gli 0.001 SOL di servizio per ogni acquisto, le commissioni di rete e il rent quando l'indirizzo che riceve non ha ancora il conto token.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Portafoglio dei fondi: chiave privata, non ancora importato, leggi portafoglio"><figcaption><p>Il portafoglio dei fondi si importa con la "chiave privata". Finché non importi compare "Non ancora importato" e "Leggi portafoglio" resta disattivato</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Portafoglio dei fondi: chiave privata, non ancora importato, leggi portafoglio"><figcaption><p>Il portafoglio dei fondi si importa con la "chiave privata". Finché non importi compare "Non ancora importato" e "Leggi portafoglio" resta disattivato</p></figcaption></figure>
 
 ### 4. Inserisci gli indirizzi che riceveranno il token
 
 In "03 Parametri di acquisto", nel campo "Indirizzi dei portafogli che ricevono il token" scrivi gli indirizzi, con il segnaposto "Un indirizzo per riga". Sotto compare "Un indirizzo per riga · numero di indirizzi dopo la rimozione dei duplicati", che a vuoto è 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Indirizzi che ricevono il token, stato vuoto"><figcaption><p>Un indirizzo per riga; sotto vedi quanti restano dopo la rimozione dei duplicati</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Indirizzi che ricevono il token, stato vuoto"><figcaption><p>Un indirizzo per riga; sotto vedi quanti restano dopo la rimozione dei duplicati</p></figcaption></figure>
 
 ### 5. Imposta l'importo d'acquisto
 
 Per impostazione predefinita "Importo d'acquisto · casuale" è spento e il campo "Importo d'acquisto" vale 0.00001 SOL (fisso). Modificalo secondo la tua esigenza: non lasciare il valore predefinito a meno che tu non voglia comprare davvero così poco.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Importo fisso predefinito 0.00001 SOL"><figcaption><p>"Importo d'acquisto · casuale" spento, "Importo d'acquisto" a 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Importo fisso predefinito 0.00001 SOL"><figcaption><p>"Importo d'acquisto · casuale" spento, "Importo d'acquisto" a 0.00001 SOL</p></figcaption></figure>
 
 Se ti serve un importo casuale, attiva "Importo d'acquisto · casuale" e compila "Minimo" e "Massimo". La nota in pagina chiarisce che l'importo casuale viene estratto una volta sola e in quel ciclo tutti gli indirizzi usano lo stesso numero; per una quantità precisa usa l'importo fisso.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Minimo e massimo dopo aver attivato Importo d'acquisto casuale"><figcaption><p>Attivato "Importo d'acquisto · casuale", compila minimo e massimo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Minimo e massimo dopo aver attivato Importo d'acquisto casuale"><figcaption><p>Attivato "Importo d'acquisto · casuale", compila minimo e massimo</p></figcaption></figure>
 
 ### 6. Clicca "Avvia" e guarda il registro
 
@@ -70,7 +70,7 @@ In "04 Parametri di esecuzione" il pulsante a riposo è "Avvia", con "Commission
 
 Dopo "Avvia" gli indirizzi comprano uno dopo l'altro, in ordine. Terminato l'ultimo il processo si ferma; la nota in pagina precisa che puoi fermarti anche a metà. Se una riga fallisce, resta nel registro e si passa all'indirizzo successivo. Lascia la pagina aperta fino alla fine. Questa guida non include screenshot dei risultati.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Parametri di esecuzione: avvia, commissione 0.001 SOL, registro vuoto"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL e a registro vuoto compare il testo di aiuto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Parametri di esecuzione: avvia, commissione 0.001 SOL, registro vuoto"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL e a registro vuoto compare il testo di aiuto</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

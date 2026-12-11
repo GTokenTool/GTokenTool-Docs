@@ -31,7 +31,7 @@ Open the [FOUR section](https://www.gtokentool.com/bundle) and paste the link in
 
 Once the preview on the left renders correctly, fill in the token name, ticker, and description, then finish with the [Create a Four.meme token with bundled buys](four-create-a-token-with-bundled-buys.md) guide.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Paste the static.four.meme image link into Logo URL in the FOUR section</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Token info in the FOUR section: the static.four.meme link pasted into Logo URL, with the preview rendered</p></figcaption></figure>
 
 ## Results and notes
 

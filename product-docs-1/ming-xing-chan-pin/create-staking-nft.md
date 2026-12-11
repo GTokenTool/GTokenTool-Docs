@@ -21,11 +21,11 @@ description: 'NFT 스테이킹 마이닝 풀 생성. 지정 NFT 컬렉션을 스
 
 [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56)을 열고 지갑을 연결해 네트워크를 선택합니다.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>스테이킹 NFT 마이닝 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>스테이킹 NFT 마이닝 파라미터 입력</p></figcaption></figure>
 
 ### 2. 마이닝 파라미터 입력
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT 컨트랙트, 보상 토큰, 일일 보상 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>NFT 컨트랙트, 보상 토큰, 일일 보상 입력</p></figcaption></figure>
 
 * **시작 시간**: 이 시각부터 이자가 발생합니다.
 * **마이닝 기간(일)**: 풀이 운영되는 일수.
@@ -36,7 +36,7 @@ description: 'NFT 스테이킹 마이닝 풀 생성. 지정 NFT 컬렉션을 스
 
 ### 3. 선택 제한
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>락업 기간과 주소당 상한 등 선택 제한 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>락업 기간과 주소당 상한 등 선택 제한 설정</p></figcaption></figure>
 
 해당 스위치를 켜면 설정할 수 있습니다.
 
@@ -50,7 +50,7 @@ description: 'NFT 스테이킹 마이닝 풀 생성. 지정 NFT 컬렉션을 스
 
 파라미터를 확인하고 `스테이킹 NFT 생성 확인`을 누른 뒤 지갑에서 보상 토큰 승인, 배포 요금, Gas를 완료합니다. 배포 성공 후 풀이 즉시 [스테이킹 NFT 목록](https://www.gtokentool.com/miningListnft)에 나타납니다.
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>요금 확인 후 스테이킹 NFT 생성 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>요금 확인 후 스테이킹 NFT 생성 확인</p></figcaption></figure>
 
 ## 결과와 주의사항
 

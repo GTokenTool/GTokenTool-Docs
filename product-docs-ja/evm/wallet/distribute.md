@@ -21,11 +21,11 @@ description: 複数の中継ウォレットを使い、金額と間隔をラン�
 
 STEP 01 で中継数を入力し、「中継を 1 個生成」をクリックするか、数量を指定して生成します。中継ウォレットはローカルで生成されるため、別途用意する必要はありません。
 
-<figure><img src="../../.gitbook/assets/en-wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01：中継数を入力して中継ウォレットを生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01：中継数を入力して中継ウォレットを生成</p></figcaption></figure>
 
 生成後、ページにニーモニックが表示されます。オフラインで保存したことを確認し、「ニーモニックを保存しました」にチェックを入れて次へ進みます。
 
-<figure><img src="../../.gitbook/assets/en-wallet-distribute-generated.png" alt=""><figcaption><p>中継ウォレット生成後にニーモニックを保存</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>中継ウォレット生成後にニーモニックを保存</p></figcaption></figure>
 
 ### 2. 送金
 
@@ -37,7 +37,7 @@ STEP 02 に進み、以下を入力します。
 
 ページには中継のガス代、サービス料、出金ウォレットのガス代、着金見込み額が表示されます。
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02：出金ウォレット、金額、着金アドレスを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02：出金ウォレット、金額、着金アドレスを入力</p></figcaption></figure>
 
 ### 3. 進捗を確認
 

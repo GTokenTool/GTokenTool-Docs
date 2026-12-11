@@ -27,13 +27,13 @@ Mở trang tạo token: [https://sol.gtokentool.com/zh-CN/Token/createToken](htt
 
 Nhấp "Kết nối ví", xác nhận kết nối trong ví, rồi chọn nút mạng **Main** (mainnet). Ảnh dưới minh họa bằng testnet; tạo token thật thì chọn Main.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Chọn ví và kết nối mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>Chọn ví và kết nối mainnet</p></figcaption></figure>
 
 ### 2. Chọn chế độ token, điền thông tin và thiết lập phí
 
 Trước tiên chọn "Token phí giao dịch" ở mục "Chế độ token", rồi điền thông tin cơ bản:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-basic-info.png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
 
 **Tên token**: tên token (ví dụ GTOKENTOOL), nhận tiếng Anh, tiếng Trung hoặc trộn cả hai, tối đa 32 ký tự.
 
@@ -51,7 +51,7 @@ Trước tiên chọn "Token phí giao dịch" ở mục "Chế độ token", r�
 
 Tiếp theo điền phần thiết lập phí:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Thiết lập mức phí chuyển</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate.png" alt=""><figcaption><p>Thiết lập mức phí chuyển</p></figcaption></figure>
 
 **Mức phí chuyển**: tỷ lệ phí thu trên mỗi giao dịch hoặc lần chuyển, tính theo phần trăm.
 
@@ -65,7 +65,7 @@ Tiếp theo điền phần thiết lập phí:
 
 Muốn hiển thị link mạng xã hội của dự án thì bật công tắc "`Thêm thông tin liên hệ`" và điền những mục cần dùng.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Thêm thông tin liên hệ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate-off.png" alt=""><figcaption><p>Thêm thông tin liên hệ</p></figcaption></figure>
 
 **Website**: link trang chủ của dự án.
 
@@ -81,7 +81,7 @@ Muốn hiển thị link mạng xã hội của dự án thì bật công tắc 
 Chưa hiểu rõ các tính năng nâng cao dưới đây thì đừng điền hay sửa, cứ để mặc định.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Thiết lập nâng cao</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-advanced-settings.png" alt=""><figcaption><p>Thiết lập nâng cao</p></figcaption></figure>
 
 **Ủy quyền quyền token**: giao quyền của token cho một địa chỉ khác; địa chỉ đó có thể đốt hoặc chuyển bất kỳ lượng token nào.
 
@@ -93,7 +93,7 @@ Chưa hiểu rõ các tính năng nâng cao dưới đây thì đừng điền h
 
 **Hợp đồng vanity**: muốn địa chỉ hợp đồng token có dạng dễ nhớ thì dùng tính năng hợp đồng vanity để tạo địa chỉ, rồi dùng địa chỉ đó tạo token.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Tạo hợp đồng vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>Tạo hợp đồng vanity</p></figcaption></figure>
 
 **Thiết lập quyền**: quyết định có từ bỏ các quyền sau ngay khi tạo hay không:
 
@@ -101,7 +101,7 @@ Chưa hiểu rõ các tính năng nâng cao dưới đây thì đừng điền h
 * **Từ bỏ quyền đóng băng**: từ bỏ rồi thì không đóng băng được token trong ví người nắm giữ nữa.
 * **Từ bỏ quyền mint thêm**: từ bỏ rồi thì không mint thêm token mới được, tổng cung cố định từ đó. Từ bỏ quyền mint thêm thường khiến nhà đầu tư yên tâm hơn.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Thiết lập quyền</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-authority.png" alt=""><figcaption><p>Thiết lập quyền</p></figcaption></figure>
 
 ### 6. Nhấp "Xác nhận" để tạo token
 

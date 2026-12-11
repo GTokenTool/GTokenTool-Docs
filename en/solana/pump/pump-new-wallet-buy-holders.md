@@ -4,7 +4,7 @@ description: The same New wallet buy tool with Send back to main wallet off, lea
 
 # Pump new wallet buy (↑Holders)
 
-This page covers **New wallet buy** with **Send back to main wallet** switched **off**: the bought tokens stay in the new addresses, which adds trading activity and independent buyer addresses while also raising the holder count. For the collect-on setup (the default), see the Pump new wallet buy (↑Makers) guide. Open [New wallet buy](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers). The fee at the bottom of the page shows **0.001 SOL**; the guide says a service fee of **0.001 SOL per new wallet**.
+This page covers **New wallet buy** with **Send back to main wallet** switched **off**: the bought tokens stay in the new addresses, which adds trading activity and independent buyer addresses while also raising the holder count. For the collect-on setup (the default), see the Pump new wallet buy (↑Makers) guide. Open [New wallet buy](https://sol.gtokentool.com/en/pump/pumpMakerBuyers). The fee at the bottom of the page shows **0.001 SOL**; the guide says a service fee of **0.001 SOL per new wallet**.
 
 ## Before you start
 
@@ -18,17 +18,17 @@ This page covers **New wallet buy** with **Send back to main wallet** switched *
 
 ### 1. Open New wallet buy
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers)
+Open: [https://sol.gtokentool.com/en/pump/pumpMakerBuyers](https://sol.gtokentool.com/en/pump/pumpMakerBuyers)
 
 The page title is **New wallet buy**. Switch **Send back to main wallet** off to get the setup described on this page.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/m47Sohms1gaeBwdw671p/pump-holders-01-full.png" alt="New wallet buy page with collect switched off"><figcaption><p>Here Send back to main wallet is off, so the tokens stay in the new addresses</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-holders-01-full.png" alt="New wallet buy page with collect switched off"><figcaption><p>Full page with Transfer bought tokens back to the main wallet off, so the bought tokens stay in the new addresses</p></figcaption></figure>
 
 ### 2. Choose the token and DEX
 
 Under **01 Token to buy**, enter the token address; DEX defaults to **Pump**. These controls do not change with the collect switch.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/nSB45G8xdPzbcFWhNYYq/pump-holders-02-token-dex.png" alt="Token and DEX"><figcaption><p>Enter the token to buy; DEX shows as Pump</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-holders-02-token-dex.png" alt="Token and DEX"><figcaption><p>Select or enter the address under Buy Token; the DEX shows as Pump</p></figcaption></figure>
 
 ### 3. Enter the funding wallet
 
@@ -38,13 +38,13 @@ Under **02 Wallet**, enter the **Private key**, then use **Refresh balance** to 
 Only enter private keys on the official page. With collecting off, the new addresses hold tokens and reserved SOL, so take extra care of the spreadsheet the first **Start** may download.
 {% endhint %}
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/DEx7WLKPTLKO5IcdOIp0/pump-holders-03-payer-empty.png" alt="Empty funding wallet input"><figcaption><p>Funding wallet private key field; the address and balances show -- while empty</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-holders-03-payer-empty.png" alt="Empty funding wallet input"><figcaption><p>Enter the funding wallet under Private key; the wallet address and balances show -- until you do</p></figcaption></figure>
 
 ### 4. Switch collecting off and set the parameters
 
 Under **03 Buy parameters**, set the number of addresses and the buy amount, and set **Send back to main wallet** to **off**. The page explains that with it off, the bought tokens stay in the new addresses, which adds trading activity and independent buyer addresses while raising the holder count, and the system keeps a little SOL there for later trades or collection. Pick a bribe tip tier.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/oA8UZJeumhgIASGN5qC9/pump-holders-04-params.png" alt="Buy parameters with collect off"><figcaption><p>Send back to main wallet is off; check the buy amount and the bribe tip</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-holders-04-params.png" alt="Buy parameters with collect off"><figcaption><p>Transfer bought tokens back to the main wallet is off; check the buy amount and the bribe tip</p></figcaption></figure>
 
 ### 5. Generate and confirm with Start
 
@@ -52,7 +52,7 @@ The live site has **no** **Generate wallets** button. The unclicked **Start** is
 
 The on-page FAQ also asks whether the new wallets' private keys are saved and answers no: the new wallets are generated in the page on the spot, the log shows only addresses and hashes, and no private key file is exported. The note beside the button, though, says the first click downloads a spreadsheet.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/nDmjM8CZvI6D57fHuSVg/pump-holders-05-generate-btn.png" alt="Unclicked Start button and spreadsheet note"><figcaption><p>The unclicked Start button and the note about the first click generating new wallets and downloading a spreadsheet; this guide does not click it</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-holders-05-generate-btn.png" alt="Unclicked Start button and spreadsheet note"><figcaption><p>The unclicked Start button and the note that the first click creates the new wallets and downloads the table</p></figcaption></figure>
 
 ## Results and notes
 

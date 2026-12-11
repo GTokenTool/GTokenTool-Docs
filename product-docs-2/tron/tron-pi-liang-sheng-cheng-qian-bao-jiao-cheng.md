@@ -19,7 +19,7 @@ Mở trang: [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com/wal
 
 Trang không cần kết nối ví, chỉ cần điền số lượng là tạo được.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Tạo ví hàng loạt"><figcaption><p>Tạo ví hàng loạt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Tạo ví hàng loạt"><figcaption><p>Tạo ví hàng loạt</p></figcaption></figure>
 
 ### 2. Điền số lượng cần tạo
 
@@ -29,7 +29,7 @@ Trong 「Số lượng ví cần tạo」điền số ví muốn tạo, mỗi l�
 
 Nhấp 「Tạo」, cặp khóa được tạo trong trang bằng số ngẫu nhiên cục bộ, đi theo đúng đường secp256k1 như TronWeb, không tải lên máy chủ. Trong lúc tạo sẽ hiển thị 「Đang tạo… x / tổng」và thanh tiến độ; số lượng lớn có thể nhấp 「Dừng」bất cứ lúc nào, các ví đã tạo vẫn được giữ. Tạo xong, bảng sẽ liệt kê địa chỉ và private key của từng ví.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Kết quả tạo ví"><figcaption><p>Kết quả tạo ví (private key trong ảnh đã được che)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Kết quả tạo ví"><figcaption><p>Kết quả tạo ví (private key trong ảnh đã được che)</p></figcaption></figure>
 
 ### 4. Xuất hoặc sao chép
 

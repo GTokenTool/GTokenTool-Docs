@@ -16,7 +16,7 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 페이지에서 X Layer 체인을 선택하고 지갑을 연결합니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>지갑을 연결하고 X Layer 체인 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>지갑을 연결하고 X Layer 체인 선택</p></figcaption></figure>
 
 ### **2. 토큰을 선택해 콘솔로 이동**
 
@@ -36,7 +36,7 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 입력을 마친 뒤 「`다음`」을 누릅니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>파라미터 입력</p></figcaption></figure>
 
 ### 7. 세부 파라미터 선택
 
@@ -50,7 +50,7 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 **가상 머신 버전:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>세부 파라미터 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>세부 파라미터 선택</p></figcaption></figure>
 
 ### 8. 소스 코드 복사
 
@@ -60,11 +60,11 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 복사한 뒤 소스 공개 페이지에 붙여넣습니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>컨트랙트 소스 붙여넣기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>컨트랙트 소스 붙여넣기</p></figcaption></figure>
 
 ### 9. 「제출」 클릭
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>「제출」 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>「제출」 클릭</p></figcaption></figure>
 
 잠시 기다리면 소스 공개가 완료됩니다.
 
@@ -72,7 +72,7 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 컨트랙트 주소를 누르고 「`컨트랙트`」를 클릭하면 소스가 공개된 것을 볼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>컨트랙트 소스 검증 완료</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>컨트랙트 소스 검증 완료</p></figcaption></figure>
 
 ### GTokenTool 연결 <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -18,19 +18,19 @@ description: "Gom BNB hoặc token BEP20 từ nhiều ví về một địa ch�
 
 Mở [Thu gom hàng loạt](https://gtokentool.com/collection?chainId=56), để trống địa chỉ token là thu gom coin gốc; điền địa chỉ đích 「Thu gom về」, 「Mỗi ví chuyển bao nhiêu」để trống nghĩa là giữ đủ Gas rồi chuyển hết phần còn lại.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-settings.png" alt=""><figcaption><p>Địa chỉ token, đích thu gom và số lượng mỗi ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Địa chỉ token, đích thu gom và số lượng mỗi ví</p></figcaption></figure>
 
 ### 2. Nhập ví nguồn
 
 Mỗi ví một dòng khóa riêng, hoặc cách nhau bằng dấu phẩy/khoảng trắng. Khóa riêng chỉ nằm trong bộ nhớ trang để ký cục bộ, không tải lên, không ghi ra đĩa; nhập xong sẽ liệt kê ví và số dư nhận diện được.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-wallets.png" alt=""><figcaption><p>Nhập xong hiển thị ví và số dư nhận diện được</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Nhập xong hiển thị ví và số dư nhận diện được</p></figcaption></figure>
 
 ### 3. Bắt đầu thu gom và xác nhận trong ví
 
 Kiểm tra địa chỉ đích và số ví, nhấp 「Bắt đầu thu gom」; mỗi ví tự trả Gas, ví không đủ số dư sẽ bị bỏ qua kèm lý do.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-submit.png" alt=""><figcaption><p>Kiểm tra rồi bắt đầu thu gom</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Kiểm tra rồi bắt đầu thu gom</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

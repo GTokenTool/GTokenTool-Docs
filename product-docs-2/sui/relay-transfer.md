@@ -27,7 +27,7 @@ Chuyển qua trung gian: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransf
 
 Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có thể chuyển sang từ khối 「Module này」bên phải. Trang đi theo ba bước 「Tạo → Kiểm tra lại → Trung chuyển」.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Chọn nguồn và token
 
@@ -43,7 +43,7 @@ Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có t
 
 Nhập địa chỉ nhận cuối (địa chỉ nhận phần SUI còn lại), trang sẽ hiển thị ước tính:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Cài đặt trung chuyển và ước tính"><figcaption><p>Cài đặt trung chuyển: nguồn, số tiền, số lần, địa chỉ nhận và ước tính</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Cài đặt trung chuyển và ước tính"><figcaption><p>Cài đặt trung chuyển: nguồn, số tiền, số lần, địa chỉ nhận và ước tính</p></figcaption></figure>
 
 * **Phí dịch vụ**: tính theo số địa chỉ trung gian và số chặng;
 * **Gas trừ đi**: theo Gas thực tế on-chain;

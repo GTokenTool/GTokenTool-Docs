@@ -22,17 +22,17 @@ The platform fee is **2 SUI per transfer** (check the page for the current rate)
 
 ### 1. Open the batch transfer page
 
-Batch transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)
+Batch transfer: [https://sui.gtokentool.com/en/batchTool/batchTransfer/Token](https://sui.gtokentool.com/en/batchTool/batchTransfer/Token)
 
 Check that the network in the top right is **Mainnet**, then click **Connect wallet**. The **This module** panel on the right switches between the four modes; this one is one-to-many.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Confirm Mainnet in the top right and click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connect wallet in the top right"><figcaption><p>Main network and Connect in the top right</p></figcaption></figure>
 
 ### 2. Choose the token to send
 
 In **Airdrop target**, click the token field and pick SUI or the token you want to send. The panel on the right shows the token type, decimals, and wallet balance.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Choose the airdrop token"><figcaption><p>Airdrop target: pick a token and check the balance</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Choose the airdrop token"><figcaption><p>Airdrop target: pick a token and check the coin type, decimals and wallet balance</p></figcaption></figure>
 
 ### 3. Fill in the recipient addresses
 
@@ -42,7 +42,7 @@ In **Recipient address**, enter one address and amount per line (`address,amount
 * **Paste directly**: one per line, or separated by commas or spaces.
 * If you only paste addresses, use **Same amount** on the right to fill every amount in one go.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Fill in recipient addresses"><figcaption><p>Recipient address: upload a file, or enter addresses and amounts line by line</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Fill in recipient addresses"><figcaption><p>Recipients: upload a spreadsheet, or paste addresses and amounts one per line</p></figcaption></figure>
 
 ### 4. Set the amounts
 
@@ -51,13 +51,13 @@ In the **Amount** section, choose **Same amount** or **Random in range**, enter 
 * **Same amount**: every address gets the same quantity.
 * **Random in range**: each address gets a random amount between the minimum and the maximum.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Set the amounts"><figcaption><p>Amount: same amount or random in range, applied to all addresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Set the amounts"><figcaption><p>Amount: uniform amount or a random range, applied to every address</p></figcaption></figure>
 
 ### 5. Send and confirm in your wallet
 
 Check the addresses and amounts (the amount list has to line up with the address list line by line), click send, and confirm the transaction in your wallet.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Fee and send"><figcaption><p>Fee section: check the total and the service fee, then send</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Fee and send"><figcaption><p>Fee: airdrop total, the 2 SUI service fee, and the send progress</p></figcaption></figure>
 
 ## Results and notes
 

@@ -24,14 +24,14 @@ description: 'TON 일괄 전송 전체 절차.'
 
 일괄 전송 페이지 [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send)를 열고 오른쪽 위 '지갑 연결'을 눌러 Tonkeeper를 선택하고 연결을 확인합니다.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>오른쪽 위 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>오른쪽 위 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 전송 대상 선택
 
 * **TON 네이티브 전송**: 토큰 주소를 비웁니다.
 * **다른 토큰(Jetton) 전송**: 토큰 마스터 컨트랙트 주소를 입력하면 페이지가 이름, 심볼, 소수점을 자동으로 읽습니다.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>토큰 주소를 비우면 TON 네이티브 전송</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>토큰 주소를 비우면 TON 네이티브 전송</p></figcaption></figure>
 
 ### 3. 수취 주소 입력
 
@@ -52,7 +52,7 @@ description: 'TON 일괄 전송 전체 절차.'
 
 두 열 위에 유효 건수가 표시되며 형식이 잘못된 주소나 금액이 없는 행은 빨간색으로 표시되므로 수정 후 계속하세요.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>주소·금액 행별 대응, 아래에 매칭 결과 미리보기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>주소·금액 행별 대응, 아래에 매칭 결과 미리보기</p></figcaption></figure>
 
 ### 5. 미리보기 확인 후 전송
 

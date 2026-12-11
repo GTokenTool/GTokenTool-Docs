@@ -26,7 +26,7 @@ GTokenTool の Sui トークン管理ページにはバーン機能が組み込�
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンを検索または選択
 
@@ -38,7 +38,7 @@ GTokenTool の Sui トークン管理ページにはバーン機能が組み込�
 
 上部の「トークンをバーン」タブをクリックし、「金額」に焼却するトークン数量を入力します。
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
 
 ### 4. 「バーン」をクリックしてウォレットで確認
 

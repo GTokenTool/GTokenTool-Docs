@@ -20,7 +20,7 @@ A taxa de serviço da plataforma é de **0.001 SOL por posição selecionada** (
 
 Abra a página: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Remoção de liquidez em lote vazia"><figcaption><p>Remoção em lote (posições 0 / taxa 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Remoção de liquidez em lote vazia"><figcaption><p>Remoção em lote (posições 0 / taxa 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Veja o resumo e a lista de posições
 

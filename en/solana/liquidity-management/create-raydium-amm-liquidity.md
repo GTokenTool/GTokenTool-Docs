@@ -4,7 +4,7 @@ description: "Create a Raydium AMM V4 pool in one flow: the OpenBook market is b
 
 # Create Raydium AMM liquidity (create a pool)
 
-GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **AMM V4**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), and this guide covers the **AMM V4** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: on mainnet, plan for roughly **0.80 SOL** in total beyond the quote liquidity you deposit (the automatic market creation included); on testnet it can reach about **1.65 SOL**, because Raydium charges more to create a pool. Raydium **AMM V4** is what the docs also call AMM V2/V4 or the standard pool; it is the same class of standard AMM.
+GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **AMM V4**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **AMM V4** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: on mainnet, plan for roughly **0.80 SOL** in total beyond the quote liquidity you deposit (the automatic market creation included); on testnet it can reach about **1.65 SOL**, because Raydium charges more to create a pool. Raydium **AMM V4** is what the docs also call AMM V2/V4 or the standard pool; it is the same class of standard AMM.
 
 ## Video tutorial
 
@@ -24,11 +24,11 @@ GTokenTool's **create liquidity pool** tool puts pool creation for several platf
 
 ### 1. Open the create liquidity page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 with no wallet connected"><figcaption><p>Create liquidity pool · Raydium AMM V4 (fee: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="Create liquidity pool with the Raydium AMM V4 tab selected"><figcaption><p>Create liquidity pool, Raydium · AMM V4 selected (fee: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Pick the pool type "AMM V4"
 

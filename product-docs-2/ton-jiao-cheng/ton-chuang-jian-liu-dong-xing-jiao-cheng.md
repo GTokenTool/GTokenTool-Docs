@@ -21,7 +21,7 @@ Phí dịch vụ nền tảng là **2 TON/thao tác ví**, Gas on-chain trả ri
 
 Mở trang: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Tạo thanh khoản"><figcaption><p>Trang tạo thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Tạo thanh khoản"><figcaption><p>Trang tạo thanh khoản</p></figcaption></figure>
 
 ### 2. Chuẩn bị ví
 
@@ -30,13 +30,13 @@ Mở trang: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.
 
 Nhập xong trang hiển thị địa chỉ ví và số dư TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Chuẩn bị ví"><figcaption><p>Kết nối ví hoặc nhập private key/cụm từ khôi phục bên dưới</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Chuẩn bị ví"><figcaption><p>Kết nối ví hoặc nhập private key/cụm từ khôi phục bên dưới</p></figcaption></figure>
 
 ### 3. Chọn DEX
 
 Trong 「Chọn DEX」xác nhận **STON.fi**. Hiện chỉ hỗ trợ STON.fi, các DEX khác đang được tích hợp.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Chọn DEX"><figcaption><p>Khung đỏ: chọn STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Chọn DEX"><figcaption><p>Khung đỏ: chọn STON.fi</p></figcaption></figure>
 
 ### 4. Đặt Token A và Token B
 
@@ -46,7 +46,7 @@ Trong 「Chọn DEX」xác nhận **STON.fi**. Hiện chỉ hỗ trợ STON.fi, 
 
 Tỷ lệ nạp lần đầu chính là giá khởi điểm của pool. Ví dụ nạp 100 TON và 10,000 token thì giá khởi điểm là 1 TON = 100 token.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Đặt Token A/B"><figcaption><p>Khung đỏ: chọn Token B, rồi điền số lượng hai bên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Đặt Token A/B"><figcaption><p>Khung đỏ: chọn Token B, rồi điền số lượng hai bên</p></figcaption></figure>
 
 ### 5. Kiểm tra trượt giá và phí
 
@@ -54,13 +54,13 @@ Tỷ lệ nạp lần đầu chính là giá khởi điểm của pool. Ví dụ
 * **Phí dịch vụ**: 2 TON mỗi thao tác ví, cộng Gas on-chain;
 * Xác nhận số dư TON và Jetton trong ví đủ.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Trượt giá và phí"><figcaption><p>Khung đỏ: trượt giá; bên dưới là giải thích phí dịch vụ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Trượt giá và phí"><figcaption><p>Khung đỏ: trượt giá; bên dưới là giải thích phí dịch vụ</p></figcaption></figure>
 
 ### 6. Tạo thanh khoản
 
 Nhấp 「Tạo thanh khoản」và xác nhận giao dịch trong ví. Chờ lên chuỗi xong, pool sẽ xuất hiện trên STON.fi và LP vào ví của bạn.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Nút tạo thanh khoản"><figcaption><p>Khung đỏ: tạo thanh khoản; kết nối ví và điền đủ thông tin thì nút mới dùng được</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Nút tạo thanh khoản"><figcaption><p>Khung đỏ: tạo thanh khoản; kết nối ví và điền đủ thông tin thì nút mới dùng được</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

@@ -19,7 +19,7 @@ Uniswap V3 は「集中流動性」を採用しています。指定した価格
 
 「Pool」→「+ New Position」をクリックし、2 つのトークンを選択します。
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>V3 ポジションを新規作成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>V3 ポジションを新規作成</p></figcaption></figure>
 
 ### 2. 手数料率を選択
 
@@ -29,35 +29,35 @@ Uniswap V3 は「集中流動性」を採用しています。指定した価格
 
 Min Price が最低価格、Max Price が最高価格、Current Price が現在の約定価格です。価格帯が狭いほど資金効率は高くなりますが、帯の外に出て手数料獲得が止まりやすくなります。
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>価格帯を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>価格帯を設定</p></figcaption></figure>
 
 ### 4. 数量を入力して承認
 
 あるトークンの流動性を初めて提供する場合は、先に承認が必要です。USDT の例では「Approve USDT」をクリックし、承認後に「Add」をクリックします。
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>承認して数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>承認して数量を入力</p></figcaption></figure>
 
 ### 5. 追加を確認
 
 もう一度「Add」をクリックして確認し、取引のオンチェーン反映を待ちます。成功するとプールページにポジションが表示されます。
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>流動性の追加を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>流動性の追加を確認</p></figcaption></figure>
 
 ### 6. ポジションの証明を確認
 
 「In range」をクリックすると、そのポジションを表す NFT を確認できます。ペア、手数料率、ID、価格帯が表示されます。
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>V3 ポジション NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>V3 ポジション NFT</p></figcaption></figure>
 
 ### 7. 流動性を削除
 
 プールページで「Remove Liquidity」をクリックし、撤去する数量を入力します。全額撤去する場合は `Max` を押してから「Remove」をクリックします。
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>流動性を削除</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>流動性を削除</p></figcaption></figure>
 
 もう一度確認し、オンチェーン反映を待ちます。撤去後もポジション NFT は残りますが、Uniswap 上では Inactive（非アクティブ）と表示されます。
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>削除を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>削除を確認</p></figcaption></figure>
 
 ## 結果と注意点
 

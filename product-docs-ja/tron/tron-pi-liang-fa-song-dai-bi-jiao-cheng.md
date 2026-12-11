@@ -23,14 +23,14 @@ GTokenTool の一括送金ツールは、**1 つのウォレット**から複数
 
 右上の「ウォレットを接続」をクリックして TronLink を承認し、ネットワークは「メインネット」のままにします。
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="ウォレットを接続"><figcaption><p>右上でネットワークを確認してウォレットを接続</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="ウォレットを接続"><figcaption><p>右上でネットワークを確認してウォレットを接続</p></figcaption></figure>
 
 ### 2. エアドロップする資産を選択
 
 * **トークンアドレスを空欄**：TRX ネイティブトークンを送信。
 * **TRC-20 コントラクトアドレスを入力**：そのトークンを送信。初回送信時は、今回のバッチ総額を一括コントラクトへ承認する必要があります。その後 1 回の呼び出しで、あなたの枠を 1 件ずつ送るため、アドレスごとに署名する必要はありません。
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="エアドロップ資産を選択"><figcaption><p>空欄なら TRX、コントラクトアドレスなら TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="エアドロップ資産を選択"><figcaption><p>空欄なら TRX、コントラクトアドレスなら TRC-20</p></figcaption></figure>
 
 ### 3. 受取名簿を準備
 
@@ -41,7 +41,7 @@ GTokenTool の一括送金ツールは、**1 つのウォレット**から複数
 
 ページに名簿テンプレートのダウンロードがあります。合計額を計算する前に、重複アドレスは自動で 1 件にまとめられ、ページに一覧表示されます。
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="受取名簿を準備"><figcaption><p>名簿を貼り付けるか CSV / TXT / XLSX をアップロード</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="受取名簿を準備"><figcaption><p>名簿を貼り付けるか CSV / TXT / XLSX をアップロード</p></figcaption></figure>
 
 ### 4. 金額を設定
 
@@ -52,7 +52,7 @@ GTokenTool の一括送金ツールは、**1 つのウォレット**から複数
 
 金額はトークンの小数桁に合わせる必要があります。
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="金額を設定"><figcaption><p>統一金額または範囲ランダム</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="金額を設定"><figcaption><p>統一金額または範囲ランダム</p></figcaption></figure>
 
 ### 5. プレビューと費用を確認
 
@@ -65,7 +65,7 @@ GTokenTool の一括送金ツールは、**1 つのウォレット**から複数
 
 名簿が 200 アドレスを超えると自動で連続バッチに分割され、各バッチで 30 TRX がかかります。
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="プレビューと費用を確認"><figcaption><p>ペアプレビューと費用を確認して「エアドロップを開始」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="プレビューと費用を確認"><figcaption><p>ペアプレビューと費用を確認して「エアドロップを開始」</p></figcaption></figure>
 
 ### 6. 署名して送信
 

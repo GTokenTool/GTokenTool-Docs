@@ -6,7 +6,7 @@ description: Close accounts and reclaim rent in bulk in the Batch import wallets
 
 Batch rent reclaim is the **same tool** as current-wallet rent reclaim, on a different tab. The batch entry point redirects to:
 
-[https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)
+[https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch)
 
 (`/walletManagement/batchRentRecovery` also redirects to the address above.)
 
@@ -27,11 +27,11 @@ In this mode you import private keys for many wallets and scan and close idle ac
 
 ### 1. Open batch mode
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)
+Open [https://sol.gtokentool.com/en/walletManagement/batchRentRecovery](https://sol.gtokentool.com/en/walletManagement/batchRentRecovery)
 
 Make sure you've landed on the **Batch import wallets** tab. The title still reads "Close accounts - reclaim Solana", and the subtitle describes closing idle accounts in bulk and getting the rent back.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Batch rent reclaim form"><figcaption><p>Batch import wallets: service fee, wallet import, and close all accounts</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Batch rent reclaim form"><figcaption><p>Imported wallets mode: service fee, Import Wallet, and Close All Accounts</p></figcaption></figure>
 
 You can also switch tabs from the [reclaim rent](solana-reclaim-rent.md) page.
 
@@ -39,7 +39,7 @@ You can also switch tabs from the [reclaim rent](solana-reclaim-rent.md) page.
 
 Click **Import wallet** and choose **Local wallet helper** or **Manual wallet import**. For a manual import, paste keys one per line or upload a file; duplicates are removed. You can tick **Also save to local wallet helper**.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Batch import dialog"><figcaption><p>Import wallet dialog (one private key per line)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Batch import dialog"><figcaption><p>The Import Wallet dialog, one private key per line</p></figcaption></figure>
 
 {% hint style="warning" %}
 Private keys only sign locally. After using a feature that takes your keys, switch to a new wallet soon; don't skip it because it's a hassle.
@@ -61,7 +61,7 @@ Turn on **Payer gas (recommended)** to have a well-funded wallet pay the GAS eac
 
 Check the summary (total accounts, reclaimable SOL, how many are selected, and so on), click **Reclaim**, and sign. When it finishes, click **Refresh wallets** to check the status.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Batch wallet list"><figcaption><p>Wallet list: address, account count, reclaimable SOL, and status</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Batch wallet list"><figcaption><p>Wallet List: address, account counts, available SOL, and status</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Closing a non-empty account burns its tokens or NFTs, and that can't be undone.

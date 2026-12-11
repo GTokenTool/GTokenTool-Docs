@@ -13,12 +13,12 @@ Batch transfers, wallet management, and the other tools you use every day. For s
 
 ### 1. Batch tools
 
-* Solana: [Batch send SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL), [batch send tokens](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token), [multi-sender](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer), [batch sweep](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+* Solana: [Batch send SOL](https://sol.gtokentool.com/en/batchTool/batchTransfer/SOL), [batch send tokens](https://sol.gtokentool.com/en/batchTool/batchTransfer/Token), [multi-sender](https://sol.gtokentool.com/en/batchTool/batchTransfer/ManyToManyTransfer), [batch sweep](https://sol.gtokentool.com/en/batchTool/gather)
 * BSC: [batch send tokens](https://www.gtokentool.com/sendertoken), [batch send NFTs](https://www.gtokentool.com/sendernft), [batch check wallet balances](https://www.gtokentool.com/batchCheckBalance), [batch sweep](https://robotv2.gtokentool.com/#/collect), [batch-generate wallets](https://robotv2.gtokentool.com/#/createwallet), [batch upload images](https://www.gtokentool.com/uploadImage), [increase holder addresses](https://www.gtokentool.com/increaseAddr)
 
 ### 2. Volume bot
 
-* Solana: [Jup volume bot](https://sol.gtokentool.com/zh-CN/market/jupMarket), [Raydium volume bot](https://sol.gtokentool.com/zh-CN/market/marketManagement), [Pump volume bot](https://sol.gtokentool.com/zh-CN/market/pumpMarket)
+* Solana: [Jup volume bot](https://sol.gtokentool.com/en/market/jupMarket), [Raydium volume bot](https://sol.gtokentool.com/en/market/marketManagement), [Pump volume bot](https://sol.gtokentool.com/en/market/pumpMarket)
 * [Volume bot for BSC and other chains](https://robotv2.gtokentool.com/#/marketbot)
 
 ### Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>

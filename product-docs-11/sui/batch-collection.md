@@ -27,7 +27,7 @@ Raccolta in blocco: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/ma
 
 In alto a destra controlla che la rete sia "Mainnet"; puoi anche arrivare qui dalle altre modalità nel pannello "Questo modulo" a destra.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Scegli il token e indica dove raccogliere
 
@@ -35,19 +35,19 @@ In alto a destra controlla che la rete sia "Mainnet"; puoi anche arrivare qui da
 * **Indirizzo di destinazione**: qui arrivano gli asset di tutti i portafogli;
 * **Quantità per portafoglio**: se la lasci vuota viene raccolto tutto; con SUI nativo il gas viene prima dedotto.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Impostazioni di raccolta"><figcaption><p>Impostazioni: token, indirizzo di destinazione e quantità per portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Impostazioni di raccolta"><figcaption><p>Impostazioni: token, indirizzo di destinazione e quantità per portafoglio</p></figcaption></figure>
 
 ### 3. Controlla la commissione
 
 La commissione si paga per portafoglio di origine (0,1 SUI ciascuno) e viaggia insieme alla transazione di raccolta di quel portafoglio. La pagina mostra il totale previsto; i portafogli senza saldo sufficiente, saltati o falliti non vengono addebitati.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Commissione di servizio"><figcaption><p>Commissione: 0,1 SUI per portafoglio di origine</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Commissione di servizio"><figcaption><p>Commissione: 0,1 SUI per portafoglio di origine</p></figcaption></figure>
 
 ### 4. Importa i portafogli di origine
 
 In "Importa portafogli di origine" incolla una chiave privata per riga, oppure carica un file; sono accettati formati `suiprivkey…`, Base64 e Hex. Le chiavi servono solo in memoria locale per firmare: non vengono caricate né salvate nella memoria del browser.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Importazione dei portafogli di origine"><figcaption><p>Portafogli di origine: le chiavi private si usano solo per la firma locale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Importazione dei portafogli di origine"><figcaption><p>Portafogli di origine: le chiavi private si usano solo per la firma locale</p></figcaption></figure>
 
 ### 5. Avvia la raccolta
 

@@ -20,7 +20,7 @@ Migrate wallet assets moves tokens and native coin from old wallets to a new add
 
 Put one private key per line in **Source wallet private keys**, and the new wallet address in **Destination address**. An address copied from the Binance withdrawal page pastes fine even without `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Source wallet private keys and destination address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Source wallet private keys and destination address</p></figcaption></figure>
 
 ### 2. Enable sponsored gas if you need it
 
@@ -35,7 +35,7 @@ If a source wallet holds only tokens and no native coin for gas, turn on **Spons
 
 Click **Scan assets** and the page lists each token with its balance, decimals, and service fee.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Review the asset list after scanning</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Review the asset list after scanning</p></figcaption></figure>
 
 ### 4. Review the list and migrate
 

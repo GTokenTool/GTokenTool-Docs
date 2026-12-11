@@ -38,9 +38,9 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 * **내부 마켓만 번들**: 생성 + 내부 마켓 매수만 하고 외부 마켓으로 넘어가지 않습니다.
 * **생성 후 외부 마켓 직행**: 내부 마켓을 다 채운 뒤 PancakeSwap 첫 매수를 이어가며 최소 3개 지갑(생성 1, 내부 1, 외부 1)이 필요합니다.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Flap 내부 마켓: 네트워크 확인 후 발행 방식 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Flap 내부 마켓: 네트워크 확인 후 발행 방식 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>발행 방식: 내부 마켓만 번들 / 생성 후 외부 마켓 직행</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>발행 방식: 내부 마켓만 번들 / 생성 후 외부 마켓 직행</p></figcaption></figure>
 
 ### 2. 지갑 준비
 
@@ -51,7 +51,7 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 
 첫 번째 지갑이 생성과 모든 서비스 요금을 담당하며 각 지갑에 약 0.001 BNB Gas를 남깁니다. 준비 후 '다음'을 누릅니다.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 지갑 준비: 생성 또는 가져오기, 첫 번째 지갑이 생성과 결제 담당</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 지갑 준비: 생성 또는 가져오기, 첫 번째 지갑이 생성과 결제 담당</p></figcaption></figure>
 
 ### 3. 토큰 정보 입력
 
@@ -64,7 +64,7 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 
 입력 후 '다음'이 활성화되며 이미지나 이름이 빠지면 위저드 상단에 부족한 항목이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 토큰 입력: 로고, 이름, 심볼, 설명, 기본 풀 코인, SNS 링크</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 토큰 입력: 로고, 이름, 심볼, 설명, 기본 풀 코인, SNS 링크</p></figcaption></figure>
 
 ### 4. 세금 설정(선택)
 
@@ -79,7 +79,7 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 
 페이지에 '현재 합계 x%'가 실시간 표시되며 100%일 때만 계속할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>세금 분배 네 항목 합계가 100%여야 함</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>세금 분배 네 항목 합계가 100%여야 함</p></figcaption></figure>
 
 ### 5. 금고 활성화(선택)
 
@@ -87,7 +87,7 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 
 순서: 금고 팩토리 선택(또는 주소 붙여 넣기) → '금고 파라미터 읽기' → 금고가 요구하는 필드 입력 → 다음 단계. 금고가 필요 없으면 체크하지 마세요.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>금고(Vault)는 선택 기능이며 세금과 BNB 기본 풀이 선행되어야 함</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>금고(Vault)는 선택 기능이며 세금과 BNB 기본 풀이 선행되어야 함</p></figcaption></figure>
 
 ### 6. 매수 설정
 
@@ -101,7 +101,7 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 
 첫 번째 지갑이 생성과 모든 서비스 요금을 담당하며 동시에 매수에 참여할 수도 있고, 나머지 지갑이 내부·외부 매수를 나눠 맡습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 매수 설정: 행별 금액 입력, 페이지가 수수료 집계</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 매수 설정: 행별 금액 입력, 페이지가 수수료 집계</p></figcaption></figure>
 
 ### 7. 검사 후 생성
 
@@ -113,11 +113,11 @@ description: 'Flap에서 토큰을 만들고 여러 지갑으로 같은 블록�
 
 **생성 확인**을 누르면 페이지가 로컬 서명 후 제출합니다. 플랫폼 서비스 요금, 토큰 생성, 각 지갑 매수가 함께 bundle로 들어갑니다. 성공하면 'x건 제출됨'과 이번에 생성한 토큰 컨트랙트 주소가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 검사 및 생성: 먼저 구성 검사, 그다음 생성 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 검사 및 생성: 먼저 구성 검사, 그다음 생성 확인</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>검사 통과: 거래를 보내지 않았고 비용도 차감되지 않음</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>검사 통과: 거래를 보내지 않았고 비용도 차감되지 않음</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>생성 성공: 토큰 주소와 완료 단계 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>생성 성공: 토큰 주소와 완료 단계 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

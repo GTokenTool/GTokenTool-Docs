@@ -22,21 +22,21 @@ Whether you can change it depends on the update authority: only tokens created w
 
 ### 1. Open the token update page and connect a wallet
 
-Open the token update page: [https://sol.gtokentool.com/zh-CN/Token/management/actions/update](https://sol.gtokentool.com/zh-CN/Token/management/actions/update)
+Open the token update page: [https://sol.gtokentool.com/en/Token/management/actions/update](https://sol.gtokentool.com/en/Token/management/actions/update)
 
 Connect your wallet and select **Main** as the network.
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Connecting a wallet and choosing Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Connect a wallet on Solana to continue, with Phantom detected</p></figcaption></figure>
 
 ### 2. Enter the token and check the update authority
 
 Enter the token address and the page loads the token's current details.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Entering a token to load its details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>Load the token address to fill Name and Symbol from the chain</p></figcaption></figure>
 
 If the connected wallet doesn't hold the update authority, the page shows at the bottom that changes aren't possible. Switch to a wallet that holds it. If the update authority was revoked, the token's info can't be changed at all.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>What it looks like without the authority</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>Update authority revoked blocks Save metadata changes</p></figcaption></figure>
 
 ### 3. Fill in the new token details
 

@@ -36,13 +36,13 @@ Jup 入口 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtoke
 
 詳細設定はデフォルトでオフです。マルチスレッド、複数トークン同時生成、トークンを手数料に、フラッシュローン、ラウンド数。このうち「トークンを手数料に」と「フラッシュローン」は、価格押し上げにはないサンドイッチ対策出来高生成の追加オプションです。詳細設定の説明は「任意機能をここにまとめてあり、デフォルトは折りたたみ。不要なら触らないでください」です。
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="サンドイッチ対策出来高生成：金額、実行パラメータ、トークンを手数料に、フラッシュローン"><figcaption><p>「サンドイッチ対策出来高生成」を選択。詳細設定に「トークンを手数料に」と「フラッシュローン」があり、デフォルトはオフ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="サンドイッチ対策出来高生成：金額、実行パラメータ、トークンを手数料に、フラッシュローン"><figcaption><p>「サンドイッチ対策出来高生成」を選択。詳細設定に「トークンを手数料に」と「フラッシュローン」があり、デフォルトはオフ</p></figcaption></figure>
 
 ### 3. 「開始」をクリックし、ページを開いたままにする
 
 「実行ログ」で「開始」をクリックし、終了時は「停止」をクリックします。トークン未選択時は「現在価格」が $ NaN と表示される場合があります。右側に「費用: 0.001 SOL」と表示されます。実行中は現在のページを開いたままにしてください。本文には実行結果のスクリーンショットはありません。
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>「開始」をクリック。費用は 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>「開始」をクリック。費用は 0.001 SOL</p></figcaption></figure>
 
 ## 結果と注意点
 

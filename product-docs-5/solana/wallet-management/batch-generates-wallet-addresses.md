@@ -26,7 +26,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWa
 
 No canto superior direito, confirme o idioma e a rede **Solana Mainnet**. A página avisa que a geração das carteiras acontece no seu próprio computador.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Formulário de geração de carteiras em lote"><figcaption><p>Gerar endereços SOL em lote (quantidade / gerar / exportar Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Formulário de geração de carteiras em lote"><figcaption><p>Gerar endereços SOL em lote (quantidade / gerar / exportar Excel)</p></figcaption></figure>
 
 ### 2. Informe a quantidade e gere
 

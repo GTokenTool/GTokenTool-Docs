@@ -22,36 +22,36 @@ The platform fee is **1 SUI per transaction**. Cetus's own pool creation fee and
 
 ### 1. Open create liquidity and connect your wallet
 
-Create liquidity: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool)
+Create liquidity: [https://sui.gtokentool.com/en/LiquidityManagement/createPool](https://sui.gtokentool.com/en/LiquidityManagement/createPool)
 
 Check that the network in the top right is **Mainnet**, then click **Connect wallet**. Sui Wallet (Slush) is recommended.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Confirm Mainnet in the top right and click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connect wallet in the top right"><figcaption><p>Main network and Connect in the top right</p></figcaption></figure>
 
 ### 2. Choose the base token and quote token
 
 * **Base token**: the token you issued or want to pair (picked from your wallet tokens after connecting).
 * **Quote token**: open the quote token dropdown and choose SUI, USDC, or USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Choose the token pair"><figcaption><p>Token pair: base token and quote token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Choose the token pair"><figcaption><p>Token pair: base token and quote token</p></figcaption></figure>
 
 ### 3. Set the initial price
 
 **Opening price** is how many quote tokens one base token is worth. For example, `0.001` prices 1 base token at 0.001 quote tokens.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Set the initial price"><figcaption><p>Opening price: how many quote tokens one base token is worth</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Set the initial price"><figcaption><p>Opening price: how many quote tokens one base token is worth</p></figcaption></figure>
 
 ### 4. Enter the deposit amount
 
 Enter the amount of quote token; the base token amount is calculated from the initial price. You can also use the 20% / 50% / 80% / 100% shortcuts.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Enter the deposit amount"><figcaption><p>Deposit amount: enter the quote token amount and the base token amount is filled in for you</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Enter the deposit amount"><figcaption><p>Liquidity amounts: enter the quote token amount, with the 20% / 50% / 80% / 100% shortcuts</p></figcaption></figure>
 
 ### 5. Click Create and sign
 
 Check the token pair, initial price, and amounts, plus the **Fee 1 SUI** shown on the page. Then click create and confirm the transaction in your wallet to pay the pool creation fee.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Create and fee"><figcaption><p>Check the 1 SUI fee, then click the button and sign in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Create and fee"><figcaption><p>The Create button with the 1 SUI fee below it</p></figcaption></figure>
 
 ## Results and notes
 

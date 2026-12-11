@@ -22,7 +22,7 @@ Hoje a publicação é gratuita; domínio personalizado você compra e configura
 
 Abra a página de publicação e conecte a carteira; quando o endereço aparece no canto superior direito, a “carteira proprietária” mostra esse endereço, e todas as gravações e publicações passam a ser assinadas por ela.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>À esquerda você preenche, à direita o preview em tempo real</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>À esquerda você preenche, à direita o preview em tempo real</p></figcaption></figure>
 
 ### 2. Preencha os dados do projeto
 
@@ -32,7 +32,7 @@ Preencha em ordem o nome do projeto, o endereço do contrato (opcional), a rede,
 
 Em “template”, clique em um dos modelos e, em “tema”, escolha a paleta. A lista de checagem à direita verifica na hora template, copy, nome do projeto, conformidade e SEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 templates e 3 temas, troca com um clique</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 templates e 3 temas, troca com um clique</p></figcaption></figure>
 
 ### 4. Ajuste copy, SEO e contato
 
@@ -44,7 +44,7 @@ Em “publicação”, confirme o prefixo do subdomínio; se quiser usar domíni
 
 Clique em “publicar site” (ou antes em “salvar rascunho”) e assine na carteira. Só publique com a checagem toda verde; depois de publicar, o endereço é `{prefixo}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Subdomínio, domínio personalizado e o botão de publicar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Subdomínio, domínio personalizado e o botão de publicar</p></figcaption></figure>
 
 ## Resultado e cuidados
 

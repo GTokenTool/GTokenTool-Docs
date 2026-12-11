@@ -31,7 +31,7 @@ Abra a [área FOUR](https://www.gtokentool.com/bundle) e, em “Informações do
 
 Confirme que a prévia à esquerda carrega, preencha nome, símbolo e descrição, e siga o [tutorial de criar token na FOUR e comprar em bundle](four-create-and-buy.md) para concluir a criação.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Cole o link static.four.meme na URL do logo da área FOUR</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Cole o link static.four.meme na URL do logo da área FOUR</p></figcaption></figure>
 
 ## Resultado e cuidados
 

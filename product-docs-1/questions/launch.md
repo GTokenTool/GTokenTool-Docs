@@ -22,7 +22,7 @@ description: 로고 등록, 풀 추가, 락업, 시가총액 운영 그리고 �
 
 * 일부 지갑은 토큰을 바로 표시하지 않으므로 사용자 정의 토큰 추가로 직접 추가해야 합니다.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 발행 후 소스를 공개하고 컨트랙트 코드를 검증하려면 어떻게 하나요?
 
@@ -60,7 +60,7 @@ description: 로고 등록, 풀 추가, 락업, 시가총액 운영 그리고 �
 * **데이터 연동:**&#xC77C;부 플랫폼(PancakeSwap, Trust 지갑 등)은 CMC, CG 데이터를 연동합니다.
 * 로고 등록은 그룹 관리자 [@xuxugege](https://t.me/xuxugege)에게 문의하세요.
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. 토큰 가격이 표시되지 않는 이유는 무엇인가요?
 

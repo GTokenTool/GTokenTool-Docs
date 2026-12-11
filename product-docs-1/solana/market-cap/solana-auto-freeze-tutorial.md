@@ -23,13 +23,13 @@ description: '사용자 지정 규칙으로 토큰 매수 주문을 모니터링
 
 오른쪽 위 **Connect**를 눌러 지갑을 연결하고 **Solana Mainnet**인지 확인합니다.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="자동 동결 페이지, 오른쪽 위 Connect와 Solana Mainnet"><figcaption><p>자동 동결 페이지 진입, 지갑 연결 및 Solana Mainnet 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="자동 동결 페이지, 오른쪽 위 Connect와 Solana Mainnet"><figcaption><p>자동 동결 페이지 진입, 지갑 연결 및 Solana Mainnet 확인</p></figcaption></figure>
 
 ### 2. 모니터링 모드 선택
 
 '모니터링 설정'에서 모드를 선택합니다. 기본은 '일대다 모니터링'이며 지갑 하나만 선택해 모든 선택 토큰을 감시합니다. '다대다 모니터링'은 지갑과 토큰이 대응하며 1번 지갑이 1번 토큰, 순서대로입니다. 모든 토큰이 서명 지갑 하나를 공유하면 '일대다', 토큰마다 독립 지갑이 필요하면 '다대다'를 선택합니다.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="모니터링 설정: 일대다, 자동 동결, 자동 모니터링 등록, 고급 설정"><figcaption><p>기본 '일대다 모니터링'. 자동 동결과 자동 모니터링 등록은 기본 꺼짐</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="모니터링 설정: 일대다, 자동 동결, 자동 모니터링 등록, 고급 설정"><figcaption><p>기본 '일대다 모니터링'. 자동 동결과 자동 모니터링 등록은 기본 꺼짐</p></figcaption></figure>
 
 ### 3. 필요에 따라 '자동 동결'과 '자동 모니터링 등록' 켜기
 
@@ -45,19 +45,19 @@ description: '사용자 지정 규칙으로 토큰 매수 주문을 모니터링
 
 **Telegram 알림:**&#xC774; 페이지는 기본 꺼짐입니다. 켜면 '그룹 ID'가 나타나고 자리 표시자는 'Telegram 그룹 ID 입력'입니다. 그룹 ID 획득과 알림 봇 초대는 [자동 동결 알림 설정 튜토리얼](set-up-auto-freeze-broadcasts-tutorial.md)을 참고하세요.
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="켠 뒤의 Telegram 알림과 그룹 ID"><figcaption><p>이 페이지는 Telegram 알림 기본 꺼짐, 켠 뒤 '그룹 ID' 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="켠 뒤의 Telegram 알림과 그룹 ID"><figcaption><p>이 페이지는 Telegram 알림 기본 꺼짐, 켠 뒤 '그룹 ID' 입력</p></figcaption></figure>
 
 **발동 조건:**&#xAE30;본은 전체 발동입니다. '매수 주문 크기로 필터'는 기본 꺼짐이며 켜면 'SOL 매수 수량 ≥'과 'TOKEN 매수 수량 ≥'가 나타나고 자리 표시자는 '이 조건을 설정하지 않으려면 비워 두세요'입니다. 여기에는 USDC 필드가 없습니다.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="매수 주문 크기로 필터: SOL 매수 수량과 TOKEN 매수 수량"><figcaption><p>'매수 주문 크기로 필터'를 켜면 SOL 또는 TOKEN 매수 수량으로 조건 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="매수 주문 크기로 필터: SOL 매수 수량과 TOKEN 매수 수량"><figcaption><p>'매수 주문 크기로 필터'를 켜면 SOL 또는 TOKEN 매수 수량으로 조건 설정</p></figcaption></figure>
 
 **동결 화이트리스트:**&#xCD94;가한 화이트리스트 주소는 동결되지 않습니다. 켜고 '한 줄에 지갑 주소 하나'로 입력합니다.
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="동결 화이트리스트, 한 줄에 지갑 주소 하나"><figcaption><p>동결 화이트리스트: 한 줄에 지갑 주소 하나</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="동결 화이트리스트, 한 줄에 지갑 주소 하나"><figcaption><p>동결 화이트리스트: 한 줄에 지갑 주소 하나</p></figcaption></figure>
 
 **DEX 선택 / 유동성 풀 라우트:**&#xAE30;본값 PumpFun Swap, 드롭다운 옵션은 현재 Raydium CLMM과 PumpFun Swap입니다. 페이지 '설명'에는 '현재 Raydium CLMM의 USDC 유동성 풀 추가와 추적을 지원하며 추적 지갑에 충분한 SOL과 토큰, 소량 USDC가 있어야 합니다', '토큰을 보충하려면 먼저 추적을 끄세요. 끄기에 실패하면 웹페이지를 새로고침하세요'라고 적혀 있습니다. 드롭다운에는 PumpFun Swap이 있지만 설명에는 현재 Raydium CLMM만 적혀 있으므로 실제 모니터링할 풀에 맞춰 DEX를 선택하고 '설명'도 함께 확인하세요.
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="DEX 선택 드롭다운: Raydium CLMM과 PumpFun Swap"><figcaption><p>DEX 선택은 Raydium CLMM과 PumpFun Swap, 기본 PumpFun Swap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="DEX 선택 드롭다운: Raydium CLMM과 PumpFun Swap"><figcaption><p>DEX 선택은 Raydium CLMM과 PumpFun Swap, 기본 PumpFun Swap</p></figcaption></figure>
 
 ### 5. 토큰 큐에 토큰 추가
 
@@ -65,7 +65,7 @@ description: '사용자 지정 규칙으로 토큰 매수 주문을 모니터링
 
 '토큰 추가' 또는 '+ 토큰 추가'를 누르면 카피셀 페이지와 같은 '토큰 모니터링 추가' 창이 뜹니다. 토큰 주소를 한 줄에 하나 입력하고 하단에 중복 제거 후 주소 수가 표시되며 '비우기' 또는 '확인'을 선택합니다.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="토큰 모니터링 추가 창"><figcaption><p>토큰 큐에 토큰 추가, 한 줄에 주소 하나</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="토큰 모니터링 추가 창"><figcaption><p>토큰 큐에 토큰 추가, 한 줄에 주소 하나</p></figcaption></figure>
 
 토큰을 보충하려면 먼저 추적을 끄세요. 끄기에 실패하면 웹페이지를 새로고침하세요.
 
@@ -75,7 +75,7 @@ description: '사용자 지정 규칙으로 토큰 매수 주문을 모니터링
 
 일대다 모드에서는 모든 선택 토큰이 서명 지갑 하나를 공유합니다. 다대다 모드에서는 1번 지갑이 1번 토큰에 대응하고 지갑 체크 수가 선택 토큰 수를 넘을 수 없으며 토큰을 해제하면 초과된 지갑이 자동으로 체크 해제됩니다.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="동결 실행 지갑 빈 상태"><figcaption><p>동결 실행 지갑 가져오기. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="동결 실행 지갑 빈 상태"><figcaption><p>동결 실행 지갑 가져오기. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
 
 ### 7. '선택 실행'을 누르고 페이지 열어 두기
 
@@ -83,7 +83,7 @@ description: '사용자 지정 규칙으로 토큰 매수 주문을 모니터링
 
 실행 로그는 이벤트가 없으면 시작 후 포착된 매수 주문과 결과를 볼 수 있다고 안내합니다. '로그 비우기'로 기록을 지울 수 있으며 로그 아래에 '요금: 5%'가 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="토큰 큐와 실행 로그, 요금 5%"><figcaption><p>토큰 큐에서 '선택 실행', 실행 로그에서 결과 확인. 하단 요금 5%</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="토큰 큐와 실행 로그, 요금 5%"><figcaption><p>토큰 큐에서 '선택 실행', 실행 로그에서 결과 확인. 하단 요금 5%</p></figcaption></figure>
 
 Telegram 알림을 켰다면 그룹에도 알림이 도착합니다. 아래 그림은 메시지 형식 참고용이며 이번 작업 결과가 아닙니다.
 

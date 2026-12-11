@@ -22,19 +22,19 @@ Meteora는 Solana의 유동성 인프라(동적 풀, DLMM 등)를 제공합니�
 
 1. Meteora 앱 [https://app.meteora.ag](https://app.meteora.ag)을 엽니다(풀 유형 입구는 공식 내비게이션 기준). Create Pool / 풀 생성을 찾습니다.
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Create Pool을 선택하고 프로젝트에 맞는 풀 유형(변동 풀 / 스테이블 풀 등)을 고릅니다. 일부 밈 옵션은 유동성을 영구 잠글 수 있으므로 설명을 꼼꼼히 읽으세요.
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Base(본인 토큰)와 Quote(SOL/USDC 등)를 선택하고 초기 수량을 입력해 가격을 정합니다.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. 지갑 확인 후 풀 페이지로 들어가 Deposit / Withdraw / Swap으로 관리할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### 풀 제거
 

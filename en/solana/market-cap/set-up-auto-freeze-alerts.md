@@ -33,11 +33,11 @@ In the same group, add <mark style="color:purple;">@OfflineTxBot</mark>. After t
 
 ### 3. Turn on notifications on the auto-freeze page and enter the group ID
 
-Open the auto-freeze page: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentool.com/zh-CN/market/autoFreeze)
+Open the auto-freeze page: [https://sol.gtokentool.com/en/market/autoFreeze](https://sol.gtokentool.com/en/market/autoFreeze)
 
 In **Monitor settings**, open **Advanced settings** (optional, collapsed by default). On this page **Telegram notifications** is off by default, so switch it on, then enter the group ID you copied in **Group ID**; the placeholder reads "Enter your Telegram group ID".
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Turn on Telegram notifications and enter the group ID"><figcaption><p>Telegram notifications is off by default on the auto-freeze page; switch it on and enter the group ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Turn on Telegram alerts and enter the group ID"><figcaption><p>Telegram alerts is off by default on the Auto Freeze page; switch it on and enter the group ID</p></figcaption></figure>
 
 Auto-freeze and Telegram alerts are two separate switches: you can send alerts only, run auto-freeze only, or turn on both. Once it is set up, keep the page open. The screenshot below shows an older alert format; it is only there to show the message structure and is not the result of these steps.
 

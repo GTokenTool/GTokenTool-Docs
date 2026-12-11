@@ -18,7 +18,7 @@ Tonkeeper는 TON 생태계에서 가장 많이 쓰는 지갑 중 하나로 브�
 
 위 스토어 링크를 열고 'Chrome에 추가'를 클릭합니다.
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 팝업이 뜨면 '확장 프로그램 추가'를 클릭합니다.
 

@@ -22,7 +22,7 @@ description: トークンを指定したウォレットアドレスへ直接購�
 
 右上の **Connect** をクリックしてウォレットを接続し、ネットワークが **Solana Mainnet**、言語が中国語であることを確認します。本文のスクリーンショットはすべてウォレット未接続の空状態です。
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="ターゲット購入ページ。右上は Connect と Solana Mainnet"><figcaption><p>ターゲット購入ページに入り、ウォレットを接続して Solana Mainnet を確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="ターゲット購入ページ。右上は Connect と Solana Mainnet"><figcaption><p>ターゲット購入ページに入り、ウォレットを接続して Solana Mainnet を確認</p></figcaption></figure>
 
 ### 2. 「購入トークン」を入力し、支払いトークンと DEX を選択
 
@@ -34,9 +34,9 @@ description: トークンを指定したウォレットアドレスへ直接購�
 
 ページ内説明には、スリッページは 10%（1000 bps）固定とあります。このページに変更可能なスリッページ入力欄はありません。
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="支払いトークンと DEX 選択。ドロップダウン前半"><figcaption><p>支払いトークンはデフォルト SOL。DEX 選択はデフォルト Raydium CLMM。前半は Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、Pump 公式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="支払いトークンと DEX 選択。ドロップダウン前半"><figcaption><p>支払いトークンはデフォルト SOL。DEX 選択はデフォルト Raydium CLMM。前半は Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、Pump 公式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="DEX 選択ドロップダウン後半"><figcaption><p>後半は PumpFun Swap、BoopFun、Moonit、Meteora (Believe)、Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="DEX 選択ドロップダウン後半"><figcaption><p>後半は PumpFun Swap、BoopFun、Moonit、Meteora (Believe)、Orca</p></figcaption></figure>
 
 ### 3. 資金ウォレットをインポート
 
@@ -46,23 +46,23 @@ description: トークンを指定したウォレットアドレスへ直接購�
 
 すべての費用は資金ウォレットが支払います。購入 1 回の 0.001 SOL サービス料、ネットワーク費、受取アドレスにトークンアカウントがない場合のレントです。
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="資金ウォレット：秘密鍵、未インポート、ウォレットを読み込む"><figcaption><p>資金ウォレットは「秘密鍵」でインポート。未インポート時は「未インポート」、「ウォレットを読み込む」は使用不可</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="資金ウォレット：秘密鍵、未インポート、ウォレットを読み込む"><figcaption><p>資金ウォレットは「秘密鍵」でインポート。未インポート時は「未インポート」、「ウォレットを読み込む」は使用不可</p></figcaption></figure>
 
 ### 4. トークンを購入するウォレットアドレスを入力
 
 「03 購入パラメータ」の「トークンを購入するウォレットアドレス」に受取アドレスを入力します。プレースホルダーは「1 行に 1 つのウォレットアドレス」です。下に「1 行に 1 つのウォレットアドレス · 重複排除後のアドレス数」が表示され、空状態は 0 です。
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="トークンを購入するウォレットアドレス、空状態"><figcaption><p>1 行に 1 つの受取アドレスを入力。重複排除後のアドレス数が下に表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="トークンを購入するウォレットアドレス、空状態"><figcaption><p>1 行に 1 つの受取アドレスを入力。重複排除後のアドレス数が下に表示</p></figcaption></figure>
 
 ### 5. 購入金額を設定
 
 デフォルトでは「購入金額 · ランダム」がオフで、単一の「購入金額」は 0.00001 SOL（固定値）です。実際の必要に応じて金額を変更してください。これだけ少額を買いたい場合を除き、ページのデフォルト値をそのまま使わないでください。
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="デフォルトの固定購入金額 0.00001 SOL"><figcaption><p>デフォルトでは「購入金額 · ランダム」がオフ、「購入金額」は 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="デフォルトの固定購入金額 0.00001 SOL"><figcaption><p>デフォルトでは「購入金額 · ランダム」がオフ、「購入金額」は 0.00001 SOL</p></figcaption></figure>
 
 ランダム金額が必要な場合は「購入金額 · ランダム」をオンにし、「最小」と「最大」を入力します。ページ内説明には、ランダム金額は 1 回だけ抽選され、このラウンドでは各アドレスが同じ数値を使うとあります。正確な数量が必要なら固定金額を使ってください。
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="購入金額 · ランダムをオンにした最小と最大"><figcaption><p>「購入金額 · ランダム」をオンにし、最小と最大を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="購入金額 · ランダムをオンにした最小と最大"><figcaption><p>「購入金額 · ランダム」をオンにし、最小と最大を入力</p></figcaption></figure>
 
 ### 6. 「開始」をクリックして実行ログを確認
 
@@ -70,7 +70,7 @@ description: トークンを指定したウォレットアドレスへ直接購�
 
 「開始」をクリックすると、アドレスを順番に 1 つずつ購入します。最後のアドレスまで進むと自動停止し、ページ内説明には途中停止もできるとあります。ある行が失敗するとログに記録され、次のアドレスへ進みます。タスクが終わるまで現在のページを開いたままにしてください。本文には実行結果のスクリーンショットはありません。
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="実行パラメータ：開始、費用 0.001 SOL、空の実行ログ"><figcaption><p>「開始」をクリック。費用は 0.001 SOL。実行ログは空状態では説明文を表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="実行パラメータ：開始、費用 0.001 SOL、空の実行ログ"><figcaption><p>「開始」をクリック。費用は 0.001 SOL。実行ログは空状態では説明文を表示</p></figcaption></figure>
 
 ## 結果と注意点
 

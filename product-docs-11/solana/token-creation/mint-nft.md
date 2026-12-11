@@ -28,13 +28,13 @@ Apri la pagina di creazione: [https://sol.gtokentool.com/zh-CN/Token/createToken
 
 Clicca "Connetti portafoglio", conferma nel portafoglio e scegli il nodo **Main** (mainnet). Gli screenshot qui sotto sono fatti in testnet: per creare davvero l'NFT scegli Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Connessione del portafoglio e scelta della mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della mainnet</p></figcaption></figure>
 
 ### 2. Scegli la modalità NFT e compila i dati
 
 Seleziona "NFT" in "Modalità token": la pagina passa ai campi dedicati. Carica l'immagine dell'NFT e compila:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Scelta della modalità NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Scelta della modalità NFT</p></figcaption></figure>
 
 **Nome dell'NFT**: il nome, fino a 32 caratteri.
 
@@ -46,7 +46,7 @@ Seleziona "NFT" in "Modalità token": la pagina passa ai campi dedicati. Carica 
 
 Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi contatti`" e compila solo i campi che ti servono.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Aggiunta dei contatti</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Aggiunta dei contatti</p></figcaption></figure>
 
 **Sito web**: l'indirizzo del sito del progetto.
 
@@ -60,7 +60,7 @@ Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi 
 
 Aprendo le opzioni avanzate decidi se rinunciare, già in creazione, alle seguenti autorità:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Impostazione delle autorità</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Impostazione delle autorità</p></figcaption></figure>
 
 * **Rinuncia all'autorità di aggiornamento**: dopo la rinuncia non puoi più modificare i metadati dell'NFT (nome, simbolo, immagine e così via).
 * **Rinuncia all'autorità di congelamento**: dopo la rinuncia non puoi più congelare i token nei portafogli dei possessori.
@@ -70,7 +70,7 @@ Aprendo le opzioni avanzate decidi se rinunciare, già in creazione, alle seguen
 
 Controllati tutti i dati, clicca "`Confirm`". Il portafoglio mostra la richiesta di conferma della transazione: clicca "`Confirm`" anche lì per pagare le commissioni e completare la creazione.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Conferma nel portafoglio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Conferma nel portafoglio</p></figcaption></figure>
 
 ### 6. Controlla i dati dell'NFT
 

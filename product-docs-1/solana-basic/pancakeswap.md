@@ -20,47 +20,47 @@ PancakeSwap은 BSC에서 가장 많이 쓰는 DEX입니다. 이 글은 V2 표준
 
 PancakeSwap([https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc))에 접속해 오른쪽 위에서 지갑을 연결합니다.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>PancakeSwap 열기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>PancakeSwap 열기</p></figcaption></figure>
 
 MetaMask를 선택하고 지갑에서 확인합니다.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>지갑 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>지갑 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>연결 성공</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>연결 성공</p></figcaption></figure>
 
 ### 2. 유동성 페이지를 열고 V2 선택
 
 메뉴에서 'Earn' → 'Farm / Liquidity'를 찾거나 [유동성 포지션 페이지](https://pancakeswap.finance/liquidity/positions)를 바로 엽니다.
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>유동성으로 이동</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>유동성으로 이동</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>유동성 포지션 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>유동성 포지션 페이지</p></figcaption></figure>
 
 '유동성 추가'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>유동성 추가</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>유동성 추가</p></figcaption></figure>
 
 ### 3. 거래 쌍 선택
 
 두 토큰을 선택합니다. 보통 왼쪽에 BNB나 USDT, 오른쪽에 본인 토큰을 넣습니다.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>거래 쌍 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>거래 쌍 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>본인 토큰 검색</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>본인 토큰 검색</p></figcaption></figure>
 
 거래 쌍을 고른 뒤 반드시 'V2 유동성 추가'를 선택하세요. V3는 표준 코인에만 적합하며 메커니즘이 있는 토큰은 V2에 넣어야 합니다.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>V2 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>V2 선택</p></figcaption></figure>
 
 ### 4. 수량 입력, 승인, 추가
 
 계획에 따라 양쪽 토큰 수량을 입력합니다. 두 수량의 비율이 초기 가격입니다. 예를 들어 1000 USDT + 토큰 1000개면 상장 가격은 1U입니다.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>양쪽 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>양쪽 수량 입력</p></figcaption></figure>
 
 USDT와 본인 토큰을 차례로 승인합니다.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>토큰 승인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>토큰 승인</p></figcaption></figure>
 
 승인 후 '추가'를 누르고 지갑에서 확인합니다. 완료 후 유동성 페이지로 돌아가면 풀 정보가 보입니다.
 
@@ -70,25 +70,25 @@ USDT와 본인 토큰을 차례로 승인합니다.
 
 유동성 페이지에서 본인 포지션을 찾아 '이 쌍 관리'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>포지션 관리</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>포지션 관리</p></figcaption></figure>
 
 '제거'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>유동성 제거</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>유동성 제거</p></figcaption></figure>
 
 제거 비율을 선택합니다. 50%는 절반, `최대`는 100%입니다.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>제거 비율 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>제거 비율 선택</p></figcaption></figure>
 
 승인을 누르고 지갑에서 승인합니다.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>승인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>승인</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
 
 다시 '제거'를 누르고 거래를 단계별로 확인하면 유동성이 빠져나옵니다. 유동성 페이지로 돌아가면 포지션이 사라집니다.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>제거 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>제거 확인</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>온체인 반영 대기</p></figcaption></figure>
 

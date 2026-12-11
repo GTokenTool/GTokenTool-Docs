@@ -21,11 +21,11 @@ NFT 생성은 온체인에 ERC-721 컬렉션을 배포하는 것입니다. 컬�
 
 [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56)을 열고 지갑을 연결합니다. 현재 네트워크에 NFT 컬렉션 팩토리가 배포되어 있어야 하며 페이지가 지원 여부를 바로 알려 줍니다.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>NFT 컬렉션 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>NFT 컬렉션 정보 입력</p></figcaption></figure>
 
 ### 2. 컬렉션 정보 입력
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>이름, 심볼, 수량, 소유권 주소, 커버 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>이름, 심볼, 수량, 소유권 주소, 커버 입력</p></figcaption></figure>
 
 * **NFT 이름**: 컬렉션 이름. 예: `G Token Pass`.
 * **NFT 심볼**: 컬렉션 기호. 예: `GTP`.
@@ -40,7 +40,7 @@ NFT 생성은 온체인에 ERC-721 컬렉션을 배포하는 것입니다. 컬�
 
 배포 비용을 확인하고 `NFT 생성`을 누른 뒤 지갑에서 비용과 Gas를 지불합니다. 성공하면 페이지에 NFT 컨트랙트 주소가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>배포 비용 확인 후 'NFT 생성' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>배포 비용 확인 후 'NFT 생성' 클릭</p></figcaption></figure>
 
 ## 결과와 주의사항
 

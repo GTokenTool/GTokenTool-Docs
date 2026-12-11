@@ -31,7 +31,7 @@ Abra: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](http
 
 Confirme que você caiu na aba “importar carteiras em lote”: o título continua “fechar contas e recuperar Solana” e o subtítulo fala em fechar contas ociosas em lote e resgatar o aluguel.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Formulário de recuperação de aluguel em lote"><figcaption><p>Importar carteiras em lote: taxa, importação e fechamento de todas as contas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Formulário de recuperação de aluguel em lote"><figcaption><p>Importar carteiras em lote: taxa, importação e fechamento de todas as contas</p></figcaption></figure>
 
 Também dá para chegar aqui trocando de aba na página de [recuperação de aluguel](rent-withdrawal.md).
 
@@ -39,7 +39,7 @@ Também dá para chegar aqui trocando de aba na página de [recuperação de alu
 
 Clique em “Importar carteira” e escolha “assistente de carteiras local” ou “importação manual”. Na manual, cole uma chave privada por linha ou envie um arquivo; o sistema remove duplicadas. Você pode marcar “salvar também no assistente de carteiras local”.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Pop-up de importação em lote"><figcaption><p>Pop-up de importação (uma chave privada por linha)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Pop-up de importação em lote"><figcaption><p>Pop-up de importação (uma chave privada por linha)</p></figcaption></figure>
 
 {% hint style="warning" %}
 A chave privada só assina localmente. Depois de usar funções que envolvem chave privada, troque de carteira; não deixe a segurança de lado por preguiça.
@@ -61,7 +61,7 @@ Em “Endereço de recebimento” você manda o SOL recuperado para um endereço
 
 Confira o resumo (total de contas, SOL a resgatar, quantidade selecionada) e clique em “Recuperar”; depois assine. Terminada a operação, clique em “Atualizar carteiras” para ver o status.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Lista de carteiras em lote"><figcaption><p>Lista de carteiras: endereço, contas, SOL a resgatar e status</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Lista de carteiras em lote"><figcaption><p>Lista de carteiras: endereço, contas, SOL a resgatar e status</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Fechar conta com saldo destrói tokens/NFT, sem possibilidade de desfazer.

@@ -31,7 +31,7 @@ Four.meme 페이지는 개편될 수 있으므로 시크릿 창에서 직접 열
 
 왼쪽 미리보기 이미지가 정상 표시되는지 확인한 뒤 토큰 이름, 심볼, 설명을 입력하고 [FOUR 토큰 생성 및 번들 매수 튜토리얼](four-create-and-buy.md)에 따라 생성을 완료합니다.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>static.four.meme 이미지 링크를 Four 전용의 Logo URL에 붙여 넣기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>static.four.meme 이미지 링크를 Four 전용의 Logo URL에 붙여 넣기</p></figcaption></figure>
 
 ## 결과와 주의사항
 

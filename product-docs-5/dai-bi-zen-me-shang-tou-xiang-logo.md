@@ -20,7 +20,7 @@ Por isso, para o token exibir logo, é preciso enviar um pedido separado a cada 
 
 No Ave, o logo, as informações da moeda e os links de redes sociais são pedidos juntos, e hoje dá para resolver pagando.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Ícone exibido no Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Ícone exibido no Ave</p></figcaption></figure>
 
 | Item | Descrição |
 | --- | --- |
@@ -36,7 +36,7 @@ No Ave, o logo, as informações da moeda e os links de redes sociais são pedid
 
 O logo na carteira TP é pedido pela página oficial deles no GitHub, seguindo o processo deles; não se resolve só pagando. O passo a passo está nesta documentação: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo na carteira TP</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo na carteira TP</p></figcaption></figure>
 
 | Item | Descrição |
 | --- | --- |
@@ -54,7 +54,7 @@ O logo na carteira Bitget (antiga carteira BK) normalmente é pedido pelo site n
 
 Link do pedido: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo na BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Logo na BK</p></figcaption></figure>
 
 | Item | Descrição |
 | --- | --- |
@@ -83,7 +83,7 @@ O logo na carteira Web3 da OKX é pedido principalmente pelo explorer da OKLink.
 
 O logo no explorer é o ícone pedido no explorer da rede em que o token foi emitido. Por exemplo, se você emitiu o token na BNB Chain, dá para pedir ícone, site e outros dados no explorer da BNB Chain.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>Página do token no explorer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>Página do token no explorer</p></figcaption></figure>
 
 | Item | Descrição |
 | --- | --- |
@@ -98,7 +98,7 @@ O logo no explorer é o ícone pedido no explorer da rede em que o token foi emi
 
 CoinMarketCap (CMC) e CoinGecko (CG) são as agregadoras de dados mais conhecidas do mercado cripto. Se o token aparece em CMC e CG, normalmente isso indica algum reconhecimento do projeto e ajuda no marketing.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Página do token na CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Página do token na CoinMarketCap</p></figcaption></figure>
 
 | Item | Descrição |
 | --- | --- |

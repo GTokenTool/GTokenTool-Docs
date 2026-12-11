@@ -29,7 +29,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtok
 
 Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và **Solana Mainnet**, bấm 「Connect」.
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Biểu mẫu tạo khóa khi chưa có dữ liệu"><figcaption><p>Tạo khóa (chưa kết nối / phí: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Biểu mẫu tạo khóa khi chưa có dữ liệu"><figcaption><p>Tạo khóa (chưa kết nối / phí: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Chọn token hoặc LP
 
@@ -55,7 +55,7 @@ Xác nhận dòng phí **Phí: 0.02 SOL** rồi gửi, thanh toán phí dịch v
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Danh sách quản lý khóa khi chưa có dữ liệu"><figcaption><p>Quản lý khóa (hãy kết nối ví / phí: miễn phí)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Danh sách quản lý khóa khi chưa có dữ liệu"><figcaption><p>Quản lý khóa (hãy kết nối ví / phí: miễn phí)</p></figcaption></figure>
 
 Đổi sang ví khác sẽ không thấy cùng danh sách bản ghi. Xem và lọc **miễn phí**; trạng thái thường là đang khóa / có thể nhận / đã nhận.
 

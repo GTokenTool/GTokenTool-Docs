@@ -21,13 +21,13 @@ description: 既存の STON.fi プールに流動性を追加し、プール比�
 
 開きます：[https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="流動性の追加"><figcaption><p>流動性追加ページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="流動性の追加"><figcaption><p>流動性追加ページ</p></figcaption></figure>
 
 ### 2. 取引ペアを選択
 
 「取引ペアを選択」で対象トークンと基軸トークンを確認し、対応する STON.fi プールを選びます。
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="取引ペアを選択"><figcaption><p>赤枠：TON / USD₮ などの取引ペアを確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="取引ペアを選択"><figcaption><p>赤枠：TON / USD₮ などの取引ペアを確認</p></figcaption></figure>
 
 ### 3. 投入数量を設定
 
@@ -38,19 +38,19 @@ description: 既存の STON.fi プールに流動性を追加し、プール比�
 
 追加後は LP シェアに応じて LP トークンを取得します。
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="投入数量を設定"><figcaption><p>赤枠：TON または USD₮ の片側に数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="投入数量を設定"><figcaption><p>赤枠：TON または USD₮ の片側に数量を入力</p></figcaption></figure>
 
 ### 4. 取引プレビューを確認
 
 右側の「取引プレビュー」に、今回投入する両側の数量、推定取得 LP、追加後の LP 比率、スリッページ、サービス料、ネットワーク Gas が表示されます。
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="取引プレビュー"><figcaption><p>取引プレビュー：投入数量、推定 LP、スリッページ、サービス料</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="取引プレビュー"><figcaption><p>取引プレビュー：投入数量、推定 LP、スリッページ、サービス料</p></figcaption></figure>
 
 ### 5. 流動性を追加
 
 「流動性を追加」をクリックし、ウォレットで取引を確認します。オンチェーン完了を待つと LP がウォレットへ入り、プール両側の準備高が同期して増えます。
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="流動性を追加ボタン"><figcaption><p>赤枠：ウォレット接続後に「流動性を追加」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="流動性を追加ボタン"><figcaption><p>赤枠：ウォレット接続後に「流動性を追加」</p></figcaption></figure>
 
 ## 結果と注意点
 

@@ -19,11 +19,11 @@ The service fee is **0.0001 SOL per relay address**. There's also a base network
 
 ### 1. Open relay transfer and choose where the payment comes from
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer)
+Open [https://sol.gtokentool.com/en/walletManagement/relayTransfer](https://sol.gtokentool.com/en/walletManagement/relayTransfer)
 
 The paying wallet can be a **wallet** or a **private key**. Connect or import it, then click **Refresh**.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Payment source"><figcaption><p>Payment source: wallet or private key, with the transfer path on the right</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Payment source"><figcaption><p>Payment wallet: Wallet or Private Key, with the transfer route on the right</p></figcaption></figure>
 
 ### 2. Enter the amount, the number of hops, and the final recipient
 
@@ -33,13 +33,13 @@ The paying wallet can be a **wallet** or a **private key**. Connect or import it
 
 Below that, the page shows the estimated gas loss, the estimated service fee, and the estimated arriving amount. Make sure what arrives is enough; too small an amount can fail.
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Transfer parameters"><figcaption><p>Amount, final recipient wallet, and hops</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Transfer parameters"><figcaption><p>Transfer amount, destination wallet, and transfer count</p></figcaption></figure>
 
 ### 3. Set the Jito tip and transaction rollback (optional)
 
 The tip can be the default 0.0001, fast 0.0003, faster 0.0008, or custom. **Transaction rollback** is off by default; with it on, failed transactions cost no gas, but you pay a higher Jito bundle tip (the page notes around 0.0008 SOL or more in practice), so it's usually best left off.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Advanced settings"><figcaption><p>Transaction rollback and Jito tip</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Advanced settings"><figcaption><p>Transaction rollback and the bribe tip presets</p></figcaption></figure>
 
 ### 4. Generate the relay wallets and save the mnemonic
 
@@ -49,15 +49,15 @@ Click **Generate relay wallet**. The tool builds the relay path **locally**.
 Download or write down the relay wallet mnemonic offline as soon as it's generated. The mnemonic is the private key. If you carry on without saving it and something interrupts the run, funds can be stranded at a relay address and are hard to recover. **Already have a mnemonic? Restore task** picks the run back up.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Generate relay wallets"><figcaption><p>Generate relay wallets; Restore task continues an interrupted run</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Generate relay wallets"><figcaption><p>Generate relay wallets, with Restore the task below it</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Restore an interrupted task"><figcaption><p>Restore an interrupted task: paste 12 or 24 words</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Restore an interrupted task"><figcaption><p>Restore interrupted task: paste 12 or 24 words, then Read task</p></figcaption></figure>
 
 ### 5. Check the path and start the transfer
 
 The path reads: start → N relay addresses → destination. Once you've confirmed the mnemonic is saved and the recipient is right, start the transfer and sign in your wallet. The fee line reads **0.0001 SOL per address**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Transfer path and fee estimate"><figcaption><p>Transfer path and fee estimate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Transfer route and cost estimate"><figcaption><p>Transfer route and cost estimate, with the fee line below</p></figcaption></figure>
 
 {% hint style="info" %}
 This tool runs locally. Keep the relay mnemonic offline; the platform won't hold it for you.

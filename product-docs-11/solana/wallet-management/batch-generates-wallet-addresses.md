@@ -26,7 +26,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](http
 
 In alto a destra verifica la lingua e la rete **Solana Mainnet**. La pagina ricorda che la generazione avviene interamente sul tuo computer.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Modulo di generazione portafogli in blocco"><figcaption><p>Generare indirizzi Solana in blocco (quantità / genera portafogli / esporta Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Modulo di generazione portafogli in blocco"><figcaption><p>Generare indirizzi Solana in blocco (quantità / genera portafogli / esporta Excel)</p></figcaption></figure>
 
 ### 2. Indica la quantità e genera
 

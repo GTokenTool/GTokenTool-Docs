@@ -24,11 +24,11 @@ The service fee is **0.0005 SOL per address**, counted on the addresses actually
 
 ### 1. Open the batch sweep page
 
-Open [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+Open [https://sol.gtokentool.com/en/batchTool/gather](https://sol.gtokentool.com/en/batchTool/gather)
 
 Pick **Solana Mainnet** in the top right and click **Connect** if you want to connect a wallet.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Top of the batch sweep page"><figcaption><p>Batch sweep: destination settings and wallet list</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Top of the Wallet Sweeper page"><figcaption><p>Wallet Sweeper: collection settings, notes and the wallet list</p></figcaption></figure>
 
 ### 2. Set the destination and the token
 
@@ -42,15 +42,15 @@ Click **Import wallet** in the wallet list. You can choose:
 * **Local wallet helper**: use wallets already saved on this device
 * **Manual import**: paste or upload private keys, one per line
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Import wallet menu"><figcaption><p>Where to import wallets</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Import Wallet menu"><figcaption><p>The Import Wallet menu: Local Wallet Assistant or Manually Import Wallet</p></figcaption></figure>
 
 The first time you import manually, the page shows a security notice: keys are used locally for signing only and are never saved by the platform. A browser environment still carries risk, so use dedicated small wallets and check that you're on the official site.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Import security notice"><figcaption><p>The security notice shown before importing</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Safety notice before importing private keys"><figcaption><p>The safety notice shown before importing private keys</p></figcaption></figure>
 
 In the import dialog, paste the keys or upload a file, choose whether to also save them to the local wallet helper, then confirm the import.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Manual wallet import dialog"><figcaption><p>Manual wallet import</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Manual wallet import dialog"><figcaption><p>The Import Wallet dialog for pasting private keys one per line</p></figcaption></figure>
 
 After importing, the list shows addresses and SOL balances. Use **Refresh** to update balances and delete to drop wallets you don't need.
 
@@ -62,9 +62,9 @@ Under **Collection mode**, pick one option (the modes conflict, so don't set two
 * **Collect amount**: send a fixed amount from each wallet
 * **Keep balance**: leave a set amount in each wallet and send the rest
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Collection mode, send all"><figcaption><p>Collection mode: send all</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Select Collection Method, Send All switched on"><figcaption><p>Select Collection Method: Send All switched on</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Collection mode, fixed amount or keep balance"><figcaption><p>Collection mode: collect amount / keep balance (fee 0.0005 SOL per address)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Select Collection Method, Collection Amount switched on"><figcaption><p>Select Collection Method: Collection Amount switched on, with the amount each wallet sends (fee 0.0005 SOL per address)</p></figcaption></figure>
 
 ### 5. Select wallets and run the collection
 

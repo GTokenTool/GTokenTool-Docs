@@ -28,13 +28,13 @@ GTokenTool の NFT 作成機能は、Solana 上で NFT（非代替性トーク�
 
 「ウォレットを接続」をクリックし、ウォレットで接続を確認して、ネットワークノードで **Main**（メインネット）を選択します。下図はテストネットでの例です。実際の作成では Main を選んでください。
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>ウォレットを接続してメインネットを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>ウォレットを接続してメインネットを選択</p></figcaption></figure>
 
 ### 2. NFT モードを選び、NFT 情報を入力
 
 「トークンモード」で「NFT」を選ぶと、ページが NFT 用の入力項目に切り替わります。NFT 画像をアップロードしたら、以下を入力します。
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>NFT モードを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT モードを選択</p></figcaption></figure>
 
 **NFT 名称**：NFT の名称。最大 32 文字。
 
@@ -46,7 +46,7 @@ GTokenTool の NFT 作成機能は、Solana 上で NFT（非代替性トーク�
 
 プロジェクトの SNS リンクを表示する場合は「`連絡先を追加`」をオンにし、必要な項目を入力します。
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>連絡先を追加</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>連絡先を追加</p></figcaption></figure>
 
 **公式サイト**：プロジェクトの公式サイトリンク。
 
@@ -60,7 +60,7 @@ GTokenTool の NFT 作成機能は、Solana 上で NFT（非代替性トーク�
 
 詳細オプションを開くと、作成時に以下の権限を放棄するか決められます。
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>権限設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>権限設定</p></figcaption></figure>
 
 * **更新権限を放棄**：放棄後は NFT のメタデータ（名称、シンボル、画像など）を変更できなくなります。
 * **凍結権限を放棄**：放棄後は保有者ウォレット内のトークンを凍結できなくなります。
@@ -70,7 +70,7 @@ GTokenTool の NFT 作成機能は、Solana 上で NFT（非代替性トーク�
 
 すべての情報を確認し、「`Confirm`」をクリックします。ウォレットに取引確認が表示されるので、「`Confirm`」をクリックして費用を支払えば作成完了です。
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
 
 ### 6. NFT 情報を確認
 

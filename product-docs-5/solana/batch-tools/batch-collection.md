@@ -28,7 +28,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.
 
 No canto superior direito, escolha **Solana Mainnet** e clique em “Connect” para conectar a carteira, se quiser.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Parte superior da página de coleta em lote"><figcaption><p>Coleta em lote: destino e lista de carteiras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Parte superior da página de coleta em lote"><figcaption><p>Coleta em lote: destino e lista de carteiras</p></figcaption></figure>
 
 ### 2. Informe o destino e o token a coletar
 
@@ -42,15 +42,15 @@ Na lista de carteiras, clique em “Importar carteira”. As opções são:
 * **Assistente de carteiras local**: usa as carteiras já salvas nesta máquina
 * **Importação manual**: cola ou envia as chaves privadas (uma por linha)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menu de importação de carteiras"><figcaption><p>Entrada para importar carteiras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menu de importação de carteiras"><figcaption><p>Entrada para importar carteiras</p></figcaption></figure>
 
 Na primeira importação manual, a página mostra um aviso de segurança: a chave privada é usada apenas para assinar localmente e não é guardada pela plataforma; ambientes Web3 ainda têm risco, então prefira carteiras dedicadas com pouco saldo e confirme que está no site oficial.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Aviso de segurança da importação"><figcaption><p>Aviso de segurança antes de importar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Aviso de segurança da importação"><figcaption><p>Aviso de segurança antes de importar</p></figcaption></figure>
 
 No pop-up de importação, cole as chaves privadas ou envie um arquivo, marque se quer salvá-las também no assistente local e confirme.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Pop-up de importação manual de carteiras"><figcaption><p>Importação manual de carteiras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Pop-up de importação manual de carteiras"><figcaption><p>Importação manual de carteiras</p></figcaption></figure>
 
 Depois da importação, a lista mostra endereço, saldo em SOL e outras informações. Use “Atualizar” para atualizar saldos e a exclusão para tirar carteiras que não quer usar.
 
@@ -62,9 +62,9 @@ Em “Escolher modo de coleta”, marque uma das opções (sem combinar modos co
 * **Coletar quantidade**: cada carteira envia uma quantidade fixa
 * **Manter saldo**: cada carteira guarda uma quantidade definida e envia o resto
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Modo de coleta enviar tudo"><figcaption><p>Modo de coleta: enviar tudo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Modo de coleta enviar tudo"><figcaption><p>Modo de coleta: enviar tudo</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Modo de coleta com quantidade fixa ou saldo mantido"><figcaption><p>Modo de coleta: quantidade fixa / manter saldo (taxa de 0.0005 SOL por endereço)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Modo de coleta com quantidade fixa ou saldo mantido"><figcaption><p>Modo de coleta: quantidade fixa / manter saldo (taxa de 0.0005 SOL por endereço)</p></figcaption></figure>
 
 ### 5. Selecione as carteiras e execute
 

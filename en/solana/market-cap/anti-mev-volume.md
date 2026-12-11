@@ -6,7 +6,7 @@ description: The anti-MEV volume mode on the Volume page, including token as fee
 
 Anti-MEV volume is a mode on the **Volume** page, not a separate URL. Choosing the token pair, importing wallets, setting the execution interval, and reading the log work the same way as in [Volume bot tutorial](jup-volume-bot.md). This guide only covers the extra fields this mode adds.
 
-You can start from the Jup entry [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) or the [Raydium entry](raydium-volume-bot.md), then select anti-MEV volume in **Mode**.
+You can start from the Jup entry [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket) or the [Raydium entry](raydium-volume-bot.md), then select anti-MEV volume in **Mode**.
 
 ## Video demo
 
@@ -24,7 +24,7 @@ You can start from the Jup entry [https://sol.gtokentool.com/zh-CN/market/jupMar
 
 ### 1. Open volume and set the token, DEX, and wallets
 
-Open [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) (default DEX PumpFun AMM), or use the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
+Open [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket) (default DEX PumpFun AMM), or use the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
 
 Pick the target and base token in **Token pair**, pick the matching pool in **DEX selection**, then click **Import wallet** in **Wallet list**. Screenshots and the full walkthrough for these steps are in the main tutorial.
 
@@ -36,13 +36,13 @@ The page notes that you can lower GAS when running anti-MEV volume, and raise it
 
 Advanced settings are off by default: multi-threaded, multiple tokens in one run, token as fee, flash loan, rounds. **Token as fee** and **Flash loan** are the two options anti-MEV volume adds over pump. The advanced settings note reads: "All the optional features live here, collapsed by default; leave it alone unless you need it."
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Anti-MEV volume mode: amount, execution parameters, token as fee, and flash loan"><figcaption><p>Select anti-MEV volume. Token as fee and flash loan appear in advanced settings, off by default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Snipe protection mode with Advanced Settings expanded"><figcaption><p><strong>Snipe protection</strong> is the mode this guide calls anti-MEV volume. <strong>Amount</strong> (03) is <strong>Fixed</strong> 0.01 SOL like Buy, and the expanded <strong>Advanced Settings</strong> (05) holds <strong>Multithreading</strong>, <strong>Multi-token mode</strong>, <strong>Pay the fee with the token</strong>, <strong>Flash Loan</strong> and <strong>Rounds</strong>, all off by default</p></figcaption></figure>
 
 ### 3. Click **Start** and keep the page open
 
 In **Run log**, click **Start**, and click **Stop** when you are done. Before a token is selected, **Current price** may show $ NaN. The right side shows "Fee: 0.001 SOL". Keep the page open while it runs. This guide has no screenshots of run results.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Run log: Start, Stop, fee 0.001 SOL"><figcaption><p>Click Start. The fee is 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Run Log with the pool check result and fee 0.001 SOL"><figcaption><p><strong>Run Log</strong> after <strong>Check Pool</strong>: the check result with <strong>Current Price</strong>, and <strong>Fee: 0.001 SOL</strong> on the right</p></figcaption></figure>
 
 ## Results and notes
 

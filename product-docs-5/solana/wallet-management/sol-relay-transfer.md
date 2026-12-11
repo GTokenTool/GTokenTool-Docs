@@ -23,7 +23,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer
 
 A carteira pagadora pode vir de “carteira” ou de “chave privada”. Depois de conectar ou importar, clique em “Atualizar”.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Origem do pagamento"><figcaption><p>Origem do pagamento: carteira ou chave privada; à direita, a rota</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Origem do pagamento"><figcaption><p>Origem do pagamento: carteira ou chave privada; à direita, a rota</p></figcaption></figure>
 
 ### 2. Informe o valor, o número de saltos e o destino final
 
@@ -33,13 +33,13 @@ A carteira pagadora pode vir de “carteira” ou de “chave privada”. Depois
 
 Abaixo aparecem o GAS estimado, a taxa de serviço estimada e o valor estimado que chega. Garanta que esse valor final seja suficiente (valores muito pequenos podem fazer a operação falhar).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Parâmetros da transferência"><figcaption><p>Valor, carteira de destino final e número de transferências</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Parâmetros da transferência"><figcaption><p>Valor, carteira de destino final e número de transferências</p></figcaption></figure>
 
 ### 3. Ajuste a gorjeta Jito e o rollback da transação (opcional)
 
 A gorjeta pode ser 0.0001 (padrão), 0.0003, 0.0008 ou um valor próprio. “Rollback da transação” vem desligado; ligado, uma falha não cobra Gas, mas exige uma gorjeta de bundle Jito mais alta (a página relata algo acima de 0.0008 SOL na prática). Em geral, não vale a pena ativar.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Configurações avançadas"><figcaption><p>Rollback da transação e gorjeta</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Configurações avançadas"><figcaption><p>Rollback da transação e gorjeta</p></figcaption></figure>
 
 ### 4. Gere as carteiras intermediárias e salve a seed phrase
 
@@ -49,15 +49,15 @@ Clique em “Gerar carteiras intermediárias”. A ferramenta monta a rota **loc
 Assim que gerar, baixe e guarde a seed phrase das carteiras intermediárias offline. Seed phrase é o mesmo que chave privada. Se você seguir sem salvar e a operação for interrompida, o dinheiro pode ficar preso nos endereços intermediários e ser difícil de recuperar. Também dá para usar “já tem a seed phrase? retomar tarefa” para continuar depois de uma interrupção.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Gerar carteiras intermediárias"><figcaption><p>Geração das carteiras intermediárias; “retomar tarefa” continua uma transferência interrompida</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Gerar carteiras intermediárias"><figcaption><p>Geração das carteiras intermediárias; “retomar tarefa” continua uma transferência interrompida</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Retomar tarefa interrompida"><figcaption><p>Retomar tarefa interrompida: cole as 12/24 palavras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Retomar tarefa interrompida"><figcaption><p>Retomar tarefa interrompida: cole as 12/24 palavras</p></figcaption></figure>
 
 ### 5. Confirme a rota e comece a transferência
 
 A rota aparece assim: origem → N endereços intermediários → destino. Confirme de novo que a seed phrase está salva e que o destino está certo, dispare a transferência e assine na carteira. Linha de taxa: **0.0001 SOL por endereço**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Rota e estimativa de taxa"><figcaption><p>Rota da transferência e estimativa de taxa</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Rota e estimativa de taxa"><figcaption><p>Rota da transferência e estimativa de taxa</p></figcaption></figure>
 
 {% hint style="info" %}
 A ferramenta roda no seu dispositivo. Guarde offline a seed phrase intermediária; a plataforma não guarda por você.

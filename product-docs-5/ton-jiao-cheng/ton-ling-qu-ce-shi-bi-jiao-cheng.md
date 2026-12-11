@@ -18,7 +18,7 @@ O TON de testnet serve apenas para testar emissão, envio em lote e outras opera
 
 Acesse [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) e clique em «`Enviar mensagem`».
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Clique em começar no Telegram
 

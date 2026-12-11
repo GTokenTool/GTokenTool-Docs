@@ -16,13 +16,13 @@ description: >-
 
 Go to the Tonraffles website: [https://tonraffles.app/lock](https://tonraffles.app/lock) and click `Connect Wallet` in the top right.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption><p>The Tonraffles Lock page, with Connect Wallet in the top right</p></figcaption></figure>
 
 A wallet picker appears. If you have Tonkeeper installed, choose Tonkeeper; if you use another wallet extension, choose that one instead.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption><p>Connect your TON wallet: the QR code, with the available wallets listed under it</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption><p>The Keeper screen: scan the QR code, or choose Browser Extension or Desktop</p></figcaption></figure>
 
 Once the wallet is connected, your address appears in the top right.
 
@@ -32,11 +32,11 @@ Once the wallet is connected, your address appears in the top right.
 
 Click `Add lock` in the middle of the page.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption><p>The Add lock button under the Lock heading</p></figcaption></figure>
 
 ### 3. Fill in the lock details
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption><p>Create your lock: token or LP address, Title, Amount, Lock until (UTC time) and the fee note</p></figcaption></figure>
 
 **Token or LP Token Address:** the contract address of whatever you are locking.
 

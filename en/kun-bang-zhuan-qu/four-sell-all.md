@@ -21,7 +21,7 @@ Go to `https://www.gtokentool.com/FourSell?chainId=56` and check that the networ
 
 You do not **connect a wallet** on this page. You add the wallets by importing private keys or generating them, and the keys stay on your machine.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page; check that the top right says BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Sell All page: BNB Chain in the top right, with Token address, Slippage, and the DEX buttons</p></figcaption></figure>
 
 ### 2. Enter the token address and select FOUR.MEME
 
@@ -31,7 +31,7 @@ Then click **FOUR.MEME** under **DEX**. The page checks whether the token has a 
 
 If it says "This token has graduated from FOUR.MEME", the bonding curve is closed; pick **SWAP(V2)** or **SWAP(V3)** instead.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Enter the token address, select FOUR.MEME, and confirm the pool is available</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Token address entered with its name, symbol, and decimals; DEX set to FOUR.MEME and the page reads "Pool found on FOUR.MEME"</p></figcaption></figure>
 
 ### 3. Set slippage
 
@@ -48,7 +48,7 @@ Click **Generate wallets** or **Import wallets** to open the wallet manager.
 
 Close the dialog when you are done and the wallets appear in the table below. Keep a little BNB in every wallet for gas, at least 0.001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Wallet manager: import private keys or generate new wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Wallet manager (import / generate / export): paste private keys one per line, or generate new wallets</p></figcaption></figure>
 
 ### 5. Enter a sell amount for each row
 
@@ -60,7 +60,7 @@ In the **Sell amount (ticker)** column, enter the amount each wallet should sell
 
 **Total sell** above the table adds up every wallet's amount, so check that the total is right.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Three wallets with their own sell amounts; the service fee is totaled by tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Three wallets with their own Sell amount (ORCLB) rows; the Sell total (ORCLB) line adds them up</p></figcaption></figure>
 
 ### 6. Click **Sell all**
 
@@ -74,7 +74,7 @@ After you click **Sell all**, the page runs these in order:
 
 On success, **Status** changes to **On-chain** and the page lists every transaction in the bundle: each wallet's approval and sell, plus the service fee paid by wallet 1. Click **Block explorer** next to any hash to look it up.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Sold: approvals, sells, and the service fee are all on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Status: Confirmed — "All 7 transactions in this bundle are on chain", each with a Block explorer link</p></figcaption></figure>
 
 ## Results and notes
 

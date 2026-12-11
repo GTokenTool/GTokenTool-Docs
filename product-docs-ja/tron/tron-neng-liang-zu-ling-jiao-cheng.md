@@ -19,7 +19,7 @@ GTokenTool のエネルギー レンタルツールは、時間単位で TRON �
 
 ページに現在の市場エネルギー価格、最小 / 最大注文量、対応期間が表示されます。
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="エネルギー レンタル注文"><figcaption><p>レンタル量と期間を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="エネルギー レンタル注文"><figcaption><p>レンタル量と期間を入力</p></figcaption></figure>
 
 ### 2. ウォレットを接続
 
@@ -39,7 +39,7 @@ GTokenTool のエネルギー レンタルツールは、時間単位で TRON �
 
 例：100,000 エネルギーを 1 時間借りると、ページの見積もりは約 **8.75 TRX** で、通常の TRC-20 送金 3 回分の見込みです。
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="エネルギーの見積もり"><figcaption><p>注文情報、支払額、推定送金可能回数</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="エネルギーの見積もり"><figcaption><p>注文情報、支払額、推定送金可能回数</p></figcaption></figure>
 
 ### 6. 支払って着金を確認
 

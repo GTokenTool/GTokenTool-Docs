@@ -23,11 +23,11 @@ Orca è uno dei DEX principali su Solana. Puoi creare il pool nell'interfaccia u
 
 1. Apri la sezione liquidità/pool di [https://www.orca.so](https://www.orca.so) (la vecchia documentazione citava `orca.so/create-pool`) e collega il portafoglio. Compila i dati del token:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Scegli coppia e tipo di pool e inserisci quantità o fascia di prezzo.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Conferma la transazione e salva i dati della posizione. La ritrovi in Liquidità / Portfolio:
 

@@ -21,9 +21,9 @@ Uniswap is the most used decentralized exchange on Ethereum. This guide follows 
 
 Once it loads, click connect in the top right.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Opening Uniswap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Open the Create Pool page and click Connect</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>Connecting a wallet</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>Pick your wallet from the connect window</p></figcaption></figure>
 
 ### 2. Choose V2
 
@@ -41,7 +41,7 @@ Enter the amounts of both tokens as the page prompts; the system works out the o
 
 Click **Review**, check everything, click **Create**, then confirm the transaction in your wallet.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>Entering amounts</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt=""><figcaption><p>Enter the ETH amount; the USDT side fills in from the pool ratio</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Confirm in your wallet</p></figcaption></figure>
 

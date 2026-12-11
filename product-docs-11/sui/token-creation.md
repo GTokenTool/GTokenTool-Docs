@@ -27,7 +27,7 @@ Crea il token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.
 
 Una volta in pagina, controlla in alto a destra che la rete sia **Mainnet**, clicca "Collega portafoglio" e autorizza l'estensione che compare. Se la connessione va a buon fine, in alto a destra vedi l'indirizzo del portafoglio.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Compila le informazioni di base
 
@@ -38,7 +38,7 @@ Nella sezione "Informazioni di base" ci sono quattro campi:
 * **Decimali:** consigliati 9; con 9 decimali la supply massima è 10.000.000.000.
 * **Quantità iniziale:** solo numeri interi, viene coniata interamente sul portafoglio collegato.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Compilazione delle informazioni di base"><figcaption><p>Informazioni di base: nome, simbolo, decimali e quantità iniziale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Compilazione delle informazioni di base"><figcaption><p>Informazioni di base: nome, simbolo, decimali e quantità iniziale</p></figcaption></figure>
 
 ### 3. Carica logo e descrizione (facoltativo)
 
@@ -52,13 +52,13 @@ Le "Opzioni" cambiano le capacità del contratto on-chain e dopo l'emissione non
 * **Blacklist:** dopo l'emissione puoi inserire indirizzi nella blacklist da "Gestione token → Blocca".
 * **Suffisso personalizzato:** il suffisso entra nel nome del modulo del contratto e ammette solo lettere minuscole.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Opzioni"><figcaption><p>Opzioni: blacklist e suffisso personalizzato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Opzioni"><figcaption><p>Opzioni: blacklist e suffisso personalizzato</p></figcaption></figure>
 
 ### 5. Controlla e firma l'emissione
 
 Verifica che "Costo di deploy: **10 SUI**" sia corretto (il gas di rete è a parte), clicca "Emetti" e conferma nel portafoglio l'autorizzazione e il pagamento:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Pulsante di emissione e costi"><figcaption><p>Area di emissione: costo di deploy 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Pulsante di emissione e costi"><figcaption><p>Area di emissione: costo di deploy 10 SUI</p></figcaption></figure>
 
 A deploy completato trovi transazione e informazioni del token su [Sui Explorer](https://suiscan.xyz/):
 

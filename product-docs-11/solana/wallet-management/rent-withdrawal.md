@@ -27,7 +27,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](https://s
 
 Scegli **Solana Mainnet** e clicca "Connect". La scheda attiva è "Portafoglio attuale".
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Recupero rent sul portafoglio attuale"><figcaption><p>Chiudi conti e recupera SOL (portafoglio attuale)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Recupero rent sul portafoglio attuale"><figcaption><p>Chiudi conti e recupera SOL (portafoglio attuale)</p></figcaption></figure>
 
 ### 2. Leggi l'avviso di sicurezza e filtra i conti
 
@@ -38,7 +38,7 @@ Apri subito "Avviso di sicurezza: leggilo prima":
 3. L'importo recuperato dipende dal conto che viene chiuso, non da quanti token contiene (con 1 o con 100.000 token il rent è identico).
 4. L'importo stimato può differire leggermente da quello reale: fa fede l'esecuzione.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Avviso di sicurezza"><figcaption><p>Finestra con l'avviso di sicurezza</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Avviso di sicurezza"><figcaption><p>Finestra con l'avviso di sicurezza</p></figcaption></figure>
 
 Puoi filtrare per "Tutti / Conti vuoti" e poi usare "Seleziona tutto" o spuntare le singole voci. Attivando "Recupera anche i conti vuoti" chiudi in una volta anche quelli vuoti.
 
@@ -46,7 +46,7 @@ Puoi filtrare per "Tutti / Conti vuoti" e poi usare "Seleziona tutto" o spuntare
 
 Controllati il totale previsto e il numero di conti da chiudere, avvia il recupero con il pulsante della pagina e conferma nel portafoglio. La riga dei costi ricorda che la commissione di servizio di questa operazione è del 5%.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Elenco dei token e recupero dei conti vuoti"><figcaption><p>Elenco dei token e interruttore "Recupera anche i conti vuoti"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Elenco dei token e recupero dei conti vuoti"><figcaption><p>Elenco dei token e interruttore "Recupera anche i conti vuoti"</p></figcaption></figure>
 
 {% hint style="danger" %}
 Una volta bruciati, i token di un conto non vuoto non si recuperano. Ricontrolla che nell'elenco non ci siano token o NFT ancora di valore.
@@ -56,7 +56,7 @@ Una volta bruciati, i token di un conto non vuoto non si recuperano. Ricontrolla
 
 Passa alla scheda "Importa portafogli in blocco" (l'URL diventa `rentRecovery?mode=batch`); il flusso è nella guida dedicata. Puoi anche entrare dall'[ingresso in blocco](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery), che porta alla modalità in blocco della stessa pagina.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Scheda Importa portafogli in blocco"><figcaption><p>La modalità "Importa portafogli in blocco" della stessa pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Scheda Importa portafogli in blocco"><figcaption><p>La modalità "Importa portafogli in blocco" della stessa pagina</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

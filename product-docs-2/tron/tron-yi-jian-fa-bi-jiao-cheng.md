@@ -23,7 +23,7 @@ Mở trang: [https://tron.gtokentool.com/createToken](https://tron.gtokentool.co
 
 Trước tiên kiểm tra góc phải trên xem mạng là 「Mạng chính thức」, rồi nhấp 「Kết nối ví」, chọn TronLink trong cửa sổ ví và cấp quyền. Khối 「Phương án năng lượng」ở đầu trang hiển thị năng lượng và băng thông của địa chỉ hiện tại; không có năng lượng cũng không cần stake trước, khi nhấp 「Bắt đầu tạo」hệ thống sẽ tự thuê phần còn thiếu theo giá thị trường.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Kết nối ví"><figcaption><p>Kiểm tra mạng ở góc phải trên và kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Kết nối ví"><figcaption><p>Kiểm tra mạng ở góc phải trên và kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn loại token
 
@@ -34,7 +34,7 @@ Trang có hai loại hợp đồng TRC-20:
 
 Chỉ cần một token thông thường thì chọn token chuẩn.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Chọn loại token"><figcaption><p>Chọn token chuẩn hoặc token có thuế</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Chọn loại token"><figcaption><p>Chọn token chuẩn hoặc token có thuế</p></figcaption></figure>
 
 ### 3. Điền thông tin token
 
@@ -44,7 +44,7 @@ Chỉ cần một token thông thường thì chọn token chuẩn.
 * **Tổng cung**: mint một lần toàn bộ cho địa chỉ quản trị khi triển khai, hợp đồng không có hàm mint thêm nên tổng cung không đổi sau khi triển khai.
 * **Địa chỉ quản trị**: điền địa chỉ ví sẽ giữ token, thường là ví đang kết nối. Địa chỉ này được ghi là owner của hợp đồng, chỉ giữ hai quyền chuyển quyền (transferOwnership) và từ bỏ quyền (renounceOwnership), không có lối vào tạm dừng, danh sách đen hay đổi thuế suất.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Điền thông tin token"><figcaption><p>Điền thông tin token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Điền thông tin token"><figcaption><p>Điền thông tin token</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và tạo
 
@@ -56,7 +56,7 @@ Cuối biểu mẫu hiển thị thời gian thực chi phí của lần triển
 
 Xác nhận tổng 「Dự kiến cần」nằm trong số dư ví, nhấp 「Bắt đầu tạo」, kiểm tra giao dịch trong cửa sổ TronLink và xác nhận. Sau khi lên chuỗi, trang sẽ hiển thị địa chỉ hợp đồng của token mới cùng mã nguồn hợp đồng dùng cho lần triển khai này.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Kiểm tra phí và tạo"><figcaption><p>Kiểm tra phí rồi nhấp 「Bắt đầu tạo」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Kiểm tra phí và tạo"><figcaption><p>Kiểm tra phí rồi nhấp 「Bắt đầu tạo」</p></figcaption></figure>
 
 ### 5. Khi cần công khai mã nguồn (không bắt buộc)
 

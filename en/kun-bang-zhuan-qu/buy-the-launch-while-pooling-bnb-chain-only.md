@@ -25,7 +25,7 @@ Go to [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://www.
 
 The page needs no wallet connection; the creating wallet comes from the private key you enter in step 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Create pool + snipe-buy: pool creation and the first buys from many wallets in one block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Create Pool + Snipe Buy: BNB Chain in the top right, with the private key and Liquidity settings cards</p></figcaption></figure>
 
 ### 2. Enter the creating wallet's private key
 
@@ -37,7 +37,7 @@ Below it, the page shows the **wallet address** and **BNB balance** for that key
 Use a fresh wallet for pool creation, not one holding long-term assets. Private keys are signed locally only and are never uploaded or written to disk.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Entering the creating wallet's private key; the page shows the address and BNB balance</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>The private key entered; the card shows its Address and Balance 1.2 BNB</p></figcaption></figure>
 
 ### 3. Fill in the liquidity parameters
 
@@ -48,7 +48,7 @@ Use a fresh wallet for pool creation, not one holding long-term assets. Private 
 
 The two amounts set the opening price: `TokenA amount ÷ TokenB amount` is the starting price. Once both are filled in, the page shows the ticker, decimals, and wallet balance.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Entering the TokenA / TokenB addresses and deposit amounts</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>TokenA, TokenA amount, TokenB address, and TokenB amount; the page reads back "Cake · 18 decimals" with the wallet balances</p></figcaption></figure>
 
 ### 4. Set the trading switch (optional)
 
@@ -56,7 +56,7 @@ If the TokenB contract has a no-argument method that enables trading, such as `o
 
 If you're not sure whether TokenB has such a method, leave it unticked.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Trading switch: calls TokenB's no-argument method after pool creation to enable swaps</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Trading switch ticked, with the no-argument method name openTrading entered</p></figcaption></figure>
 
 ### 5. Import or generate buying wallets
 
@@ -67,7 +67,7 @@ Under Buy settings · Toolbox, click Generate wallet or Import wallet:
 * leave about 0.001 BNB per wallet for gas;
 * the platform service fee and pool creation are paid by the creating wallet above; the wallets in the table only cover their own buy and gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Generating 3 buying wallets and filling in each row's buy amount</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Three generated wallets with a Buy amount (BNB) in each row, and Service fee total 0.015 BNB</p></figcaption></figure>
 
 ### 6. Click "Confirm"
 
@@ -82,7 +82,7 @@ The page simulates the whole bundle first and stops if any transaction fails, wi
 
 On success, Status shows **On-chain**, and the page lists every transaction in the bundle (6 for 3 wallets, for example); click Block explorer next to a hash to check it.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool created and buys done: the platform fee, pool creation, and wallet buys are packed into the same block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Status: Confirmed — all 7 transactions in this bundle are on chain, from the platform fee to each wallet's buy</p></figcaption></figure>
 
 ## Results and notes
 

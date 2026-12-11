@@ -19,51 +19,51 @@ SushiSwap は自動マーケットメイカー（AMM）方式の分散型取引�
 
 [https://www.sushi.com/pools](https://www.sushi.com/pools) を開き、`Create Position` をクリックしてウォレットを接続します。
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>SushiSwap のプールを開く</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>SushiSwap のプールを開く</p></figcaption></figure>
 
 ### 2. ネットワークとペアを選択
 
 右上のネットワークが正しいことを確認し、流動性を追加する 2 つのトークンを選択します。
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>ネットワークとペアを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>ネットワークとペアを選択</p></figcaption></figure>
 
 ### 3. 手数料と価格帯を選択
 
 資産の種類に応じて手数料率を選び、価格帯を設定します。
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>手数料率と価格帯を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>手数料率と価格帯を選択</p></figcaption></figure>
 
 ### 4. 流動性の数量を入力して承認
 
 両側の数量を入力し、画面の案内に従って承認を完了します。
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>数量を入力して承認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>数量を入力して承認</p></figcaption></figure>
 
 ### 5. プレビューして確認
 
 `Preview` をクリックして内容を確認します。
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>プレビュー</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>プレビュー</p></figcaption></figure>
 
 確認後 `Add Liquidity` をクリックし、ウォレットで取引を確認します。完了すると LP トークンがウォレットに入ります。
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>流動性を追加</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>流動性を追加</p></figcaption></figure>
 
 ### 6. 流動性を撤去
 
 `Pools` → `My Positions` をクリックし、ポジションを開きます。
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>自分のポジション</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>自分のポジション</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>ポジションの詳細</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>ポジションの詳細</p></figcaption></figure>
 
 `Decrease Liquidity` をクリックします。
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>流動性を減らす</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>流動性を減らす</p></figcaption></figure>
 
 撤去する数量を入力し、`Remove` をクリックしてウォレットで確認します。
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>撤去を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>撤去を確認</p></figcaption></figure>
 
 ## 結果と注意点
 

@@ -32,13 +32,13 @@ Abra a página de gestão de autoridades: [https://sol.gtokentool.com/zh-CN/Toke
 
 Conecte a carteira e escolha **Main** (mainnet) no seletor de rede.
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Conectar a carteira e escolher a mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>Conectar a carteira e escolher a mainnet</p></figcaption></figure>
 
 ### 2. Informe e carregue o endereço do token
 
 Preencha o endereço em “Endereço do token” e carregue. A página mostra as informações do token (nome, padrão, oferta total) e, logo abaixo, a área “Controle de autoridades” lista as três opções: renunciar ao congelamento, à mintagem e à atualização.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Informar o endereço e carregar o token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>Informar o endereço e carregar o token</p></figcaption></figure>
 
 ### 3. Veja quais autoridades você tem
 
@@ -48,7 +48,7 @@ Se a autoridade aparece como uma chave que pode ser acionada, a carteira conecta
 
 Se a autoridade aparece como “já renunciada”, a carteira conectada não a detém e não é possível operar. Você só consegue mexer nas autoridades que possui.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Como fica depois da renúncia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>Como fica depois da renúncia</p></figcaption></figure>
 
 ### 4. Escolha a autoridade e confirme
 

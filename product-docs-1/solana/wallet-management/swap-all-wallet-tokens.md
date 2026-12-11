@@ -23,17 +23,17 @@ GTokenTool의 **원클릭 전량 매도** 도구는 지갑 보유 자산을 스�
 
 기본 '지갑' 모드: 현재 지갑을 연결한 뒤 '목록 새로고침'을 누릅니다.
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="원클릭 전량 매도 지갑 모드"><figcaption><p>소스 지갑: 지갑 / 개인키 두 모드</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="원클릭 전량 매도 지갑 모드"><figcaption><p>소스 지갑: 지갑 / 개인키 두 모드</p></figcaption></figure>
 
 '개인키' 모드를 쓰면 안내에 따라 개인키를 가져옵니다(신뢰할 수 없는 환경에서 작업하지 마세요).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="원클릭 전량 매도 개인키 모드"><figcaption><p>개인키 모드: 개인키 가져온 뒤 목록 새로고침</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="원클릭 전량 매도 개인키 모드"><figcaption><p>개인키 모드: 개인키 가져온 뒤 목록 새로고침</p></figcaption></figure>
 
 ### 2. 매도할 토큰 체크
 
 목록에 토큰 심볼, 주소, 가치, 잔액이 표시됩니다. 직접 체크하거나 '자동 선택 ≥ $'를 설정하고 '선택'을 누릅니다(시연 값은 보통 1, 필요에 따라 변경). 페이지에 선택 토큰 수, 선택 가치, 지갑 총가치 등이 집계됩니다.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="토큰 목록과 자동 선택"><figcaption><p>토큰 목록, 자동 선택 임계값, 집계</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="토큰 목록과 자동 선택"><figcaption><p>토큰 목록, 자동 선택 임계값, 집계</p></figcaption></figure>
 
 {% hint style="warning" %}
 전량 매도는 실제 매도이며 슬리피지와 체결 실패 가능성이 있습니다. 목록이 맞는지 확인한 뒤 제출하고 큰 금액은 소액으로 먼저 시험하세요.
@@ -43,7 +43,7 @@ GTokenTool의 **원클릭 전량 매도** 도구는 지갑 보유 자산을 스�
 
 요금 행(**요금: 1%**)을 확인하고 거래를 시작해 지갑에서 승인합니다. 실패한 스왑은 플랫폼 서비스 요금을 받지 않지만 네트워크 수수료는 발생할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="확인과 요금 행"><figcaption><p>집계와 요금 행: Connect 후 서명 제출</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="확인과 요금 행"><figcaption><p>집계와 요금 행: Connect 후 서명 제출</p></figcaption></figure>
 
 ## 결과와 주의사항
 

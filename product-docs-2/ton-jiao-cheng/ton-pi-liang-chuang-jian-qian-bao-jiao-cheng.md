@@ -23,19 +23,19 @@ Mở trang: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.com/s
 
 Trang không cần kết nối ví, chỉ cần điền số lượng là tạo được.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Trình tạo ví"><figcaption><p>Lối vào trình tạo ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Trình tạo ví"><figcaption><p>Lối vào trình tạo ví</p></figcaption></figure>
 
 ### 2. Điền số lượng cần tạo
 
 Trong 「Nhập số lượng」điền số ví muốn tạo. Không có giới hạn 500; càng nhiều thì tạo càng lâu.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Nhập số lượng cần tạo"><figcaption><p>Điền số lượng vào ô nhập (khung đỏ)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Nhập số lượng cần tạo"><figcaption><p>Điền số lượng vào ô nhập (khung đỏ)</p></figcaption></figure>
 
 ### 3. Nhấp tạo ví
 
 Nhấp 「Tạo ví」, trang hiển thị 「Đang tạo x / tổng」và thanh tiến độ, bảng cập nhật mỗi 25 ví. Trong lúc tạo có thể nhấp 「Dừng」bất cứ lúc nào, các ví đã tạo vẫn được giữ.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Tiến độ tạo"><figcaption><p>Khung đỏ: tiến độ và nút 「Dừng」; bên dưới là các ví đã tạo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Tiến độ tạo"><figcaption><p>Khung đỏ: tiến độ và nút 「Dừng」; bên dưới là các ví đã tạo</p></figcaption></figure>
 
 Tạo xong, bảng liệt kê địa chỉ và private key (cụm từ khôi phục) của từng ví, bước tiếp theo là xuất Excel.
 
@@ -45,7 +45,7 @@ Nhấp 「Xuất Excel」để xuất toàn bộ số ví vừa tạo. Tệp xu�
 
 Nếu chuẩn bị tạo lô tiếp theo, hãy xuất lô hiện tại trước; lô mới sẽ thay bảng hiện tại chứ không cộng dồn.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Xuất Excel"><figcaption><p>Khung đỏ: tạo xong nhấp 「Xuất Excel」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Xuất Excel"><figcaption><p>Khung đỏ: tạo xong nhấp 「Xuất Excel」</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

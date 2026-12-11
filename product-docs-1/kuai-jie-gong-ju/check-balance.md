@@ -17,13 +17,13 @@ description: '완전 무료의 효율적인 원스톱 도구로 여러 지갑 �
 
 [잔액 일괄 조회](https://gtokentool.com/batchCheckBalance?chainId=56)를 열고 주소를 목록에 붙여 넣습니다. 줄바꿈, 쉼표, 세미콜론, 공백 구분을 지원하고 중복 주소는 자동 제거됩니다. 토큰 주소를 비우면 네이티브 코인을 조회합니다.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>주소 붙여 넣기, 유효 수 확인, 토큰 주소는 비워 둘 수 있음</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>주소 붙여 넣기, 유효 수 확인, 토큰 주소는 비워 둘 수 있음</p></figcaption></figure>
 
 ### 2. '잔액 조회' 클릭
 
 한 배치의 주소를 한 번의 일괄 요청으로 처리하고 각 주소의 네이티브 코인 또는 토큰 잔액을 나열합니다.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>조회 결과: 주소, 잔액, 합계</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>조회 결과: 주소, 잔액, 합계</p></figcaption></figure>
 
 ### 3. 내보내기 또는 이어서 작업
 

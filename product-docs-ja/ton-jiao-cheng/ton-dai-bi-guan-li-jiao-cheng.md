@@ -21,7 +21,7 @@ description: トークン情報の確認、送金、追加発行、バーン、�
 
 右上の「ウォレットを接続」をクリックし、Tonkeeper を選んで確認します。接続後、ウォレットが保有または管理する Jetton が一覧表示されます。
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="トークン管理の一覧"><figcaption><p>トークン管理：一覧、検索、トークンを開く</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="トークン管理の一覧"><figcaption><p>トークン管理：一覧、検索、トークンを開く</p></figcaption></figure>
 
 ### 2. トークンを探す
 
@@ -32,7 +32,7 @@ description: トークン情報の確認、送金、追加発行、バーン、�
 
 トークン詳細ページには、名称、シンボル、総供給量、保有アドレス数、精度、管理者アドレス、メタデータ状態が表示されます。管理者には「追加発行」「トークンを編集」「所有権を放棄」などの入口が表示され、右側の「マイウォレット」から直接送金できます。
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="トークン詳細ページ"><figcaption><p>赤枠：追加発行、トークンを編集、所有権を放棄</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="トークン詳細ページ"><figcaption><p>赤枠：追加発行、トークンを編集、所有権を放棄</p></figcaption></figure>
 
 ### 4. 送金
 

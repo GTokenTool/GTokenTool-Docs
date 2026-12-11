@@ -18,15 +18,15 @@
 
 ### 1. Connect your wallet
 
-Open the SOL presale page: [https://sol.gtokentool.com/zh-CN/presale](https://sol.gtokentool.com/zh-CN/presale)
+Open the SOL presale page: [https://sol.gtokentool.com/en/presale](https://sol.gtokentool.com/en/presale)
 
 On the rune creation page, click **Connect** in the top right corner and select the Main network. The screenshots here use testnet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>Connecting a wallet and choosing the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>Connect a wallet on Solana to continue: Solong or Phantom</p></figcaption></figure>
 
 ### 2. Fill in the parameters
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>Filling in the parameters</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>Presale name, token address, price per share, tokens per share, total shares and buy limit</p></figcaption></figure>
 
 **Name:** the name of the theme you want to create.
 
@@ -44,7 +44,7 @@ On the rune creation page, click **Connect** in the top right corner and select 
 
 ### 3. Click "Confirm" to create the presale
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>First wallet confirmation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt="Deploy card with the Confirm button and the 2% fee"><figcaption><p>Deploy: double-check the numbers, then confirm in your wallet</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>Second wallet confirmation</p></figcaption></figure>
 
@@ -60,7 +60,7 @@ When creation succeeds, a "Created successfully" message appears. You can then f
 
 ### Q: Where can I see the runes I've created?
 
-**A:** On the [Manage runes](https://sol.gtokentool.com/zh-CN/presale/managementPresale) page. Make sure you're connected with the right wallet.
+**A:** On the [Manage runes](https://sol.gtokentool.com/en/presale/managementPresale) page. Make sure you're connected with the right wallet.
 
 ### Q: Can I change the name or supply after creating a rune?
 

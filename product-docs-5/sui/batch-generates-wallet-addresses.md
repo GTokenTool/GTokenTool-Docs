@@ -25,13 +25,13 @@ Todo o processo roda no navegador, sem passar por servidor, e não tem custo.
 
 Acesse: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Página de criação de carteiras em lote"><figcaption><p>Criação de carteiras em lote: informe a quantidade</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Página de criação de carteiras em lote"><figcaption><p>Criação de carteiras em lote: informe a quantidade</p></figcaption></figure>
 
 ### 2. Informe a quantidade e gere as carteiras
 
 Digite quantas carteiras quer e clique em «Gerar carteiras». O navegador cria endereços e chaves privadas localmente e os exibe na tabela abaixo.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Resultado da geração"><figcaption><p>Carteiras geradas: lista de endereços e chaves privadas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Resultado da geração"><figcaption><p>Carteiras geradas: lista de endereços e chaves privadas</p></figcaption></figure>
 
 ### 3. Exporte o Excel e faça o backup
 

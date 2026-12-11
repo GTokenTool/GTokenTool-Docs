@@ -21,7 +21,7 @@ Prima di iniziare verifica due cose:
 
 Apri "Prelievo commissioni" e scegli un Token-2022 dall'elenco dei token del portafoglio, oppure incolla direttamente l'indirizzo del token. La pagina legge il mint on-chain e verifica se ha la configurazione della tassa di trasferimento.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Inserimento di un token Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Inserimento di un token Token-2022</p></figcaption></figure>
 
 ### 2. Collega il portafoglio che detiene l'autorità di prelievo
 

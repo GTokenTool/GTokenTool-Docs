@@ -21,19 +21,19 @@ Open: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Click **Pools**, then connect your wallet.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Opening the pools page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>The Pools page, before a wallet is connected</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Choosing a wallet</p></figcaption></figure>
 
 ### 2. Select V2 pools
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Selecting V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Switching the new position to a v2 position</p></figcaption></figure>
 
 ### 3. Create a pool or add V2 liquidity
 
 Once the V2 page is open, you'll see any liquidity you already added; if there is none, it shows "no liquidity found".
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Creating a pair or adding V2 liquidity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>The v2 create-pool page with a fixed 0.3% fee</p></figcaption></figure>
 
 * **Create pair**: start a new pair. Use this the first time you add liquidity.
 * **Import pool**: bring in an existing pool.
@@ -43,11 +43,11 @@ Once the V2 page is open, you'll see any liquidity you already added; if there i
 
 Find the token by contract address and pair it with ETH (or another base asset).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Selecting a token by contract address</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Searching for the token by contract address</p></figcaption></figure>
 
 Enter both amounts. The ratio sets the starting price.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Entering both amounts</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Entering both amounts</p></figcaption></figure>
 
 ### 5. Approve and confirm
 

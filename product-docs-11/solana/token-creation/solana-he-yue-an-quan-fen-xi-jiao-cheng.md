@@ -19,13 +19,13 @@ La funzione è gratuita e non richiede di collegare il portafoglio. Il risultato
 
 Tra gli strumenti Solana di GTokenTool apri "Analisi di sicurezza del contratto" (nel menu di gestione token a destra, "Rischio di sicurezza del contratto"). Verifica che in alto a destra la rete sia **Solana Mainnet** (mainnet). La funzione è utilizzabile anche senza collegare il portafoglio.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Scelta della rete corretta</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Scelta della rete corretta</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e clicca "Analizza"
 
 Incolla l'indirizzo del contratto da controllare nel campo "Indirizzo del token", poi clicca "Analizza".
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Inserimento del token e avvio dell'analisi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Inserimento del token e avvio dell'analisi</p></figcaption></figure>
 
 ### 3. Leggi i dati di base e l'analisi dei rischi
 
@@ -41,7 +41,7 @@ A analisi completata la pagina mostra, nell'ordine:
 * **Metadati modificabili**: se i metadati sono ancora modificabili, nome, simbolo o icona possono cambiare in futuro.
 * **Quota dei primi 10 possessori**: la percentuale complessiva dei primi 10 indirizzi. Se è alta, la concentrazione è elevata e una vendita consistente può far crollare il prezzo.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Dati di base e analisi dei rischi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Dati di base e analisi dei rischi</p></figcaption></figure>
 
 ### 4. Leggi pool di liquidità e distribuzione delle posizioni
 
@@ -51,7 +51,7 @@ Scorri più in basso:
 
 **Distribuzione delle posizioni**: mostra il numero di indirizzi che possiedono il token, la quota dei primi 10, e per ciascuno dei primi 10 la posizione, l'indirizzo, la percentuale e la quantità posseduta.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Pool di liquidità e distribuzione delle posizioni</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Pool di liquidità e distribuzione delle posizioni</p></figcaption></figure>
 
 ## Come leggere il risultato
 

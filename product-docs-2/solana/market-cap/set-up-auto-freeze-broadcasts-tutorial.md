@@ -37,7 +37,7 @@ Mở trang đóng băng tự động: [https://sol.gtokentool.com/zh-CN/market/a
 
 Trong 「Cài đặt theo dõi」, mở 「Cài đặt nâng cao」 (không bắt buộc, mặc định thu gọn). 「Thông báo Telegram」ở trang này mặc định tắt, cần bật thủ công, sau đó điền ID nhóm đã sao chép ở bước trên vào ô 「ID nhóm」, gợi ý trong ô là 「Nhập ID nhóm Telegram của bạn」.
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Bật thông báo Telegram và điền ID nhóm"><figcaption><p>Trang đóng băng tự động mặc định tắt thông báo Telegram, bật lên rồi điền 「ID nhóm」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Bật thông báo Telegram và điền ID nhóm"><figcaption><p>Trang đóng băng tự động mặc định tắt thông báo Telegram, bật lên rồi điền 「ID nhóm」</p></figcaption></figure>
 
 Đóng băng tự động và cảnh báo Telegram là hai công tắc độc lập: có thể chỉ gửi cảnh báo, chỉ bật đóng băng tự động, hoặc bật cả hai. Sau khi điền, hãy giữ trang luôn mở. Ảnh dưới là mẫu định dạng thông báo cũ, chỉ để đối chiếu cấu trúc tin nhắn, không phải kết quả của lần thao tác này.
 

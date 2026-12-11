@@ -26,32 +26,32 @@ GTokenTool의 유동성 생성 도구로 Cetus에서 토큰 유동성 풀을 만
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. Sui Wallet(Slush) 사용을 권장합니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 기초 토큰과 기준 토큰 선택
 
 * **기초 토큰**: 발행했거나 풀에 넣을 토큰(지갑 연결 후 지갑 토큰에서 선택);
 * **기준 토큰**: 기준 토큰 드롭다운에서 SUI, USDC, USDT 선택.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="토큰 쌍 선택"><figcaption><p>토큰 쌍: 기초 토큰과 기준 토큰</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="토큰 쌍 선택"><figcaption><p>토큰 쌍: 기초 토큰과 기준 토큰</p></figcaption></figure>
 
 ### 3. 초기 가격 설정
 
 '출시 가격'은 기초 토큰 1개가 기준 토큰 몇 개인지를 뜻합니다. 예를 들어 `0.001`이면 기초 토큰 1개 가격이 기준 토큰 0.001입니다.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="초기 가격 설정"><figcaption><p>출시 가격: 기초 토큰 1개에 대응하는 기준 토큰 수량</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="초기 가격 설정"><figcaption><p>출시 가격: 기초 토큰 1개에 대응하는 기준 토큰 수량</p></figcaption></figure>
 
 ### 4. 풀 추가 수량 입력
 
 기준 토큰 수량을 입력하면 초기 가격에 따라 기초 토큰 수량이 자동 계산되며 20% / 50% / 80% / 100% 단축 비율을 사용할 수도 있습니다.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="풀 추가 수량 입력"><figcaption><p>풀 추가 수량: 기준 토큰 입력 시 기초 토큰 자동 계산</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="풀 추가 수량 입력"><figcaption><p>풀 추가 수량: 기준 토큰 입력 시 기초 토큰 자동 계산</p></figcaption></figure>
 
 ### 5. '생성'을 누르고 서명
 
 토큰 쌍, 초기 가격, 수량, 페이지의 '요금 1 SUI'를 확인하고 생성 버튼을 눌러 지갑에서 거래를 확인하고 풀 생성비를 지불합니다.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="생성과 요금"><figcaption><p>요금 1 SUI 확인 후 버튼을 눌러 지갑 서명</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="생성과 요금"><figcaption><p>요금 1 SUI 확인 후 버튼을 눌러 지갑 서명</p></figcaption></figure>
 
 ## 결과와 주의사항
 

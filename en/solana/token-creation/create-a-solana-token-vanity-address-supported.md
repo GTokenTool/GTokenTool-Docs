@@ -24,17 +24,17 @@ This guide covers the standard SPL token. If you need a token that charges a fee
 
 ### 1. Connect Phantom
 
-Open the token creation page: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)
+Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](https://sol.gtokentool.com/en/Token/createToken)
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. Once connected, your wallet address appears in the top right corner. The screenshot uses testnet; use Main for a real token.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Connecting a wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connect a wallet with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Choose the token mode, enter the token details, and upload a logo
 
 Start with Token mode. This guide creates a standard SPL token, so choose **Standard token**, then fill in the details:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Entering the token details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Name, symbol, decimals, supply and logo filled in</p></figcaption></figure>
 
 **Token name**: the name of the token (for example GTokenTool). English, Chinese, or a mix of both, up to 32 characters.
 
@@ -54,7 +54,7 @@ Start with Token mode. This guide creates a standard SPL token, so choose **Stan
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need. Leave the rest blank.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Add Social Links filled with website, Telegram, Twitter and Discord</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -68,7 +68,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 
 **Vanity contract**: to customize the look of the token address, generate a vanity address and then create the token with it.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Generating a vanity contract address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Set vanity generates a contract address that starts with the prefix</p></figcaption></figure>
 
 **Authority settings**: decide whether to revoke the token's update, freeze, and mint authorities at creation, and whether to mint the supply to another address.
 
@@ -77,7 +77,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 * **Revoke mint authority**: no new tokens can be minted, so the total supply is fixed. Revoking mint authority usually reassures buyers.
 * **Mint to a specific address**: the supply is minted to the address you enter instead of the wallet creating the token.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Advanced settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Advanced Options holds Revoke Update, Revoke Freeze and Revoke Mint</p></figcaption></figure>
 
 {% hint style="warning" %}
 Revoking an authority can't be undone. If you plan to add liquidity on Raydium later, you need to revoke the freeze and mint authorities. The update authority is your call; once revoked, metadata can't be changed.
@@ -87,7 +87,7 @@ Revoking an authority can't be undone. If you plan to add liquidity on Raydium l
 
 Check all the details, then click **Confirm**. Your wallet asks you to approve the transaction. Approve it and pay the fee to finish.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Wallet confirmation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Confirm sends the creation transaction and shows the 0.05 SOL fee</p></figcaption></figure>
 
 ### 6. Check the token details
 

@@ -28,7 +28,7 @@ Mở trang phát hành [https://ton.gtokentool.com/create](https://ton.gtokentoo
 
 Trong cửa sổ hiện ra chọn **Wallets**, rồi chọn **Tonkeeper**, quay lại ví để xác nhận kết nối.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Nhấp 「Kết nối ví」ở góc phải trên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Nhấp 「Kết nối ví」ở góc phải trên</p></figcaption></figure>
 
 ### 2. Điền thông tin token
 
@@ -44,7 +44,7 @@ Trong cửa sổ hiện ra chọn **Wallets**, rồi chọn **Tonkeeper**, quay 
 
 **Mô tả:** không bắt buộc, một câu giới thiệu dự án.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
 
 ### 3. Kiểm tra phí và triển khai
 
@@ -52,7 +52,7 @@ Khối 「Chi tiết phí」ở cuối trang liệt kê phí dịch vụ nền t
 
 Chắc chắn thông tin đúng thì nhấp 「Triển khai」, xác nhận giao dịch trong Tonkeeper và thanh toán phí, chờ lên chuỗi. (Tiêu đề cửa sổ ví có thể hiển thị là Keeper, đó là cùng một ví; khi chưa kết nối ví, nút sẽ hiển thị 「Kết nối ví」, kết nối xong mới chuyển thành 「Triển khai」.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Xác nhận giao dịch trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Xác nhận giao dịch trong ví</p></figcaption></figure>
 
 ### 4. Sau khi triển khai
 

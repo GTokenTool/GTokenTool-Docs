@@ -18,17 +18,17 @@ description: TP スマートフォンでの発行手順
 
 TP ウォレット（または OKX Web3 ウォレット）を開き、発行するチェーンに切り替え、下部の「発見」をクリックします。
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>TP ウォレットを開く</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>TP ウォレットを開く</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>チェーンを切り替えて「発見」へ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>チェーンを切り替えて「発見」へ</p></figcaption></figure>
 
 ### 2. 公式サイトを入力してウォレットを接続
 
 「発見」のアドレスバーにプラットフォーム公式サイト [www.gtokentool.com](https://www.gtokentool.com/) を入力し、開いたら「ウォレットを接続」をクリックします。
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>GTokenTool 公式サイトを開く</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>GTokenTool 公式サイトを開く</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
 
 ### 3. トークン作成モジュールをクリック
 

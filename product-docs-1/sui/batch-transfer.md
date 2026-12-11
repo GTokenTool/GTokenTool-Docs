@@ -26,13 +26,13 @@ GTokenTool 일괄 분배 도구는 **일대다, 다대일, 다대다, 중계 전
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. 오른쪽 '이 모듈'에서 네 모드를 전환할 수 있으며 현재는 '일대다'입니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 전송할 토큰 선택
 
 '에어드롭 대상'에서 토큰을 클릭해 SUI 또는 특정 토큰을 선택하며 오른쪽에 토큰 유형, 소수점, 지갑 잔액이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="에어드롭 토큰 선택"><figcaption><p>에어드롭 대상: 토큰 선택 및 잔액 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="에어드롭 토큰 선택"><figcaption><p>에어드롭 대상: 토큰 선택 및 잔액 확인</p></figcaption></figure>
 
 ### 3. 수취 주소 입력
 
@@ -42,7 +42,7 @@ GTokenTool 일괄 분배 도구는 **일대다, 다대일, 다대다, 중계 전
 * **직접 붙여 넣기**: 한 줄에 하나 또는 쉼표/공백 구분;
 * 주소만 입력했다면 오른쪽 '통일 금액'으로 한 번에 보충.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="수취 주소 입력"><figcaption><p>수취 주소: 파일 업로드 또는 행별 주소·금액 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="수취 주소 입력"><figcaption><p>수취 주소: 파일 업로드 또는 행별 주소·금액 입력</p></figcaption></figure>
 
 ### 4. 금액 설정
 
@@ -51,13 +51,13 @@ GTokenTool 일괄 분배 도구는 **일대다, 다대일, 다대다, 중계 전
 * **통일 금액**: 모든 주소에 같은 수량;
 * **구간 무작위**: 최소/최대 사이에서 주소마다 무작위 생성.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="금액 설정"><figcaption><p>금액: 통일 또는 구간 무작위 후 전체 적용</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="금액 설정"><figcaption><p>금액: 통일 또는 구간 무작위 후 전체 적용</p></figcaption></figure>
 
 ### 5. 전송 및 지갑 확인
 
 수취 주소와 금액(수량이 왼쪽 주소와 행별로 대응해야 함)을 확인하고 전송 버튼을 눌러 지갑에서 거래를 확인합니다.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="요금과 전송"><figcaption><p>요금 영역: 총액·서비스 요금 확인 후 전송</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="요금과 전송"><figcaption><p>요금 영역: 총액·서비스 요금 확인 후 전송</p></figcaption></figure>
 
 ## 결과와 주의사항
 

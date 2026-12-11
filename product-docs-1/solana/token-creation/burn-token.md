@@ -22,7 +22,7 @@ GTokenTool의 토큰 소각 도구는 본인 지갑의 토큰을 소각합니다
 
 오른쪽 위 지갑 연결을 누르고 Phantom을 선택한 뒤 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 아래 그림은 테스트넷으로 설명하지만 실제 작업은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
 
 ### 2. 소각할 토큰 입력
 

@@ -21,7 +21,7 @@ Vào `https://www.gtokentool.com/FourSell?chainId=56`, xác nhận mạng ở g�
 
 Trang này **không cần kết nối ví**: ví thêm bằng nhập khóa riêng hoặc tạo trực tiếp, khóa riêng chỉ dùng trên máy.
 
-<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
 
 ### 2. Điền địa chỉ token và chọn FOUR.MEME
 
@@ -31,7 +31,7 @@ Sau đó trong 「Chọn DEX」nhấp **FOUR.MEME**. Trang kiểm tra token còn
 
 Nếu báo 「token này đã tốt nghiệp khỏi FOUR.MEME」nghĩa là sàn nội bộ đã đóng, hãy chọn **SWAP(V2)** hoặc **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Điền địa chỉ token, chọn FOUR.MEME và xác nhận pool dùng được</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Điền địa chỉ token, chọn FOUR.MEME và xác nhận pool dùng được</p></figcaption></figure>
 
 ### 3. Đặt trượt giá
 
@@ -48,7 +48,7 @@ Nhấp 「Tạo ví」hoặc 「Nhập ví」để mở quản lý ví.
 
 Nhập xong đóng hộp thoại, ví sẽ hiện trong bảng bên dưới. Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Quản lý ví: nhập khóa riêng hoặc tạo ví mới</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Quản lý ví: nhập khóa riêng hoặc tạo ví mới</p></figcaption></figure>
 
 ### 5. Điền số lượng bán từng dòng
 
@@ -60,7 +60,7 @@ Nhập xong đóng hộp thoại, ví sẽ hiện trong bảng bên dưới. M�
 
 「Tổng bán」phía trên bảng tổng hợp số lượng tất cả ví; kiểm tra tổng không nhập sai.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Ba ví điền số lượng bán riêng, phí dịch vụ tổng theo bậc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Ba ví điền số lượng bán riêng, phí dịch vụ tổng theo bậc</p></figcaption></figure>
 
 ### 6. Nhấp 「Bán một cú nhấp」
 
@@ -74,7 +74,7 @@ Sau khi nhấp, trang thực hiện theo thứ tự:
 
 Thành công thì 「Trạng thái」thành **Đã lên chuỗi**, bên dưới liệt kê từng giao dịch trong bó (approve, bán từng ví và phí dịch vụ ví thứ 1 trả), mỗi mã có thể nhấp 「Trình duyệt khối」để xem.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Bán thành công: approve, bán và phí dịch vụ đã lên chuỗi cùng bó</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Bán thành công: approve, bán và phí dịch vụ đã lên chuỗi cùng bó</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

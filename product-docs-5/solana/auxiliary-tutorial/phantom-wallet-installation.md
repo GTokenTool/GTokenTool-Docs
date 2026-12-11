@@ -16,11 +16,11 @@ Hoje a Phantom é a primeira escolha de quem entra na Solana. Se você quer emit
 
 1. Abra o site oficial da Phantom: [https://phantom.app/download](https://phantom.app/download) e clique no navegador “`Chrome`”.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Como na imagem abaixo, clique em “`Adicionar ao Chrome`”.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Aparece o aviso “`Adicionar extensão`”; clique para adicionar.
 

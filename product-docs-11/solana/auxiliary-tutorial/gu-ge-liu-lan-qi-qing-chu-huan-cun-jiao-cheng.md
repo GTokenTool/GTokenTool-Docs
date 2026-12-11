@@ -24,25 +24,25 @@ Menu di Chrome → **Impostazioni** → **Privacy e sicurezza**.
 
 Apri **Impostazioni siti** (o "Cookie e dati dei siti").
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Consulta permessi e dati per sito
 
 Entra nell'elenco "Visualizza autorizzazioni e dati memorizzati sui siti".
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Cerca ed elimina il sito interessato
 
 Cerca `gtokentool` o il dominio preciso → apri quel sito → **Elimina dati**.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Torna al sito e forza l'aggiornamento
 
 Riapri GTokenTool e premi `Ctrl+Shift+R` (su macOS `Cmd+Shift+R`) per ricaricare da zero, poi riprova a collegare il portafoglio.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Risultato e cose da sapere
 

@@ -19,13 +19,13 @@ TronLink にはアプリとブラウザ拡張の 2 種類があります。ア�
 
 TronLink 公式サイトを開きます：[https://www.tronlink.org/cn/](https://www.tronlink.org/cn/)。Google Chrome のアイコンをクリックすると、拡張のインストール先へ遷移します。
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Google Chrome のアイコンをクリック</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Google Chrome のアイコンをクリック</p></figcaption></figure>
 
 または次のリンクからウォレット拡張のインストール画面へ進みます。
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) でインストールページを開き、Add To Chrome（Chrome に追加）をクリックします。
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Chrome に追加</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Chrome に追加</p></figcaption></figure>
 
 ダイアログが表示されるので、拡張機能の追加をクリックします。
 

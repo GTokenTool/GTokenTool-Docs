@@ -21,19 +21,19 @@ Mở: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Nhấp 「Pool」rồi kết nối ví.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Mở trang pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Mở trang pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn pool V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Chọn V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Chọn V2</p></figcaption></figure>
 
 ### 3. Tạo pool hoặc thêm thanh khoản V2
 
 Mở trang V2 sẽ thấy thanh khoản đã thêm; chưa có thì hiển thị 「Không tìm thấy thanh khoản」.
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Tạo cặp hoặc thêm thanh khoản V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Tạo cặp hoặc thêm thanh khoản V2</p></figcaption></figure>
 
 * **Tạo cặp**: tạo cặp giao dịch mới, chọn khi thêm pool lần đầu.
 * **Nhập pool**: nhập pool đã có.
@@ -43,11 +43,11 @@ Mở trang V2 sẽ thấy thanh khoản đã thêm; chưa có thì hiển thị 
 
 Tìm token theo địa chỉ hợp đồng và ghép với ETH (hoặc coin bể gốc khác).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Chọn token theo địa chỉ hợp đồng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Chọn token theo địa chỉ hợp đồng</p></figcaption></figure>
 
 Nhập số lượng hai bên. Tỷ lệ quyết định giá khởi điểm.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Nhập số lượng hai bên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Nhập số lượng hai bên</p></figcaption></figure>
 
 ### 5. Approve và xác nhận
 

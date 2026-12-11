@@ -36,13 +36,13 @@ La pagina suggerisce di abbassare il GAS nel volume anti-sandwich e, se sei già
 
 Le impostazioni avanzate sono chiuse di default: multithread, più token insieme, token usato come commissione, flash loan, numero di cicli. Rispetto al Pump, "token usato come commissione" e "flash loan" sono le voci in più. La descrizione recita: "Le funzioni facoltative sono tutte qui, chiuse per impostazione predefinita; se non ti servono, non toccarle."
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Modalità Volume anti-sandwich: importo, parametri, token come commissione e flash loan"><figcaption><p>Scegli "Volume anti-sandwich". Nelle impostazioni avanzate compaiono "token usato come commissione" e "flash loan", chiuse di default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Modalità Volume anti-sandwich: importo, parametri, token come commissione e flash loan"><figcaption><p>Scegli "Volume anti-sandwich". Nelle impostazioni avanzate compaiono "token usato come commissione" e "flash loan", chiuse di default</p></figcaption></figure>
 
 ### 3. Clicca "Avvia" e lascia la pagina aperta
 
 In "Registro esecuzione" clicca "Avvia"; per fermare, "Ferma". Se non hai scelto il token, "Prezzo attuale" può mostrare $ NaN. A destra compare "Commissione: 0.001 SOL". Durante l'esecuzione la pagina deve restare aperta. Questa guida non include screenshot dei risultati.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

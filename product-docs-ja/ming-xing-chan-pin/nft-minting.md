@@ -23,11 +23,11 @@ NFT の作成は、オンチェーンに ERC-721 コレクションをデプロ�
 
 [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) を開き、ウォレットを接続します。現在のネットワークに NFT コレクションファクトリーがデプロイされている必要があり、ページが対応可否を直接表示します。
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>NFT コレクション情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>NFT コレクション情報を入力</p></figcaption></figure>
 
 ### 2. コレクション情報を入力
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>名称、シンボル、数量、所有権アドレス、カバー画像を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>名称、シンボル、数量、所有権アドレス、カバー画像を入力</p></figcaption></figure>
 
 * **NFT 名称**：コレクション名。例 `G Token Pass`。
 * **NFT シンボル**：コレクションのシンボル。例 `GTP`。
@@ -42,7 +42,7 @@ NFT の作成は、オンチェーンに ERC-721 コレクションをデプロ�
 
 デプロイ費用を確認して `NFT を作成` をクリックし、ウォレットで費用とガス代を支払います。成功すると NFT コントラクトアドレスが表示されます。
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>デプロイ費を確認して「NFT を作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>デプロイ費を確認して「NFT を作成」</p></figcaption></figure>
 
 ## 結果と注意点
 

@@ -19,13 +19,13 @@ description: ウォレット接続不要。トークンアドレスを入力す�
 
 GTokenTool Solana ツールで「コントラクトセキュリティ分析」（右側のトークン管理メニューにある「コントラクトセキュリティリスク」）を開きます。画面右上のネットワークが **Solana Mainnet**（メインネット）であることを確認します。この機能はウォレット未接続でも使えます。
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>正しいネットワークを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>正しいネットワークを選択</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して「分析」をクリック
 
 「トークンアドレス」入力欄に確認したいトークンのコントラクトアドレスを貼り付け、「分析」をクリックします。
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>トークンを入力して分析</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>トークンを入力して分析</p></figcaption></figure>
 
 ### 3. 基本情報とリスク分析を確認
 
@@ -41,7 +41,7 @@ GTokenTool Solana ツールで「コントラクトセキュリティ分析」�
 * **メタデータ変更可能**：メタデータが変更可能な間、名称、シンボル、アイコンが後から変えられる可能性があります。
 * **上位 10 保有者の割合**：上位 10 保有アドレスの合計比率。高いほど集中度が高く、大口の売却で価格が急落しやすくなります。
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>基本情報とリスク分析</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>基本情報とリスク分析</p></figcaption></figure>
 
 ### 4. 流動性プールと保有分布を確認
 
@@ -51,7 +51,7 @@ GTokenTool Solana ツールで「コントラクトセキュリティ分析」�
 
 **保有分布**：保有アドレス数、上位 10 の割合、上位 10 保有アドレスの順位・アドレス・割合・保有数量を表示します。
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>流動性プールと保有分布</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>流動性プールと保有分布</p></figcaption></figure>
 
 ## 結果の見方
 

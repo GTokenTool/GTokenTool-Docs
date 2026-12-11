@@ -24,25 +24,25 @@ Chrome メニュー → **設定** → **プライバシーとセキュリティ
 
 **サイト設定**（または「Cookie とサイトデータ」）を開きます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. 各サイトの権限とデータを表示
 
 「各サイトの権限と端末に保存されたデータを表示」の一覧へ進みます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. 対象サイトを検索して削除
 
 `gtokentool` または具体的なドメインを検索 → 該当サイトを開く → **データを削除** / クリア。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. サイトに戻って強制再読み込み
 
 GTokenTool を開き直し、`Ctrl+Shift+R`（macOS：`Cmd+Shift+R`）で強制再読み込みしてから、ウォレット接続を再試行します。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## 結果と注意点
 

@@ -27,7 +27,7 @@ Transferência muitos-para-muitos: [https://sui.gtokentool.com/zh-CN/batchTool/b
 
 Confirme no canto superior direito que a rede é a «Mainnet»; também dá para chegar aqui por «Este módulo», à direita. A página segue três etapas: «Preparar → Confirmar → Enviar em lote».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Escolha o token e o modo de valor
 
@@ -42,9 +42,9 @@ Confirme no canto superior direito que a rede é a «Mainnet»; também dá para
 * **Carteiras de envio (chave privada):** cole uma chave por linha ou envie um arquivo; apenas chaves Ed25519 da Sui;
 * **Endereços de destino:** um por linha ou por arquivo; duplicados são removidos automaticamente.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Configuração do muitos-para-muitos"><figcaption><p>Modo de valor, carteiras de envio e endereços de destino</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Configuração do muitos-para-muitos"><figcaption><p>Modo de valor, carteiras de envio e endereços de destino</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Quantidades e envio"><figcaption><p>Quantidade por endereço, consulta de saldo e mapa de envios</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Quantidades e envio"><figcaption><p>Quantidade por endereço, consulta de saldo e mapa de envios</p></figcaption></figure>
 
 ### 4. Defina a quantidade por endereço de destino
 

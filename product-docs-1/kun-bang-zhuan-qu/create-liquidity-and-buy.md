@@ -25,7 +25,7 @@ description: 'PancakeSwap V2 유동성 풀을 만들면서 여러 지갑으로 �
 
 페이지는 지갑 연결이 필요 없으며 풀 생성 지갑은 2단계에서 개인키로 가져옵니다.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>풀 생성과 동시 매수: 풀 생성과 다중 지갑 첫 매수를 같은 블록에 완료</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>풀 생성과 동시 매수: 풀 생성과 다중 지갑 첫 매수를 같은 블록에 완료</p></figcaption></figure>
 
 ### 2. 생성 지갑 개인키 입력
 
@@ -37,7 +37,7 @@ description: 'PancakeSwap V2 유동성 풀을 만들면서 여러 지갑으로 �
 새로 만든 풀 생성 전용 지갑을 사용하고 장기 자산을 보관하는 지갑은 쓰지 마세요. 개인키는 로컬에서만 서명하며 업로드·저장되지 않습니다.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>생성 지갑 개인키 입력, 페이지에 주소와 BNB 잔액 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>생성 지갑 개인키 입력, 페이지에 주소와 BNB 잔액 표시</p></figcaption></figure>
 
 ### 3. 유동성 파라미터 입력
 
@@ -48,7 +48,7 @@ description: 'PancakeSwap V2 유동성 풀을 만들면서 여러 지갑으로 �
 
 두 수량이 상장 가격을 결정합니다: `TokenA 수량 ÷ TokenB 수량`이 초기 가격입니다. 입력 후 페이지에 토큰 심볼, 소수점, 지갑 잔액이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>TokenA / TokenB 주소와 풀 추가 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>TokenA / TokenB 주소와 풀 추가 수량 입력</p></figcaption></figure>
 
 ### 4. 거래 스위치 설정(선택)
 
@@ -56,7 +56,7 @@ TokenB 컨트랙트에 '거래 시작' 같은 무인자 메서드(예: `openTrad
 
 TokenB에 해당 메서드가 있는지 확실하지 않으면 체크하지 마세요.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>거래 스위치: 풀 생성 후 TokenB의 무인자 메서드를 호출해 교환 시작</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>거래 스위치: 풀 생성 후 TokenB의 무인자 메서드를 호출해 교환 시작</p></figcaption></figure>
 
 ### 5. 매수 지갑 가져오기 또는 생성
 
@@ -67,7 +67,7 @@ TokenB에 해당 메서드가 있는지 확실하지 않으면 체크하지 마�
 * 각 지갑에 약 0.001 BNB Gas를 남깁니다.
 * 플랫폼 서비스 요금과 풀 생성 비용은 위쪽 생성 지갑이 일괄 지불하며 표의 지갑은 자신의 매수와 Gas만 담당합니다.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>매수 지갑 3개 생성, 행별로 매수 금액 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>매수 지갑 3개 생성, 행별로 매수 금액 입력</p></figcaption></figure>
 
 ### 6. '확인' 클릭
 
@@ -82,7 +82,7 @@ TokenB에 해당 메서드가 있는지 확실하지 않으면 체크하지 마�
 
 성공하면 '상태'가 **온체인 완료**로 표시되고 아래에 이 묶음의 모든 거래(지갑 3개 기준 총 6건)가 나열되며 해시를 눌러 '블록 탐색기'에서 볼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>풀 생성과 매수 성공: 플랫폼 요금, 풀 생성, 각 지갑 매수가 같은 블록에 묶여 처리</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>풀 생성과 매수 성공: 플랫폼 요금, 풀 생성, 각 지갑 매수가 같은 블록에 묶여 처리</p></figcaption></figure>
 
 ## 결과와 주의사항
 

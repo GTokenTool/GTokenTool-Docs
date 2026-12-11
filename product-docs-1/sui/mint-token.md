@@ -26,7 +26,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 민팅 기능이 내장되어 �
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. Sui Wallet(Slush) 사용을 권장합니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 검색 또는 선택
 
@@ -38,7 +38,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 민팅 기능이 내장되어 �
 
 토큰을 선택한 뒤 페이지 위 '토큰 민팅' 탭을 클릭합니다. 편집 영역에 '주소,수량'을 행별로 입력하거나 '파일 업로드'로 가져올 수 있으며 '수량 자동 추가'로 일괄 보충할 수도 있습니다.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
 
 ### 4. '민팅'을 누르고 지갑에서 확인
 

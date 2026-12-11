@@ -37,7 +37,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentoo
 
 Nelle impostazioni di monitoraggio apri "Impostazioni avanzate" (facoltative, chiuse per impostazione predefinita). Qui "Notifica Telegram" è **spenta** di default: devi attivarla a mano e poi inserire l'ID copiato al passaggio precedente nel campo "ID del gruppo", il cui segnaposto dice "Inserisci l'ID del tuo gruppo Telegram".
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Attivazione della notifica Telegram e inserimento dell'ID del gruppo"><figcaption><p>Nella pagina del congelamento automatico la notifica Telegram è spenta: attivala e inserisci l'ID del gruppo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Attivazione della notifica Telegram e inserimento dell'ID del gruppo"><figcaption><p>Nella pagina del congelamento automatico la notifica Telegram è spenta: attivala e inserisci l'ID del gruppo</p></figcaption></figure>
 
 Congelamento automatico e avvisi Telegram sono due interruttori indipendenti: puoi mandare solo gli avvisi, usare solo il congelamento o attivare entrambi. Dopo aver compilato, lascia la pagina aperta. L'immagine sotto è un vecchio esempio di formato degli avvisi: serve solo a mostrare la struttura del messaggio, non è il risultato di questa operazione.
 

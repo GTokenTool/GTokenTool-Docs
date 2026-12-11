@@ -21,7 +21,7 @@ description: '추출 권한 지갑으로 Token-2022 이체세가 각 계정에 �
 
 '세금 인출'을 열고 지갑 토큰 목록에서 Token-2022 토큰을 선택하거나 토큰 주소를 직접 붙여 넣습니다. 페이지가 온체인 mint를 읽어 이체세 구성이 있는지 확인합니다.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Token-2022 토큰 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Token-2022 토큰 입력</p></figcaption></figure>
 
 ### 2. 인출 권한을 가진 지갑 연결
 

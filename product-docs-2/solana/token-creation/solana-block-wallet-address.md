@@ -22,7 +22,7 @@ Mở trang đóng băng tài khoản: [https://sol.gtokentool.com/zh-CN/Token/ma
 
 Kết nối ví và chọn nút mạng **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Kết nối ví và chọn mạng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Kết nối ví và chọn mạng</p></figcaption></figure>
 
 ### 2. Chọn cách thao tác: đóng băng / mở đóng băng một địa chỉ
 
@@ -30,13 +30,13 @@ Phía trên trang có hai cách: "Đóng băng / Mở đóng băng" để xử l
 
 Thao tác đơn lẻ thì nhấp "Đóng băng / Mở đóng băng". Mục này dùng để đóng băng hoặc mở đóng băng một ví nắm giữ hay một tài khoản token. Tài khoản bị đóng băng không nhận thêm được token đó và cũng không chuyển ra được.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Đóng băng một địa chỉ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Đóng băng một địa chỉ</p></figcaption></figure>
 
 ### 3. Điền địa chỉ, thực hiện "Đóng băng" hoặc "Mở đóng băng"
 
 Trước tiên nhập địa chỉ token vào ô "Địa chỉ token". Tải lên xong, mục "Tóm tắt thao tác" bên phải sẽ hiển thị địa chỉ giữ quyền đóng băng và cho biết ví hiện tại có quyền hay không (chỉ khi hiện "Ví hiện tại có quyền" mới tiếp tục được).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Nhập địa chỉ token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Nhập địa chỉ token</p></figcaption></figure>
 
 Sau đó điền lần lượt ở mục "Địa chỉ thao tác":
 
@@ -46,33 +46,33 @@ Sau đó điền lần lượt ở mục "Địa chỉ thao tác":
 
 Điền xong, phần tóm tắt bên phải sẽ hiển thị ký hiệu token, số token đang giữ của địa chỉ đích và trạng thái đóng băng. Kiểm tra khớp rồi nhấp nút bên phải và xác nhận giao dịch trong ví.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Chọn loại địa chỉ, nhập địa chỉ và chọn hành động</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Chọn loại địa chỉ, nhập địa chỉ và chọn hành động</p></figcaption></figure>
 
 ### 4. Đóng băng / mở đóng băng hàng loạt
 
 Cần xử lý nhiều địa chỉ một lúc thì nhấp "Đóng băng / Mở đóng băng hàng loạt". Công cụ sẽ lọc địa chỉ nắm giữ trước, rồi đóng băng hoặc mở đóng băng đồng loạt cho các tài khoản được chọn.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Đóng băng hàng loạt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Đóng băng hàng loạt</p></figcaption></figure>
 
 **① Nhập địa chỉ token**: như thao tác đơn lẻ, điền địa chỉ token trước.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Nhập địa chỉ token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Nhập địa chỉ token</p></figcaption></figure>
 
 **② Chọn loại địa chỉ và hành động**: loại địa chỉ chọn "Địa chỉ ví nắm giữ" hoặc "Địa chỉ tài khoản nắm giữ"; hành động chọn "Đóng băng" hoặc "Mở đóng băng".
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Chọn loại địa chỉ và hành động</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Chọn loại địa chỉ và hành động</p></figcaption></figure>
 
 **③ Đặt điều kiện lọc (không bắt buộc)**: điền được "Giá trị nắm giữ" (≥ bao nhiêu SOL) và "Số dư token" (≥ bao nhiêu). Giá trị nắm giữ được quy đổi theo giá hiện tại thành số token; điền cả hai thì địa chỉ thỏa một trong hai điều kiện đều được giữ lại.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Giá trị nắm giữ và số dư token, không bắt buộc</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Giá trị nắm giữ và số dư token, không bắt buộc</p></figcaption></figure>
 
 **④ Điền whitelist (không bắt buộc)**: mỗi dòng một địa chỉ ví. Địa chỉ trong whitelist sẽ không bị đóng băng.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Whitelist (danh sách loại trừ)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Whitelist (danh sách loại trừ)</p></figcaption></figure>
 
 **⑤ Tạo danh sách đóng băng**: nhấp "Tra địa chỉ ví nắm giữ", các địa chỉ thỏa điều kiện sẽ được đưa vào "blacklist" kèm số lượng địa chỉ. Hãy kiểm tra từng dòng trong danh sách, sau đó gửi thao tác hàng loạt và xác nhận giao dịch trong ví.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Tra địa chỉ ví nắm giữ để tạo danh sách đóng băng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Tra địa chỉ ví nắm giữ để tạo danh sách đóng băng</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

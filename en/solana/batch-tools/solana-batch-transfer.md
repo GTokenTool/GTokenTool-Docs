@@ -23,11 +23,11 @@ The service fee is **0.004 SOL per transaction**. One SOL transaction carries up
 
 ### 1. Open batch transfer and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer)
+Open [https://sol.gtokentool.com/en/batchTool/batchTransfer](https://sol.gtokentool.com/en/batchTool/batchTransfer)
 
 Pick **Solana Mainnet** in the top right, then click **Connect**. Once connected, the confirmation panel shows your balance and other details.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Batch transfer form"><figcaption><p>Batch transfer form (asset / recipients / confirm)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Batch Send page: transfer asset, wallet list and summary"><figcaption><p>Batch Send: transfer asset, wallet list and summary</p></figcaption></figure>
 
 ### 2. Choose the asset
 
@@ -58,9 +58,9 @@ Click **Autofill amounts** and pick one:
 * **Same amount**: every address gets the same value
 * **Random in range**: each address gets a random amount between the minimum and maximum
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Autofill with one amount"><figcaption><p>Autofill amounts: same amount</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Fill amount with one amount for every address"><figcaption><p>Fill amount: Same amount for all</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Autofill with a random range"><figcaption><p>Autofill amounts: random in range</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Fill amount with a random range"><figcaption><p>Fill amount: Random within range</p></figcaption></figure>
 
 ### 5. Review and send
 

@@ -28,13 +28,13 @@ Apri la pagina di clonazione: [https://sol.gtokentool.com/zh-CN/Token/cloneToken
 
 In alto a destra puoi cambiare lingua. Scegli il nodo **Main**, poi clicca per collegare il portafoglio e conferma nel portafoglio. Gli screenshot qui sotto sono fatti in testnet: per operare davvero scegli Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della rete</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della rete</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token da clonare
 
 Incolla nel campo l'indirizzo del contratto del token da clonare.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Inserimento dell'indirizzo del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Inserimento dell'indirizzo del token</p></figcaption></figure>
 
 Se non conosci l'indirizzo del contratto, lo trovi su piattaforme di quotazione o sull'esploratore. Ecco dove si trova su alcune piattaforme molto usate:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Dopo aver inserito l'indirizzo, lo strumento legge i dati del token originale e li inserisce nel modulo: nome, simbolo, decimali, supply totale, descrizione e logo. Verifica il risultato e accertati che sia il token che vuoi clonare.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Controllo dei dati del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Controllo dei dati del token</p></figcaption></figure>
 
 ### 4. Modifica i dati e configura le autorità
 
@@ -66,7 +66,7 @@ Cambia i campi che ti servono, per esempio il nome completo oppure carica un nuo
 
 Poi, nelle impostazioni delle autorità, decidi se rinunciare alle autorità di aggiornamento, congelamento e mint. Il significato è lo stesso della creazione normale: trovi il dettaglio in "Opzioni avanzate" della guida [Creare un token su Solana con un clic](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Modifica dei dati del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Modifica dei dati del token</p></figcaption></figure>
 
 ### 5. Invia e completa la clonazione
 

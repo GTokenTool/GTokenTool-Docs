@@ -26,13 +26,13 @@ description: LP トークンをブラックホールアドレスへ送り、そ�
 * **ウォレット操作**：接続済みウォレットを使い、各ステップで 1 回署名。
 * **秘密鍵操作**：秘密鍵またはニーモニックをインポートしてローカル署名。
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="流動性のバーン"><figcaption><p>流動性バーンページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="流動性のバーン"><figcaption><p>流動性バーンページ</p></figcaption></figure>
 
 ### 2. LP ポジションを探して選択
 
 ウォレットを接続またはインポートしたら「更新」をクリックします。「マイ流動性」にアドレスが保有するプール、LP 残高、比率が表示されます。プールを確認して「選択」をクリックします。
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP ポジション"><figcaption><p>赤枠：バーンする LP ポジションを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="LP ポジション"><figcaption><p>赤枠：バーンする LP ポジションを選択</p></figcaption></figure>
 
 ### 3. バーン数量を入力し、不可逆であることを確認
 

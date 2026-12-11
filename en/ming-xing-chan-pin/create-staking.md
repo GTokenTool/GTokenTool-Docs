@@ -25,11 +25,11 @@ The GTokenTool staking tool deploys a pool in one go: set the start time, durati
 
 Open [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), connect your wallet, and pick a network. The deployment fee shows in the current network's currency.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Fill in the staking parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Fill in the staking settings</p></figcaption></figure>
 
 ### 2. Fill in the staking parameters
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Enter the staking token, reward token, and daily reward</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Enter the staking token, reward token, and daily reward</p></figcaption></figure>
 
 * **Start time:** rewards only start accruing at this point, and it can be in the future.
 * **Pool duration (days):** how many days the pool runs.
@@ -40,7 +40,7 @@ Open [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 
 ### 3. Optional limits
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Set optional limits such as the lock-up and per-address stakes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Set optional limits such as the lock-up and per-address stakes</p></figcaption></figure>
 
 * **Maximum stake:** caps how much each address can stake.
 * **Minimum stake:** the least each address can stake.
@@ -53,16 +53,16 @@ The page calculates the total rewards live, so check that it matches the reward 
 
 The bottom of the page shows the deployment service fee. When the parameters are right, click `Confirm staking pool creation`, approve the reward token in your wallet, and pay the deployment fee and gas. If the existing approval is large enough, the approval step is skipped and the pool deploys directly.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Check the deployment fee, then create the pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Check the deployment service fee, then click Create Token staking</p></figcaption></figure>
 
 ## Results and notes
 
 * The pool appears in the [staking list](https://www.gtokentool.com/miningList), where users can search by staking token address and open its staking page.
 * The pool page shows participants, total staked, start and end times, total paid out, lock-up, and the staking and reward tokens. Users stake, unstake, and claim rewards there.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>On-chain data on the pool page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>On-chain data on the pool page</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Users stake and claim rewards</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Users stake and claim rewards</p></figcaption></figure>
 
 * In [Pool management](https://www.gtokentool.com/mining/info?chainId=56) the owner can:
   * edit the project name, description, website, Telegram, Twitter, and YouTube, all shown on the staking page;
@@ -70,7 +70,7 @@ The bottom of the page shows the deployment service fee. When the parameters are
   * review on-chain data such as total staked and the reward balance.
 * Apart from project details and the lock-up, parameters such as rewards, duration, and limits cannot be changed after creation.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Pool management page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Staking Console: pick a pool to edit its project info and lock-up</p></figcaption></figure>
 
 ## FAQ
 

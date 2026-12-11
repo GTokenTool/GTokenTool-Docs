@@ -20,7 +20,7 @@ La migrazione sposta su un indirizzo nuovo i token e la moneta principale dei po
 
 In "Chiavi private dei portafogli di origine" metti una chiave privata per riga; in "Indirizzo di destinazione" l'indirizzo del portafoglio nuovo. Un indirizzo copiato dalla pagina di prelievo di Binance senza `0x` si può incollare così com'è.
 
-<figure><img src="../../.gitbook/assets/en-wallet-migrate-form.png" alt=""><figcaption><p>Inserisci chiavi private di origine e indirizzo di destinazione</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Inserisci chiavi private di origine e indirizzo di destinazione</p></figcaption></figure>
 
 ### 2. Attiva, se serve, il gas anticipato
 
@@ -35,7 +35,7 @@ Se un portafoglio di origine ha solo token e non ha moneta principale per il gas
 
 Clicca "Scansiona gli asset": la pagina elenca token, saldi, decimali e commissione di servizio.
 
-<figure><img src="../../.gitbook/assets/en-wallet-migrate-scan.png" alt=""><figcaption><p>Dopo la scansione controlla la lista degli asset</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Dopo la scansione controlla la lista degli asset</p></figcaption></figure>
 
 ### 4. Controlla la lista e migra
 

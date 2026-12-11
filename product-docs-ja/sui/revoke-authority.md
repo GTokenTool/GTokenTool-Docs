@@ -26,7 +26,7 @@ GTokenTool の Sui トークン管理ページには「権限を放棄」機能�
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンを検索または選択
 
@@ -43,7 +43,7 @@ GTokenTool の Sui トークン管理ページには「権限を放棄」機能�
 
 必要に応じて選択し、確認して「選択した権限を放棄」をクリックします。ページには「この操作は不可逆です。不要と確定した権限だけを放棄してください」と表示されます。
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
 
 ### 4. ウォレットで確認
 

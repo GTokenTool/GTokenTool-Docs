@@ -18,7 +18,7 @@ GTokenTool でトークンを作成した後、ソース公開の方法が分か
 
 ページに入ったら X Layer チェーンを選び、ウォレットを接続します。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>ウォレットを接続して X Layer チェーンを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>ウォレットを接続して X Layer チェーンを選択</p></figcaption></figure>
 
 ### 2. トークンを選んでコンソールへ
 
@@ -38,7 +38,7 @@ GTokenTool でトークンを作成した後、ソース公開の方法が分か
 
 入力後、「`次へ`」をクリックします。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>対応するパラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>対応するパラメータを入力</p></figcaption></figure>
 
 ### 7. 対応するパラメータを選択
 
@@ -52,7 +52,7 @@ GTokenTool でトークンを作成した後、ソース公開の方法が分か
 
 **仮想マシンバージョン：**default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>対応するパラメータを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>対応するパラメータを選択</p></figcaption></figure>
 
 ### 8. ソースをコピー
 
@@ -62,11 +62,11 @@ GTokenTool でトークンを作成した後、ソース公開の方法が分か
 
 コピーしたら、ソース公開ページへ貼り付けます。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>コントラクトソースを貼り付け</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>コントラクトソースを貼り付け</p></figcaption></figure>
 
 ### 9. 「送信」をクリック
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>「送信」をクリック</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>「送信」をクリック</p></figcaption></figure>
 
 しばらく待つとオープンソース化が完了します。
 
@@ -74,7 +74,7 @@ GTokenTool でトークンを作成した後、ソース公開の方法が分か
 
 コントラクトアドレスをクリックし、「`コントラクト`」をクリックすると、コントラクトがオープンソース化されたことを確認できます。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>コントラクトソースが検証済み</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>コントラクトソースが検証済み</p></figcaption></figure>
 
 ### GTokenTool へのリンク <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

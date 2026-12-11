@@ -27,7 +27,7 @@ GTokenTool 일괄 분배의 '다대다 전송'은 **여러 발신 지갑과 여�
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하거나 오른쪽 '이 모듈'에서 전환합니다. 페이지는 '준비 → 확정 → 일괄 전송' 세 단계입니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰과 금액 모드 선택
 
@@ -42,9 +42,9 @@ GTokenTool 일괄 분배의 '다대다 전송'은 **여러 발신 지갑과 여�
 * **발신 지갑(개인키)**: 한 줄에 개인키 하나 붙여 넣기 또는 파일 업로드, Ed25519 Sui 개인키만 지원;
 * **수취 주소**: 한 줄에 하나 또는 파일 업로드, 주소는 자동 중복 제거.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="다대다 설정"><figcaption><p>금액 모드, 발신 지갑, 수취 주소</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="다대다 설정"><figcaption><p>금액 모드, 발신 지갑, 수취 주소</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="수량과 전송"><figcaption><p>수취 주소별 수량, 잔액 조회, 발수신 매핑</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="수량과 전송"><figcaption><p>수취 주소별 수량, 잔액 조회, 발수신 매핑</p></figcaption></figure>
 
 ### 4. 수취 주소별 수량 설정
 

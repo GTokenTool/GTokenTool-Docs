@@ -18,19 +18,19 @@ description: Sweep BNB or BEP20 tokens from many wallets into one main address i
 
 Open [Batch sweep](https://gtokentool.com/collection?chainId=56). Leave the token address empty to collect the native coin. Enter the destination in **Collect to**, and leave **Amount per wallet** empty to send everything after keeping enough for gas.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Token address, collection target, and amount per wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Token address, collection target, and amount per wallet</p></figcaption></figure>
 
 ### 2. Import the source wallets
 
 One private key per line, or separated by commas or spaces. Keys stay in page memory for local signing only; they are not uploaded or written to disk. Once imported, the page lists the wallets it recognized, with their balances.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>The imported wallets and their balances</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>The imported wallets and their balances</p></figcaption></figure>
 
 ### 3. Start the collection and confirm in your wallet
 
 Check the destination address and the number of wallets, then click **Start collection**. Each wallet pays its own gas, and any wallet without enough is skipped with the reason shown.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Check the details, then start the collection</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Check the details, then start the collection</p></figcaption></figure>
 
 ## Results and notes
 

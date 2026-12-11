@@ -30,7 +30,7 @@ Aqui não existe campo “preço-alvo”, nem RaydiumV2, RaydiumV3 ou um control
 
 O intervalo de execução (segundos) vai de 0 a 1 por padrão, o slippage (%) é 10 e o GAS vem em “padrão” com 500000. As configurações avançadas vêm desligadas: multithread, vários tokens ao mesmo tempo e rodadas de volume. A descrição das configurações avançadas é: “os recursos opcionais ficam todos aqui, recolhidos por padrão; se não precisar, não mexa”.
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Parâmetros padrão do modo queda, com multithread desligado"><figcaption><p>Marque “queda”. O valor fixo padrão é 1000 e o multithread vem desligado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Parâmetros padrão do modo queda, com multithread desligado"><figcaption><p>Marque “queda”. O valor fixo padrão é 1000 e o multithread vem desligado</p></figcaption></figure>
 
 ### 3. Precisa de várias ordens ao mesmo tempo? Ative “multithread”
 
@@ -38,13 +38,13 @@ Ao ativar “multithread”, as configurações avançadas mostram “1 item ati
 
 Se você não precisa disparar várias ordens ao mesmo tempo, deixe o “multithread” desligado.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Modo queda com multithread ativado, padrão 4 e intervalo de 3 a 4 segundos"><figcaption><p>Com “multithread” ativado aparece “1 item ativado”, 4 transações simultâneas por padrão e intervalo de 3 a 4 segundos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Modo queda com multithread ativado, padrão 4 e intervalo de 3 a 4 segundos"><figcaption><p>Com “multithread” ativado aparece “1 item ativado”, 4 transações simultâneas por padrão e intervalo de 3 a 4 segundos</p></figcaption></figure>
 
 ### 4. Clique em “Iniciar” e mantenha a página aberta
 
 No “log de execução”, clique em “Iniciar” e, para encerrar, em “Parar”. Sem token escolhido, o “preço atual” pode aparecer como $ NaN. À direita aparece “taxa: 0.001 SOL”. Com a operação rodando, mantenha a página aberta. Este guia não tem captura de resultado.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL</p></figcaption></figure>
 
 ## Resultado e cuidados
 

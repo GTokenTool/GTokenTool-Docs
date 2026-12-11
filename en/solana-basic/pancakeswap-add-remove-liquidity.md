@@ -20,47 +20,47 @@ PancakeSwap is the DEX most people use on BSC. This guide follows the standard V
 
 Open PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc), then click Connect in the top right.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Opening PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Opening PancakeSwap</p></figcaption></figure>
 
 Choose MetaMask and confirm in your wallet.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Choosing a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Choosing a wallet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Wallet connected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Wallet connected, shown on the portfolio page</p></figcaption></figure>
 
 ### 2. Open the liquidity page and choose V2
 
 In the menu, go to **Earn** → **Farm / Liquidity**, or open the [liquidity positions page](https://pancakeswap.finance/liquidity/positions) directly.
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Opening liquidity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>The Liquidity / Farms page</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Liquidity positions page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>The My Positions page</p></figcaption></figure>
 
 Click **Add liquidity**.
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Add liquidity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>The Add Liquidity page</p></figcaption></figure>
 
 ### 3. Choose the pair
 
 Pick two tokens: usually BNB or USDT on the left, your own token on the right.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Choosing the pair</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Choosing the pair</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Searching for your token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Searching for the token by contract address</p></figcaption></figure>
 
 Once the pair is selected, make sure you pick **V2 liquidity**. V3 only works for standard tokens; anything with custom mechanics has to go into V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Choosing V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Choosing V2</p></figcaption></figure>
 
 ### 4. Enter amounts, approve, and add
 
 Enter the amount for each side according to your plan. The ratio between them sets the starting price: 1000 USDT plus 1000 tokens means the token opens at 1 USD.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Entering both amounts</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Entering both amounts</p></figcaption></figure>
 
 Approve USDT, then your token, one after the other.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Approving the token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Enable USDT to approve the token</p></figcaption></figure>
 
 After both approvals go through, click **Add** and confirm in your wallet. The pool shows up on the liquidity page right after.
 
@@ -70,25 +70,25 @@ After both approvals go through, click **Add** and confirm in your wallet. The p
 
 Find your position on the liquidity page and click **Manage this pair**.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Managing the position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Opening the position expands its manage actions</p></figcaption></figure>
 
 Click **Remove**.
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Removing liquidity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>The Remove BNB-USDT Liquidity page</p></figcaption></figure>
 
 Choose how much to withdraw: 50% pulls half, `Max` pulls 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Choosing the withdrawal percentage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Choosing 50%</p></figcaption></figure>
 
 Click approve and confirm in your wallet.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Approve</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Click Enable to approve the LP token</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Confirm in your wallet</p></figcaption></figure>
 
 Click **Remove** again and confirm each transaction; the liquidity comes out. The position disappears from the liquidity page once it settles.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Confirming the removal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>The You will receive summary before Confirm</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Waiting for the transaction</p></figcaption></figure>
 

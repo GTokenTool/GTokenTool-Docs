@@ -21,19 +21,19 @@ Apri [https://app.uniswap.org/pool](https://app.uniswap.org/pool).
 
 Clicca "Pool" e poi connetti il portafoglio.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Apri la pagina dei pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Apri la pagina dei pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Seleziona i pool V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Scegli V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Scegli V2</p></figcaption></figure>
 
 ### 3. Crea il pool o aggiungi liquidità V2
 
 Aperta la pagina V2 vedi le liquidità già aggiunte; se non ce ne sono compare "Nessuna liquidità trovata".
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Crea la coppia o aggiungi liquidità V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Crea la coppia o aggiungi liquidità V2</p></figcaption></figure>
 
 * **Crea coppia**: crea una nuova coppia di scambio, da scegliere quando metti liquidità per la prima volta.
 * **Importa pool**: importa un pool già esistente.
@@ -43,11 +43,11 @@ Aperta la pagina V2 vedi le liquidità già aggiunte; se non ce ne sono compare 
 
 Cerca il token tramite l'indirizzo del contratto e abbinalo a ETH (o a un'altra moneta di base).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Scegli il token per indirizzo del contratto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Scegli il token per indirizzo del contratto</p></figcaption></figure>
 
 Inserisci le quantità dei due lati. Il rapporto tra le due determina il prezzo iniziale.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Inserisci le quantità dei due lati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Inserisci le quantità dei due lati</p></figcaption></figure>
 
 ### 5. Autorizza e conferma
 

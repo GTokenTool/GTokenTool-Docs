@@ -4,7 +4,7 @@ description: Launch a token on LetsBonk with a bundled buy, keeping the original
 
 # Letsbonk token creation and bundled buy
 
-This tool creates a token on LetsBonk and buys it in a bundle. It uses the same form as the PUMP token creation and bundled buy guide, so open [Pump launch and buy](https://sol.gtokentool.com/zh-CN/pump/bundle). The on-page guide and FAQ still treat LetsBonk separately: the guide's cap says Pump allows up to 16 imported addresses and LetsBonk **12**; the FAQ lists Pump at **0.02** SOL per address (LetsBonk **0.03**), with VIP at 0.001. The form's issue section says up to 12 addresses at 0.02 SOL each.
+This tool creates a token on LetsBonk and buys it in a bundle. It uses the same form as the PUMP token creation and bundled buy guide, so open [Pump launch and buy](https://sol.gtokentool.com/en/pump/bundle). The on-page guide and FAQ still treat LetsBonk separately: the guide's cap says Pump allows up to 16 imported addresses and LetsBonk **12**; the FAQ lists Pump at **0.02** SOL per address (LetsBonk **0.03**), with VIP at 0.001. The form's issue section says up to 12 addresses at 0.02 SOL each.
 
 ## Video tutorial
 
@@ -21,25 +21,25 @@ This tool creates a token on LetsBonk and buys it in a bundle. It uses the same 
 
 ### 1. Open the token creation page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/zh-CN/pump/bundle)
+Open: [https://sol.gtokentool.com/en/pump/bundle](https://sol.gtokentool.com/en/pump/bundle)
 
 The page title is **Pump launch and buy**. The PUMP token creation and bundled buy guide walks through the fields in more detail.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/tAzERjp0Ek5xNCpaGrph/pump-bundle-01-full-unconnected.png" alt="Pump launch and buy page, wallet not connected"><figcaption><p>Enter the token details, upload an icon, and check the feature options, imported wallets, and issue section</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Pump launch and buy page, wallet not connected"><figcaption><p>Full page before connecting: token info, token logo, features, other wallet buy parameters, token contract, and launch; the launch button reads Connect</p></figcaption></figure>
 
 ### 2. Fill in the token details and upload an icon
 
 In **Token details**, enter the name, ticker, buy amount, and description, and choose SOL or USDC as the raise currency. Upload a logo under **Token icon**.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/3xosoQq65EmltYG0vYgj/pump-bundle-02-token-fields.png" alt="Token details fields"><figcaption><p>Enter the token name, ticker, buy amount, and description</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Token details fields"><figcaption><p>Token Info: name, symbol, purchase amount, and description, with SOL or USDC for the raise</p></figcaption></figure>
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/MQysh8zQqU7qg6lFaD6j/pump-bundle-03-logo-upload.png" alt="Token icon upload area"><figcaption><p>Upload the token icon at the recommended size</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Token icon upload area"><figcaption><p>Token Logo upload area: drag a file in or click to upload, 256 x 256 px recommended</p></figcaption></figure>
 
 ### 3. Turn on the options you need
 
 **Add contact details**, **Chaos mode**, **Holder rewards**, and **Launch and migrate then buy** under **Feature options** are off by default. Turn one on only when you need it, and read the page notes first.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/1PVtYcVnLvha9cTy9gQy/pump-bundle-04-options.png" alt="Feature options off by default"><figcaption><p>All feature options are off by default; read how fees and conditions change before turning one on</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Feature options off by default"><figcaption><p>Features: add social links, Mayhem mode, cashback rewards, and launch and migrate buy, all off by default</p></figcaption></figure>
 
 ### 4. Import wallets to buy first (optional)
 
@@ -49,17 +49,17 @@ Turn on **Buy first from imported wallets**, then add wallets and their buy amou
 Imported private keys are used for local signing only. Do not share them with anyone. Leave each imported wallet enough SOL for network fees.
 {% endhint %}
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/FCe5EqVWJ9XoavkE0xFu/pump-bundle-05-import-wallets-off.png" alt="Import wallets option switched off"><figcaption><p>Buy first from imported wallets is off by default; turn it on before adding addresses</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Import wallets option switched off"><figcaption><p>Other Wallet Buy Parameters: Import Other Wallets for Priority Purchase is off</p></figcaption></figure>
 
 ### 5. Check the fees and create the token
 
 The issue section says: up to 12 addresses, all service fees paid by the dev wallet, 0.02 SOL per address. The on-page guide and FAQ list 0.03 SOL per address and a 12-address cap for LetsBonk. Before you connect the issue button reads **Connect**; after connecting, click **Create now** and confirm in your wallet.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/bWut7cbUVoWEZUoD5DEs/pump-bundle-06-tip-and-fee.png" alt="Issue section fees and the on-page guide"><figcaption><p>Fees in the issue section, plus the address cap and service fee notes from the on-page guide (including the LetsBonk differences)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Issue section fees and the on-page guide"><figcaption><p>Token Contract and Launch cards, plus the address cap, service fee, and Jito tip rows from the on-page guide</p></figcaption></figure>
 
 Optionally expand **Add contact details** to enter a website, Telegram, and Twitter:
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/OSxelWcaBswGJ5utv2es/pump-bundle-07-contacts-empty.png" alt="Empty contact fields"><figcaption><p>Optional contact fields; leave the other feature options off</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Empty contact fields"><figcaption><p>Add Social Links expanded: official website, Telegram, and Twitter fields</p></figcaption></figure>
 
 ## Results and notes
 

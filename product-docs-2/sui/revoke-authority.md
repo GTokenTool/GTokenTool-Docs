@@ -26,7 +26,7 @@ Quản lý token: [https://sui.gtokentool.com/zh-CN/Token/management](https://su
 
 Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Tìm hoặc chọn token
 
@@ -43,7 +43,7 @@ Nhấp tab 「Từ bỏ quyền」ở phía trên trang, trang sẽ hiển thị
 
 Tích chọn theo nhu cầu, kiểm tra rồi nhấp 「Từ bỏ quyền đã chọn」. Trang sẽ nhắc 「Thao tác này không thể đảo ngược, chỉ nên bỏ những quyền chắc chắn không dùng nữa」.
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
 
 ### 4. Xác nhận trong ví
 

@@ -28,13 +28,13 @@ Abra a página de clone: [https://sol.gtokentool.com/zh-CN/Token/cloneToken](htt
 
 No canto superior direito dá para trocar o idioma. Escolha a rede **Main**, clique em conectar carteira e confirme na carteira. As imagens abaixo foram feitas na testnet; na operação real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
 
 ### 2. Informe o contrato do token a clonar
 
 Cole o endereço do contrato no campo.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Informar o endereço do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Informar o endereço do token</p></figcaption></figure>
 
 Se você ainda não tem o endereço, dá para encontrá-lo em plataformas de cotação ou direto on-chain. Veja onde ele aparece em algumas das mais usadas:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Depois de informar o endereço, a ferramenta lê o token original e preenche o formulário automaticamente: nome, símbolo, decimais, oferta total, descrição e logo. Antes de seguir, confirme que é o token que você quer clonar.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Conferir as informações do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Conferir as informações do token</p></figcaption></figure>
 
 ### 4. Ajuste os dados do clone e as autoridades
 
@@ -66,7 +66,7 @@ Altere o que precisar — por exemplo, trocar o nome ou enviar um logo novo (rec
 
 Depois, defina nas autoridades se você abre mão das autoridades de atualização, congelamento e mintagem. O significado de cada uma é o mesmo da emissão comum; veja “Opções avançadas” em [Emissão Solana com um clique](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Alterar as informações do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Alterar as informações do token</p></figcaption></figure>
 
 ### 5. Envie e conclua o clone
 

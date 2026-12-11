@@ -24,25 +24,25 @@ Menu Chrome → **Cài đặt** → **Quyền riêng tư và bảo mật**.
 
 Mở **Cài đặt trang web** (hoặc 「Cookie và dữ liệu trang web」).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Xem quyền và dữ liệu của từng trang
 
 Vào danh sách 「Xem quyền và dữ liệu các trang lưu trên thiết bị của bạn」.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Tìm và xóa trang mục tiêu
 
 Tìm `gtokentool` hoặc tên miền cụ thể → mở trang đó → **Xóa dữ liệu** / xóa.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Quay lại trang và làm mới cứng
 
 Mở lại GTokenTool, dùng `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) để làm mới cứng, rồi kết nối ví và thử lại.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Kết quả và lưu ý
 

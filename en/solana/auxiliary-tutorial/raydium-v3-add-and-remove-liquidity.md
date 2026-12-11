@@ -20,7 +20,7 @@ In community docs, "Raydium V3" usually refers to the route that uses **standard
 
 ### Recommended: GTokenTool
 
-1. Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool).
+1. Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool).
 2. Choose **CPMM** (standard constant product) or **CLMM**.
 3. Enter the token pair and the amounts or price, then sign. See the [Raydium CPMM guide](../liquidity-management/create-raydium-cpmm-liquidity.md) and the [CLMM guide](../liquidity-management/add-stablecoin-clmm-liquidity.md).
 
@@ -28,23 +28,23 @@ In community docs, "Raydium V3" usually refers to the route that uses **standard
 
 1. Open [https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/) (or the liquidity entry in the site navigation) and connect your wallet. You can switch the language from the settings in the top-right corner:
 
-<figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-settings-language.png" alt=""><figcaption><p>Settings, with Language set to English</p></figcaption></figure>
 
 2. Choose create, then standard AMM / CPMM. For concentrated liquidity pick CLMM, which has a more involved flow.
 
-<figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-pools-page.png" alt=""><figcaption><p>Liquidity Pools, with Create in the top right</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-create-pool-type.png" alt=""><figcaption><p>Pick Standard AMM under Pool type</p></figcaption></figure>
 
 3. Enter the token amount, quote amount, start time, and initial price, then initialize and confirm in your wallet.
 
-<figure><img src="../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-initial-liquidity.png" alt=""><figcaption><p>Enter the base token amount and the quote token amount</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time.png" alt=""><figcaption><p>Switch Start time to Custom to set a launch time</p></figcaption></figure>
 
 For the start time, Raydium usually shows UTC alongside your local time zone:
 
-<figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time-calendar.png" alt=""><figcaption><p>The calendar sets the date and the time field is in UTC</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 
@@ -60,7 +60,7 @@ For the start time, Raydium usually shows UTC alongside your local time zone:
 
 <figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 
-* Or use GTokenTool's [remove liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) tool.
+* Or use GTokenTool's [remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/remove) tool.
 
 If you set a future start time, your position may not appear until trading opens.
 
@@ -72,7 +72,7 @@ If you set a future start time, your position may not appear until trading opens
 
 ### Q: What if I didn't revoke the freeze authority?
 
-**A:** Revoke it in [Token management](https://sol.gtokentool.com/zh-CN/Token/management) and try again. If it still fails, clear your cache or switch networks and retry.
+**A:** Revoke it in [Token management](https://sol.gtokentool.com/en/Token/management) and try again. If it still fails, clear your cache or switch networks and retry.
 
 ## Connect with GTokenTool
 

@@ -25,7 +25,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken](htt
 
 Xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」.
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Biểu mẫu đốt thanh khoản khi chưa có dữ liệu"><figcaption><p>Đốt thanh khoản (chưa kết nối / phí 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Biểu mẫu đốt thanh khoản khi chưa có dữ liệu"><figcaption><p>Đốt thanh khoản (chưa kết nối / phí 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Điền token, chọn token định giá và loại pool
 

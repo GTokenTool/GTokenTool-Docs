@@ -26,7 +26,7 @@ description: 'Pump.fun에서 토큰을 만들고 생성 지갑의 첫 매수와 
 
 페이지 제목은 'Pump 출시 및 매수'입니다. 오른쪽 위 **Connect**를 눌러 지갑을 연결하고 네트워크가 **Solana Mainnet**인지 확인합니다. 언어 전환은 '한국어'로 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Pump 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 토큰 정보, 토큰 아이콘, 기능 옵션, 다른 지갑 매수 파라미터, 토큰 컨트랙트와 발행 영역, 발행 버튼은 Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Pump 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 토큰 정보, 토큰 아이콘, 기능 옵션, 다른 지갑 매수 파라미터, 토큰 컨트랙트와 발행 영역, 발행 버튼은 Connect</p></figcaption></figure>
 
 ### 2. 토큰 정보 입력 및 모금 코인 선택
 
@@ -38,13 +38,13 @@ description: 'Pump.fun에서 토큰을 만들고 생성 지갑의 첫 매수와 
 * **소개**
 * **모금 코인**: SOL 또는 USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="토큰 정보 필드"><figcaption><p>전체 이름, 심볼, 구매 수량 입력 및 모금 코인 SOL/USDC 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="토큰 정보 필드"><figcaption><p>전체 이름, 심볼, 구매 수량 입력 및 모금 코인 SOL/USDC 선택</p></figcaption></figure>
 
 ### 3. 토큰 아이콘 업로드
 
 '토큰 아이콘'에 로고를 드래그하거나 클릭해 업로드합니다. 권장 크기 256×256픽셀이며 png, jpg, jpeg, gif를 지원합니다. 업로드되지 않으면 네트워크를 바꿔 보세요.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="토큰 아이콘 업로드 영역 빈 상태"><figcaption><p>토큰 아이콘 업로드 영역: 드래그 또는 클릭, 256×256 권장</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="토큰 아이콘 업로드 영역 빈 상태"><figcaption><p>토큰 아이콘 업로드 영역: 드래그 또는 클릭, 256×256 권장</p></figcaption></figure>
 
 ### 4. 필요에 따라 기능 옵션 켜기
 
@@ -57,9 +57,9 @@ description: 'Pump.fun에서 토큰을 만들고 생성 지갑의 첫 매수와 
 
 처음 사용할 때는 뒤 세 가지를 끈 상태로 요금과 첫 매수 요건을 이해한 뒤 켜는 것을 권장합니다. '연락처 추가'를 켜면 공식 웹사이트, Telegram, Twitter 등 빈 항목을 입력할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="기능 옵션 모두 꺼짐"><figcaption><p>기능 옵션: 연락처 추가, 혼란 모드, 보유자 보상, 출시 및 마이그레이션 매수</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="기능 옵션 모두 꺼짐"><figcaption><p>기능 옵션: 연락처 추가, 혼란 모드, 보유자 보상, 출시 및 마이그레이션 매수</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="연락처 추가를 펼친 빈 필드"><figcaption><p>'연락처 추가'를 켜면 공식 웹사이트, Telegram, Twitter(선택) 입력 가능</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="연락처 추가를 펼친 빈 필드"><figcaption><p>'연락처 추가'를 켜면 공식 웹사이트, Telegram, Twitter(선택) 입력 가능</p></figcaption></figure>
 
 ### 5. (선택) 서브 지갑 우선 매수 가져오기
 
@@ -69,7 +69,7 @@ description: 'Pump.fun에서 토큰을 만들고 생성 지갑의 첫 매수와 
 가져온 개인키는 브라우저 로컬 서명에만 사용됩니다. 개인키를 누구에게도 보내지 말고 튜토리얼 스크린샷이나 채팅에 노출하지 마세요. 가져온 지갑마다 매수 금액이 잔액을 모두 차지하지 않도록 네트워크 수수료를 남겨 두세요.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="서브 지갑 우선 매수 가져오기 꺼짐"><figcaption><p>'서브 지갑 우선 매수 가져오기'가 꺼진 파라미터 영역. 필요할 때 켜고 안내에 따라 가져오기</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="서브 지갑 우선 매수 가져오기 꺼짐"><figcaption><p>'서브 지갑 우선 매수 가져오기'가 꺼진 파라미터 영역. 필요할 때 켜고 안내에 따라 가져오기</p></figcaption></figure>
 
 ### 6. 요금과 토큰 컨트랙트 옵션 확인 후 연결해 생성
 
@@ -79,7 +79,7 @@ description: 'Pump.fun에서 토큰을 만들고 생성 지갑의 첫 매수와 
 
 같은 페이지 안내의 주소 상한과 폼의 '최대 12개 주소 지원'이 다를 수 있으므로 제출 전 페이지 실제 문구를 기준으로 하세요.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="발행 영역 요금과 페이지 내 안내"><figcaption><p>발행 영역 요금 설명과 같은 페이지 'pump.fun에서 번들 매수하는 방법' 안내의 주소 상한·서비스 요금 설명</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="발행 영역 요금과 페이지 내 안내"><figcaption><p>발행 영역 요금 설명과 같은 페이지 'pump.fun에서 번들 매수하는 방법' 안내의 주소 상한·서비스 요금 설명</p></figcaption></figure>
 
 ## 결과와 주의사항
 

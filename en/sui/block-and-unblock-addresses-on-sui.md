@@ -22,11 +22,11 @@ This requires the token to have the blocklist feature enabled at launch and the 
 
 ### 1. Open token management and connect a wallet
 
-Token management: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
+Token management: [https://sui.gtokentool.com/en/Token/management](https://sui.gtokentool.com/en/Token/management)
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and use Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Check Mainnet in the top right, then click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
 
 ### 2. Search for or select a token
 
@@ -42,7 +42,7 @@ Click the **Freeze account** tab and enter the address to block:
 * **Global block:** stop every transfer of the token at once, useful for an emergency stop
 * **Global unblock:** resume all transfers
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Token management actions"><figcaption><p>Token management: action area for the selected tab</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Token management actions"><figcaption><p>Freeze account tab in Token management</p></figcaption></figure>
 
 Check the address, click the matching button, and confirm the transaction in the wallet popup (1 SUI fee).
 
@@ -50,7 +50,7 @@ Check the address, click the matching button, and confirm the transaction in the
 
 Click the **Unfreeze account** tab, enter the address to unblock, click **Unblock**, and confirm in your wallet.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Token management actions"><figcaption><p>Token management: action area for the selected tab</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Token management actions"><figcaption><p>Unfreeze account tab in Token management</p></figcaption></figure>
 
 ### 5. Check the result
 

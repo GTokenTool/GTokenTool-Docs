@@ -30,7 +30,7 @@ description: 時価総額管理ページの「売り崩し」モードと、詳�
 
 実行間隔（秒）はデフォルト 0〜1、スリッページ (%) はデフォルト 10、GAS はデフォルト「デフォルト」で数値は 500000 です。詳細設定はデフォルトでオフです。マルチスレッド、複数トークン同時生成、ラウンド数。詳細設定の説明は「任意機能をここにまとめてあり、デフォルトは折りたたみ。不要なら触らないでください」です。
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="売り崩しモードのデフォルトパラメータ。マルチスレッドはオフ"><figcaption><p>「売り崩し」を選択。デフォルト固定金額は 1000、マルチスレッドはデフォルトでオフ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="売り崩しモードのデフォルトパラメータ。マルチスレッドはオフ"><figcaption><p>「売り崩し」を選択。デフォルト固定金額は 1000、マルチスレッドはデフォルトでオフ</p></figcaption></figure>
 
 ### 3. 複数取引を同時に送る場合は「マルチスレッド」をオン
 
@@ -38,13 +38,13 @@ description: 時価総額管理ページの「売り崩し」モードと、詳�
 
 複数取引を同時に送る必要がない場合は、「マルチスレッド」をオフのままにしてください。
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="売り崩しモードでマルチスレッドをオン。デフォルト 4、間隔 3〜4 秒"><figcaption><p>「マルチスレッド」をオンにすると 1 項目有効化済みと表示。デフォルトは 4 件同時、実行間隔は 3〜4 秒</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="売り崩しモードでマルチスレッドをオン。デフォルト 4、間隔 3〜4 秒"><figcaption><p>「マルチスレッド」をオンにすると 1 項目有効化済みと表示。デフォルトは 4 件同時、実行間隔は 3〜4 秒</p></figcaption></figure>
 
 ### 4. 「開始」をクリックし、ページを開いたままにする
 
 「実行ログ」で「開始」をクリックし、終了時は「停止」をクリックします。トークン未選択時は「現在価格」が $ NaN と表示される場合があります。右側に「費用: 0.001 SOL」と表示されます。実行中は現在のページを開いたままにしてください。本文には実行結果のスクリーンショットはありません。
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>「開始」をクリック。費用は 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>「開始」をクリック。費用は 0.001 SOL</p></figcaption></figure>
 
 ## 結果と注意点
 

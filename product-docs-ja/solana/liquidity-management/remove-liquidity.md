@@ -22,7 +22,7 @@ GTokenTool の**流動性削除**ツールは、「トークンコントラク�
 
 開きます：[https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="流動性削除の空フォーム"><figcaption><p>Solana 流動性の削除（未接続 / 費用 0.005 SOL）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="流動性削除の空フォーム"><figcaption><p>Solana 流動性の削除（未接続 / 費用 0.005 SOL）</p></figcaption></figure>
 
 ### 2. トークン、基軸トークン、プール種別を入力
 

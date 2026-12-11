@@ -31,7 +31,7 @@ Mở [khu vực Four](https://www.gtokentool.com/bundle), trong 「Thông tin to
 
 Xác nhận ảnh xem trước bên trái hiển thị đúng, rồi điền tên token, ký hiệu và mô tả, sau đó làm theo [Hướng dẫn tạo token FOUR và mua theo bó](four-create-and-buy.md) để hoàn tất.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Dán liên kết ảnh static.four.meme vào Logo URL ở khu vực Four</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Dán liên kết ảnh static.four.meme vào Logo URL ở khu vực Four</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

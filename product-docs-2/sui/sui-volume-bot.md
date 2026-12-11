@@ -28,19 +28,19 @@ Bot vốn hóa: [https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool
 
 Vào trang, kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Chọn cặp token
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Cặp token"><figcaption><p>Cặp token: đồng cơ sở và đồng mục tiêu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Cặp token"><figcaption><p>Cặp token: đồng cơ sở và đồng mục tiêu</p></figcaption></figure>
 
 **Đồng cơ sở (đồng định giá):** nhấp vào khu đồng cơ sở, chọn SUI, USDC hoặc USDT trong cửa sổ hiện ra:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Chọn đồng cơ sở"><figcaption><p>Đồng cơ sở: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Chọn đồng cơ sở"><figcaption><p>Đồng cơ sở: SUI / USDC / USDT</p></figcaption></figure>
 
 **Đồng mục tiêu:** nhấp vào khu đồng mục tiêu, nhập kiểu token Sui đầy đủ trong cửa sổ (định dạng `0x…::module::SYMBOL`, ví dụ `0x0eab…369c::echo::ECHO`) rồi tìm và chọn. Phải kết nối ví trước mới tìm được token on-chain.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Chọn đồng mục tiêu"><figcaption><p>Đồng mục tiêu: nhập kiểu token đầy đủ rồi tìm</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Chọn đồng mục tiêu"><figcaption><p>Đồng mục tiêu: nhập kiểu token đầy đủ rồi tìm</p></figcaption></figure>
 
 ### 3. Chọn chế độ và đặt tham số
 
@@ -48,9 +48,9 @@ Vào trang, kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」,
 * **Bán (xả giá):** giá mục tiêu phải thấp hơn giá hiện tại; số tiền là lượng token sẽ bán.
 * **Tạo khối lượng:** mua và bán ngẫu nhiên, có thể đặt xác suất mua/bán, số tiền và ngưỡng tối thiểu.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Tham số chế độ bán"><figcaption><p>Tham số chế độ bán (xả giá)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Tham số chế độ bán"><figcaption><p>Tham số chế độ bán (xả giá)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Tham số chế độ tạo khối lượng"><figcaption><p>Tham số chế độ tạo khối lượng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Tham số chế độ tạo khối lượng"><figcaption><p>Tham số chế độ tạo khối lượng</p></figcaption></figure>
 
 Giải thích tham số thực thi:
 
@@ -68,13 +68,13 @@ Nhấp tab 「Ví bot」ở bên phải (hoặc 「Quản lý ví」), rồi nh�
 * Nhập xong có thể 「Làm mới ví」để cập nhật số dư, 「Xóa tất cả」để dọn sạch;
 * Chỉ những ví được tích mới tham gia giao dịch.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Ví bot"><figcaption><p>Ví bot: nhập ví và tích chọn ví tham gia giao dịch</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Ví bot"><figcaption><p>Ví bot: nhập ví và tích chọn ví tham gia giao dịch</p></figcaption></figure>
 
 ### 5. Bắt đầu chạy
 
 Quay lại tab 「Bot vốn hóa」, tích chọn ví rồi nhấp 「Bắt đầu」, nhật ký chạy hiển thị theo thời gian thực; cần dừng thì nhấp 「Dừng」. Mỗi lần chạy lưu lại một bản ghi.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Nhật ký chạy"><figcaption><p>Nhật ký chạy: bắt đầu / dừng, log và giá hiện tại</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Nhật ký chạy"><figcaption><p>Nhật ký chạy: bắt đầu / dừng, log và giá hiện tại</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

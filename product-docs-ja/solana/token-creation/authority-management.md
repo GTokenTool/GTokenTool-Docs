@@ -32,13 +32,13 @@ GTokenTool で発行しロゴをアップロードしたトークンは、この
 
 ウォレットを接続し、ネットワークノードで **Main**（メインネット）を選択します。
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>ウォレットを接続してメインネットを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>ウォレットを接続してメインネットを選択</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して読み込む
 
 「トークンアドレス」にアドレスを入力して読み込みます。トークン情報（名称、トークン標準、総供給量）が表示され、下の「権限管理」エリアに、凍結権限の放棄、追加発行権限の放棄、更新権限の放棄の 3 項目が並びます。
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>トークン情報を入力して読み込む</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>トークン情報を入力して読み込む</p></figcaption></figure>
 
 ### 3. 該当権限を持っているか確認
 
@@ -48,7 +48,7 @@ GTokenTool で発行しロゴをアップロードしたトークンは、この
 
 ある権限が「放棄済み」と表示されている場合、現在のウォレットはその権限を持たず、操作できません。自分が持つ権限だけを操作できます。
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>放棄済みの状態</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>放棄済みの状態</p></figcaption></figure>
 
 ### 4. 放棄する権限を選んで確認
 

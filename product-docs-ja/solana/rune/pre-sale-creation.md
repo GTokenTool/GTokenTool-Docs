@@ -22,11 +22,11 @@ SOL プレセール作成リンク：[https://sol.gtokentool.com/zh-CN/presale](
 
 Runes 作成ページに入り、右上の「`Connect`」をクリックしてウォレットを接続し、Main ネットワークのノードを選択します。ここではテストネットで説明します。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
 
 ### 2. パラメータを入力
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>パラメータを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>パラメータを入力</p></figcaption></figure>
 
 **名称：**作成するテーマの名称を設定します。
 
@@ -44,7 +44,7 @@ Runes 作成ページに入り、右上の「`Connect`」をクリックして�
 
 ### 3. 「確定」をクリックしてプレセールを作成
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>1 回目のウォレット確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt=""><figcaption><p>1 回目のウォレット確認</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>2 回目のウォレット確認</p></figcaption></figure>
 

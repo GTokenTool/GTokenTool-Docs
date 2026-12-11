@@ -23,13 +23,13 @@ Go to `https://www.gtokentool.com/FourSell?chainId=56` and check that the networ
 
 There is no wallet connection on this page. You add the wallets by importing private keys or generating them.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page; check that the top right says BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Sell All page: BNB Chain in the top right, with Token address, Slippage, and the DEX buttons</p></figcaption></figure>
 
 ### 2. Enter the token address and select SWAP(V2)
 
 Paste the token contract address, check that the token name, ticker, and decimals below it are right, then click **SWAP(V2)** under **DEX**.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>Select SWAP(V2) and enter the token address and quote token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>DEX set to SWAP(V2) with the Quote token filled in, and the page reads "Pool found on SWAP(V2)"</p></figcaption></figure>
 
 ### 3. Pick the quote token
 
@@ -50,7 +50,7 @@ Click **Generate wallets** or **Import wallets** to open the wallet manager:
 
 Keep at least 0.001 BNB in every wallet for gas.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Wallet manager: import private keys or generate new wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Wallet manager (import / generate / export): paste private keys one per line, or generate new wallets</p></figcaption></figure>
 
 ### 6. Enter a sell amount for each row
 
@@ -60,7 +60,7 @@ In the **Sell amount (ticker)** column, enter an amount for each wallet:
 * To empty a wallet, click **Max** on its row.
 * Every row needs a value; the page names any wallet you leave blank.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Three wallets with their own sell amounts; the service fee is totaled by tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Three wallets with their own Sell amount (Cake) rows; the Sell total (Cake) line adds them up</p></figcaption></figure>
 
 ### 7. Click **Sell all**
 
@@ -68,7 +68,7 @@ After you click, the page runs **get quotes → fetch nonces → simulate the ba
 
 On success, **Status** shows **On-chain** and the page lists each wallet's approval and sell plus the service fee paid by wallet 1. Click **Block explorer** next to a hash to look it up.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Sold: approvals, sells, and the service fee are all on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Status: Confirmed — "All 7 transactions in this bundle are on chain", each with a Block explorer link</p></figcaption></figure>
 
 ## Results and notes
 

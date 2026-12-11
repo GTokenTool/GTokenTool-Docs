@@ -23,11 +23,11 @@ Il flusso è quasi identico a [Creare staking mining](create-mining.md): cambia 
 
 Apri [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), connetti il portafoglio e scegli la rete.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Compila i parametri dello staking NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Compila i parametri dello staking NFT</p></figcaption></figure>
 
 ### 2. Compila i parametri del mining
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Inserisci contratto NFT, token di reward e reward giornaliero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Inserisci contratto NFT, token di reward e reward giornaliero</p></figcaption></figure>
 
 * **Inizio**: gli interessi partono da quel momento.
 * **Durata del mining (giorni)**: per quanti giorni gira la pool.
@@ -38,7 +38,7 @@ Apri [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.co
 
 ### 3. Limiti facoltativi
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Imposta periodo di blocco, limite per indirizzo e altri vincoli facoltativi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Imposta periodo di blocco, limite per indirizzo e altri vincoli facoltativi</p></figcaption></figure>
 
 Attivando i rispettivi interruttori puoi impostare:
 
@@ -52,7 +52,7 @@ La pagina calcola in tempo reale il totale dei reward: prima di inviare controll
 
 Controllati i parametri, tocca `Conferma creazione staking NFT`, completa l'autorizzazione del token di reward e paga commissione di deploy e gas dal portafoglio. A deploy completato la pool compare subito in [Elenco staking NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Controlla i costi e conferma la creazione dello staking NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Controlla i costi e conferma la creazione dello staking NFT</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

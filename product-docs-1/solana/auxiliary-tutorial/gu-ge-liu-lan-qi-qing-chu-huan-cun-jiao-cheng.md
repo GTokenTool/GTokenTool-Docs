@@ -24,25 +24,25 @@ Chrome 메뉴 → **설정** → **개인정보 및 보안**.
 
 **사이트 설정**(또는 '쿠키 및 사이트 데이터')을 엽니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. 사이트별 권한과 데이터 보기
 
 '기기의 각 사이트 권한 및 저장된 데이터 보기' 목록으로 들어갑니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. 대상 사이트 검색 후 삭제
 
 `gtokentool` 또는 구체적인 도메인을 검색하고 해당 사이트를 열어 **데이터 삭제** / 정리를 누릅니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. 사이트로 돌아가 강력 새로고침
 
 GTokenTool을 다시 열고 `Ctrl+Shift+R`(macOS: `Cmd+Shift+R`)로 강제 새로고침한 뒤 지갑을 다시 연결합니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## 결과와 주의사항
 

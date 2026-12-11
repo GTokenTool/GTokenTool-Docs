@@ -26,32 +26,32 @@ Criar liquidez: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool
 
 No canto superior direito, confirme que a rede é a «Mainnet» e clique em «Conectar carteira». Recomendamos a Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Escolha a moeda base e a moeda de cotação
 
 * **Moeda base:** o token que você emitiu ou quer colocar na pool (escolhido entre os tokens da carteira conectada);
 * **Moeda de cotação:** abra a lista e escolha SUI, USDC ou USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Escolha do par"><figcaption><p>Par: moeda base e moeda de cotação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Escolha do par"><figcaption><p>Par: moeda base e moeda de cotação</p></figcaption></figure>
 
 ### 3. Defina o preço inicial
 
 O «Preço de abertura» indica quantas moedas de cotação valem 1 moeda base. Se você preencher `0.001`, por exemplo, cada moeda base sai por 0.001 da moeda de cotação.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Definição do preço inicial"><figcaption><p>Preço de abertura: moedas de cotação por moeda base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Definição do preço inicial"><figcaption><p>Preço de abertura: moedas de cotação por moeda base</p></figcaption></figure>
 
 ### 4. Informe quanto vai depositar
 
 Digite a quantidade da moeda de cotação; a quantidade da moeda base é calculada pelo preço inicial. Também dá para usar os atalhos de 20% / 50% / 80% / 100%.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Quantidade a depositar"><figcaption><p>Depósito: informe a moeda de cotação e a base é calculada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Quantidade a depositar"><figcaption><p>Depósito: informe a moeda de cotação e a base é calculada</p></figcaption></figure>
 
 ### 5. Clique em «Criar» e assine
 
 Confira o par, o preço inicial, as quantidades e a «Taxa de 1 SUI» mostrada na página; clique no botão de criar e confirme a transação e o pagamento na carteira.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Criação e taxa"><figcaption><p>Confira a taxa de 1 SUI, clique no botão e assine na carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Criação e taxa"><figcaption><p>Confira a taxa de 1 SUI, clique no botão e assine na carteira</p></figcaption></figure>
 
 ## Resultado e cuidados
 

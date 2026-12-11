@@ -37,7 +37,7 @@ This group ID: -100xxxxxxxxxx
 
 「売却ルール」の下にある「通知とインフラ」を開きます。これは任意項目で、入力しなくても監視は正常に動作します。フォローセールページでは「Telegram 通知」がデフォルトでオンです。「グループ ID」に前の手順でコピーした ID を入力します。プレースホルダーは「Telegram グループ ID を入力」です。
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="通知とインフラの Telegram 通知とグループ ID"><figcaption><p>「グループ ID」にご自身の Telegram グループ ID を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="通知とインフラの Telegram 通知とグループ ID"><figcaption><p>「グループ ID」にご自身の Telegram グループ ID を入力</p></figcaption></figure>
 
 入力後、監視を開始してページを開いたままにします。設定が正しければ、グループに売却関連のメッセージが届きます。下図は旧形式の通知例で、メッセージ構造の参考用です。今回の操作結果ではありません。
 

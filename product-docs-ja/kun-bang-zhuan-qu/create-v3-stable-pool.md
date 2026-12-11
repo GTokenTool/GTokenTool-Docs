@@ -24,9 +24,9 @@ GTokenTool の V3 ステーブルプールは、プロジェクトトークン�
 
 接続に成功すると、右上にウォレットアドレスが表示されます。
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>V3 ステーブルプール作成ページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>V3 ステーブルプール作成ページ</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>ウォレット接続：ブラウザウォレットを選び、BNB Chain に切り替え</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>ウォレット接続：ブラウザウォレットを選び、BNB Chain に切り替え</p></figcaption></figure>
 
 ### 2. 基軸トークンを選択
 
@@ -34,7 +34,7 @@ GTokenTool の V3 ステーブルプールは、プロジェクトトークン�
 
 基軸トークンはプールの反対側になるステーブルコインで、以降に入力する価格はこのトークン建てになります。
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>取引所と基軸トークンを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>取引所と基軸トークンを選択</p></figcaption></figure>
 
 ### 3. プロジェクトトークンのアドレスを入力
 
@@ -44,7 +44,7 @@ GTokenTool の V3 ステーブルプールは、プロジェクトトークン�
 ステーブルプールは標準トークンのみに対応します。税、送金時の控除、その他の仕組みを持つトークンは V2 流動性プールを作成し、ステーブルプールは使わないでください。
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>プロジェクトトークンのアドレスを入力し、シンボル・精度・残高を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>プロジェクトトークンのアドレスを入力し、シンボル・精度・残高を確認</p></figcaption></figure>
 
 ### 4. 取引価格と入金数量を入力
 
@@ -53,7 +53,7 @@ GTokenTool の V3 ステーブルプールは、プロジェクトトークン�
 
 ページは 0.01% の手数料率で、流動性をプロジェクトトークン側だけに配置します。プロジェクトトークンが token0 の場合は価格帯が現在価格より上、token1 の場合は下に設定されます。価格を入力する前に、プロジェクトトークンと基軸トークンの並び順を確認し、価格帯の向きを間違えないようにしてください。
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>基軸トークン、トークンアドレス、価格、入金数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>基軸トークン、トークンアドレス、価格、入金数量を入力</p></figcaption></figure>
 
 ### 5. 「今すぐプール作成」をクリック
 
@@ -61,7 +61,7 @@ GTokenTool の V3 ステーブルプールは、プロジェクトトークン�
 
 このトークンの初回利用時はプール作成ルートへの承認が必要で、ウォレットが **承認** と **プール作成** の 2 回確認を求めます。成功すると「プール作成成功」と取引ハッシュが表示されます。
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>プール作成成功：取引ハッシュを表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>プール作成成功：取引ハッシュを表示</p></figcaption></figure>
 
 ## 結果と注意点
 

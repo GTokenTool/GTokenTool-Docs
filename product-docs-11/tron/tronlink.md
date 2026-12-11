@@ -19,13 +19,13 @@ TronLink esiste come app e come estensione per browser: l'app la scarichi dallo 
 
 Apri il sito ufficiale: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/) e clicca l'icona di Chrome per arrivare alla pagina di installazione.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Clicca l'icona del browser Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Clicca l'icona del browser Chrome</p></figcaption></figure>
 
 In alternativa puoi andare direttamente alla pagina dell'estensione:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu), dove clicchi Add To Chrome (aggiungi a Chrome).
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Aggiungi a Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Aggiungi a Chrome</p></figcaption></figure>
 
 Nella finestra che compare clicca per aggiungere l'estensione.
 

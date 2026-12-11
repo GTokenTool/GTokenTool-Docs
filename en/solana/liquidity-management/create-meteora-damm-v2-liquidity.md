@@ -4,7 +4,7 @@ description: Create a Meteora DAMM V2 pool from the unified create liquidity pag
 
 # Create Meteora DAMM V2 liquidity
 
-GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **DAMM V2**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), and this guide covers the **DAMM V2** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: keep about **0.2 SOL** available. Meteora **DAMM V2** is a dynamic AMM. Positions may show up as NFTs and the like; choose the D2 type when removing or burning.
+GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **DAMM V2**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **DAMM V2** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: keep about **0.2 SOL** available. Meteora **DAMM V2** is a dynamic AMM. Positions may show up as NFTs and the like; choose the D2 type when removing or burning.
 
 ## Before you start
 
@@ -18,11 +18,11 @@ GTokenTool's **create liquidity pool** tool puts pool creation for several platf
 
 ### 1. Open the create liquidity page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="CreatePool DAMM V2 with no wallet connected"><figcaption><p>Create liquidity pool · Meteora DAMM V2 (fee: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="Create liquidity pool with Meteora DAMM V2 selected"><figcaption><p>Create liquidity pool, Meteora · DAMM V2 selected (fee: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Pick the pool type "DAMM V2"
 

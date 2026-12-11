@@ -36,13 +36,13 @@ A página sugere baixar o GAS no volume anti-sanduíche; se você já foi alvo d
 
 As configurações avançadas vêm desligadas: multithread, vários tokens ao mesmo tempo, token como taxa, flash loan e rodadas de volume. Destas, “token como taxa” e “flash loan” só aparecem no volume anti-sanduíche, não no modo subida. A descrição das configurações avançadas é: “os recursos opcionais ficam todos aqui, recolhidos por padrão; se não precisar, não mexa”.
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Modo volume anti-sanduíche: valor, parâmetros de execução, token como taxa e flash loan"><figcaption><p>Marque “volume anti-sanduíche”. Nas configurações avançadas aparecem “token como taxa” e “flash loan”, desligados por padrão</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Modo volume anti-sanduíche: valor, parâmetros de execução, token como taxa e flash loan"><figcaption><p>Marque “volume anti-sanduíche”. Nas configurações avançadas aparecem “token como taxa” e “flash loan”, desligados por padrão</p></figcaption></figure>
 
 ### 3. Clique em “Iniciar” e mantenha a página aberta
 
 No “log de execução”, clique em “Iniciar” e, para encerrar, em “Parar”. Sem token escolhido, o “preço atual” pode aparecer como $ NaN. À direita aparece “taxa: 0.001 SOL”. Com a operação rodando, mantenha a página aberta. Este guia não tem captura de resultado.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL</p></figcaption></figure>
 
 ## Resultado e cuidados
 

@@ -28,19 +28,19 @@ GTokenTool の Sui 時価総額ボットは、一括ウォレットで設定し�
 
 ページに入ったら、右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンペアを選択
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="トークンペア"><figcaption><p>トークンペア：基軸トークンと対象トークン</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="トークンペア"><figcaption><p>トークンペア：基軸トークンと対象トークン</p></figcaption></figure>
 
 **基軸トークン（価値トークン）：**基軸トークン領域をクリックし、ダイアログで SUI、USDC、USDT を選択します。
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="基軸トークンを選択"><figcaption><p>基軸トークン：SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="基軸トークンを選択"><figcaption><p>基軸トークン：SUI / USDC / USDT</p></figcaption></figure>
 
 **対象トークン：**対象トークン領域をクリックし、完全な Sui トークンタイプ（形式 `0x…::module::SYMBOL`、例 `0x0eab…369c::echo::ECHO`）を入力して検索・選択します。オンチェーンのトークンを検索するには先にウォレット接続が必要です。
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="対象トークンを選択"><figcaption><p>対象トークン：完全なトークンタイプを入力して検索</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="対象トークンを選択"><figcaption><p>対象トークン：完全なトークンタイプを入力して検索</p></figcaption></figure>
 
 ### 3. モードを選んでパラメータを設定
 
@@ -48,9 +48,9 @@ GTokenTool の Sui 時価総額ボットは、一括ウォレットで設定し�
 * **売り（売り崩し）：**目標価格は現在価格より低く。金額は売却するトークン数量。
 * **出来高生成：**ランダムな買いと売り。購入 / 売却確率、金額、最小しきい値を設定。
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="売却モードのパラメータ"><figcaption><p>売り（売り崩し）モードのパラメータ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="売却モードのパラメータ"><figcaption><p>売り（売り崩し）モードのパラメータ</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="出来高生成モードのパラメータ"><figcaption><p>出来高生成モードのパラメータ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="出来高生成モードのパラメータ"><figcaption><p>出来高生成モードのパラメータ</p></figcaption></figure>
 
 実行パラメータ：
 
@@ -68,13 +68,13 @@ GTokenTool の Sui 時価総額ボットは、一括ウォレットで設定し�
 * インポート後は「ウォレットを更新」で残高更新、「すべて削除」でクリア。
 * チェックしたウォレットだけが取引に参加します。
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="ボットウォレット"><figcaption><p>ボットウォレット：インポートして取引に参加するウォレットをチェック</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="ボットウォレット"><figcaption><p>ボットウォレット：インポートして取引に参加するウォレットをチェック</p></figcaption></figure>
 
 ### 5. 実行開始
 
 「時価総額ボット」タブに戻り、ウォレットをチェックして「開始」をクリックすると、実行ログがリアルタイムで出力されます。停止する場合は「停止」をクリックします。実行ごとに 1 件の実行記録が保存されます。
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="実行ログ"><figcaption><p>実行ログ：開始 / 停止、ログ、現在価格</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="実行ログ"><figcaption><p>実行ログ：開始 / 停止、ログ、現在価格</p></figcaption></figure>
 
 ## 結果と注意点
 

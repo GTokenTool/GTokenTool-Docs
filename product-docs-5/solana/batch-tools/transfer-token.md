@@ -27,7 +27,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https
 
 No canto superior direito, escolha **Solana Mainnet** e clique em “Connect” para conectar a carteira. Depois de conectada, a área de confirmação passa a mostrar o saldo e outras informações.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formulário de envio em lote"><figcaption><p>Formulário de envio em lote (ativo / endereços / confirmação)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Formulário de envio em lote"><figcaption><p>Formulário de envio em lote (ativo / endereços / confirmação)</p></figcaption></figure>
 
 ### 2. Escolha o ativo a enviar
 
@@ -58,9 +58,9 @@ Ao clicar em “Preencher quantidade automaticamente”, escolha entre:
 * **Valor fixo**: todos os endereços recebem a mesma quantidade
 * **Aleatório por faixa**: cada endereço recebe um valor sorteado entre o mínimo e o máximo
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Preenchimento automático com valor fixo"><figcaption><p>Preenchimento automático: valor fixo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Preenchimento automático com valor fixo"><figcaption><p>Preenchimento automático: valor fixo</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Preenchimento automático por faixa aleatória"><figcaption><p>Preenchimento automático: aleatório por faixa</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Preenchimento automático por faixa aleatória"><figcaption><p>Preenchimento automático: aleatório por faixa</p></figcaption></figure>
 
 ### 5. Revise e envie a transação
 

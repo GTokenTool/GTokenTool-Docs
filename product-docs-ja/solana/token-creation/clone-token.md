@@ -28,13 +28,13 @@ GTokenTool のトークンクローンツールは、既存の Solana トーク�
 
 右上で言語を切り替えられます。**Main** ネットワークノードを選択し、「ウォレットを接続」をクリックしてウォレットで確認します。下図はテストネットでの例です。実際の操作では Main を選んでください。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
 
 ### 2. クローンするトークンのコントラクトアドレスを入力
 
 入力欄にクローン対象トークンのコントラクトアドレスを貼り付けます。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>トークンアドレスを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>トークンアドレスを入力</p></figcaption></figure>
 
 まだコントラクトアドレスが分からない場合は、第三者の相場サイトやオンチェーンで探せます。よく使うサイトでのコントラクトアドレスの位置は以下のとおりです。
 
@@ -58,7 +58,7 @@ PUMP（[https://pump.fun](https://pump.fun)）：
 
 アドレスを入力すると、元トークンの情報を読み取り、トークン名、シンボル、精度、総供給量、概要、ロゴをフォームへ自動入力します。読み取り結果を確認し、目的のトークンであることを確かめてください。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>トークン情報を確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>トークン情報を確認</p></figcaption></figure>
 
 ### 4. クローン情報と権限設定を編集
 
@@ -66,7 +66,7 @@ PUMP（[https://pump.fun](https://pump.fun)）：
 
 続いて権限設定で、更新・凍結・追加発行などの権限を放棄するか決めます。各権限の意味は通常の発行と同じで、[Solana ワンクリック発行](token-creation.md) の「詳細オプション」を参照してください。
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>トークン情報を編集</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>トークン情報を編集</p></figcaption></figure>
 
 ### 5. 送信してクローン完了
 

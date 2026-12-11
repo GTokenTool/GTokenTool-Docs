@@ -33,11 +33,11 @@ In the same group, add <mark style="color:purple;">@hdjfnmdbot</mark>. After tha
 
 ### 3. Enter the group ID on the copy-sell page
 
-Open the copy-sell bot page: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)
+Open the copy-sell bot page: [https://sol.gtokentool.com/en/market/followUpSell](https://sol.gtokentool.com/en/market/followUpSell)
 
 Under **Sell rules** you will find **Notifications and infrastructure**. It is optional; monitoring works fine without it. **Telegram notifications** is on by default on the copy-sell page. Enter the group ID you copied in **Group ID**; the placeholder reads "Enter your Telegram group ID".
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram notifications and group ID under notifications and infrastructure"><figcaption><p>Enter your Telegram group ID in the group ID field</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram alerts and Group ID under Notifications and infrastructure"><figcaption><p>Switch on Telegram alerts under Notifications and infrastructure, then enter your group ID</p></figcaption></figure>
 
 Once it is filled in, start monitoring and keep the page open. If the setup is correct, sell messages show up in the group. The screenshot below shows an older alert format; it is only there to show the message structure and is not the result of these steps.
 

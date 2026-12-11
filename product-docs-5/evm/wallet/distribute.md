@@ -21,11 +21,11 @@ São três etapas: gerar as carteiras intermediárias → enviar o dinheiro → 
 
 No STEP 01, informe a quantidade e clique em “Gerar 1 intermediária” ou gere pela quantidade. As intermediárias são criadas localmente, sem preparação prévia.
 
-<figure><img src="../../.gitbook/assets/en-wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: informe a quantidade e gere as carteiras intermediárias</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: informe a quantidade e gere as carteiras intermediárias</p></figcaption></figure>
 
 Depois de gerar, a página mostra a frase de recuperação (seed). Confirme que salvou offline, marque “Já guardei a frase de recuperação” e siga.
 
-<figure><img src="../../.gitbook/assets/en-wallet-distribute-generated.png" alt=""><figcaption><p>Guarde a frase de recuperação depois de gerar as intermediárias</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Guarde a frase de recuperação depois de gerar as intermediárias</p></figcaption></figure>
 
 ### 2. Envie o dinheiro
 
@@ -37,7 +37,7 @@ No STEP 02, preencha:
 
 A página mostra o Gas das intermediárias, a taxa de serviço, o Gas da carteira que paga e o valor estimado que chega.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: informe a carteira que paga, o valor e o endereço de destino</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: informe a carteira que paga, o valor e o endereço de destino</p></figcaption></figure>
 
 ### 3. Acompanhe o progresso
 

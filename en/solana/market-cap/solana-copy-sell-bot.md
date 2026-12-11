@@ -19,11 +19,11 @@ The copy-sell bot watches buy orders on the Solana tokens you choose and sells a
 
 ### 1. Open the copy-sell bot page and connect your wallet
 
-Open the copy-sell bot page: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)
+Open the copy-sell bot page: [https://sol.gtokentool.com/en/market/followUpSell](https://sol.gtokentool.com/en/market/followUpSell)
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Copy-sell bot page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the copy-sell bot page, connect a wallet, and confirm the network is Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Auto-sell bot page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the Auto-sell bot page, click Connect, and confirm the network is Solana Mainnet</p></figcaption></figure>
 
 ### 2. Pick a monitoring mode and add tokens
 
@@ -31,11 +31,11 @@ Choose a mode in **Monitored tokens**. The page defaults to **Multi-sender**: wa
 
 When the list is empty it reads "No tokens yet. Add a token address to create your first monitoring task."
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Monitored tokens: one-to-many and multi-sender, with an empty list"><figcaption><p>Choose one-to-many or multi-sender, then add tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Watch targets: one-to-many and many-to-many, with an empty token list"><figcaption><p>Pick One-to-many or Many-to-many under Watch targets, then add tokens</p></figcaption></figure>
 
 Click **+ Add token** and fill in the **Add token monitor** window, one address per line as the placeholder asks. The bottom of the window shows the deduplicated address count. Click **Clear** to start over, or **Confirm** to add them.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Add token monitor window"><figcaption><p>Enter token addresses, one per line, then confirm to add them</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Add Token Monitoring window"><figcaption><p>Paste the token addresses into Add Token Monitoring, one address per line, then click Confirm</p></figcaption></figure>
 
 ### 3. Set the sell rules
 
@@ -43,13 +43,13 @@ In **Sell rules**, the liquidity pool route is RAYDIUM CLMM, marked as currently
 
 **Filter by buy order size** and **Sell the position and keep copying** can be switched on as needed. With **Filter by buy order size** on, you can set **USDC amount at least** and **Token amount at least**; leave them empty for no limit. With **Sell the position and keep copying** on, you can set a **USDC threshold**: once it is hit, the bot sells the whole position once, then keeps following later buy orders. With the filter off, every buy order it catches gets followed.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Sell rules: RAYDIUM CLMM, base token USDC"><figcaption><p>Sell rules: liquidity pool route RAYDIUM CLMM, base token USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Sell rule: pool route RAYDIUM CLMM, base token USDC"><figcaption><p>Sell rule: pool route RAYDIUM CLMM, base token USDC, with Order-size filter and Clear-out then follow switched off</p></figcaption></figure>
 
 ### 4. Set up Telegram notifications (optional)
 
 **Notifications and infrastructure** is optional; monitoring works without it. **Telegram notifications** is on by default on this page. Enter your Telegram group ID in **Group ID** (placeholder: "Enter your Telegram group ID"). To get the group ID and add the alert bot, see [Set up copy-sell alerts](set-up-copy-sell-alerts.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram notifications and group ID"><figcaption><p>Telegram notifications is on by default on the copy-sell page; enter the group ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram alerts and Group ID under Notifications and infrastructure"><figcaption><p>Open Notifications and infrastructure, switch on Telegram alerts, then enter the group ID</p></figcaption></figure>
 
 ### 5. Import execution wallets
 
@@ -59,7 +59,7 @@ Click **Refresh wallets** before each run to see the latest balances. Do not pas
 
 In one-to-many mode a single wallet watches every selected token. In multi-sender mode wallet 1 maps to token 1; the page FAQ requires the number of wallets you select to match the number of tokens, and the usage notes add that it cannot exceed it.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Execution wallets, empty state"><figcaption><p>Import execution wallets. The list is empty until you do</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Execution wallets, empty state"><figcaption><p>Execution wallets stays empty until you click Import Wallet</p></figcaption></figure>
 
 ### 6. Review the pre-start checks and click **Start unmonitored tokens**
 
@@ -67,13 +67,13 @@ Check **Pre-start checks** under **Start monitoring**. While anything is missing
 
 **Start unmonitored tokens** stays disabled until tokens and wallets are ready.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Pre-start checks, Start unmonitored tokens, Stop selected"><figcaption><p>Review the pre-start checks, then click Start unmonitored tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Readiness check, Start inactive tokens, Stop selected"><figcaption><p>Readiness check lists what is still missing; Start inactive tokens stays greyed out until it passes</p></figcaption></figure>
 
 ### 7. Keep the page open and watch the execution log
 
 Keep the page open after starting. With no events yet, the log reads: "No events yet. Once monitoring starts, caught buy orders, sell results, and transaction links show up here." Use **Clear log** to wipe the records. Below the log the page shows "Sell fee · 5%" and "Local session · no private key custody".
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Empty execution log with the 5% sell fee at the bottom"><figcaption><p>Execution log. The bottom shows the 5% sell fee, and that keys stay in the local session</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Empty execution log with SALE FEE 5% and LOCAL SESSION NO HOSTED CUSTODY below"><figcaption><p>Execution log while empty; SALE FEE 5% and LOCAL SESSION NO HOSTED CUSTODY sit underneath</p></figcaption></figure>
 
 If you set up Telegram alerts, sell messages also arrive in the group. The screenshot below only shows the message format; it is not the result of these steps.
 

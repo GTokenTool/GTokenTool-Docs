@@ -20,21 +20,21 @@ description: Come pubblicare il codice del contratto su un block explorer. Rifer
 
 #### Compila il tuo contratto come descritto qui sotto e scegli i parametri mostrati nelle immagini.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Copia il codice sorgente dal pannello dei parametri open source e inserisci i parametri del costruttore nei campi corrispondenti; se non vuoi la pubblicità, cancella l'URL della piattaforma in cima al codice del contratto.
 
 #### Nota: su questa piattaforma l'open source si fa senza parametri del costruttore; se il block explorer li genera da solo, svuota il campo.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `In Optimization scegli "yes" per attivare l'ottimizzazione.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Finita la configurazione clicca `Verify and Publish` in basso e la pubblicazione del codice è fatta.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### Connettiti a GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

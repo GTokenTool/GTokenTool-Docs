@@ -28,7 +28,7 @@ Open the token creation page at [https://ton.gtokentool.com/create](https://ton.
 
 In the popup, choose **Wallets**, then **Tonkeeper**, and confirm the connection in your wallet.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Click Connect wallet in the top right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Click Connect wallet in the top right to open Connect your TON wallet</p></figcaption></figure>
 
 ### 2. Fill in the token details
 
@@ -44,7 +44,7 @@ In the popup, choose **Wallets**, then **Tonkeeper**, and confirm the connection
 
 **Description:** optional, one sentence about the project.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Fill in the token details</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Create token form with Upload Logo, Token name, Symbol, Decimals, Initial supply and Description filled in</p></figcaption></figure>
 
 ### 3. Check the fees and deploy
 
@@ -52,7 +52,7 @@ The **Fee breakdown** at the bottom of the page lists the **5 TON** service fee;
 
 When everything looks right, click **Deploy**, confirm the transaction in Tonkeeper and pay the fees, then wait for it to land on-chain. (The wallet popup may be titled Keeper; it is the same wallet. Before you connect, the button reads **Connect wallet**; it only changes to **Deploy** once a wallet is connected.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Confirm the transaction in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>The Connect wallet button above the Fee breakdown, which lists the 5 TON platform fee</p></figcaption></figure>
 
 ### 4. After deployment
 

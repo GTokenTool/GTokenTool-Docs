@@ -22,19 +22,19 @@ GTokenTool の **WSOL 交換**ツールは、ネイティブ SOL と Wrapped SOL
 
 デフォルトの方向は **SOL → WSOL** です。
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL ラップフォーム"><figcaption><p>ラップ方向：上に SOL、下に WSOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="WSOL ラップフォーム"><figcaption><p>ラップ方向：上に SOL、下に WSOL</p></figcaption></figure>
 
 ### 2. 数量を入力してラップを確認
 
 金額を入力するか、**25% / 50% / 75% / MAX** を使います。レートが 1:1 であることを確認し、接続 / 確認をクリックしてウォレットで署名します。
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="ラップの確認"><figcaption><p>1 SOL = 1 WSOL。確認後に署名</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="ラップの確認"><figcaption><p>1 SOL = 1 WSOL。確認後に署名</p></figcaption></figure>
 
 ### 3. アンラップ（WSOL → SOL）に切り替え
 
 中央の「交換」矢印をクリックし、WSOL → SOL に切り替えます。パーセントボタンは非表示になり、ページには常に「WSOL から SOL への交換は全額のみ」と表示されます。
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="WSOL アンラップ方向"><figcaption><p>WSOL → SOL に切り替え（全額のみ）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="WSOL アンラップ方向"><figcaption><p>WSOL → SOL に切り替え（全額のみ）</p></figcaption></figure>
 
 {% hint style="warning" %}
 アンラップは全額のみです。一部の WSOL だけを移したい場合は、他のツールで処理するか、必要な分だけラップしてください。

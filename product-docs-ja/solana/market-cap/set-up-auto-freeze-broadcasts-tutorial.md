@@ -37,7 +37,7 @@ This group ID: -100xxxxxxxxxx
 
 「監視設定」で「詳細設定」を開きます（任意、デフォルトは折りたたみ）。このページの「Telegram 通知」はデフォルトでオフなので手動でオンにし、「グループ ID」に前の手順でコピーした ID を入力します。プレースホルダーは「Telegram グループ ID を入力」です。
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram 通知をオンにしてグループ ID を入力"><figcaption><p>自動凍結ページは Telegram 通知がデフォルトでオフ。オンにして「グループ ID」を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram 通知をオンにしてグループ ID を入力"><figcaption><p>自動凍結ページは Telegram 通知がデフォルトでオフ。オンにして「グループ ID」を入力</p></figcaption></figure>
 
 自動凍結と Telegram 通知は独立した 2 つのスイッチです。通知だけ送る、自動凍結だけ有効にする、両方を有効にする、のいずれも可能です。入力後はページを開いたままにしてください。下図は旧形式の通知例で、メッセージ構造の参考用です。今回の操作結果ではありません。
 

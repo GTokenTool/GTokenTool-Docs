@@ -23,11 +23,11 @@ Orca は Solana の主要 DEX の 1 つです。Orca 公式 UI でプールを�
 
 1. [https://www.orca.so](https://www.orca.so) の流動性 / プール入口（旧ドキュメントでは `orca.so/create-pool` がよく使われました）を開き、ウォレットを接続します。トークン情報を入力します。
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. トークンペアとプール種別を選び、数量または価格帯を入力します。
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. 取引を確認し、ポジション情報を保存します。Liquidity / Portfolio で確認できます。
 

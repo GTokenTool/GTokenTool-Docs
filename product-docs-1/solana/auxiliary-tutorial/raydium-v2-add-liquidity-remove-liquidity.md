@@ -23,17 +23,17 @@ description: 'Raydium 구버전(V2 / AMM) 공식 화면에서 유동성 생성·
 
 1. Market ID를 준비한 뒤 Raydium 유동성 페이지를 엽니다(공식 도메인과 입구는 바뀔 수 있으므로 [raydium.io](https://raydium.io) 현재 내비게이션 기준, 구 문서에는 `v2.raydium.io/pools`가 흔함). Market ID를 저장하지 않았다면 Solana 탐색기에서 생성 해시를 검색해 거래 상세에서 찾을 수도 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. 지갑 연결 → 풀 생성 → OpenBook 마켓 ID 입력.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. 양쪽 수량과 시작 시간 설정 → 초기화 확인. 보통 지갑에서 **여러 건**을 승인해야 하며 하나라도 빠지면 실패합니다.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. AMM / 풀 ID 저장. 출시 시간이 되지 않았으면 화면에 포지션이 보이지 않을 수 있습니다.
 
@@ -41,13 +41,13 @@ description: 'Raydium 구버전(V2 / AMM) 공식 화면에서 유동성 생성·
 
 1. Raydium 'Liquidity / Portfolio'에서 본인 포지션을 찾습니다.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. 제거를 선택하고 LP 수량이나 비율(MAX는 전액) 입력 → 지갑 확인.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 GTokenTool [유동성 제거](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)(서비스 요금 **0.005 SOL**)를 쓸 수도 있습니다.
 

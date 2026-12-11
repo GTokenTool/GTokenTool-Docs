@@ -24,14 +24,14 @@ Con lo strumento di invio in blocco mandi TON nativo o Jetton a più indirizzi i
 
 Apri la pagina di invio in blocco [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), clicca "Collega portafoglio" in alto a destra, scegli Tonkeeper e conferma.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Clicca "Collega portafoglio" in alto a destra</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Clicca "Collega portafoglio" in alto a destra</p></figcaption></figure>
 
 ### 2. Scegli cosa inviare
 
 * Per inviare **TON nativo** lascia vuoto l'indirizzo del token.
 * Per inviare **altri token (Jetton)** inserisci l'indirizzo del contratto principale: la pagina legge da sola nome, simbolo e decimali.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Con l'indirizzo del token vuoto si invia TON nativo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Con l'indirizzo del token vuoto si invia TON nativo</p></figcaption></figure>
 
 ### 3. Inserisci gli indirizzi di destinazione
 
@@ -52,7 +52,7 @@ Indirizzi e importi devono corrispondere riga per riga, con lo stesso numero di 
 
 In cima alle due colonne vedi quante righe sono valide; gli indirizzi con formato errato e le righe senza importo diventano rossi e vanno sistemati prima di proseguire.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Indirizzi e importi riga per riga; sotto c'è l'anteprima degli abbinamenti</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Indirizzi e importi riga per riga; sotto c'è l'anteprima degli abbinamenti</p></figcaption></figure>
 
 ### 5. Controlla l'anteprima e invia
 

@@ -21,23 +21,23 @@ description: Buy a pump.fun token from several imported wallets in one Jito bund
 
 ### 1. Open the batch buy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com/zh-CN/pump/pumpBuy)
+Open: [https://sol.gtokentool.com/en/pump/pumpBuy](https://sol.gtokentool.com/en/pump/pumpBuy)
 
 The page title is **Batch buy from imported wallets**. Click **Connect** to connect your wallet.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Batch buy from imported wallets page, wallet not connected"><figcaption><p>Full page before connecting: token to buy, wallet list, and priority tip</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Batch buy from imported wallets page, wallet not connected"><figcaption><p>Full page before connecting: token to buy, wallet list, and priority tip</p></figcaption></figure>
 
 ### 2. Enter the token to buy
 
 Under **01 Token to buy**, use "Select or enter a token address" to enter or select the token.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Empty token input"><figcaption><p>Select or enter the token address you want to buy</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Empty token input"><figcaption><p>Buy Token field with the Select or enter the token address placeholder</p></figcaption></figure>
 
 ### 3. (Optional) Buy into a specific address
 
 The placeholder for **Buy the token to a specific address (optional)** explains: the bought TOKEN goes to the address you enter, and if you leave it blank each wallet buys into its own account. The **Current wallet** button works as described on the page.
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Optional receiving address"><figcaption><p>Optionally enter a receiving address; leave it blank and each imported account buys its own tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Optional receiving address"><figcaption><p>The optional receiving address field and the Current shortcut</p></figcaption></figure>
 
 ### 4. Import wallets and set the buy amounts
 
@@ -47,13 +47,13 @@ Under **02 Wallet list**, click **Import wallet**. Empty state: no wallets impor
 Private keys are only used locally for signing. Never send a private key to anyone. After importing, click **Refresh wallets** to check balances, then fill in the buy amount on each row.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Empty batch buy wallet list"><figcaption><p>Enter a buy amount per row after importing; the list is empty until you do</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Empty batch buy wallet list"><figcaption><p>Empty wallet list: no wallets imported yet, with the address count, SOL balance, and total purchase amount at 0</p></figcaption></figure>
 
 ### 5. Set the bribe tip and submit
 
 Under **03 Priority tip**, choose default / fast / turbo or a custom tip. Before you connect the button reads **Connect**; once you connect, review the total buy amount, use the page button to submit, and confirm in your wallet. Per the guide, if the bundle does not land, no service fee or tip is charged (this guide does not show a successful transaction hash).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Priority tip and 0.005 SOL fee"><figcaption><p>Pick a bribe tip tier; the fee shows as 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Priority tip and 0.005 SOL fee"><figcaption><p>Pick a bribe tip tier; the fee reads 0.005 SOL</p></figcaption></figure>
 
 ## Results and notes
 

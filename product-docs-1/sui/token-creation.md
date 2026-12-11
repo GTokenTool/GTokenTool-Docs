@@ -27,7 +27,7 @@ GTokenTool의 Sui 발행 도구는 코드가 필요 없습니다. 지갑을 연�
 
 페이지에 들어가 오른쪽 위 네트워크가 **메인넷**인지 확인하고 '지갑 연결'을 눌러 지갑 확장에서 승인합니다. 연결 후 오른쪽 위에 지갑 주소가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 기본 정보 입력
 
@@ -38,7 +38,7 @@ GTokenTool의 Sui 발행 도구는 코드가 필요 없습니다. 지갑을 연�
 * **토큰 소수점:**&#x39; 권장; 소수점 9면 총량 상한 10,000,000,000.
 * **총 발행량:**&#xC815;수만 입력, 전량이 현재 연결된 지갑으로 민팅.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="기본 정보 입력"><figcaption><p>기본 정보: 이름, 심볼, 소수점, 총 발행량</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="기본 정보 입력"><figcaption><p>기본 정보: 이름, 심볼, 소수점, 총 발행량</p></figcaption></figure>
 
 ### 3. 로고와 소개 업로드(선택)
 
@@ -52,13 +52,13 @@ GTokenTool의 Sui 발행 도구는 코드가 필요 없습니다. 지갑을 연�
 * **블랙리스트 활성화:**&#xBC1C;행 후 '토큰 관리 → 차단'에서 지정 주소를 블랙리스트에 추가할 수 있습니다.
 * **사용자 정의 접미사:**&#xC811;미사가 모듈 이름 일부로 컨트랙트에 기록되며 소문자만 사용할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="기능 옵션"><figcaption><p>기능 옵션: 블랙리스트, 사용자 정의 접미사</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="기능 옵션"><figcaption><p>기능 옵션: 블랙리스트, 사용자 정의 접미사</p></figcaption></figure>
 
 ### 5. 발행 확인 및 서명
 
 '배포 요금: **10 SUI**'(네트워크 Gas 별도)를 확인하고 '발행'을 눌러 지갑에서 승인하고 요금을 지불합니다.
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="발행 버튼과 요금"><figcaption><p>발행 영역: 배포 요금 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="발행 버튼과 요금"><figcaption><p>발행 영역: 배포 요금 10 SUI</p></figcaption></figure>
 
 배포에 성공하면 [Sui 탐색기](https://suiscan.xyz/)에서 거래와 토큰 정보를 확인할 수 있습니다.
 

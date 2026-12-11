@@ -28,19 +28,19 @@ Bot di capitalizzazione: [https://sui.gtokentool.com/zh-CN/market](https://sui.g
 
 Entrato in pagina, controlla in alto a destra che la rete sia "Mainnet" e clicca "Collega portafoglio"; meglio usare Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Scegli la coppia di token
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Coppia di token"><figcaption><p>Coppia: token base e token obiettivo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Coppia di token"><figcaption><p>Coppia: token base e token obiettivo</p></figcaption></figure>
 
 **Token base (di valore):** clicca l'area del token base e nella finestra scegli SUI, USDC o USDT:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Scelta del token base"><figcaption><p>Token base: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Scelta del token base"><figcaption><p>Token base: SUI / USDC / USDT</p></figcaption></figure>
 
 **Token obiettivo:** clicca l'area del token obiettivo e inserisci nella finestra il tipo completo del token Sui (formato `0x…::module::SIMBOLO`, per esempio `0x0eab…369c::echo::ECHO`), poi cerca e seleziona. Per cercare i token on-chain devi prima collegare il portafoglio.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Scelta del token obiettivo"><figcaption><p>Token obiettivo: inserisci il tipo completo e cerca</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Scelta del token obiettivo"><figcaption><p>Token obiettivo: inserisci il tipo completo e cerca</p></figcaption></figure>
 
 ### 3. Scegli la modalità e imposta i parametri
 
@@ -48,9 +48,9 @@ Entrato in pagina, controlla in alto a destra che la rete sia "Mainnet" e clicca
 * **Vendita (pressione in vendita):** il prezzo obiettivo deve essere più basso di quello attuale; l'importo è la quantità di token da vendere.
 * **Volume:** acquisti e vendite casuali, con probabilità di acquisto/vendita, importi e soglia minima impostabili.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Parametri della modalità di vendita"><figcaption><p>Parametri della modalità vendita (pressione in vendita)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Parametri della modalità di vendita"><figcaption><p>Parametri della modalità vendita (pressione in vendita)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Parametri della modalità volume"><figcaption><p>Parametri della modalità volume</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Parametri della modalità volume"><figcaption><p>Parametri della modalità volume</p></figcaption></figure>
 
 Parametri di esecuzione:
 
@@ -68,13 +68,13 @@ Clicca la scheda "Portafogli del bot" a destra (oppure "Gestisci portafogli") e 
 * dopo l'importazione puoi usare "Aggiorna portafogli" per i saldi e "Elimina tutto" per svuotare;
 * partecipano alle operazioni solo i portafogli spuntati.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Portafogli del bot"><figcaption><p>Portafogli del bot: importa e spunta quelli che operano</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Portafogli del bot"><figcaption><p>Portafogli del bot: importa e spunta quelli che operano</p></figcaption></figure>
 
 ### 5. Avvia
 
 Torna alla scheda "Bot di capitalizzazione", spunta i portafogli e clicca "Avvia": il log si aggiorna in tempo reale. Per fermarti clicca "Stop". Ogni esecuzione salva un record.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Log di esecuzione"><figcaption><p>Log: avvio / stop, messaggi e prezzo attuale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Log di esecuzione"><figcaption><p>Log: avvio / stop, messaggi e prezzo attuale</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

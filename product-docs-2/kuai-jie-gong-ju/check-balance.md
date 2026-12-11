@@ -17,13 +17,13 @@ description: "Hoàn toàn miễn phí, tra số dư nhiều ví cùng lúc và x
 
 Mở [Kiểm tra số dư hàng loạt](https://gtokentool.com/batchCheckBalance?chainId=56), dán địa chỉ vào danh sách; hỗ trợ xuống dòng, dấu phẩy, chấm phẩy hoặc khoảng trắng, địa chỉ trùng tự loại. Để trống địa chỉ token là tra coin gốc.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Dán địa chỉ, xác nhận số hợp lệ; địa chỉ token có thể để trống</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Dán địa chỉ, xác nhận số hợp lệ; địa chỉ token có thể để trống</p></figcaption></figure>
 
 ### 2. Nhấp 「Tra số dư」
 
 Một lô địa chỉ dùng một lần gọi hàng loạt; kết quả liệt kê số dư coin gốc hoặc token từng địa chỉ.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Kết quả: địa chỉ, số dư và tổng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Kết quả: địa chỉ, số dư và tổng</p></figcaption></figure>
 
 ### 3. Xuất hoặc tiếp tục thao tác
 

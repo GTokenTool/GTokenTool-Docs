@@ -25,13 +25,13 @@ La generazione avviene interamente nel browser, senza passare da un server e sen
 
 Apri: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Pagina di creazione portafogli in blocco"><figcaption><p>Creazione portafogli in blocco: inserisci la quantità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Pagina di creazione portafogli in blocco"><figcaption><p>Creazione portafogli in blocco: inserisci la quantità</p></figcaption></figure>
 
 ### 2. Inserisci la quantità e genera
 
 Scrivi quanti portafogli vuoi e clicca "Genera portafogli". Il browser crea in locale indirizzi e chiavi e li mostra nella tabella qui sotto.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Risultato della generazione"><figcaption><p>Portafogli generati: elenco di indirizzi e chiavi private</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Risultato della generazione"><figcaption><p>Portafogli generati: elenco di indirizzi e chiavi private</p></figcaption></figure>
 
 ### 3. Esporta in Excel e fai il backup
 

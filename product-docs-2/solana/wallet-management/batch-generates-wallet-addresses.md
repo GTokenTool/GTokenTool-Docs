@@ -26,7 +26,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet
 
 Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**. Trang sẽ báo: quá trình tạo ví diễn ra hoàn toàn trên máy của bạn.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Biểu mẫu tạo ví hàng loạt"><figcaption><p>Tạo hàng loạt địa chỉ ví SOL (nhập số lượng / tạo ví / xuất Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Biểu mẫu tạo ví hàng loạt"><figcaption><p>Tạo hàng loạt địa chỉ ví SOL (nhập số lượng / tạo ví / xuất Excel)</p></figcaption></figure>
 
 ### 2. Nhập số lượng và tạo ví
 

@@ -25,13 +25,13 @@ description: 'Sui 지갑 일괄 생성: 로컬에서 주소와 개인키를 생�
 
 [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)을 엽니다.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="일괄 지갑 생성 페이지"><figcaption><p>일괄 지갑 생성 페이지: 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="일괄 지갑 생성 페이지"><figcaption><p>일괄 지갑 생성 페이지: 수량 입력</p></figcaption></figure>
 
 ### 2. 수량 입력 및 지갑 생성
 
 생성할 지갑 수를 입력하고 '지갑 생성'을 누릅니다. 브라우저가 로컬에서 주소와 개인키를 생성해 아래 표에 표시합니다.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="지갑 생성 결과"><figcaption><p>지갑 생성: 주소와 개인키 목록</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="지갑 생성 결과"><figcaption><p>지갑 생성: 주소와 개인키 목록</p></figcaption></figure>
 
 ### 3. Excel 내보내기 및 백업
 

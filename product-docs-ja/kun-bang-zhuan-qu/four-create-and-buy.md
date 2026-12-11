@@ -106,7 +106,7 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>サービス料と購入合計を確認し、作成して初回購入をクリック</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>作成成功：トークンアドレスと完了したステップを表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>作成成功：トークンアドレスと完了したステップを表示</p></figcaption></figure>
 
 ## 結果と注意点
 

@@ -33,15 +33,15 @@ Clique em **Connect** no canto superior direito e confirme a rede **Solana Mainn
 
 No topo da página há as abas “valor de mercado”, “histórico de execução” e “tela cheia”. Abaixo vêm o “relatório de dados” (com a nota “dados atuais atualizados a cada 40 segundos”) e a “validação de saldo”.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Página de valor de mercado, com valor de mercado à esquerda e PumpFun AMM como DEX padrão"><figcaption><p>Entre pela entrada “valor de mercado”, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Página de valor de mercado, com valor de mercado à esquerda e PumpFun AMM como DEX padrão"><figcaption><p>Entre pela entrada “valor de mercado”, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
 
 ### 2. Escolha o par e a DEX
 
 Em “par de tokens” (01), clique em “escolher token alvo” e informe o token. A “moeda base (moeda de valor)” vem como SOL (na captura, o endereço aparece como So11...1112). Ao clicar, abre a janela “escolher moeda base” com a lista: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Par de tokens: token alvo, SOL como moeda base e PumpFun AMM como DEX"><figcaption><p>Escolha o token alvo e a moeda base. Na entrada “valor de mercado”, a DEX padrão é PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Par de tokens: token alvo, SOL como moeda base e PumpFun AMM como DEX"><figcaption><p>Escolha o token alvo e a moeda base. Na entrada “valor de mercado”, a DEX padrão é PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Janela de escolha da moeda base"><figcaption><p>Escolha da moeda base: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Janela de escolha da moeda base"><figcaption><p>Escolha da moeda base: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 Na entrada “valor de mercado”, “escolha de DEX” vem em PumpFun AMM. O menu suspenso tem 11 itens, nesta ordem: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Não existe item chamado Letsbonk/LetsBonk, nem Raydium Auto, RaydiumV2 ou RaydiumV3, e a página também não tem um controle separado de “tipo de pool”.
 
@@ -49,9 +49,9 @@ A descrição na página diz que o Raydium Auto escolhe sozinho entre AMM v4 / C
 
 Abaixo do par aparece o aviso “leia antes de usar”: não configure slippage de compra alto demais nem compre rápido demais, pelo risco de ataque de bot sanduíche; se houver vários pools, escolha a DEX correspondente. A plataforma não se responsabiliza por perdas causadas por configuração ou escolha de pool inadequada. Vale o que a página informar.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Primeira metade do menu de DEX"><figcaption><p>Primeira metade do menu de DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Primeira metade do menu de DEX"><figcaption><p>Primeira metade do menu de DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Segunda metade do menu de DEX"><figcaption><p>Segunda metade do menu de DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Segunda metade do menu de DEX"><figcaption><p>Segunda metade do menu de DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Importe as carteiras
 
@@ -59,7 +59,7 @@ Em “lista de carteiras” (06), os botões são “Importar carteira”, “At
 
 “Vender tudo” serve para vender o token alvo que estiver nas carteiras marcadas. Este guia só explica para que serve o botão, sem executar “vender tudo”. Antes de cada uso, clique em “Atualizar carteiras” para ver os saldos mais recentes. Não cole chaves privadas em tutoriais nem em conversas.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Lista de carteiras vazia"><figcaption><p>Clique em “Importar carteira” para adicionar; sem importação, a lista fica vazia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Lista de carteiras vazia"><figcaption><p>Clique em “Importar carteira” para adicionar; sem importação, a lista fica vazia</p></figcaption></figure>
 
 ### 4. Conheça os quatro modos e configure o modo “subida” como exemplo
 
@@ -74,13 +74,13 @@ A descrição das configurações avançadas é: “os recursos opcionais ficam 
 
 Este guia usa o modo “subida”: confirme que o modo é “subida”, revise valor, intervalo, slippage e GAS e, se precisar, abra as configurações avançadas.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Modo subida: valor padrão, parâmetros de execução e configurações avançadas"><figcaption><p>Modo “subida”: fixo 0.01 SOL por padrão, intervalo de 0 a 1 segundo, slippage de 10% e GAS padrão de 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Modo subida: valor padrão, parâmetros de execução e configurações avançadas"><figcaption><p>Modo “subida”: fixo 0.01 SOL por padrão, intervalo de 0 a 1 segundo, slippage de 10% e GAS padrão de 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Parâmetros padrão do modo queda"><figcaption><p>Visão geral do modo queda. O passo a passo completo está em venda rápida multithread</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Parâmetros padrão do modo queda"><figcaption><p>Visão geral do modo queda. O passo a passo completo está em venda rápida multithread</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Parâmetros padrão do modo girar volume"><figcaption><p>Visão geral do modo girar volume: chances de compra e venda, faixa de valor de compra e percentual de venda</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Parâmetros padrão do modo girar volume"><figcaption><p>Visão geral do modo girar volume: chances de compra e venda, faixa de valor de compra e percentual de venda</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Parâmetros padrão do modo volume anti-sanduíche"><figcaption><p>Visão geral do volume anti-sanduíche. O passo a passo completo está no tutorial de volume anti-sanduíche</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Parâmetros padrão do modo volume anti-sanduíche"><figcaption><p>Visão geral do volume anti-sanduíche. O passo a passo completo está no tutorial de volume anti-sanduíche</p></figcaption></figure>
 
 ### 5. Clique em “Iniciar” e acompanhe o log
 
@@ -88,7 +88,7 @@ No “log de execução” (07), os botões são “Iniciar” e “Parar”. Se
 
 Depois de clicar em “Iniciar”, mantenha a página aberta e clique em “Parar” quando quiser encerrar. O resultado vai aparecendo no log. Este guia não tem captura de resultado.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL. Sem token escolhido, o preço atual pode aparecer como $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>Clique em “Iniciar”. A taxa é de 0.001 SOL. Sem token escolhido, o preço atual pode aparecer como $ NaN</p></figcaption></figure>
 
 ## Resultado e cuidados
 

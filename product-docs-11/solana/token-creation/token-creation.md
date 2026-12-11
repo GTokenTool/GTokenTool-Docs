@@ -28,13 +28,13 @@ Apri la pagina di creazione: [https://sol.gtokentool.com/zh-CN/Token/createToken
 
 Clicca "Connetti portafoglio", conferma nel portafoglio e scegli il nodo **Main** (mainnet). A connessione riuscita, in alto a destra compare l'indirizzo del tuo portafoglio. Gli screenshot qui sotto sono fatti in testnet: per creare davvero il token scegli Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Collegamento del portafoglio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Collegamento del portafoglio</p></figcaption></figure>
 
 ### 2. Scegli la modalità, compila i dati e carica il logo
 
 Seleziona la modalità in "Modalità token" (questa guida crea un token SPL standard, quindi "Token standard") e compila i campi come segue:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Compilazione dei dati del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Compilazione dei dati del token</p></figcaption></figure>
 
 **Nome del token**: il nome del token (per esempio GTokenTool). Accetta caratteri inglesi, cinesi o misti, fino a 32 caratteri.
 
@@ -54,7 +54,7 @@ Seleziona la modalità in "Modalità token" (questa guida crea un token SPL stan
 
 Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi contatti`" e compila solo i campi che ti servono; gli altri puoi lasciarli vuoti.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Aggiunta dei contatti</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Aggiunta dei contatti</p></figcaption></figure>
 
 **Sito web**: l'indirizzo del sito del progetto.
 
@@ -68,7 +68,7 @@ Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi 
 
 **Contratto vanity**: se vuoi un indirizzo del contratto con un formato personalizzato, generane uno con la funzione vanity e usalo per creare il token.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Generazione del contratto vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Generazione del contratto vanity</p></figcaption></figure>
 
 **Autorità**: qui decidi se rinunciare, già in creazione, alle autorità di aggiornamento, congelamento e mint, e se mintare il token su un altro indirizzo.
 
@@ -77,7 +77,7 @@ Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi 
 * **Rinuncia all'autorità di mint**: dopo la rinuncia non puoi più creare nuovi token e la supply totale resta fissa. Rinunciare all'autorità di mint di solito rassicura gli investitori.
 * **Mint su un indirizzo specifico**: il token viene mintato sull'indirizzo che indichi, non sul portafoglio che firma l'operazione.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Impostazioni avanzate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Impostazioni avanzate</p></figcaption></figure>
 
 {% hint style="warning" %}
 La rinuncia alle autorità non si può annullare. Se in seguito vuoi aggiungere liquidità su Raydium, devi rinunciare all'autorità di congelamento e a quella di mint; per l'aggiornamento decidi tu, sapendo che dopo la rinuncia i metadati non si toccano più.
@@ -87,7 +87,7 @@ La rinuncia alle autorità non si può annullare. Se in seguito vuoi aggiungere 
 
 Controllati tutti i dati, clicca "`Confirm`". Il portafoglio mostra la richiesta di conferma della transazione: clicca "`Confirm`" anche lì per pagare le commissioni e completare la creazione.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Conferma nel portafoglio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Conferma nel portafoglio</p></figcaption></figure>
 
 ### 6. Controlla i dati del token
 

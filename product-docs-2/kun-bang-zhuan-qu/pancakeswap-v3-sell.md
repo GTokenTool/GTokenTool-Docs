@@ -21,13 +21,13 @@ Khác V2 ở chỗ **cùng một cặp token có nhiều mức phí** (0.01%, 0.
 
 Vào `https://www.gtokentool.com/FourSell?chainId=56`, xác nhận mạng ở góc phải trên là **BNB Chain**. Trang không cần kết nối ví.
 
-<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
 
 ### 2. Điền địa chỉ token, chọn SWAP(V3)
 
 Điền địa chỉ hợp đồng token, xác nhận tên, ký hiệu và độ chính xác; trong 「Chọn DEX」nhấp **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>Chọn SWAP(V3), chọn coin bể gốc và Fee Tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>Chọn SWAP(V3), chọn coin bể gốc và Fee Tier</p></figcaption></figure>
 
 ### 3. Chọn coin bể gốc
 
@@ -56,13 +56,13 @@ Nhấp 「Tạo ví」hoặc 「Nhập ví」:
 
 Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Quản lý ví: nhập khóa riêng hoặc tạo ví mới</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Quản lý ví: nhập khóa riêng hoặc tạo ví mới</p></figcaption></figure>
 
 ### 7. Điền số lượng bán từng dòng
 
 Ở cột 「Số lượng bán (ký hiệu)」điền cho từng ví; số lượng giống nhau dùng 「Áp dụng cho tất cả」, muốn bán hết nhấp 「Tối đa」dòng đó. Mỗi dòng đều phải điền.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Ba ví điền số lượng bán riêng, phí dịch vụ tổng theo bậc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Ba ví điền số lượng bán riêng, phí dịch vụ tổng theo bậc</p></figcaption></figure>
 
 ### 8. Nhấp 「Bán một cú nhấp」
 
@@ -70,7 +70,7 @@ Trang lần lượt **lấy báo giá → lấy nonce → mô phỏng cả bó �
 
 Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán từng ví và phí dịch vụ ví thứ 1 trả.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Bán thành công: approve, bán và phí dịch vụ đã lên chuỗi cùng bó</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Bán thành công: approve, bán và phí dịch vụ đã lên chuỗi cùng bó</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

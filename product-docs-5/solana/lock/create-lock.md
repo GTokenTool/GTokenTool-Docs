@@ -29,7 +29,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.
 
 No canto superior direito, confirme a rede **Solana Mainnet** e clique em “Connect”.
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Formulário de criação de bloqueio vazio"><figcaption><p>Criar bloqueio (desconectado / taxa: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Formulário de criação de bloqueio vazio"><figcaption><p>Criar bloqueio (desconectado / taxa: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Escolha o token ou o LP
 
@@ -55,7 +55,7 @@ Confirme a linha de taxa **taxa: 0.02 SOL**, envie e pague na carteira a taxa de
 
 Abra a página: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Lista de gestão de bloqueios vazia"><figcaption><p>Gestão de bloqueios (conecte a carteira / taxa: grátis)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Lista de gestão de bloqueios vazia"><figcaption><p>Gestão de bloqueios (conecte a carteira / taxa: grátis)</p></figcaption></figure>
 
 Com outra carteira você não vê os mesmos registros. Consultar e filtrar é **grátis**; o status costuma ser bloqueado / resgatável / resgatado.
 

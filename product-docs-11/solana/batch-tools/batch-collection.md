@@ -28,7 +28,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtokentool
 
 In alto a destra scegli **Solana Mainnet** e, se serve, clicca "Connect" per collegare il portafoglio.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Parte superiore della pagina di raccolta in blocco"><figcaption><p>Raccolta in blocco: destinazione ed elenco portafogli</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Parte superiore della pagina di raccolta in blocco"><figcaption><p>Raccolta in blocco: destinazione ed elenco portafogli</p></figcaption></figure>
 
 ### 2. Indica destinazione e token da raccogliere
 
@@ -42,15 +42,15 @@ Nell'elenco portafogli clicca "Importa portafoglio". Puoi scegliere:
 * **Assistente wallet locale**: usa i portafogli già salvati su questo dispositivo
 * **Importazione manuale**: incolla o carica le chiavi private, una per riga
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menu di importazione portafoglio"><figcaption><p>Voce per importare i portafogli</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menu di importazione portafoglio"><figcaption><p>Voce per importare i portafogli</p></figcaption></figure>
 
 Al primo utilizzo dell'importazione manuale compare un avviso di sicurezza: le chiavi private servono solo in locale per firmare e la piattaforma non le memorizza; l'ambiente Web3 resta rischioso, meglio usare portafogli dedicati con pochi fondi e verificare di essere sul sito ufficiale.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Avviso di sicurezza prima dell'importazione"><figcaption><p>Avviso di sicurezza prima dell'importazione</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Avviso di sicurezza prima dell'importazione"><figcaption><p>Avviso di sicurezza prima dell'importazione</p></figcaption></figure>
 
 Nella finestra di importazione incolla le chiavi o carica il file, scegli se salvarle anche nell'assistente wallet locale e conferma.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Finestra di importazione manuale dei portafogli"><figcaption><p>Importazione manuale dei portafogli</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Finestra di importazione manuale dei portafogli"><figcaption><p>Importazione manuale dei portafogli</p></figcaption></figure>
 
 Dopo l'importazione l'elenco mostra indirizzo e saldo SOL. Con "Aggiorna" aggiorni i saldi, con il cestino togli i portafogli che non servono.
 
@@ -62,9 +62,9 @@ In "Scegli la modalità di raccolta" seleziona una sola opzione (non combinare i
 * **Quantità da raccogliere**: ogni portafoglio invia un importo fisso
 * **Mantieni un saldo**: ogni portafoglio trattiene un importo indicato e invia il resto
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Modalità di raccolta: invia tutto"><figcaption><p>Modalità: invia tutto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Modalità di raccolta: invia tutto"><figcaption><p>Modalità: invia tutto</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Modalità di raccolta: quantità fissa o saldo da mantenere"><figcaption><p>Modalità: quantità da raccogliere / mantieni un saldo (0.0005 SOL per indirizzo)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Modalità di raccolta: quantità fissa o saldo da mantenere"><figcaption><p>Modalità: quantità da raccogliere / mantieni un saldo (0.0005 SOL per indirizzo)</p></figcaption></figure>
 
 ### 5. Seleziona i portafogli e avvia la raccolta
 

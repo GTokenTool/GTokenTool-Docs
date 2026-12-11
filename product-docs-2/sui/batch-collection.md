@@ -27,7 +27,7 @@ Thu gom hàng loạt: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/
 
 Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có thể chuyển từ chế độ khác sang qua khối 「Module này」bên phải.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Chọn token và điền địa chỉ nhận
 
@@ -35,19 +35,19 @@ Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có t
 * **Địa chỉ nhận**: mọi token thu gom từ các ví đều được gửi về đây;
 * **Số lượng mỗi ví**: để trống là lấy toàn bộ; với SUI gốc, phần Gas sẽ được trừ trước.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Cài đặt thu gom"><figcaption><p>Cài đặt thu gom: token, địa chỉ nhận, số lượng mỗi ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Cài đặt thu gom"><figcaption><p>Cài đặt thu gom: token, địa chỉ nhận, số lượng mỗi ví</p></figcaption></figure>
 
 ### 3. Xác nhận phí dịch vụ
 
 Phí dịch vụ thu theo từng ví nguồn (0.1 SUI / ví) và được trả cùng giao dịch thu gom của ví đó. Trang hiển thị tổng phí dự kiến; ví thiếu số dư, bị bỏ qua hoặc giao dịch thất bại thì không bị thu phí.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Phí dịch vụ"><figcaption><p>Phí dịch vụ: 0.1 SUI / ví nguồn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Phí dịch vụ"><figcaption><p>Phí dịch vụ: 0.1 SUI / ví nguồn</p></figcaption></figure>
 
 ### 4. Nhập ví nguồn
 
 Trong 「Nhập ví nguồn」, mỗi dòng dán một private key hoặc tải tệp lên; hỗ trợ định dạng `suiprivkey…`, Base64 hoặc Hex. Private key chỉ dùng trong bộ nhớ máy bạn để ký, không tải lên, không ghi vào bộ nhớ trình duyệt.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Nhập ví nguồn"><figcaption><p>Nhập ví nguồn: private key chỉ ký tại máy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Nhập ví nguồn"><figcaption><p>Nhập ví nguồn: private key chỉ ký tại máy</p></figcaption></figure>
 
 ### 5. Bắt đầu thu gom
 

@@ -19,7 +19,7 @@ Abra: [https://tron.gtokentool.com/energy](https://tron.gtokentool.com/energy)
 
 A página mostra o preço atual da energia no mercado, os pedidos mínimo e máximo e as durações disponíveis.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Pedido de aluguel de energia"><figcaption><p>Informe a quantidade e a duração</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Pedido de aluguel de energia"><figcaption><p>Informe a quantidade e a duração</p></figcaption></figure>
 
 ### 2. Conecte a carteira
 
@@ -39,7 +39,7 @@ Depois de preencher, o lado direito mostra os dados do pedido, o valor a pagar e
 
 Exemplo: alugar 100.000 de energia por 1 hora sai por cerca de **8.75 TRX**, o suficiente para umas 3 transferências TRC-20 comuns.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Cotação da energia"><figcaption><p>Dados do pedido, valor a pagar e estimativa de transferências</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Cotação da energia"><figcaption><p>Dados do pedido, valor a pagar e estimativa de transferências</p></figcaption></figure>
 
 ### 6. Pague e confirme a entrega
 

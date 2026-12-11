@@ -28,13 +28,13 @@ Mở trang nhân bản token: [https://sol.gtokentool.com/zh-CN/Token/cloneToken
 
 Góc phải trên của trang có thể đổi ngôn ngữ. Chọn nút mạng **Main**, sau đó nhấp kết nối ví và xác nhận trong ví. Ảnh dưới minh họa bằng testnet; thao tác thật thì chọn Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Kết nối ví và chọn mạng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Kết nối ví và chọn mạng</p></figcaption></figure>
 
 ### 2. Nhập địa chỉ hợp đồng token cần nhân bản
 
 Dán địa chỉ hợp đồng token cần nhân bản vào ô nhập.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Nhập địa chỉ token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Nhập địa chỉ token</p></figcaption></figure>
 
 Chưa biết địa chỉ hợp đồng thì có thể tìm trên các nền tảng giá hoặc trên chuỗi. Dưới đây là vị trí địa chỉ hợp đồng trên vài nền tảng thường dùng:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Nhập địa chỉ xong, công cụ sẽ đọc thông tin token gốc và tự điền vào biểu mẫu, gồm tên đầy đủ, ký hiệu, độ chính xác, tổng cung, mô tả và Logo. Hãy kiểm tra kết quả đọc được trước, xác nhận đúng là token bạn muốn nhân bản.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Xem thông tin token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Xem thông tin token</p></figcaption></figure>
 
 ### 4. Sửa thông tin nhân bản và cấu hình quyền
 
@@ -66,7 +66,7 @@ Sửa từng mục theo nhu cầu, ví dụ đổi tên đầy đủ hoặc tả
 
 Sau đó trong phần cấu hình quyền, quyết định có từ bỏ quyền cập nhật, đóng băng, mint thêm hay không. Ý nghĩa từng quyền giống như khi tạo token thường, xem mục "Thiết lập tùy chọn nâng cao" trong [Tạo token Solana một cú nhấp](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Sửa thông tin token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Sửa thông tin token</p></figcaption></figure>
 
 ### 5. Gửi và hoàn tất nhân bản
 

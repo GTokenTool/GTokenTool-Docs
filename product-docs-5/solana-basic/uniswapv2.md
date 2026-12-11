@@ -21,19 +21,19 @@ Abra: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Clique em “Pools” e depois conecte a carteira.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Abra a página de pools</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Abra a página de pools</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Conecte a carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Conecte a carteira</p></figcaption></figure>
 
 ### 2. Escolha o pool V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Escolha V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Escolha V2</p></figcaption></figure>
 
 ### 3. Crie o pool ou adicione liquidez V2
 
 Na página V2 aparecem as liquidezes que você já tem; se não tiver nenhuma, o Uniswap mostra “Nenhuma liquidez encontrada”.
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Crie um par ou adicione liquidez V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Crie um par ou adicione liquidez V2</p></figcaption></figure>
 
 * **Criar par**: cria um par novo. É a opção da primeira vez.
 * **Importar pool**: importa um pool que já existe.
@@ -43,11 +43,11 @@ Na página V2 aparecem as liquidezes que você já tem; se não tiver nenhuma, o
 
 Encontre o seu token pelo endereço do contrato e forme o par com ETH (ou outra moeda de base).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Escolha o token pelo endereço do contrato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Escolha o token pelo endereço do contrato</p></figcaption></figure>
 
 Informe as quantidades dos dois lados. A proporção entre elas define o preço inicial.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Informe as quantidades dos dois lados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Informe as quantidades dos dois lados</p></figcaption></figure>
 
 ### 5. Aprove e confirme
 

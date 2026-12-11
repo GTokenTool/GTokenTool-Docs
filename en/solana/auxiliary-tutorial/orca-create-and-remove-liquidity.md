@@ -4,7 +4,7 @@ description: Creating and removing liquidity on Orca's own app or in GTokenTool.
 
 # Orca: create and remove liquidity (create a pool)
 
-Orca is one of the main DEXs on Solana. You can add liquidity in Orca's own interface, or choose **Orca** in GTokenTool [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool).
+Orca is one of the main DEXs on Solana. You can add liquidity in Orca's own interface, or choose **Orca** in GTokenTool [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool).
 
 ## Before you start
 
@@ -15,7 +15,7 @@ Orca is one of the main DEXs on Solana. You can add liquidity in Orca's own inte
 
 ### Recommended: GTokenTool
 
-1. Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool).
+1. Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool).
 2. Choose **Orca**.
 3. Enter the initial price and deposit amounts on the page, then sign. See the [Orca pool creation guide](../liquidity-management/create-a-stable-pool-on-orca.md).
 
@@ -23,11 +23,11 @@ Orca is one of the main DEXs on Solana. You can add liquidity in Orca's own inte
 
 1. Open the liquidity/pool entry on [https://www.orca.so](https://www.orca.so) (older docs often mention `orca.so/create-pool`) and connect your wallet. Enter the token details:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption><p>Create Pool, with Splash Pool and Concentrated Pool</p></figcaption></figure>
 
 2. Pick the token pair and pool type, then enter the amount or the price range.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption><p>The token pair, the initial price, and a custom price range</p></figcaption></figure>
 
 3. Confirm the transaction and save the position details. You can check them under Liquidity / Portfolio:
 

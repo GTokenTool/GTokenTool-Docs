@@ -4,7 +4,7 @@ description: Create a PumpSwap pool from the unified create liquidity page. Plat
 
 # Create PumpSwap liquidity and buy
 
-GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the platform tab **PumpSwap**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), and this guide covers the **PumpSwap** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: around **0.01 SOL** of on-chain cost plus network fees. **PumpSwap** pools. Once created, manage the PumpSwap LP with the remove, burn, and batch remove tools.
+GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the platform tab **PumpSwap**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **PumpSwap** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: around **0.01 SOL** of on-chain cost plus network fees. **PumpSwap** pools. Once created, manage the PumpSwap LP with the remove, burn, and batch remove tools.
 
 ## Before you start
 
@@ -18,11 +18,11 @@ GTokenTool's **create liquidity pool** tool puts pool creation for several platf
 
 ### 1. Open the create liquidity page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 
-<figure><img src="../../.gitbook/assets/liq-09-createpool-pumpswap.png" alt="CreatePool PumpSwap with no wallet connected"><figcaption><p>Create liquidity pool · PumpSwap (fee: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-pumpswap.png" alt="Create liquidity pool with the PumpSwap venue selected"><figcaption><p>Create liquidity pool, PumpSwap selected (fee: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Pick the platform tab "PumpSwap"
 

@@ -19,37 +19,37 @@ Arbitrum은 Ethereum의 Layer 2로 Gas가 메인넷보다 저렴합니다. Arbit
 
 [Uniswap 스왑 페이지](https://app.uniswap.org/swap?chain=arbitrum)를 열고 지갑 네트워크를 Arbitrum으로 전환한 뒤 지갑을 연결하고 V3 풀 페이지를 엽니다.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Arbitrum 네트워크 연결</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Arbitrum 네트워크 연결</p></figcaption></figure>
 
 ### 2. 새 포지션 생성
 
 'New Position'을 누르고 유동성을 제공할 두 토큰을 선택합니다.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>새 포지션 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>새 포지션 생성</p></figcaption></figure>
 
 ### 3. 가격 구간 입력
 
 Min Price와 Max Price를 설정합니다. 구간이 좁을수록 자금 효율이 높지만 가격이 구간을 벗어나기 쉽습니다.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>가격 구간 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>가격 구간 설정</p></figcaption></figure>
 
 ### 4. 수수료 등급 선택
 
 0.05%는 스테이블코인 쌍, 0.3%는 일반 자산, 1%는 마이너 자산에 적합합니다.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>수수료 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>수수료 선택</p></figcaption></figure>
 
 ### 5. 양쪽 수량 입력
 
 페이지 안내에 따라 두 토큰 수량을 입력하고 비율과 예상 포지션 정보를 확인합니다.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>수량 입력</p></figcaption></figure>
 
 ### 6. 승인 및 제출
 
 어떤 토큰을 처음 사용할 때는 먼저 승인이 필요하며 이후 지갑에서 추가를 확인합니다. 성공하면 포지션 NFT가 풀 페이지에 표시됩니다.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>추가 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>추가 확인</p></figcaption></figure>
 
 유동성 제거는 같은 풀 페이지의 포지션 관리에서 진행합니다.
 

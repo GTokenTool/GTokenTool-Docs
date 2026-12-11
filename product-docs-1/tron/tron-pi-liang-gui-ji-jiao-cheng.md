@@ -31,7 +31,7 @@ GTokenTool의 일괄 수거 도구는 여러 지갑의 TRX 또는 TRC-20 자산�
 
 TRX를 수거할 때는 서비스 요금과 대역폭 수수료가 출처 지갑에서 차감됩니다.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="수거 대상 설정"><figcaption><p>수거 주소와 지갑당 전송 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="수거 대상 설정"><figcaption><p>수거 주소와 지갑당 전송 수량 입력</p></figcaption></figure>
 
 ### 3. 출처 지갑 가져오기
 
@@ -39,7 +39,7 @@ TRX를 수거할 때는 서비스 요금과 대역폭 수수료가 출처 지갑
 
 개인키는 이 페이지 메모리 안에서 로컬 서명에만 사용됩니다. 업로드되지 않고 브라우저 저장소에도 기록되지 않으며 어떤 서버로도 전송되지 않습니다. 수거 전용 임시 지갑만 입력하고 메인 지갑 개인키는 붙여넣지 마세요.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="출처 지갑 가져오기"><figcaption><p>한 줄에 하나씩 개인키, 개인키는 로컬 서명에만 사용</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="출처 지갑 가져오기"><figcaption><p>한 줄에 하나씩 개인키, 개인키는 로컬 서명에만 사용</p></figcaption></figure>
 
 ### 4. 요금과 예외 주소 확인
 
@@ -48,7 +48,7 @@ TRX를 수거할 때는 서비스 요금과 대역폭 수수료가 출처 지갑
 
 서비스 요금을 낼 잔액이 부족한 주소는 예외로 먼저 표시되고 바로 서명하지 않습니다.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="요금 확인"><figcaption><p>주소당 2 TRX 서비스 요금을 확인한 뒤 「수거 시작」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="요금 확인"><figcaption><p>주소당 2 TRX 서비스 요금을 확인한 뒤 「수거 시작」</p></figcaption></figure>
 
 ### 5. 수거 시작
 

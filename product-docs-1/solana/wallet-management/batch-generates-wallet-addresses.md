@@ -26,7 +26,7 @@ GTokenTool의 **지갑 일괄 생성** 도구는 브라우저 로컬에서 여�
 
 오른쪽 위 언어가 한국어인지, 네트워크가 **Solana Mainnet**인지 확인합니다. 페이지에 지갑 생성 과정이 모두 로컬에서 완료된다고 안내됩니다.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="지갑 일괄 생성 양식"><figcaption><p>SOL 지갑 주소 일괄 생성(수량 입력 / 지갑 생성 / Excel 내보내기)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="지갑 일괄 생성 양식"><figcaption><p>SOL 지갑 주소 일괄 생성(수량 입력 / 지갑 생성 / Excel 내보내기)</p></figcaption></figure>
 
 ### 2. 수량 입력 후 생성
 

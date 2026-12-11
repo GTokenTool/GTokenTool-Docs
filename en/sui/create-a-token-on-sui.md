@@ -23,11 +23,11 @@ The platform fee is **10 SUI per transaction**, and you pay network gas on top.
 
 ### 1. Open the create token page and connect a wallet
 
-Create a token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gtokentool.com/zh-CN/Token/createToken)
+Create a token: [https://sui.gtokentool.com/en/Token/createToken](https://sui.gtokentool.com/en/Token/createToken)
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and approve in the wallet popup. Once it connects, your wallet address shows in the top right.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Check Mainnet in the top right, then click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Connect wallet in the top right"><figcaption><p>Main network and the Connect button in the top right</p></figcaption></figure>
 
 ### 2. Fill in the basics
 
@@ -38,7 +38,7 @@ The **Basic info** section asks for four things:
 * **Decimals:** 9 is recommended; with 9 decimals the maximum total supply is 10,000,000,000.
 * **Total supply:** Whole numbers only. The whole amount is minted to the connected wallet.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Fill in the basics"><figcaption><p>Basic info: name, symbol, decimals, total supply</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Fill in the basics"><figcaption><p>Base info: name, symbol, decimals and total supply</p></figcaption></figure>
 
 ### 3. Upload a logo and description (optional)
 
@@ -52,13 +52,13 @@ The **Basic info** section asks for four things:
 * **Enable blocklist:** After launch you can add addresses to the blocklist under **Token management → Block**.
 * **Custom suffix:** The suffix becomes part of the module name and can only use lowercase letters.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Feature options"><figcaption><p>Feature options: blocklist, custom suffix</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Feature options"><figcaption><p>Features: Blacklist and Custom suffix switched on</p></figcaption></figure>
 
 ### 5. Confirm and sign
 
 Check **Deployment fee: 10 SUI** (network gas is extra), click **Issue**, and approve the payment in your wallet:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Issue button and fee"><figcaption><p>Issue section: 10 SUI deployment fee</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Issue button and fee"><figcaption><p>The 10 SUI deployment fee above the submit button</p></figcaption></figure>
 
 After a successful launch, you can view the transaction and the token on [Suiscan](https://suiscan.xyz/):
 

@@ -25,19 +25,19 @@ Mở: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com
 
 Tiêu đề trang là 「Nhập ví mua hàng loạt」. Nhấp **Connect** để kết nối ví.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Toàn trang nhập ví mua hàng loạt khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: token cần mua, danh sách ví và tip tăng tốc</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Toàn trang nhập ví mua hàng loạt khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: token cần mua, danh sách ví và tip tăng tốc</p></figcaption></figure>
 
 ### 2. Điền token cần mua
 
 Trong 「01 Token cần mua」, điền hoặc chọn token theo gợi ý 「Chọn hoặc nhập địa chỉ token」.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Ô token cần mua đang trống"><figcaption><p>Chọn hoặc nhập địa chỉ token cần mua</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Ô token cần mua đang trống"><figcaption><p>Chọn hoặc nhập địa chỉ token cần mua</p></figcaption></figure>
 
 ### 3. (Không bắt buộc) Mua về địa chỉ chỉ định
 
 Ô 「Mua token về địa chỉ chỉ định (không bắt buộc)」có ghi chú: TOKEN mua được sẽ về địa chỉ chỉ định, không điền thì mua vào tài khoản tương ứng. Có thể dùng nút 「Ví hiện tại」theo gợi ý trên trang.
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Ô mua về địa chỉ chỉ định, không bắt buộc"><figcaption><p>Có thể điền địa chỉ nhận; không điền thì mua vào đúng tài khoản nhập tương ứng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Ô mua về địa chỉ chỉ định, không bắt buộc"><figcaption><p>Có thể điền địa chỉ nhận; không điền thì mua vào đúng tài khoản nhập tương ứng</p></figcaption></figure>
 
 ### 4. Nhập ví và điền số lượng mua
 
@@ -47,13 +47,13 @@ Trong 「02 Danh sách ví」, nhấp 「Nhập ví」. Trạng thái trống g�
 Private key chỉ dùng để ký tại máy bạn. Đừng gửi private key cho người khác. Nhập xong có thể dùng 「Làm mới ví」 để đối chiếu số dư rồi mới điền số lượng mua từng dòng.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Danh sách ví mua hàng loạt đang trống"><figcaption><p>Nhập ví xong thì điền số lượng mua từng dòng; chưa nhập thì danh sách trống</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Danh sách ví mua hàng loạt đang trống"><figcaption><p>Nhập ví xong thì điền số lượng mua từng dòng; chưa nhập thì danh sách trống</p></figcaption></figure>
 
 ### 5. Đặt tip ưu tiên và gửi
 
 Trong 「03 Tip tăng tốc」, chọn mặc định / nhanh / cực nhanh hoặc tự nhập mức tip. Khi chưa kết nối, nút là **Connect**; kết nối và kiểm tra tổng số lượng mua xong, bấm nút trên trang để gửi và xác nhận trong ví. Theo hướng dẫn, bundle không lên chuỗi thì không phát sinh phí dịch vụ và tip (bài này không đăng ảnh hash thành công).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Tip tăng tốc và phí 0.005 SOL"><figcaption><p>Chọn mức tip ưu tiên; phí hiển thị là 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Tip tăng tốc và phí 0.005 SOL"><figcaption><p>Chọn mức tip ưu tiên; phí hiển thị là 0.005 SOL</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

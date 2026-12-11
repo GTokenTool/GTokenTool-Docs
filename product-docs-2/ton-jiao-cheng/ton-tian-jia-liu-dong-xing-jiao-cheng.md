@@ -21,13 +21,13 @@ Phí dịch vụ nền tảng là **2 TON/thao tác ví**, Gas on-chain trả ri
 
 Mở trang: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Thêm thanh khoản"><figcaption><p>Trang thêm thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Thêm thanh khoản"><figcaption><p>Trang thêm thanh khoản</p></figcaption></figure>
 
 ### 2. Chọn cặp giao dịch
 
 Trong 「Chọn cặp giao dịch」xác nhận đồng cơ sở và đồng định giá, rồi chọn pool STON.fi tương ứng.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Chọn cặp giao dịch"><figcaption><p>Khung đỏ: xác nhận cặp giao dịch như TON / USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Chọn cặp giao dịch"><figcaption><p>Khung đỏ: xác nhận cặp giao dịch như TON / USD₮</p></figcaption></figure>
 
 ### 3. Đặt số lượng nạp
 
@@ -38,19 +38,19 @@ Trong 「Đặt số lượng nạp」điền số lượng một bên:
 
 Sau khi thêm, bạn nhận LP token theo phần vốn của mình.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Đặt số lượng nạp"><figcaption><p>Khung đỏ: điền số lượng ở phía TON hoặc USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Đặt số lượng nạp"><figcaption><p>Khung đỏ: điền số lượng ở phía TON hoặc USD₮</p></figcaption></figure>
 
 ### 4. Kiểm tra bản xem trước giao dịch
 
 「Xem trước giao dịch」bên phải hiển thị số lượng hai bên lần này, LP dự kiến nhận, tỷ trọng LP sau khi thêm, trượt giá, phí dịch vụ và Gas mạng.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Xem trước giao dịch"><figcaption><p>Xem trước giao dịch: số lượng nạp, LP dự kiến, trượt giá và phí dịch vụ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Xem trước giao dịch"><figcaption><p>Xem trước giao dịch: số lượng nạp, LP dự kiến, trượt giá và phí dịch vụ</p></figcaption></figure>
 
 ### 5. Thêm thanh khoản
 
 Nhấp 「Thêm thanh khoản」và xác nhận giao dịch trong ví. Chờ lên chuỗi xong, LP vào ví của bạn và dự trữ hai bên của pool tăng theo.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Nút thêm thanh khoản"><figcaption><p>Khung đỏ: kết nối ví rồi nhấp 「Thêm thanh khoản」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Nút thêm thanh khoản"><figcaption><p>Khung đỏ: kết nối ví rồi nhấp 「Thêm thanh khoản」</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

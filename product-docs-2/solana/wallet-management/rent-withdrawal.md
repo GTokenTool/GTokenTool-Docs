@@ -27,7 +27,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](htt
 
 Chọn **Solana Mainnet**, bấm 「Connect」. Mặc định trang đang ở tab 「Ví hiện tại」.
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Thu hồi rent ví hiện tại"><figcaption><p>Đóng tài khoản - thu hồi Solana (ví hiện tại)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Thu hồi rent ví hiện tại"><figcaption><p>Đóng tài khoản - thu hồi Solana (ví hiện tại)</p></figcaption></figure>
 
 ### 2. Đọc lưu ý an toàn và lọc tài khoản
 
@@ -38,7 +38,7 @@ Nhất định mở 「Lưu ý an toàn, đọc qua một lần」trước:
 3. Số tiền thu hồi đến từ chính việc đóng tài khoản, không liên quan số token bên trong (giữ 1 hay 100.000 token thì rent như nhau).
 4. Số tiền ước tính có thể lệch chút so với thực tế, lấy theo kết quả thực hiện.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Lưu ý an toàn"><figcaption><p>Lớp phủ lưu ý an toàn</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Lưu ý an toàn"><figcaption><p>Lớp phủ lưu ý an toàn</p></figcaption></figure>
 
 Có thể lọc 「Tất cả / Tài khoản rỗng」, rồi 「Chọn tất cả」hoặc tích từng mục. Bật 「Thu hồi tài khoản rỗng」để đóng luôn các tài khoản rỗng.
 
@@ -46,7 +46,7 @@ Có thể lọc 「Tất cả / Tài khoản rỗng」, rồi 「Chọn tất c�
 
 Kiểm tra 「Dự kiến thu hồi」và số tài khoản sẽ đóng, bấm nút trên trang để bắt đầu, rồi xác nhận trong ví. Dòng phí sẽ ghi phí dịch vụ lần này là 5%.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Danh sách token và thu hồi tài khoản rỗng"><figcaption><p>Danh sách token và công tắc 「Thu hồi tài khoản rỗng」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Danh sách token và thu hồi tài khoản rỗng"><figcaption><p>Danh sách token và công tắc 「Thu hồi tài khoản rỗng」</p></figcaption></figure>
 
 {% hint style="danger" %}
 Tài khoản còn token một khi đã burn thì không thể hoàn tác. Hãy xem lại lần nữa xem trong danh sách có token hay NFT nào còn giá trị không.
@@ -56,7 +56,7 @@ Tài khoản còn token một khi đã burn thì không thể hoàn tác. Hãy x
 
 Chuyển sang tab 「Nhập ví hàng loạt」 (URL đổi thành `rentRecovery?mode=batch`), quy trình xem hướng dẫn hàng loạt. Cũng có thể vào từ [lối hàng loạt](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) (sẽ nhảy về chế độ hàng loạt của cùng trang).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Tab nhập ví hàng loạt"><figcaption><p>Chế độ 「Nhập ví hàng loạt」trên cùng trang</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Tab nhập ví hàng loạt"><figcaption><p>Chế độ 「Nhập ví hàng loạt」trên cùng trang</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

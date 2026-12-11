@@ -20,7 +20,7 @@ So to get a logo displayed, you have to apply to each platform separately or upd
 
 On Ave, the logo, coin info, and social links are submitted together. As of now, paying is all it takes.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Logo displayed on Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>A token page on Ave, with the logo next to the name</p></figcaption></figure>
 
 | Item | Details |
 | --- | --- |
@@ -36,7 +36,7 @@ On Ave, the logo, coin info, and social links are submitted together. As of now,
 
 TokenPocket logos go through their official GitHub page, following their own process; you cannot buy your way in. For the exact steps, see this guide: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>TokenPocket logo</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>TokenPocket's How to Submit a Token Logo page</p></figcaption></figure>
 
 | Item | Details |
 | --- | --- |
@@ -54,7 +54,7 @@ Bitget Wallet (formerly BK Wallet) takes logo requests through its desktop websi
 
 Submission link: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo in BK Wallet</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Bitget Wallet Business, where token listings are submitted</p></figcaption></figure>
 
 | Item | Details |
 | --- | --- |
@@ -98,7 +98,7 @@ Explorer icons are the ones you apply for on the explorer of the chain your toke
 
 CoinMarketCap (CMC) and CoinGecko (CG) are the best-known data aggregators in crypto. A listing on both usually tells people the project has some recognition, and it helps with marketing.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Token page on CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>The token page on CoinMarketCap, with the logo and market data</p></figcaption></figure>
 
 | Item | Details |
 | --- | --- |

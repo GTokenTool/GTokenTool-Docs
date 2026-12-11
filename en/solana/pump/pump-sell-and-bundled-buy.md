@@ -17,23 +17,23 @@ description: Sell from one wallet and buy from several others in the same Jito b
 
 ### 1. Open the sell and rebuy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy)
+Open: [https://sol.gtokentool.com/en/pump/pumpSellAndBuy](https://sol.gtokentool.com/en/pump/pumpSellAndBuy)
 
 The page title is **Sell and rebuy**. While disconnected the main action is **Connect**. The empty form has no DEX selector.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/KQQZRWeUWTVAEiPiqi10/pump-sellbuy-01-full.png" alt="Sell and rebuy page, wallet not connected"><figcaption><p>Full page before connecting: token address, selling wallet, buying wallets, and priority tip; the main action is Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sellbuy-01-full.png" alt="Sell and rebuy page, wallet not connected"><figcaption><p>Full page before connecting: token address, selling wallet, buying wallets, and priority tip</p></figcaption></figure>
 
 ### 2. Enter the token address
 
 Under **01 Token address**, fill it in at "Select or enter a token address".
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/SJGMG3AHJVlJa5PQI5ey/pump-sellbuy-02-token.png" alt="Empty token address input"><figcaption><p>Enter the address of the token you want to sell and rebuy</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sellbuy-02-token.png" alt="Empty token address input"><figcaption><p>Enter the address of the token you want to sell and buy back</p></figcaption></figure>
 
 ### 3. Optional: buy into a specific address
 
 If you need it, open or fill in **Buy the token to a specific address (optional)**. Leave it empty and the buys follow the page defaults into each buying wallet.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/mzGYbIeOUukin014wlXk/pump-sellbuy-03-recv.png" alt="Optional receiving address"><figcaption><p>The optional "Buy the token to a specific address" field</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sellbuy-03-recv.png" alt="Optional receiving address"><figcaption><p>The optional Buy tokens to the specified address field and its Current shortcut</p></figcaption></figure>
 
 ### 4. Configure the selling wallet
 
@@ -43,13 +43,13 @@ Under **Selling wallet settings**, enter the selling wallet's **Private key** an
 Only enter private keys on the official page. The selling wallet also pays this round's service fee and bribe tip, so keep enough SOL in it.
 {% endhint %}
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/aruElbJKthW7q9DsqqQe/pump-sellbuy-04-sell-wallet-empty.png" alt="Empty selling wallet form"><figcaption><p>Selling wallet private key and sell amount; the balance stays empty until you fill them in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sellbuy-04-sell-wallet-empty.png" alt="Empty selling wallet form"><figcaption><p>Selling wallet private key and sell amount; the wallet address and balances stay empty until you fill them in</p></figcaption></figure>
 
 ### 5. Import the buying wallets
 
 Under **02 Buying wallet settings**, click **Import wallet**. **Refresh wallets**, **Delete all**, **Transfer**, and **Collect** are also available. Empty state: no wallets imported yet, click **Import wallet** to add. The table has columns for the checkbox, address, SOL balance, and buy amount.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/xrJTcqPam4YaE6p0RnfR/pump-sellbuy-05-buy-wallets-empty.png" alt="Empty buying wallet list"><figcaption><p>With an empty buying wallet list, click Import wallet to add and fill in buy amounts</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sellbuy-05-buy-wallets-empty.png" alt="Empty buying wallet list"><figcaption><p>Empty buying wallet list; click Import wallet to add wallets and fill in purchase amounts</p></figcaption></figure>
 
 ### 6. Check the fees and the priority tip
 
@@ -61,7 +61,7 @@ The form's fee note (verbatim):
 
 Under **03 Priority tip**, pick a tier or a custom value. While disconnected the main action is **Connect**; the fee at the bottom is **0.005 SOL**.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/tBU9A72QOpY4xXF6J7W3/pump-sellbuy-06-tip-fee.png" alt="Fee notes and priority tip"><figcaption><p>Check the service fee and bribe tip notes and pick a priority tip; the button reads Connect until you connect, and the fee is 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sellbuy-06-tip-fee.png" alt="Fee notes and priority tip"><figcaption><p>The service fee and bribe tip notes with the priority tip tiers; the button reads Connect and the fee reads 0.005 SOL</p></figcaption></figure>
 
 ## Results and notes
 

@@ -22,7 +22,7 @@ Publishing is free for now. A custom domain has to be bought and pointed at us b
 
 Open the publishing page and connect your wallet. Once the address shows in the top right, **Owner wallet** displays it, and every save and publish after that is signed with it.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Details on the left, live preview on the right</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Details on the left, live preview on the right</p></figcaption></figure>
 
 ### 2. Fill in the project details
 
@@ -32,7 +32,7 @@ Fill in the project name, contract address (optional), network, project type, an
 
 Click a template under **Template**, then choose colours under **Theme**. The quality checklist on the right checks the template, copy, project name, compliance, and SEO as you go.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 templates and 3 themes each, one click to switch</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 templates and 3 themes each, one click to switch</p></figcaption></figure>
 
 ### 4. Fine-tune the copy, SEO, and contact details
 
@@ -44,7 +44,7 @@ Under **Publish**, confirm the subdomain prefix. To use your own domain, enter t
 
 Click **Publish site** (or **Save draft** first) and sign in your wallet. Publish once the quality checks are all green; the address afterwards is `{prefix}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Subdomain, custom domain, and the publish button</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Subdomain, custom domain, and the publish button</p></figcaption></figure>
 
 ## Results and notes
 

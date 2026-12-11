@@ -27,7 +27,7 @@ GTokenTool の**バニティアドレス生成**ツールは、ローカルで�
 
 右上が中国語と **Solana Mainnet** であることを確認します。
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="バニティアドレス生成ページ"><figcaption><p>バニティアドレス生成（Base58、58 文字）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="バニティアドレス生成ページ"><figcaption><p>バニティアドレス生成（Base58、58 文字）</p></figcaption></figure>
 
 ### 2. 接頭辞、接尾辞、オプションを入力
 
@@ -35,9 +35,9 @@ GTokenTool の**バニティアドレス生成**ツールは、ローカルで�
 * **大文字小文字を区別**：デフォルトは「いいえ」。正確な大文字小文字が必要な場合は「はい」に切り替えます。
 * **スレッド数**：1 / 4 / 8 / 16 から選択、デフォルトは 1。マシン性能が許せば増やして探索を速められます。
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="接頭辞と接尾辞"><figcaption><p>バニティ接頭辞と接尾辞を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="接頭辞と接尾辞"><figcaption><p>バニティ接頭辞と接尾辞を入力</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="大文字小文字の区別をオン"><figcaption><p>「大文字小文字を区別」を「はい」に設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="大文字小文字の区別をオン"><figcaption><p>「大文字小文字を区別」を「はい」に設定</p></figcaption></figure>
 
 {% hint style="warning" %}
 Base58 で使用できない文字（`0`、`O`、`I`、`l`）を使わないでください。カスタム桁数が長すぎると、長時間見つからない場合があります。
@@ -47,7 +47,7 @@ Base58 で使用できない文字（`0`、`O`、`I`、`l`）を使わないで�
 
 「生成」をクリックすると、生成数、速度、難易度、推定時間が表示されます。見つかったら**すぐに秘密鍵を保存**し、その後 Phantom などのウォレットへインポートします。中止する場合は「停止」をクリックします。
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="生成と停止"><figcaption><p>スレッド数と「生成 / 停止」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="生成と停止"><figcaption><p>スレッド数と「生成 / 停止」</p></figcaption></figure>
 
 {% hint style="danger" %}
 秘密鍵は資産の制御権と同じです。オフラインでバックアップし、スクリーンショットをチャットツールへ送らないでください。紛失すると復元できません。バニティアドレスは目立ちやすいため、なおさら厳重に管理してください。

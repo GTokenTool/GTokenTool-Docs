@@ -22,7 +22,7 @@ GTokenTool の**流動性プール作成**ツールは、複数プラットフ�
 
 右上で言語が中国語、ネットワークが **Solana Mainnet** であることを確認し、「Connect」をクリックしてトークンを保有するウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca の空状態"><figcaption><p>流動性プール作成 · Orca（費用：プール作成ごとに 0.08 SOL）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca の空状態"><figcaption><p>流動性プール作成 · Orca（費用：プール作成ごとに 0.08 SOL）</p></figcaption></figure>
 
 ### 2. プラットフォームタブ「Orca」を選択
 

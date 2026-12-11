@@ -23,11 +23,11 @@ Orca là một trong những DEX lớn trên Solana. Bạn có thể thêm pool 
 
 1. Mở lối thanh khoản/pool tại [https://www.orca.so](https://www.orca.so) (tài liệu cũ thường ghi `orca.so/create-pool`), kết nối ví. Điền thông tin token:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Chọn cặp token và loại pool, nhập số lượng hoặc khoảng giá.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Xác nhận giao dịch; lưu thông tin vị thế. Có thể xem ở mục thanh khoản / Portfolio:
 

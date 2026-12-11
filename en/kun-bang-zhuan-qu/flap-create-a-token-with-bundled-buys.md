@@ -38,9 +38,9 @@ Under **Launch mode**, choose:
 * **Bonding curve only**: creation plus bonding-curve buys, with nothing on the external market.
 * **Create and launch to PancakeSwap**: fill the bonding curve, then continue with the first buys on PancakeSwap. Needs at least 3 wallets (1 creates, 1 for the curve, 1 for PancakeSwap).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Flap bonding curve: check the network, then pick a launch mode</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Flap Bundles: the network reads BNB Chain, then the launch steps and Launch mode section</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Launch modes: bonding curve only, or straight to PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Launch mode: Curve-only bundle, or Launch & continue to DEX</p></figcaption></figure>
 
 ### 2. Prepare the wallets
 
@@ -51,7 +51,7 @@ Under **Batch wallets**, click **Generate wallets** or **Import wallets**:
 
 Wallet 1 creates the token and pays the full service fee. Leave about 0.001 BNB of gas in each wallet, then click **Next**.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Wallets: generate or import them, with wallet 1 creating and paying</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Set up wallets: Import wallets or Generate wallets; wallet 1 is the Sign in / pay wallet</p></figcaption></figure>
 
 ### 3. Fill in the token details
 
@@ -64,7 +64,7 @@ Under **Token info**, fill in:
 
 Once the form is valid, **Next** becomes clickable; if the image or the name is missing, the wizard tells you what is missing at the top.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Token details: logo, name, ticker, description, quote token, and social links</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Token details: logo, name, symbol, description, quote token, and social links</p></figcaption></figure>
 
 ### 4. Set the tax (optional)
 
@@ -79,7 +79,7 @@ Skip this step if you do not need a trading tax. For a tax token, tick **Enable 
 
 The page updates "Current total: x%" as you type and only lets you continue at 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>The four tax allocations must total 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Tax allocation: Wallet share, Burn, Rewards, and Liquidity at "Current total 100% (ready to submit)"</p></figcaption></figure>
 
 ### 5. Enable a vault (optional)
 
@@ -87,7 +87,7 @@ If your tax has to follow a vault's rules, tick **Enable vault** under **Show mo
 
 Order of work: pick a vault factory (or paste an address), click **Load vault parameters**, fill in the fields the vault expects, then continue. Leave it unticked if you do not need a vault.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>The vault is optional and requires tax to be on with BNB as the quote token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Vault: Enable vault stays optional, and it needs tax on with BNB as the quote token</p></figcaption></figure>
 
 ### 6. Set the buys
 
@@ -101,7 +101,7 @@ On the **Set buys** step the page splits the wallets into a bonding-curve group 
 
 Wallet 1 creates the token and pays the full service fee, and it can buy as well. The remaining wallets are assigned to the curve and to PancakeSwap in order.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Buys: enter each amount row by row; the page totals the fees</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Buy settings: a Buy amount (BNB) per wallet row; the service fee line shows it is paid by wallet 1</p></figcaption></figure>
 
 ### 7. Check the setup and create
 
@@ -113,11 +113,11 @@ On the **Review and create** step, click **Check configuration** first:
 
 Click **Confirm and create** and the page signs locally and submits: the platform service fee, the token creation, and every wallet's buy go into one bundle. On success it shows "Submitted x transactions" and the token contract address for this launch.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Review and create: run the check, then confirm</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Review & create: click Review settings first; Create stays greyed out until the check passes</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Check passed: no transaction sent, nothing charged</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Check passed: "All checks passed. Ready to launch." and "Nothing was charged."</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Created: the token address and the steps that completed</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Created: "5 submitted (3 of them buys)" and the token contract address</p></figcaption></figure>
 
 ## Results and notes
 

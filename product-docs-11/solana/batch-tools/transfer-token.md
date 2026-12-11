@@ -27,7 +27,7 @@ Apri la pagina: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https
 
 In alto a destra scegli **Solana Mainnet** e clicca "Connect" per collegare il portafoglio. Una volta collegato, nella sezione di riepilogo vedi anche il saldo.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Modulo di invio in blocco"><figcaption><p>Modulo di invio in blocco (asset da inviare / indirizzi / conferma)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Modulo di invio in blocco"><figcaption><p>Modulo di invio in blocco (asset da inviare / indirizzi / conferma)</p></figcaption></figure>
 
 ### 2. Scegli l'asset da inviare
 
@@ -58,9 +58,9 @@ Cliccando "Compila quantità" puoi scegliere:
 * **Importo fisso**: la stessa quantità per tutti gli indirizzi
 * **Casuale in un intervallo**: un importo casuale tra minimo e massimo per ogni indirizzo
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Compilazione automatica a importo fisso"><figcaption><p>Compilazione automatica: importo fisso</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Compilazione automatica a importo fisso"><figcaption><p>Compilazione automatica: importo fisso</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Compilazione automatica casuale per intervallo"><figcaption><p>Compilazione automatica: casuale in un intervallo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Compilazione automatica casuale per intervallo"><figcaption><p>Compilazione automatica: casuale in un intervallo</p></figcaption></figure>
 
 ### 5. Controlla e invia
 
