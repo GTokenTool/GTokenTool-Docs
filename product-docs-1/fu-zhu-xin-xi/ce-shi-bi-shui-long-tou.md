@@ -1,4 +1,5 @@
 ---
+description: BSC, Base, Arbitrum, TRON, Solana 테스트넷 코인을 받을 수 있는 수도꼭지 목록입니다.
 ---
 
 # 테스트 코인 수도꼭지

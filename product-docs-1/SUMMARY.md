@@ -1,3 +1,5 @@
+# Table of contents
+
 ## 시작하기
 
 * [GTokenTool 브랜드 소개](README.md)
@@ -14,6 +16,7 @@
 
 * [시작하기](evm/start/README.md)
   * [MetaMask 지갑 설치](fu-zhu-xin-xi/metamask-installation.md)
+  * [테스트 코인 수도꼭지](fu-zhu-xin-xi/ce-shi-bi-shui-long-tou.md)
   * [테스트 코인 수도꼭지](fu-zhu-xin-xi/ce-shi-bi-shui-long-tou.md)
   * [멀티체인 지원](evm/start/duo-lian-zhi-chi.md)
 * [토큰 생성](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
