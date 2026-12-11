@@ -33,25 +33,25 @@ Check that the network in the top right is **Mainnet**, then click **Connect wal
 * **Base token**: the token you issued or want to pair (picked from your wallet tokens after connecting).
 * **Quote token**: open the quote token dropdown and choose SUI, USDC, or USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Choose the token pair"><figcaption><p>Token pair: base token and quote token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Choose the token pair"><figcaption><p>Token pair: base token and quote token</p></figcaption></figure>
 
 ### 3. Set the initial price
 
 **Opening price** is how many quote tokens one base token is worth. For example, `0.001` prices 1 base token at 0.001 quote tokens.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Set the initial price"><figcaption><p>Opening price: how many quote tokens one base token is worth</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Set the initial price"><figcaption><p>Opening price: how many quote tokens one base token is worth</p></figcaption></figure>
 
 ### 4. Enter the deposit amount
 
 Enter the amount of quote token; the base token amount is calculated from the initial price. You can also use the 20% / 50% / 80% / 100% shortcuts.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Enter the deposit amount"><figcaption><p>Deposit amount: enter the quote token amount and the base token amount is filled in for you</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Enter the deposit amount"><figcaption><p>Liquidity amounts: enter the quote token amount, with the 20% / 50% / 80% / 100% shortcuts</p></figcaption></figure>
 
 ### 5. Click Create and sign
 
 Check the token pair, initial price, and amounts, plus the **Fee 1 SUI** shown on the page. Then click create and confirm the transaction in your wallet to pay the pool creation fee.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Create and fee"><figcaption><p>Check the 1 SUI fee, then click the button and sign in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Create and fee"><figcaption><p>The Create button with the 1 SUI fee below it</p></figcaption></figure>
 
 ## Results and notes
 

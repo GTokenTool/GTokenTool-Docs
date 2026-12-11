@@ -43,7 +43,7 @@ Check that the network in the top right is **Mainnet**; you can also switch over
 
 Enter the final destination address (the one that receives the remaining SUI). The page shows an estimate:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Relay settings and estimate"><figcaption><p>Relay settings: source, amount, hops, destination address, and estimate</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Relay settings and estimate"><figcaption><p>Set up the relay: source, amount, relay count, final recipient and the estimate</p></figcaption></figure>
 
 * **Service fee**: based on relay addresses and hops.
 * **Gas deducted**: the actual gas used on-chain.
