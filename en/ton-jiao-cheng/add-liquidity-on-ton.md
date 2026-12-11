@@ -21,13 +21,13 @@ The platform service fee is **2 TON per wallet operation**, with on-chain gas on
 
 Open the page: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Add liquidity"><figcaption><p>The add liquidity page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Add liquidity"><figcaption><p>The Add liquidity page with the pair, the amount cards and the transaction preview</p></figcaption></figure>
 
 ### 2. Choose the pair
 
 Under **Select pair**, confirm the base token and the quote token, then pick the matching STON.fi pool.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Choose the pair"><figcaption><p>Red box: confirm the pair, such as TON / USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Choose the pair"><figcaption><p>Choose the pair: BASE TOKEN TON against QUOTE TOKEN USD₮, with the STON.fi pool row underneath</p></figcaption></figure>
 
 ### 3. Set the deposit amounts
 
@@ -38,19 +38,19 @@ Enter the amount for one side under **Set deposit amounts**:
 
 After the deposit you receive LP tokens for your share.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Set the deposit amounts"><figcaption><p>Red box: enter an amount on the TON or USD₮ side</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Set the deposit amounts"><figcaption><p>Set the amount: 100 USD₮ typed on the USD₮ side, with the TON side calculated at the pool ratio</p></figcaption></figure>
 
 ### 4. Check the trade preview
 
 **Trade preview** on the right shows the amounts for both sides, the expected LP, your LP share after the deposit, slippage, the service fee and the network gas.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Trade preview"><figcaption><p>Trade preview: deposit amounts, expected LP, slippage and fees</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Trade preview"><figcaption><p>Transaction preview: both deposit amounts, Estimated LP, pool share after deposit, slippage and service fee</p></figcaption></figure>
 
 ### 5. Add the liquidity
 
 Click **Add liquidity** and confirm the transaction in your wallet. Once it lands on-chain, the LP goes into your wallet and the pool's reserves on both sides go up.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Add liquidity button"><figcaption><p>Red box: connect a wallet, then click Add liquidity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Add liquidity button"><figcaption><p>Add liquidity becomes active once a wallet is imported; the service fee reads 2 TON</p></figcaption></figure>
 
 ## Results and notes
 
