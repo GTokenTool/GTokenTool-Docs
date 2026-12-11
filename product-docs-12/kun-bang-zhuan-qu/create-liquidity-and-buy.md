@@ -25,7 +25,7 @@ Ga naar [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://ww
 
 De pagina vraagt geen walletverbinding: de aanmaakwallet voer je in stap 2 in met de privésleutel.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Pool aanmaken en meteen kopen: pool en eerste aankopen vanaf meerdere wallets in hetzelfde blok</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Pool aanmaken en meteen kopen: pool en eerste aankopen vanaf meerdere wallets in hetzelfde blok</p></figcaption></figure>
 
 ### 2. De privésleutel van de aanmaakwallet invoeren
 
@@ -37,7 +37,7 @@ Daaronder zie je het **walletadres** en het **BNB-saldo** dat bij deze privésle
 Gebruik een gloednieuwe wallet voor het aanmaken van de pool en geen wallet waar je langdurig bezittingen bewaart. De privésleutel wordt alleen lokaal gebruikt om te ondertekenen; die wordt niet geüpload en niet opgeslagen.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Voer de privésleutel van de aanmaakwallet in; de pagina toont adres en BNB-saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Voer de privésleutel van de aanmaakwallet in; de pagina toont adres en BNB-saldo</p></figcaption></figure>
 
 ### 3. De liquiditeitsparameters invullen
 
@@ -48,7 +48,7 @@ Gebruik een gloednieuwe wallet voor het aanmaken van de pool en geen wallet waar
 
 Die twee aantallen bepalen de openingsprijs: `aantal TokenA ÷ aantal TokenB` is de startprijs. Na het invullen toont de pagina symbool, decimalen en walletsaldo.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Adressen van TokenA / TokenB en de aantallen voor de pool invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Adressen van TokenA / TokenB en de aantallen voor de pool invullen</p></figcaption></figure>
 
 ### 4. De handelsschakelaar instellen (optioneel)
 
@@ -56,7 +56,7 @@ Heeft het TokenB-contract een methode zonder parameters om de handel te openen (
 
 Weet je niet zeker of TokenB zo'n methode heeft, laat de optie dan uit.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Handelsschakelaar: na het aanmaken van de pool roept de tool de methode zonder parameters van TokenB aan om de handel te openen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Handelsschakelaar: na het aanmaken van de pool roept de tool de methode zonder parameters van TokenB aan om de handel te openen</p></figcaption></figure>
 
 ### 5. Aankoopwallets importeren of genereren
 
@@ -67,7 +67,7 @@ Klik in «Aankoopparameters · gereedschap» op «Wallet genereren» of «Wallet
 * houd per wallet ongeveer 0.001 BNB aan gas vrij;
 * de servicekosten en de kosten voor het aanmaken van de pool betaalt de aanmaakwallet hierboven; de wallets in de tabel betalen alleen hun eigen aankoop en gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Drie aankoopwallets genereren en per rij het aankoopbedrag invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Drie aankoopwallets genereren en per rij het aankoopbedrag invullen</p></figcaption></figure>
 
 ### 6. Op «Bevestigen» klikken
 
@@ -82,7 +82,7 @@ De pagina simuleert eerst de hele bundle; zakt er één transactie, dan stopt he
 
 Na succes staat bij «Status» **On-chain** en zie je hieronder elke transactie uit deze bundle (bij drie wallets zijn dat er zes); via «Block explorer» open je de hash.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool en aankopen gelukt: servicekosten, pool en de aankopen van alle wallets zijn in hetzelfde blok opgenomen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pool en aankopen gelukt: servicekosten, pool en de aankopen van alle wallets zijn in hetzelfde blok opgenomen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

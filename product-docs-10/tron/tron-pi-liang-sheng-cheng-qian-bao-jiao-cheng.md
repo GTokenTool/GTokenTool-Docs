@@ -19,7 +19,7 @@ Sayfayı açın: [https://tron.gtokentool.com/wallet](https://tron.gtokentool.co
 
 Sayfa cüzdan bağlamanızı gerektirmez; adedi girip oluşturmanız yeterlidir.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Toplu cüzdan oluşturma"><figcaption><p>Toplu cüzdan oluşturma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Toplu cüzdan oluşturma"><figcaption><p>Toplu cüzdan oluşturma</p></figcaption></figure>
 
 ### 2. Adedi girin
 
@@ -29,7 +29,7 @@ Sayfa cüzdan bağlamanızı gerektirmez; adedi girip oluşturmanız yeterlidir.
 
 «Oluştur»a tıklayın; anahtar çiftleri sayfa içinde yerel rastgele sayılarla, TronWeb ile aynı secp256k1 yolunu izleyerek üretilir ve sunucuya yüklenmez. Üretim sırasında «Oluşturuluyor… x / toplam» ve bir ilerleme çubuğu görünür; adet büyükse istediğiniz an «Durdur»a basabilirsiniz, o ana kadar üretilen cüzdanlar korunur. Üretim bitince tablo her cüzdanın adresini ve özel anahtarını listeler.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Üretim sonucu"><figcaption><p>Üretim sonucu (ekran görüntüsündeki özel anahtarlar maskelenmiştir)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Üretim sonucu"><figcaption><p>Üretim sonucu (ekran görüntüsündeki özel anahtarlar maskelenmiştir)</p></figcaption></figure>
 
 ### 4. Dışa aktarın veya kopyalayın
 

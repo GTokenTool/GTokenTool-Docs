@@ -26,7 +26,7 @@ Token verwalten: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“; am besten mit Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token suchen oder auswählen
 
@@ -43,7 +43,7 @@ Klicke oben auf den Tab „Rechte abgeben“. Die Seite zeigt die Token-Adresse 
 
 Hake an, was du abgeben willst, prüfe alles und klicke auf „Ausgewählte Rechte abgeben“. Die Seite warnt: „Dieser Vorgang ist unumkehrbar – gib nur Rechte ab, die du sicher nicht mehr brauchst.“
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
 
 ### 4. In der Wallet bestätigen
 

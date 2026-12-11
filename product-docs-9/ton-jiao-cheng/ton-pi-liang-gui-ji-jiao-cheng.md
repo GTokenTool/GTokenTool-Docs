@@ -23,7 +23,7 @@ Pro Seite lassen sich bis zu **200** Wallets verarbeiten; jedes erfolgreich eing
 
 Für das Einsammeln musst du keine Haupt-Wallet verbinden: Die Assets kommen aus den eingefügten Wallets, die Zieladresse trägst du separat ein.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Sammel-Einstellungen"><figcaption><p>Einstieg in die Sammel-Einstellungen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Sammel-Einstellungen"><figcaption><p>Einstieg in die Sammel-Einstellungen</p></figcaption></figure>
 
 ### 2. Ziel festlegen
 
@@ -34,7 +34,7 @@ Für das Einsammeln musst du keine Haupt-Wallet verbinden: Die Assets kommen aus
 
 Beim Einsammeln von TON werden Plattformgebühr und Netzwerk-Gas vom Quell-Wallet abgezogen; beim vollständigen Einsammeln nimmt die letzte Transaktion den Rest mit, sodass das Quell-Wallet am Ende 0 TON hat.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Ziel festlegen"><figcaption><p>Roter Rahmen: Zieladresse eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Ziel festlegen"><figcaption><p>Roter Rahmen: Zieladresse eintragen</p></figcaption></figure>
 
 ### 3. Quell-Wallets importieren
 
@@ -44,7 +44,7 @@ Danach zeigt die Seite „N Wallets erkannt“ und „N Wallets ausführbar“ u
 
 Frisch erzeugte Wallets können als „nicht aktiviert“ erscheinen: Beim ersten Einsammeln wird das Wallet automatisch deployt und aktiviert; dafür braucht es genug TON für das erste Deployment und Gas – die Seite nennt das Mindestguthaben.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Quell-Wallets importieren"><figcaption><p>Roter Rahmen: erkannte/ausführbare Wallets; darunter die Wallet-Liste</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Quell-Wallets importieren"><figcaption><p>Roter Rahmen: erkannte/ausführbare Wallets; darunter die Wallet-Liste</p></figcaption></figure>
 
 ### 4. Kosten prüfen und Einsammeln starten
 
@@ -54,7 +54,7 @@ Frisch erzeugte Wallets können als „nicht aktiviert“ erscheinen: Beim erste
 
 Stimmen Zieladresse, Zahl der ausführbaren Wallets und Gebührensumme, klicke auf „Einsammeln starten“. Das Tool signiert und sendet Wallet für Wallet; danach zeigt die Seite das Ergebnis jedes Wallets.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Einsammeln starten"><figcaption><p>Roter Rahmen: Kosten oben prüfen, dann auf „Einsammeln starten“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Einsammeln starten"><figcaption><p>Roter Rahmen: Kosten oben prüfen, dann auf „Einsammeln starten“ klicken</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

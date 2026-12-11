@@ -19,19 +19,19 @@ Alat transfer massal dirancang untuk developer dan proyek yang perlu mendistribu
 
 Buka [Airdrop massal](https://gtokentool.com/sendertoken?chainId=56), hubungkan dompet, dan pastikan jaringan.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pastikan jaringan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pastikan jaringan</p></figcaption></figure>
 
 ### 2. Isi penerima dan daftar
 
 Jika alamat token dikosongkan, yang dikirim adalah koin native; jika diisi alamat ERC-20, otorisasi dilakukan sekali sesuai total nominal. Alamat dan nominal bisa diunggah lewat CSV/TXT atau ditempel langsung, satu baris satu entri.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Isi alamat dan nominal; jumlah entri valid tampil di kanan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Isi alamat dan nominal; jumlah entri valid tampil di kanan</p></figcaption></figure>
 
 ### 3. Periksa biaya layanan lalu kirim
 
 Lebih dari 200 alamat akan otomatis dibagi per batch, dan biaya layanan dipungut per batch; periksa nominal lalu klik kirim dan konfirmasi setiap batch di dompet.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Periksa biaya layanan lalu kirim</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Periksa biaya layanan lalu kirim</p></figcaption></figure>
 
 ## Hasil dan catatan
 

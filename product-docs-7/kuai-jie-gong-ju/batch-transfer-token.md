@@ -19,19 +19,19 @@ description: "أرسل العملات من عنوان واحد إلى عدة م�
 
 افتح [الإيردروب المجمّع](https://gtokentool.com/sendertoken?chainId=56)، واربط المحفظة وتأكد من الشبكة.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>ربط المحفظة وتأكيد الشبكة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>ربط المحفظة وتأكيد الشبكة</p></figcaption></figure>
 
 ### 2. أدخل المستلمين والقائمة
 
 إذا تركت عنوان العملة فارغًا فسيُرسل الإيردروب بالعملة الأصلية؛ وإذا أدخلت عنوان ERC-20 فسيُمنح تفويض واحد بالمبلغ الإجمالي أولًا. يمكن رفع العناوين والمبالغ من ملف CSV/TXT أو لصقها مباشرة، سطرًا لكل عنوان.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>بعد إدخال العناوين والمبالغ يظهر على اليمين عدد الأسطر الصالحة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>بعد إدخال العناوين والمبالغ يظهر على اليمين عدد الأسطر الصالحة</p></figcaption></figure>
 
 ### 3. راجع رسوم الخدمة وأرسل
 
 إذا تجاوزت العناوين 200 فستُقسَّم تلقائيًا إلى دفعات، وتُحتسب رسوم الخدمة لكل دفعة؛ راجع المبلغ ثم اضغط إرسال، وأكّد في المحفظة دفعة بدفعة.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>راجع رسوم الخدمة ثم أرسل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>راجع رسوم الخدمة ثم أرسل</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

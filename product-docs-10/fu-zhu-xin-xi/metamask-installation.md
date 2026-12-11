@@ -30,9 +30,9 @@ Eklentiyi yalnızca resmi site olan `metamask.io` üzerinden veya tarayıcınız
 
 Tilki logosuna ve `metamask.io` yayıncısına dikkat edin, «Add to Chrome» → «Eklentiyi ekle» adımlarını izleyin. Kurulum bitince simgeyi tarayıcı araç çubuğuna sabitleyin, böylece bir dahaki sefere tek tıkla açabilirsiniz.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Chrome Web Store’da MetaMask’i arayın, yayıncının metamask.io olduğunu kontrol edin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Chrome Web Store’da MetaMask’i arayın, yayıncının metamask.io olduğunu kontrol edin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Eklentiyi kurmak için «Add to Chrome» düğmesine tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Eklentiyi kurmak için «Add to Chrome» düğmesine tıklayın</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Tarayıcı penceresinde «Eklentiyi ekle» düğmesine tıklayın</p></figcaption></figure>
 

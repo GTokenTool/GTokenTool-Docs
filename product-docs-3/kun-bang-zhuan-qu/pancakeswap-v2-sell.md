@@ -23,13 +23,13 @@ Buka `https://www.gtokentool.com/FourSell?chainId=56`, pastikan jaringan di kana
 
 Halaman tidak memerlukan koneksi dompet: dompet ditambahkan dengan impor private key atau pembuatan langsung.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Halaman jual sekali klik: pastikan BNB Chain di kanan atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Halaman jual sekali klik: pastikan BNB Chain di kanan atas</p></figcaption></figure>
 
 ### 2. Isi alamat token dan pilih SWAP(V2)
 
 Isi alamat kontrak token, pastikan nama, simbol, dan desimal yang tampil di bawahnya benar, lalu klik **SWAP(V2)** di "Pilihan DEX".
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>Pilih SWAP(V2), isi alamat token dan koin base pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>Pilih SWAP(V2), isi alamat token dan koin base pool</p></figcaption></figure>
 
 ### 3. Pilih koin base pool
 
@@ -50,7 +50,7 @@ Klik "Buat dompet" atau "Impor dompet" untuk membuka manajemen dompet:
 
 Setiap dompet menyisakan minimal 0,001 BNB untuk gas.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Manajemen dompet: impor private key atau buat dompet baru</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Manajemen dompet: impor private key atau buat dompet baru</p></figcaption></figure>
 
 ### 6. Isi jumlah jual per baris
 
@@ -60,7 +60,7 @@ Di kolom "Jumlah jual (simbol token)", isi jumlah untuk setiap dompet:
 * Untuk menjual semua, klik "Maks" di baris tersebut;
 * Setiap baris wajib diisi; baris kosong akan ditandai.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Tiga dompet mengisi jumlah jual masing-masing; biaya layanan bertingkat dirangkum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Tiga dompet mengisi jumlah jual masing-masing; biaya layanan bertingkat dirangkum</p></figcaption></figure>
 
 ### 7. Klik "Jual sekali klik"
 
@@ -68,7 +68,7 @@ Setelah diklik, halaman menjalankan **ambil harga → ambil nonce → simulasi s
 
 Setelah berhasil, "Status" menampilkan **sudah on-chain**, dan di bawah tercantum otorisasi, penjualan setiap dompet, serta biaya layanan yang dibayar dompet pertama; hash bisa dibuka lewat "Block explorer".
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Penjualan berhasil: otorisasi, penjualan, dan biaya layanan sudah dikemas on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Penjualan berhasil: otorisasi, penjualan, dan biaya layanan sudah dikemas on-chain</p></figcaption></figure>
 
 ## Hasil dan catatan
 

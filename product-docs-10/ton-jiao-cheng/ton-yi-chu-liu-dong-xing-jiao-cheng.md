@@ -26,13 +26,13 @@ Sayfanın üstünde işlem modunu seçebilirsiniz:
 * **Cüzdan işlemi**: Bağlı cüzdanı kullanır, cüzdan her adımda bir kez imzalar;
 * **Özel anahtar işlemi**: Özel anahtar veya kurtarma ifadesi içe aktarılır, yerel imza kullanılır; birden fazla cüzdanla toplu çıkış için uygundur.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Likidite çıkarma"><figcaption><p>Likidite çıkarma sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Likidite çıkarma"><figcaption><p>Likidite çıkarma sayfası</p></figcaption></figure>
 
 ### 2. LP pozisyonunu bulun ve seçin
 
 Cüzdanı bağladıktan veya içe aktardıktan sonra "Yenile"ye tıklayın; sayfa "Likiditem" bölümünde adresin tuttuğu havuzları, LP bakiyesini, LP payını ve değerlemesini listeler. Havuzu kontrol ettikten sonra "Seç"e tıklayın.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP pozisyonu"><figcaption><p>Kırmızı kutu: çıkış yapacağınız LP pozisyonunu seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP pozisyonu"><figcaption><p>Kırmızı kutu: çıkış yapacağınız LP pozisyonunu seçin</p></figcaption></figure>
 
 ### 3. Çıkış oranını ayarlayın
 

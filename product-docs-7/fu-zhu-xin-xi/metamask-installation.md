@@ -30,9 +30,9 @@ MetaMask محفظة إضافة للمتصفح تدعم Chrome وEdge وBrave وF
 
 تأكد من شعار الثعلب والناشر `metamask.io`، اضغط «Add to Chrome» ← «إضافة إضافة»، وبعد التثبيت ثبّت الأيقونة في شريط الأدوات.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>ابحث عن MetaMask في متجر Chrome وتأكد من الناشر metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>ابحث عن MetaMask في متجر Chrome وتأكد من الناشر metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>اضغط «Add to Chrome» لتثبيت الإضافة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>اضغط «Add to Chrome» لتثبيت الإضافة</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>اضغط «إضافة إضافة» في نافذة المتصفح</p></figcaption></figure>
 

@@ -26,7 +26,7 @@ hidden: true
 
 Откройте [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). Слева в навигации — «Капитализация», DEX по умолчанию — PumpFun AMM. Можно также зайти через [вход Raydium](raydium-volume-bot.md). Нажмите **Connect** в правом верхнем углу и убедитесь, что выбрана сеть **Solana Mainnet**. Все скриншоты в этой статье сделаны в пустом состоянии, без подключённого кошелька.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Страница управления капитализацией, DEX по умолчанию PumpFun AMM"><figcaption><p>Откройте страницу управления капитализацией. Это не отдельный интерфейс Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Страница управления капитализацией, DEX по умолчанию PumpFun AMM"><figcaption><p>Откройте страницу управления капитализацией. Это не отдельный интерфейс Letsbonk</p></figcaption></figure>
 
 ### 2. Выберите «Bonk» в «Выборе DEX»
 
@@ -34,7 +34,7 @@ hidden: true
 
 После выбора «Bonk» укажите целевой и базовый токены, нажмите «Импортировать кошелёк» в «Списке кошельков» и настройте памп, дамп, накрутку объёма или анти-MEV накрутку. Эти шаги совпадают с основным руководством, поэтому здесь мы их не дублируем.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="В выпадающем меню выбора DEX виден Bonk"><figcaption><p>Выберите «Bonk» в выборе DEX. Пункта с названием Letsbonk в меню нет</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="В выпадающем меню выбора DEX виден Bonk"><figcaption><p>Выберите «Bonk» в выборе DEX. Пункта с названием Letsbonk в меню нет</p></figcaption></figure>
 
 ### 3. Запустите по обычным шагам управления капитализацией
 

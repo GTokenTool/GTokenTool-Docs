@@ -23,7 +23,7 @@ Abre [https://ton.gtokentool.com/collection](https://ton.gtokentool.com/collecti
 
 La recolección no requiere conectar el monedero principal: los activos vienen de las claves que pegas y el destino se indica aparte.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Configuración de recolección"><figcaption><p>Entrada a la configuración de recolección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Configuración de recolección"><figcaption><p>Entrada a la configuración de recolección</p></figcaption></figure>
 
 ### 2. Configura el destino
 
@@ -34,7 +34,7 @@ La recolección no requiere conectar el monedero principal: los activos vienen d
 
 Al recolectar TON, la comisión de plataforma y el gas se descuentan del monedero de origen; con recolección total, la última transacción se lleva el resto y el saldo final queda en 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Configurar el destino"><figcaption><p>Recuadro: indica la dirección de recolección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Configurar el destino"><figcaption><p>Recuadro: indica la dirección de recolección</p></figcaption></figure>
 
 ### 3. Importa los monederos de origen
 
@@ -44,7 +44,7 @@ Tras importar, la página muestra «N monederos reconocidos» y «N ejecutables�
 
 Los monederos nuevos pueden aparecer como «no activados»: la primera recolección los despliega y activa, y necesitan TON para el despliegue y el gas; la página indica el saldo mínimo.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Importar monederos"><figcaption><p>Recuadro: reconocidos/ejecutables; abajo, la lista</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Importar monederos"><figcaption><p>Recuadro: reconocidos/ejecutables; abajo, la lista</p></figcaption></figure>
 
 ### 4. Revisa las comisiones e inicia
 
@@ -54,7 +54,7 @@ Los monederos nuevos pueden aparecer como «no activados»: la primera recolecci
 
 Revisa la dirección de destino, el número de monederos ejecutables y el total de comisiones, y pulsa «Iniciar recolección». La herramienta firma y envía uno a uno y al terminar muestra el resultado de cada monedero.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Iniciar recolección"><figcaption><p>Recuadro: revisa las comisiones y pulsa «Iniciar recolección»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Iniciar recolección"><figcaption><p>Recuadro: revisa las comisiones y pulsa «Iniciar recolección»</p></figcaption></figure>
 
 ## Resultado y avisos
 

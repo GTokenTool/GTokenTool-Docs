@@ -25,11 +25,11 @@ De stakingstool van GTokenTool deployt een pool in één klik: begintijd, loopti
 
 Open [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), verbind je wallet en kies het netwerk. De deploymentkosten worden getoond in de valuta van het huidige netwerk.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Vul de parameters van de pool in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Vul de parameters van de pool in</p></figcaption></figure>
 
 ### 2. Vul de parameters in
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Vul stakingstoken, beloningstoken en dagelijkse beloning in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Vul stakingstoken, beloningstoken en dagelijkse beloning in</p></figcaption></figure>
 
 * **Begintijd**: vanaf dat moment loopt de rente; je kunt een moment in de toekomst kiezen.
 * **Looptijd (dagen)**: hoeveel dagen de pool draait.
@@ -40,7 +40,7 @@ Open [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 
 ### 3. Optionele beperkingen
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Stel optionele beperkingen in als vergrendelperiode en maximum per adres</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Stel optionele beperkingen in als vergrendelperiode en maximum per adres</p></figcaption></figure>
 
 * **Maximale staking**: hoeveel elk adres maximaal kan staken.
 * **Minimale staking**: hoeveel elk adres minimaal moet staken.
@@ -53,16 +53,16 @@ De pagina berekent live het «totale aantal beloningstokens»; controleer vóór
 
 Onderaan de pagina staan de deploymentkosten. Controleer de parameters, klik op `Stakingpool aanmaken` en keur in je wallet de beloningstoken goed en betaal de deploymentkosten en de gas. Is de goedkeuring al ruim genoeg, dan slaat de pagina die stap over en deployt ze direct.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Controleer de deploymentkosten en maak de pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Controleer de deploymentkosten en maak de pool</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 
 * De pool verschijnt in de [lijst met stakingpools](https://www.gtokentool.com/miningList); gebruikers kunnen op het adres van de stakingstoken zoeken en naar de stakingpagina gaan.
 * De poolpagina toont het aantal deelnemers, het totale gestakte bedrag, begin- en eindtijd, het totale uitgekeerde bedrag, de vergrendelduur en de staking- en beloningstoken. Hier staken gebruikers, unstaken ze en nemen ze beloningen op.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>De on-chain data op de poolpagina</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>De on-chain data op de poolpagina</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Gebruikers staken en nemen beloningen op</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Gebruikers staken en nemen beloningen op</p></figcaption></figure>
 
 * In [Poolbeheer](https://www.gtokentool.com/mining/info?chainId=56) kan de eigenaar:
   * de projectnaam, beschrijving, website, Telegram, Twitter en YouTube wijzigen; die informatie staat op de stakingpagina;
@@ -70,7 +70,7 @@ Onderaan de pagina staan de deploymentkosten. Controleer de parameters, klik op 
   * on-chain gegevens als het gestakte bedrag en het beloningssaldo bekijken.
 * Behalve projectgegevens en vergrendelduur zijn parameters als beloning, looptijd en limieten na het aanmaken niet meer te wijzigen.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>De beheerpagina van de pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>De beheerpagina van de pool</p></figcaption></figure>
 
 ## Veelgestelde vragen (FAQ)
 

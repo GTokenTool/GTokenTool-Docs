@@ -26,9 +26,9 @@ Open TP Wallet (of de OKX Web3-wallet), wissel naar de keten waarop je de token 
 
 Typ in de adresbalk van «Discover» de website van het platform: [www.gtokentool.com](https://www.gtokentool.com/), open de pagina en tik op «Wallet verbinden».
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>De website van GTokenTool openen</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>De website van GTokenTool openen</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 3. Tik op de module voor token maken
 

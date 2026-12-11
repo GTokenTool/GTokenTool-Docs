@@ -28,13 +28,13 @@ Der Klon ist ein völlig neuer, eigenständiger Token mit eigener Contract-Adres
 
 Oben rechts lässt sich die Sprache umstellen. Wähle das Netzwerk **Main**, klicke dann auf Wallet verbinden und bestätige im Wallet. Der Screenshot zeigt das Testnet – für den echten Einsatz bitte Main wählen.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
 
 ### 2. Contract-Adresse des Tokens einfügen
 
 Füge die Contract-Adresse des Tokens ins Eingabefeld ein.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Token-Adresse eingeben</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Token-Adresse eingeben</p></figcaption></figure>
 
 Kennst du die Adresse nicht, findest du sie auf Kursplattformen oder on-chain. Hier siehst du, wo die Adresse bei einigen gängigen Plattformen steht:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Nach der Eingabe liest das Tool die Daten des Original-Tokens und trägt sie ins Formular ein: Name, Symbol, Dezimalstellen, Gesamtangebot, Beschreibung und Logo. Prüfe zuerst, ob es wirklich der Token ist, den du klonen willst.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Token-Daten prüfen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Token-Daten prüfen</p></figcaption></figure>
 
 ### 4. Klon-Daten und Berechtigungen anpassen
 
@@ -66,7 +66,7 @@ Nach der Eingabe liest das Tool die Daten des Original-Tokens und trägt sie ins
 
 Danach legst du in den Berechtigungen fest, ob du auf Update-, Freeze- und Mint-Recht verzichtest. Die Rechte bedeuten dasselbe wie beim normalen Erstellen; Details im Abschnitt „Erweiterte Optionen“ von [Token auf Solana in einem Klick erstellen](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Token-Daten anpassen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Token-Daten anpassen</p></figcaption></figure>
 
 ### 5. Absenden und Klon abschließen
 

@@ -28,19 +28,19 @@ Bot de capitalisation : [https://sui.gtokentool.com/zh-CN/market](https://sui.gt
 
 Une fois sur la page, vérifiez en haut à droite que le réseau est « Mainnet » et cliquez sur « Connecter le wallet ». Sui Wallet (Slush) est recommandé.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Sélectionnez la paire
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Paire de tokens"><figcaption><p>Paire : token de base et token cible</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Paire de tokens"><figcaption><p>Paire : token de base et token cible</p></figcaption></figure>
 
 **Token de base (token de valeur) :** cliquez sur la zone du token de base et choisissez SUI, USDC ou USDT dans la fenêtre :
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Sélection du token de base"><figcaption><p>Token de base : SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Sélection du token de base"><figcaption><p>Token de base : SUI / USDC / USDT</p></figcaption></figure>
 
 **Token cible :** cliquez sur la zone du token cible et saisissez le type Sui complet du token (format `0x…::module::SYMBOL`, par exemple `0x0eab…369c::echo::ECHO`), puis lancez la recherche et sélectionnez-le. La connexion du portefeuille est nécessaire pour rechercher un token on-chain.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Sélection du token cible"><figcaption><p>Token cible : saisissez le type complet du token puis lancez la recherche</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Sélection du token cible"><figcaption><p>Token cible : saisissez le type complet du token puis lancez la recherche</p></figcaption></figure>
 
 ### 3. Choisissez le mode et réglez les paramètres
 
@@ -48,9 +48,9 @@ Une fois sur la page, vérifiez en haut à droite que le réseau est « Mainnet 
 * **Vente (dump) :** le prix cible doit être inférieur au prix actuel ; le montant correspond à la quantité de tokens à vendre.
 * **Génération de volume :** achats et ventes aléatoires, avec probabilité d’achat et de vente, montants et seuil minimal configurables.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Paramètres du mode vente"><figcaption><p>Paramètres du mode vente (dump)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Paramètres du mode vente"><figcaption><p>Paramètres du mode vente (dump)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Paramètres du mode génération de volume"><figcaption><p>Paramètres du mode génération de volume</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Paramètres du mode génération de volume"><figcaption><p>Paramètres du mode génération de volume</p></figcaption></figure>
 
 Paramètres d’exécution :
 
@@ -68,13 +68,13 @@ Cliquez sur l’onglet « Portefeuilles du bot » à droite (ou sur « Gérer le
 * après l’import, « Rafraîchir les portefeuilles » met à jour les soldes et « Tout supprimer » vide la liste ;
 * seuls les portefeuilles cochés participent aux transactions.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Portefeuilles du bot"><figcaption><p>Portefeuilles du bot : importez-les et cochez ceux qui participent</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Portefeuilles du bot"><figcaption><p>Portefeuilles du bot : importez-les et cochez ceux qui participent</p></figcaption></figure>
 
 ### 5. Lancez l’exécution
 
 Revenez à l’onglet « Bot de capitalisation », cochez les portefeuilles et cliquez sur « Démarrer » : le journal s’affiche en temps réel. Cliquez sur « Arrêter » pour interrompre. Chaque exécution enregistre une entrée dans l’historique.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Journal d’exécution"><figcaption><p>Journal : démarrer / arrêter, logs et prix actuel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Journal d’exécution"><figcaption><p>Journal : démarrer / arrêter, logs et prix actuel</p></figcaption></figure>
 
 ## Résultat et points importants
 

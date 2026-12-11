@@ -28,7 +28,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePoo
 
 Sağ üstte dilin Türkçe, ağın **Solana Mainnet** olduğunu doğrulayın ve “Connect” ile tokenları elinde tutan cüzdanı bağlayın.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 boş ekranı"><figcaption><p>Likidite havuzu oluşturma · Raydium AMM V4 (ücret: havuz açılışı başına 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 boş ekranı"><figcaption><p>Likidite havuzu oluşturma · Raydium AMM V4 (ücret: havuz açılışı başına 0.08 SOL)</p></figcaption></figure>
 
 ### 2. Havuz türü olarak “AMM V4” seçin
 

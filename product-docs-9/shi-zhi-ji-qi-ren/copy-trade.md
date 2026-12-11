@@ -23,7 +23,7 @@ Die Ausführungs-Wallets sind dieselben, die du im [Market-Cap-Bot](market-cap-r
 
 Öffne [Copy-Trading](https://www.gtokentool.com/bot/follow?chainId=56), prüfe im Menü oben, dass BNB Chain gewählt ist, und klick rechts oben auf „Wallet verbinden“, dann **Injected**. Erst danach siehst du die Ausführungs-Wallets und kannst senden.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. DEX wählen, Token-Adresse eintragen, Fee-Tier wählen
 
@@ -31,7 +31,7 @@ Unter „Copy-Einstellungen“ zuerst die DEX wählen (auf der BNB Chain Pancake
 
 Bei einer V3-DEX kommt die Wahl des Fee-Tiers dazu: PancakeSwap V3 bietet 0,01 % / 0,05 % / 0,25 % / 1 %, Uniswap V3 0,01 % / 0,05 % / 0,3 % / 1 %; Tiers ohne Pool auf dieser DEX sind ausgegraut. Die Preise unterscheiden sich je Tier – welchen du nimmst, entscheidest du. Bleibt „Kurswährung (Basis)“ leer, ist es ein Pool mit nativer Währung (BNB); alternativ etwa USDT wählen.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX wählen, Token-Adresse einfügen – das Panel findet Paar und überwachte Pools</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX wählen, Token-Adresse einfügen – das Panel findet Paar und überwachte Pools</p></figcaption></figure>
 
 ### 3. Whitelist, Betragsbereich und Richtung
 
@@ -41,7 +41,7 @@ Bei einer V3-DEX kommt die Wahl des Fee-Tiers dazu: PancakeSwap V3 bietet 0,01 %
 
 Zum Schluss die Richtung: Bei Kauforders „mitkaufen“ oder „gegen verkaufen“, bei Verkaufsorders „mitverkaufen“ oder „gegen kaufen“; du kannst auch nur einen der beiden Schalter aktivieren. Wichtig ist, was darunter steht: Passt eine Order, geht die Transaktion direkt raus, ohne zweite Bestätigung, und pro Transaktion fallen 5 % des Handelsvolumens als Servicegebühr an.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, Betragsbereich, Ratio, Slippage und Handelsrichtung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, Betragsbereich, Ratio, Slippage und Handelsrichtung</p></figcaption></figure>
 
 ### 4. Ausführungs-Wallets vorbereiten
 
@@ -49,19 +49,19 @@ Die Karte „Ausführungs-Wallets“ aufklappen: Das ist derselbe Wallet-Pool wi
 
 Reichen die Wallets nicht oder soll es ein anderer Satz sein, rechts in der Karte auf „Wallets verwalten“ klicken – dort importierst du Schlüssel oder erzeugst neue Wallets. Während eines Laufs lässt sich der Wallet-Pool nicht ändern, dafür erst stoppen.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Ausführungs-Wallets: Adresse, Guthaben und Copy-Reihenfolge</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Ausführungs-Wallets: Adresse, Guthaben und Copy-Reihenfolge</p></figcaption></figure>
 
 ### 5. Copy-Trading starten
 
 Auf „Copy-Trading starten“ klicken, dann läuft die Überwachung. Während des Laufs erscheint oben im Panel die rote Leiste „Copy-Trading läuft“ mit den Zählern Scannen / Treffer / Ausführen / Übersprungen; die Einstellungen sind dann gesperrt, zum Ändern erst „Copy-Trading stoppen“. Der Wechsel auf andere Seiten der Plattform stoppt es nicht, Schließen oder Neuladen und ein Chain-Wechsel schon.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Auf „Copy-Trading starten“ klicken und die Pool-Trades beobachten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Auf „Copy-Trading starten“ klicken und die Pool-Trades beobachten</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 
 Nach dem Start schreibt das Log Zeile für Zeile: das überwachte Paar und die Zahl der Pools, die tatsächlich aktiven Einstellungen und für jede Order, ob kopiert oder übersprungen wurde – und warum.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Lauf-Log: überwachte Pools, aktive Einstellungen und herausgefilterte Trades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Lauf-Log: überwachte Pools, aktive Einstellungen und herausgefilterte Trades</p></figcaption></figure>
 
 * Der Hash mit „Quell-Order“ ist der fremde Trade, der ausgelöst hat; der mit „Transaktion“ ist deine eigene. Beide öffnen direkt den Block-Explorer.
 * Übersprünge stehen in zwei Formen: Filter wie „nicht in der Whitelist“, „ausgeschlossene Adresse“ oder „Richtung nicht aktiv“ werden zu einer Zeile „letzte Minute gefiltert“ mit Anzahl zusammengefasst; Betrag außerhalb des Bereichs, zu wenig Wallet-Guthaben oder zu knappe Gas-Reserve erscheinen sofort als einzelner Übersprung. „Übersprungene ausblenden“ blendet diese Zeilen aus.

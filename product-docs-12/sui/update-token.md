@@ -24,7 +24,7 @@ Tokenbeheer: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gto
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Zoek of kies het token
 

@@ -26,7 +26,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateW
 
 Sağ üstte dilin Türkçe, ağın **Solana Mainnet** olduğunu doğrulayın. Sayfa, cüzdanların tamamen yerel bilgisayarınızda üretildiğini belirtir.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Toplu cüzdan oluşturma formu"><figcaption><p>Toplu SOL cüzdan adresi üretme (miktar gir / cüzdan oluştur / Excel’e aktar)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Toplu cüzdan oluşturma formu"><figcaption><p>Toplu SOL cüzdan adresi üretme (miktar gir / cüzdan oluştur / Excel’e aktar)</p></figcaption></figure>
 
 ### 2. Miktarı girin ve üretin
 

@@ -27,7 +27,7 @@ description: "التجميع الجماعي على سلسلة Sui: جمع أصو
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، ويمكنك أيضًا التبديل من الأوضاع الأخرى عبر «هذه الوحدة» على اليمين.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. اختر العملة وأدخل عنوان الاستقبال
 
@@ -35,19 +35,19 @@ description: "التجميع الجماعي على سلسلة Sui: جمع أصو
 * **عنوان استقبال التجميع**: تُرسل إليه العملات المجمعة من كل المحافظ؛
 * **كمية التجميع من كل محفظة**: إذا تُركت فارغة فالمبلغ كامل؛ وعند تركها فارغة تُخصم أولًا رسوم الغاز من SUI الأصلية.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="إعدادات التجميع"><figcaption><p>إعدادات التجميع: العملة وعنوان الاستقبال والكمية من كل محفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="إعدادات التجميع"><figcaption><p>إعدادات التجميع: العملة وعنوان الاستقبال والكمية من كل محفظة</p></figcaption></figure>
 
 ### 3. تحقق من رسوم الخدمة
 
 تُحتسب رسوم الخدمة على محافظ المصدر (0.1 SUI لكل محفظة)، وتُدفع مع معاملة التجميع الخاصة بتلك المحفظة. وتعرض الصفحة إجمالي رسوم الخدمة المتوقع؛ والمحافظ التي لا يكفي رصيدها أو تُتجاوز أو تفشل لا تُحتسب عليها رسوم.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="رسوم الخدمة"><figcaption><p>رسوم الخدمة: 0.1 SUI لكل محفظة مصدر</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="رسوم الخدمة"><figcaption><p>رسوم الخدمة: 0.1 SUI لكل محفظة مصدر</p></figcaption></figure>
 
 ### 4. استورد محافظ المصدر
 
 في «استيراد محافظ المصدر» الصق مفتاحًا خاصًا في كل سطر، أو ارفع ملفًا؛ وتدعم الصيغ `suiprivkey…` وBase64 وHex. يُستخدم المفتاح الخاص في الذاكرة المحلية فقط للتوقيع، ولا يُرفع ولا يُكتب في تخزين المتصفح.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="استيراد محافظ المصدر"><figcaption><p>استيراد محافظ المصدر: التوقيع محلي فقط</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="استيراد محافظ المصدر"><figcaption><p>استيراد محافظ المصدر: التوقيع محلي فقط</p></figcaption></figure>
 
 ### 5. ابدأ التجميع
 

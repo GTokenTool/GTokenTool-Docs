@@ -22,7 +22,7 @@ description: "टोकन सीधे बताए गए वॉलेट प�
 
 ऊपर दाईं ओर **Connect** पर क्लिक करके वॉलेट कनेक्ट करें और पक्का करें कि नेटवर्क **Solana Mainnet** है और भाषा चीनी है। इस लेख के सारे स्क्रीनशॉट वॉलेट कनेक्ट न होने की खाली स्थिति के हैं।
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="टारगेट बाय पेज, ऊपर दाईं ओर Connect और Solana Mainnet"><figcaption><p>टारगेट बाय पेज खोलें, वॉलेट कनेक्ट करें और नेटवर्क Solana Mainnet जाँचें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="टारगेट बाय पेज, ऊपर दाईं ओर Connect और Solana Mainnet"><figcaption><p>टारगेट बाय पेज खोलें, वॉलेट कनेक्ट करें और नेटवर्क Solana Mainnet जाँचें</p></figcaption></figure>
 
 ### 2. «खरीदने वाला टोकन» भरें, भुगतान टोकन और DEX चुनें
 
@@ -34,9 +34,9 @@ description: "टोकन सीधे बताए गए वॉलेट प�
 
 पेज के अंदर लिखा है: स्लिपेज फ़िक्स्ड 10% (1000 bps) है। इस पेज पर स्लिपेज बदलने का कोई इनपुट बॉक्स नहीं है।
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="भुगतान टोकन और DEX चयन, ड्रॉपडाउन का पहला हिस्सा"><figcaption><p>भुगतान टोकन डिफ़ॉल्ट SOL; DEX चयन डिफ़ॉल्ट Raydium CLMM। ड्रॉपडाउन के पहले हिस्से में Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump (आधिकारिक साइट)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="भुगतान टोकन और DEX चयन, ड्रॉपडाउन का पहला हिस्सा"><figcaption><p>भुगतान टोकन डिफ़ॉल्ट SOL; DEX चयन डिफ़ॉल्ट Raydium CLMM। ड्रॉपडाउन के पहले हिस्से में Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump (आधिकारिक साइट)</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="DEX चयन ड्रॉपडाउन का दूसरा हिस्सा"><figcaption><p>दूसरे हिस्से में PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca भी हैं</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="DEX चयन ड्रॉपडाउन का दूसरा हिस्सा"><figcaption><p>दूसरे हिस्से में PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca भी हैं</p></figcaption></figure>
 
 ### 3. फ़ंडिंग वॉलेट इम्पोर्ट करें
 
@@ -46,23 +46,23 @@ description: "टोकन सीधे बताए गए वॉलेट प�
 
 सारे शुल्क फ़ंडिंग वॉलेट चुकाता है: हर खरीद का 0.001 SOL सेवा शुल्क, नेटवर्क शुल्क, और प्राप्त करने वाले पते पर टोकन अकाउंट न होने पर किराया।
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="फ़ंडिंग वॉलेट: प्राइवेट की, अभी इम्पोर्ट नहीं हुआ, वॉलेट पढ़ें"><figcaption><p>फ़ंडिंग वॉलेट «प्राइवेट की» से इम्पोर्ट होता है। इम्पोर्ट से पहले «अभी इम्पोर्ट नहीं हुआ» दिखता है और «वॉलेट पढ़ें» काम नहीं करता</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="फ़ंडिंग वॉलेट: प्राइवेट की, अभी इम्पोर्ट नहीं हुआ, वॉलेट पढ़ें"><figcaption><p>फ़ंडिंग वॉलेट «प्राइवेट की» से इम्पोर्ट होता है। इम्पोर्ट से पहले «अभी इम्पोर्ट नहीं हुआ» दिखता है और «वॉलेट पढ़ें» काम नहीं करता</p></figcaption></figure>
 
 ### 4. टोकन पाने वाले वॉलेट के पते भरें
 
 «03 खरीद पैरामीटर» में «टोकन पाने वाले वॉलेट का पता» में प्राप्त करने वाले पते भरें, प्लेसहोल्डर है «हर पंक्ति में एक वॉलेट पता»। नीचे «हर पंक्ति में एक वॉलेट पता · डुप्लीकेट हटाने के बाद पतों की संख्या» दिखती है, खाली स्थिति में 0।
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="टोकन पाने वाले वॉलेट के पते, खाली स्थिति"><figcaption><p>हर पंक्ति में एक प्राप्त करने वाला पता भरें, डुप्लीकेट हटाने के बाद पतों की संख्या नीचे दिखती है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="टोकन पाने वाले वॉलेट के पते, खाली स्थिति"><figcaption><p>हर पंक्ति में एक प्राप्त करने वाला पता भरें, डुप्लीकेट हटाने के बाद पतों की संख्या नीचे दिखती है</p></figcaption></figure>
 
 ### 5. खरीद रकम सेट करें
 
 डिफ़ॉल्ट रूप से «खरीद रकम · रैंडम» बंद रहता है और अकेला फ़ील्ड «खरीद रकम» 0.00001 SOL (फ़िक्स्ड मान) होता है। इस रकम को अपनी असली ज़रूरत के हिसाब से बदलें, पेज का डिफ़ॉल्ट मान तभी चलने दें जब आपको सचमुच इतना ही खरीदना है।
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="डिफ़ॉल्ट फ़िक्स्ड खरीद रकम 0.00001 SOL"><figcaption><p>डिफ़ॉल्ट में «खरीद रकम · रैंडम» बंद है, «खरीद रकम» 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="डिफ़ॉल्ट फ़िक्स्ड खरीद रकम 0.00001 SOL"><figcaption><p>डिफ़ॉल्ट में «खरीद रकम · रैंडम» बंद है, «खरीद रकम» 0.00001 SOL</p></figcaption></figure>
 
 रैंडम रकम चाहिए तो «खरीद रकम · रैंडम» खोलें और «न्यूनतम» व «अधिकतम» भरें। पेज के अंदर लिखा है: रैंडम रकम सिर्फ़ एक बार निकाली जाती है और इस पूरे राउंड में हर पते पर वही संख्या लगती है; सटीक संख्या चाहिए तो फ़िक्स्ड रकम रखें।
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="खरीद रकम · रैंडम खोलने पर न्यूनतम और अधिकतम"><figcaption><p>«खरीद रकम · रैंडम» खोलने पर न्यूनतम और अधिकतम भरें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="खरीद रकम · रैंडम खोलने पर न्यूनतम और अधिकतम"><figcaption><p>«खरीद रकम · रैंडम» खोलने पर न्यूनतम और अधिकतम भरें</p></figcaption></figure>
 
 ### 6. «शुरू करें» पर क्लिक करें और एक्ज़िक्यूशन लॉग देखें
 
@@ -70,7 +70,7 @@ description: "टोकन सीधे बताए गए वॉलेट प�
 
 «शुरू करें» पर क्लिक करने के बाद पते क्रम से एक-एक करके खरीदे जाते हैं। आख़िरी पते के बाद काम अपने आप रुक जाता है; पेज के अंदर लिखा है कि बीच में भी रोका जा सकता है। किसी पंक्ति में ग़लती होने पर वह लॉग में दर्ज होती है और अगले पते पर काम चलता रहता है। काम ख़त्म होने तक यह पेज खुला रखें। इस लेख में नतीजों के स्क्रीनशॉट नहीं हैं।
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="निष्पादन पैरामीटर: शुरू करें, शुल्क 0.001 SOL, खाली एक्ज़िक्यूशन लॉग"><figcaption><p>«शुरू करें» पर क्लिक करें। शुल्क 0.001 SOL है, खाली स्थिति में एक्ज़िक्यूशन लॉग जानकारी दिखाता है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="निष्पादन पैरामीटर: शुरू करें, शुल्क 0.001 SOL, खाली एक्ज़िक्यूशन लॉग"><figcaption><p>«शुरू करें» पर क्लिक करें। शुल्क 0.001 SOL है, खाली स्थिति में एक्ज़िक्यूशन लॉग जानकारी दिखाता है</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

@@ -18,19 +18,19 @@ Tempel alamat kontrak dan ABI; halaman akan otomatis menampilkan semua metode ba
 
 Isi alamat dan tempel ABI di kartu "Kontrak dan ABI", lalu klik `Urai ABI`. Jika berhasil, di bawah tampil `Metode baca X · metode tulis Y`; kontrak yang sudah diurai disimpan di dropdown "Kontrak tersimpan" pada browser lokal untuk dipilih lain kali.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>Tempel ABI untuk mengurai jumlah metode baca / tulis</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>Tempel ABI untuk mengurai jumlah metode baca / tulis</p></figcaption></figure>
 
 ### 2. Pilih metode yang akan dipanggil
 
 Kartu "Pilih metode" dibagi menjadi dua kelompok: baca dan tulis; tombolnya adalah signature lengkap, misalnya `balanceOf(address)` atau `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Metode baca dan tulis tercantum dalam dua kelompok</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Metode baca dan tulis tercantum dalam dua kelompok</p></figcaption></figure>
 
 ### 3. Isi parameter dan baca
 
 Setelah memilih metode baca, isi parameter sesuai petunjuk kolom (array dipisahkan koma), lalu klik `Baca`. Hasil muncul di kartu "Hasil eksekusi": `Total 1 kali: berhasil 1 · gagal 0`, di bawahnya urutan, status, dan nilai kembalian.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Membaca balanceOf mengembalikan nilai uint256 mentah</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Membaca balanceOf mengembalikan nilai uint256 mentah</p></figcaption></figure>
 
 Nilai kembalian adalah nilai mentah on-chain, tidak dikonversi desimal: saldo ERC-20 harus dibagi `10^decimals` sendiri; nilai pada gambar dibagi 10^18 baru menjadi jumlah token.
 
@@ -38,7 +38,7 @@ Nilai kembalian adalah nilai mentah on-chain, tidak dikonversi desimal: saldo ER
 
 Setelah memilih metode tulis, muncul kartu "Cara pemanggilan": `Jumlah panggilan` isi 1 untuk sekali, maksimal 50; `Interval per putaran (ms)` isi 0 berarti langsung mulai setelah putaran sebelumnya selesai, maksimal 60000 ms. Pilih salah satu cara tanda tangan — `Dompet terhubung (konfirmasi setiap transaksi)` atau `Private key lokal (tanpa konfirmasi per transaksi)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Metode tulis bisa diatur jumlah, interval, dan cara tanda tangan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Metode tulis bisa diatur jumlah, interval, dan cara tanda tangan</p></figcaption></figure>
 
 Sebelum menulis, klik `Panggilan statis (tanpa gas)` untuk mencoba sekali dan mendapatkan nilai kembalian atau alasan gagal; setelah yakin, klik `Kirim transaksi` atau `Ulangi transaksi N kali`. Klik `Berhenti` di tengah loop hanya memengaruhi putaran berikutnya; transaksi yang sudah terkirim tidak bisa ditarik.
 

@@ -26,17 +26,17 @@ Abre [https://sol.gtokentool.com/zh-CN/Token/management/actions/update](https://
 
 Conecta el monedero y elige el nodo **Main**.
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Conectar el monedero y elegir Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Conectar el monedero y elegir Main</p></figcaption></figure>
 
 ### 2. Indica el token y confirma el permiso
 
 Escribe la dirección; la página carga y muestra los datos actuales.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Introducir el token y cargar los datos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Introducir el token y cargar los datos</p></figcaption></figure>
 
 Si el monedero no tiene el permiso de actualización, la página muestra que no se puede modificar: cambia a un monedero con el permiso; si se renunció, los datos ya no se pueden cambiar.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Sin permiso</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Sin permiso</p></figcaption></figure>
 
 ### 3. Rellena los nuevos datos
 

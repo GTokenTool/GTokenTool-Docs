@@ -30,7 +30,7 @@ Di sini tidak ada kolom "harga target", juga tidak ada RaydiumV2, RaydiumV3, ata
 
 Interval eksekusi (detik) default 0 sampai 1, slippage (%) default 10, GAS default "Default" dengan nilai 500.000. Pengaturan lanjutan default mati: multi-thread, volume banyak koin bersamaan, jumlah putaran. Penjelasan pengaturan lanjutan: "Semua fitur opsional dikumpulkan di sini, default tertutup; jangan sentuh jika tidak perlu."
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Parameter default mode dump, multi-thread mati"><figcaption><p>Pilih "Dump". Nominal tetap default 1000; multi-thread default mati</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Parameter default mode dump, multi-thread mati"><figcaption><p>Pilih "Dump". Nominal tetap default 1000; multi-thread default mati</p></figcaption></figure>
 
 ### 3. Saat perlu mengirim banyak transaksi bersamaan, nyalakan "Multi-thread"
 
@@ -38,13 +38,13 @@ Setelah menyalakan "Multi-thread", pengaturan lanjutan menampilkan "1 item aktif
 
 Jika tidak perlu mengirim banyak transaksi bersamaan, biarkan "Multi-thread" mati.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Mode dump dengan multi-thread aktif, default 4, interval 3–4 detik"><figcaption><p>Setelah "Multi-thread" dinyalakan, tampil 1 item aktif, default 4 transaksi bersamaan, interval 3–4 detik</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Mode dump dengan multi-thread aktif, default 4, interval 3–4 detik"><figcaption><p>Setelah "Multi-thread" dinyalakan, tampil 1 item aktif, default 4 transaksi bersamaan, interval 3–4 detik</p></figcaption></figure>
 
 ### 4. Klik "Mulai", biarkan halaman terbuka
 
 Di "Log berjalan" klik "Mulai"; klik "Berhenti" untuk mengakhiri. Jika token belum dipilih, "Harga saat ini" bisa tampil $ NaN. Di kanan tampil "Biaya: 0,001 SOL". Selama berjalan biarkan halaman terbuka. Artikel ini tidak menyertakan tangkapan hasil eksekusi.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL</p></figcaption></figure>
 
 ## Hasil dan catatan
 

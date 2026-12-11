@@ -25,13 +25,13 @@ Oluşturma işlemi tamamen tarayıcıda gerçekleşir, sunucudan geçmez ve herh
 
 Açın: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Toplu cüzdan oluşturma sayfası"><figcaption><p>Toplu cüzdan oluşturma sayfası: adet girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Toplu cüzdan oluşturma sayfası"><figcaption><p>Toplu cüzdan oluşturma sayfası: adet girin</p></figcaption></figure>
 
 ### 2. Adedi girin ve cüzdanları oluşturun
 
 Oluşturmak istediğiniz cüzdan sayısını yazın ve **Cüzdan oluştur**’a tıklayın. Tarayıcı adresleri ve özel anahtarları yerel olarak üretir ve aşağıdaki tabloda gösterir.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Oluşturulan cüzdanlar"><figcaption><p>Cüzdan oluşturma: adres ve özel anahtar listesi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Oluşturulan cüzdanlar"><figcaption><p>Cüzdan oluşturma: adres ve özel anahtar listesi</p></figcaption></figure>
 
 ### 3. Excel’e aktarın ve yedekleyin
 

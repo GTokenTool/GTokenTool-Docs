@@ -27,13 +27,13 @@ Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 �
 
 '지갑 연결'을 누르고 지갑에서 연결을 확인한 뒤 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 아래 그림은 테스트넷으로 설명하지만 실제 생성은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>지갑 선택 및 메인넷 연결</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>지갑 선택 및 메인넷 연결</p></figcaption></figure>
 
 ### 2. 토큰 모드 선택, 토큰 정보와 수수료 설정 입력
 
 먼저 '토큰 모드'에서 '수수료 토큰'을 선택하고 토큰 기본 정보를 입력합니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-basic-info.png" alt=""><figcaption><p>토큰 정보 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>토큰 정보 입력</p></figcaption></figure>
 
 **토큰 이름**: 토큰 이름(예: GTOKENTOOL). 영문, 한글 또는 혼용 가능하며 최대 32자.
 
@@ -51,7 +51,7 @@ Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 �
 
 이어서 수수료 관련 설정을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-rate.png" alt=""><figcaption><p>이체 요율 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>이체 요율 설정</p></figcaption></figure>
 
 **이체 요율**: 거래나 이체마다 받는 수수료 비율(백분율).
 
@@ -65,7 +65,7 @@ Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 �
 
 프로젝트 SNS 링크를 표시하려면 '`연락처 추가`' 스위치를 켜고 필요한 항목을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-rate-off.png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
 
 **공식 웹사이트**: 프로젝트 공식 웹사이트 링크.
 
@@ -81,7 +81,7 @@ Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 �
 아래 고급 기능을 이해하지 못한다면 입력하거나 수정하지 말고 기본값을 유지하세요.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-advanced-settings.png" alt=""><figcaption><p>고급 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>고급 설정</p></figcaption></figure>
 
 **권한 위임**: 토큰 권한을 다른 주소에 위임하면 그 주소가 임의 수량의 토큰을 소각하거나 이체할 수 있습니다.
 
@@ -93,7 +93,7 @@ Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 �
 
 **배니티 컨트랙트**: 토큰 컨트랙트 주소 형태를 직접 정하고 싶다면 배니티 컨트랙트 기능으로 주소를 생성한 뒤 그 주소로 토큰을 만들 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>배니티 컨트랙트 생성</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>배니티 컨트랙트 생성</p></figcaption></figure>
 
 **권한 설정**: 생성 시 다음 권한을 포기할지 결정합니다.
 
@@ -101,7 +101,7 @@ Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 �
 * **동결 권한 포기**: 포기 후 보유자 지갑의 토큰을 동결할 수 없습니다.
 * **추가 발행 권한 포기**: 포기 후 새 토큰을 민팅할 수 없어 총 공급량이 고정됩니다. 추가 발행 포기는 보통 투자자에게 더 안심을 줍니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-authority.png" alt=""><figcaption><p>권한 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>권한 설정</p></figcaption></figure>
 
 ### 6. '확인'을 눌러 토큰 생성
 

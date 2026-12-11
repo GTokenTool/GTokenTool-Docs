@@ -28,9 +28,9 @@ Token transfer vergisi, temettü (LP temettüsü dahil) veya tek adreslik maksim
 
 Token konsolundaki likidite girişinden geldiyseniz sayfa o anki havuzun LP token adresini otomatik doldurur ve doğrudan 3. adıma geçebilirsiniz.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>İşlem çiftini seçin ve LP token adresini çözümleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>İşlem çiftini seçin ve LP token adresini çözümleyin</p></figcaption></figure>
 
 ### 2. LP token adresini çözümleyin
 
@@ -46,7 +46,7 @@ Manuel moda geçip doğrudan LP token sözleşme adresini de girebilirsiniz.
 * **Kilit açılma zamanı**: Gelecekte bir zaman olmalıdır.
 * **Kilit adı**: Sözleşmeye yazılır, boş bırakılabilir; örneğin «2 yıl likidite kilidi».
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>İşlem çiftini seçin, LP adresini çözümleyin ve kilit parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>İşlem çiftini seçin, LP adresini çözümleyin ve kilit parametrelerini girin</p></figcaption></figure>
 
 ### 4. Gönderin
 
@@ -54,7 +54,7 @@ Manuel moda geçip doğrudan LP token sözleşme adresini de girebilirsiniz.
 
 `Likidite kilitlemeyi onayla` düğmesine tıklayın ve onay ile kilitleme işlemlerini cüzdanda tamamlayın. Başarılı olduğunda bu LP kilidini [Kilit kayıtlarım](https://www.gtokentool.com/lockrecords?chainId=56) sayfasında görebilirsiniz.
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Kontrol ettikten sonra «Gönder» düğmesine tıklayın, cüzdanda onay verip kilitleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Kontrol ettikten sonra «Gönder» düğmesine tıklayın, cüzdanda onay verip kilitleyin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 
@@ -63,7 +63,7 @@ Manuel moda geçip doğrudan LP token sözleşme adresini de girebilirsiniz.
 * Süre dolmadan `Kilit süresini artır` veya `Kilit miktarını artır` işlemlerini yapabilirsiniz; sözleşme kilit miktarını azaltmayı desteklemez.
 * Kilitleme alım satımı etkilemez, kullanıcılar normal şekilde işlem yapmaya devam eder; yalnızca havuzun likiditesi kilit açılana kadar çekilemez.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Oluşturduktan sonra «Kilit kayıtlarım» sayfasından görüntüleyebilirsiniz</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Oluşturduktan sonra «Kilit kayıtlarım» sayfasından görüntüleyebilirsiniz</p></figcaption></figure>
 
 ## Sıkça sorulan sorular
 

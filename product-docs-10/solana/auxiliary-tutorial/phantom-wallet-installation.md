@@ -16,11 +16,11 @@ Bugün Phantom, kullanıcıların Solana blok zincirine katılırken ilk tercih 
 
 1. Önce Phantom resmi sitesini açın: [https://phantom.app/download](https://phantom.app/download) ve "`Chrome`" tarayıcısına tıklayın.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Aşağıdaki görselde olduğu gibi "`Chrome'a ekle`"ye tıklayın.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Ardından "`Uzantı ekle`" uyarısı açılır; ekle’ye tıklayın.
 

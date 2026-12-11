@@ -26,9 +26,9 @@ TP वॉलेट (या OKX Web3 वॉलेट) खोलें, जिस 
 
 «खोजें» के पता बार में प्लेटफ़ॉर्म की आधिकारिक वेबसाइट डालें: [www.gtokentool.com](https://www.gtokentool.com/), खुलने पर «वॉलेट कनेक्ट करें» पर क्लिक करें।
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>GTokenTool की आधिकारिक वेबसाइट खोलें</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>GTokenTool की आधिकारिक वेबसाइट खोलें</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
 
 ### 3. टोकन बनाने वाले मॉड्यूल पर क्लिक करें
 

@@ -16,11 +16,11 @@ Phantom est aujourd’hui le portefeuille de référence pour participer à la b
 
 1. Ouvrez d’abord le site officiel de Phantom : [https://phantom.app/download](https://phantom.app/download), puis cliquez sur le navigateur « `Chrome` ».
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Comme sur l’image ci-dessous, cliquez sur « `Ajouter à Chrome` ».
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Une fenêtre « `Ajouter l’extension` » s’affiche : cliquez sur ajouter.
 

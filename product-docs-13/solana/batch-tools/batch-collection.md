@@ -28,7 +28,7 @@ GTokenTool का बल्क कलेक्शन टूल **कई वॉ�
 
 ऊपर दाईं ओर **Solana Mainnet** चुनें और ज़रूरत हो तो «Connect» पर क्लिक करके वॉलेट कनेक्ट करें।
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="बल्क कलेक्शन पेज का ऊपरी हिस्सा"><figcaption><p>बल्क कलेक्शन: प्राप्तकर्ता सेटिंग और वॉलेट सूची</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="बल्क कलेक्शन पेज का ऊपरी हिस्सा"><figcaption><p>बल्क कलेक्शन: प्राप्तकर्ता सेटिंग और वॉलेट सूची</p></figcaption></figure>
 
 ### 2. प्राप्तकर्ता पता और कलेक्शन वाला टोकन भरें
 
@@ -42,15 +42,15 @@ GTokenTool का बल्क कलेक्शन टूल **कई वॉ�
 * **लोकल वॉलेट सहायक**: इस डिवाइस पर पहले से सेव वॉलेट इस्तेमाल करें
 * **हाथ से इम्पोर्ट**: प्राइवेट की पेस्ट करें या फ़ाइल अपलोड करें (हर पंक्ति में एक)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="वॉलेट इम्पोर्ट का मेन्यू"><figcaption><p>वॉलेट इम्पोर्ट करने की जगह</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="वॉलेट इम्पोर्ट का मेन्यू"><figcaption><p>वॉलेट इम्पोर्ट करने की जगह</p></figcaption></figure>
 
 पहली बार हाथ से इम्पोर्ट करने पर पेज सुरक्षा से जुड़ी बात बताएगा: प्राइवेट की सिर्फ़ लोकल सिग्नेचर के लिए है और प्लेटफ़ॉर्म उसे सेव नहीं करता; Web3 में जोखिम रहता है, इसलिए सिर्फ़ इसी काम के लिए रखा कम राशि वाला वॉलेट इस्तेमाल करें और देखें कि आप आधिकारिक साइट पर हैं।
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="इम्पोर्ट से पहले सुरक्षा सूचना"><figcaption><p>इम्पोर्ट से पहले सुरक्षा सूचना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="इम्पोर्ट से पहले सुरक्षा सूचना"><figcaption><p>इम्पोर्ट से पहले सुरक्षा सूचना</p></figcaption></figure>
 
 इम्पोर्ट विंडो में प्राइवेट की पेस्ट करें या फ़ाइल अपलोड करें; चाहें तो साथ ही लोकल वॉलेट सहायक में सेव करने का विकल्प चुनें, फिर इम्पोर्ट की पुष्टि करें।
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="हाथ से वॉलेट इम्पोर्ट करने की विंडो"><figcaption><p>हाथ से वॉलेट इम्पोर्ट करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="हाथ से वॉलेट इम्पोर्ट करने की विंडो"><figcaption><p>हाथ से वॉलेट इम्पोर्ट करें</p></figcaption></figure>
 
 इम्पोर्ट के बाद सूची में पता, SOL बैलेंस आदि दिखेंगे। «रीफ़्रेश» से बैलेंस अपडेट करें और डिलीट से जिन वॉलेट की ज़रूरत नहीं उन्हें हटाएँ।
 
@@ -62,9 +62,9 @@ GTokenTool का बल्क कलेक्शन टूल **कई वॉ�
 * **तय मात्रा**: हर वॉलेट से तय मात्रा भेजें
 * **बैलेंस बचाकर रखें**: हर वॉलेट में तय मात्रा छोड़कर बाकी भेजें
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="कलेक्शन का तरीका: सब भेजें"><figcaption><p>कलेक्शन का तरीका: सब भेजें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="कलेक्शन का तरीका: सब भेजें"><figcaption><p>कलेक्शन का तरीका: सब भेजें</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="कलेक्शन का तरीका: तय मात्रा या बैलेंस बचाकर रखें"><figcaption><p>कलेक्शन का तरीका: तय मात्रा / बैलेंस बचाकर रखें (शुल्क 0.0005 SOL / पता)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="कलेक्शन का तरीका: तय मात्रा या बैलेंस बचाकर रखें"><figcaption><p>कलेक्शन का तरीका: तय मात्रा / बैलेंस बचाकर रखें (शुल्क 0.0005 SOL / पता)</p></figcaption></figure>
 
 ### 5. वॉलेट चुनें और कलेक्शन चलाएँ
 

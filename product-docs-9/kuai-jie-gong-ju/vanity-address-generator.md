@@ -18,13 +18,13 @@ Hinweis: Installiere zuerst die MetaMask-Erweiterung, Anleitung: [https://docs.g
 
 Öffne das [Contract-Vanity-Tool](https://gtokentool.com/tool/vanity?chainId=56), verbinde deine Wallet und prüfe das Netzwerk.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Nach dem Verbinden geht es ins Contract-Vanity-Tool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Nach dem Verbinden geht es ins Contract-Vanity-Tool</p></figcaption></figure>
 
 ### 2. Anfang oder Schluss setzen und suchen
 
 Gewünschten Anfang oder Schluss eintragen und die Suche starten; gerechnet wird lokal, kostenlos.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Bytecode kopieren und deployen
 

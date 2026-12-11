@@ -36,13 +36,13 @@ Halaman menyarankan menurunkan GAS saat "Volume anti-MEV"; jika sudah terkena sa
 
 Pengaturan lanjutan default mati: multi-thread, volume banyak koin bersamaan, token sebagai biaya, flash loan, jumlah putaran. "Token sebagai biaya" dan "Flash loan" adalah opsi tambahan volume anti-MEV dibanding pump. Penjelasan pengaturan lanjutan: "Semua fitur opsional dikumpulkan di sini, default tertutup; jangan sentuh jika tidak perlu."
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Mode volume anti-MEV: nominal, parameter eksekusi, serta token sebagai biaya dan flash loan"><figcaption><p>Pilih "Volume anti-MEV". Di pengaturan lanjutan terlihat "Token sebagai biaya" dan "Flash loan", default mati</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Mode volume anti-MEV: nominal, parameter eksekusi, serta token sebagai biaya dan flash loan"><figcaption><p>Pilih "Volume anti-MEV". Di pengaturan lanjutan terlihat "Token sebagai biaya" dan "Flash loan", default mati</p></figcaption></figure>
 
 ### 3. Klik "Mulai", biarkan halaman terbuka
 
 Di "Log berjalan" klik "Mulai"; klik "Berhenti" untuk mengakhiri. Jika token belum dipilih, "Harga saat ini" bisa tampil $ NaN. Di kanan tampil "Biaya: 0,001 SOL". Selama berjalan biarkan halaman terbuka. Artikel ini tidak menyertakan tangkapan hasil eksekusi.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL</p></figcaption></figure>
 
 ## Hasil dan catatan
 

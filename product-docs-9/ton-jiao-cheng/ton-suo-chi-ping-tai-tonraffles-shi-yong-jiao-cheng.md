@@ -17,13 +17,13 @@ description: >-
 
 Öffne die Website von TonRaffles: [https://tonraffles.app/lock](https://tonraffles.app/lock) und klicke oben rechts auf `Connect Wallet`.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Es öffnet sich die Wallet-Auswahl. Wenn du Tonkeeper installiert hast, wähle Tonkeeper; bei einer anderen Wallet-Erweiterung wählst du entsprechend diese.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Nach dem Verbinden erscheint deine Wallet-Adresse oben rechts.
 
@@ -33,11 +33,11 @@ Nach dem Verbinden erscheint deine Wallet-Adresse oben rechts.
 
 Klicke in der Seitenmitte auf `Add lock`.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Angaben zur Sperre eintragen
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** die Vertragsadresse des Tokens bzw. der LP, den du sperren willst.
 

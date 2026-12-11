@@ -38,7 +38,7 @@ Dans le champ « Adresse du token », collez l’adresse de votre token ERC-20, 
 * Si aucun token de base n’est enregistré, la page vous invite à choisir vous-même le token de base et la route.
 * Si la paire existe déjà, son adresse s’affiche directement ; sinon, elle sera créée au prorata lors de l’ajout.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Ajouter de la liquidité V2 : adresse du token, route, quantités des deux côtés et frais de plateforme</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Ajouter de la liquidité V2 : adresse du token, route, quantités des deux côtés et frais de plateforme</p></figcaption></figure>
 
 ### 3. Choisir le token de base, saisir les quantités et le slippage
 
@@ -62,7 +62,7 @@ Basculez sur l’onglet « Retirer de la liquidité » :
 
 La part en token natif est reconvertie en BNB par la route et vous est rendue.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Retirer de la liquidité V2 : après lecture du LP, récupération des deux actifs au prorata</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Retirer de la liquidité V2 : après lecture du LP, récupération des deux actifs au prorata</p></figcaption></figure>
 
 ## Résultat et points importants
 

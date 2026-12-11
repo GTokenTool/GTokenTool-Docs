@@ -27,7 +27,7 @@ Kumpulkan aset massal: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer
 
 Pastikan jaringan "Mainnet" di kanan atas; bisa juga beralih dari "Modul ini" di kanan.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Pilih token dan isi alamat penerima
 
@@ -35,19 +35,19 @@ Pastikan jaringan "Mainnet" di kanan atas; bisa juga beralih dari "Modul ini" di
 * **Alamat penerima pengumpulan**: semua token dompet dikirim ke sini;
 * **Jumlah per dompet**: kosong berarti semua; jika kosong, SUI native dipotong gas lebih dulu.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Pengaturan pengumpulan"><figcaption><p>Pengaturan: token, alamat penerima, jumlah per dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Pengaturan pengumpulan"><figcaption><p>Pengaturan: token, alamat penerima, jumlah per dompet</p></figcaption></figure>
 
 ### 3. Konfirmasi biaya layanan
 
 Biaya layanan dipungut per dompet sumber (0,1 SUI / dompet) dan dibayar bersama transaksi pengumpulan dompet tersebut. Halaman menampilkan perkiraan total biaya layanan; dompet dengan saldo kurang, dilewati, atau gagal tidak dikenakan biaya.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Biaya layanan"><figcaption><p>Biaya layanan: 0,1 SUI / dompet sumber</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Biaya layanan"><figcaption><p>Biaya layanan: 0,1 SUI / dompet sumber</p></figcaption></figure>
 
 ### 4. Impor dompet sumber
 
 Di "Impor dompet sumber" tempel satu private key per baris, atau unggah file; mendukung format `suiprivkey…`, Base64, atau Hex. Private key hanya dipakai di memori lokal untuk tanda tangan; tidak diunggah dan tidak ditulis ke penyimpanan browser.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Impor dompet sumber"><figcaption><p>Impor dompet sumber: private key hanya ditandatangani lokal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Impor dompet sumber"><figcaption><p>Impor dompet sumber: private key hanya ditandatangani lokal</p></figcaption></figure>
 
 ### 5. Mulai pengumpulan
 

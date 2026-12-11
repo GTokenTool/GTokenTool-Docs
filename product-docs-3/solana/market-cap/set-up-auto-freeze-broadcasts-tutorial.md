@@ -37,7 +37,7 @@ Buka halaman auto-freeze: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](h
 
 Di "Pengaturan pemantauan" buka "Pengaturan lanjutan" (opsional, default tertutup). "Notifikasi Telegram" di halaman ini default mati; nyalakan manual, lalu isi ID grup yang disalin pada langkah sebelumnya di "ID grup"; placeholder-nya "Masukkan ID grup Telegram Anda".
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Nyalakan notifikasi Telegram dan isi ID grup"><figcaption><p>Halaman auto-freeze default mematikan notifikasi Telegram; nyalakan lalu isi "ID grup"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Nyalakan notifikasi Telegram dan isi ID grup"><figcaption><p>Halaman auto-freeze default mematikan notifikasi Telegram; nyalakan lalu isi "ID grup"</p></figcaption></figure>
 
 Auto-freeze dan pengingat Telegram adalah dua sakelar terpisah: bisa hanya mengirim pengingat, hanya menyalakan auto-freeze, atau keduanya. Setelah diisi, biarkan halaman tetap terbuka. Gambar berikut adalah contoh format siaran lama, hanya untuk membandingkan struktur pesan — bukan hasil operasi ini.
 

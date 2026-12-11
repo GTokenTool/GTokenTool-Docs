@@ -22,7 +22,7 @@ Desteklenenler: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 Sayfayı açın: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Likidite kaldırma boş formu"><figcaption><p>Solana likidite kaldırma (bağlantı yok / ücret 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Likidite kaldırma boş formu"><figcaption><p>Solana likidite kaldırma (bağlantı yok / ücret 0.005 SOL)</p></figcaption></figure>
 
 ### 2. Tokenı, karşı tokenı ve havuz türünü girin
 

@@ -18,7 +18,7 @@ Een inscriptie roept geen mint-contract aan, maar zet een stuk UTF-8-tekst of he
 
 Rechtsboven in de kaart «Inscriptiedata» schakel je tussen `Tekstmodus` en `Hex`; in `Inscriptiesjabloon` kies je «Algemene tekst · Raw», «BSC-20 Mint-sjabloon» of «Aangepaste JSON». Met `Sjabloon invullen` komt de inhoud in het tekstvak, waarna je hem naar wens aanpast. Onder het vak zie je live het aantal bytes, bijvoorbeeld `59 bytes · max. 64 KB per inscriptie`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Vul een sjabloon in of typ zelf; eronder zie je het aantal bytes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Vul een sjabloon in of typ zelf; eronder zie je het aantal bytes</p></figcaption></figure>
 
 De pagina codeert precies zoals UTF-8 het voorschrijft: de volgorde in de JSON wordt niet aangepast en er worden geen tekens toegevoegd. Wat je ziet, is wat er op de keten komt.
 
@@ -26,7 +26,7 @@ De pagina codeert precies zoals UTF-8 het voorschrijft: de volgorde in de JSON w
 
 Rechts zet «Transactievoorbeeld» alle belangrijke informatie van vóór het ondertekenen op een rij: de verzendende wallet, het ontvangstadres (je eigen wallet), het meegegeven bedrag `0 BNB`, het walletsaldo, de verwachte gas en het gasverbruik, en tot slot de uiteindelijke calldata en de hash van de inhoud.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Controleer de uiteindelijke calldata en de verwachte gas vóór het ondertekenen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Controleer de uiteindelijke calldata en de verwachte gas vóór het ondertekenen</p></figcaption></figure>
 
 Met `Kopiëren` rechtsboven in de calldata bewaar je een kopie voor je administratie; de hash van de inhoud moet overeenkomen met de data die je elders hebt gecontroleerd.
 
@@ -34,13 +34,13 @@ Met `Kopiëren` rechtsboven in de calldata bewaar je een kopie voor je administr
 
 In «Geavanceerde instellingen» kun je `Gas Price (Gwei)` invullen (leeg laten betekent automatisch), `Gas Limit` (leeg laten betekent automatisch schatten), `Aantal uitvoeringen` (1–50 per wallet) en de minimale en maximale vertraging in seconden. In de bulkmodus kun je ook `Aantal wallets tegelijk` kiezen (1 tot 5; 1 is standaard en betekent na elkaar).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Geavanceerd: gas, aantal uitvoeringen, vertraging en parallelle wallets</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Geavanceerd: gas, aantal uitvoeringen, vertraging en parallelle wallets</p></figcaption></figure>
 
 ### 4. Controleren en inscriberen
 
 Klik op `Controleren en inscriberen`; er opent een venster «Inscriptietransactie bevestigen» met de wallet, de keten, het ontvangstadres, het meegegeven bedrag, de grootte van de data en de volledige data die wordt weggeschreven. Klopt alles, klik dan op `Ondertekenen en versturen` en bevestig in je wallet.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>Het bevestigingsvenster toont wallet, keten, datagrootte en de volledige inhoud</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>Het bevestigingsvenster toont wallet, keten, datagrootte en de volledige inhoud</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

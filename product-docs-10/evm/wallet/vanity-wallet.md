@@ -18,7 +18,7 @@ Vanity cüzdan sürekli özel anahtar üretir, adresi türetir ve karşılaştı
 
 Sayfayı açın ve «Sonek» alanına istediğiniz karakterleri yazın; önek istiyorsanız «Önek (isteğe bağlı)» alanını doldurun, `0x` yazmayın.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Önek / sonek girip taramayı başlatın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Önek / sonek girip taramayı başlatın</p></figcaption></figure>
 
 ### 2. Taramayı başlatın
 
@@ -28,7 +28,7 @@ Sayfayı açın ve «Sonek» alanına istediğiniz karakterleri yazın; önek is
 
 Adres öneki/soneki taşıdığında tarama durur ve sayfa adresi özel anahtarla birlikte gösterir. `Özel anahtarı kopyala` veya `Yedeği indir`e tıklayıp hemen çevrimdışı kaydedin.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Eşleşme bulunduğunda adres ve özel anahtar gösterilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Eşleşme bulunduğunda adres ve özel anahtar gösterilir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

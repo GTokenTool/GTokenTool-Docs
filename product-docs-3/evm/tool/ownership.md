@@ -18,7 +18,7 @@ Alat kepemilikan membaca `owner()` kontrak lebih dulu, menampilkan pemilik saat 
 
 Isi alamat token di kartu "Kontrak token", klik `Baca pemilik`. Di bawah kotak akan muncul nama, simbol, dan desimal on-chain untuk memastikan alamat tidak salah; baris berikutnya menampilkan `Pemilik saat ini: 0x…`. Jika kontrak tidak punya metode `owner()`, halaman menampilkan gagal membaca.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Membaca owner(); info token dan pemilik saat ini tampil di bawah kotak</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Membaca owner(); info token dan pemilik saat ini tampil di bawah kotak</p></figcaption></figure>
 
 Jika dompet saat ini bukan pemilik, di bawah kartu muncul "Dompet saat ini 0x… bukan pemilik kontrak ini (0x…), silakan beralih ke dompet kepemilikan lalu operasikan", dan kedua tombol operasi tetap abu-abu.
 
@@ -26,13 +26,13 @@ Jika dompet saat ini bukan pemilik, di bawah kartu muncul "Dompet saat ini 0x…
 
 Isi alamat pemilik baru di kartu "Transfer kepemilikan", klik `Transfer kepemilikan`, lalu konfirmasi di dompet. Status transaksi bergerak dari simulasi, menunggu tanda tangan, hingga terkonfirmasi. Pada contoh tangkapan layar, dompet yang terhubung bukan pemilik kontrak sehingga tombol abu-abu; setelah beralih ke dompet pemilik tombol baru bisa diklik.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Isi alamat pemilik baru lalu kirim transfer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Isi alamat pemilik baru lalu kirim transfer</p></figcaption></figure>
 
 ### 3. Lepas kepemilikan
 
 Kartu "Lepas kepemilikan" menampilkan konsekuensinya lebih dulu: pastikan dompet marketing dan dividen sudah diterima; biaya harus terakumulasi hingga "ambang pengaturan" baru otomatis ditukar, dan jika volume transaksi rendah, likuiditas terlalu kecil, atau terlalu banyak dibakar, ambang itu bisa lama tidak tercapai — setelah dilepas ambang tidak bisa diturunkan lagi. Centang `Saya paham pelepasan kepemilikan tidak dapat dibatalkan dan tidak bisa dipulihkan`, lalu klik tombol merah `Lepas kepemilikan` (juga hanya bisa diklik dompet pemilik).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Centang konfirmasi sebelum mengirim pelepasan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Centang konfirmasi sebelum mengirim pelepasan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

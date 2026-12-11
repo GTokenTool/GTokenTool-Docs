@@ -26,13 +26,13 @@ description: "التحويل الجماعي على سلسلة Sui: إرسال SU
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة». ويمكن التبديل بين الأوضاع الأربعة من «هذه الوحدة» على يمين الصفحة، والوضع الحالي هو «من واحد إلى عدة».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. اختر العملة المراد إرسالها
 
 في «هدف الإيردروب» اضغط على العملة واختر SUI أو العملة المحددة المراد إرسالها؛ ويظهر على اليمين نوع العملة وفواصلها ورصيد المحفظة.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="اختيار عملة الإيردروب"><figcaption><p>هدف الإيردروب: اختر العملة واعرض الرصيد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="اختيار عملة الإيردروب"><figcaption><p>هدف الإيردروب: اختر العملة واعرض الرصيد</p></figcaption></figure>
 
 ### 3. أدخل عناوين المستلمين
 
@@ -42,7 +42,7 @@ description: "التحويل الجماعي على سلسلة Sui: إرسال SU
 * **اللصق المباشر**: عنوان في كل سطر، أو الفصل بفاصلة أو مسافة؛
 * إذا أدخلت العناوين فقط، يمكنك إكمال المبالغ دفعة واحدة بـ «مبلغ موحد» على اليمين.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="إدخال عناوين المستلمين"><figcaption><p>عناوين الاستلام: ارفع ملفًا أو أدخل العناوين والمبالغ سطرًا بسطر</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="إدخال عناوين المستلمين"><figcaption><p>عناوين الاستلام: ارفع ملفًا أو أدخل العناوين والمبالغ سطرًا بسطر</p></figcaption></figure>
 
 ### 4. حدد المبالغ
 
@@ -51,13 +51,13 @@ description: "التحويل الجماعي على سلسلة Sui: إرسال SU
 * **مبلغ موحد**: الكمية نفسها لكل العناوين؛
 * **عشوائي ضمن نطاق**: توليد مبلغ عشوائي لكل عنوان بين الحد الأدنى والأعلى.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="تحديد المبالغ"><figcaption><p>المبلغ: موحد أو عشوائي ضمن نطاق، ثم تطبيقه على الكل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="تحديد المبالغ"><figcaption><p>المبلغ: موحد أو عشوائي ضمن نطاق، ثم تطبيقه على الكل</p></figcaption></figure>
 
 ### 5. أرسل وأكد في المحفظة
 
 تحقق من العناوين والمبالغ (ويجب أن تتطابق الكميات سطرًا بسطر مع العناوين)، ثم اضغط زر الإرسال وأكد المعاملة في المحفظة.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="الرسوم والإرسال"><figcaption><p>قسم الرسوم: راجع الإجمالي ورسوم الخدمة ثم أرسل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="الرسوم والإرسال"><figcaption><p>قسم الرسوم: راجع الإجمالي ورسوم الخدمة ثم أرسل</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

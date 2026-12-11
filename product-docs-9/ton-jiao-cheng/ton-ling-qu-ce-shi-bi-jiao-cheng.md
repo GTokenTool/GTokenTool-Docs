@@ -18,7 +18,7 @@ TON im Testnet dient nur zum Testen von Token-Erstellung, Batch-Versand und ähn
 
 Öffne den Bot-Link: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) und klicke auf „`Nachricht senden`“.
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. In Telegram auf Start klicken
 

@@ -20,7 +20,7 @@ description: "انقل العملة الأصلية والعملات من عدة 
 
 أدخل مفتاحًا خاصًا في كل سطر من «المفتاح الخاص لمحفظة المصدر»، وأدخل عنوان المحفظة الجديدة في «عنوان الهدف». والعنوان المنسوخ من صفحة السحب في Binance يمكن لصقه مباشرة حتى دون `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>إدخال المفتاح الخاص لمحفظة المصدر وعنوان الهدف</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>إدخال المفتاح الخاص لمحفظة المصدر وعنوان الهدف</p></figcaption></figure>
 
 ### 2. فعّل دفع الغاز عند الحاجة
 
@@ -35,7 +35,7 @@ description: "انقل العملة الأصلية والعملات من عدة 
 
 اضغط «فحص الأصول»، فتعرض الصفحة العملات والأرصدة وعدد الخانات العشرية ورسوم الخدمة.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>راجع قائمة الأصول بعد الفحص</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>راجع قائمة الأصول بعد الفحص</p></figcaption></figure>
 
 ### 4. راجع القائمة ورحّل
 

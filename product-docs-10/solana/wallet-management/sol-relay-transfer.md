@@ -23,7 +23,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfe
 
 Ödeme cüzdanı için “Cüzdan” veya “Özel anahtar” seçilebilir. Bağladıktan ya da içe aktardıktan sonra “Yenile”ye tıklayabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Ödeme kaynağı"><figcaption><p>Ödeme kaynağı: cüzdan veya özel anahtar; sağda transfer yolu görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Ödeme kaynağı"><figcaption><p>Ödeme kaynağı: cüzdan veya özel anahtar; sağda transfer yolu görünür</p></figcaption></figure>
 
 ### 2. Transfer tutarını, tekrar sayısını ve nihai alıcı adresi girin
 
@@ -33,13 +33,13 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfe
 
 Alt bölümde tahmini GAS kaybı, tahmini hizmet ücreti ve tahmini ulaşan tutar gösterilir. Ulaşan tutarın yeterli olduğundan emin olun (çok küçükse işlem başarısız olabilir).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Transfer parametreleri"><figcaption><p>Transfer tutarı, nihai alıcı cüzdan ve transfer tekrarı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Transfer parametreleri"><figcaption><p>Transfer tutarı, nihai alıcı cüzdan ve transfer tekrarı</p></figcaption></figure>
 
 ### 3. Jito bahşişi ve işlem geri alma ayarları (isteğe bağlı)
 
 Bahşiş için varsayılan 0.0001, hızlı 0.0003, çok hızlı 0.0008 veya özel değer seçilebilir. “İşlem geri alma” varsayılan olarak kapalıdır; açıldığında başarısız işlemde Gas alınmaz, ancak daha yüksek Jito paket bahşişi ödenir (sayfadaki bilgiye göre pratikte 0.0008 SOL ve üzeri), genellikle açılmaması önerilir.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Gelişmiş ayarlar"><figcaption><p>İşlem geri alma ve bahşiş</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Gelişmiş ayarlar"><figcaption><p>İşlem geri alma ve bahşiş</p></figcaption></figure>
 
 ### 4. Aktarma cüzdanını üretin ve kurtarma ifadesini mutlaka kaydedin
 
@@ -49,15 +49,15 @@ Bahşiş için varsayılan 0.0001, hızlı 0.0003, çok hızlı 0.0008 veya öze
 Üretimden hemen sonra aktarma cüzdanının kurtarma ifadesini indirin veya çevrimdışı kaydedin. Kurtarma ifadesi özel anahtar gibidir. Kaydetmeden transfere devam ederseniz, olası bir kesintide fonlar aktarma adresinde sıkışabilir ve kurtarılması zorlaşır. Kesinti sonrası devam etmek için “Kurtarma ifadeniz var mı? Görevi sürdür” seçeneğini kullanabilirsiniz.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Aktarma cüzdanı oluşturma"><figcaption><p>Aktarma cüzdanı oluşturma; kesilen transferi “Görevi sürdür” ile devam ettirebilirsiniz</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Aktarma cüzdanı oluşturma"><figcaption><p>Aktarma cüzdanı oluşturma; kesilen transferi “Görevi sürdür” ile devam ettirebilirsiniz</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Kesilen görevi sürdürme"><figcaption><p>Kesilen görevi sürdürme: 12/24 kelimeyi yapıştırın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Kesilen görevi sürdürme"><figcaption><p>Kesilen görevi sürdürme: 12/24 kelimeyi yapıştırın</p></figcaption></figure>
 
 ### 5. Yolu doğrulayın ve transferi başlatın
 
 Yol şeması: başlangıç → N aktarma adresi → varış. Kurtarma ifadesinin kaydedildiğini ve alıcı adresin doğru olduğunu bir kez daha kontrol edip transferi başlatın ve cüzdanınızda imzalayın. Ücret satırı: **0.0001 SOL / adres**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Transfer yolu ve ücret tahmini"><figcaption><p>Transfer yolu ve ücret tahmini</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Transfer yolu ve ücret tahmini"><figcaption><p>Transfer yolu ve ücret tahmini</p></figcaption></figure>
 
 {% hint style="info" %}
 Bu araç yerelde çalışır. Aktarma kurtarma ifadesini çevrimdışı saklayın; platform sizin adınıza saklamaz.

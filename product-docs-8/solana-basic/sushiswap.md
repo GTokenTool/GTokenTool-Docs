@@ -19,51 +19,51 @@ SushiSwap est un échange décentralisé fondé sur un modèle de teneur de marc
 
 Rendez-vous sur [https://www.sushi.com/pools](https://www.sushi.com/pools), cliquez sur `Create Position` et connectez le portefeuille.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>Ouvrir les pools SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>Ouvrir les pools SushiSwap</p></figcaption></figure>
 
 ### 2. Choisir le réseau et la paire
 
 Vérifiez que le réseau affiché en haut à droite est le bon, puis sélectionnez les deux tokens pour lesquels vous ajoutez de la liquidité.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Choisir le réseau et la paire</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Choisir le réseau et la paire</p></figcaption></figure>
 
 ### 3. Choisir les frais et la plage de prix
 
 Sélectionnez le palier de frais adapté au type d’actif et définissez la plage de prix.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Choisir les frais et la plage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Choisir les frais et la plage</p></figcaption></figure>
 
 ### 4. Saisir la quantité de liquidité et approuver
 
 Renseignez les quantités des deux côtés et suivez les instructions de la page pour effectuer l’approbation.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Saisir les quantités et approuver</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Saisir les quantités et approuver</p></figcaption></figure>
 
 ### 5. Prévisualiser et confirmer
 
 Cliquez sur `Preview` pour consulter le détail.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Aperçu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Aperçu</p></figcaption></figure>
 
 Après vérification, cliquez sur `Add Liquidity` et confirmez la transaction dans le portefeuille. Une fois terminé, les tokens LP arrivent dans votre portefeuille.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Ajouter de la liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Ajouter de la liquidité</p></figcaption></figure>
 
 ### 6. Retirer de la liquidité
 
 Cliquez sur `Pools` → `My Positions`, retrouvez la position et ouvrez-la.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Mes positions</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Mes positions</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Détail de la position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Détail de la position</p></figcaption></figure>
 
 Cliquez sur `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Réduire la liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Réduire la liquidité</p></figcaption></figure>
 
 Saisissez la quantité à retirer, cliquez sur `Remove` et confirmez dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Confirmer le retrait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Confirmer le retrait</p></figcaption></figure>
 
 ## Résultat et points importants
 

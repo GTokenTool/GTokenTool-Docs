@@ -25,13 +25,13 @@ description: "Pump.fun-Positionen mit mehreren Wallets im selben Block gebündel
 
 Der Seitentitel lautet „Mehrere Wallets im Batch verkaufen“. Klicke auf **Connect**, verbinde die Wallet und prüfe **Solana Mainnet**. Diese Seite hat kein Dropdown für DEX oder Pooltyp; PUMP / SEL usw. in der Kopfleiste sind statische Kennzeichnungen.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Ganze Seite „Mehrere Wallets im Batch verkaufen“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Token-Adresse, Wallet-Liste und Beschleunigungs-Trinkgeld; der Aktions-Button ist Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Ganze Seite „Mehrere Wallets im Batch verkaufen“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Token-Adresse, Wallet-Liste und Beschleunigungs-Trinkgeld; der Aktions-Button ist Connect</p></figcaption></figure>
 
 ### 2. Token-Adresse eingeben
 
 Trage unter „01 Token-Adresse“ den Token ein, den du verkaufen willst – der Platzhalter lautet „Token-Adresse auswählen oder eingeben“.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Leeres Eingabefeld für die Token-Adresse"><figcaption><p>Unter Token-Adresse den gewünschten Token auswählen oder eingeben</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Leeres Eingabefeld für die Token-Adresse"><figcaption><p>Unter Token-Adresse den gewünschten Token auswählen oder eingeben</p></figcaption></figure>
 
 ### 3. Verkaufs-Wallets importieren
 
@@ -41,7 +41,7 @@ Klicke unter „02 Wallet-Liste“ auf „Wallet importieren“. Daneben stehen 
 Importiere private Schlüssel ausschließlich über den Import-Bereich der offiziellen Seite und gib sie niemals weiter oder klebe sie in Chats. Klicke nach dem Import zuerst auf „Wallets aktualisieren“, prüfe die Guthaben und fahre dann fort.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Leerzustand der Wallet-Liste"><figcaption><p>Bei leerer Wallet-Liste auf „Wallet importieren“ klicken; verfügbar sind Wallets aktualisieren, Alle löschen, Überweisen und Einsammeln</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Leerzustand der Wallet-Liste"><figcaption><p>Bei leerer Wallet-Liste auf „Wallet importieren“ klicken; verfügbar sind Wallets aktualisieren, Alle löschen, Überweisen und Einsammeln</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und Bribe-Trinkgeld festlegen
 
@@ -55,7 +55,7 @@ Wähle unter „03 Beschleunigungs-Trinkgeld“ **Standard 0,0001** / **Schnell 
 
 Einleitung und Leitfaden am Seitenanfang nennen in der Zeile „Wer trägt die Gebühren“ außerdem: Die erste Adresse zahlt die Servicegebühr, **die letzte Adresse zahlt das Jito-Trinkgeld**. Das widerspricht der Angabe im Formular, dass auch das Bribe-Trinkgeld vom ersten Wallet abgezogen wird. Lies beide Hinweise und richte dich nach dem Text, den die Seite vor dem Absenden tatsächlich anzeigt.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Gebührenhinweise und Beschleunigungs-Trinkgeld"><figcaption><p>Servicegebühr, Bribe-Trinkgeld und Netzwerkgebühr prüfen und eine Stufe für das Beschleunigungs-Trinkgeld wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Gebührenhinweise und Beschleunigungs-Trinkgeld"><figcaption><p>Servicegebühr, Bribe-Trinkgeld und Netzwerkgebühr prüfen und eine Stufe für das Beschleunigungs-Trinkgeld wählen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

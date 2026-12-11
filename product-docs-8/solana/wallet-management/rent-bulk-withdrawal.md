@@ -31,7 +31,7 @@ Ouvrez : [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](h
 
 Vérifiez que vous êtes bien sur l’onglet « Importer des portefeuilles par lots » : le titre reste « Fermer des comptes et récupérer du SOL », avec un sous-texte sur la fermeture groupée des comptes inactifs et la récupération du rent.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Formulaire de récupération du rent par lots"><figcaption><p>Import de portefeuilles par lots : frais de service, import et fermeture de tous les comptes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Formulaire de récupération du rent par lots"><figcaption><p>Import de portefeuilles par lots : frais de service, import et fermeture de tous les comptes</p></figcaption></figure>
 
 Vous pouvez aussi y accéder en changeant d’onglet depuis la page de [récupération du rent](rent-withdrawal.md).
 
@@ -39,7 +39,7 @@ Vous pouvez aussi y accéder en changeant d’onglet depuis la page de [récupé
 
 Cliquez sur « Importer un portefeuille », puis choisissez « Assistant portefeuille local » ou « Import manuel de portefeuille ». En import manuel, collez les clés privées ligne par ligne ou importez un fichier ; le système déduplique les doublons. Vous pouvez cocher « Enregistrer également dans l’assistant portefeuille local ».
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Fenêtre d'import par lots"><figcaption><p>Fenêtre d'import de portefeuilles (une clé privée par ligne)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Fenêtre d'import par lots"><figcaption><p>Fenêtre d'import de portefeuilles (une clé privée par ligne)</p></figcaption></figure>
 
 {% hint style="warning" %}
 La clé privée ne sert qu’à signer en local. Après avoir utilisé une fonction impliquant des clés privées, changez de portefeuille sans tarder ; ne négligez pas la sécurité par simple commodité.
@@ -61,7 +61,7 @@ L’« Adresse de réception » permet d’envoyer le SOL récupéré vers une a
 
 Vérifiez le récapitulatif (nombre total de comptes, SOL récupérable, nombre de comptes sélectionnés, etc.), cliquez sur « Récupérer », puis signez. Une fois terminé, cliquez sur « Actualiser les portefeuilles » pour vérifier le statut.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Liste des portefeuilles par lots"><figcaption><p>Liste des portefeuilles : adresse, nombre de comptes, SOL récupérable et statut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Liste des portefeuilles par lots"><figcaption><p>Liste des portefeuilles : adresse, nombre de comptes, SOL récupérable et statut</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Fermer un compte non vide détruit les tokens / NFT qu’il contient, sans retour possible.

@@ -24,25 +24,25 @@ description: "امسح بيانات موقع واحد في Chrome لمعالجة
 
 افتح **إعدادات المواقع** (أو «ملفات تعريف الارتباط وبيانات المواقع»).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. راجع أذونات كل موقع وبياناته
 
 ادخل إلى قائمة «عرض الأذونات والبيانات المخزَّنة على جهازك لكل موقع».
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. ابحث واحذف الموقع المستهدف
 
 ابحث عن `gtokentool` أو النطاق المحدد ← افتح الموقع ← **حذف البيانات** / مسح.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. عُد إلى الموقع وأعد التحميل بقوة
 
 افتح GTokenTool من جديد، وأعد التحميل بقوة بـ `Ctrl+Shift+R` (على macOS: `Cmd+Shift+R`)، ثم أعد محاولة ربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -26,13 +26,13 @@ description: سحب السيولة من مجمع STON.fi واسترداد الأ
 * **العمل بالمحفظة**: استخدام المحفظة المرتبطة، وتوقيع واحد لكل خطوة؛
 * **العمل بالمفتاح الخاص**: استيراد المفتاح الخاص أو العبارة الاستردادية والتوقيع محليًا، وهو مناسب لسحب الدفعات من عدة محافظ.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="سحب السيولة"><figcaption><p>صفحة سحب السيولة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="سحب السيولة"><figcaption><p>صفحة سحب السيولة</p></figcaption></figure>
 
 ### 2. اعثر على مركز LP واختره
 
 بعد ربط المحفظة أو استيرادها اضغط «تحديث»، لتسرد الصفحة في «سيولتي» المجمعات التي يحتفظ بها العنوان ورصيد LP ونسبته وقيمته التقديرية. تحقق من المجمع ثم اضغط «اختيار».
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="مراكز LP"><figcaption><p>المربع الأحمر: اختر مركز LP المراد سحبه</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="مراكز LP"><figcaption><p>المربع الأحمر: اختر مركز LP المراد سحبه</p></figcaption></figure>
 
 ### 3. حدد نسبة السحب
 

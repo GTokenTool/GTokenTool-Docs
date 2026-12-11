@@ -21,19 +21,19 @@ Buka: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Klik "Pools", lalu hubungkan dompet.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Buka halaman Pools</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Buka halaman Pools</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih pool V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Pilih V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Pilih V2</p></figcaption></figure>
 
 ### 3. Buat pool atau tambah likuiditas V2
 
 Setelah membuka halaman V2, likuiditas yang sudah ditambahkan akan terlihat; jika belum ada, muncul "Tidak ada likuiditas ditemukan".
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Buat pasangan atau tambah likuiditas V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Buat pasangan atau tambah likuiditas V2</p></figcaption></figure>
 
 * **Buat pasangan**: membuat pasangan trading baru; pilih ini saat pertama kali menambah pool.
 * **Impor pool**: mengimpor pool yang sudah ada.
@@ -43,11 +43,11 @@ Setelah membuka halaman V2, likuiditas yang sudah ditambahkan akan terlihat; jik
 
 Cari token lewat alamat kontrak, lalu pasangkan dengan ETH (atau koin base pool lain).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Pilih token berdasarkan alamat kontrak</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Pilih token berdasarkan alamat kontrak</p></figcaption></figure>
 
 Masukkan jumlah kedua sisi. Rasionya menentukan harga awal.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Masukkan jumlah kedua sisi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Masukkan jumlah kedua sisi</p></figcaption></figure>
 
 ### 5. Otorisasi dan konfirmasi
 

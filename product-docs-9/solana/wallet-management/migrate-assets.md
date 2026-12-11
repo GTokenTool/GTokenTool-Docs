@@ -23,7 +23,7 @@ Die Seite zeigt vorübergehend anfallende Gebühren: **etwa 0,001 SOL pro Wallet
 
 Wähle oben rechts **Solana Mainnet** und klicke auf „Connect“, um die Wallet zu verbinden.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Asset-Migration für ein einzelnes Wallet"><figcaption><p>Quell-Wallets: einzeln / mehrere</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Asset-Migration für ein einzelnes Wallet"><figcaption><p>Quell-Wallets: einzeln / mehrere</p></figcaption></figure>
 
 ### 2. Einzelnes Wallet: Assets anhaken und Empfangsadresse eintragen
 
@@ -31,7 +31,7 @@ Der Standardmodus „Einzelnes Wallet“ durchsucht die verbundene Wallet. Mit �
 
 Trage unter „Empfangsadresse eingeben“ die Zieladresse ein. Unten fasst die Seite Anzahl gewählter Wallets, Anzahl Token und geschätzte Gebühren zusammen.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Token-Liste"><figcaption><p>Liste aktualisieren, Assets anhaken und „SOL-Transfer einbeziehen“</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Token-Liste"><figcaption><p>Liste aktualisieren, Assets anhaken und „SOL-Transfer einbeziehen“</p></figcaption></figure>
 
 ### 3. Mehrere Wallets: erst importieren, dann migrieren (optional)
 
@@ -42,11 +42,11 @@ Wechsle zu „Mehrere Wallets“ und klicke auf „Wallet importieren“; zur Wa
 
 Beim manuellen Import fügst du die Schlüssel zeilenweise ein oder lädst eine Datei hoch; das System entfernt Duplikate. Optional speicherst du sie zugleich im lokalen Wallet-Helfer.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Modus mit mehreren Wallets"><figcaption><p>Mehrere Wallets: nach dem Import im Batch migrieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Modus mit mehreren Wallets"><figcaption><p>Mehrere Wallets: nach dem Import im Batch migrieren</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menü zum Importieren von Wallets"><figcaption><p>Import-Menü: lokaler Wallet-Helfer / manueller Import</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menü zum Importieren von Wallets"><figcaption><p>Import-Menü: lokaler Wallet-Helfer / manueller Import</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Dialog für den Wallet-Import"><figcaption><p>Manueller Import: ein Schlüssel pro Zeile, Datei-Upload möglich</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Dialog für den Wallet-Import"><figcaption><p>Manueller Import: ein Schlüssel pro Zeile, Datei-Upload möglich</p></figcaption></figure>
 
 {% hint style="warning" %}
 Private Schlüssel dienen nur lokal zum Signieren. Nach Vorgängen mit privaten Schlüsseln solltest du das Wallet wechseln; klebe private Schlüssel niemals in eine unsichere Umgebung.
@@ -56,7 +56,7 @@ Private Schlüssel dienen nur lokal zum Signieren. Nach Vorgängen mit privaten 
 
 Wenn Empfangsadresse und angehakte Assets stimmen, klicke auf den Migrations-Button und bestätige die Signatur in der Wallet. Die tatsächlichen Netzwerkgebühren schwanken leicht; maßgeblich ist das Ergebnis on-chain.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Empfangsadresse und Gebühren"><figcaption><p>Empfangsadresse, Zusammenfassung und Gebühren; nach Connect signieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Empfangsadresse und Gebühren"><figcaption><p>Empfangsadresse, Zusammenfassung und Gebühren; nach Connect signieren</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

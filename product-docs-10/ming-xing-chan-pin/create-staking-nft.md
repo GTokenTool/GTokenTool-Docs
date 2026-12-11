@@ -21,11 +21,11 @@ Oluşturma akışı [stake madenciliği oluşturma](create-mining.md) ile nerede
 
 [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56) sayfasını açın, cüzdanı bağlayın ve ağı seçin.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Stake edilebilir NFT madenciliği parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Stake edilebilir NFT madenciliği parametrelerini girin</p></figcaption></figure>
 
 ### 2. Madencilik parametrelerini girin
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT sözleşmesini, ödül tokenını ve günlük ödülü girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>NFT sözleşmesini, ödül tokenını ve günlük ödülü girin</p></figcaption></figure>
 
 * **Başlangıç zamanı**: faiz bu saatten itibaren işlemeye başlar.
 * **Madencilik süresi (gün)**: havuzun kaç gün çalışacağı.
@@ -36,7 +36,7 @@ Oluşturma akışı [stake madenciliği oluşturma](create-mining.md) ile nerede
 
 ### 3. İsteğe bağlı sınırlar
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Kilit süresi ve adres başına üst sınır gibi isteğe bağlı sınırları ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Kilit süresi ve adres başına üst sınır gibi isteğe bağlı sınırları ayarlayın</p></figcaption></figure>
 
 İlgili anahtarı açtığınızda şunlar ayarlanabilir:
 
@@ -50,7 +50,7 @@ Sayfa toplam ödül miktarını anlık hesaplar; göndermeden önce ödül token
 
 Parametreleri onayladıktan sonra `Stake edilebilir NFT oluşturmayı onayla`ya tıklayın ve cüzdanda ödül tokenı onayını verip dağıtım ücreti ile gas’ı ödeyin. Dağıtım başarılı olduğunda havuz anında [stake edilebilir NFT listesinde](https://www.gtokentool.com/miningListnft) görünür.
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Ücretleri kontrol edip stake edilebilir NFT oluşturmayı onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Ücretleri kontrol edip stake edilebilir NFT oluşturmayı onaylayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

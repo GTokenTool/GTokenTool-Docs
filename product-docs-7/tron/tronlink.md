@@ -19,13 +19,13 @@ description: دليل تفصيلي لتثبيت محفظة TronLink (Boba)
 
 افتح الموقع الرسمي لـ TronLink: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/) ، واضغط أيقونة متصفح Chrome لتنتقل إلى صفحة تثبيت الإضافة.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>اضغط أيقونة متصفح Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>اضغط أيقونة متصفح Chrome</p></figcaption></figure>
 
 أو ادخل مباشرة إلى صفحة تثبيت الإضافة عبر الرابط التالي:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) ثم اضغط Add To Chrome (إضافة إلى Chrome).
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>إضافة إلى Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>إضافة إلى Chrome</p></figcaption></figure>
 
 في النافذة المنبثقة اضغط «إضافة إضافة».
 

@@ -22,7 +22,7 @@ Saat ini penerbitan gratis; domain kustom harus dibeli dan diatur DNS sendiri.
 
 Buka halaman penerbitan dan hubungkan dompet; setelah alamat dompet tampil di kanan atas, "Dompet kepemilikan" menampilkan alamat tersebut, dan semua penyimpanan serta penerbitan memakai dompet itu untuk tanda tangan.
 
-<figure><img src="../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Isi info di kiri, pratinjau real-time di kanan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Isi info di kiri, pratinjau real-time di kanan</p></figcaption></figure>
 
 ### 2. Isi info proyek
 
@@ -32,7 +32,7 @@ Isi nama proyek, alamat kontrak (opsional), jaringan, jenis proyek, dan deskrips
 
 Di "Templat" klik satu templat, lalu pilih warna di "Tema". Daftar pemeriksaan kualitas di kanan ikut memeriksa templat, teks, nama proyek, kepatuhan, dan SEO.
 
-<figure><img src="../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 templat, 3 tema; cukup klik untuk berganti</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 templat, 3 tema; cukup klik untuk berganti</p></figcaption></figure>
 
 ### 4. Sesuaikan teks, SEO, dan kontak
 
@@ -44,7 +44,7 @@ Di "Terbitkan" pastikan prefiks subdomain; jika ingin domain sendiri, isi domain
 
 Klik "Terbitkan situs" (atau "Simpan draf" dulu), lalu tanda tangani di dompet. Disarankan terbitkan setelah pemeriksaan kualitas hijau semua; setelah terbit, alamatnya `{prefix}.gtokensite.com`.
 
-<figure><img src="../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Subdomain, domain kustom, dan tombol terbitkan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Subdomain, domain kustom, dan tombol terbitkan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

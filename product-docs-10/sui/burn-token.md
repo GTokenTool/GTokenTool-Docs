@@ -26,7 +26,7 @@ Token yönetimi: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya tıklayın; Sui Wallet (Slush) kullanmanız önerilir.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Tokenı arayın veya seçin
 
@@ -38,7 +38,7 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya t
 
 Sayfanın üstündeki **Token yak** sekmesine tıklayın ve **Tutar** alanına yakmak istediğiniz token miktarını yazın.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Token yönetimi işlemleri"><figcaption><p>Token yönetimi: ilgili sekmenin işlem alanı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Token yönetimi işlemleri"><figcaption><p>Token yönetimi: ilgili sekmenin işlem alanı</p></figcaption></figure>
 
 ### 4. Yak’a tıklayın ve cüzdanda onaylayın
 

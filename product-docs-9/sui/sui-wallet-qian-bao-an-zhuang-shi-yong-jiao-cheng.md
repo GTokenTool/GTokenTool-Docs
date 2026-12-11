@@ -28,7 +28,7 @@ Hier zeige ich die Installation anhand der offiziellen Erweiterung und der App. 
 
 Nach der Installation öffnest du die Wallet oben rechts in der Erweiterungsleiste:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Willkommensseite von Slush"><figcaption><p>Willkommensseite von Slush (früher Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Willkommensseite von Slush"><figcaption><p>Willkommensseite von Slush (früher Sui Wallet)</p></figcaption></figure>
 
 ### 2. Konto erstellen oder importieren
 
@@ -39,7 +39,7 @@ Nach `Get started` kannst du dich mit Handynummer/E-Mail anmelden oder mit `Skip
 * **Private key**: bestehendes Konto per privatem Schlüssel importieren
 * **Ledger**: Hardware-Wallet verbinden
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Kontoart wählen"><figcaption><p>Kontoart wählen: Social Login / 12-Wörter-Phrase / privater Schlüssel / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Kontoart wählen"><figcaption><p>Kontoart wählen: Social Login / 12-Wörter-Phrase / privater Schlüssel / Ledger</p></figcaption></figure>
 
 ### 3. Seed-Phrase sichern und Passwort setzen
 
@@ -73,9 +73,9 @@ Die offizielle Wallet heißt jetzt durchgängig **Slush** (früher Sui Wallet):
 * In der App läuft die Kontoerstellung wie in der Erweiterung: „Passphrase“ wählen und ein 12-Wörter-Konto erstellen oder importieren (alternativ Social Login oder privater Schlüssel), Seed-Phrase sichern und Passwort setzen.
 * Entwickler wechseln unter „Profile → Network“ zwischen Mainnet / Testnet / Devnet; Test-SUI gibt es über den offiziellen Sui-Faucet: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Willkommensseite der Slush-App"><figcaption><p>Slush-App: Willkommensseite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Willkommensseite der Slush-App"><figcaption><p>Slush-App: Willkommensseite</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Konto in der Slush-App erstellen"><figcaption><p>Slush-App: Kontoart wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Konto in der Slush-App erstellen"><figcaption><p>Slush-App: Kontoart wählen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

@@ -23,19 +23,19 @@ Open de pagina: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.c
 
 Je hoeft geen wallet te verbinden; vul een aantal in en genereer.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Walletgenerator"><figcaption><p>De walletgenerator</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Walletgenerator"><figcaption><p>De walletgenerator</p></figcaption></figure>
 
 ### 2. Het aantal invullen
 
 Vul bij «Aantal» in hoeveel wallets je wilt genereren. Er is geen limiet van 500; hoe hoger het aantal, hoe langer het duurt.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Aantal invoeren"><figcaption><p>Vul het aantal in het invoerveld in (rood kader)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Aantal invoeren"><figcaption><p>Vul het aantal in het invoerveld in (rood kader)</p></figcaption></figure>
 
 ### 3. Wallets genereren
 
 Na een klik op «Wallets genereren» toont de pagina «Bezig x / totaal» met een voortgangsbalk; de tabel wordt elke 25 wallets bijgewerkt. Je kunt tijdens het genereren altijd op «Stoppen» klikken; de wallets die al klaar zijn, blijven staan.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Voortgang"><figcaption><p>Rood kader: voortgang en de knop «Stoppen»; daaronder de gegenereerde wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Voortgang"><figcaption><p>Rood kader: voortgang en de knop «Stoppen»; daaronder de gegenereerde wallets</p></figcaption></figure>
 
 Als het genereren klaar is, staan in de tabel het adres en de privésleutel (herstelzin) van elke wallet; de volgende stap is exporteren naar Excel.
 
@@ -45,7 +45,7 @@ Klik op «Exporteren naar Excel» om alle gegenereerde wallets te exporteren. He
 
 Wil je een volgende batch genereren, exporteer dan eerst de huidige; een nieuwe batch vervangt de tabel en telt niet op.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Exporteren naar Excel"><figcaption><p>Rood kader: klik na het genereren op «Exporteren naar Excel»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Exporteren naar Excel"><figcaption><p>Rood kader: klik na het genereren op «Exporteren naar Excel»</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

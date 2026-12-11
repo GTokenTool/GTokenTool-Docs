@@ -23,7 +23,7 @@ description: جمع TON أو Jetton من عدة محافظ TON في عنوان �
 
 لا يحتاج التجميع الجماعي إلى ربط محفظتك الرئيسية: الأصول تأتي من المحافظ التي تلصقها، وعنوان الوجهة يُكتب منفصلًا.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="إعدادات التجميع"><figcaption><p>مدخل إعدادات التجميع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="إعدادات التجميع"><figcaption><p>مدخل إعدادات التجميع</p></figcaption></figure>
 
 ### 2. حدد وجهة التجميع
 
@@ -34,7 +34,7 @@ description: جمع TON أو Jetton من عدة محافظ TON في عنوان �
 
 وعند تجميع TON تُخصم رسوم خدمة المنصة وغاز الشبكة من محفظة المصدر؛ وفي التجميع الكامل تأخذ المعاملة الأخيرة ما تبقى من الرصيد، لذا ينتهي رصيد محفظة المصدر إلى 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="تحديد وجهة التجميع"><figcaption><p>المربع الأحمر: أدخل عنوان التجميع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="تحديد وجهة التجميع"><figcaption><p>المربع الأحمر: أدخل عنوان التجميع</p></figcaption></figure>
 
 ### 3. استورد محافظ المصدر
 
@@ -44,7 +44,7 @@ description: جمع TON أو Jetton من عدة محافظ TON في عنوان �
 
 قد تظهر المحافظ المُنشأة حديثًا بحالة «غير مفعّلة»: فأول تجميع ينشر المحفظة ويفعّلها تلقائيًا، ويجب أن يبقى فيها TON يكفي النشر الأول والغاز، وتنبّه الصفحة إلى الحد الأدنى للرصيد.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="استيراد محافظ المصدر"><figcaption><p>المربع الأحمر: عدد المحافظ المتعرف عليها والقابلة للتنفيذ؛ وأسفله قائمة المحافظ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="استيراد محافظ المصدر"><figcaption><p>المربع الأحمر: عدد المحافظ المتعرف عليها والقابلة للتنفيذ؛ وأسفله قائمة المحافظ</p></figcaption></figure>
 
 ### 4. راجع الرسوم وابدأ التجميع
 
@@ -54,7 +54,7 @@ description: جمع TON أو Jetton من عدة محافظ TON في عنوان �
 
 بعد التأكد من عنوان الوجهة وعدد المحافظ القابلة للتنفيذ وإجمالي رسوم الخدمة اضغط «بدء التجميع». توقّع الأداة وترسل محفظة بعد محفظة، وتعرض الصفحة نتيجة كل محفظة بعد الانتهاء.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="بدء التجميع"><figcaption><p>المربع الأحمر: راجع الرسوم أعلاه ثم اضغط «بدء التجميع»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="بدء التجميع"><figcaption><p>المربع الأحمر: راجع الرسوم أعلاه ثم اضغط «بدء التجميع»</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

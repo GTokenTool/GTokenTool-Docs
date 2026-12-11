@@ -22,11 +22,11 @@ Enlace: [https://sol.gtokentool.com/zh-CN/presale](https://sol.gtokentool.com/zh
 
 Entra en la página, pulsa «`Connect`» arriba a la derecha, conecta el monedero y elige el nodo Main. La demostración usa la red de prueba.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>Conecta el monedero y elige la red</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>Conecta el monedero y elige la red</p></figcaption></figure>
 
 ### 2. Rellena los parámetros
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>Rellena los parámetros</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>Rellena los parámetros</p></figcaption></figure>
 
 **Nombre:** el nombre del tema que vas a crear.
 
@@ -44,7 +44,7 @@ Entra en la página, pulsa «`Connect`» arriba a la derecha, conecta el moneder
 
 ### 3. Pulsa «Confirmar» y crea
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>Primera confirmación en el monedero</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt=""><figcaption><p>Primera confirmación en el monedero</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>Segunda confirmación</p></figcaption></figure>
 

@@ -23,13 +23,13 @@ description: "بِع عملات مجمع PancakeSwap V2 من عدة عناوين
 
 هذه الصفحة لا تحتاج ربط محفظة: تُضاف المحافظ لاحقًا باستيراد المفاتيح الخاصة أو بتوليدها مباشرة.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة واختر SWAP(V2)
 
 أدخل عنوان عقد العملة، وتأكد من صحة الاسم والرمز وعدد الخانات العشرية الظاهرة أسفله، ثم اضغط **SWAP(V2)** في «اختيار DEX».
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>اختيار SWAP(V2) وإدخال عنوان العملة وعملة المجمع الأساسية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>اختيار SWAP(V2) وإدخال عنوان العملة وعملة المجمع الأساسية</p></figcaption></figure>
 
 ### 3. اختر عملة المجمع الأساسية
 
@@ -50,7 +50,7 @@ description: "بِع عملات مجمع PancakeSwap V2 من عدة عناوين
 
 يُترك لكل محفظة 0.001 BNB على الأقل للغاز.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>إدارة المحافظ: استيراد مفاتيح خاصة أو توليد محافظ جديدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>إدارة المحافظ: استيراد مفاتيح خاصة أو توليد محافظ جديدة</p></figcaption></figure>
 
 ### 6. أدخل كمية البيع في كل صف
 
@@ -60,7 +60,7 @@ description: "بِع عملات مجمع PancakeSwap V2 من عدة عناوين
 * لبيع كل الكمية اضغط «الحد الأقصى» في الصف؛
 * يجب ملء كل صف، ويُنبّهك النظام إلى الصف الفارغ.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>ثلاث محافظ بكميات بيع مستقلة، ورسوم الخدمة مجمّعة بالسعر المتدرج</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>ثلاث محافظ بكميات بيع مستقلة، ورسوم الخدمة مجمّعة بالسعر المتدرج</p></figcaption></figure>
 
 ### 7. اضغط «بيع بنقرة»
 
@@ -68,7 +68,7 @@ description: "بِع عملات مجمع PancakeSwap V2 من عدة عناوين
 
 بعد النجاح تظهر «الحالة» على **تم التأكيد على السلسلة**، وتُعرض أسفلها الموافقة والبيع لكل محفظة ورسوم الخدمة التي دفعتها المحفظة الأولى، ويمكن الضغط على «مستكشف الكتل» لعرض الهاش.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>نجاح البيع: الموافقة والبيع ورسوم الخدمة كلها مؤكدة على السلسلة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>نجاح البيع: الموافقة والبيع ورسوم الخدمة كلها مؤكدة على السلسلة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

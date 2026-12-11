@@ -28,7 +28,7 @@ Sui Wallet — официальный кошелёк Sui, который теп�
 
 После установки откройте кошелёк на панели расширений в правом верхнем углу браузера:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Приветственная страница кошелька Slush"><figcaption><p>Приветственная страница Slush (бывший Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Приветственная страница кошелька Slush"><figcaption><p>Приветственная страница Slush (бывший Sui Wallet)</p></figcaption></figure>
 
 ### 2. Создайте или импортируйте аккаунт
 
@@ -39,7 +39,7 @@ Sui Wallet — официальный кошелёк Sui, который теп�
 * **Private key**: импорт существующего аккаунта по приватному ключу
 * **Ledger**: подключение аппаратного кошелька
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Выбор способа создания аккаунта"><figcaption><p>Выбор способа создания аккаунта: соцвход / фраза из 12 слов / приватный ключ / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Выбор способа создания аккаунта"><figcaption><p>Выбор способа создания аккаунта: соцвход / фраза из 12 слов / приватный ключ / Ledger</p></figcaption></figure>
 
 ### 3. Сохраните сид-фразу и задайте пароль
 
@@ -73,9 +73,9 @@ Sui Wallet — официальный кошелёк Sui, который теп�
 * Создание аккаунта на телефоне такое же, как в расширении: выберите «Passphrase», чтобы создать или импортировать аккаунт из 12 слов (также доступны соцвход и импорт по приватному ключу), сохраните сид-фразу и задайте пароль.
 * Для разработчиков переключение Mainnet / Testnet / Devnet — в «Profile → Network»; тестовые SUI берутся в официальном кране Sui: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Приветственная страница мобильной Slush"><figcaption><p>Мобильная Slush: приветственная страница</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Приветственная страница мобильной Slush"><figcaption><p>Мобильная Slush: приветственная страница</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Создание аккаунта в мобильной Slush"><figcaption><p>Мобильная Slush: выбор способа создания аккаунта</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Создание аккаунта в мобильной Slush"><figcaption><p>Мобильная Slush: выбор способа создания аккаунта</p></figcaption></figure>
 
 ## Результат и важные замечания
 

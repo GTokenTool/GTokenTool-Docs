@@ -22,7 +22,7 @@ description: "اختر Orca في صفحة إنشاء السيولة الموحّ
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="صفحة CreatePool لمنصة Orca فارغة"><figcaption><p>إنشاء مجمع سيولة · Orca (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="صفحة CreatePool لمنصة Orca فارغة"><figcaption><p>إنشاء مجمع سيولة · Orca (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر تبويب المنصة «Orca»
 

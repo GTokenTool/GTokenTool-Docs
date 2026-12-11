@@ -18,7 +18,7 @@ El TON de la red de prueba solo sirve para probar emisión, envío en lote y otr
 
 Entra en [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) y pulsa «`Enviar mensaje`».
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Pulsa iniciar en Telegram
 

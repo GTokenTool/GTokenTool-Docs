@@ -23,17 +23,17 @@ Bu sayfa, **Raydium’un resmi eski likidite arayüzünde** (genellikle V2 / sta
 
 1. Market ID’yi hazırladıktan sonra Raydium’un likidite sayfalarını açın (resmi alan adı ve girişler değişebilir; [raydium.io](https://raydium.io) üzerindeki güncel menüyü esas alın; eski dokümanlarda sıkça `v2.raydium.io/pools` geçer). Market ID’yi zamanında kaydetmediyseniz Solana tarayıcısında oluşturma hash’ini arayıp işlem detaylarında bulabilirsiniz:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Cüzdanı bağlayın → havuz oluşturun → OpenBook market ID’sini girin.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. İki tarafın miktarını ve açılış zamanını ayarlayın → başlatmayı onaylayın. Genellikle cüzdanda **birden fazla** işlemi onaylamanız gerekir; eksik imza başarısızlığa yol açar.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. AMM / havuz ID’sini kaydedin. Açılış zamanı gelmediyse arayüzde pozisyon bir süre görünmeyebilir.
 
@@ -41,13 +41,13 @@ Bu sayfa, **Raydium’un resmi eski likidite arayüzünde** (genellikle V2 / sta
 
 1. Raydium’daki "Likidite / Portfolio" bölümünde pozisyonunuzu bulun.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Kaldırma seçeneğini seçin, LP miktarını veya oranını girin (MAX tümü anlamına gelir) → cüzdanda onaylayın.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 GTokenTool’un [Likidite kaldırma](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) aracını da kullanabilirsiniz (hizmet ücreti **0.005 SOL**).
 

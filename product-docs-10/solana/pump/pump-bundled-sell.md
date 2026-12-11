@@ -25,13 +25,13 @@ description: "Birden fazla cüzdanın pump.fun pozisyonlarını aynı blokta top
 
 Sayfa başlığı “Çok cüzdanlı toplu satış”. **Connect** ile cüzdanı bağlayın ve **Solana Mainnet**’i doğrulayın. Bu sayfada DEX / havuz türü açılır listesi yok; üst çubuktaki PUMP / SEL gibi etiketler statik işaretlerdir.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Çok cüzdanlı toplu satış sayfası, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: token adresi, cüzdan listesi ve hızlandırma bahşişi; işlem düğmesi Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Çok cüzdanlı toplu satış sayfası, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: token adresi, cüzdan listesi ve hızlandırma bahşişi; işlem düğmesi Connect</p></figcaption></figure>
 
 ### 2. Token adresini girin
 
 “01 Token adresi” bölümünde “lütfen token adresini seçin veya girin” ipucuna göre satılacak tokenı girin.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Token adresi boş giriş"><figcaption><p>Token adresi alanında satılacak tokenı seçin veya girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Token adresi boş giriş"><figcaption><p>Token adresi alanında satılacak tokenı seçin veya girin</p></figcaption></figure>
 
 ### 3. Satış cüzdanlarını içe aktarın
 
@@ -41,7 +41,7 @@ Sayfa başlığı “Çok cüzdanlı toplu satış”. **Connect** ile cüzdanı
 Yalnızca resmi sayfadaki içe aktarma girişinden işlem yapın; özel anahtarları kimseye göndermeyin veya sohbete yapıştırmayın. İçe aktardıktan sonra önce “Cüzdanları yenile”ye tıklayıp bakiyeyi kontrol etmeniz, sonra devam etmeniz önerilir.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Cüzdan listesi boş durumu"><figcaption><p>Cüzdan listesi boşken “Cüzdanı içe aktar”a tıklayarak ekleyin; cüzdanları yenile, tümünü sil, transfer ve topla kullanılabilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Cüzdan listesi boş durumu"><figcaption><p>Cüzdan listesi boşken “Cüzdanı içe aktar”a tıklayarak ekleyin; cüzdanları yenile, tümünü sil, transfer ve topla kullanılabilir</p></figcaption></figure>
 
 ### 4. Ücretleri kontrol edip bahşişi ayarlayın
 
@@ -55,7 +55,7 @@ Cüzdan listesindeki ücret açıklaması şöyle:
 
 Sayfa başındaki tanıtım ve kılavuzun “ücreti kim öder” satırı ayrıca şunu yazıyor: hizmet ücretini ilk adres öder, **Jito bahşişini son adres öder**. Bu, formdaki “bahşiş de ilk cüzdandan kesilir” ifadesiyle çelişiyor. İki açıklamayı birlikte okuyun ve göndermeden önce sayfada yazan metni esas alın.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Ücret açıklaması ve hızlandırma bahşişi"><figcaption><p>Hizmet ücreti, bahşiş ve ağ ücreti açıklamalarını kontrol edip hızlandırma bahşişi kademesini seçin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Ücret açıklaması ve hızlandırma bahşişi"><figcaption><p>Hizmet ücreti, bahşiş ve ağ ücreti açıklamalarını kontrol edip hızlandırma bahşişi kademesini seçin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

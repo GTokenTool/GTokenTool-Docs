@@ -22,11 +22,11 @@ IDO बनाते समय समय, कोटा, रेट और रे�
 
 [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क चुनें। डिप्लॉयमेंट शुल्क और प्लेटफ़ॉर्म शुल्क दोनों मौजूदा नेटवर्क के हिसाब से दिखते हैं।
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>IDO के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>IDO के पैरामीटर भरें</p></figcaption></figure>
 
 ### 2. शुरू और ख़त्म होने का समय सेट करें
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>सब्सक्रिप्शन शुरू और बंद होने का समय सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>सब्सक्रिप्शन शुरू और बंद होने का समय सेट करें</p></figcaption></figure>
 
 * **शुरू होने का समय**: इस समय के बाद ही उपयोगकर्ता सब्सक्राइब कर सकता है।
 * **ख़त्म होने का समय**: शुरू होने के समय के बाद का होना चाहिए।
@@ -35,7 +35,7 @@ IDO बनाते समय समय, कोटा, रेट और रे�
 
 ### 3. उपयोगकर्ता क्या देगा और किस रेट पर बदलेगा, यह चुनें
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>भुगतान की करेंसी और एक्सचेंज रेट चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>भुगतान की करेंसी और एक्सचेंज रेट चुनें</p></figcaption></figure>
 
 * **उपयोगकर्ता कौन सी करेंसी देगा (सब्सक्रिप्शन करेंसी)**: यह तय करता है कि उपयोगकर्ता किससे खरीदेगा — BNB चुन सकते हैं, या कोई भी ERC-20 पता भर सकते हैं। यह वह प्रोजेक्ट टोकन नहीं है जो उपयोगकर्ता को आख़िर में मिलेगा।
 * **सबसे कम खरीद / सबसे ज़्यादा खरीद**: एक पते का सबसे कम और सबसे ज़्यादा निवेश। खाली छोड़ने का मतलब कोई सीमा नहीं।
@@ -51,7 +51,7 @@ IDO बनाते समय समय, कोटा, रेट और रे�
 * **भुगतान की करेंसी में तुरंत दें**: उपयोगकर्ता के सब्सक्राइब करते ही रेफ़रल रिवॉर्ड भाग लेने वाली करेंसी में सीधे रेफ़रर को भेज दिया जाता है, तुरंत खाते में।
 * **प्रोजेक्ट टोकन में दें**: रिवॉर्ड को प्रोजेक्ट टोकन में बदलकर उपयोगकर्ता के अपने हिस्से के साथ लिया जाता है। यह विकल्प चुनने पर पहले कंसोल में प्रोजेक्ट टोकन बाइंड करके पहले से जमा करना होगा।
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>रेफ़रल रिवॉर्ड का ढाँचा सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>रेफ़रल रिवॉर्ड का ढाँचा सेट करें</p></figcaption></figure>
 
 ### 5. vanity पता (वैकल्पिक)
 
@@ -59,7 +59,7 @@ IDO बनाते समय समय, कोटा, रेट और रे�
 
 ### 6. प्रोजेक्ट वेबसाइट का टेम्प्लेट चुनें
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>प्रोजेक्ट वेबसाइट का टेम्प्लेट चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>प्रोजेक्ट वेबसाइट का टेम्प्लेट चुनें</p></figcaption></figure>
 
 बनाते समय इस IDO राउंड के लिए एक प्रोजेक्ट वेबसाइट टेम्प्लेट चुना जा सकता है, और बनाने के बाद कंसोल डिफ़ॉल्ट रूप से वही इस्तेमाल करता है:
 
@@ -69,7 +69,7 @@ IDO बनाते समय समय, कोटा, रेट और रे�
 * **#4 शांत क्रम**: चावल-काग़ज़ जैसी शांत भावना, पूरी चौड़ाई का पोस्टर और दाईं ओर सब्सक्रिप्शन कार्ड।
 * **#5 विज़न**: क्रीम काग़ज़ जैसी बनावट, स्क्रॉल पर खुलता दृश्य और दाईं ओर सब्सक्रिप्शन पैनल।
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>प्रोजेक्ट वेबसाइट का टेम्प्लेट चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>प्रोजेक्ट वेबसाइट का टेम्प्लेट चुनें</p></figcaption></figure>
 
 ### 7. शुल्क मिलाएँ और बनाएँ
 
@@ -77,7 +77,7 @@ IDO बनाते समय समय, कोटा, रेट और रे�
 
 बनने के बाद पेज इस IDO राउंड को एक अस्थायी डोमेन देता है, जिसे सीधे खोलकर प्रोजेक्ट की वेबसाइट देखी जा सकती है।
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>शुल्क मिलाकर IDO बनाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>शुल्क मिलाकर IDO बनाएँ</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

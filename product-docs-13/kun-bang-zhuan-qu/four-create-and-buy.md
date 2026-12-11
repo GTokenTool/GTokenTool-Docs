@@ -32,7 +32,7 @@ description: "Four.meme पर टोकन बनाते ही कई वॉ
 
 Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चलता है; पेज के ऊपर «सिर्फ़ BNB Chain» का संकेत दिखे तो पहले नेटवर्क बदलें।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four ज़ोन: Four.meme टोकन बनाएँ और कई वॉलेट से एक ही ब्लॉक में पहली खरीद करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Four ज़ोन: Four.meme टोकन बनाएँ और कई वॉलेट से एक ही ब्लॉक में पहली खरीद करें</p></figcaption></figure>
 
 ### 2. टोकन की जानकारी भरें और Logo अपलोड करें
 
@@ -44,7 +44,7 @@ Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चल�
 * **विवरण**: टोकन के बारे में एक वाक्य।
 * **आधिकारिक वेबसाइट / X / Telegram**: वैकल्पिक, भरने पर ये टोकन बनाने के पैरामीटर में चले जाते हैं।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>टोकन की जानकारी भरें, Logo अपलोड करें, सोशल लिंक वैकल्पिक हैं</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>टोकन की जानकारी भरें, Logo अपलोड करें, सोशल लिंक वैकल्पिक हैं</p></figcaption></figure>
 
 ### 3. बेस टोकन चुनें
 
@@ -52,7 +52,7 @@ Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चल�
 
 दाईं ओर इस पूल की कुल फ़ंडरेज़िंग राशि, पहला स्तर और कीमत की सीढ़ी दिखती है; हर पूल के पैरामीटर अलग होते हैं, पेज पर दिखने वाली जानकारी ही मान्य है।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>बेस टोकन चुनें, दाईं ओर कुल फ़ंडरेज़िंग और कीमत की सीढ़ी दिखती है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>बेस टोकन चुनें, दाईं ओर कुल फ़ंडरेज़िंग और कीमत की सीढ़ी दिखती है</p></figcaption></figure>
 
 ### 4. टैक्स सेट करें (वैकल्पिक)
 
@@ -65,7 +65,7 @@ Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चल�
 
 पेज पर तुरंत «मौजूदा कुल x%» दिखता है; सिर्फ़ 100% होने पर ही सबमिट हो सकता है।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>टैक्स चालू करने पर चारों हिस्सों का जोड़ 100% होना चाहिए</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>टैक्स चालू करने पर चारों हिस्सों का जोड़ 100% होना चाहिए</p></figcaption></figure>
 
 ### 5. वॉलेट इम्पोर्ट करें या जनरेट करें
 
@@ -81,7 +81,7 @@ Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चल�
 * हर वॉलेट में खरीद की गैस के लिए लगभग 0.001 BNB छोड़ें;
 * प्राइवेट की सिर्फ़ लोकल सिग्निंग में लगती है, अपलोड या डिस्क पर सेव नहीं होती; इस्तेमाल के बाद वॉलेट बदल दें।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>वॉलेट मैनेज: प्राइवेट की इम्पोर्ट करें या सीधे नया वॉलेट जनरेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>वॉलेट मैनेज: प्राइवेट की इम्पोर्ट करें या सीधे नया वॉलेट जनरेट करें</p></figcaption></figure>
 
 ### 6. हर वॉलेट की खरीद राशि सेट करें
 
@@ -89,7 +89,7 @@ Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चल�
 
 पेज «कुल खरीद» और सेवा शुल्क का जोड़ दिखाता है। 3 वॉलेट के उदाहरण में कुल **5 ट्रांज़ैक्शन** जाएँगे: टोकन बनाना + सेवा शुल्क + 3 खरीद।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>3 वॉलेट जनरेट करें और हर पंक्ति में खरीद राशि भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>3 वॉलेट जनरेट करें और हर पंक्ति में खरीद राशि भरें</p></figcaption></figure>
 
 ### 7. «बनाएँ और पहली खरीद करें» पर क्लिक करें
 
@@ -104,9 +104,9 @@ Four ज़ोन सिर्फ़ BNB Chain मेननेट पर चल�
 
 सफल होने पर नीचे इस बार बने **टोकन कॉन्ट्रैक्ट पता** दिखता है; उसे सीधे कॉपी कर सकते हैं, या «मार्केट कैप बॉट पर जाएँ» पर क्लिक करके इसी पते के साथ आगे काम कर सकते हैं।
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>सेवा शुल्क और कुल खरीद जाँचें, फिर «बनाएँ और पहली खरीद करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>सेवा शुल्क और कुल खरीद जाँचें, फिर «बनाएँ और पहली खरीद करें» पर क्लिक करें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>टोकन बन गया: पता और पूरे हुए चरण दिख रहे हैं</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>टोकन बन गया: पता और पूरे हुए चरण दिख रहे हैं</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

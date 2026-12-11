@@ -19,51 +19,51 @@ SushiSwap ist ein dezentraler Exchange auf Basis eines Automated Market Makers (
 
 Öffne [https://www.sushi.com/pools](https://www.sushi.com/pools), klicke auf `Create Position` und verbinde die Wallet.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>SushiSwap-Pools öffnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>SushiSwap-Pools öffnen</p></figcaption></figure>
 
 ### 2. Netzwerk und Handelspaar wählen
 
 Prüfe das Netzwerk oben rechts und wähle dann die beiden Token, für die du Liquidität stellst.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Netzwerk und Handelspaar wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Netzwerk und Handelspaar wählen</p></figcaption></figure>
 
 ### 3. Gebühren und Preisbereich wählen
 
 Wähle die Gebührenstufe passend zum Asset-Typ und setze den Preisbereich.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Gebührenstufe und Bereich wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Gebührenstufe und Bereich wählen</p></figcaption></figure>
 
 ### 4. Menge eingeben und autorisieren
 
 Trage die Mengen beider Seiten ein und führe die Freigabe wie auf der Seite angezeigt durch.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Menge eingeben und autorisieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Menge eingeben und autorisieren</p></figcaption></figure>
 
 ### 5. Vorschau und Bestätigung
 
 Klicke auf `Preview`, um die Details zu prüfen.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Vorschau</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Vorschau</p></figcaption></figure>
 
 Danach `Add Liquidity` und in der Wallet bestätigen. Die LP-Token landen in deiner Wallet.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Liquidität hinzufügen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Liquidität hinzufügen</p></figcaption></figure>
 
 ### 6. Liquidität zurückziehen
 
 Klicke auf `Pools` → `My Positions`, suche die Position und öffne sie.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Meine Positionen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Meine Positionen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Positionsdetails</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Positionsdetails</p></figcaption></figure>
 
 Klicke auf `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Liquidität verringern</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Liquidität verringern</p></figcaption></figure>
 
 Trage die Menge ein, klicke `Remove` und bestätige in der Wallet.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Zurückziehen bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Zurückziehen bestätigen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

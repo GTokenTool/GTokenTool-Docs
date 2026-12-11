@@ -27,7 +27,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https
 
 Pastikan kanan atas Mandarin dan **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Halaman generator alamat vanity"><figcaption><p>Generator alamat vanity (Base58, 58 karakter)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Halaman generator alamat vanity"><figcaption><p>Generator alamat vanity (Base58, 58 karakter)</p></figcaption></figure>
 
 ### 2. Isi awalan, akhiran, dan opsi
 
@@ -35,9 +35,9 @@ Pastikan kanan atas Mandarin dan **Solana Mainnet**.
 * **Peka huruf besar/kecil**: default "Tidak"; jika butuh presisi besar/kecil, ubah ke "Ya".
 * **Jumlah thread**: pilihan 1 / 4 / 8 / 16, default 1. Jika performa mesin memungkinkan, tingkatkan untuk mempercepat collision.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Awalan dan akhiran"><figcaption><p>Isi awalan dan akhiran vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Awalan dan akhiran"><figcaption><p>Isi awalan dan akhiran vanity</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Mengaktifkan peka huruf besar/kecil"><figcaption><p>Setel "Peka huruf besar/kecil" ke "Ya"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Mengaktifkan peka huruf besar/kecil"><figcaption><p>Setel "Peka huruf besar/kecil" ke "Ya"</p></figcaption></figure>
 
 {% hint style="warning" %}
 Jangan memakai karakter terlarang Base58: `0`, `O`, `I`, `l`. Jumlah karakter kustom yang terlalu panjang bisa membuat tidak ditemukan dalam waktu lama.
@@ -47,7 +47,7 @@ Jangan memakai karakter terlarang Base58: `0`, `O`, `I`, `l`. Jumlah karakter ku
 
 Klik "Buat"; halaman menampilkan jumlah yang sudah dibuat, kecepatan, tingkat kesulitan, dan perkiraan waktu. Setelah ditemukan, **segera simpan private key**, lalu impor ke Phantom atau dompet lain. Klik "Berhenti" jika perlu menghentikan.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Buat dan berhenti"><figcaption><p>Jumlah thread dan "Buat / Berhenti"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Buat dan berhenti"><figcaption><p>Jumlah thread dan "Buat / Berhenti"</p></figcaption></figure>
 
 {% hint style="danger" %}
 Private key setara kendali aset. Cadangkan offline, jangan menangkap layar dan mengirim ke aplikasi chat; jika hilang tidak bisa dipulihkan. Alamat vanity lebih mencolok, sehingga perlu dijaga lebih ketat.

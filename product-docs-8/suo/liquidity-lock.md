@@ -28,9 +28,9 @@ Ouvrez [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com
 
 Si vous arrivez par l’entrée Liquidité de la console du token, l’adresse des jetons LP du pool en cours est préremplie : vous pouvez passer directement à l’étape 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Choisir Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Choisir Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Choisir la paire et résoudre l’adresse des jetons LP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Choisir la paire et résoudre l’adresse des jetons LP</p></figcaption></figure>
 
 ### 2. Résoudre l’adresse des jetons LP
 
@@ -46,7 +46,7 @@ Vous pouvez aussi passer en mode manuel et saisir directement l’adresse du con
 * **Date de déverrouillage** : obligatoirement dans le futur.
 * **Nom du verrou** : inscrit dans le contrat, facultatif, par exemple « Liquidité verrouillée 2 ans ».
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Choisir la paire, résoudre l’adresse LP et renseigner les paramètres de verrouillage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Choisir la paire, résoudre l’adresse LP et renseigner les paramètres de verrouillage</p></figcaption></figure>
 
 ### 4. Envoyer
 
@@ -54,7 +54,7 @@ Le premier verrouillage nécessite d’approuver les jetons LP auprès du contra
 
 Cliquez sur `Confirmer le verrouillage de la liquidité` et effectuez l’approbation puis la transaction de verrouillage dans le portefeuille. En cas de succès, le verrou LP apparaît dans [Mes verrouillages](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Après vérification, cliquer sur « Envoyer », puis approuver et verrouiller dans le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Après vérification, cliquer sur « Envoyer », puis approuver et verrouiller dans le portefeuille</p></figcaption></figure>
 
 ## Résultat et points importants
 
@@ -63,7 +63,7 @@ Cliquez sur `Confirmer le verrouillage de la liquidité` et effectuez l’approb
 * Avant l’échéance, vous pouvez `Prolonger le verrou` ou `Ajouter des tokens` ; le contrat ne permet pas de réduire la quantité verrouillée.
 * Le verrouillage n’affecte pas les échanges : les utilisateurs peuvent toujours acheter et vendre, seule la liquidité verrouillée ne peut pas être retirée avant le déverrouillage.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Après la création, le verrou est visible dans « Mes verrouillages »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Après la création, le verrou est visible dans « Mes verrouillages »</p></figcaption></figure>
 
 ## Questions fréquentes
 

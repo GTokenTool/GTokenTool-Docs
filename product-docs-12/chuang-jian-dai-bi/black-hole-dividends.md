@@ -26,15 +26,15 @@ Het dividend hangt af van echt handelsvolume en van gebruikers die zelf burnen: 
 
 Open de aanmaakpagina [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), kies in het netwerkmenu bovenaan een netwerk en klik rechtsboven op «Wallet verbinden». Kies **Injected** (een wallet als browserextensie, zoals MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Kies «zwart gat»-dividend en vul de basisgegevens in
 
 Klik in «Tokentype kiezen» op **«Zwart gat»-dividend** en vul de tokennaam, het symbool, de decimalen, de totale voorraad en het adres van het marketingwallet in.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Kies «zwart gat»-dividend en vul de basisgegevens in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Kies «zwart gat»-dividend en vul de basisgegevens in</p></figcaption></figure>
 
 ### 3. Vul het handelspaar en het dividend in
 
@@ -50,13 +50,13 @@ Onder «Functieopties» zet je naar behoefte schakelaars aan; elke schakelaar kl
 * **Kosten bij overdrachten**: ook overboekingen tussen wallets worden belast (standaard worden alleen aan- en verkopen op een DEX belast).
 * **Doorverwijzingsbonus**: een gebruiker stuurt 1 stuk van dit token naar een adres hoger in de keten om zich te koppelen en ontvangt per niveau een bonus.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Kies het handelspaar en het dividendtoken en zet naar behoefte functieopties aan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Kies het handelspaar en het dividendtoken en zet naar behoefte functieopties aan</p></figcaption></figure>
 
 ### 4. Controleer de kosten en deploy
 
 Scroll naar het onderdeel «Deployen» en controleer dat de servicekosten **0.01 BNB** zijn; de netwerkkosten van je wallet komen erbij. Klik op «Token maken», controleer in je wallet netwerk, platformkosten en gas, en wacht na het bevestigen tot de transactie on-chain staat.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
 
 ### 5. Na de deployment
 

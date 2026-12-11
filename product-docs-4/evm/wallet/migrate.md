@@ -20,7 +20,7 @@ La migración mueve los tokens y la moneda nativa de los monederos antiguos a un
 
 En «Claves privadas de los monederos de origen» escribe una por línea; en «Dirección de destino», la del monedero nuevo. Las direcciones copiadas de la página de retirada de Binance, sin `0x`, también se pueden pegar.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Indica las claves de origen y la dirección de destino</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Indica las claves de origen y la dirección de destino</p></figcaption></figure>
 
 ### 2. Activa el adelanto de gas si hace falta
 
@@ -35,7 +35,7 @@ Si los monederos de origen solo tienen tokens y no moneda nativa para el gas, ac
 
 Pulsa «Escanear activos» y la página lista los tokens, saldos, decimales y comisión.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Revisa la lista de activos tras el escaneo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Revisa la lista de activos tras el escaneo</p></figcaption></figure>
 
 ### 4. Revisa la lista y migra
 

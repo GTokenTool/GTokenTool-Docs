@@ -20,7 +20,7 @@ description: "कई पुराने वॉलेट के नेटिव �
 
 «स्रोत वॉलेट की प्राइवेट की» में हर पंक्ति में एक प्राइवेट की भरें; «लक्ष्य पता» में नए वॉलेट का पता भरें। Binance के विदड्रॉल पेज से कॉपी किया पता `0x` के बिना भी सीधे पेस्ट हो जाता है।
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>स्रोत वॉलेट की प्राइवेट की और लक्ष्य पता भरें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>स्रोत वॉलेट की प्राइवेट की और लक्ष्य पता भरें</p></figcaption></figure>
 
 ### 2. ज़रूरत हो तो गैस की एडवांस व्यवस्था चालू करें
 
@@ -35,7 +35,7 @@ description: "कई पुराने वॉलेट के नेटिव �
 
 «संपत्ति स्कैन करें» दबाएँ, पेज पर टोकन, बैलेंस, दशमलव स्थान (precision) और सेवा शुल्क की सूची दिखेगी।
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>स्कैन के बाद संपत्ति की सूची मिलाएँ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>स्कैन के बाद संपत्ति की सूची मिलाएँ</p></figcaption></figure>
 
 ### 4. सूची मिलाएँ और माइग्रेट करें
 

@@ -26,9 +26,9 @@ Buka pintu Raydium: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](ht
 
 Pastikan navigasi kiri adalah Raydium, panel kanan "Modul ini · Zona Raydium", dan "Pilih DEX" default Raydium AMM. Klik **Connect** di kanan atas, pastikan jaringan **Solana Mainnet** dan bahasa Mandarin. Tangkapan layar artikel ini adalah status kosong sebelum dompet terhubung.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Masuk manajemen kapitalisasi pasar dari pintu Raydium, DEX default Raydium AMM"><figcaption><p>Judul halaman pintu Raydium tetap Manajemen kapitalisasi pasar; DEX default Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Masuk manajemen kapitalisasi pasar dari pintu Raydium, DEX default Raydium AMM"><figcaption><p>Judul halaman pintu Raydium tetap Manajemen kapitalisasi pasar; DEX default Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Pasangan token; pilihan DEX default Raydium AMM"><figcaption><p>Area pasangan token sama dengan pintu Jupiter; hanya DEX default Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Pasangan token; pilihan DEX default Raydium AMM"><figcaption><p>Area pasangan token sama dengan pintu Jupiter; hanya DEX default Raydium AMM</p></figcaption></figure>
 
 Halaman tidak memiliki RaydiumV2, RaydiumV3, atau kontrol "jenis pool" terpisah. Untuk mengganti pool dalam keluarga Raydium, ubah pilihan di "Pilih DEX" ke Raydium AMM, Raydium CPMM, atau Raydium CLMM. Daftar lengkap 11 item, serta ketidaksesuaian "Raydium Auto" di penjelasan halaman dengan dropdown, ada di [Bot volume Jupiter](jup-volume-bot.md).
 
@@ -40,7 +40,7 @@ Sama seperti tutorial utama: pilih token tujuan dan koin dasar di "Pasangan toke
 
 Tombol di "Log berjalan" juga "Mulai", "Berhenti", "Kosongkan log", "Cari pool likuiditas"; di kanan tampil "Biaya: 0,001 SOL". Setelah klik "Mulai", biarkan halaman ini terbuka; klik "Berhenti" untuk mengakhiri. Artikel ini tidak menyertakan tangkapan hasil eksekusi, dan tidak menekan "Cari pool likuiditas" atau "Jual semua".
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Log berjalan pintu Raydium sama dengan pintu Jupiter; biaya 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Log berjalan pintu Raydium sama dengan pintu Jupiter; biaya 0,001 SOL</p></figcaption></figure>
 
 ## Hasil dan catatan
 

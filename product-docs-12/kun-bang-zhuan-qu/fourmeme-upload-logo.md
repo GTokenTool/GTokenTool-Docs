@@ -31,7 +31,7 @@ Open de [Four-zone](https://www.gtokentool.com/bundle) en plak de link bij «Tok
 
 Controleer of het voorbeeld links goed wordt weergegeven, vul tokennaam, symbool en beschrijving in en rond het aanmaken af volgens [FOUR: token maken met gebundelde aankoop](four-create-and-buy.md).
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>De static.four.meme-link plakken in het veld Logo-URL van de Four-zone</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>De static.four.meme-link plakken in het veld Logo-URL van de Four-zone</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

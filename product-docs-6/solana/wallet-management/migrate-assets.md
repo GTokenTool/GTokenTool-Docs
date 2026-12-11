@@ -23,7 +23,7 @@ description: "Перенос токенов из текущего или имп�
 
 В правом верхнем углу выберите **Solana Mainnet** и нажмите «Connect», чтобы подключить кошелёк.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Перенос активов из одного кошелька"><figcaption><p>Кошелёк-источник: один кошелёк / несколько кошельков</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Перенос активов из одного кошелька"><figcaption><p>Кошелёк-источник: один кошелёк / несколько кошельков</p></figcaption></figure>
 
 ### 2. Один кошелёк: отметьте активы и укажите адрес получения
 
@@ -31,7 +31,7 @@ description: "Перенос токенов из текущего или имп�
 
 В поле «Введите адрес получателя» укажите целевой адрес. Внизу суммируются число выбранных кошельков, количество токенов и предварительная комиссия.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Список токенов"><figcaption><p>Обновление списка, выбор активов и «Включить перенос SOL»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Список токенов"><figcaption><p>Обновление списка, выбор активов и «Включить перенос SOL»</p></figcaption></figure>
 
 ### 3. Несколько кошельков: импорт, затем перенос (необязательно)
 
@@ -42,11 +42,11 @@ description: "Перенос токенов из текущего или имп�
 
 При ручном импорте вставьте приватные ключи по одному в строке или загрузите файл; дубликаты система удалит. Можно также включить «Сохранить в локальный помощник кошелька».
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Режим нескольких кошельков"><figcaption><p>Режим нескольких кошельков: пакетный перенос после импорта</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Режим нескольких кошельков"><figcaption><p>Режим нескольких кошельков: пакетный перенос после импорта</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Меню импорта кошельков"><figcaption><p>Меню импорта: локальный помощник / ручной импорт кошелька</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Меню импорта кошельков"><figcaption><p>Меню импорта: локальный помощник / ручной импорт кошелька</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Окно импорта кошельков"><figcaption><p>Ручной импорт: по одному приватному ключу в строке, можно загрузить файл</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Окно импорта кошельков"><figcaption><p>Ручной импорт: по одному приватному ключу в строке, можно загрузить файл</p></figcaption></figure>
 
 {% hint style="warning" %}
 Приватный ключ используется только локально для подписи. После операций, где он применялся, кошелёк лучше сменить; никогда не вставляйте приватный ключ в недоверенном окружении.
@@ -56,7 +56,7 @@ description: "Перенос токенов из текущего или имп�
 
 Убедившись, что адрес получателя и выбранные активы верны, нажмите кнопку переноса и подтвердите подпись в кошельке. Фактическая комиссия сети может немного отличаться — ориентируйтесь на результат в блокчейне.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Адрес получателя и комиссия"><figcaption><p>Адрес получателя, сводка и комиссия; подпись после Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Адрес получателя и комиссия"><figcaption><p>Адрес получателя, сводка и комиссия; подпись после Connect</p></figcaption></figure>
 
 ## Результаты и замечания
 

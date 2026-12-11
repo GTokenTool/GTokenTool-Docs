@@ -19,19 +19,19 @@ Alat kirim NFT massal GTokenTool adalah alat distribusi on-chain yang efisien un
 
 Buka [Kirim NFT massal](https://gtokentool.com/sendernft?chainId=56), hubungkan dompet, lalu isi alamat kontrak ERC-721 yang akan dikirim.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Isi alamat kontrak NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Isi alamat kontrak NFT</p></figcaption></figure>
 
 ### 2. Otorisasi dan isi alamat penerima
 
 Otorisasi dulu hak transfer kontrak NFT tersebut ke kontrak alat massal (cukup sekali), lalu isi "alamat penerima,TokenID" per baris; satu batch maksimal 200 entri.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Isi alamat penerima dan TokenID</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Isi alamat penerima dan TokenID</p></figcaption></figure>
 
 ### 3. Periksa lalu kirim
 
 Periksa biaya layanan lalu klik kirim dan konfirmasi transaksi di dompet.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Periksa lalu kirim</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Periksa lalu kirim</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -26,7 +26,7 @@ Tokenbeheer: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gto
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Zoek of kies het token
 
@@ -38,7 +38,7 @@ Voer in «Token zoeken» het tokenadres in en klik op «Zoeken», of klik direct
 
 Klik boven aan de pagina op het tabblad «Tokens burnen» en vul bij «Bedrag» in hoeveel tokens je wilt vernietigen.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
 
 ### 4. Klik op «Burnen» en bevestig in je wallet
 

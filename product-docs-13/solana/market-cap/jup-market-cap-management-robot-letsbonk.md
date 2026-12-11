@@ -26,7 +26,7 @@ hidden: true
 
 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) खोलें। बाईं ओर नेविगेशन «मार्केट कैप» है और डिफ़ॉल्ट DEX, PumpFun AMM। [Raydium एंट्री](raydium-volume-bot.md) से भी अंदर जा सकते हैं। ऊपर दाईं ओर **Connect** पर क्लिक करें और पक्का करें कि नेटवर्क **Solana Mainnet** है। इस लेख के सारे स्क्रीनशॉट वॉलेट कनेक्ट न होने की खाली स्थिति के हैं।
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="मार्केट कैप मैनेजमेंट पेज, डिफ़ॉल्ट DEX PumpFun AMM"><figcaption><p>मार्केट कैप मैनेजमेंट पेज खोलें। यह Letsbonk का अलग इंटरफ़ेस नहीं है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="मार्केट कैप मैनेजमेंट पेज, डिफ़ॉल्ट DEX PumpFun AMM"><figcaption><p>मार्केट कैप मैनेजमेंट पेज खोलें। यह Letsbonk का अलग इंटरफ़ेस नहीं है</p></figcaption></figure>
 
 ### 2. «DEX चुनें» में «Bonk» चुनें
 
@@ -34,7 +34,7 @@ hidden: true
 
 «Bonk» चुनने के बाद लक्ष्य टोकन और बेस टोकन चुनें, «वॉलेट सूची» में «वॉलेट इम्पोर्ट करें» पर क्लिक करें, और प्राइस पुश, डंपिंग, वॉल्यूम बढ़ाना या एंटी-सैंडविच वॉल्यूम सेट करें। ये चरण मुख्य ट्यूटोरियल जैसे ही हैं, इसलिए यहाँ दोहराए नहीं गए हैं।
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX चुनें ड्रॉपडाउन में Bonk दिखता है"><figcaption><p>DEX चुनें में «Bonk» चुनें। मेन्यू में Letsbonk नाम नहीं है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX चुनें ड्रॉपडाउन में Bonk दिखता है"><figcaption><p>DEX चुनें में «Bonk» चुनें। मेन्यू में Letsbonk नाम नहीं है</p></figcaption></figure>
 
 ### 3. मार्केट कैप मैनेजमेंट के सामान्य चरणों से शुरू करें
 

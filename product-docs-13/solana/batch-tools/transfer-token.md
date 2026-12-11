@@ -27,7 +27,7 @@ GTokenTool का बैच ट्रांसफ़र टूल **एक ह�
 
 ऊपर दाईं ओर **Solana Mainnet** चुनें और «Connect» पर क्लिक करके वॉलेट कनेक्ट करें। कनेक्ट होने के बाद पुष्टि वाले हिस्से में बैलेंस जैसी जानकारी दिखेगी।
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="बैच ट्रांसफ़र फ़ॉर्म"><figcaption><p>बैच ट्रांसफ़र फ़ॉर्म (भेजने वाली एसेट / प्राप्तकर्ता पते / पुष्टि)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="बैच ट्रांसफ़र फ़ॉर्म"><figcaption><p>बैच ट्रांसफ़र फ़ॉर्म (भेजने वाली एसेट / प्राप्तकर्ता पते / पुष्टि)</p></figcaption></figure>
 
 ### 2. भेजने वाली एसेट चुनें
 
@@ -58,9 +58,9 @@ GTokenTool का बैच ट्रांसफ़र टूल **एक ह�
 * **एक जैसी मात्रा**: सभी पतों पर एक ही मात्रा
 * **रेंज में रैंडम**: न्यूनतम / अधिकतम के बीच हर पते के लिए अलग मात्रा
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="एक जैसी मात्रा अपने आप भरना"><figcaption><p>मात्रा अपने आप भरें: एक जैसी मात्रा</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="एक जैसी मात्रा अपने आप भरना"><figcaption><p>मात्रा अपने आप भरें: एक जैसी मात्रा</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="रेंज में रैंडम मात्रा भरना"><figcaption><p>मात्रा अपने आप भरें: रेंज में रैंडम</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="रेंज में रैंडम मात्रा भरना"><figcaption><p>मात्रा अपने आप भरें: रेंज में रैंडम</p></figcaption></figure>
 
 ### 5. जाँचें और ट्रांज़ैक्शन भेजें
 

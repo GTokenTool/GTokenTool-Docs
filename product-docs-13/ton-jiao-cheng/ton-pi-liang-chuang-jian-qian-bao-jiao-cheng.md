@@ -23,19 +23,19 @@ description: "ब्राउज़र में लोकल रूप से T
 
 इस पेज पर वॉलेट कनेक्ट करने की ज़रूरत नहीं; संख्या भरकर सीधे जनरेट कर सकते हैं।
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="वॉलेट जनरेटर"><figcaption><p>वॉलेट जनरेटर का प्रवेश</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="वॉलेट जनरेटर"><figcaption><p>वॉलेट जनरेटर का प्रवेश</p></figcaption></figure>
 
 ### 2. बनाने की संख्या भरें
 
 «संख्या भरें» में जितने वॉलेट बनाने हैं उतनी संख्या डालें। 500 की कोई सीमा नहीं; संख्या जितनी ज़्यादा, बनने में उतना ज़्यादा समय।
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="बनाने की संख्या भरें"><figcaption><p>इनपुट बॉक्स में संख्या भरें (लाल बॉक्स)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="बनाने की संख्या भरें"><figcaption><p>इनपुट बॉक्स में संख्या भरें (लाल बॉक्स)</p></figcaption></figure>
 
 ### 3. «वॉलेट जनरेट करें» पर क्लिक करें
 
 «वॉलेट जनरेट करें» पर क्लिक करने के बाद पेज «बन रहे हैं x / कुल» और प्रोग्रेस बार दिखाता है; टेबल हर 25 वॉलेट पर अपडेट होती है। बनने के दौरान कभी भी «रोकें» पर क्लिक कर सकते हैं; जो वॉलेट बन चुके हैं वे बने रहते हैं।
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="प्रोग्रेस"><figcaption><p>लाल बॉक्स: प्रोग्रेस और «रोकें» बटन; नीचे बन चुके वॉलेट</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="प्रोग्रेस"><figcaption><p>लाल बॉक्स: प्रोग्रेस और «रोकें» बटन; नीचे बन चुके वॉलेट</p></figcaption></figure>
 
 बनना पूरा होने पर टेबल हर वॉलेट का पता और प्राइवेट की (रिकवरी फ्रेज़) दिखाती है; अगला कदम Excel में एक्सपोर्ट है।
 
@@ -45,7 +45,7 @@ description: "ब्राउज़र में लोकल रूप से T
 
 अगला बैच बनाना है तो पहले मौजूदा बैच एक्सपोर्ट करें; नया बैच मौजूदा टेबल की जगह आता है, पुराने के साथ जुड़ता नहीं।
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Excel एक्सपोर्ट करें"><figcaption><p>लाल बॉक्स: बनना पूरा होने पर «Excel एक्सपोर्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Excel एक्सपोर्ट करें"><figcaption><p>लाल बॉक्स: बनना पूरा होने पर «Excel एक्सपोर्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

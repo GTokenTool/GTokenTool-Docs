@@ -21,19 +21,19 @@ description: "روبوت القيمة السوقية: صناعة حجم تداو
 
 افتح [روبوت القيمة السوقية](https://www.gtokentool.com/bot/robot?chainId=56)، واختر السلسلة من قائمة الشبكة أعلى الصفحة، واضغط «ربط المحفظة» أعلى اليمين، واختر **Injected** (محفظة إضافة في المتصفح مثل MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة واختر المجمع
 
 الصق عنوان عقد العملة في «1 · هدف التداول»، فتُقرأ المجمعات القابلة للتداول تلقائيًا. والعقدة افتراضيًا عقدة المنصة (ولا تُحتسب رسوم على الأعضاء عند استخدام العقد العامة)؛ ويمكن اختيار المجمع «تلقائيًا حسب السيولة» أو «يدويًا».
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>إدخال عنوان العملة واختيار العقدة والمجمع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>إدخال عنوان العملة واختيار العقدة والمجمع</p></figcaption></figure>
 
 ### 3. اختر الاستراتيجية واضبط المعاملات
 
 في «2 · استراتيجية التشغيل» اختر استراتيجية: الشراء، أو البيع، أو صناعة حجم التداول، أو البيع والشراء على التقلبات، أو صناعة الحجم المضادة للاعتراض. ثم اضبط نطاق المبلغ لكل معاملة، والفاصل بين الدفعات، والانزلاق؛ وفي «إعدادات متقدمة» يمكن ضبط السعر المستهدف وتوزيع المحافظ.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>اختر الاستراتيجية واضبط المبلغ والفاصل والانزلاق</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>اختر الاستراتيجية واضبط المبلغ والفاصل والانزلاق</p></figcaption></figure>
 
 ### 4. جهّز المحافظ وابدأ التشغيل
 
@@ -41,9 +41,9 @@ description: "روبوت القيمة السوقية: صناعة حجم تداو
 
 اختر طريقة التنفيذ «آمنة» أو «سريعة»، واضبط عدد المحافظ في كل جولة. وفي أول تشغيل يُنصح بمحفظة واحدة في الجولة وتجربة بمبلغ صغير، وبعد التأكد من صحة التنفيذ في السجل وأسباب الفشل يمكن التوسّع.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>محافظ الروبوت: توليد محافظ مجمّعة أو استيرادها</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>محافظ الروبوت: توليد محافظ مجمّعة أو استيرادها</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>اضبط طريقة التنفيذ وعدد المحافظ في الجولة وابدأ التشغيل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>اضبط طريقة التنفيذ وعدد المحافظ في الجولة وابدأ التشغيل</p></figcaption></figure>
 
 ### 5. تابع سجل التشغيل وأوقف
 

@@ -22,7 +22,7 @@ Buka halaman bakar token GTokenTool: [https://sol.gtokentool.com/zh-CN/Token/man
 
 Klik hubungkan dompet di kanan atas, pilih Phantom, dan pilih node jaringan **Main** (mainnet). Gambar memakai testnet; untuk operasi nyata pilih Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
 
 ### 2. Masukkan token yang akan dibakar
 

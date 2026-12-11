@@ -21,19 +21,19 @@ description: "मार्केट कैप बॉट: अपने बल्�
 
 [मार्केट कैप बॉट](https://www.gtokentool.com/bot/robot?chainId=56) खोलें, ऊपर के नेटवर्क मेन्यू से चेन चुनें, ऊपर दाईं ओर «वॉलेट कनेक्ट करें» दबाएँ और **Injected** चुनें (ब्राउज़र एक्सटेंशन वॉलेट, जैसे MetaMask)।
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. टोकन का पता भरें और पूल चुनें
 
 «1 · ट्रेडिंग का टोकन» में टोकन का कॉन्ट्रैक्ट पता पेस्ट करें, पैनल अपने आप उन पूल को पढ़ लेता है जिन पर ट्रेडिंग हो सकती है। नोड डिफ़ॉल्ट रूप से प्लेटफ़ॉर्म का नोड है (सदस्यता वालों के लिए पब्लिक नोड का कोई शुल्क नहीं); पूल «लिक्विडिटी के हिसाब से अपने आप» या «हाथ से चुनें» में से चुना जा सकता है।
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>टोकन का पता भरें, नोड और पूल चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>टोकन का पता भरें, नोड और पूल चुनें</p></figcaption></figure>
 
 ### 3. रणनीति चुनें और पैरामीटर सेट करें
 
 «2 · रन रणनीति» में एक रणनीति चुनें: खरीदना, बेचना, वॉल्यूम बढ़ाना, सस्ते में खरीद-महँगे में बेचना, या सैंडविच-से-बचाव वाला वॉल्यूम। फिर हर ट्रांज़ैक्शन की रकम का दायरा, हर बैच के बीच का अंतराल और स्लिपेज सेट करें; «एडवांस सेटिंग» में लक्ष्य कीमत और वॉलेट का बँटवारा तय किया जा सकता है।
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>रणनीति चुनें, रकम, अंतराल और स्लिपेज सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>रणनीति चुनें, रकम, अंतराल और स्लिपेज सेट करें</p></figcaption></figure>
 
 ### 4. वॉलेट तैयार करें और चलाना शुरू करें
 
@@ -41,9 +41,9 @@ description: "मार्केट कैप बॉट: अपने बल्�
 
 चलाने का तरीका «सुरक्षित» या «तेज़» चुनें और हर राउंड में कितने वॉलेट चलेंगे यह सेट करें। पहली बार चलाते समय हर राउंड में 1 वॉलेट और छोटी रकम से टेस्ट करें; लॉग में ट्रेड और नाकामी की वजह ठीक दिखने के बाद ही रकम बढ़ाएँ।
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>बॉट वॉलेट: बल्क में वॉलेट जनरेट करें या इम्पोर्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>बॉट वॉलेट: बल्क में वॉलेट जनरेट करें या इम्पोर्ट करें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>चलाने का तरीका और हर राउंड के वॉलेट सेट करें, फिर चलाना शुरू करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>चलाने का तरीका और हर राउंड के वॉलेट सेट करें, फिर चलाना शुरू करें</p></figcaption></figure>
 
 ### 5. रन रिकॉर्ड देखें और रोकें
 

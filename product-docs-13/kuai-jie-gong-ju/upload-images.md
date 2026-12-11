@@ -15,13 +15,13 @@ description: "बल्क इमेज अपलोड: एक साथ कई
 
 [बल्क इमेज अपलोड](https://gtokentool.com/tool/upload?chainId=56) खोलें, अपलोड पर क्लिक करके लोकल इमेज चुनें; सामान्य इमेज फ़ॉर्मैट समर्थित हैं।
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>बल्क इमेज अपलोड टूल</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>बल्क इमेज अपलोड टूल</p></figcaption></figure>
 
 ### 2. अपलोड करें और लिंक कॉपी करें
 
 इमेज अपलोड होने के बाद ऐसे लिंक मिलते हैं जो सीधे कॉन्ट्रैक्ट में डाले जा सकते हैं; एक-एक करके कॉपी करके इस्तेमाल करें।
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>अपलोड पूरा होने पर इमेज लिंक कॉपी करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>अपलोड पूरा होने पर इमेज लिंक कॉपी करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

@@ -25,13 +25,13 @@ Open: [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokent
 
 De paginatitel is “Microtrading”. Klik op **Connect** om je wallet te verbinden.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Volledige microtradingpagina zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: token, walletlijst, instellingen en een leeg uitvoerlog</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Volledige microtradingpagina zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: token, walletlijst, instellingen en een leeg uitvoerlog</p></figcaption></figure>
 
 ### 2. Het token en het handelsplatform kiezen
 
 Vul bij “01 Token voor microtrading” het token in volgens “Kies of voer een tokenadres in” en controleer het handelsplatform (in de schermafbeelding **Pump**). In de lijst staan onder meer Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora en Orca. Zit het token niet meer op de bonding curve, dan kan de pagina mogelijk niet verder en moet je het platform kiezen waar het token nu staat.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Leeg invoerveld voor het token en het platform"><figcaption><p>Vul het tokenadres in en controleer het handelsplatform (in het voorbeeld Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Leeg invoerveld voor het token en het platform"><figcaption><p>Vul het tokenadres in en controleer het handelsplatform (in het voorbeeld Pump)</p></figcaption></figure>
 
 ### 3. De wallets importeren
 
@@ -41,7 +41,7 @@ Klik in “02 Walletlijst” op “Wallets importeren”. De lege lijst meldt: e
 Plak je privésleutel niet in een chat. Na het importeren kun je met verversen de saldi controleren; is het saldo lager dan het bedrag per order plus de gereserveerde kosten, dan wordt die wallet mogelijk overgeslagen.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Lege walletlijst voor microtrading"><figcaption><p>Importeer de wallets waarmee je werkt; zonder import is de lijst leeg</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Lege walletlijst voor microtrading"><figcaption><p>Importeer de wallets waarmee je werkt; zonder import is de lijst leeg</p></figcaption></figure>
 
 ### 4. De parameters instellen
 
@@ -55,13 +55,13 @@ Stel bij “03 Instellingen” in (de taak is dan nog niet gestart):
 
 Zonder verbinding is de knop **Connect**; na het verbinden en aanvinken van wallets start je met de knop op de pagina. De kosten staan op **0.001 SOL per order**. Wil je parameters wijzigen, stop dan eerst en start opnieuw.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Instellingen en kosten voor microtrading"><figcaption><p>Stel het aankoopbedrag per keer, het interval, de volgorde, de gas-instelling en het aantal rondes in; de kosten zijn 0.001 SOL per order</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Instellingen en kosten voor microtrading"><figcaption><p>Stel het aankoopbedrag per keer, het interval, de volgorde, de gas-instelling en het aantal rondes in; de kosten zijn 0.001 SOL per order</p></figcaption></figure>
 
 ### 5. Het uitvoerlog bekijken
 
 Het “Uitvoerlog” staat op 0 zolang er niets loopt. De lege tabel meldt: elke uitvoering verschijnt hier met wallet, tijd en transactiehash. Deze tutorial laat alleen een leeg log zien en toont geen echte hashes.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Leeg uitvoerlog"><figcaption><p>Het uitvoerlog is leeg voordat je start; daarna zie je per order de tijd, de wallet en de hash</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Leeg uitvoerlog"><figcaption><p>Het uitvoerlog is leeg voordat je start; daarna zie je per order de tijd, de wallet en de hash</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

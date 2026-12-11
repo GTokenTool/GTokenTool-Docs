@@ -23,7 +23,7 @@ De uitvoeringswallets zijn dezelfde als die je in de [marktkapitalisatie-bot](ma
 
 Open [Copy trading](https://www.gtokentool.com/bot/follow?chainId=56), controleer in het netwerkmenu bovenin dat je op BNB Chain zit en klik rechtsboven op «Wallet verbinden»; kies **Injected** (een browserextensie als MetaMask). Pas na het verbinden zie je de uitvoeringswallets en kun je transacties versturen.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Kies de DEX, vul het tokenadres in en kies de kostenstaffel
 
@@ -31,7 +31,7 @@ Kies in «Copy-instellingen» eerst de DEX (op BNB Chain zijn dat PancakeSwap V2
 
 Kies je een V3-DEX, dan moet je ook het kostenniveau kiezen: bij PancakeSwap V3 is dat 0.01% / 0.05% / 0.25% / 1%, bij Uniswap V3 0.01% / 0.05% / 0.3% / 1%; staffels zonder pool bij die DEX worden grijs. De prijs verschilt per staffel en jij bepaalt welke je volgt. Laat je «Quote-munt (pool)» leeg, dan is het een native pool (BNB); je kunt ook USDT of een andere quote-munt kiezen.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Kies de DEX en vul het tokenadres in; het paneel zoekt handelspaar en pools automatisch op</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Kies de DEX en vul het tokenadres in; het paneel zoekt handelspaar en pools automatisch op</p></figcaption></figure>
 
 ### 3. Stel de whitelist, het bedragsbereik en de richting in
 
@@ -41,7 +41,7 @@ Het **bedragsbereik om te volgen** vul je in de quote-munt in (bij een native po
 
 Vink tot slot de richting aan: bij kooporders kies je «Meekopen» of «Tegengesteld verkopen», bij verkooporders «Meeverkopen» of «Tegengesteld kopen»; je kunt ook maar één van beide aanzetten. Let op het cruciale feit dat eronder staat: bij een match gaat de transactie direct de deur uit, zonder tweede bevestiging, en elke trade kost 5% servicekosten over de transactiewaarde.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, bedragsbereik, ratio, slippage en koop- of verkooprichting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, bedragsbereik, ratio, slippage en koop- of verkooprichting</p></figcaption></figure>
 
 ### 4. Zet de uitvoeringswallets klaar
 
@@ -49,19 +49,19 @@ Klap de kaart «Uitvoeringswallets» open; hier staat dezelfde walletpool als di
 
 Heb je te weinig wallets of wil je een andere set, klik dan rechts op de kaart op «Wallets beheren» om «Botwallets» te openen en daar privésleutels te importeren of nieuwe wallets te genereren. Tijdens een lopende copy-trade kun je de walletpool niet wijzigen; stop eerst.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Uitvoeringswallets: adres, saldo en volgorde</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Uitvoeringswallets: adres, saldo en volgorde</p></figcaption></figure>
 
 ### 5. Start het copy trading
 
 Klik op «Copy trading starten» om te gaan volgen. Tijdens het draaien verschijnt boven in het paneel een rode balk «Copy trading actief», met daarachter vier tellers: gescand / gematcht / uitgevoerd / overgeslagen. De instellingen zijn dan vergrendeld; wil je iets wijzigen, klik dan eerst op «Copy trading stoppen». Naar een andere pagina binnen de site gaan stopt het niet; sluiten, verversen of van keten wisselen wel.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Klik op «Copy trading starten» om trades in de pools te volgen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Klik op «Copy trading starten» om trades in de pools te volgen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 
 Na het starten schrijft het logboek regel voor regel: de handelsparen en het aantal pools dat wordt gevolgd, de instellingen die echt actief zijn, en per trade of overslaan de reden.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Logboek: gevolgde pools, actieve instellingen en weggefilterde trades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Logboek: gevolgde pools, actieve instellingen en weggefilterde trades</p></figcaption></figure>
 
 * De hash met het label «bronorder» is de transactie van iemand anders die het kopiëren activeerde; alleen de regel met «transactie» is je eigen verzonden transactie. Je kunt een hash direct openen in de block explorer.
 * Overslaan wordt op twee manieren getoond: filters als niet op de whitelist, een uitgesloten adres of de richting staat niet aan worden samengevat in één regel «gefilterd in de laatste minuut» met een aantal; bedrag buiten het bereik, te weinig saldo of te weinig gasreserve worden direct als aparte regel geschreven. Met «Overgeslagen regels verbergen» klap je ze weg.

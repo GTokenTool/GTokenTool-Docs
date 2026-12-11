@@ -17,13 +17,13 @@ description: "أداة مجانية وفعّالة في مكان واحد: اف�
 
 افتح [فحص الأرصدة مجمّعًا](https://gtokentool.com/batchCheckBalance?chainId=56)، والصق العناوين في القائمة؛ ويُدعم الفصل بسطر جديد أو فاصلة أو فاصلة منقوطة أو مسافة، وتُزال العناوين المكررة تلقائيًا. وترك عنوان العملة فارغًا يعني فحص العملة الأصلية.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>الصق العناوين وتأكد من العدد الصالح؛ ويمكن ترك عنوان العملة فارغًا</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>الصق العناوين وتأكد من العدد الصالح؛ ويمكن ترك عنوان العملة فارغًا</p></figcaption></figure>
 
 ### 2. اضغط «فحص الأرصدة»
 
 تُنفَّذ دفعة العناوين بطلب واحد، وتُعرض النتائج بأرصدة العملة الأصلية أو العملة لكل عنوان.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>نتائج الفحص: العنوان والرصيد والإجمالي</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>نتائج الفحص: العنوان والرصيد والإجمالي</p></figcaption></figure>
 
 ### 3. صدّر أو تابع العمل
 

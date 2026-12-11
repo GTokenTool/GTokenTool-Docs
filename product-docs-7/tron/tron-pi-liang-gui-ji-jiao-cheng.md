@@ -31,7 +31,7 @@
 
 وعند تجميع TRX تُخصم رسوم الخدمة ورسوم النطاق الترددي من محفظة المصدر.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="تحديد وجهة التجميع"><figcaption><p>املأ عنوان التجميع والمبلغ من كل محفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="تحديد وجهة التجميع"><figcaption><p>املأ عنوان التجميع والمبلغ من كل محفظة</p></figcaption></figure>
 
 ### 3. استورد محافظ المصدر
 
@@ -39,7 +39,7 @@
 
 يبقى المفتاح الخاص في ذاكرة هذه الصفحة فقط للتوقيع المحلي: لا يُرفع ولا يُكتب في تخزين المتصفح ولا يُرسل إلى أي خادم. أدخل محافظ مؤقتة مخصصة للتجميع فقط، ولا تلصق مفتاح محفظتك الرئيسية.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="استيراد محافظ المصدر"><figcaption><p>مفتاح واحد في كل سطر، والتوقيع محلي فقط</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="استيراد محافظ المصدر"><figcaption><p>مفتاح واحد في كل سطر، والتوقيع محلي فقط</p></figcaption></figure>
 
 ### 4. راجع الرسوم والعناوين الاستثنائية
 
@@ -48,7 +48,7 @@
 
 والعناوين التي لا يكفي رصيدها لدفع رسوم الخدمة تُدرج أولًا كحالات استثنائية ولا تُوقَّع مباشرة.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="مراجعة الرسوم"><figcaption><p>راجع رسوم 2 TRX لكل عنوان ثم اضغط «بدء التجميع»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="مراجعة الرسوم"><figcaption><p>راجع رسوم 2 TRX لكل عنوان ثم اضغط «بدء التجميع»</p></figcaption></figure>
 
 ### 5. ابدأ التجميع
 

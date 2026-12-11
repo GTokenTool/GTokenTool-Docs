@@ -22,7 +22,7 @@ description: Логотип, пул, блокировка и работа с к�
 
 * Некоторые кошельки не показывают токены автоматически — их нужно добавить вручную через функцию добавления пользовательского токена.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Как открыть исходный код и проверить контракт после выпуска?
 
@@ -60,7 +60,7 @@ description: Логотип, пул, блокировка и работа с к�
 * **По данным агрегаторов:** некоторые платформы (например, PancakeSwap, Trust Wallet) берут данные из CMC и CG.
 * Чтобы добавить аватар, напишите администратору группы [@xuxugege](https://t.me/xuxugege)
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. Почему у токена нет цены?
 

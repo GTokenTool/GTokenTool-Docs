@@ -23,7 +23,7 @@ Ouvrez la page : [https://ton.gtokentool.com/collection](https://ton.gtokentool.
 
 La collecte groupée ne nécessite pas de connecter le portefeuille principal : les actifs viennent des portefeuilles collés plus bas, et l’adresse de destination se renseigne séparément.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Paramètres de collecte"><figcaption><p>Point d’entrée des paramètres de collecte</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Paramètres de collecte"><figcaption><p>Point d’entrée des paramètres de collecte</p></figcaption></figure>
 
 ### 2. Définir la destination
 
@@ -34,7 +34,7 @@ La collecte groupée ne nécessite pas de connecter le portefeuille principal : 
 
 Lors d’une collecte de TON, les frais de service et le gas réseau sont prélevés sur les portefeuilles sources ; en collecte totale, le dernier transfert emporte le solde restant, si bien que le solde final du portefeuille source est de 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Définition de la destination"><figcaption><p>Cadre rouge : saisissez l’adresse de collecte</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Définition de la destination"><figcaption><p>Cadre rouge : saisissez l’adresse de collecte</p></figcaption></figure>
 
 ### 3. Importer les portefeuilles sources
 
@@ -44,7 +44,7 @@ Après l’import, la page affiche « N portefeuilles reconnus » et « N portef
 
 Les portefeuilles récemment générés peuvent apparaître comme « non activés » : la première collecte déploie et active automatiquement le portefeuille, qui doit contenir assez de TON pour ce premier déploiement et pour le gas ; la page indique le solde minimum.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Import des portefeuilles sources"><figcaption><p>Cadre rouge : nombre reconnu / exécutable ; en dessous, la liste des portefeuilles</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Import des portefeuilles sources"><figcaption><p>Cadre rouge : nombre reconnu / exécutable ; en dessous, la liste des portefeuilles</p></figcaption></figure>
 
 ### 4. Vérifier les frais et lancer la collecte
 
@@ -54,7 +54,7 @@ Les portefeuilles récemment générés peuvent apparaître comme « non activé
 
 Après avoir vérifié l’adresse de destination, le nombre de portefeuilles exécutables et le total des frais, cliquez sur « Lancer la collecte ». L’outil signe et envoie portefeuille par portefeuille, puis affiche le résultat de chacun.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Lancement de la collecte"><figcaption><p>Cadre rouge : vérifiez les frais ci-dessus, puis cliquez sur « Lancer la collecte »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Lancement de la collecte"><figcaption><p>Cadre rouge : vérifiez les frais ci-dessus, puis cliquez sur « Lancer la collecte »</p></figcaption></figure>
 
 ## Résultat et points importants
 

@@ -23,13 +23,13 @@ GTokenTool का टोकन स्नैपशॉट टूल किसी �
 
 [टोकन स्नैपशॉट](https://sol.gtokentool.com/zh-CN/Token/Snapshot) पेज खोलें और नेटवर्क नोड में **Main** (मेननेट) चुनें। इस फ़ीचर में वॉलेट कनेक्ट करने की ज़रूरत नहीं।
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>टोकन स्नैपशॉट पेज खोलें और मेननेट चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>टोकन स्नैपशॉट पेज खोलें और मेननेट चुनें</p></figcaption></figure>
 
 ### 2. टोकन का पता डालें
 
 «टोकन पता» में जिस टोकन का स्नैपशॉट लेना है उसका पता पेस्ट करें। पहचान होने पर नीचे टोकन का नाम और आइकन दिखेगा — देख लें कि यही वह टोकन है जिसकी जानकारी आप चाहते हैं।
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>टोकन पता डालें और जानकारी देखें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>टोकन पता डालें और जानकारी देखें</p></figcaption></figure>
 
 ### 3. फ़िल्टर शर्तें सेट करें और «अभी स्नैपशॉट लें» पर क्लिक करें
 

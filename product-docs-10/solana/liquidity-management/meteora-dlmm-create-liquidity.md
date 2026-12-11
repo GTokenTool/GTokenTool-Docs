@@ -22,7 +22,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePoo
 
 Sağ üstte dilin Türkçe, ağın **Solana Mainnet** olduğunu doğrulayın ve “Connect” ile tokenları elinde tutan cüzdanı bağlayın.
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="CreatePool DLMM boş ekranı"><figcaption><p>Likidite havuzu oluşturma · Meteora DLMM stabil havuz (ücret: havuz açılışı başına 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="CreatePool DLMM boş ekranı"><figcaption><p>Likidite havuzu oluşturma · Meteora DLMM stabil havuz (ücret: havuz açılışı başına 0.08 SOL)</p></figcaption></figure>
 
 ### 2. Havuz türü olarak “DLMM stabil havuz” seçin
 

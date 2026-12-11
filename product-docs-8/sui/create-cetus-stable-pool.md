@@ -26,32 +26,32 @@ Créer de la liquidité : [https://sui.gtokentool.com/zh-CN/LiquidityManagement/
 
 En haut à droite, vérifiez que le réseau est « Mainnet » et cliquez sur « Connecter le wallet ». Sui Wallet (Slush) est recommandé.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Choisissez le token de base et le token de cotation
 
 * **Token de base** : choisissez le token que vous avez émis ou que vous souhaitez mettre en pool (la liste provient des tokens du portefeuille connecté) ;
 * **Token de cotation** : ouvrez la liste déroulante et choisissez SUI, USDC ou USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Sélection de la paire"><figcaption><p>Paire : token de base et token de cotation</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Sélection de la paire"><figcaption><p>Paire : token de base et token de cotation</p></figcaption></figure>
 
 ### 3. Définissez le prix initial
 
 Le « prix d’ouverture » correspond au nombre de tokens de cotation pour 1 token de base : par exemple, `0.001` signifie qu’un token de base est valorisé 0.001 token de cotation.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Définition du prix initial"><figcaption><p>Prix d’ouverture : nombre de tokens de cotation pour 1 token de base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Définition du prix initial"><figcaption><p>Prix d’ouverture : nombre de tokens de cotation pour 1 token de base</p></figcaption></figure>
 
 ### 4. Saisissez la quantité à déposer
 
 Indiquez la quantité de token de cotation : la quantité de token de base est calculée automatiquement à partir du prix initial. Les raccourcis 20 % / 50 % / 80 % / 100 % sont également disponibles.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Saisie de la quantité à déposer"><figcaption><p>Quantité : saisissez le montant en token de cotation, le token de base est calculé automatiquement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Saisie de la quantité à déposer"><figcaption><p>Quantité : saisissez le montant en token de cotation, le token de base est calculé automatiquement</p></figcaption></figure>
 
 ### 5. Cliquez sur « Créer » et signez
 
 Vérifiez la paire, le prix initial, les quantités et les « frais de 1 SUI » affichés sur la page, cliquez sur le bouton de création, puis confirmez la transaction et le paiement des frais de création dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Création et frais"><figcaption><p>Vérifiez les frais de 1 SUI, cliquez sur le bouton et signez dans le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Création et frais"><figcaption><p>Vérifiez les frais de 1 SUI, cliquez sur le bouton et signez dans le portefeuille</p></figcaption></figure>
 
 ## Résultat et points importants
 

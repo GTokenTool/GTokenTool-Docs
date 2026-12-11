@@ -28,7 +28,7 @@ GTokenTool का **लिक्विडिटी पूल बनाने** �
 
 ऊपर दाईं ओर भाषा चीनी और नेटवर्क **Solana Mainnet** है — देख लें, फिर «Connect» पर क्लिक करके उस वॉलेट को कनेक्ट करें जिसमें टोकन हैं।
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Raydium AMM V4 (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Raydium AMM V4 (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
 
 ### 2. पूल टाइप «AMM V4» चुनें
 

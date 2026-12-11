@@ -28,7 +28,7 @@ Buka Chrome Web Store, cari `Sui Wallet` atau `Slush`, pilih versi resmi dan kli
 
 Setelah terpasang, buka dompet di bilah ekstensi kanan atas:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Halaman selamat datang Slush"><figcaption><p>Halaman selamat datang Slush (dulu Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Halaman selamat datang Slush"><figcaption><p>Halaman selamat datang Slush (dulu Sui Wallet)</p></figcaption></figure>
 
 ### 2. Buat atau impor akun
 
@@ -39,7 +39,7 @@ Klik `Get started`, lalu bisa login dengan nomor ponsel/email, atau klik `Skip` 
 * **Private key**: impor akun yang ada dengan private key
 * **Ledger**: hubungkan hardware wallet
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Pilih cara membuat akun"><figcaption><p>Pilih cara membuat akun: login sosial / frasa 12 kata / private key / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Pilih cara membuat akun"><figcaption><p>Pilih cara membuat akun: login sosial / frasa 12 kata / private key / Ledger</p></figcaption></figure>
 
 ### 3. Cadangkan seed phrase dan atur kata sandi
 
@@ -73,9 +73,9 @@ Dompet resmi sepenuhnya berganti nama menjadi **Slush** (dulu Sui Wallet):
 * Alur pembuatan akun di ponsel sama dengan ekstensi: pilih "Passphrase" untuk membuat atau mengimpor akun 12 kata (bisa juga login sosial/impor private key), simpan seed phrase dan atur kata sandi.
 * Developer beralih mainnet / testnet / devnet di "Profile → Network"; SUI uji diambil dari faucet resmi Sui: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Halaman selamat datang Slush mobile"><figcaption><p>Slush mobile: halaman selamat datang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Halaman selamat datang Slush mobile"><figcaption><p>Slush mobile: halaman selamat datang</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush mobile membuat akun"><figcaption><p>Slush mobile: pilih cara membuat akun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Slush mobile membuat akun"><figcaption><p>Slush mobile: pilih cara membuat akun</p></figcaption></figure>
 
 ## Hasil dan catatan
 

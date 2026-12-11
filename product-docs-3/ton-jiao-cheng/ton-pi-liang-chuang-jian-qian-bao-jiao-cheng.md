@@ -23,19 +23,19 @@ Buka halaman: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.com
 
 Halaman tidak perlu menghubungkan dompet; isi jumlah lalu buat.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Generator dompet"><figcaption><p>Pintu masuk generator dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Generator dompet"><figcaption><p>Pintu masuk generator dompet</p></figcaption></figure>
 
 ### 2. Isi jumlah pembuatan
 
 Isi jumlah dompet yang akan dibuat di "Masukkan jumlah". Tidak ada batas 500; semakin banyak semakin lama.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Masukkan jumlah pembuatan"><figcaption><p>Isi jumlah di kotak input (kotak merah)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Masukkan jumlah pembuatan"><figcaption><p>Isi jumlah di kotak input (kotak merah)</p></figcaption></figure>
 
 ### 3. Klik buat dompet
 
 Setelah klik "Buat dompet", halaman menampilkan "Membuat x / total" dan bilah progres; tabel diperbarui setiap 25 dompet. Selama proses bisa klik "Berhenti" kapan saja; dompet yang sudah dibuat tetap disimpan.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Progres pembuatan"><figcaption><p>Kotak merah: progres dan tombol "Berhenti"; di bawahnya dompet yang sudah dibuat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Progres pembuatan"><figcaption><p>Kotak merah: progres dan tombol "Berhenti"; di bawahnya dompet yang sudah dibuat</p></figcaption></figure>
 
 Setelah selesai, tabel mencantumkan alamat dan private key (seed phrase) setiap dompet; langkah berikutnya ekspor Excel.
 
@@ -45,7 +45,7 @@ Klik "Ekspor Excel" untuk mengekspor seluruh dompet yang dibuat saat ini. File e
 
 Jika akan membuat batch berikutnya, ekspor dulu batch ini; batch baru menggantikan tabel saat ini, bukan menambahkan.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Ekspor Excel"><figcaption><p>Kotak merah: setelah selesai klik "Ekspor Excel"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Ekspor Excel"><figcaption><p>Kotak merah: setelah selesai klik "Ekspor Excel"</p></figcaption></figure>
 
 ## Hasil dan catatan
 

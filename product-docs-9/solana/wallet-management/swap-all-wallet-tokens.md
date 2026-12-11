@@ -23,17 +23,17 @@ Servicegebühr der Plattform: **1 %** der je Trade erhaltenen SOL, zusammen mit 
 
 Standardmäßig ist der Modus „Wallet“ aktiv: Wallet verbinden und auf „Liste aktualisieren“ klicken.
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Alles verkaufen im Wallet-Modus"><figcaption><p>Quelle: Wallet oder privater Schlüssel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Alles verkaufen im Wallet-Modus"><figcaption><p>Quelle: Wallet oder privater Schlüssel</p></figcaption></figure>
 
 Im Modus „Privater Schlüssel“ importierst du den Schlüssel wie angezeigt (nicht in einer unsicheren Umgebung).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Alles verkaufen im Modus mit privatem Schlüssel"><figcaption><p>Modus „Privater Schlüssel“: Schlüssel importieren und Liste aktualisieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Alles verkaufen im Modus mit privatem Schlüssel"><figcaption><p>Modus „Privater Schlüssel“: Schlüssel importieren und Liste aktualisieren</p></figcaption></figure>
 
 ### 2. Zu verkaufende Token anhaken
 
 Die Liste zeigt Kürzel, Adresse, Wert und Guthaben der Token. Du hakst manuell an oder setzt „Automatisch anhaken ≥ $“ und klickst auf „Anhaken“ (im Beispiel 1, nach Bedarf anpassen). Die Seite fasst Anzahl und Wert der gewählten Token sowie den Gesamtwert des Wallets zusammen.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Token-Liste und automatisches Anhaken"><figcaption><p>Token-Liste, Schwelle für automatisches Anhaken und Zusammenfassung</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Token-Liste und automatisches Anhaken"><figcaption><p>Token-Liste, Schwelle für automatisches Anhaken und Zusammenfassung</p></figcaption></figure>
 
 {% hint style="warning" %}
 Verkaufen heißt verkaufen – Slippage und fehlgeschlagene Trades sind möglich. Prüfe die Liste vor dem Absenden; bei großen Beträgen zuerst einen kleinen Test durchführen.
@@ -43,7 +43,7 @@ Verkaufen heißt verkaufen – Slippage und fehlgeschlagene Trades sind möglich
 
 Prüfe die Gebührenzeile (**Gebühr: 1 %**), starte die Transaktion und bestätige in der Wallet. Bei einem fehlgeschlagenen Tausch fällt keine Plattformgebühr an, Netzwerkgebühren können aber trotzdem entstehen.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Bestätigung und Gebührenzeile"><figcaption><p>Zusammenfassung und Gebührenzeile: nach Connect signieren und absenden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Bestätigung und Gebührenzeile"><figcaption><p>Zusammenfassung und Gebührenzeile: nach Connect signieren und absenden</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

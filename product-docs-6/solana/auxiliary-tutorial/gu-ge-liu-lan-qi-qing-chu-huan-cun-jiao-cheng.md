@@ -24,25 +24,25 @@ description: Как очистить данные одного сайта в Chr
 
 Откройте **Настройки сайтов** (или «Файлы cookie и данные сайтов»).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Посмотрите разрешения и данные сайтов
 
 Перейдите в список «Просмотр разрешений и данных, сохранённых на вашем устройстве».
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Найдите и удалите нужный сайт
 
 Найдите `gtokentool` или конкретный домен → откройте этот сайт → **Удалить данные** / очистить.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Вернитесь на сайт и сделайте жёсткое обновление
 
 Снова откройте GTokenTool, принудительно обновите страницу сочетанием `Ctrl+Shift+R` (в macOS — `Cmd+Shift+R`) и повторите подключение кошелька.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Результат и важные замечания
 

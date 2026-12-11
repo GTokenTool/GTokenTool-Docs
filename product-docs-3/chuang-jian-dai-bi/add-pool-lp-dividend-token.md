@@ -22,15 +22,15 @@ Dividen hanya diberikan kepada LP, jadi likuiditas harus ada lebih dulu; "Jumlah
 
 Buka halaman penerbitan [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pilih jaringan di menu atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih tambah pool (dividen LP) dan isi informasi dasar
 
 Di "Pilih jenis token" klik **Tambah pool (token dividen LP)**, lalu isi nama token, simbol, desimal, total supply, dan alamat dompet marketing.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Pilih tambah pool (dividen LP) dan isi informasi dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Pilih tambah pool (dividen LP) dan isi informasi dasar</p></figcaption></figure>
 
 ### 3. Isi pasangan trading dan pengaturan dividen
 
@@ -38,13 +38,13 @@ Isi "Jumlah tambah pool minimum" sesuai jumlah koin pasangan yang benar-benar ma
 
 Lalu pilih bursa/rute, koin base pool, dan koin dividen. Setelah membuka "Pengaturan biaya beli/jual", atur pajak beli/jual dan rasio dividen LP.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Isi jumlah tambah pool minimum dan pilih pasangan trading</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Isi jumlah tambah pool minimum dan pilih pasangan trading</p></figcaption></figure>
 
 ### 4. Periksa biaya lalu deploy
 
 Pastikan "Biaya layanan deploy platform kali ini" **0,05 BNB**, dan biaya jaringan dompet dihitung terpisah. Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu on-chain.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 5. Setelah deploy selesai
 

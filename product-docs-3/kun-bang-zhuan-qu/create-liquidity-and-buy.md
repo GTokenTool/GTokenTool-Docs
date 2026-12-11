@@ -25,7 +25,7 @@ Buka [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://www.g
 
 Halaman tidak memerlukan koneksi dompet; dompet pembuat pool diimpor lewat private key pada langkah 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Buat pool sekaligus snipe beli: pembuatan pool dan pembelian pertama banyak dompet dalam blok yang sama</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Buat pool sekaligus snipe beli: pembuatan pool dan pembelian pertama banyak dompet dalam blok yang sama</p></figcaption></figure>
 
 ### 2. Masukkan private key dompet pembuat
 
@@ -37,7 +37,7 @@ Di bawahnya tampil **alamat dompet** dan **saldo BNB** yang sesuai dengan privat
 Gunakan dompet pembuat pool yang benar-benar baru, jangan dompet yang menyimpan aset jangka panjang; private key hanya ditandatangani secara lokal dan tidak diunggah atau disimpan ke disk.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Masukkan private key dompet pembuat; halaman menampilkan alamat dan saldo BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Masukkan private key dompet pembuat; halaman menampilkan alamat dan saldo BNB</p></figcaption></figure>
 
 ### 3. Isi parameter likuiditas
 
@@ -48,7 +48,7 @@ Gunakan dompet pembuat pool yang benar-benar baru, jangan dompet yang menyimpan 
 
 Kedua jumlah menentukan harga pembukaan: `jumlah TokenA ÷ jumlah TokenB` adalah harga awal. Setelah diisi, halaman menampilkan simbol token, desimal, dan saldo dompet.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Isi alamat dan jumlah penambahan pool TokenA / TokenB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Isi alamat dan jumlah penambahan pool TokenA / TokenB</p></figcaption></figure>
 
 ### 4. Atur sakelar trading (opsional)
 
@@ -56,7 +56,7 @@ Jika kontrak TokenB punya metode tanpa parameter seperti "buka trading" (misalny
 
 Jika tidak yakin TokenB punya metode tersebut, biarkan tidak dicentang.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Sakelar trading: memanggil metode tanpa parameter TokenB setelah pool dibuat untuk membuka swap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Sakelar trading: memanggil metode tanpa parameter TokenB setelah pool dibuat untuk membuka swap</p></figcaption></figure>
 
 ### 5. Impor atau buat dompet pembeli
 
@@ -67,7 +67,7 @@ Di "Pengaturan parameter pembelian · Kotak alat", klik "Buat dompet" atau "Impo
 * Setiap dompet menyisakan sekitar 0,001 BNB untuk gas;
 * Biaya layanan platform dan biaya pembuatan pool dibayar oleh dompet pembuat di atas; dompet di tabel hanya menanggung pembelian dan gas masing-masing.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Buat 3 dompet pembeli, isi nominal pembelian per baris</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Buat 3 dompet pembeli, isi nominal pembelian per baris</p></figcaption></figure>
 
 ### 6. Klik "Konfirmasi"
 
@@ -82,7 +82,7 @@ Halaman akan mensimulasikan seluruh batch terlebih dahulu; jika ada satu transak
 
 Setelah berhasil, "Status" menampilkan **sudah on-chain**, dan di bawahnya tercantum setiap transaksi dalam batch tersebut (contoh 3 dompet = 6 transaksi); hash bisa dibuka lewat "Block explorer".
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pembuatan pool dan pembelian berhasil: biaya platform, pembuatan pool, dan pembelian tiap dompet dikemas dalam blok yang sama</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pembuatan pool dan pembelian berhasil: biaya platform, pembuatan pool, dan pembelian tiap dompet dikemas dalam blok yang sama</p></figcaption></figure>
 
 ## Hasil dan catatan
 

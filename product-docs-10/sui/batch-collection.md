@@ -27,7 +27,7 @@ Toplu toplama: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToO
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın; sağdaki **Bu modül** alanından diğer modlardan da bu sayfaya geçebilirsiniz.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Tokenı seçin ve toplama alıcı adresini girin
 
@@ -35,19 +35,19 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın; sağdaki **Bu modül** al
 * **Toplama alıcı adresi**: Tüm cüzdanlardan toplanan tokenlar buraya gönderilir;
 * **Cüzdan başına toplama miktarı**: Boş bırakılırsa tamamı toplanır; boş bırakıldığında native SUI’den önce gas düşülür.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Toplama ayarları"><figcaption><p>Toplama ayarları: token, alıcı adres, cüzdan başına miktar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Toplama ayarları"><figcaption><p>Toplama ayarları: token, alıcı adres, cüzdan başına miktar</p></figcaption></figure>
 
 ### 3. Hizmet ücretini kontrol edin
 
 Hizmet ücreti kaynak cüzdan başına alınır (0.1 SUI / cüzdan) ve o cüzdanın toplama işlemiyle birlikte ödenir. Sayfada tahmini toplam hizmet ücreti gösterilir; bakiyesi yetersiz olan, atlanan veya başarısız olan cüzdanlardan ücret alınmaz.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Hizmet ücreti"><figcaption><p>Hizmet ücreti: kaynak cüzdan başına 0.1 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Hizmet ücreti"><figcaption><p>Hizmet ücreti: kaynak cüzdan başına 0.1 SUI</p></figcaption></figure>
 
 ### 4. Kaynak cüzdanları içe aktarın
 
 **Kaynak cüzdanları içe aktar** alanına her satıra bir özel anahtar yapıştırın veya dosya yükleyin; `suiprivkey…`, Base64 ve Hex biçimleri desteklenir. Özel anahtarlar yalnızca yerel bellekte imzalama için kullanılır, yüklenmez ve tarayıcı depolamasına yazılmaz.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Kaynak cüzdanları içe aktarma"><figcaption><p>Kaynak cüzdanları içe aktar: özel anahtarlar yalnızca yerel imzalama için</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Kaynak cüzdanları içe aktarma"><figcaption><p>Kaynak cüzdanları içe aktar: özel anahtarlar yalnızca yerel imzalama için</p></figcaption></figure>
 
 ### 5. Toplamayı başlatın
 

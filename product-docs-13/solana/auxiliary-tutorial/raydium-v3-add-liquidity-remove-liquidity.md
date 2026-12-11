@@ -28,35 +28,35 @@ description: "Raydium के स्टैंडर्ड/CPMM जैसे आ�
 
 1. [https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/) खोलें (या वेबसाइट के नेविगेशन में लिक्विडिटी वाली एंट्री), और वॉलेट कनेक्ट करें। ऊपर दाईं ओर सेटिंग में भाषा भी बदल सकते हैं:
 
-<figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-settings-language.png" alt=""><figcaption></figcaption></figure>
 
 2. बनाएँ चुनें → स्टैंडर्ड AMM / CPMM (कंसंट्रेटेड लिक्विडिटी चाहिए तो CLMM चुनें, जिसका काम ज़्यादा पेचीदा है)।
 
-<figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-pools-page.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. टोकन की संख्या, कोट की संख्या, शुरुआत का समय और शुरुआती कीमत भरें → इनिशियलाइज़ करें और वॉलेट में पुष्टि करें।
 
-<figure><img src="../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-initial-liquidity.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time.png" alt=""><figcaption></figcaption></figure>
 
 शुरुआत के समय के लिए Raydium आम तौर पर UTC और स्थानीय टाइम ज़ोन दोनों दिखाता है:
 
-<figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time-calendar.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-clmm-price-range.png" alt=""><figcaption></figcaption></figure>
 
 4. सफलता के संदेश में दिखने वाली पूल की जानकारी सहेज लें।
 
-<figure><img src="../../.gitbook/assets/image (323).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-clmm-deposit-amount.png" alt=""><figcaption></figcaption></figure>
 
 ### लिक्विडिटी हटाना
 
 * आधिकारिक: Portfolio / मेरी पोज़िशन में स्टैंडर्ड पूल खोजें और अनुपात के हिसाब से हटाएँ।
 
-<figure><img src="../../.gitbook/assets/image (324).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 

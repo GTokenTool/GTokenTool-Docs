@@ -21,7 +21,7 @@ Der **Ein-Klick-Verkauf von GTokenTool** verkauft Token aus mehreren Wallets im 
 
 Diese Seite **braucht keine Wallet-Verbindung**: Die Wallets kommen per Schlüssel-Import oder direktes Erzeugen dazu, der Schlüssel bleibt auf deinem Rechner.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
 
 ### 2. Token-Adresse eintragen und FOUR.MEME wählen
 
@@ -31,7 +31,7 @@ Klicke dann unter „DEX-Auswahl“ auf **FOUR.MEME**. Die Seite prüft, ob es a
 
 Kommt „Dieser Token ist bereits von FOUR.MEME graduiert“, ist der Innenpool geschlossen – wähle dann **SWAP(V2)** oder **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Token-Adresse eintragen, FOUR.MEME wählen und Pool-Verfügbarkeit prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Token-Adresse eintragen, FOUR.MEME wählen und Pool-Verfügbarkeit prüfen</p></figcaption></figure>
 
 ### 3. Slippage setzen
 
@@ -48,7 +48,7 @@ Klicke auf „Wallet erzeugen“ oder „Wallet importieren“, um die Wallet-Ve
 
 Schließe danach den Dialog – die Wallets erscheinen in der Tabelle. Jedes Wallet braucht etwas BNB für Gas, mindestens 0,001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder direkt neue Wallets erzeugen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder direkt neue Wallets erzeugen</p></figcaption></figure>
 
 ### 5. Verkaufsmenge Zeile für Zeile eintragen
 
@@ -60,7 +60,7 @@ In der Spalte „Verkaufsmenge (Kürzel)“ trägst du pro Wallet die Menge ein.
 
 Die „Verkaufssumme“ über der Tabelle summiert alle Wallets – prüfe, ob die Gesamtmenge stimmt.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Drei Wallets mit eigener Verkaufsmenge, Servicegebühr gestaffelt summiert</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Drei Wallets mit eigener Verkaufsmenge, Servicegebühr gestaffelt summiert</p></figcaption></figure>
 
 ### 6. „Ein-Klick-Verkauf“ klicken
 
@@ -74,7 +74,7 @@ Nach dem Klick führt die Seite der Reihe nach aus:
 
 Bei Erfolg wechselt der „Status“ auf **Auf der Chain**; darunter steht jede Transaktion des Pakets (Freigabe und Verkauf je Wallet plus die Servicegebühr von Wallet 1), jeder Hash lässt sich über „Block-Explorer“ öffnen.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Verkauft: Freigaben, Verkäufe und Servicegebühr sind im Block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Verkauft: Freigaben, Verkäufe und Servicegebühr sind im Block</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

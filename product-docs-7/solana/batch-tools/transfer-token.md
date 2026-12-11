@@ -27,7 +27,7 @@ description: "التحويل بالجملة على Solana: أرسل SOL أو ع�
 
 اختر **Solana Mainnet** أعلى اليمين، واضغط «Connect» لربط المحفظة. وبعد نجاح الربط تظهر معلومات مثل الرصيد في منطقة التأكيد.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="نموذج التحويل بالجملة"><figcaption><p>نموذج التحويل بالجملة (الأصل المحوَّل / عناوين المستلمين / التأكيد)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="نموذج التحويل بالجملة"><figcaption><p>نموذج التحويل بالجملة (الأصل المحوَّل / عناوين المستلمين / التأكيد)</p></figcaption></figure>
 
 ### 2. اختر الأصل المحوَّل
 
@@ -58,9 +58,9 @@ description: "التحويل بالجملة على Solana: أرسل SOL أو ع�
 * **مبلغ موحّد**: تستخدم جميع العناوين الكمية نفسها
 * **عشوائي ضمن نطاق**: تُملأ كمية عشوائية لكل عنوان بين الحد الأدنى والأقصى
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="تعبئة تلقائية بمبلغ موحّد"><figcaption><p>تعبئة المبلغ تلقائيًا: مبلغ موحّد</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="تعبئة تلقائية بمبلغ موحّد"><figcaption><p>تعبئة المبلغ تلقائيًا: مبلغ موحّد</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="تعبئة تلقائية عشوائية ضمن نطاق"><figcaption><p>تعبئة المبلغ تلقائيًا: عشوائي ضمن نطاق</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="تعبئة تلقائية عشوائية ضمن نطاق"><figcaption><p>تعبئة المبلغ تلقائيًا: عشوائي ضمن نطاق</p></figcaption></figure>
 
 ### 5. راجع وأرسل المعاملة
 

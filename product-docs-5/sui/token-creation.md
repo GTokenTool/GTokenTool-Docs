@@ -62,9 +62,9 @@ Confira «Taxa de implantação: **10 SUI**» (o Gas é pago à parte) e clique 
 
 Depois da implantação, dá para ver a transação e os dados do token no [explorador da Sui](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Página do token no Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Página do token no Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Informações do token no Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Informações do token no Suiscan</p></figcaption></figure>
 
 ## Resultado e cuidados
 

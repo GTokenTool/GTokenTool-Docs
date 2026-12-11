@@ -24,7 +24,7 @@ GTokenTool के Sui टोकन प्रबंधन पेज में «�
 
 ऊपर दाईं ओर नेटवर्क «मेननेट» होने की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें; Sui Wallet (Slush) इस्तेमाल करना बेहतर है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. टोकन खोजें या चुनें
 

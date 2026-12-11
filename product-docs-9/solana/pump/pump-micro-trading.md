@@ -25,13 +25,13 @@ description: "Mit importierten Wallets laufend kleine Kaufaufträge auf einen pu
 
 Der Seitentitel lautet „Mikro-Trading“. Klicke auf **Connect**, um die Wallet zu verbinden.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Ganze Seite „Mikro-Trading“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Trading-Token, Wallet-Liste, Einstellungen und leeres Ausführungsprotokoll</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Ganze Seite „Mikro-Trading“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Trading-Token, Wallet-Liste, Einstellungen und leeres Ausführungsprotokoll</p></figcaption></figure>
 
 ### 2. Token und Handelsplattform wählen
 
 Trage unter „01 Trading-Token“ gemäß „Token-Adresse auswählen oder eingeben“ den Token ein und prüfe die Handelsplattform (im Screenshot **Pump**). Das Dropdown enthält unter anderem Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora und Orca. Hat der Token die Bonding-Curve bereits verlassen, kommt die Seite eventuell nicht weiter – dann musst du die tatsächliche Plattform wählen.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Leeres Token-Feld und Plattformauswahl"><figcaption><p>Adresse des Trading-Tokens eintragen und Handelsplattform prüfen (Beispiel: Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Leeres Token-Feld und Plattformauswahl"><figcaption><p>Adresse des Trading-Tokens eintragen und Handelsplattform prüfen (Beispiel: Pump)</p></figcaption></figure>
 
 ### 3. Trading-Wallets importieren
 
@@ -41,7 +41,7 @@ Klicke unter „02 Wallet-Liste“ auf „Wallet importieren“. Der Leerzustand
 Klebe private Schlüssel nie in Chats. Nach dem Import kannst du die Guthaben mit Aktualisieren prüfen; liegt ein Guthaben unter dem Betrag eines Kaufs plus Puffer, wird das Wallet eventuell übersprungen.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Leerzustand der Wallet-Liste im Mikro-Trading"><figcaption><p>Wallets für das Mikro-Trading importieren; ohne Import bleibt die Liste leer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Leerzustand der Wallet-Liste im Mikro-Trading"><figcaption><p>Wallets für das Mikro-Trading importieren; ohne Import bleibt die Liste leer</p></figcaption></figure>
 
 ### 4. Parameter festlegen
 
@@ -55,13 +55,13 @@ Konfiguriere unter „03 Einstellungen“ (Aufgabe noch nicht gestartet):
 
 Ohne Verbindung zeigt der Button **Connect**; nach dem Verbinden und Anhaken der Wallets startest du über den Button auf der Seite. Die Gebühr wird mit **0,001 SOL pro Auftrag** angezeigt. Willst du Parameter ändern, stoppe zuerst und starte dann neu.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Einstellungen und Gebühr"><figcaption><p>Kaufbetrag pro Auftrag, Intervall, Reihenfolge der Wallets, Gas und Rundenzahl einstellen; Gebühr 0,001 SOL pro Auftrag</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Einstellungen und Gebühr"><figcaption><p>Kaufbetrag pro Auftrag, Intervall, Reihenfolge der Wallets, Gas und Rundenzahl einstellen; Gebühr 0,001 SOL pro Auftrag</p></figcaption></figure>
 
 ### 5. Ausführungsprotokoll prüfen
 
 Das „Ausführungsprotokoll“ ist im Ruhezustand 0. Der Leerzustand meldet: Jede Ausführung erscheint hier mit Wallet, Zeitpunkt und Transaktionshash. Dieses Tutorial zeigt nur das leere Protokoll und keine echten Hashes.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Leeres Ausführungsprotokoll"><figcaption><p>Vor dem Start ist das Ausführungsprotokoll leer; danach erscheinen pro Auftrag Zeitpunkt, Wallet und Hash</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Leeres Ausführungsprotokoll"><figcaption><p>Vor dem Start ist das Ausführungsprotokoll leer; danach erscheinen pro Auftrag Zeitpunkt, Wallet und Hash</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

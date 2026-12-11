@@ -28,9 +28,9 @@ Sayfa, o anki ağın kilit sözleşmesi adresini gösterir; adresler ağa göre 
 
 [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56) adresini açın, cüzdanı bağlayın ve ağı seçin.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Token kilidi parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Token kilidi parametrelerini girin</p></figcaption></figure>
 
 ### 2. Kilit bilgilerini girin
 
@@ -39,13 +39,13 @@ Sayfa, o anki ağın kilit sözleşmesi adresini gösterir; adresler ağa göre 
 * **Kilit açılma zamanı**: Gelecekte bir zaman olmalıdır; yalnızca süre dolduktan sonra kilit açılabilir.
 * **Kilit adı**: Sözleşmeye yazılır, boş bırakılabilir; örneğin «Ekip kilidi», en fazla 200 karakter.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Token adresini, kilit miktarını, kilit açılma zamanını ve kilit adını girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Token adresini, kilit miktarını, kilit açılma zamanını ve kilit adını girin</p></figcaption></figure>
 
 ### 3. Gönderin
 
 İlk kilitlemede önce tokenı kilit sözleşmesine onaylamanız gerekir; onay yeterliyse bu adım atlanır ve doğrudan kilitlenir.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>«Kilitlemeyi onayla» düğmesine tıklayın, cüzdanda onay ve kilitleme işlemlerini tamamlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>«Kilitlemeyi onayla» düğmesine tıklayın, cüzdanda onay ve kilitleme işlemlerini tamamlayın</p></figcaption></figure>
 
 `Kilitlemeyi onayla` düğmesine tıklayın ve onay ile kilitleme işlemlerini cüzdanda tamamlayın. Başarılı olduğunda bu kilit kaydını [Kilit kayıtlarım](https://www.gtokentool.com/lockrecords?chainId=56) sayfasında görebilirsiniz.
 
@@ -59,7 +59,7 @@ Sayfa, o anki ağın kilit sözleşmesi adresini gösterir; adresler ağa göre 
 
 Daha ayrıntılı açıklamalar için [Kilit kayıtlarım: kilidi açma, süre uzatma ve ek kilitleme](lock-records.md) sayfasına bakın.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Oluşturduktan sonra «Kilit kayıtlarım» sayfasından görüntüleyebilirsiniz</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Oluşturduktan sonra «Kilit kayıtlarım» sayfasından görüntüleyebilirsiniz</p></figcaption></figure>
 
 ## Sıkça sorulan sorular
 

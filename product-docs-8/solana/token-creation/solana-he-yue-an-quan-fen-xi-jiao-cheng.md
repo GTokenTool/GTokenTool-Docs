@@ -19,13 +19,13 @@ La fonction est gratuite et ne demande pas de connecter un portefeuille. Les ré
 
 Dans les outils Solana de GTokenTool, ouvrez « Analyse de sécurité du contrat » (« Risques du contrat » dans le menu de gestion des tokens à droite). Vérifiez que le réseau en haut à droite est bien **Solana Mainnet** (mainnet). La fonction est utilisable sans connecter de portefeuille.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Choisir le bon réseau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Choisir le bon réseau</p></figcaption></figure>
 
 ### 2. Saisir l’adresse du token et cliquer sur « Analyser »
 
 Collez l’adresse de contrat du token à vérifier dans le champ « Adresse du token », puis cliquez sur « Analyser ».
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Saisir le token et lancer l’analyse</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Saisir le token et lancer l’analyse</p></figcaption></figure>
 
 ### 3. Consulter les informations de base et l’analyse des risques
 
@@ -41,7 +41,7 @@ Une fois l’analyse terminée, la page affiche successivement :
 * **Métadonnées modifiables** : tant qu’elles restent modifiables, le nom, le symbole ou l’icône peuvent être changés par la suite.
 * **Part des 10 premiers détenteurs** : proportion cumulée des 10 premières adresses de détenteurs. Une part élevée traduit une forte concentration : une grosse vente peut faire chuter le cours.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Informations de base et analyse des risques</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Informations de base et analyse des risques</p></figcaption></figure>
 
 ### 4. Consulter les pools de liquidité et la répartition des positions
 
@@ -51,7 +51,7 @@ Continuez vers le bas :
 
 **Répartition des positions** : affiche le nombre d’adresses de détenteurs, la part des 10 premiers et, pour chacune de ces 10 adresses, son rang, son adresse, sa part et sa quantité de tokens.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Pools de liquidité et répartition des positions</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Pools de liquidité et répartition des positions</p></figcaption></figure>
 
 ## Comment lire les résultats
 

@@ -26,13 +26,13 @@ Oben auf der Seite wählst du den Modus:
 * **Wallet-Aktion**: die verbundene Wallet nutzen, jede Aktion wird einmal signiert;
 * **Schlüssel-Aktion**: privaten Schlüssel oder Seed-Phrase importieren und lokal signieren – praktisch, um mit mehreren Wallets im Batch abzuziehen.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Liquidität entfernen"><figcaption><p>Seite zum Entfernen von Liquidität</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Liquidität entfernen"><figcaption><p>Seite zum Entfernen von Liquidität</p></figcaption></figure>
 
 ### 2. LP-Position finden und wählen
 
 Nach dem Verbinden oder Importieren klickst du auf „Aktualisieren“; unter „Meine Liquidität“ listet die Seite Pools, LP-Guthaben, LP-Anteil und Schätzwert der Adresse. Prüfe den Pool und klicke auf „Wählen“.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP-Position"><figcaption><p>Roter Rahmen: die LP-Position zum Abziehen wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP-Position"><figcaption><p>Roter Rahmen: die LP-Position zum Abziehen wählen</p></figcaption></figure>
 
 ### 3. Anteil festlegen
 

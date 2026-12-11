@@ -32,13 +32,13 @@ description: "تنازل عن صلاحيات السك والتجميد وتحد�
 
 اربط المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة.
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة الرئيسية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة الرئيسية</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة وحمّلها
 
 أدخل عنوان العملة في «عنوان العملة» وحمّله. تعرض الصفحة بيانات العملة (الاسم ومعيار العملة وإجمالي العرض)، وتعرض منطقة «التحكم في الصلاحيات» أدناه ثلاثة خيارات: التنازل عن صلاحية التجميد، والتنازل عن صلاحية السك، والتنازل عن صلاحية التحديث.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>أدخل بيانات العملة وحمّلها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>أدخل بيانات العملة وحمّلها</p></figcaption></figure>
 
 ### 3. تحقق من امتلاك الصلاحية المعنية
 
@@ -48,7 +48,7 @@ description: "تنازل عن صلاحيات السك والتجميد وتحد�
 
 وإذا ظهرت الصلاحية بعبارة «تم التنازل»، فمعناه أن المحفظة الحالية لا تحمل هذه الصلاحية ولا يمكنها التصرف. ولا يمكنك التصرف إلا في الصلاحيات التي تملكها.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>الواجهة بعد التنازل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>الواجهة بعد التنازل</p></figcaption></figure>
 
 ### 4. اختر الصلاحية التي تريد التنازل عنها وأكّد
 

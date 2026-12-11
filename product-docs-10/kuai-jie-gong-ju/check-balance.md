@@ -17,13 +17,13 @@ description: "Tamamen ücretsiz ve pratik tek noktadan araç: birden fazla cüzd
 
 [Toplu bakiye sorgulama](https://gtokentool.com/batchCheckBalance?chainId=56) sayfasını açın ve adresleri listeye yapıştırın. Satır sonu, virgül, noktalı virgül veya boşlukla ayırabilirsiniz; yinelenen adresler otomatik olarak tekilleştirilir. Token adresini boş bırakırsanız yerel coin bakiyesi sorgulanır.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Adresleri yapıştırın ve geçerli adet sayısını kontrol edin; token adresi boş kalabilir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Adresleri yapıştırın ve geçerli adet sayısını kontrol edin; token adresi boş kalabilir</p></figcaption></figure>
 
 ### 2. «Bakiyeyi sorgula»ya tıklayın
 
 Adres grubu tek bir toplu istekle gönderilir; sonuçta her adresin yerel coin veya token bakiyesi listelenir.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Sorgu sonucu: adres, bakiye ve toplam</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Sorgu sonucu: adres, bakiye ve toplam</p></figcaption></figure>
 
 ### 3. Dışa aktarın veya devam edin
 

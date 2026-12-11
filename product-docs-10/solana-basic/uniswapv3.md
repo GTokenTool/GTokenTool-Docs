@@ -19,7 +19,7 @@ Uniswap V3 «yoğunlaştırılmış likidite» kullanır: likiditeyi yalnızca b
 
 «Havuzlar» → «+ Yeni Pozisyon» yolunu izleyin ve iki tokenı seçin.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Yeni V3 pozisyonu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Yeni V3 pozisyonu</p></figcaption></figure>
 
 ### 2. İşlem ücreti kademesini seçin
 
@@ -29,35 +29,35 @@ Uniswap V3 «yoğunlaştırılmış likidite» kullanır: likiditeyi yalnızca b
 
 Min Price en düşük, Max Price en yüksek, Current Price ise güncel işlem fiyatıdır. Aralık ne kadar darsa sermaye verimliliği o kadar yüksek olur, ancak fiyatın aralık dışına çıkıp ücret kazanmayı durdurma olasılığı da artar.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Fiyat aralığını ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Fiyat aralığını ayarlayın</p></figcaption></figure>
 
 ### 4. Miktarları girin ve onay verin
 
 Bir token için ilk kez likidite sağlarken önce onay vermeniz gerekir. USDT örneğinde «Approve USDT» düğmesine tıklayın, onay tamamlandıktan sonra «Add» düğmesine basın.
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Onay verin ve miktarları girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Onay verin ve miktarları girin</p></figcaption></figure>
 
 ### 5. Eklemeyi onaylayın
 
 «Add» düğmesine tekrar tıklayarak işlemi onaylayın ve zincire yazılmasını bekleyin. İşlem başarılı olduğunda pozisyonu havuzlar sayfasında görürsünüz.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Likidite eklemeyi onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Likidite eklemeyi onaylayın</p></figcaption></figure>
 
 ### 6. Pozisyon belgesini görüntüleyin
 
 «In range» düğmesine tıklayarak bu pozisyonu temsil eden NFT’yi görüntüleyebilirsiniz. NFT işlem çiftini, ücreti, kimliği ve fiyat aralığını gösterir.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>V3 pozisyon NFT’si</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>V3 pozisyon NFT’si</p></figcaption></figure>
 
 ### 7. Likiditeyi kaldırın
 
 Havuzlar sayfasında «Remove Liquidity» düğmesine tıklayın ve çekilecek miktarı girin; tamamını çekmek için `Max` seçeneğine, ardından «Remove» düğmesine basın.
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Likiditeyi kaldır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Likiditeyi kaldır</p></figcaption></figure>
 
 İşlemi bir kez daha onaylayın ve zincire yazılmasını bekleyin. Çekimden sonra pozisyon NFT’si korunur, ancak Uniswap’ta Inactive (etkin değil) olarak görünür.
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Kaldırmayı onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Kaldırmayı onaylayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

@@ -27,7 +27,7 @@ Aktarmalı transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/r
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın; sağdaki **Bu modül** alanından da bu sayfaya geçebilirsiniz. Sayfa **oluştur → gözden geçir → aktar** olmak üzere üç adımda ilerler.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Kaynağı ve tokenı seçin
 
@@ -43,7 +43,7 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın; sağdaki **Bu modül** al
 
 Nihai alıcı adresi (kalan SUI’nin gönderileceği son adres) girin; sayfada tahminler görünür:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Aktarma ayarları ve tahmin"><figcaption><p>Aktarma ayarları: kaynak, tutar, sayı, alıcı adres ve tahmin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Aktarma ayarları ve tahmin"><figcaption><p>Aktarma ayarları: kaynak, tutar, sayı, alıcı adres ve tahmin</p></figcaption></figure>
 
 * **Hizmet ücreti**: Aktarma adresi ve atlama sayısına göre hesaplanır;
 * **Gas kesintisi**: Zincirdeki gerçek gas’a göre;

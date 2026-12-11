@@ -27,7 +27,7 @@ Die Servicegebühr der Plattform beträgt **0,004 SOL pro Transaktion**. Pro Tra
 
 Wähle oben rechts **Solana Mainnet** und klicke auf „Connect“, um die Wallet zu verbinden. Nach erfolgreicher Verbindung zeigt der Bestätigungsbereich Guthaben und weitere Informationen.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formular für den Sammeltransfer"><figcaption><p>Sammeltransfer-Formular (Asset / Empfängeradresse / Bestätigung)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Formular für den Sammeltransfer"><figcaption><p>Sammeltransfer-Formular (Asset / Empfängeradresse / Bestätigung)</p></figcaption></figure>
 
 ### 2. Zu sendendes Asset wählen
 
@@ -58,9 +58,9 @@ Klicke auf „Menge automatisch ausfüllen“ und wähle:
 * **Einheitlicher Betrag**: alle Adressen erhalten dieselbe Menge
 * **Zufällig im Bereich**: jede Adresse erhält eine zufällige Menge zwischen Minimum und Maximum
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Automatisch einheitlichen Betrag ausfüllen"><figcaption><p>Menge automatisch ausfüllen: einheitlicher Betrag</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Automatisch einheitlichen Betrag ausfüllen"><figcaption><p>Menge automatisch ausfüllen: einheitlicher Betrag</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Automatisch zufällig im Bereich ausfüllen"><figcaption><p>Menge automatisch ausfüllen: zufällig im Bereich</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Automatisch zufällig im Bereich ausfüllen"><figcaption><p>Menge automatisch ausfüllen: zufällig im Bereich</p></figcaption></figure>
 
 ### 5. Prüfen und Transaktion senden
 

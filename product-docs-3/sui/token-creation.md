@@ -27,7 +27,7 @@ Buat token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gto
 
 Setelah masuk, pastikan jaringan **Mainnet** di kanan atas, klik "Hubungkan dompet", dan otorisasi di ekstensi dompet. Setelah berhasil, alamat dompet tampil di kanan atas.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Isi informasi dasar
 
@@ -38,7 +38,7 @@ Area "Informasi dasar" memiliki empat kolom:
 * **Desimal token:** disarankan 9; dengan desimal 9 batas total supply 10.000.000.000.
 * **Total supply:** hanya bilangan bulat; semuanya dicetak ke dompet yang terhubung.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Isi informasi dasar"><figcaption><p>Informasi dasar: nama, simbol, desimal, total supply</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Isi informasi dasar"><figcaption><p>Informasi dasar: nama, simbol, desimal, total supply</p></figcaption></figure>
 
 ### 3. Unggah logo dan deskripsi (opsional)
 
@@ -52,19 +52,19 @@ Area "Informasi dasar" memiliki empat kolom:
 * **Aktifkan blacklist:** setelah terbit, alamat tertentu bisa dimasukkan blacklist di "Manajemen token → Blokir".
 * **Akhiran kustom:** akhiran menjadi bagian nama modul di kontrak; hanya boleh huruf kecil.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Opsi fitur"><figcaption><p>Opsi fitur: blacklist, akhiran kustom</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Opsi fitur"><figcaption><p>Opsi fitur: blacklist, akhiran kustom</p></figcaption></figure>
 
 ### 5. Konfirmasi penerbitan dan tanda tangan
 
 Periksa "Biaya deploy: **10 SUI**" (gas jaringan terpisah), klik "Terbitkan", lalu konfirmasi otorisasi dan bayar biaya di dompet:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Tombol terbitkan dan biaya"><figcaption><p>Area penerbitan: biaya deploy 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Tombol terbitkan dan biaya"><figcaption><p>Area penerbitan: biaya deploy 10 SUI</p></figcaption></figure>
 
 Setelah deploy berhasil, transaksi dan info token bisa dilihat di [block explorer Sui](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Halaman token di Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Halaman token di Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Info token di Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Info token di Suiscan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -23,13 +23,13 @@ description: "صدّر عناوين حائزي عملة Solana وبيانات ح
 
 افتح صفحة [لقطة العملة](https://sol.gtokentool.com/zh-CN/Token/Snapshot)، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. وهذه الميزة لا تحتاج إلى ربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>افتح صفحة لقطة العملة واختر الشبكة الرئيسية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>افتح صفحة لقطة العملة واختر الشبكة الرئيسية</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة
 
 الصق عنوان العملة التي تريد أخذ لقطة لها في «عنوان العملة». وبعد نجاح التعرّف يظهر أسفل الحقل اسم العملة وأيقونتها؛ فتأكد من أنها العملة التي تريد الاستعلام عنها.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>أدخل عنوان العملة لتظهر بياناتها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>أدخل عنوان العملة لتظهر بياناتها</p></figcaption></figure>
 
 ### 3. اضبط شروط التصفية واضغط «لقطة فورية»
 

@@ -19,19 +19,19 @@ description: "يواصل المشروع توسيع نظامه البيئي، و�
 
 افتح [زيادة عناوين الحاملين](https://gtokentool.com/increaseAddr?chainId=56)، واربط المحفظة وتأكد من الشبكة.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
 
 ### 2. أدخل العملة والكميات
 
 أدخل عنوان العملة، وكمية التوزيع لكل عنوان، وعدد العناوين المراد توليدها؛ والحد الأقصى 200 عنوان في المعاملة، وما زاد يُقسَّم تلقائيًا.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>إدخال العملة والكمية لكل عنوان وإجمالي العناوين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>إدخال العملة والكمية لكل عنوان وإجمالي العناوين</p></figcaption></figure>
 
 ### 3. راجع رسوم الخدمة وأرسل
 
 تُحتسب رسوم الخدمة بالدفعة؛ راجعها ثم اضغط إرسال، وأكّد في المحفظة.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>راجع رسوم الخدمة ثم أرسل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>راجع رسوم الخدمة ثم أرسل</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

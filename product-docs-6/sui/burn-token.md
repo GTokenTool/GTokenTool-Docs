@@ -26,7 +26,7 @@ description: "Сжигание токена в сети Sui: уничтожен�
 
 В правом верхнем углу убедитесь, что выбрана сеть «Mainnet», нажмите «Подключить кошелёк». Рекомендуем Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
 
 ### 2. Найдите или выберите токен
 
@@ -38,7 +38,7 @@ description: "Сжигание токена в сети Sui: уничтожен�
 
 Нажмите вкладку «Сжигание токена» в верхней части страницы и введите в поле «Сумма» количество токенов для уничтожения.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Операции управления токенами"><figcaption><p>Управление токенами: рабочая область выбранной вкладки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Операции управления токенами"><figcaption><p>Управление токенами: рабочая область выбранной вкладки</p></figcaption></figure>
 
 ### 4. Нажмите «Сжечь» и подтвердите в кошельке
 

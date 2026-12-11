@@ -22,7 +22,7 @@ Hedefli alım sayfasını açın: [https://sol.gtokentool.com/zh-CN/market/buyTo
 
 Sağ üst köşedeki **Connect** düğmesine tıklayarak cüzdanı bağlayın; ağın **Solana Mainnet**, dilin Türkçe olduğunu doğrulayın. Bu sayfadaki ekran görüntüleri cüzdan bağlı değilken alınmış boş durumu gösterir.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Hedefli alım sayfası, sağ üstte Connect ve Solana Mainnet"><figcaption><p>Hedefli alım sayfasını açın, cüzdanı bağlayın ve ağın Solana Mainnet olduğunu doğrulayın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Hedefli alım sayfası, sağ üstte Connect ve Solana Mainnet"><figcaption><p>Hedefli alım sayfasını açın, cüzdanı bağlayın ve ağın Solana Mainnet olduğunu doğrulayın</p></figcaption></figure>
 
 ### 2. "Alınacak token"u doldurun, ödeme tokenini ve DEX’i seçin
 
@@ -34,9 +34,9 @@ Sağ üst köşedeki **Connect** düğmesine tıklayarak cüzdanı bağlayın; a
 
 Sayfa içi açıklamada kaymanın sabit %10 (1000 bps) olduğu belirtilir. Bu sayfada değiştirilebilir bir kayma giriş alanı yoktur.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Ödeme tokeni ve DEX seçimi, açılır menünün ilk yarısı"><figcaption><p>Ödeme tokeni varsayılan SOL; DEX seçimi varsayılan Raydium CLMM. Açılır menünün ilk yarısında Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump resmi site var</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Ödeme tokeni ve DEX seçimi, açılır menünün ilk yarısı"><figcaption><p>Ödeme tokeni varsayılan SOL; DEX seçimi varsayılan Raydium CLMM. Açılır menünün ilk yarısında Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump resmi site var</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="DEX seçimi açılır menüsünün ikinci yarısı"><figcaption><p>Açılır menünün ikinci yarısında ayrıca PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca var</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="DEX seçimi açılır menüsünün ikinci yarısı"><figcaption><p>Açılır menünün ikinci yarısında ayrıca PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca var</p></figcaption></figure>
 
 ### 3. Fon cüzdanını içe aktarın
 
@@ -46,23 +46,23 @@ Sayfa içi açıklamada kaymanın sabit %10 (1000 bps) olduğu belirtilir. Bu sa
 
 Tüm ücretler fon cüzdanından ödenir: her alım için 0.001 SOL hizmet ücreti, ağ ücreti ve alıcı adresin henüz token hesabı yoksa kira.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Fon cüzdanı: özel anahtar, henüz içe aktarılmadı, cüzdanı oku"><figcaption><p>Fon cüzdanı "Özel anahtar" ile içe aktarılır. İçe aktarılmadığında "Henüz içe aktarılmadı" görünür ve "Cüzdanı oku" kullanılamaz</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Fon cüzdanı: özel anahtar, henüz içe aktarılmadı, cüzdanı oku"><figcaption><p>Fon cüzdanı "Özel anahtar" ile içe aktarılır. İçe aktarılmadığında "Henüz içe aktarılmadı" görünür ve "Cüzdanı oku" kullanılamaz</p></figcaption></figure>
 
 ### 4. Tokenlerin alınacağı cüzdan adreslerini girin
 
 "03 Alım parametreleri" bölümünde "Tokenlerin alınacağı cüzdan adresleri" alanına alıcı adresleri girin; alanın ipucu metni "Her satıra bir cüzdan adresi" şeklindedir. Altında "Her satıra bir cüzdan adresi · tekrarlar çıkarıldıktan sonraki adres sayısı" gösterilir; boş durumda 0’dır.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Tokenlerin alınacağı cüzdan adresleri, boş durum"><figcaption><p>Her satıra bir alıcı adresi girin; tekrarlar çıkarıldıktan sonraki adres sayısı altında gösterilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Tokenlerin alınacağı cüzdan adresleri, boş durum"><figcaption><p>Her satıra bir alıcı adresi girin; tekrarlar çıkarıldıktan sonraki adres sayısı altında gösterilir</p></figcaption></figure>
 
 ### 5. Alım tutarını ayarlayın
 
 Varsayılan olarak "Alım tutarı · rastgele" kapalıdır ve tek "Alım tutarı" alanı 0.00001 SOL’dir (sabit değer). Bu tutarı gerçek ihtiyacınıza göre değiştirin; gerçekten bu kadar az almak istemiyorsanız sayfanın varsayılan değerini olduğu gibi kullanmayın.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Varsayılan sabit alım tutarı 0.00001 SOL"><figcaption><p>Varsayılan olarak "Alım tutarı · rastgele" kapalıdır; "Alım tutarı" 0.00001 SOL’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Varsayılan sabit alım tutarı 0.00001 SOL"><figcaption><p>Varsayılan olarak "Alım tutarı · rastgele" kapalıdır; "Alım tutarı" 0.00001 SOL’dir</p></figcaption></figure>
 
 Rastgele tutar istiyorsanız "Alım tutarı · rastgele"yi açın ve "Minimum" ile "Maksimum" değerlerini girin. Sayfa içi açıklamada rastgele tutarın yalnızca bir kez çekildiği ve bu turda her adres için aynı değerin kullanıldığı belirtilir; kesin miktar istiyorsanız sabit tutar kullanın.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Alım tutarı · rastgele açıldığında minimum ve maksimum alanları"><figcaption><p>"Alım tutarı · rastgele"yi açtıktan sonra minimum ve maksimum değerleri girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Alım tutarı · rastgele açıldığında minimum ve maksimum alanları"><figcaption><p>"Alım tutarı · rastgele"yi açtıktan sonra minimum ve maksimum değerleri girin</p></figcaption></figure>
 
 ### 6. "Başlat"a tıklayın ve işlem günlüğünü inceleyin
 
@@ -70,7 +70,7 @@ Rastgele tutar istiyorsanız "Alım tutarı · rastgele"yi açın ve "Minimum" i
 
 "Başlat"a tıkladıktan sonra adresler sırayla tek tek satın alınır. Son adres tamamlandığında otomatik olarak durur; sayfa içi açıklamada işlem sırasında da durdurulabileceği belirtilir. Bir satır başarısız olursa günlüğe yazılır ve bir sonraki adresle devam edilir. Görev bitene kadar sayfayı açık tutun. Bu sayfada işlem sonucu ekran görüntüsü yoktur.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Yürütme parametreleri: başlat, ücret 0.001 SOL, boş işlem günlüğü"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir; işlem günlüğü boşken açıklama metnini gösterir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Yürütme parametreleri: başlat, ücret 0.001 SOL, boş işlem günlüğü"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir; işlem günlüğü boşken açıklama metnini gösterir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

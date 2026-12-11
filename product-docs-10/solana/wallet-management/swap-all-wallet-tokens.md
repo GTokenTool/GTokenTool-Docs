@@ -23,17 +23,17 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAl
 
 Varsayılan “Cüzdan” modudur: cüzdanı bağlayıp “Listeyi yenile”ye tıklayın.
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Pozisyon kapatma: cüzdan modu"><figcaption><p>Kaynak cüzdan: cüzdan / özel anahtar olmak üzere iki mod</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Pozisyon kapatma: cüzdan modu"><figcaption><p>Kaynak cüzdan: cüzdan / özel anahtar olmak üzere iki mod</p></figcaption></figure>
 
 “Özel anahtar” modunu kullanacaksanız özel anahtarı istemde belirtilen şekilde içe aktarın (güvenmediğiniz bir ortamda işlem yapmayın).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Pozisyon kapatma: özel anahtar modu"><figcaption><p>Özel anahtar modu: anahtarı içe aktardıktan sonra listeyi yenileyin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Pozisyon kapatma: özel anahtar modu"><figcaption><p>Özel anahtar modu: anahtarı içe aktardıktan sonra listeyi yenileyin</p></figcaption></figure>
 
 ### 2. Satılacak tokenları işaretleyin
 
 Liste token kısaltmasını, adresi, değeri ve bakiyeyi gösterir. Elle işaretleyebilir veya “≥ $ tutarındakileri otomatik seç” değerini girip “Seç”e tıklayabilirsiniz (örneklerde genellikle 1 kullanılır, ihtiyacınıza göre değiştirin). Sayfa seçili token sayısını, seçili değeri ve cüzdanın toplam değerini özetler.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Token listesi ve otomatik seçim"><figcaption><p>Token listesi, otomatik seçim eşiği ve özet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Token listesi ve otomatik seçim"><figcaption><p>Token listesi, otomatik seçim eşiği ve özet</p></figcaption></figure>
 
 {% hint style="warning" %}
 Pozisyon kapatmak satış demektir; kayma (slippage) ve işlemin başarısız olması mümkündür. Listeyi doğruladıktan sonra gönderin; büyük tutarlarda önce küçük bir deneme yapın.
@@ -43,7 +43,7 @@ Pozisyon kapatmak satış demektir; kayma (slippage) ve işlemin başarısız ol
 
 Ücret satırını (**Ücret: 1%**) kontrol ettikten sonra işlemi başlatın ve cüzdanınızda onaylayın. Başarısız takaslarda platform hizmet ücreti alınmaz, ancak ağ ücreti yine oluşmuş olabilir.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Onay ve ücret satırı"><figcaption><p>Özet ve ücret satırı: Connect sonrası imzalayıp gönderin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Onay ve ücret satırı"><figcaption><p>Özet ve ücret satırı: Connect sonrası imzalayıp gönderin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

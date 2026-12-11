@@ -25,7 +25,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken
 
 Dilin Türkçe ve ağın **Solana Mainnet** olduğunu doğrulayıp “Connect”e tıklayın.
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Likidite yakma boş formu"><figcaption><p>Likidite yakma (bağlantı yok / ücret 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Likidite yakma boş formu"><figcaption><p>Likidite yakma (bağlantı yok / ücret 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Tokenı girin, karşı tokenı ve havuz türünü seçin
 

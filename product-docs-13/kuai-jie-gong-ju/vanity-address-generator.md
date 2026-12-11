@@ -18,13 +18,13 @@ description: "कॉन्ट्रैक्ट vanity टूल: CREATE2 salt �
 
 [कॉन्ट्रैक्ट vanity टूल](https://gtokentool.com/tool/vanity?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क पक्का करें।
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>वॉलेट कनेक्ट करने के बाद कॉन्ट्रैक्ट vanity टूल खुलता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>वॉलेट कनेक्ट करने के बाद कॉन्ट्रैक्ट vanity टूल खुलता है</p></figcaption></figure>
 
 ### 2. प्रीफ़िक्स और सफ़िक्स सेट करके स्कैन करें
 
 चाहा हुआ प्रीफ़िक्स या सफ़िक्स भरें और स्कैनिंग शुरू करें; स्कैनिंग लोकल गणना से होती है, कोई शुल्क नहीं।
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Bytecode कॉपी करके डिप्लॉय करें
 

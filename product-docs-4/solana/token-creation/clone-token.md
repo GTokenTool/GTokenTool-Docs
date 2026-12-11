@@ -28,11 +28,11 @@ Abre [https://sol.gtokentool.com/zh-CN/Token/cloneToken](https://sol.gtokentool.
 
 Arriba a la derecha puedes cambiar el idioma. Elige el nodo **Main**, pulsa conectar y confirma en el monedero. La imagen usa la red de prueba; para operar de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
 
 ### 2. Pega el contrato del token a clonar
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Introducir la dirección del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Introducir la dirección del token</p></figcaption></figure>
 
 Si no la tienes, búscala en plataformas de mercado o en la cadena. Dónde aparece en algunas plataformas habituales:
 
@@ -56,7 +56,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Al introducir la dirección, la herramienta lee el token y rellena el formulario: nombre, símbolo, decimales, suministro, descripción y logo. Revisa que sea el token que quieres clonar.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Ver los datos del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Ver los datos del token</p></figcaption></figure>
 
 ### 4. Modifica los datos y los permisos
 
@@ -64,7 +64,7 @@ Cambia lo que necesites, por ejemplo el nombre o un logo nuevo (se recomienda 10
 
 Después decide si renuncias a los permisos de actualización, congelación y acuñación. El significado es el mismo que al emitir; consulta «Opciones avanzadas» en [Crear un token en Solana](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Modificar los datos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Modificar los datos</p></figcaption></figure>
 
 ### 5. Envía y termina la clonación
 

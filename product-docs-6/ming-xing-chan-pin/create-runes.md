@@ -25,15 +25,15 @@ description: Запуск нового токена по фиксированн�
 
 Откройте [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) и подключите кошелёк в правом верхнем углу. Сеть вверху страницы — это сеть деплоя; при её смене меняются плата за услугу и доступные функции.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Заполните параметры запуска</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Заполните параметры запуска</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Выберите вариант только для Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Выберите вариант только для Binance AI</p></figcaption></figure>
 
 ### 2. Заполните параметры запуска
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Укажите адрес токена, цену, количество в доле и адрес получателя</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Укажите адрес токена, цену, количество в доле и адрес получателя</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Обычный запуск или только для Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Обычный запуск или только для Binance AI</p></figcaption></figure>
 
 На примере BNB Chain заполните:
 
@@ -49,7 +49,7 @@ description: Запуск нового токена по фиксированн�
 * **Общий объём эмиссии (долей)**: сколько долей всего можно отминтить.
 * **Лимит на один адрес (долей)**: сколько долей может отминтить каждый адрес — чтобы один адрес не выкупил всё.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Задайте общий объём и лимит на адрес</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Задайте общий объём и лимит на адрес</p></figcaption></figure>
 
 ### 4. Сверьте расходы и создайте запуск
 
@@ -61,7 +61,7 @@ description: Запуск нового токена по фиксированн�
 
 Убедившись, что всё верно, нажмите `Подтвердить создание` и оплатите деплой и газ в кошельке. После успешного деплоя минт открывается сразу.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Сверьте плату за деплой, отправьте форму и подтвердите в кошельке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Сверьте плату за деплой, отправьте форму и подтвердите в кошельке</p></figcaption></figure>
 
 ## Результат и важные замечания
 
@@ -69,11 +69,11 @@ description: Запуск нового токена по фиксированн�
 * В разделе [Мои запуски](https://www.gtokentool.com/createInscription/list?chainId=56) видно прогресс продаж, а также можно в любой момент нажать `Остановить минт` или `Открыть минт`. После остановки новые минты не принимаются, но уже выданные токены это не затрагивает.
 * Все проекты попадают в [Список запусков](https://www.gtokentool.com/fwlist), где пользователи могут искать по адресу токена.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Управление статусом минта в разделе «Мои запуски»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Управление статусом минта в разделе «Мои запуски»</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Список запусков</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Список запусков</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>Страница запуска, которую видит пользователь</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>Страница запуска, которую видит пользователь</p></figcaption></figure>
 
 ## Часто задаваемые вопросы
 

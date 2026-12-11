@@ -25,13 +25,13 @@ Ouvrez : [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtok
 
 Le titre de la page est « Micro wash trading ». Cliquez sur **Connect** pour connecter le portefeuille.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Page Micro wash trading, non connectée"><figcaption><p>Page avant connexion : token, liste des portefeuilles, réglages et journal d’exécution vide</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Page Micro wash trading, non connectée"><figcaption><p>Page avant connexion : token, liste des portefeuilles, réglages et journal d’exécution vide</p></figcaption></figure>
 
 ### 2. Choisir le token et la plateforme de trading
 
 Dans « 01 Token », renseignez le token en suivant l’indication « Sélectionnez ou saisissez l’adresse du token » et vérifiez la plateforme de trading (sur la capture : **Pump**). La liste propose notamment Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora et Orca. Si le token a quitté la bonding curve, la page peut ne pas continuer : sélectionnez la plateforme où il est réellement coté.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Champ du token vide et plateforme"><figcaption><p>Saisir l’adresse du token et vérifier la plateforme de trading (ici Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Champ du token vide et plateforme"><figcaption><p>Saisir l’adresse du token et vérifier la plateforme de trading (ici Pump)</p></figcaption></figure>
 
 ### 3. Importer les portefeuilles
 
@@ -41,7 +41,7 @@ Dans « 02 Liste des portefeuilles », cliquez sur « Importer des portefeuilles
 Ne collez jamais de clé privée dans un chat. Après l’import, actualisez pour vérifier les soldes ; un portefeuille dont le solde est inférieur au montant d’un ordre plus les frais réservés peut être ignoré.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Liste des portefeuilles vide"><figcaption><p>Importez les portefeuilles dédiés ; la liste est vide tant qu’aucun n’est importé</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Liste des portefeuilles vide"><figcaption><p>Importez les portefeuilles dédiés ; la liste est vide tant qu’aucun n’est importé</p></figcaption></figure>
 
 ### 4. Configurer les paramètres
 
@@ -55,13 +55,13 @@ Dans « 03 Réglages » (en laissant la tâche arrêtée) :
 
 Sans connexion, le bouton affiche **Connect** ; une fois connecté et les portefeuilles cochés, lancez avec le bouton de la page. Les frais affichent **0.001 SOL par ordre**. Pour modifier les paramètres, arrêtez d’abord l’exécution, puis relancez.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Réglages et frais"><figcaption><p>Régler le montant par achat, l’intervalle, l’ordre des portefeuilles, le gas et le nombre de cycles ; frais de 0.001 SOL par ordre</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Réglages et frais"><figcaption><p>Régler le montant par achat, l’intervalle, l’ordre des portefeuilles, le gas et le nombre de cycles ; frais de 0.001 SOL par ordre</p></figcaption></figure>
 
 ### 5. Consulter le journal d’exécution
 
 Le « Journal d’exécution » affiche 0 tant que rien ne tourne. Le tableau vide indique que chaque exécution y apparaîtra avec le portefeuille, l’heure et le hash de la transaction. Ce tutoriel ne montre qu’un journal vide et ne capture aucun hash réel.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Journal d’exécution vide"><figcaption><p>Le journal est vide avant le démarrage ; ensuite, chaque ordre y affiche l’heure, le portefeuille et le hash</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Journal d’exécution vide"><figcaption><p>Le journal est vide avant le démarrage ; ensuite, chaque ordre y affiche l’heure, le portefeuille et le hash</p></figcaption></figure>
 
 ## Résultat et points importants
 

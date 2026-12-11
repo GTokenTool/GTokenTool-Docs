@@ -18,7 +18,7 @@ Primero entra en la gestión de tokens: [https://www.gtokentool.com/managetokens
 
 Elige la cadena X Layer y conecta el monedero.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Conectar el monedero y elegir X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Conectar el monedero y elegir X Layer</p></figcaption></figure>
 
 ### 2. Elige el token y entra en la consola
 
@@ -38,7 +38,7 @@ Elige la cadena X Layer y conecta el monedero.
 
 Rellena y pulsa «Siguiente».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Rellenar los parámetros</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Rellenar los parámetros</p></figcaption></figure>
 
 ### 7. Elige las opciones
 
@@ -52,7 +52,7 @@ Rellena y pulsa «Siguiente».
 
 **Versión de la máquina virtual:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Elegir las opciones</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Elegir las opciones</p></figcaption></figure>
 
 ### 8. Copia el código fuente
 
@@ -62,11 +62,11 @@ Vuelve a la consola y pulsa «Copiar código fuente».
 
 Pégalo en la página de verificación.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Pegar el código del contrato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Pegar el código del contrato</p></figcaption></figure>
 
 ### 9. Pulsa «Enviar»
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Pulsar «Enviar»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Pulsar «Enviar»</p></figcaption></figure>
 
 Espera un poco y la verificación estará lista.
 
@@ -74,7 +74,7 @@ Espera un poco y la verificación estará lista.
 
 Pulsa la dirección del contrato y luego «Contrato» para ver que ya está abierto.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Código del contrato verificado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Código del contrato verificado</p></figcaption></figure>
 
 ### Conecta con GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

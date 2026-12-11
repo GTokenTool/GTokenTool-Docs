@@ -26,14 +26,14 @@ De aanmaakpagina op de hoofdsite ondersteunt alleen de gangbare netwerken. Staat
 ### 1. Open de pagina en verbind je wallet
 
 Open [token.gtokentool.com](https://token.gtokentool.com/), klik rechtsboven op «Wallet verbinden» en schakel in je wallet naar het netwerk waarop je wilt deployen. «Huidig netwerk» bovenaan de pagina toont het netwerk van je wallet.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Na het verbinden staat je adres bovenaan; FEE en het huidige netwerk staan boven het aanmaakgedeelte</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Na het verbinden staat je adres bovenaan; FEE en het huidige netwerk staan boven het aanmaakgedeelte</p></figcaption></figure>
 
 
 ### 2. Kies de tokenmodus
 
 - **Standaardtoken**: alleen naam, symbool, decimalen, voorraad en eigenaar; een schoon contract.
 - **Token met alleen transactiekosten**: het standaardtoken plus marketingkosten, burnkosten en een marketingwallet.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Kies je «token met alleen transactiekosten», dan verschijnen marketingkosten, burnkosten en het marketingwallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Kies je «token met alleen transactiekosten», dan verschijnen marketingkosten, burnkosten en het marketingwallet</p></figcaption></figure>
 
 
 ### 3. Vul de tokeninformatie in
@@ -41,13 +41,13 @@ Open [token.gtokentool.com](https://token.gtokentool.com/), klik rechtsboven op 
 Vul achtereenvolgens de tokennaam, het symbool, de decimalen, de totale voorraad en het beheerdersadres in. Kies je een token met alleen transactiekosten, vul dan ook de marketingkosten, de burnkosten en het marketingwallet in dat de kosten ontvangt.
 
 «Open-sourceparameters» staat standaard dichtgeklapt; klap het alleen open als je die meteen wilt instellen.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Vul de tokennaam, het symbool, de decimalen, de voorraad en het beheerdersadres in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Vul de tokennaam, het symbool, de decimalen, de voorraad en het beheerdersadres in</p></figcaption></figure>
 
 
 ### 4. Controleer de kosten en deploy
 
 De pagina toont de kosten van deze deployment in het FEE-gedeelte; de gas op de keten komt erbij. Klik na het controleren op «Token maken», check in de pop-up van je wallet het netwerk en het bedrag en bevestig de transactie.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Na de deployment kun je in «Tokentools» het eigendom van het contract opgeven</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Na de deployment kun je in «Tokentools» het eigendom van het contract opgeven</p></figcaption></figure>
 
 
 ## Na de deployment

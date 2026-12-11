@@ -26,7 +26,7 @@ GTokenTool के Sui टोकन प्रबंधन पेज में ब
 
 ऊपर दाईं ओर नेटवर्क «मेननेट» होने की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें; Sui Wallet (Slush) इस्तेमाल करना बेहतर है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. टोकन खोजें या चुनें
 
@@ -38,7 +38,7 @@ GTokenTool के Sui टोकन प्रबंधन पेज में ब
 
 पेज के ऊपर «टोकन बर्न करें» टैब पर क्लिक करें और «मात्रा» में बर्न करने वाले टोकन की संख्या भरें।
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="टोकन प्रबंधन के ऑपरेशन"><figcaption><p>टोकन प्रबंधन: संबंधित टैब का ऑपरेशन क्षेत्र</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="टोकन प्रबंधन के ऑपरेशन"><figcaption><p>टोकन प्रबंधन: संबंधित टैब का ऑपरेशन क्षेत्र</p></figcaption></figure>
 
 ### 4. «बर्न करें» पर क्लिक करें और वॉलेट में पुष्टि करें
 

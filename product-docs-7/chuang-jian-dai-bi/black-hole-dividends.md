@@ -26,15 +26,15 @@ description: "عملة أرباح الثقب الأسود: جزء من ضريب�
 
 افتح [صفحة الإصدار](https://www.gtokentool.com/tokenfactory?chainId=56)، اختر الشبكة من القائمة العلوية، واضغط «ربط المحفظة» ثم **Injected** (MetaMask مثلًا).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة من القائمة العلوية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة من القائمة العلوية</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند الربط</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند الربط</p></figcaption></figure>
 
 ### 2. اختر أرباح الثقب الأسود واملأ الأساسيات
 
 في «اختيار نوع العملة» اضغط **أرباح الثقب الأسود**، ثم املأ الاسم والرمز والفواصل والعرض وعنوان محفظة التسويق.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح الثقب الأسود واملأ الأساسيات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح الثقب الأسود واملأ الأساسيات</p></figcaption></figure>
 
 ### 3. املأ الزوج والأرباح
 
@@ -50,13 +50,13 @@ description: "عملة أرباح الثقب الأسود: جزء من ضريب�
 * **رسوم التحويل**: خصم ضريبة عند التحويل بين المحافظ (افتراضيًا فقط على DEX).
 * **عمولة الإحالة**: تحويل عملة واحدة لربط المستوى الأعلى، وعمولة حسب المستوى.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>اختر الزوج وعملة الأرباح وافتح الخيارات حسب الحاجة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>اختر الزوج وعملة الأرباح وافتح الخيارات حسب الحاجة</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 في منطقة «النشر» تأكد أن رسوم المنصة **0.01 BNB**، وغاز المحفظة منفصل. اضغط «إنشاء العملة»، راجع الشبكة والرسوم والغاز، وأكد ثم انتظر الإدراج.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>راجع رسوم المنصة واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>راجع رسوم المنصة واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 5. بعد النشر
 

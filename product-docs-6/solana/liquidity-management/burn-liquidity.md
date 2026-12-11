@@ -25,7 +25,7 @@ description: "Сжигание LP-токенов или NFT-позиций пу�
 
 Убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect».
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Пустая форма сжигания ликвидности"><figcaption><p>Сжигание ликвидности (кошелёк не подключён / комиссия 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Пустая форма сжигания ликвидности"><figcaption><p>Сжигание ликвидности (кошелёк не подключён / комиссия 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Укажите токен, токен котировки и тип пула
 

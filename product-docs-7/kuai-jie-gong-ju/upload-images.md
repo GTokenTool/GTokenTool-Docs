@@ -15,13 +15,13 @@ description: "رفع صور مجمّع: ارفع عدة صور في المرة �
 
 افتح [رفع الصور مجمّعًا](https://gtokentool.com/tool/upload?chainId=56)، واضغط رفع لاختيار صور من جهازك؛ والصيغ الشائعة مدعومة.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>أداة رفع الصور مجمّعًا</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>أداة رفع الصور مجمّعًا</p></figcaption></figure>
 
 ### 2. ارفع وانسخ الروابط
 
 بعد اكتمال الرفع تعود روابط جاهزة للكتابة في العقد مباشرة، انسخها واحدة واحدة لاستخدامها.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>انسخ روابط الصور بعد اكتمال الرفع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>انسخ روابط الصور بعد اكتمال الرفع</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

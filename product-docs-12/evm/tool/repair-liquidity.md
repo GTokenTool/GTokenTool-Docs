@@ -20,19 +20,19 @@ Kies eerst `V2-factory` en `Munt (de andere kant van de pool)` en vul dan bij «
 
 De twee velden `Doelreserve` zijn het **uiteindelijke totaal** van de pool, niet wat je deze keer toevoegt; de regel «Huidig …» eronder toont de reserve die nu op de keten staat. Klik daarna op `Pool uitlezen en verschil berekenen`: die stap moet je opnieuw doen voordat «Berekening» met het nieuwe doel wordt bijgewerkt.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Kies factory en munt en vul de totale doelreserve in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Kies factory en munt en vul de totale doelreserve in</p></figcaption></figure>
 
 ### 2. Controleer de berekening
 
 «Berekening» legt het verschil vast: het adres van het handelspaar, de huidige reserve, de doelreserve, wat er deze keer moet worden aangevuld, de verwachte LP en de prijs (die verandert niet als de verhouding van het doel ongeveer gelijk is aan de huidige). Het verschil komt uit `calculateTokenAmount` op de keten; de pagina rekent het ook lokaal na en waarschuwt je om eerst te controleren en niet door te gaan als beide uitkomsten verschillen.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Overzicht van huidige reserve, doelreserve en wat er deze keer bij moet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Overzicht van huidige reserve, doelreserve en wat er deze keer bij moet</p></figcaption></figure>
 
 ### 3. Voer de reparatie uit
 
 De kaart «Uitvoeren» toont eerst de saldo's aan beide kanten; een regel met te weinig saldo wordt rood gemarkeerd. Klik op `Liquiditeit repareren` en doorloop de stappen: eerst wordt de token aan het reparatiecontract goedgekeurd, is de andere kant ook een token dan volgt de goedkeuring van de munt, en tot slot wordt de reparatietransactie verstuurd. De native kant betaal je met `msg.value` en hoeft niet te worden goedgekeurd.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Te weinig saldo wordt rood gemarkeerd, zodat je er niet pas na het klikken achter komt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Te weinig saldo wordt rood gemarkeerd, zodat je er niet pas na het klikken achter komt</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

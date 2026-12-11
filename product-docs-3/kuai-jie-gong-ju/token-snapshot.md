@@ -18,25 +18,25 @@ description: Snapshot cepat pemegang token untuk referensi data, mempermudah pen
 
 Buka [Snapshot token](https://gtokentool.com/tool/snapshot?chainId=56), hubungkan dompet, dan isi alamat kontrak token yang akan di-snapshot; jika perlu snapshot pada blok historis, isi juga nomor blok.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Isi alamat token; nomor blok opsional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Isi alamat token; nomor blok opsional</p></figcaption></figure>
 
 ### 2. Klik "Cari"
 
 Pencarian membaca alamat pemegang dan saldo, lalu hasilnya tampil di daftar bawah.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Hasil pencarian: alamat pemegang dan saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Hasil pencarian: alamat pemegang dan saldo</p></figcaption></figure>
 
 ### 3. Filter daftar
 
 Filter berdasarkan jumlah kepemilikan, alamat, dan kondisi lain untuk membuang alamat yang tidak diperlukan.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filter daftar pemegang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Filter daftar pemegang</p></figcaption></figure>
 
 ### 4. Snapshot sekarang dan ekspor
 
 Setelah daftar dipastikan, klik "Snapshot sekarang"; tabel bisa diekspor untuk airdrop atau dividen berikutnya.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Snapshot sekarang dan ekspor daftar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Snapshot sekarang dan ekspor daftar</p></figcaption></figure>
 
 ## Hasil dan catatan
 

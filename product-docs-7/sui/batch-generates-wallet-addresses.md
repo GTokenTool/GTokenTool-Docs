@@ -25,13 +25,13 @@ description: "إنشاء محافظ دفعة واحدة على سلسلة Sui: �
 
 افتح: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="صفحة إنشاء المحافظ"><figcaption><p>صفحة إنشاء المحافظ: أدخل العدد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="صفحة إنشاء المحافظ"><figcaption><p>صفحة إنشاء المحافظ: أدخل العدد</p></figcaption></figure>
 
 ### 2. أدخل العدد وأنشئ المحافظ
 
 أدخل عدد المحافظ المطلوب ثم اضغط «إنشاء محافظ». يولّد المتصفح العناوين والمفاتيح الخاصة محليًا ويعرضها في الجدول أدناه.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="نتيجة إنشاء المحافظ"><figcaption><p>إنشاء المحافظ: قائمة العناوين والمفاتيح الخاصة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="نتيجة إنشاء المحافظ"><figcaption><p>إنشاء المحافظ: قائمة العناوين والمفاتيح الخاصة</p></figcaption></figure>
 
 ### 3. صدّر إلى Excel وانسخ احتياطيًا
 

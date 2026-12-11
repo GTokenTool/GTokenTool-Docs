@@ -29,7 +29,7 @@ description: "اقفل عملات SPL / Token-2022 أو LP على Solana حتى 
 
 تأكد أعلى اليمين من اللغة الصينية ومن **Solana Mainnet**، واضغط «Connect».
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="نموذج إنشاء القفل فارغًا"><figcaption><p>إنشاء قفل (قبل الربط / الرسوم: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="نموذج إنشاء القفل فارغًا"><figcaption><p>إنشاء قفل (قبل الربط / الرسوم: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. اختر العملة أو LP
 
@@ -55,7 +55,7 @@ description: "اقفل عملات SPL / Token-2022 أو LP على Solana حتى 
 
 افتح الصفحة: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="قائمة إدارة الأقفال فارغة"><figcaption><p>إدارة الأقفال (اربط المحفظة / الرسوم: مجانًا)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="قائمة إدارة الأقفال فارغة"><figcaption><p>إدارة الأقفال (اربط المحفظة / الرسوم: مجانًا)</p></figcaption></figure>
 
 ومحفظة أخرى لا ترى السجلات نفسها. والعرض والتصفية **مجانًا**؛ وتكون الحالة عادة: مقفل / قابل للاستلام / تم الاستلام.
 

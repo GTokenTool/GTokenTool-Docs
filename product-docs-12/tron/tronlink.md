@@ -19,13 +19,13 @@ TronLink is er als app en als browserextensie. De app download je gewoon in de a
 
 Open de officiële website van TronLink: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/) en klik op het Chrome-pictogram; je komt dan op de pagina waar je de extensie installeert.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Klik op het Chrome-pictogram</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Klik op het Chrome-pictogram</p></figcaption></figure>
 
 Of ga rechtstreeks naar de installatiepagina van de extensie:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) en klik daar op Add To Chrome.
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Toevoegen aan Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Toevoegen aan Chrome</p></figcaption></figure>
 
 Klik in het venster dat verschijnt op Extensie toevoegen.
 

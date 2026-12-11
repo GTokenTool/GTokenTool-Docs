@@ -62,9 +62,9 @@ GTokenTool의 Sui 발행 도구는 코드가 필요 없습니다. 지갑을 연�
 
 배포에 성공하면 [Sui 탐색기](https://suiscan.xyz/)에서 거래와 토큰 정보를 확인할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan의 토큰 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Suiscan의 토큰 페이지</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Suiscan의 토큰 정보</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Suiscan의 토큰 정보</p></figcaption></figure>
 
 ## 결과와 주의사항
 

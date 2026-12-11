@@ -22,19 +22,19 @@ Buka [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Buka aplikasi Meteora: [https://app.meteora.ag](https://app.meteora.ag) (pintu jenis pool mengikuti navigasi resmi). Temukan Create Pool / buat pool:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Pilih Create Pool / buat pool, pilih jenis pool sesuai proyek (pool volatil / stabil, dll.; sebagian opsi meme mungkin mengunci likuiditas permanen — baca penjelasannya).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Pilih Base (token Anda) dan Quote (SOL/USDC, dll.), masukkan jumlah awal untuk menentukan harga.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. Setelah konfirmasi dompet, masuk halaman pool; gunakan Deposit / Withdraw / Swap untuk mengelola.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### Tarik pool
 

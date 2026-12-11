@@ -29,7 +29,7 @@ description: "Блокировка SPL / Token-2022 или LP на Solana до �
 
 В правом верхнем углу убедитесь, что выбраны китайский язык и **Solana Mainnet**, затем нажмите «Connect».
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Форма создания блокировки без подключённого кошелька"><figcaption><p>Создание блокировки (кошелёк не подключён / Fee: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Форма создания блокировки без подключённого кошелька"><figcaption><p>Создание блокировки (кошелёк не подключён / Fee: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Выберите токен или LP
 
@@ -55,7 +55,7 @@ description: "Блокировка SPL / Token-2022 или LP на Solana до �
 
 Откройте страницу: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Список управления блокировками без подключённого кошелька"><figcaption><p>Управление блокировками (подключите кошелёк / Fee: бесплатно)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Список управления блокировками без подключённого кошелька"><figcaption><p>Управление блокировками (подключите кошелёк / Fee: бесплатно)</p></figcaption></figure>
 
 С другого кошелька эти записи не видны. Просмотр и фильтрация **бесплатны**; статус обычно такой: заблокировано / можно получить / получено.
 

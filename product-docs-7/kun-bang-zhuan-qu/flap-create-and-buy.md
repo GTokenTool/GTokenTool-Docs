@@ -38,9 +38,9 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 * **حزم السوق الداخلي فقط**: إنشاء + شراء داخلي فقط، دون انتقال إلى السوق الخارجي؛
 * **الإنشاء والإطلاق المباشر إلى السوق الخارجي**: بعد شراء السوق الداخلي بالكامل يُستكمل أول شراء على PancakeSwap، ويحتاج 3 محافظ على الأقل (واحدة للإنشاء، وواحدة للشراء الداخلي، وواحدة للشراء الخارجي).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>سوق Flap الداخلي: تأكد من الشبكة أولًا ثم اختر طريقة الإطلاق</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>سوق Flap الداخلي: تأكد من الشبكة أولًا ثم اختر طريقة الإطلاق</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>طريقة الإطلاق: حزم السوق الداخلي فقط / الإنشاء والإطلاق المباشر إلى السوق الخارجي</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>طريقة الإطلاق: حزم السوق الداخلي فقط / الإنشاء والإطلاق المباشر إلى السوق الخارجي</p></figcaption></figure>
 
 ### 2. جهّز المحافظ
 
@@ -51,7 +51,7 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 
 المحفظة الأولى تنشئ العملة وتدفع كل رسوم الخدمة؛ ويُترك لكل محفظة نحو 0.001 BNB غازًا. بعد التجهيز اضغط «التالي».
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 تجهيز المحافظ: توليد أو استيراد، والأولى مسؤولة عن الإنشاء والدفع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 تجهيز المحافظ: توليد أو استيراد، والأولى مسؤولة عن الإنشاء والدفع</p></figcaption></figure>
 
 ### 3. أدخل بيانات العملة
 
@@ -64,7 +64,7 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 
 بعد الإكمال يصبح «التالي» قابلًا للضغط؛ وإذا نقصت الصورة أو الاسم يعرض أعلى المعالج ما ينقص مباشرة.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 بيانات العملة: الشعار والاسم والرمز والوصف وعملة المجمع وروابط التواصل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 بيانات العملة: الشعار والاسم والرمز والوصف وعملة المجمع وروابط التواصل</p></figcaption></figure>
 
 ### 4. اضبط الضريبة (اختياري)
 
@@ -79,7 +79,7 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 
 تعرض الصفحة «المجموع الحالي x%» مباشرة، ولا يمكن المتابعة إلا عند 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>يجب أن يكون مجموع توزيعات الضريبة الأربعة 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>يجب أن يكون مجموع توزيعات الضريبة الأربعة 100%</p></figcaption></figure>
 
 ### 5. فعّل الخزينة (اختياري)
 
@@ -87,7 +87,7 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 
 الترتيب: اختر مصنع الخزينة (أو الصق عنوانه) ← اضغط «قراءة معاملات الخزينة» ← املأ الحقول التي تتطلبها الخزينة ← تابع إلى الخطوة التالية. وإن لم تحتج الخزينة فاتركها دون تحديد.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>الخزينة (Vault) ميزة اختيارية تتطلب تفعيل الضريبة واستخدام مجمع BNB أساسي</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>الخزينة (Vault) ميزة اختيارية تتطلب تفعيل الضريبة واستخدام مجمع BNB أساسي</p></figcaption></figure>
 
 ### 6. اضبط الشراء
 
@@ -101,7 +101,7 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 
 المحفظة الأولى تنشئ وتدفع كل رسوم الخدمة، ويمكنها المشاركة في الشراء أيضًا؛ وتُوزَّع بقية المحافظ على الشراء الداخلي والخارجي بالتتابع.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 إعداد الشراء: إدخال مبلغ الشراء في كل صف، وتجمع الصفحة الرسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 إعداد الشراء: إدخال مبلغ الشراء في كل صف، وتجمع الصفحة الرسوم</p></figcaption></figure>
 
 ### 7. تحقق ثم أنشئ
 
@@ -113,11 +113,11 @@ description: "أنشئ عملة على Flap واشترِ منها من عدة م
 
 بعد الضغط على **تأكيد الإنشاء** توقّع الصفحة محليًا وترسل: رسوم خدمة المنصة وإنشاء العملة وشراء كل محفظة في حزمة واحدة. وبعد النجاح يظهر «تم إرسال x معاملة» وعنوان عقد العملة الذي أنشأته.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 تحقق وأنشئ: تحقق من الإعدادات أولًا ثم أكّد الإنشاء</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 تحقق وأنشئ: تحقق من الإعدادات أولًا ثم أكّد الإنشاء</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>نجاح التحقق: لم تُرسل معاملات ولم تُخصم رسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>نجاح التحقق: لم تُرسل معاملات ولم تُخصم رسوم</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>تم الإنشاء: يظهر عنوان العملة والخطوات المكتملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>تم الإنشاء: يظهر عنوان العملة والخطوات المكتملة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

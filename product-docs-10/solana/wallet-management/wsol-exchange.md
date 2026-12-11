@@ -22,19 +22,19 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https:
 
 Varsayılan yön **SOL → WSOL**’dur.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL sarma formu"><figcaption><p>Sarma yönü: üstte SOL, altta WSOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="WSOL sarma formu"><figcaption><p>Sarma yönü: üstte SOL, altta WSOL</p></figcaption></figure>
 
 ### 2. Miktarı girin ve sarmayı onaylayın
 
 Tutarı girin veya **%25 / %50 / %75 / MAX** düğmelerini kullanın. Kurun 1:1 olduğunu doğruladıktan sonra bağlan/onayla düğmesine tıklayıp cüzdanınızda imzalayın.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Sarmayı onaylama"><figcaption><p>1 SOL = 1 WSOL; onaydan sonra imzalayın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Sarmayı onaylama"><figcaption><p>1 SOL = 1 WSOL; onaydan sonra imzalayın</p></figcaption></figure>
 
 ### 3. Çözme moduna geçin (WSOL → SOL)
 
 Ortadaki “takas” okuna tıklayarak WSOL → SOL yönüne geçin. Yüzde düğmeleri gizlenir; sayfa her zaman WSOL’ün yalnızca tam tutarla SOL’a çevrilebileceğini hatırlatır.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="WSOL çözme yönü"><figcaption><p>WSOL → SOL’e geçiş (yalnızca tam tutar)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="WSOL çözme yönü"><figcaption><p>WSOL → SOL’e geçiş (yalnızca tam tutar)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Çözme yalnızca tam tutarla yapılabilir. WSOL’ünüzün sadece bir kısmını aktarmak istiyorsanız bunu başka bir araçta halledin veya yalnızca ihtiyacınız kadar SOL sarın.

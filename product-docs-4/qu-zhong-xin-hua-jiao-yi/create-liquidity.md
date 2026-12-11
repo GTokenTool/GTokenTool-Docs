@@ -38,7 +38,7 @@ Pega la dirección de tu token ERC-20 en «Dirección del token» y pulsa `Leer 
 * Si no hay moneda base registrada, la página te pedirá elegirla y elegir la ruta.
 * Si el par ya existe, se muestra su dirección; si no, se crea al añadir liquidez según la proporción.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Añadir liquidez V2: dirección del token, ruta, cantidades y tarifa de plataforma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Añadir liquidez V2: dirección del token, ruta, cantidades y tarifa de plataforma</p></figcaption></figure>
 
 ### 3. Elige la moneda base, rellena cantidades y slippage
 
@@ -62,7 +62,7 @@ Cambia a la pestaña «Retirar liquidez»:
 
 La ruta convierte la moneda nativa en BNB y te la devuelve.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Retirar liquidez V2: tras leer el LP, se recuperan ambos activos según la proporción</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Retirar liquidez V2: tras leer el LP, se recuperan ambos activos según la proporción</p></figcaption></figure>
 
 ## Resultado y avisos
 

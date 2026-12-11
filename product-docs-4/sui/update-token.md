@@ -24,7 +24,7 @@ Gestionar tokens: [https://sui.gtokentool.com/zh-CN/Token/management](https://su
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Busca o elige el token
 

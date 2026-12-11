@@ -22,7 +22,7 @@ description: "Web sitesi oluşturma: proje bilgilerini girin, şablon seçin, me
 
 Yayın sayfasını açın ve cüzdanı bağlayın. Sağ üstte cüzdan adresi göründükten sonra «Sahip cüzdan» bu adresi gösterir; sonraki tüm kaydetme ve yayınlama işlemleri bu cüzdanla imzalanır.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Solda bilgileri girin, sağda anlık önizleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Solda bilgileri girin, sağda anlık önizleme</p></figcaption></figure>
 
 ### 2. Proje bilgilerini girin
 
@@ -32,7 +32,7 @@ Sırayla proje adını, sözleşme adresini (isteğe bağlı), ağı, proje tür
 
 «Şablon» bölümünden bir şablon seçin, «Tema» bölümünden renk paletini belirleyin. Sağdaki kalite kontrol listesi şablonu, metni, proje adını, uyumluluğu ve SEO’yu eşzamanlı olarak kontrol eder.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 şablon, 3 tema; tek tıkla değiştirin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 şablon, 3 tema; tek tıkla değiştirin</p></figcaption></figure>
 
 ### 4. Metni, SEO’yu ve iletişim bilgilerini ince ayarlayın
 
@@ -44,7 +44,7 @@ Sırayla proje adını, sözleşme adresini (isteğe bağlı), ağı, proje tür
 
 «Siteyi yayınla»ya (veya önce «Taslağı kaydet»e) tıklayıp cüzdanda imzalayın. Yayınlama yalnızca kalite kontrolü tamamen yeşilse önerilir; yayınladıktan sonra adres `{prefix}.gtokensite.com` olur.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Alt alan adı, özel alan adı ve yayınla düğmesi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Alt alan adı, özel alan adı ve yayınla düğmesi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

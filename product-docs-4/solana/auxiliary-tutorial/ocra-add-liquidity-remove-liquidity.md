@@ -23,19 +23,19 @@ Orca es uno de los DEX principales de Solana. Puedes añadir liquidez en la UI o
 
 1. Abre la entrada de liquidez/pools de [https://www.orca.so](https://www.orca.so) (la documentación antigua usa `orca.so/create-pool`) y conecta el monedero. Rellena los datos del token:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Elige el par y el tipo de pool, e indica cantidad o rango de precio.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Confirma la transacción y guarda la posición. Puedes verla en liquidez / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Para retirar, reduce la liquidez o cierra la posición y confirma en el monedero.
 

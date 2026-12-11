@@ -18,25 +18,25 @@ La **herramienta de instantánea de tokens** de **GTokenTool** extrae con precis
 
 Abre [Instantánea de tokens](https://gtokentool.com/tool/snapshot?chainId=56), conecta el monedero e indica el contrato del token que quieres instantanear; si necesitas una instantánea de un bloque histórico, indica el número de bloque.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Indica el token; el bloque es opcional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Indica el token; el bloque es opcional</p></figcaption></figure>
 
 ### 2. Pulsa «Consultar»
 
 La consulta lee las direcciones tenedoras y los saldos, y el resultado aparece en la lista de abajo.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Resultado: direcciones tenedoras y saldos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Resultado: direcciones tenedoras y saldos</p></figcaption></figure>
 
 ### 3. Filtra la lista
 
 Filtra por cantidad en cartera, dirección u otras condiciones y quita las direcciones que no necesites.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filtra la lista de tenedores</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Filtra la lista de tenedores</p></figcaption></figure>
 
 ### 4. Toma la instantánea y exporta
 
 Revisa la lista y pulsa «Instantánea ahora»; puedes exportar la tabla para el airdrop o el reparto de dividendos.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Toma la instantánea y exporta la lista</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Toma la instantánea y exporta la lista</p></figcaption></figure>
 
 ## Resultado y avisos
 

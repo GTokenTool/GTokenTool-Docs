@@ -30,9 +30,9 @@ Ouvrez la [page de téléchargement du site officiel MetaMask](https://metamask.
 
 Repérez le logo du renard et l’éditeur `metamask.io`, puis cliquez sur « Add to Chrome » → « Ajouter l’extension ». Une fois l’installation terminée, épinglez l’icône dans la barre d’outils du navigateur pour l’ouvrir plus facilement la prochaine fois.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Recherchez MetaMask dans le Chrome Web Store et vérifiez l’éditeur metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Recherchez MetaMask dans le Chrome Web Store et vérifiez l’éditeur metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Cliquez sur « Add to Chrome » pour installer l’extension</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Cliquez sur « Add to Chrome » pour installer l’extension</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Dans la fenêtre du navigateur, cliquez sur « Ajouter l’extension »</p></figcaption></figure>
 

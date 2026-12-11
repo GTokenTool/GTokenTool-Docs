@@ -28,13 +28,13 @@ Open de tokenmaker: [https://sol.gtokentool.com/zh-CN/Token/createToken](https:/
 
 Klik op “Wallet verbinden”, bevestig de verbinding in je wallet en kies bij de netwerknode **Main** (mainnet). Zodra de verbinding staat, zie je je walletadres rechtsboven. De schermafbeelding hieronder is gemaakt op testnet; kies bij het echte werk Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 2. Tokenmodus kiezen, tokeninfo invullen en logo uploaden
 
 Kies eerst bij “Tokenmodus” hoe je het token wilt aanmaken (voor deze pagina: “Standaardtoken”) en vul daarna de tokeninfo in:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Tokeninfo invullen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Tokeninfo invullen</p></figcaption></figure>
 
 **Volledige tokennaam**: de naam van het token (bijvoorbeeld GTokenTool). Engels, Chinees of een mix daarvan mag, maximaal 32 tekens.
 
@@ -54,7 +54,7 @@ Kies eerst bij “Tokenmodus” hoe je het token wilt aanmaken (voor deze pagina
 
 Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`” aan en vul alleen de velden in die je nodig hebt. De rest mag leeg blijven.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Contactgegevens toevoegen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Contactgegevens toevoegen</p></figcaption></figure>
 
 **Officiële website**: link naar de website van het project.
 
@@ -68,7 +68,7 @@ Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`�
 
 **Vanity-contract**: wil je het contractadres van je token een herkenbare vorm geven, genereer dan met de vanity-functie een adres en maak daarmee je token aan.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Vanity-contract genereren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Vanity-contract genereren</p></figcaption></figure>
 
 **Rechten**: hier bepaal je of je bij het aanmaken afstand doet van het update-, bevries- en mintrecht, en of het token naar een ander adres wordt gemint.
 
@@ -77,7 +77,7 @@ Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`�
 * **Afstand doen van mintrecht**: daarna kun je geen nieuwe tokens meer minten en ligt de totale supply vast. Afstand doen van het mintrecht geeft investeerders meestal meer vertrouwen.
 * **Minten naar een opgegeven adres**: het token wordt gemint naar het adres dat je invult, niet naar de wallet waarmee je aanmaakt.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Geavanceerde instellingen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Geavanceerde instellingen</p></figcaption></figure>
 
 {% hint style="warning" %}
 Rechten die je opgeeft, kun je niet terugdraaien. Wil je later liquiditeit toevoegen op Raydium, dan moet je afstand doen van het bevriesrecht en het mintrecht. Over het updaterecht beslis je zelf; doe je er afstand van, dan kun je de metadata niet meer wijzigen.
@@ -87,7 +87,7 @@ Rechten die je opgeeft, kun je niet terugdraaien. Wil je later liquiditeit toevo
 
 Controleer alle gegevens en klik op “`Confirm`”. Je wallet vraagt om de transactie te bevestigen; klik daar op “`Confirm`” om de kosten te betalen. Daarmee is het token aangemaakt.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
 
 ### 6. Tokeninfo bekijken
 

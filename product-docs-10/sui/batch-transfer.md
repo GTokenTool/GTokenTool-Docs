@@ -26,13 +26,13 @@ Toplu transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token]
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya tıklayın. Sayfanın sağındaki **Bu modül** alanından dört mod arasında geçiş yapabilirsiniz; şu anda **birden çoğa** modu açıktır.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Göndereceğiniz tokenı seçin
 
 **Airdrop tokenı** alanına tıklayıp göndereceğiniz SUI’yi veya belirli tokenı seçin; sağ tarafta token türü, ondalık basamak ve cüzdan bakiyesi görünür.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Airdrop tokenı seçimi"><figcaption><p>Airdrop tokenı: tokenı seçin ve bakiyeyi görün</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Airdrop tokenı seçimi"><figcaption><p>Airdrop tokenı: tokenı seçin ve bakiyeyi görün</p></figcaption></figure>
 
 ### 3. Alıcı adreslerini girin
 
@@ -42,7 +42,7 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya t
 * **Doğrudan yapıştır**: Her satıra bir adres ya da virgül/boşlukla ayırın;
 * Yalnızca adres girdiyseniz, sağdaki **Tek tutar** ile hepsini tek seferde doldurabilirsiniz.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Alıcı adreslerini girme"><figcaption><p>Alıcı adresler: dosya yükleyin veya her satıra adres ve tutar yazın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Alıcı adreslerini girme"><figcaption><p>Alıcı adresler: dosya yükleyin veya her satıra adres ve tutar yazın</p></figcaption></figure>
 
 ### 4. Tutarı ayarlayın
 
@@ -51,13 +51,13 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya t
 * **Tek tutar**: Tüm adresler aynı miktarı alır;
 * **Rastgele aralık**: Her adres için minimum ve maksimum arasında rastgele tutar üretilir.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Tutar ayarlama"><figcaption><p>Tutar: tek tutar veya rastgele aralık, ardından tümüne uygulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Tutar ayarlama"><figcaption><p>Tutar: tek tutar veya rastgele aralık, ardından tümüne uygulayın</p></figcaption></figure>
 
 ### 5. Gönderin ve cüzdanda onaylayın
 
 Alıcı adresleri ve tutarları kontrol edin (tutarlar soldaki adreslerle satır satır eşleşmelidir), gönder düğmesine tıklayın ve cüzdanda işlemi onaylayın.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Ücret ve gönderim"><figcaption><p>Ücret alanı: toplam tutarı ve hizmet ücretini kontrol edip gönderin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Ücret ve gönderim"><figcaption><p>Ücret alanı: toplam tutarı ve hizmet ücretini kontrol edip gönderin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

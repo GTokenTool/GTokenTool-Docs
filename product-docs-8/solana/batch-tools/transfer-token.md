@@ -27,7 +27,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](http
 
 En haut à droite, choisissez **Solana Mainnet**, puis cliquez sur « Connect » pour connecter le portefeuille. Une fois connecté, la zone de confirmation affiche le solde et les autres informations.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formulaire d'envoi par lots (actif à envoyer / adresses / confirmation)"><figcaption><p>Formulaire d'envoi par lots (actif à envoyer / adresses / confirmation)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Formulaire d'envoi par lots (actif à envoyer / adresses / confirmation)"><figcaption><p>Formulaire d'envoi par lots (actif à envoyer / adresses / confirmation)</p></figcaption></figure>
 
 ### 2. Choisir l’actif à envoyer
 
@@ -58,9 +58,9 @@ Cliquez sur « Remplir automatiquement les montants », puis choisissez :
 * **Montant identique** : le même montant pour toutes les adresses
 * **Aléatoire dans une plage** : un montant aléatoire entre le minimum et le maximum pour chaque adresse
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Remplissage automatique : montant identique"><figcaption><p>Remplissage automatique : montant identique</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Remplissage automatique : montant identique"><figcaption><p>Remplissage automatique : montant identique</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Remplissage automatique : aléatoire dans une plage"><figcaption><p>Remplissage automatique : aléatoire dans une plage</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Remplissage automatique : aléatoire dans une plage"><figcaption><p>Remplissage automatique : aléatoire dans une plage</p></figcaption></figure>
 
 ### 5. Vérifier et envoyer la transaction
 

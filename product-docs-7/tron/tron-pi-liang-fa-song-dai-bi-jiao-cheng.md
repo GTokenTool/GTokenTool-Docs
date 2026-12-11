@@ -23,14 +23,14 @@
 
 اضغط «ربط المحفظة» أعلى اليمين ووافق على TronLink، وأبقِ الشبكة على «الشبكة الرئيسية».
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="ربط المحفظة"><figcaption><p>تأكد من الشبكة أعلى اليمين واربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="ربط المحفظة"><figcaption><p>تأكد من الشبكة أعلى اليمين واربط المحفظة</p></figcaption></figure>
 
 ### 2. اختر الأصل الذي تريد إرساله
 
 * **ترك عنوان العملة فارغًا**: لإرسال TRX الأصلية.
 * **إدخال عنوان عقد TRC-20**: لإرسال تلك العملة. عند أول إرسال يجب أولًا منح عقد الإرسال الجماعي صلاحية على إجمالي هذه الدفعة، ثم يقوم نداء واحد بتحويل مخصصك صفًا بصف، دون توقيع لكل عنوان.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="اختيار أصل الإيردروب"><figcaption><p>اتركه فارغًا لإرسال TRX، وأدخل عنوان العقد لإرسال TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="اختيار أصل الإيردروب"><figcaption><p>اتركه فارغًا لإرسال TRX، وأدخل عنوان العقد لإرسال TRC-20</p></figcaption></figure>
 
 ### 3. جهّز قائمة المستلمين
 
@@ -41,7 +41,7 @@
 
 توفر الصفحة قالبًا للقائمة. وقبل حساب الإجمالي تُدمج العناوين المكررة تلقائيًا في عملية واحدة وتُعرض في الصفحة.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="تجهيز قائمة المستلمين"><figcaption><p>الصق القائمة أو ارفع CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="تجهيز قائمة المستلمين"><figcaption><p>الصق القائمة أو ارفع CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. حدد المبالغ
 
@@ -52,7 +52,7 @@
 
 ويجب أن يوافق المبلغ عدد المنازل العشرية للعملة.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="تحديد المبالغ"><figcaption><p>مبلغ موحد أو عشوائي ضمن نطاق</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="تحديد المبالغ"><figcaption><p>مبلغ موحد أو عشوائي ضمن نطاق</p></figcaption></figure>
 
 ### 5. راجع المعاينة والرسوم
 
@@ -65,7 +65,7 @@
 
 والقائمة التي تتجاوز 200 عنوان تُقسَّم تلقائيًا إلى دفعات متتالية، وتُحتسب 30 TRX لكل دفعة.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="مراجعة المعاينة والرسوم"><figcaption><p>راجع معاينة المطابقة والرسوم ثم اضغط «بدء الإيردروب»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="مراجعة المعاينة والرسوم"><figcaption><p>راجع معاينة المطابقة والرسوم ثم اضغط «بدء الإيردروب»</p></figcaption></figure>
 
 ### 6. وقّع وأرسل
 

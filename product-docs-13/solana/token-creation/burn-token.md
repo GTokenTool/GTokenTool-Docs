@@ -22,7 +22,7 @@ GTokenTool का टोकन बर्न टूल आपके वॉले�
 
 ऊपर दाईं ओर से वॉलेट कनेक्ट करें, Phantom वॉलेट चुनें और नेटवर्क नोड में **Main** (मेननेट) चुनें। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली काम करते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
 
 ### 2. जिस टोकन को बर्न करना है उसे डालें
 

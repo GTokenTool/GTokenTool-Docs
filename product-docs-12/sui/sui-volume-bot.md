@@ -28,19 +28,19 @@ Marktkapitalisatiebot: [https://sui.gtokentool.com/zh-CN/market](https://sui.gto
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kies een tokenpaar
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Tokenpaar"><figcaption><p>Tokenpaar: basistoken en doeltoken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Tokenpaar"><figcaption><p>Tokenpaar: basistoken en doeltoken</p></figcaption></figure>
 
 **Basistoken (waardetoken):** klik op het vak voor het basistoken en kies in het venster SUI, USDC of USDT:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Basistoken kiezen"><figcaption><p>Basistoken: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Basistoken kiezen"><figcaption><p>Basistoken: SUI / USDC / USDT</p></figcaption></figure>
 
 **Doeltoken:** klik op het vak voor het doeltoken en voer in het venster het volledige Sui-tokentype in (de vorm `0x…::module::SYMBOL`, bijvoorbeeld `0x0eab…369c::echo::ECHO`), zoek en kies het. Je moet eerst je wallet verbinden voordat je on-chain tokens kunt zoeken.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Doeltoken kiezen"><figcaption><p>Doeltoken: voer het volledige tokentype in en zoek</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Doeltoken kiezen"><figcaption><p>Doeltoken: voer het volledige tokentype in en zoek</p></figcaption></figure>
 
 ### 3. Kies de modus en stel de parameters in
 
@@ -48,9 +48,9 @@ Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet v
 * **Verkopen (koers drukken):** de doelprijs moet lager liggen dan de huidige prijs; het bedrag is de hoeveelheid tokens die je verkoopt.
 * **Volume opkrikken:** willekeurig kopen en verkopen, met instelbare koop-/verkoopkans, bedragen en minimale drempel.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Parameters voor de verkoopmodus"><figcaption><p>Parameters voor de verkoopmodus (koers drukken)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Parameters voor de verkoopmodus"><figcaption><p>Parameters voor de verkoopmodus (koers drukken)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Parameters voor de volumemodus"><figcaption><p>Parameters voor de volumemodus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Parameters voor de volumemodus"><figcaption><p>Parameters voor de volumemodus</p></figcaption></figure>
 
 Toelichting bij de uitvoeringsparameters:
 
@@ -68,13 +68,13 @@ Klik rechts op het tabblad «Botwallets» (of op «Wallets beheren») en klik op
 * na het importeren kun je met «Wallets verversen» de saldi bijwerken en met «Alles verwijderen» alles wissen;
 * alleen aangevinkte wallets doen mee aan de transacties.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Botwallets"><figcaption><p>Botwallets: importeer wallets en vink aan wie meedoet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Botwallets"><figcaption><p>Botwallets: importeer wallets en vink aan wie meedoet</p></figcaption></figure>
 
 ### 5. Start de bot
 
 Ga terug naar het tabblad «Marktkapitalisatie-bot», vink de wallets aan en klik op «Start». Het logboek loopt live mee; klik op «Stop» als je wilt stoppen. Elke run wordt als aparte regel opgeslagen.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Uitvoerlogboek"><figcaption><p>Uitvoerlogboek: start / stop, logboek en actuele prijs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Uitvoerlogboek"><figcaption><p>Uitvoerlogboek: start / stop, logboek en actuele prijs</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

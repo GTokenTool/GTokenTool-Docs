@@ -22,19 +22,19 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https://s
 
 Arah default **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Formulir wrap WSOL"><figcaption><p>Arah wrap: SOL di atas, WSOL di bawah</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Formulir wrap WSOL"><figcaption><p>Arah wrap: SOL di atas, WSOL di bawah</p></figcaption></figure>
 
 ### 2. Masukkan jumlah dan konfirmasi wrap
 
 Masukkan nominal, atau gunakan **25% / 50% / 75% / MAX**. Setelah memastikan kurs 1:1, klik hubungkan/konfirmasi dan tanda tangani di dompet.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Konfirmasi wrap"><figcaption><p>1 SOL = 1 WSOL; tanda tangan setelah konfirmasi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Konfirmasi wrap"><figcaption><p>1 SOL = 1 WSOL; tanda tangan setelah konfirmasi</p></figcaption></figure>
 
 ### 3. Beralih ke unwrap (WSOL → SOL)
 
 Klik panah "Tukar" di tengah untuk beralih ke WSOL → SOL. Tombol persentase disembunyikan; halaman selalu mengingatkan: WSOL ke SOL hanya bisa penuh.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Arah unwrap WSOL"><figcaption><p>Beralih ke WSOL → SOL (hanya penuh)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Arah unwrap WSOL"><figcaption><p>Beralih ke WSOL → SOL (hanya penuh)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Unwrap hanya bisa penuh. Jika hanya ingin mengirim sebagian WSOL, proses di alat lain dulu, atau bungkus hanya jumlah yang diperlukan.

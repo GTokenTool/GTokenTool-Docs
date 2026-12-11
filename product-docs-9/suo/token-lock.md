@@ -28,9 +28,9 @@ Die Seite zeigt die Sperrvertragsadresse des aktuellen Netzwerks – je Chain ei
 
 Öffne [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), verbinde deine Wallet und wähle das Netzwerk.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Parameter der Token-Sperre eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Parameter der Token-Sperre eintragen</p></figcaption></figure>
 
 ### 2. Sperrdaten eintragen
 
@@ -39,13 +39,13 @@ Die Seite zeigt die Sperrvertragsadresse des aktuellen Netzwerks – je Chain ei
 * **Freigabezeitpunkt**: muss in der Zukunft liegen, vorher lässt sich nichts entsperren.
 * **Name der Sperre**: wird in den Vertrag geschrieben, darf leer bleiben, z. B. „Team-Sperre“, maximal 200 Zeichen.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Token-Adresse, Sperrmenge, Freigabezeitpunkt und Name eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Token-Adresse, Sperrmenge, Freigabezeitpunkt und Name eintragen</p></figcaption></figure>
 
 ### 3. Absenden
 
 Beim ersten Sperren gibst du dem Sperrvertrag zuerst eine Freigabe (Approve) für die Token. Reicht das bestehende Limit, wird der Schritt übersprungen und direkt gesperrt.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>„Sperre bestätigen“ klicken und in der Wallet Freigabe und Sperre signieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>„Sperre bestätigen“ klicken und in der Wallet Freigabe und Sperre signieren</p></figcaption></figure>
 
 Klick auf `Sperre bestätigen` und bestätige Freigabe und Sperrtransaktion in deiner Wallet. Danach findest du die Sperre in [Meine Sperren](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -59,7 +59,7 @@ Klick auf `Sperre bestätigen` und bestätige Freigabe und Sperrtransaktion in d
 
 Die ausführliche Bedienung steht in [Meine Sperren: Entsperren, verlängern, erhöhen](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Nach dem Anlegen in „Meine Sperren“ sichtbar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Nach dem Anlegen in „Meine Sperren“ sichtbar</p></figcaption></figure>
 
 ## FAQ
 

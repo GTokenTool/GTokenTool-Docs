@@ -21,11 +21,11 @@ NFT बनाने का मतलब है चेन पर एक ERC-721 �
 
 [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) खोलें और वॉलेट कनेक्ट करें। मौजूदा नेटवर्क पर NFT कलेक्शन फ़ैक्टरी डिप्लॉय होनी चाहिए, पेज सीधे बता देता है कि यह समर्थित है या नहीं।
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>NFT कलेक्शन की जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>NFT कलेक्शन की जानकारी भरें</p></figcaption></figure>
 
 ### 2. कलेक्शन की जानकारी भरें
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>नाम, सिंबल, संख्या, ओनरशिप पता और कवर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>नाम, सिंबल, संख्या, ओनरशिप पता और कवर भरें</p></figcaption></figure>
 
 * **NFT का नाम**: कलेक्शन का नाम, जैसे `G Token Pass`।
 * **NFT का सिंबल**: कलेक्शन का सिंबल, जैसे `GTP`।
@@ -40,7 +40,7 @@ NFT बनाने का मतलब है चेन पर एक ERC-721 �
 
 डिप्लॉयमेंट का खर्च मिलाकर `NFT बनाएँ` दबाएँ और वॉलेट में शुल्क व गैस चुकाएँ। बनने के बाद पेज NFT कॉन्ट्रैक्ट पता दिखाता है।
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>डिप्लॉयमेंट खर्च मिलाकर «NFT बनाएँ» दबाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>डिप्लॉयमेंट खर्च मिलाकर «NFT बनाएँ» दबाएँ</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

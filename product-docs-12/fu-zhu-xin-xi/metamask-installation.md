@@ -30,9 +30,9 @@ Open de [downloadpagina van MetaMask](https://metamask.io/download/) en kies je 
 
 Let op het vossenlogo en uitgever `metamask.io`, klik op «Add to Chrome» → «Extensie toevoegen» en zet het pictogram na de installatie vast in de werkbalk, zodat je het de volgende keer snel terugvindt.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Zoek MetaMask in de Chrome Web Store en let op uitgever metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Zoek MetaMask in de Chrome Web Store en let op uitgever metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Klik op «Add to Chrome» om de extensie te installeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Klik op «Add to Chrome» om de extensie te installeren</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Klik in de pop-up van de browser op «Extensie toevoegen»</p></figcaption></figure>
 

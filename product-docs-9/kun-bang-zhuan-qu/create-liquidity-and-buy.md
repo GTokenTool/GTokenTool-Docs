@@ -25,7 +25,7 @@ Der gesamte Ablauf braucht **keine verbundene Browser-Wallet**: Pool-Erstellung 
 
 Die Seite braucht keine Wallet-Verbindung; das Pool-Wallet kommt in Schritt 2 per privatem Schlüssel.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Pool erstellen und gleichzeitig kaufen: Pool und Ersteinkäufe mehrerer Wallets im selben Block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Pool erstellen und gleichzeitig kaufen: Pool und Ersteinkäufe mehrerer Wallets im selben Block</p></figcaption></figure>
 
 ### 2. Privaten Schlüssel des Erstell-Wallets eingeben
 
@@ -37,7 +37,7 @@ Darunter erscheinen die zugehörige **Wallet-Adresse** und das **BNB-Guthaben**.
 Nutze ein frisches Wallet nur für diesen Pool, kein Wallet mit langfristigen Assets; der Schlüssel wird ausschließlich lokal zum Signieren genutzt, nicht hochgeladen und nicht gespeichert.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Privaten Schlüssel eingeben, die Seite zeigt Adresse und BNB-Guthaben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Privaten Schlüssel eingeben, die Seite zeigt Adresse und BNB-Guthaben</p></figcaption></figure>
 
 ### 3. Liquiditätsparameter eintragen
 
@@ -48,7 +48,7 @@ Nutze ein frisches Wallet nur für diesen Pool, kein Wallet mit langfristigen As
 
 Beide Mengen bestimmen den Startpreis: `TokenA-Menge ÷ TokenB-Menge` ist der Eröffnungskurs. Danach zeigt die Seite Kürzel, Dezimalstellen und Wallet-Guthaben.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Adressen und Mengen von TokenA / TokenB eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Adressen und Mengen von TokenA / TokenB eintragen</p></figcaption></figure>
 
 ### 4. Handelsschalter setzen (optional)
 
@@ -56,7 +56,7 @@ Hat der TokenB-Vertrag eine parameterlose Methode wie `openTrading`, kannst du �
 
 Bist du unsicher, ob TokenB diese Methode hat, lass den Haken weg.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Handelsschalter: ruft nach der Pool-Erstellung die parameterlose Methode von TokenB auf</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Handelsschalter: ruft nach der Pool-Erstellung die parameterlose Methode von TokenB auf</p></figcaption></figure>
 
 ### 5. Kauf-Wallets importieren oder erzeugen
 
@@ -67,7 +67,7 @@ Klicke im Bereich „Kaufparameter · Toolbox“ auf „Wallet erzeugen“ oder 
 * jedes Wallet behält etwa 0,001 BNB für Gas;
 * Servicegebühr und Pool-Kosten zahlt das Erstell-Wallet oben; die Wallets in der Tabelle zahlen nur ihren eigenen Kauf und ihr Gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>3 Kauf-Wallets erzeugen und die Kaufbeträge Zeile für Zeile eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>3 Kauf-Wallets erzeugen und die Kaufbeträge Zeile für Zeile eintragen</p></figcaption></figure>
 
 ### 6. „Bestätigen“ klicken
 
@@ -82,7 +82,7 @@ Die Seite simuliert zuerst das komplette Paket; scheitert eine Transaktion, stop
 
 Bei Erfolg steht im „Status“ **Auf der Chain**, darunter jede Transaktion des Pakets (bei 3 Wallets insgesamt 6) – der Hash lässt sich über „Block-Explorer“ öffnen.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool und Käufe erfolgreich: Plattformgebühr, Pool und Käufe im selben Block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pool und Käufe erfolgreich: Plattformgebühr, Pool und Käufe im selben Block</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

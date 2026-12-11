@@ -22,15 +22,15 @@ NFT कॉन्ट्रैक्ट सिर्फ़ प्लेटफ़�
 
 टोकन जारी करने का पेज [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) खोलें, ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें, ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें और **Injected** चुनें (ब्राउज़र एक्सटेंशन वॉलेट, जैसे MetaMask)।
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. NFT डिविडेंड + LP डिविडेंड चुनें और बुनियादी जानकारी भरें
 
 «टोकन टाइप चुनें» में **NFT डिविडेंड + LP डिविडेंड** पर क्लिक करें और टोकन का नाम, सिंबल, दशमलव अंक, कुल सप्लाई और मार्केटिंग वॉलेट का पता भरें।
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>NFT डिविडेंड + LP डिविडेंड चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>NFT डिविडेंड + LP डिविडेंड चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
 
 ### 3. NFT, ट्रेडिंग जोड़ी और डिविडेंड सेटिंग भरें
 
@@ -41,13 +41,13 @@ NFT कॉन्ट्रैक्ट सिर्फ़ प्लेटफ़�
 * **न्यूनतम लिक्विडिटी जोड़ने की राशि**: ट्रेडिंग जोड़ी का टोकन असल में Pair में कितना भेजा जाता है, उसके हिसाब से भरें; इससे कम राशि वाली लिक्विडिटी जोड़ने की ट्रांज़ैक्शन रिवर्ट हो जाती है।
 * **एक्सचेंज/रूट, बेस टोकन, डिविडेंड टोकन**।
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>NFT कॉन्ट्रैक्ट, डिविडेंड राशि और ट्रेडिंग जोड़ी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>NFT कॉन्ट्रैक्ट, डिविडेंड राशि और ट्रेडिंग जोड़ी भरें</p></figcaption></figure>
 
 ### 4. शुल्क जाँचें और डिप्लॉय करें
 
 जाँचें कि «इस बार का प्लेटफ़ॉर्म डिप्लॉयमेंट शुल्क» **0.05 BNB** है; वॉलेट का नेटवर्क शुल्क अलग से लगेगा। «टोकन बनाएँ» पर क्लिक करें, वॉलेट में नेटवर्क, प्लेटफ़ॉर्म शुल्क और गैस जाँचें, ट्रांज़ैक्शन की पुष्टि करें और चेन पर आने का इंतज़ार करें।
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
 
 ### 5. डिप्लॉय होने के बाद
 

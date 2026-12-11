@@ -25,7 +25,7 @@ description: "PancakeSwap V2 लिक्विडिटी पूल बना�
 
 इस पेज पर वॉलेट कनेक्ट नहीं करना है; पूल बनाने वाला वॉलेट दूसरे चरण में प्राइवेट की से जोड़ा जाता है।
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>पूल बनाते ही साथ में खरीद: पूल बनाना और कई वॉलेट की पहली खरीद एक ही ब्लॉक में</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>पूल बनाते ही साथ में खरीद: पूल बनाना और कई वॉलेट की पहली खरीद एक ही ब्लॉक में</p></figcaption></figure>
 
 ### 2. क्रिएशन वॉलेट की प्राइवेट की भरें
 
@@ -37,7 +37,7 @@ description: "PancakeSwap V2 लिक्विडिटी पूल बना�
 पूल बनाने के लिए बिल्कुल नया वॉलेट इस्तेमाल करें, लंबे समय तक संपत्ति रखने वाला वॉलेट नहीं; प्राइवेट की सिर्फ़ लोकल सिग्निंग में लगती है, अपलोड नहीं होती और डिस्क पर सेव नहीं होती।
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>क्रिएशन वॉलेट की प्राइवेट की भरें, पेज पता और BNB बैलेंस दिखाता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>क्रिएशन वॉलेट की प्राइवेट की भरें, पेज पता और BNB बैलेंस दिखाता है</p></figcaption></figure>
 
 ### 3. लिक्विडिटी के पैरामीटर भरें
 
@@ -48,7 +48,7 @@ description: "PancakeSwap V2 लिक्विडिटी पूल बना�
 
 दोनों मात्राएँ ओपनिंग प्राइस तय करती हैं: `TokenA मात्रा ÷ TokenB मात्रा` ही शुरुआती कीमत है। भरने के बाद पेज टोकन सिंबल, दशमलव स्थान और वॉलेट बैलेंस दिखाता है।
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>TokenA / TokenB के पते और पूल मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>TokenA / TokenB के पते और पूल मात्रा भरें</p></figcaption></figure>
 
 ### 4. ट्रेडिंग स्विच सेट करें (वैकल्पिक)
 
@@ -56,7 +56,7 @@ description: "PancakeSwap V2 लिक्विडिटी पूल बना�
 
 अगर पक्का नहीं कि TokenB में यह फ़ंक्शन है, तो इसे बिना चुने रहने दें।
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>ट्रेडिंग स्विच: पूल बनने के बाद TokenB का बिना पैरामीटर फ़ंक्शन कॉल करके स्वैप खोलें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>ट्रेडिंग स्विच: पूल बनने के बाद TokenB का बिना पैरामीटर फ़ंक्शन कॉल करके स्वैप खोलें</p></figcaption></figure>
 
 ### 5. खरीदने वाले वॉलेट इम्पोर्ट करें या जनरेट करें
 
@@ -67,7 +67,7 @@ description: "PancakeSwap V2 लिक्विडिटी पूल बना�
 * हर वॉलेट में लगभग 0.001 BNB गैस के लिए छोड़ें;
 * प्लेटफ़ॉर्म सेवा शुल्क और पूल बनाने का ख़र्च ऊपर वाला क्रिएशन वॉलेट चुकाता है; टेबल के वॉलेट सिर्फ़ अपनी खरीद और गैस संभालते हैं।
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>3 खरीदने वाले वॉलेट जनरेट करें और हर पंक्ति में खरीद राशि भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>3 खरीदने वाले वॉलेट जनरेट करें और हर पंक्ति में खरीद राशि भरें</p></figcaption></figure>
 
 ### 6. «पुष्टि करें» पर क्लिक करें
 
@@ -82,7 +82,7 @@ description: "PancakeSwap V2 लिक्विडिटी पूल बना�
 
 सफल होने पर «स्थिति» में **ऑन-चेन** दिखता है और नीचे इस बंडल का हर ट्रांज़ैक्शन सूचीबद्ध होता है (3 वॉलेट के उदाहरण में कुल 6 ट्रांज़ैक्शन); हैश पर क्लिक करके «ब्लॉक एक्सप्लोरर» में देखा जा सकता है।
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>पूल बनना और खरीद सफल: प्लेटफ़ॉर्म शुल्क, पूल बनाना और हर वॉलेट की खरीद एक ही ब्लॉक में पैक</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>पूल बनना और खरीद सफल: प्लेटफ़ॉर्म शुल्क, पूल बनाना और हर वॉलेट की खरीद एक ही ब्लॉक में पैक</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

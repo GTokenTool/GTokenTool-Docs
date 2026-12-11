@@ -18,7 +18,7 @@ Les verrous de tokens et les verrous LP apparaissent tous dans « Mes verrouilla
 
 Ouvrez [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), connectez le portefeuille utilisé pour créer le verrou et choisissez le réseau correspondant.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Mes verrouillages : verrous de tokens et verrous LP listés ensemble</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Mes verrouillages : verrous de tokens et verrous LP listés ensemble</p></figcaption></figure>
 
 La liste affiche à la fois les verrous de tokens et les verrous LP, avec le numéro d’entrée, le type, l’adresse du token ou du LP, le nom du verrou, la quantité verrouillée, la quantité déverrouillée, la date de déverrouillage et le statut.
 
@@ -36,7 +36,7 @@ Avant l’échéance, aucune option de déverrouillage n’apparaît, et le cont
 
 ### 4. Prolonger la durée du verrou
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Après avoir cliqué sur « Prolonger le verrou », saisir une date de déverrouillage plus lointaine</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Après avoir cliqué sur « Prolonger le verrou », saisir une date de déverrouillage plus lointaine</p></figcaption></figure>
 
 
 À droite de l’entrée, cliquez sur `Prolonger le verrou` et choisissez une date postérieure à la date de déverrouillage actuelle. Après confirmation, la quantité verrouillée reste inchangée : seule la date est repoussée.

@@ -21,9 +21,9 @@ Uniswap — самая популярная децентрализованная
 
 После открытия нажмите «Подключить кошелёк» в правом верхнем углу.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Открываем Uniswap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Открываем Uniswap</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>Подключаем кошелёк</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>Подключаем кошелёк</p></figcaption></figure>
 
 ### 2. Выберите V2
 
@@ -41,7 +41,7 @@ V2 — старая версия Uniswap с простым интерфейсо�
 
 Нажмите «Проверить», затем, если всё верно, «Создать» и подтвердите транзакцию в кошельке.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>Вводим суммы</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Вводим суммы</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Подтверждение в кошельке</p></figcaption></figure>
 

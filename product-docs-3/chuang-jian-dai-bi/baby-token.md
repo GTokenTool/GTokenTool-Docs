@@ -22,15 +22,15 @@ Dividen berasal dari transaksi nyata — volume transaksi menentukan besarnya. L
 
 Buka halaman penerbitan [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pilih jaringan di menu atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih dividen pemegang dan isi informasi dasar
 
 Di "Pilih jenis token" klik **Dividen pemegang**, lalu isi nama token, simbol, desimal, total supply, dan alamat dompet marketing.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Pilih dividen pemegang dan isi informasi dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Pilih dividen pemegang dan isi informasi dasar</p></figcaption></figure>
 
 ### 3. Isi pasangan trading dan pengaturan dividen
 
@@ -38,13 +38,13 @@ Di "Pasangan trading dan dividen", pilih bursa/rute, koin base pool, dan koin di
 
 Di "Opsi fitur", buka "Pengaturan biaya beli/jual" dan atur pajak beli/jual serta rasio dividen; detail seperti ambang dividen diisi di pengaturan yang terbuka. Untuk token dividen, setelah biaya dinyalakan, biaya dividen beli dan jual tidak boleh sama-sama 0, karena dividen tidak akan terbentuk.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Pilih koin dividen dan atur biaya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Pilih koin dividen dan atur biaya</p></figcaption></figure>
 
 ### 4. Periksa biaya lalu deploy
 
 Pastikan "Biaya layanan deploy platform kali ini" **0,05 BNB**, dan biaya jaringan dompet dihitung terpisah. Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu on-chain.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 5. Setelah deploy selesai
 

@@ -23,13 +23,13 @@ Snapshot’lar genellikle airdrop dağıtımı, oy hakkı veya ödül listesi be
 
 [Token snapshot](https://sol.gtokentool.com/zh-CN/Token/Snapshot) sayfasını açın ve ağ düğümü olarak **Main** (ana ağ) seçin. Bu özellik için cüzdan bağlamanız gerekmez.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Token snapshot sayfasını açma ve ana ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Token snapshot sayfasını açma ve ana ağ seçimi</p></figcaption></figure>
 
 ### 2. Token adresini girin
 
 “Token adresi” alanına snapshot alınacak tokenın adresini yapıştırın. Adres tanındığında altında tokenın adı ve simgesi görünür; doğru tokenı sorguladığınızdan emin olun.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Token adresini girme ve token bilgilerinin gösterimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Token adresini girme ve token bilgilerinin gösterimi</p></figcaption></figure>
 
 ### 3. Filtre koşullarını ayarlayın, “Hemen snapshot al”a tıklayın
 

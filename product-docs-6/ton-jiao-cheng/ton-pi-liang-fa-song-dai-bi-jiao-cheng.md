@@ -24,14 +24,14 @@ description: Полная пошаговая инструкция по масс�
 
 Откройте страницу массовой отправки [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), нажмите «Подключить кошелёк» в правом верхнем углу, выберите Tonkeeper и подтвердите подключение.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Нажмите «Подключить кошелёк» в правом верхнем углу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Нажмите «Подключить кошелёк» в правом верхнем углу</p></figcaption></figure>
 
 ### 2. Выберите, что отправлять
 
 * **TON**: поле адреса токена оставьте пустым.
 * **Другой токен (Jetton)**: укажите адрес главного контракта токена — название, символ и точность подставятся автоматически.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Если адрес токена не указан, отправляется основная монета TON</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Если адрес токена не указан, отправляется основная монета TON</p></figcaption></figure>
 
 ### 3. Заполните адреса получателей
 
@@ -52,7 +52,7 @@ description: Полная пошаговая инструкция по масс�
 
 Вверху обеих колонок отображается число корректных строк; адреса неверного формата и строки без суммы подсвечиваются красным — исправьте их и продолжайте.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Адреса и суммы сопоставляются построчно, ниже — предпросмотр пар</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Адреса и суммы сопоставляются построчно, ниже — предпросмотр пар</p></figcaption></figure>
 
 ### 5. Проверьте предпросмотр и отправьте
 

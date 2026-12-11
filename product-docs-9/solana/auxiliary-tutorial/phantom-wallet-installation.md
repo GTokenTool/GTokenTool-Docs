@@ -16,11 +16,11 @@ Mittlerweile ist Phantom die erste Wahl für viele, die auf Solana aktiv sind. W
 
 1. Öffne zuerst die offizielle Phantom-Seite: [https://phantom.app/download](https://phantom.app/download) und klicke auf den Browser `Chrome`.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Klicke wie im Bild auf `Zu Chrome hinzufügen`.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Es erscheint der Hinweis `Erweiterung hinzufügen` – klicke darauf.
 

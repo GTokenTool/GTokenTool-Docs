@@ -24,7 +24,7 @@ Token verwalten: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“; am besten mit Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token suchen oder auswählen
 

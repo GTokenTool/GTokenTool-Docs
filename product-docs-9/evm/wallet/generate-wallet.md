@@ -19,13 +19,13 @@ Der Batch-Generator liefert dir eine ganze Ladung frischer Adressen – jede mit
 
 Seite öffnen und in der Karte „Wallets im Batch erzeugen“ die „Anzahl“ eintragen. Das Feld nimmt nur ganze Zahlen ab 1; leer oder 0 gibt einen roten Hinweis, und „Erzeugen“ wird ebenfalls blockiert.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Anzahl eintragen; vor dem Erzeugen sind „Alles kopieren“ und „Schlüsseltabelle herunterladen“ ausgegraut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Anzahl eintragen; vor dem Erzeugen sind „Alles kopieren“ und „Schlüsseltabelle herunterladen“ ausgegraut</p></figcaption></figure>
 
 ### 2. Erzeugen und Adressen samt Schlüsseln holen
 
 Auf „Erzeugen“ klicken: Der Browser baut die gewünschte Zahl Wallets lokal, jeder Eintrag zeigt Adresse und Schlüssel, rechts daneben „Schlüssel kopieren“. Die Schlüssel laufen nicht über einen Server – wie schnell es geht, hängt nur an diesem Gerät.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Ergebnis: eine Zeile pro Wallet, Adresse oben, Schlüssel unten (im Bild unkenntlich gemacht)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Ergebnis: eine Zeile pro Wallet, Adresse oben, Schlüssel unten (im Bild unkenntlich gemacht)</p></figcaption></figure>
 
 ### 3. Backup exportieren
 
@@ -36,11 +36,11 @@ Direkt nach dem Erzeugen exportieren – auf zwei Wegen:
 
 Danach bestätigt ein Hinweis das Kopieren bzw. den Download. Das Ergebnis lebt nur auf der aktuellen Seite – neu laden oder schließen und die Liste ist leer. Also erst exportieren, dann weitermachen.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Hinweis nach „Alles kopieren“</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Hinweis nach „Alles kopieren“</p></figcaption></figure>
 
 Unten auf der Seite steht der Sicherheitshinweis genau dazu: Schlüssel entstehen nur lokal und werden nicht hochgeladen – aber was auf diesem Gerät liegt, liegt auf diesem Gerät.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Sicherheitshinweis unten auf der Seite</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Sicherheitshinweis unten auf der Seite</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

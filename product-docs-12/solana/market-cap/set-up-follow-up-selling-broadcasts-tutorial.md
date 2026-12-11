@@ -37,7 +37,7 @@ Open de pagina van de copy-sellbot: [https://sol.gtokentool.com/zh-CN/market/fol
 
 Zoek onder «Verkoopregels» het blok «Meldingen en infrastructuur». Dat is optioneel: zonder invulling werkt de monitoring gewoon. Op de copy-sellpagina staat «Telegram-meldingen» standaard aan. Vul bij «Groeps-ID» het ID in dat je net hebt gekopieerd; de placeholder is «Voer je Telegram-groeps-ID in».
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram-meldingen en groeps-ID onder Meldingen en infrastructuur"><figcaption><p>Vul bij «Groeps-ID» je Telegram-groeps-ID in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram-meldingen en groeps-ID onder Meldingen en infrastructuur"><figcaption><p>Vul bij «Groeps-ID» je Telegram-groeps-ID in</p></figcaption></figure>
 
 Start daarna de monitoring en laat de pagina open staan. Klopt de configuratie, dan verschijnen er verkoopberichten in de groep. De afbeelding hieronder is een ouder meldingsformaat: alleen om de opbouw van het bericht te vergelijken, niet het resultaat van deze sessie.
 

@@ -26,7 +26,7 @@ description: "الحظر ورفع الحظر على سلسلة Sui: تجميد �
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة»، ويُفضّل استخدام Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. ابحث عن العملة أو اخترها
 
@@ -42,7 +42,7 @@ description: "الحظر ورفع الحظر على سلسلة Sui: تجميد �
 * **حظر شامل**: تقييد كل تحويلات هذه العملة دفعة واحدة، مناسب لإيقاف الخسائر الطارئ
 * **رفع الحظر الشامل**: استعادة التحويلات بشكل شامل
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
 
 بعد التحقق من العنوان اضغط الزر المقابل وأكد المعاملة في نافذة المحفظة (الرسوم 1 SUI).
 
@@ -50,7 +50,7 @@ description: "الحظر ورفع الحظر على سلسلة Sui: تجميد �
 
 اضغط تبويب «رفع التجميد»، وأدخل العنوان المراد رفع الحظر عنه، ثم اضغط «رفع الحظر» وأكد في المحفظة.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
 
 ### 5. راجع النتيجة
 

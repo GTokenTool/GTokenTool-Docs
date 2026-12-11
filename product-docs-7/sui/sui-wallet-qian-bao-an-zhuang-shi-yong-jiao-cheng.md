@@ -28,7 +28,7 @@ Sui Wallet هي المحفظة الرسمية لشبكة Sui، وتغيّر اس
 
 بعد اكتمال التثبيت افتح المحفظة من شريط الإضافات أعلى يمين المتصفح:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="صفحة الترحيب في محفظة Slush"><figcaption><p>صفحة الترحيب في Slush (Sui Wallet سابقًا)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="صفحة الترحيب في محفظة Slush"><figcaption><p>صفحة الترحيب في Slush (Sui Wallet سابقًا)</p></figcaption></figure>
 
 ### 2. أنشئ حسابًا أو استورده
 
@@ -39,7 +39,7 @@ Sui Wallet هي المحفظة الرسمية لشبكة Sui، وتغيّر اس
 * **Private key**: استيراد حساب موجود بالمفتاح الخاص
 * **Ledger**: ربط محفظة أجهزة
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="اختيار طريقة إنشاء الحساب"><figcaption><p>اختيار طريقة إنشاء الحساب: تسجيل اجتماعي / عبارة 12 كلمة / مفتاح خاص / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="اختيار طريقة إنشاء الحساب"><figcaption><p>اختيار طريقة إنشاء الحساب: تسجيل اجتماعي / عبارة 12 كلمة / مفتاح خاص / Ledger</p></figcaption></figure>
 
 ### 3. انسخ العبارة الاستردادية واحفظها وعيّن كلمة المرور
 
@@ -73,9 +73,9 @@ Sui Wallet هي المحفظة الرسمية لشبكة Sui، وتغيّر اس
 * خطوات إنشاء الحساب في الهاتف مثل الإضافة: اختر «Passphrase» لإنشاء حساب من 12 كلمة أو استيراده (ويمكن أيضًا التسجيل الاجتماعي أو الاستيراد بالمفتاح الخاص)، ثم احفظ العبارة الاستردادية وعيّن كلمة المرور.
 * يبدّل المطورون الشبكة من «Profile ← Network» بين الشبكة الرئيسية وشبكة الاختبار وشبكة التطوير؛ وتُحصل SUI التجريبية من صنبور Sui الرسمي: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="صفحة الترحيب في Slush للهاتف"><figcaption><p>Slush للهاتف: صفحة الترحيب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="صفحة الترحيب في Slush للهاتف"><figcaption><p>Slush للهاتف: صفحة الترحيب</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="إنشاء حساب في Slush للهاتف"><figcaption><p>Slush للهاتف: اختيار طريقة إنشاء الحساب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="إنشاء حساب في Slush للهاتف"><figcaption><p>Slush للهاتف: اختيار طريقة إنشاء الحساب</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

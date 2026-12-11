@@ -27,7 +27,7 @@ Bulkinzameling: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyTo
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat. Je kunt ook via «Deze module» rechts vanuit een andere modus hiernaartoe schakelen.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kies het token en vul het ontvangstadres in
 
@@ -35,19 +35,19 @@ Controleer rechtsboven of het netwerk op «Mainnet» staat. Je kunt ook via «De
 * **Ontvangstadres voor de inzameling**: hier komen alle ingezamelde tokens terecht;
 * **Aantal per wallet**: laat je dit leeg, dan wordt alles ingezameld; bij native SUI gaat eerst de gas eraf.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Instellingen voor de inzameling"><figcaption><p>Instellingen: token, ontvangstadres en aantal per wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Instellingen voor de inzameling"><figcaption><p>Instellingen: token, ontvangstadres en aantal per wallet</p></figcaption></figure>
 
 ### 3. Controleer de servicekosten
 
 De servicekosten worden per bronwallet gerekend (0.1 SUI per wallet) en samen met de inzamelingstransactie van die wallet betaald. De pagina toont het verwachte totaal; wallets met te weinig saldo, overgeslagen wallets en mislukte wallets worden niet belast.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Servicekosten"><figcaption><p>Servicekosten: 0.1 SUI per bronwallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Servicekosten"><figcaption><p>Servicekosten: 0.1 SUI per bronwallet</p></figcaption></figure>
 
 ### 4. Importeer de bronwallets
 
 Plak in «Bronwallets importeren» per regel één privésleutel, of upload een bestand. `suiprivkey…`, Base64 en Hex worden ondersteund. Privésleutels worden alleen lokaal in het geheugen gebruikt om te ondertekenen; ze worden niet geüpload en niet in de browseropslag bewaard.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Bronwallets importeren"><figcaption><p>Bronwallets importeren: privésleutels worden alleen lokaal gebruikt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Bronwallets importeren"><figcaption><p>Bronwallets importeren: privésleutels worden alleen lokaal gebruikt</p></figcaption></figure>
 
 ### 5. Start de inzameling
 

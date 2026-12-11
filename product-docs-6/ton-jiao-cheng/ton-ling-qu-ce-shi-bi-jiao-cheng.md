@@ -18,7 +18,7 @@ description: Полная пошаговая инструкция по полу�
 
 Перейдите по ссылке: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) и нажмите «`Отправить сообщение`».
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Нажмите «Начать» в Telegram
 

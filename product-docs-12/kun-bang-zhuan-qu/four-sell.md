@@ -21,7 +21,7 @@ Ga naar `https://www.gtokentool.com/FourSell?chainId=56` en controleer of het ne
 
 Deze pagina vraagt **geen walletverbinding**: de wallets voeg je toe door een privésleutel te importeren of door ze direct te genereren; de privésleutel blijft op je eigen computer.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>De pagina voor verkopen in één klik: controleer rechtsboven BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>De pagina voor verkopen in één klik: controleer rechtsboven BNB Chain</p></figcaption></figure>
 
 ### 2. Tokenadres invullen en FOUR.MEME kiezen
 
@@ -31,7 +31,7 @@ Klik daarna bij «DEX-keuze» op **FOUR.MEME**. De pagina controleert of dit tok
 
 Krijg je de melding «Dit token is al gegradueerd van FOUR.MEME», dan is de internemarkt gesloten; kies dan **SWAP(V2)** of **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Tokenadres invullen, FOUR.MEME kiezen en controleren of de pool beschikbaar is</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Tokenadres invullen, FOUR.MEME kiezen en controleren of de pool beschikbaar is</p></figcaption></figure>
 
 ### 3. Slippage instellen
 
@@ -48,7 +48,7 @@ Klik op «Wallet genereren» of «Wallet importeren» om het walletbeheer te ope
 
 Sluit het venster als je klaar bent; de wallets verschijnen in de tabel eronder. Elke wallet moet wat BNB voor gas aanhouden, bij voorkeur minstens 0.001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Walletbeheer: je kunt privésleutels importeren of direct nieuwe wallets genereren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Walletbeheer: je kunt privésleutels importeren of direct nieuwe wallets genereren</p></figcaption></figure>
 
 ### 5. Per regel het verkoopaantal invullen
 
@@ -60,7 +60,7 @@ Vul in de kolom «Aantal verkopen (symbool)» per wallet het aantal in dat je wi
 
 Boven de tabel telt «Totale verkoop» alle aantallen op, zodat je kunt controleren of het totaal klopt.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Drie wallets met een eigen verkoopaantal; de servicekosten worden per staffel opgeteld</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Drie wallets met een eigen verkoopaantal; de servicekosten worden per staffel opgeteld</p></figcaption></figure>
 
 ### 6. Op «Verkopen in één klik» klikken
 
@@ -74,7 +74,7 @@ Na het klikken voert de pagina achtereenvolgens uit:
 
 Na succes staat bij «Status» **On-chain** en zie je elke transactie uit deze bundle (de goedkeuring en verkoop per wallet, plus de servicekosten die de eerste wallet betaalt); elke hash open je via «Block explorer».
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Verkocht: goedkeuringen, verkopen en servicekosten zijn samen in een blok opgenomen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Verkocht: goedkeuringen, verkopen en servicekosten zijn samen in een blok opgenomen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

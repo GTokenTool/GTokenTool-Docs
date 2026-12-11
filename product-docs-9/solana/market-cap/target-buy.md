@@ -22,7 +22,7 @@ Der gezielte Kauf kauft Token direkt in die von dir eingetragenen Wallet-Adresse
 
 Klicke oben rechts auf **Connect** und prüfe Netzwerk **Solana Mainnet** und Sprache Deutsch. Die Screenshots hier zeigen den leeren Zustand ohne verbundenes Wallet.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Seite Gezielter Kauf, oben rechts Connect und Solana Mainnet"><figcaption><p>Seite öffnen, Wallet verbinden und Netzwerk Solana Mainnet prüfen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Seite Gezielter Kauf, oben rechts Connect und Solana Mainnet"><figcaption><p>Seite öffnen, Wallet verbinden und Netzwerk Solana Mainnet prüfen</p></figcaption></figure>
 
 ### 2. „Zu kaufender Token“, Zahlungs-Token und DEX wählen
 
@@ -34,9 +34,9 @@ Die „DEX-Auswahl“ steht beim Öffnen auf Raydium CLMM. Das Dropdown hat 10 E
 
 Der Seitentext hält fest: Die Slippage ist fest auf 10 % (1000 bps) gesetzt. Ein Eingabefeld dafür gibt es auf dieser Seite nicht.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Zahlungs-Token und DEX-Auswahl, erste Hälfte des Dropdowns"><figcaption><p>Zahlungs-Token standardmäßig SOL; DEX-Auswahl standardmäßig Raydium CLMM. Erste Hälfte: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump (offizielle Seite)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Zahlungs-Token und DEX-Auswahl, erste Hälfte des Dropdowns"><figcaption><p>Zahlungs-Token standardmäßig SOL; DEX-Auswahl standardmäßig Raydium CLMM. Erste Hälfte: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump (offizielle Seite)</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Zweite Hälfte des DEX-Dropdowns"><figcaption><p>Zweite Hälfte: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Zweite Hälfte des DEX-Dropdowns"><figcaption><p>Zweite Hälfte: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
 
 ### 3. Finanzierungswallet importieren
 
@@ -46,23 +46,23 @@ Trage den privaten Schlüssel nur auf der offiziellen Seite ein und gib ihn niem
 
 Alle Kosten trägt das Finanzierungswallet: die 0,001 SOL Servicegebühr pro Kauf, die Netzwerkgebühr und die Miete, falls für eine Empfängeradresse noch ein Token-Konto fehlt.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Finanzierungswallet: Privater Schlüssel, noch nicht importiert, Wallet lesen"><figcaption><p>Das Finanzierungswallet wird per „Privater Schlüssel“ importiert. Ohne Import steht „Noch nicht importiert“, „Wallet lesen“ ist nicht verfügbar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Finanzierungswallet: Privater Schlüssel, noch nicht importiert, Wallet lesen"><figcaption><p>Das Finanzierungswallet wird per „Privater Schlüssel“ importiert. Ohne Import steht „Noch nicht importiert“, „Wallet lesen“ ist nicht verfügbar</p></figcaption></figure>
 
 ### 4. Empfängeradressen eintragen
 
 Trage unter „03 Kaufparameter“ im Feld „Wallet-Adressen für den Token-Kauf“ die Empfängeradressen ein; der Platzhalter lautet „Eine Wallet-Adresse pro Zeile“. Darunter steht „Eine Wallet-Adresse pro Zeile · Anzahl nach dem Entdoppeln“, im leeren Zustand 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Wallet-Adressen für den Token-Kauf, leerer Zustand"><figcaption><p>Eine Empfängeradresse pro Zeile; die Zahl nach dem Entdoppeln steht darunter</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Wallet-Adressen für den Token-Kauf, leerer Zustand"><figcaption><p>Eine Empfängeradresse pro Zeile; die Zahl nach dem Entdoppeln steht darunter</p></figcaption></figure>
 
 ### 5. Kaufbetrag festlegen
 
 Standardmäßig ist „Kaufbetrag · zufällig“ aus, und das Feld „Kaufbetrag“ steht auf 0,00001 SOL (fester Wert). Passe den Betrag an deinen Bedarf an und übernimm den Standardwert nur, wenn du wirklich so wenig kaufen willst.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Standardmäßig fester Kaufbetrag 0,00001 SOL"><figcaption><p>„Kaufbetrag · zufällig“ ist standardmäßig aus, „Kaufbetrag“ steht auf 0,00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Standardmäßig fester Kaufbetrag 0,00001 SOL"><figcaption><p>„Kaufbetrag · zufällig“ ist standardmäßig aus, „Kaufbetrag“ steht auf 0,00001 SOL</p></figcaption></figure>
 
 Für zufällige Beträge schaltest du „Kaufbetrag · zufällig“ ein und trägst „Minimum“ und „Maximum“ ein. Laut Seitentext wird der Betrag nur einmal gezogen: In diesem Durchlauf nutzt jede Adresse dieselbe Zahl. Wer genaue Mengen braucht, nimmt den festen Betrag.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Minimum und Maximum nach dem Einschalten von Kaufbetrag · zufällig"><figcaption><p>Nach dem Einschalten von „Kaufbetrag · zufällig“ Minimum und Maximum eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Minimum und Maximum nach dem Einschalten von Kaufbetrag · zufällig"><figcaption><p>Nach dem Einschalten von „Kaufbetrag · zufällig“ Minimum und Maximum eintragen</p></figcaption></figure>
 
 ### 6. Auf „Start“ klicken und das Ausführungslog ansehen
 
@@ -70,7 +70,7 @@ Unter „04 Ausführungsparameter“ steht im Ruhezustand der Button „Start“
 
 Nach „Start“ werden die Adressen der Reihe nach gekauft. Nach der letzten Adresse stoppt der Lauf automatisch; laut Seitentext lässt er sich auch vorher stoppen. Schlägt eine Zeile fehl, steht das im Log, und es geht mit der nächsten Adresse weiter. Lass die Seite bis zum Ende offen. Screenshots von Ergebnissen gibt es hier nicht.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Ausführungsparameter: Start, Gebühr 0,001 SOL, leeres Ausführungslog"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL, das Ausführungslog zeigt im leeren Zustand den Hinweistext</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Ausführungsparameter: Start, Gebühr 0,001 SOL, leeres Ausführungslog"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL, das Ausführungslog zeigt im leeren Zustand den Hinweistext</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

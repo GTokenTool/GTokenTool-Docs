@@ -22,19 +22,19 @@ Meteora предоставляет инфраструктуру ликвидно
 
 1. Откройте приложение Meteora: [https://app.meteora.ag](https://app.meteora.ag) (входы по типам пулов смотрите в навигации официального сайта). Найдите Create Pool / создание пула:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Выберите Create Pool / создание пула и тип пула под свой проект (волатильный пул / стейбл-пул и т. п.; некоторые опции для мем-токенов могут навсегда блокировать ликвидность — внимательно читайте описание).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Выберите Base (ваш токен) и Quote (SOL/USDC и т. п.), введите начальные количества — они определяют цену.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. После подтверждения в кошельке откроется страница пула, где доступны Deposit / Withdraw / Swap.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### Вывод ликвидности
 

@@ -23,7 +23,7 @@ Die Deployment-Gebühr der Plattform liegt fest bei **500 TRX**. Die Energie, di
 
 Prüfe zuerst oben rechts, dass „Mainnet“ ausgewählt ist, und klicke dann auf „Wallet verbinden“; wähle im Wallet-Fenster TronLink und bestätige die Freigabe. Oben auf der Seite zeigt „Energie-Option“ Energie und Bandbreite der aktuellen Adresse. Fehlt Energie, musst du nichts vorher staken – beim Klick auf „Erstellen starten“ wird der fehlende Teil automatisch zum Marktpreis gemietet.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Wallet verbinden"><figcaption><p>Oben rechts Netzwerk prüfen und Wallet verbinden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Wallet verbinden"><figcaption><p>Oben rechts Netzwerk prüfen und Wallet verbinden</p></figcaption></figure>
 
 ### 2. Token-Typ wählen
 
@@ -34,7 +34,7 @@ Die Seite bietet zwei TRC-20-Verträge:
 
 Wenn du nur einen normalen Token willst, nimm den Standard-Token.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Token-Typ wählen"><figcaption><p>Standard-Token oder Token mit Steuer wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Token-Typ wählen"><figcaption><p>Standard-Token oder Token mit Steuer wählen</p></figcaption></figure>
 
 ### 3. Token-Daten eintragen
 
@@ -44,7 +44,7 @@ Wenn du nur einen normalen Token willst, nimm den Standard-Token.
 * **Gesamtangebot**: wird beim Deployment einmalig komplett an die Admin-Adresse geprägt. Der Vertrag hat keine Mint-Funktion, das Angebot bleibt danach unverändert.
 * **Admin-Adresse**: die Wallet-Adresse, die die Token halten soll, meist die verbundene Wallet. Sie wird als Owner im Vertrag eingetragen und hat nur zwei Rechte: Rechteübertragung (transferOwnership) und Verzicht (renounceOwnership). Es gibt keinen Schalter für Pause, Blacklist oder Steuersatz.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Token-Daten eintragen"><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Token-Daten eintragen"><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
 
 ### 4. Kosten prüfen und erstellen
 
@@ -56,7 +56,7 @@ Unten im Formular siehst du laufend die Kosten dieses Deployments:
 
 Prüfe, dass die Summe unter „Voraussichtlich benötigt“ in deinem Wallet-Guthaben liegt, klicke auf „Erstellen starten“ und kontrolliere die Transaktion im TronLink-Fenster. Nach der Bestätigung on-chain zeigt die Seite die Vertragsadresse des neuen Tokens und den Quellcode, der für dieses Deployment verwendet wurde.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Kosten prüfen und erstellen"><figcaption><p>Kosten prüfen und auf „Erstellen starten“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Kosten prüfen und erstellen"><figcaption><p>Kosten prüfen und auf „Erstellen starten“ klicken</p></figcaption></figure>
 
 ### 5. Optional: Vertrag offenlegen
 

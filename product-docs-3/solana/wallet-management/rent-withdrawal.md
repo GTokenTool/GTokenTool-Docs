@@ -27,7 +27,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](h
 
 Pilih **Solana Mainnet**, klik "Connect". Default di tab "Dompet saat ini".
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Tarik rent dompet saat ini"><figcaption><p>Tutup akun - pulihkan Solana (dompet saat ini)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Tarik rent dompet saat ini"><figcaption><p>Tutup akun - pulihkan Solana (dompet saat ini)</p></figcaption></figure>
 
 ### 2. Baca pengingat keamanan dan filter akun
 
@@ -38,7 +38,7 @@ Pastikan membuka "Pengingat keamanan, baca dulu":
 3. Jumlah pemulihan berasal dari akun yang ditutup, tidak terkait jumlah token di akun (memegang 1 atau 100.000 token, rent sama).
 4. Perkiraan jumlah bisa sedikit berbeda dari aktual; ikuti hasil transaksi.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Pengingat keamanan"><figcaption><p>Lapisan pengingat keamanan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Pengingat keamanan"><figcaption><p>Lapisan pengingat keamanan</p></figcaption></figure>
 
 Gunakan filter "Semua / Akun kosong", lalu "Pilih semua" atau centang item. Buka "Pulihkan akun kosong" untuk sekaligus menutup akun kosong.
 
@@ -46,7 +46,7 @@ Gunakan filter "Semua / Akun kosong", lalu "Pilih semua" atau centang item. Buka
 
 Periksa "Perkiraan pemulihan" dan jumlah akun yang akan ditutup, lalu jalankan pemulihan sesuai tombol halaman dan konfirmasi di dompet. Baris biaya menampilkan biaya layanan 5% untuk transaksi ini.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Daftar token dan pulihkan akun kosong"><figcaption><p>Daftar token dan sakelar "Pulihkan akun kosong"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Daftar token dan pulihkan akun kosong"><figcaption><p>Daftar token dan sakelar "Pulihkan akun kosong"</p></figcaption></figure>
 
 {% hint style="danger" %}
 Akun tidak kosong yang sudah dibakar tidak dapat dikembalikan. Pastikan lagi daftar tidak memuat token atau NFT yang masih bernilai.
@@ -56,7 +56,7 @@ Akun tidak kosong yang sudah dibakar tidak dapat dikembalikan. Pastikan lagi daf
 
 Beralih ke tab "Impor dompet massal" (URL berubah menjadi `rentRecovery?mode=batch`); alurnya ada di tutorial massal. Anda juga bisa masuk lewat [pintu massal](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) (diarahkan ke mode massal halaman yang sama).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Tab impor dompet massal"><figcaption><p>Mode "Impor dompet massal" di halaman yang sama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Tab impor dompet massal"><figcaption><p>Mode "Impor dompet massal" di halaman yang sama</p></figcaption></figure>
 
 ## Hasil dan catatan
 

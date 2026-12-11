@@ -37,7 +37,7 @@ Lade in derselben Gruppe <mark style="color:purple;">@hdjfnmdbot</mark> ein. Dan
 
 Unter „Verkaufsregeln“ findest du „Benachrichtigungen und Infrastruktur“. Das ist optional – ohne Angaben läuft die Überwachung trotzdem. Auf der Copy-Sell-Seite ist „Telegram-Benachrichtigung“ standardmäßig an. Trage unter „Gruppen-ID“ die kopierte ID ein; der Platzhalter lautet „Deine Telegram-Gruppen-ID eingeben“.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram-Benachrichtigung und Gruppen-ID unter Benachrichtigungen und Infrastruktur"><figcaption><p>Gruppen-ID unter „Gruppen-ID“ eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram-Benachrichtigung und Gruppen-ID unter Benachrichtigungen und Infrastruktur"><figcaption><p>Gruppen-ID unter „Gruppen-ID“ eintragen</p></figcaption></figure>
 
 Danach startest du die Überwachung und lässt die Seite offen. Stimmt die Konfiguration, kommen die Verkaufsmeldungen in der Gruppe an. Der Screenshot unten zeigt ein älteres Broadcast-Format – nur zum Abgleich des Aufbaus, nicht das Ergebnis dieses Durchlaufs.
 

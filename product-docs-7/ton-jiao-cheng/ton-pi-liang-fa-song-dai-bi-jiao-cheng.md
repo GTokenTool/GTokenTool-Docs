@@ -24,14 +24,14 @@ description: خطوات كاملة للتحويل الجماعي على TON
 
 افتح صفحة الإرسال الجماعي [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send)، واضغط «ربط المحفظة» أعلى اليمين، واختر Tonkeeper وأكد الاتصال.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>اضغط «ربط المحفظة» أعلى اليمين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>اضغط «ربط المحفظة» أعلى اليمين</p></figcaption></figure>
 
 ### 2. اختر ما تريد إرساله
 
 * إرسال **TON الأصلية**: اترك عنوان العملة فارغًا.
 * إرسال **عملة أخرى (Jetton)**: أدخل عنوان عقد العملة الرئيسي، وتقرأ الصفحة الاسم والرمز والفواصل تلقائيًا.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>ترك عنوان العملة فارغًا يعني إرسال TON الأصلية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>ترك عنوان العملة فارغًا يعني إرسال TON الأصلية</p></figcaption></figure>
 
 ### 3. أدخل عناوين المستلمين
 
@@ -52,7 +52,7 @@ description: خطوات كاملة للتحويل الجماعي على TON
 
 يعرض أعلى العمودين عدد الصفوف الصالحة؛ وتُلوّن بالأحمر العناوين غير الصحيحة والصفوف بلا مبلغ، فصححها قبل المتابعة.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>العناوين والمبالغ صفًا بصف، وأسفلها معاينة المطابقة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>العناوين والمبالغ صفًا بصف، وأسفلها معاينة المطابقة</p></figcaption></figure>
 
 ### 5. راجع المعاينة وأرسل
 

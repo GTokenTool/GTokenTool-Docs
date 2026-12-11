@@ -27,7 +27,7 @@ Collecte groupée : [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/ma
 
 En haut à droite, vérifiez que le réseau est « Mainnet » ; vous pouvez aussi passer par « Ce module » à droite pour changer de mode.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Choisissez le token et l’adresse de réception
 
@@ -35,19 +35,19 @@ En haut à droite, vérifiez que le réseau est « Mainnet » ; vous pouvez auss
 * **Adresse de réception** : tous les tokens collectés y seront envoyés ;
 * **Quantité par portefeuille** : si le champ est vide, tout est collecté ; laissé vide pour le SUI natif, le gas est d’abord déduit.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Paramètres de collecte"><figcaption><p>Paramètres : token, adresse de réception et quantité par portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Paramètres de collecte"><figcaption><p>Paramètres : token, adresse de réception et quantité par portefeuille</p></figcaption></figure>
 
 ### 3. Vérifiez les frais de service
 
 Les frais sont prélevés par portefeuille source (0.1 SUI / portefeuille) et payés avec la transaction de collecte de ce portefeuille. La page affiche le total estimé ; les portefeuilles ignorés, en échec ou au solde insuffisant ne sont pas facturés.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Frais de service"><figcaption><p>Frais de service : 0.1 SUI / portefeuille source</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Frais de service"><figcaption><p>Frais de service : 0.1 SUI / portefeuille source</p></figcaption></figure>
 
 ### 4. Importez les portefeuilles sources
 
 Dans « Importer les portefeuilles sources », collez une clé privée par ligne ou importez un fichier ; les formats `suiprivkey…`, Base64 et Hex sont acceptés. Les clés privées ne servent qu’à la signature, en mémoire locale : elles ne sont ni envoyées ni stockées dans le navigateur.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Import des portefeuilles sources"><figcaption><p>Import des portefeuilles sources : signature locale uniquement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Import des portefeuilles sources"><figcaption><p>Import des portefeuilles sources : signature locale uniquement</p></figcaption></figure>
 
 ### 5. Lancez la collecte
 

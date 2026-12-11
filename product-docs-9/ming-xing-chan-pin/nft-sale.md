@@ -24,11 +24,11 @@ Willst du nur eine Kollektion, aus der du laufend prägst – ohne Preis und Pr�
 
 Öffne [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) und verbinde die Wallet. Die Seite prüft, ob im aktuellen Netzwerk eine NFT-Verkaufs-Factory deployt ist.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Verkaufsparameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Verkaufsparameter eintragen</p></figcaption></figure>
 
 ### 2. Basisinfos eintragen
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Verkaufsname, NFT-Vertrag und Zahlungswährung eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Verkaufsname, NFT-Vertrag und Zahlungswährung eintragen</p></figcaption></figure>
 
 * **Verkaufsname**: zum Beispiel `G Token Pass`.
 * **Verkaufssymbol**: zum Beispiel `GTP`.
@@ -36,14 +36,14 @@ Willst du nur eine Kollektion, aus der du laufend prägst – ohne Preis und Pr�
 
 ### 3. Präsentationsmaterial
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Cover und Präsentationsmaterial hochladen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Cover und Präsentationsmaterial hochladen</p></figcaption></figure>
 
 * **NFT-Bild**: das Bild auf der Prägeseite, per Upload oder Link.
 * **Gruppenlink**: Telegram-Gruppenlink, zum Beispiel `https://t.me/gtoken`, wird Teilnehmern angezeigt.
 
 ### 4. Verkaufsregeln setzen
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Preis, Kauf-Limits und Zeitraum setzen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Preis, Kauf-Limits und Zeitraum setzen</p></figcaption></figure>
 
 * **Prägepreis**: was ein NFT kostet.
 * **Zahlungswährung**: gängige Währung der Chain wählen oder eine ERC-20-Adresse eintragen.
@@ -64,7 +64,7 @@ Unten auf der Seite steht:
 
 Bestätigen, `NFT-Verkauf erstellen` klicken und Gebühr plus Gas in der Wallet zahlen. Danach zeigt die Seite die Vertragsadresse des Verkaufs.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Gebühren prüfen und den Verkauf erstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Gebühren prüfen und den Verkauf erstellen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

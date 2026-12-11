@@ -22,11 +22,11 @@
 
 ادخل إلى صفحة إنشاء الرون، واضغط «`Connect`» في أعلى اليمين لربط المحفظة، ثم اختر عقدة شبكة Main. الشرح هنا يستخدم شبكة الاختبار للعرض فقط.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
 
 ### 2. املأ المعاملات
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>املأ المعاملات المطلوبة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>املأ المعاملات المطلوبة</p></figcaption></figure>
 
 **الاسم:** حدّد اسم الموضوع الذي تريد إنشاءه.
 
@@ -44,7 +44,7 @@
 
 ### 3. اضغط «تأكيد» لإنشاء البيع المسبق
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>تأكيد المحفظة الأول</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt=""><figcaption><p>تأكيد المحفظة الأول</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>تأكيد المحفظة الثاني</p></figcaption></figure>
 

@@ -27,7 +27,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](ht
 
 Sağ üstte dilin Türkçe ve ağın **Solana Mainnet** olduğunu doğrulayın.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Vanity adres üretme sayfası"><figcaption><p>Vanity adres üretme (Base58, 58 karakter)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Vanity adres üretme sayfası"><figcaption><p>Vanity adres üretme (Base58, 58 karakter)</p></figcaption></figure>
 
 ### 2. Önek, sonek ve seçenekleri girin
 
@@ -35,9 +35,9 @@ Sağ üstte dilin Türkçe ve ağın **Solana Mainnet** olduğunu doğrulayın.
 * **Büyük/küçük harf duyarlı**: varsayılan “Hayır”; harf büyüklüğünün birebir eşleşmesi gerekiyorsa “Evet” yapın.
 * **İş parçacığı sayısı**: 1 / 4 / 8 / 16 arasından seçilir, varsayılan 1. Cihazınız kaldırıyorsa artırarak eşleşmeyi hızlandırabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Önek ve sonek"><figcaption><p>Vanity öneki ve sonekini doldurma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Önek ve sonek"><figcaption><p>Vanity öneki ve sonekini doldurma</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Büyük/küçük harf duyarlılığını açma"><figcaption><p>“Büyük/küçük harf duyarlı” seçeneğini “Evet” yapma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Büyük/küçük harf duyarlılığını açma"><figcaption><p>“Büyük/küçük harf duyarlı” seçeneğini “Evet” yapma</p></figcaption></figure>
 
 {% hint style="warning" %}
 Base58’de bulunmayan karakterleri kullanmayın: `0`, `O`, `I`, `l`. Çok uzun özel kalıplar eşleşmeyi uzun süre bulamamanıza neden olabilir.
@@ -47,7 +47,7 @@ Base58’de bulunmayan karakterleri kullanmayın: `0`, `O`, `I`, `l`. Çok uzun 
 
 “Üret”e tıkladığınızda sayfa üretilen adet, hız, zorluk ve tahmini süreyi gösterir. Eşleşme bulunduğunda **özel anahtarı hemen kaydedin**, sonra Phantom gibi bir cüzdana aktarın. Durdurmak için “Durdur”a tıklayın.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Üretme ve durdurma"><figcaption><p>İş parçacığı sayısı ve “Üret / Durdur”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Üretme ve durdurma"><figcaption><p>İş parçacığı sayısı ve “Üret / Durdur”</p></figcaption></figure>
 
 {% hint style="danger" %}
 Özel anahtar, varlıklarınızın kontrolüyle eşdeğerdir. Çevrimdışı yedekleyin; ekran görüntüsü alıp sohbet uygulamalarına göndermeyin. Kaybı geri alınamaz. Vanity adresler daha dikkat çekicidir, bu yüzden daha da özenli saklanmalıdır.

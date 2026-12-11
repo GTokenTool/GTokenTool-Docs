@@ -21,11 +21,11 @@ description: Создание стейкинг-фермы NFT — пользов
 
 Откройте [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), подключите кошелёк и выберите сеть.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Заполните параметры стейкинга NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Заполните параметры стейкинга NFT</p></figcaption></figure>
 
 ### 2. Заполните параметры стейкинга
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Укажите контракт NFT, токен награды и ежедневную награду</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Укажите контракт NFT, токен награды и ежедневную награду</p></figcaption></figure>
 
 * **Время начала**: начисление начинается только после этого момента.
 * **Срок (дней)**: сколько дней работает ферма.
@@ -36,7 +36,7 @@ description: Создание стейкинг-фермы NFT — пользов
 
 ### 3. Необязательные ограничения
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Настройте период блокировки, лимиты на адрес и другие ограничения</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Настройте период блокировки, лимиты на адрес и другие ограничения</p></figcaption></figure>
 
 После включения соответствующих переключателей можно задать:
 
@@ -50,7 +50,7 @@ description: Создание стейкинг-фермы NFT — пользов
 
 Проверьте параметры и нажмите `Подтвердить создание стейкинга NFT`, затем в кошельке одобрьте токен награды и оплатите деплой и газ. После успешного деплоя ферма сразу появится в [Списке стейкинга NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Сверьте расходы и подтвердите создание стейкинга NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Сверьте расходы и подтвердите создание стейкинга NFT</p></figcaption></figure>
 
 ## Результат и важные замечания
 

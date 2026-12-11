@@ -18,7 +18,7 @@ Cetus Sui इकोसिस्टम का एक बड़ा डिसें
 2. गैस चुकाने के लिए वॉलेट में पर्याप्त SUI रखें।
 3. टोकन जोड़ी बनाने वाले दो टोकन तैयार रखें और देख लें कि शुरुआती लिक्विडिटी डालने के लिए बैलेंस पर्याप्त है।
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## चरण
 
@@ -26,49 +26,49 @@ Cetus Sui इकोसिस्टम का एक बड़ा डिसें
 
 Cetus की आधिकारिक वेबसाइट खोलें: [https://app.cetus.zone/](https://app.cetus.zone/), और ऊपर दाईं ओर «वॉलेट कनेक्ट करें» बटन पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 अपना वॉलेट ऐप चुनें:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 कनेक्ट होने के बाद ऊपर दाईं ओर वॉलेट पता दिखता है। ऊपर बाईं ओर **Earn** → **Pools** पर क्लिक करें, या सीधे [https://app.cetus.zone/pools](https://app.cetus.zone/pools) खोलें:
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. पूल बनाने के पेज पर जाएँ
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. टोकन जोड़ी चुनें
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 टोकन जोड़ी में बदलाव करें: जिस टोकन को बदलना है उस पर क्लिक करके दूसरा टोकन चुनें; टोकन का पता डालकर भी खोज सकते हैं। उदाहरण में SUI और GToken (अपना बनाया टोकन) चुना गया है।
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 चुनने के बाद «continue» पर क्लिक करके अगले चरण पर जाएँ:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. जमा राशि चुनें और टोकन पूल में डालें
 
 जमा राशि तय करें; पूल बनते समय यही टोकन पूल में डाले जाते हैं:
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 «बनाएँ» पर क्लिक करें:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 अभी सेट की गई पूल की जानकारी जाँचें और सब ठीक मिलने पर बटन पर क्लिक करें:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 क्लिक करने पर वॉलेट में ट्रांज़ैक्शन की पुष्टि माँगी जाएगी:
 
@@ -82,11 +82,11 @@ Cetus की आधिकारिक वेबसाइट खोलें: [ht
 
 पहले चरण वाले पेज पर लौटें, टोकन का पता डालें और «सभी पूल» पर क्लिक करें। Cetus का फ़्रंटएंड नया पूल दिखाने में आम तौर पर लगभग 3 मिनट लेता है:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 अभी बनाए गए पूल की जानकारी मिल जाती है:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

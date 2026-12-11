@@ -26,7 +26,7 @@ GTokenTool के Sui टोकन प्रबंधन पेज में फ
 
 ऊपर दाईं ओर नेटवर्क «मेननेट» होने की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें; Sui Wallet (Slush) इस्तेमाल करना बेहतर है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. टोकन खोजें या चुनें
 
@@ -42,7 +42,7 @@ GTokenTool के Sui टोकन प्रबंधन पेज में फ
 * **ग्लोबल ब्लैकलिस्ट करें**: एक बार में इस टोकन के सभी ट्रांसफ़र रोकता है, आपात स्थिति में नुकसान रोकने के लिए उपयुक्त
 * **ग्लोबल ब्लैकलिस्ट हटाएँ**: ग्लोबल ट्रांसफ़र फिर से चालू करता है
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="टोकन प्रबंधन के ऑपरेशन"><figcaption><p>टोकन प्रबंधन: संबंधित टैब का ऑपरेशन क्षेत्र</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="टोकन प्रबंधन के ऑपरेशन"><figcaption><p>टोकन प्रबंधन: संबंधित टैब का ऑपरेशन क्षेत्र</p></figcaption></figure>
 
 पता जाँचने के बाद संबंधित बटन पर क्लिक करें और वॉलेट की विंडो में ट्रांज़ैक्शन की पुष्टि करें (शुल्क 1 SUI)।
 
@@ -50,7 +50,7 @@ GTokenTool के Sui टोकन प्रबंधन पेज में फ
 
 «अकाउंट अनफ़्रीज़ करें» टैब पर क्लिक करें, जिस पते को ब्लैकलिस्ट से हटाना है वह भरें, «ब्लैकलिस्ट हटाएँ» पर क्लिक करें और वॉलेट में पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="टोकन प्रबंधन के ऑपरेशन"><figcaption><p>टोकन प्रबंधन: संबंधित टैब का ऑपरेशन क्षेत्र</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="टोकन प्रबंधन के ऑपरेशन"><figcaption><p>टोकन प्रबंधन: संबंधित टैब का ऑपरेशन क्षेत्र</p></figcaption></figure>
 
 ### 5. परिणाम देखें
 

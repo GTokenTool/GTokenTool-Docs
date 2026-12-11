@@ -19,13 +19,13 @@ Es gratuita y no requiere conectar monedero. El resultado es solo orientativo y 
 
 En las herramientas de GTokenTool Solana abre «Análisis de seguridad del contrato» («Riesgo de seguridad del contrato» en el menú de gestión de tokens). Confirma que la red de arriba a la derecha es **Solana Mainnet**. No hace falta conectar monedero.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Elegir la red correcta</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Elegir la red correcta</p></figcaption></figure>
 
 ### 2. Indica el token y pulsa «Analizar»
 
 Pega la dirección en «Dirección del token» y pulsa «Analizar».
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Introducir el token y analizar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Introducir el token y analizar</p></figcaption></figure>
 
 ### 3. Consulta los datos y el análisis de riesgo
 
@@ -41,7 +41,7 @@ Al terminar, la página muestra:
 * **Metadatos modificables**: si aún se pueden cambiar, el nombre, símbolo o icono pueden cambiar después.
 * **Top 10 de tenencias**: el porcentaje que suman las 10 primeras direcciones. Un valor alto indica concentración y riesgo de caída por ventas grandes.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Datos básicos y análisis</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Datos básicos y análisis</p></figcaption></figure>
 
 ### 4. Consulta pools y distribución
 
@@ -51,7 +51,7 @@ Sigue bajando:
 
 **Distribución**: número de tenedores, porcentaje del Top 10, y ranking, dirección, porcentaje y cantidad de las 10 primeras.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Pools y distribución</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Pools y distribución</p></figcaption></figure>
 
 ## Cómo interpretar el resultado
 

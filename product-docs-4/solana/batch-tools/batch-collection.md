@@ -28,7 +28,7 @@ Abre [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtokentool.
 
 Elige **Solana Mainnet** y pulsa «Connect» si hace falta.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Recolección"><figcaption><p>Recolección: destino y lista de monederos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Recolección"><figcaption><p>Recolección: destino y lista de monederos</p></figcaption></figure>
 
 ### 2. Indica el destino y el token
 
@@ -42,15 +42,15 @@ En la lista pulsa «Importar monedero». Opciones:
 * **Asistente local**: usa monederos guardados en el equipo.
 * **Importación manual**: pega o sube claves (una por línea).
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Importar"><figcaption><p>Entrada de importación</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Importar"><figcaption><p>Entrada de importación</p></figcaption></figure>
 
 La primera importación manual muestra un aviso: la clave solo se usa en local y la plataforma no la guarda; el entorno Web3 tiene riesgos, usa monederos pequeños y confirma el sitio oficial.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Aviso"><figcaption><p>Aviso antes de importar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Aviso"><figcaption><p>Aviso antes de importar</p></figcaption></figure>
 
 Pega o sube, elige si guardar en el asistente local y confirma.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Importar"><figcaption><p>Importación manual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Importar"><figcaption><p>Importación manual</p></figcaption></figure>
 
 Después la lista muestra dirección y saldo SOL; refresca o elimina los que no necesites.
 
@@ -62,9 +62,9 @@ En «Modo de recolección» elige uno (no mezcles):
 * **Cantidad**: una cantidad fija por monedero.
 * **Conservar saldo**: deja una cantidad y envía el resto.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Enviar todo"><figcaption><p>Modo: enviar todo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Enviar todo"><figcaption><p>Modo: enviar todo</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Cantidad"><figcaption><p>Modo: cantidad o conservar saldo (0,0005 SOL por dirección)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Cantidad"><figcaption><p>Modo: cantidad o conservar saldo (0,0005 SOL por dirección)</p></figcaption></figure>
 
 ### 5. Marca y ejecuta
 

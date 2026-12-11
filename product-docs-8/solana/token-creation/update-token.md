@@ -26,17 +26,17 @@ Ouvrez la page de mise à jour : [https://sol.gtokentool.com/zh-CN/Token/managem
 
 Connectez le portefeuille, puis sélectionnez le nœud **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Connecter le portefeuille et choisir le mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le mainnet</p></figcaption></figure>
 
 ### 2. Saisir le token et vérifier l’autorité de mise à jour
 
 Saisissez l’adresse du token : la page charge et affiche ses informations actuelles.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Saisir l’adresse pour charger les informations du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Saisir l’adresse pour charger les informations du token</p></figcaption></figure>
 
 Si le portefeuille connecté ne détient pas l’autorité de mise à jour, la page indique en bas que la modification est impossible. Utilisez alors le portefeuille qui détient cette autorité ; si l’autorité a été abandonnée, les informations du token ne peuvent plus être modifiées.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Rendu sans autorité</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Rendu sans autorité</p></figcaption></figure>
 
 ### 3. Saisir les nouvelles informations
 

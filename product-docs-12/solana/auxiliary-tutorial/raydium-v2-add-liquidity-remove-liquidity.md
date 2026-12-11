@@ -23,17 +23,17 @@ Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Open met het Market ID bij de hand de liquiditeitspagina's van Raydium (het officiële domein en de ingangen kunnen wijzigen; volg de huidige navigatie op [raydium.io](https://raydium.io); in oude documentatie staat vaak `v2.raydium.io/pools`). Heb je het Market ID niet op tijd opgeslagen, zoek dan in een Solana-explorer op de aanmaakhash en kijk in de transactiedetails:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Verbind je wallet → maak een pool aan → vul het OpenBook Market ID in.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Stel aan beide kanten de hoeveelheden en de starttijd in → bevestig de initialisatie. Meestal moet je in je wallet **meerdere** transacties goedkeuren; sla je er een over, dan mislukt het geheel.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. Bewaar het AMM- of pool-ID. Is de openingstijd nog niet bereikt, dan zie je je positie mogelijk nog niet in de interface.
 
@@ -41,13 +41,13 @@ Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Zoek je positie in Raydium onder «Liquiditeit / Portfolio».
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Kies verwijderen, voer het aantal of het percentage LP in (MAX is alles) → bevestig in je wallet.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 Je kunt ook [Liquiditeit verwijderen](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) van GTokenTool gebruiken (servicekosten **0.005 SOL**).
 

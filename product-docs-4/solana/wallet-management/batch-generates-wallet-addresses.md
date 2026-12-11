@@ -26,7 +26,7 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https
 
 Confirma el idioma y **Solana Mainnet**. La página indica que la generación se hace en el equipo local.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Generar"><figcaption><p>Generar direcciones SOL en lote (cantidad / generar / exportar)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Generar"><figcaption><p>Generar direcciones SOL en lote (cantidad / generar / exportar)</p></figcaption></figure>
 
 ### 2. Indica la cantidad y genera
 

@@ -27,7 +27,7 @@ Relay-transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay]
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat. Je kunt ook via «Deze module» rechts hiernaartoe schakelen. De pagina werkt in drie stappen: «Genereren → Controleren → Doorsturen».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kies de bron en het token
 
@@ -43,7 +43,7 @@ Controleer rechtsboven of het netwerk op «Mainnet» staat. Je kunt ook via «De
 
 Voer het uiteindelijke ontvangstadres in (het adres dat de resterende SUI ontvangt). De pagina toont een schatting:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Relay-instellingen en schatting"><figcaption><p>Relay-instellingen: bron, bedrag, hops, ontvangstadres en schatting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Relay-instellingen en schatting"><figcaption><p>Relay-instellingen: bron, bedrag, hops, ontvangstadres en schatting</p></figcaption></figure>
 
 * **Servicekosten**: op basis van relay-adressen en hops;
 * **Gasaftrek**: volgens de werkelijke on-chain gas;

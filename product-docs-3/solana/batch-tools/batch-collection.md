@@ -28,7 +28,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gt
 
 Pilih **Solana Mainnet** di kanan atas; klik "Connect" jika perlu.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Bagian atas halaman kumpulkan massal"><figcaption><p>Kumpulkan aset massal: pengaturan penerima dan daftar dompet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Bagian atas halaman kumpulkan massal"><figcaption><p>Kumpulkan aset massal: pengaturan penerima dan daftar dompet</p></figcaption></figure>
 
 ### 2. Isi alamat penerima dan token kumpulan
 
@@ -42,15 +42,15 @@ Di daftar dompet klik "Impor dompet". Pilihan:
 * **Asisten dompet lokal**: memakai dompet yang sudah disimpan di perangkat
 * **Impor manual**: tempel atau unggah private key (satu per baris)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menu impor dompet"><figcaption><p>Pintu masuk impor dompet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menu impor dompet"><figcaption><p>Pintu masuk impor dompet</p></figcaption></figure>
 
 Saat impor manual pertama, halaman menampilkan penjelasan keamanan: private key hanya dipakai lokal untuk tanda tangan, tidak disimpan platform; lingkungan Web3 tetap berisiko, disarankan dompet kecil khusus dan memastikan situs resmi.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Peringatan keamanan impor"><figcaption><p>Peringatan keamanan sebelum impor</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Peringatan keamanan impor"><figcaption><p>Peringatan keamanan sebelum impor</p></figcaption></figure>
 
 Di popup impor, tempel private key atau unggah file; Anda bisa memilih menyimpan juga ke asisten dompet lokal, lalu konfirmasi impor.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Popup impor dompet manual"><figcaption><p>Impor dompet manual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Popup impor dompet manual"><figcaption><p>Impor dompet manual</p></figcaption></figure>
 
 Setelah impor, daftar menampilkan alamat, saldo SOL, dll. Gunakan "Refresh" untuk memperbarui saldo dan hapus dompet yang tidak diperlukan.
 
@@ -62,9 +62,9 @@ Di "Pilih cara pengumpulan", pilih salah satu (jangan mengatur yang saling berte
 * **Jumlah kumpulan**: setiap dompet mengirim jumlah tetap
 * **Sisakan saldo**: setiap dompet menyisakan jumlah tertentu, sisanya dikirim
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Cara kumpulan kirim semua"><figcaption><p>Cara kumpulan: kirim semua</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Cara kumpulan kirim semua"><figcaption><p>Cara kumpulan: kirim semua</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Cara kumpulan jumlah tetap atau sisakan saldo"><figcaption><p>Cara kumpulan: jumlah kumpulan / sisakan saldo (biaya 0,0005 SOL / alamat)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Cara kumpulan jumlah tetap atau sisakan saldo"><figcaption><p>Cara kumpulan: jumlah kumpulan / sisakan saldo (biaya 0,0005 SOL / alamat)</p></figcaption></figure>
 
 ### 5. Centang dompet dan jalankan pengumpulan
 

@@ -23,14 +23,14 @@ Ouvrez la page : [https://tron.gtokentool.com/batchSender](https://tron.gtokento
 
 Cliquez sur « Connecter le portefeuille » en haut à droite et autorisez TronLink, en restant sur le réseau « Mainnet ».
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Connecter le portefeuille"><figcaption><p>Vérifiez le réseau en haut à droite et connectez le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Connecter le portefeuille"><figcaption><p>Vérifiez le réseau en haut à droite et connectez le portefeuille</p></figcaption></figure>
 
 ### 2. Choisir l’actif à distribuer
 
 * **Champ d’adresse du token laissé vide** : vous envoyez du TRX natif.
 * **Adresse de contrat TRC-20 renseignée** : vous envoyez ce token. Au premier envoi, il faut d’abord approuver le total du lot au contrat d’envoi ; un seul appel répartit ensuite votre quota, transfert par transfert, sans signature adresse par adresse.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Choisir l’actif à distribuer"><figcaption><p>Laissez vide pour envoyer du TRX, indiquez l’adresse du contrat pour un TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Choisir l’actif à distribuer"><figcaption><p>Laissez vide pour envoyer du TRX, indiquez l’adresse du contrat pour un TRC-20</p></figcaption></figure>
 
 ### 3. Préparer la liste des destinataires
 
@@ -41,7 +41,7 @@ Deux méthodes sont possibles :
 
 Un modèle de liste est téléchargeable depuis la page. Avant le calcul du total, les adresses en double sont automatiquement fusionnées en un seul versement et listées sur la page.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Préparer la liste des destinataires"><figcaption><p>Collez la liste ou importez un fichier CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Préparer la liste des destinataires"><figcaption><p>Collez la liste ou importez un fichier CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Définir les montants
 
@@ -52,7 +52,7 @@ Une fois la liste en place, définissez les montants de deux façons :
 
 Les montants doivent respecter le nombre de décimales du token.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Définir les montants"><figcaption><p>Montant unique ou plage aléatoire</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Définir les montants"><figcaption><p>Montant unique ou plage aléatoire</p></figcaption></figure>
 
 ### 5. Vérifier l’aperçu et les frais
 
@@ -65,7 +65,7 @@ Les frais se décomposent en deux parties :
 
 Au-delà de 200 adresses, la liste est découpée automatiquement en lots consécutifs, facturés 30 TRX chacun.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Vérifier l’aperçu et les frais"><figcaption><p>Vérifiez l’aperçu des paires et les frais, puis cliquez sur « Lancer l’airdrop »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Vérifier l’aperçu et les frais"><figcaption><p>Vérifiez l’aperçu des paires et les frais, puis cliquez sur « Lancer l’airdrop »</p></figcaption></figure>
 
 ### 6. Signer et envoyer
 

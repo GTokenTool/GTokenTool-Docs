@@ -21,7 +21,7 @@ Abre [https://ton.gtokentool.com/management](https://ton.gtokentool.com/manageme
 
 Pulsa «Conectar monedero» arriba a la derecha, elige Tonkeeper y confirma. Al conectar, la página lista los Jetton que el monedero tiene o administra.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Lista de tokens"><figcaption><p>Gestión: lista, búsqueda y apertura del token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Lista de tokens"><figcaption><p>Gestión: lista, búsqueda y apertura del token</p></figcaption></figure>
 
 ### 2. Encuentra el token
 
@@ -32,7 +32,7 @@ Pulsa «Conectar monedero» arriba a la derecha, elige Tonkeeper y confirma. Al 
 
 El detalle muestra nombre, símbolo, suministro total, número de tenedores, decimales, dirección del administrador y estado de los metadatos. El administrador ve «Acuñar», «Editar token» y «Renunciar»; a la derecha, «Mi monedero» permite transferir.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Detalle del token"><figcaption><p>Recuadro: acuñar, editar token y renunciar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Detalle del token"><figcaption><p>Recuadro: acuñar, editar token y renunciar</p></figcaption></figure>
 
 ### 4. Transferir
 

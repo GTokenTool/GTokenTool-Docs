@@ -21,13 +21,13 @@ description: Добавление ликвидности в существующ
 
 Откройте страницу: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Добавление ликвидности"><figcaption><p>Страница добавления ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Добавление ликвидности"><figcaption><p>Страница добавления ликвидности</p></figcaption></figure>
 
 ### 2. Выберите торговую пару
 
 В блоке «Выберите торговую пару» укажите базовый и котируемый токен и выберите соответствующий пул STON.fi.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Выбор торговой пары"><figcaption><p>В красной рамке: убедитесь, что выбрана пара TON / USD₮ или другая нужная</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Выбор торговой пары"><figcaption><p>В красной рамке: убедитесь, что выбрана пара TON / USD₮ или другая нужная</p></figcaption></figure>
 
 ### 3. Укажите количество
 
@@ -38,19 +38,19 @@ description: Добавление ликвидности в существующ
 
 После добавления ликвидности вы получаете LP-токены пропорционально своей доле.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Количество"><figcaption><p>В красной рамке: укажите количество в TON или USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Количество"><figcaption><p>В красной рамке: укажите количество в TON или USD₮</p></figcaption></figure>
 
 ### 4. Проверьте предпросмотр транзакции
 
 В блоке «Предпросмотр транзакции» справа отображаются количества с обеих сторон, ожидаемый LP, ваша доля в пуле после добавления, проскальзывание, плата за услугу и газ в сети.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Предпросмотр транзакции"><figcaption><p>Предпросмотр: количество, ожидаемый LP, проскальзывание и плата за услугу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Предпросмотр транзакции"><figcaption><p>Предпросмотр: количество, ожидаемый LP, проскальзывание и плата за услугу</p></figcaption></figure>
 
 ### 5. Добавьте ликвидность
 
 Нажмите «Добавить ликвидность» и подтвердите транзакцию в кошельке. После подтверждения в сети LP поступят на ваш кошелёк, а резервы пула с обеих сторон увеличатся.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Кнопка добавления ликвидности"><figcaption><p>В красной рамке: после подключения кошелька нажмите «Добавить ликвидность»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Кнопка добавления ликвидности"><figcaption><p>В красной рамке: после подключения кошелька нажмите «Добавить ликвидность»</p></figcaption></figure>
 
 ## Результат и важные замечания
 

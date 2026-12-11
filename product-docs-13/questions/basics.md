@@ -72,9 +72,9 @@ description: "टोकन जारी करना क्या है, कौ
 * कुछ टोकन में अनुमतियाँ होती हैं और कुछ में नहीं (जैसे स्टैंडर्ड टोकन)। मान लें कि आपके बनाए टोकन में अनुमतियाँ हैं, तो डिफ़ॉल्ट रूप से वे उसी वॉलेट पते के पास होती हैं जिससे टोकन जारी करने का शुल्क दिया गया था। हमारे कंसोल या अनुमति प्रबंधन टूल से आप इन अनुमतियों का इस्तेमाल कर सकते हैं या उन्हें छोड़ सकते हैं।
 * [Solana टोकन मैनेजमेंट](https://sol.gtokentool.com/), [BSC मल्टीचेन टोकन कंसोल](https://www.gtokentool.com/managetokens)।
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. टोकन जारी करने के लिए कौन सा वॉलेट चाहिए?
 

@@ -30,7 +30,7 @@ Burada "hedef fiyat" alanı yok; RaydiumV2, RaydiumV3 veya ayrı bir "Havuz tür
 
 İşlem aralığı (saniye) varsayılan 0 ile 1 arası, kayma (%) varsayılan 10, GAS varsayılan olarak "Varsayılan" seçili ve değeri 500000’dir. Gelişmiş ayarlar varsayılan olarak kapalıdır: çok iş parçacıklı, birden fazla tokeni birlikte artırma, tur sayısı. Gelişmiş ayarların açıklaması şöyledir: "Tüm isteğe bağlı özellikler burada toplanır ve varsayılan olarak kapalıdır; ihtiyacınız yoksa dokunmayın."
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Fiyat düşürme modunun varsayılan parametreleri, çok iş parçacıklı kapalı"><figcaption><p>"Fiyat düşür" seçin. Varsayılan sabit tutar 1000, çok iş parçacıklı varsayılan olarak kapalı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Fiyat düşürme modunun varsayılan parametreleri, çok iş parçacıklı kapalı"><figcaption><p>"Fiyat düşür" seçin. Varsayılan sabit tutar 1000, çok iş parçacıklı varsayılan olarak kapalı</p></figcaption></figure>
 
 ### 3. Aynı anda birden fazla işlem göndermeniz gerekiyorsa "Çok iş parçacıklı"yı açın
 
@@ -38,13 +38,13 @@ Burada "hedef fiyat" alanı yok; RaydiumV2, RaydiumV3 veya ayrı bir "Havuz tür
 
 Aynı anda birden fazla işlem göndermeniz gerekmiyorsa "Çok iş parçacıklı"yı kapalı tutun.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Fiyat düşürme modunda çok iş parçacıklı açık, varsayılan 4, aralık 3-4 saniye"><figcaption><p>"Çok iş parçacıklı" açıldığında 1 öğe etkin yazar; varsayılan 4 işlem aynı anda yürür, görev yürütme aralığı 3-4 saniyedir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Fiyat düşürme modunda çok iş parçacıklı açık, varsayılan 4, aralık 3-4 saniye"><figcaption><p>"Çok iş parçacıklı" açıldığında 1 öğe etkin yazar; varsayılan 4 işlem aynı anda yürür, görev yürütme aralığı 3-4 saniyedir</p></figcaption></figure>
 
 ### 4. "Başlat"a tıklayın ve sayfayı açık tutun
 
 "Çalışma günlüğü" bölümünde "Başlat"a tıklayın, bitirmek istediğinizde "Durdur"a tıklayın. Token seçilmediğinde "Güncel fiyat" $ NaN olarak görünebilir. Sağ tarafta "Ücret: 0.001 SOL" görünür. Çalışma sırasında sayfayı açık tutun. Bu sayfada işlem sonucu ekran görüntüsü yoktur.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

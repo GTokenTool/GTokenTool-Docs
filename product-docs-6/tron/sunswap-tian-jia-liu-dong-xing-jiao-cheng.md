@@ -8,33 +8,33 @@
 
 1. Нажмите «Earn» → «Liquidity Pools», выберите «V3» и нажмите на странице пула «Add Liquidity» — или «Deposit» в строке нужного пула в списке.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-20-17.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v3.png" alt=""><figcaption></figcaption></figure>
 
 2. На странице добавления ликвидности уровень комиссии и диапазон цен изменить нельзя — можно только ввести количество токенов. Введите количество и нажмите «Provide».
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-21-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. Подтвердите действие и подпишите транзакцию — после подписи появится окно «Add Liquidity Completed». Когда ликвидность добавится, на странице позиции обновятся её стоимость и количество токенов.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-22-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-preview.png" alt=""><figcaption></figcaption></figure>
 
 ### V1/V2 <a href="#v1-v2" id="v1-v2"></a>
 
 1. Нажмите «Earn» → «Liquidity Pools», выберите «V1» или «V2», затем нажмите «Add Liquidity» на странице пула — или «Deposit» в строке нужного пула в списке.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-23-32.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-20.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v1.png" alt=""><figcaption></figcaption></figure>
 
 2. Выберите два токена, между которыми хотите добавить ликвидность (в V1 один из них должен быть TRX), введите количество и нажмите «Provide».
 
 > Примечание: по текущему соотношению цен в этом пуле платформа сама рассчитает, сколько нужно второго токена при введённом количестве первого.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-58.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. В окне подтверждения предоставления ликвидности нажмите «Confirm Provide».
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-25-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-confirm.png" alt=""><figcaption></figcaption></figure>
 
 4. Страница сообщит, что добавление средств ждёт подтверждения в кошельке. В окне запроса подписи TronLink нажмите «Accept».
 

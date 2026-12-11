@@ -20,7 +20,7 @@ Solana चेन पर टोकन कॉन्ट्रैक्ट (Mint Add
 
 Ave पर टोकन का Logo, टोकन की जानकारी और सोशल लिंक साथ में आवेदन होते हैं; अभी पैसे देकर यह काम हो जाता है।
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Ave पर आइकन दिखना</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Ave पर आइकन दिखना</p></figcaption></figure>
 
 | मद | जानकारी |
 | --- | --- |
@@ -36,7 +36,7 @@ Ave पर टोकन का Logo, टोकन की जानकारी �
 
 TP वॉलेट का टोकन Logo उनके आधिकारिक GitHub पेज से, उनकी प्रक्रिया के हिसाब से आवेदन करना होता है — पैसे देकर यह काम नहीं होता। आवेदन का तरीका इस दस्तावेज़ में देखें: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>TP वॉलेट का logo</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>TP वॉलेट का logo</p></figcaption></figure>
 
 | मद | जानकारी |
 | --- | --- |
@@ -54,7 +54,7 @@ Bitget वॉलेट (पुराना नाम: BK वॉलेट) का
 
 आवेदन लिंक: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>BK का लोगो</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>BK का लोगो</p></figcaption></figure>
 
 | मद | जानकारी |
 | --- | --- |
@@ -98,7 +98,7 @@ OKX Web3 वॉलेट का टोकन लोगो मुख्य रू
 
 CoinMarketCap (संक्षेप में CMC) और CoinGecko (संक्षेप में CG) दुनिया के क्रिप्टो जगत में जाने-माने डेटा एग्रीगेटर प्लेटफ़ॉर्म हैं। अगर टोकन CMC और CG पर लिस्ट हो जाए, तो आम तौर पर इसका मतलब है कि प्रोजेक्ट को कुछ पहचान मिली है, और प्रोजेक्ट की मार्केटिंग में इससे मदद मिलती है।
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>CoinMarketCap पर टोकन का पेज</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>CoinMarketCap पर टोकन का पेज</p></figcaption></figure>
 
 | मद | जानकारी |
 | --- | --- |

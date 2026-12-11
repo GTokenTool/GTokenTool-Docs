@@ -23,13 +23,13 @@ description: "कई पतों से PancakeSwap V2 पूल के टो�
 
 इस पेज पर वॉलेट कनेक्ट नहीं करना है: आगे के वॉलेट प्राइवेट की इम्पोर्ट करके या सीधे जनरेट करके जोड़े जाते हैं।
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>एक क्लिक में बेचने का पेज: ऊपर दाईं ओर BNB Chain जाँचें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>एक क्लिक में बेचने का पेज: ऊपर दाईं ओर BNB Chain जाँचें</p></figcaption></figure>
 
 ### 2. टोकन पता भरें और SWAP(V2) चुनें
 
 टोकन का कॉन्ट्रैक्ट पता भरें, नीचे दिख रहे टोकन नाम, सिंबल और दशमलव स्थान सही हैं यह जाँचें, और फिर «DEX चुनें» में **SWAP(V2)** पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) चुनें और टोकन पता तथा बेस टोकन भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) चुनें और टोकन पता तथा बेस टोकन भरें</p></figcaption></figure>
 
 ### 3. बेस टोकन चुनें
 
@@ -50,7 +50,7 @@ description: "कई पतों से PancakeSwap V2 पूल के टो�
 
 हर वॉलेट में गैस के लिए कम से कम 0.001 BNB रखें।
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>वॉलेट मैनेज: प्राइवेट की इम्पोर्ट करें या नया वॉलेट जनरेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>वॉलेट मैनेज: प्राइवेट की इम्पोर्ट करें या नया वॉलेट जनरेट करें</p></figcaption></figure>
 
 ### 6. हर पंक्ति में बिक्री मात्रा भरें
 
@@ -60,7 +60,7 @@ description: "कई पतों से PancakeSwap V2 पूल के टो�
 * पूरा बेचना हो तो उस पंक्ति के «अधिकतम» पर क्लिक करें;
 * हर पंक्ति भरनी है, ख़ाली छोड़ने पर पेज नाम लेकर बताएगा।
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>तीन वॉलेट की बिक्री मात्रा अलग-अलग भरें, सेवा शुल्क स्तर के हिसाब से जुड़ता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>तीन वॉलेट की बिक्री मात्रा अलग-अलग भरें, सेवा शुल्क स्तर के हिसाब से जुड़ता है</p></figcaption></figure>
 
 ### 7. «एक क्लिक में बेचें» पर क्लिक करें
 
@@ -68,7 +68,7 @@ description: "कई पतों से PancakeSwap V2 पूल के टो�
 
 सफल होने पर «स्थिति» में **ऑन-चेन** दिखता है और नीचे हर वॉलेट का अप्रूवल, बिक्री और पहले वॉलेट द्वारा चुकाया गया सेवा शुल्क सूचीबद्ध होता है; हैश पर क्लिक करके «ब्लॉक एक्सप्लोरर» में देखा जा सकता है।
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>बिक्री सफल: अप्रूवल, बिक्री और सेवा शुल्क सब ब्लॉक में पैक हो गए</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>बिक्री सफल: अप्रूवल, बिक्री और सेवा शुल्क सब ब्लॉक में पैक हो गए</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

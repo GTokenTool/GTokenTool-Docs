@@ -25,19 +25,19 @@ Buka: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com
 
 Judul halaman "Beli massal dompet impor". Klik **Connect** untuk menghubungkan dompet.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Halaman beli massal dompet impor sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: token beli, daftar dompet, dan tip akselerasi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Halaman beli massal dompet impor sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: token beli, daftar dompet, dan tip akselerasi</p></figcaption></figure>
 
 ### 2. Isi token beli
 
 Di "01 Token beli", isi atau pilih token sesuai "Pilih atau masukkan alamat token".
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Input token beli kosong"><figcaption><p>Pilih atau masukkan alamat token yang akan dibeli</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Input token beli kosong"><figcaption><p>Pilih atau masukkan alamat token yang akan dibeli</p></figcaption></figure>
 
 ### 3. (Opsional) beli ke alamat tertentu
 
 "Beli token ke alamat tertentu (opsional)" — penjelasan placeholder: token yang dibeli dikirim ke alamat tertentu; jika kosong, dibeli ke akun terkait. Bisa memakai tombol "Dompet saat ini" (sesuai petunjuk halaman).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Beli ke alamat tertentu opsional"><figcaption><p>Kolom alamat penerima opsional; jika kosong, dibeli ke akun impor terkait</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Beli ke alamat tertentu opsional"><figcaption><p>Kolom alamat penerima opsional; jika kosong, dibeli ke akun impor terkait</p></figcaption></figure>
 
 ### 4. Impor dompet dan isi jumlah beli
 
@@ -47,13 +47,13 @@ Di "02 Daftar dompet" klik "Impor dompet". Status kosong: belum ada dompet diimp
 Private key hanya dipakai lokal untuk tanda tangan. Jangan kirim ke orang lain. Setelah impor, gunakan "Muat ulang dompet" untuk memeriksa saldo, lalu isi jumlah beli setiap baris.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Status kosong daftar dompet beli massal"><figcaption><p>Isi jumlah beli setiap baris setelah impor dompet; daftar kosong jika belum diimpor</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Status kosong daftar dompet beli massal"><figcaption><p>Isi jumlah beli setiap baris setelah impor dompet; daftar kosong jika belum diimpor</p></figcaption></figure>
 
 ### 5. Atur tip bribe dan kirim
 
 Di "03 Tip akselerasi" pilih default / cepat / sangat cepat atau tip kustom. Sebelum terhubung tombol **Connect**; setelah terhubung dan memeriksa total jumlah beli, kirim sesuai tombol halaman dan konfirmasi di dompet. Jika bundle tidak on-chain, menurut panduan biaya layanan dan tip tidak terjadi (tutorial ini tidak menampilkan tangkapan hash berhasil).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Tip akselerasi dan biaya 0,005 SOL"><figcaption><p>Pilih tingkat tip bribe; biaya tampil 0,005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Tip akselerasi dan biaya 0,005 SOL"><figcaption><p>Pilih tingkat tip bribe; biaya tampil 0,005 SOL</p></figcaption></figure>
 
 ## Hasil dan catatan
 

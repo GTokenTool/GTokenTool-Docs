@@ -19,7 +19,7 @@
 
 لا تحتاج الصفحة إلى ربط محفظة، أدخل العدد وابدأ الإنشاء.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="إنشاء محافظ دفعة واحدة"><figcaption><p>إنشاء محافظ دفعة واحدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="إنشاء محافظ دفعة واحدة"><figcaption><p>إنشاء محافظ دفعة واحدة</p></figcaption></figure>
 
 ### 2. أدخل العدد
 
@@ -29,7 +29,7 @@
 
 اضغط «إنشاء»، وتُولَّد أزواج المفاتيح داخل الصفحة بأرقام عشوائية محلية، عبر مسار secp256k1 نفسه الذي يستخدمه TronWeb، دون رفعها إلى الخادم. أثناء الإنشاء يظهر «جارٍ الإنشاء… x / الإجمالي» وشريط تقدم؛ ويمكن الضغط على «إيقاف» في أي لحظة عند الأعداد الكبيرة، فتُحفظ المحافظ التي أُنشئت. بعد الانتهاء يعرض الجدول عنوان كل محفظة ومفتاحها الخاص.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="نتيجة الإنشاء"><figcaption><p>نتيجة الإنشاء (المفاتيح الخاصة في الصورة محجوبة)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="نتيجة الإنشاء"><figcaption><p>نتيجة الإنشاء (المفاتيح الخاصة في الصورة محجوبة)</p></figcaption></figure>
 
 ### 4. صدّر أو انسخ
 

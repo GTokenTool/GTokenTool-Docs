@@ -23,13 +23,13 @@ Ouvrez la page d’auto-freeze : [https://sol.gtokentool.com/zh-CN/market/autoFr
 
 Cliquez sur **Connect** en haut à droite pour connecter le portefeuille et vérifiez que le réseau est **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Page d’auto-freeze, Connect et Solana Mainnet en haut à droite"><figcaption><p>Ouvrez la page d’auto-freeze, connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Page d’auto-freeze, Connect et Solana Mainnet en haut à droite"><figcaption><p>Ouvrez la page d’auto-freeze, connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
 
 ### 2. Choisir le mode de suivi
 
 Dans « Paramètres de suivi », choisissez le mode. La page sélectionne par défaut « suivi un vers plusieurs » et précise qu’un seul portefeuille suffit pour surveiller tous les tokens sélectionnés. Avec « suivi plusieurs vers plusieurs », chaque portefeuille correspond à un token : le 1er portefeuille au 1er token, et ainsi de suite. Choisissez « un vers plusieurs » si tous les tokens partagent un même portefeuille de signature ; choisissez « plusieurs vers plusieurs » si chaque token exige son propre portefeuille.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Paramètres de suivi : un vers plusieurs, gel automatique, mise en suivi automatique, paramètres avancés"><figcaption><p>« suivi un vers plusieurs » par défaut. Le gel automatique et la mise en suivi automatique sont désactivés par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Paramètres de suivi : un vers plusieurs, gel automatique, mise en suivi automatique, paramètres avancés"><figcaption><p>« suivi un vers plusieurs » par défaut. Le gel automatique et la mise en suivi automatique sont désactivés par défaut</p></figcaption></figure>
 
 ### 3. Activer si besoin « gel automatique » et « mise en suivi automatique »
 
@@ -45,19 +45,19 @@ Le gel automatique et les alertes Telegram sont deux interrupteurs indépendants
 
 **Notification Telegram :** désactivée par défaut sur cette page. Une fois activée, « ID du groupe » apparaît, avec le texte indicatif « Saisissez l’ID de votre groupe Telegram ». Pour obtenir l’ID du groupe et inviter le bot d’alerte, voir [Configurer les alertes d’auto-freeze](set-up-auto-freeze-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Notification Telegram et ID du groupe une fois activés"><figcaption><p>Sur cette page, la notification Telegram est désactivée par défaut ; activez-la puis renseignez « ID du groupe »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Notification Telegram et ID du groupe une fois activés"><figcaption><p>Sur cette page, la notification Telegram est désactivée par défaut ; activez-la puis renseignez « ID du groupe »</p></figcaption></figure>
 
 **Conditions de déclenchement :** tout est déclenché par défaut. « Filtrer par taille d’ordre d’achat » est désactivé par défaut. Une fois activé, « Quantité d’achat SOL ≥ » et « Quantité d’achat TOKEN ≥ » apparaissent, avec le texte indicatif « laissez vide pour ne pas définir cette condition ». Il n’y a pas de champ USDC ici.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Filtrer par taille d’ordre d’achat : quantité d’achat SOL et quantité d’achat TOKEN"><figcaption><p>Après avoir activé « Filtrer par taille d’ordre d’achat », définissez la condition sur la quantité d’achat en SOL ou en TOKEN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Filtrer par taille d’ordre d’achat : quantité d’achat SOL et quantité d’achat TOKEN"><figcaption><p>Après avoir activé « Filtrer par taille d’ordre d’achat », définissez la condition sur la quantité d’achat en SOL ou en TOKEN</p></figcaption></figure>
 
 **Liste blanche de gel :** les adresses ajoutées ne sont jamais gelées. Une fois l’option activée, saisissez les adresses selon « une adresse de portefeuille par ligne ».
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Liste blanche de gel, texte indicatif une adresse de portefeuille par ligne"><figcaption><p>Liste blanche de gel : une adresse de portefeuille par ligne</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Liste blanche de gel, texte indicatif une adresse de portefeuille par ligne"><figcaption><p>Liste blanche de gel : une adresse de portefeuille par ligne</p></figcaption></figure>
 
 **Choix du DEX / route de pool de liquidité :** la valeur par défaut est PumpFun Swap ; le menu propose actuellement Raydium CLMM et PumpFun Swap. La rubrique « Description » de la page indique pour sa part : « Seuls les pools de liquidité USDC de Raydium CLMM peuvent actuellement être ajoutés et suivis ; assurez-vous que le portefeuille de suivi dispose de assez de SOL et de tokens, et d’un peu d’USDC. » ainsi que « Pour compléter des tokens, désactivez d’abord le suivi. Si la désactivation échoue, actualisez la page. » Le menu propose PumpFun Swap alors que la description ne mentionne que Raydium CLMM. Fiez-vous au pool que vous voulez réellement surveiller, sélectionnez le DEX correspondant sur la page et tenez compte des indications de la « Description ».
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="Menu de choix du DEX : Raydium CLMM et PumpFun Swap"><figcaption><p>Le choix du DEX propose actuellement Raydium CLMM et PumpFun Swap, avec PumpFun Swap par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="Menu de choix du DEX : Raydium CLMM et PumpFun Swap"><figcaption><p>Le choix du DEX propose actuellement Raydium CLMM et PumpFun Swap, avec PumpFun Swap par défaut</p></figcaption></figure>
 
 ### 5. Ajouter des tokens à la file
 
@@ -65,7 +65,7 @@ La « File de tokens » propose « Ajouter un token », « Supprimer la sélecti
 
 Après un clic sur « Ajouter un token » ou « + Ajouter un token », la fenêtre « Ajouter un suivi de token » est identique à celle de la page de copy-sell : saisissez l’adresse du token, une par ligne, le nombre d’adresses après dédoublonnage s’affiche en bas, avec « Vider » ou « Confirmer ».
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Fenêtre Ajouter un suivi de token"><figcaption><p>Ajoutez un token à la file, une adresse par ligne</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Fenêtre Ajouter un suivi de token"><figcaption><p>Ajoutez un token à la file, une adresse par ligne</p></figcaption></figure>
 
 Pour compléter des tokens, désactivez d’abord le suivi. Si la désactivation échoue, actualisez la page.
 
@@ -75,7 +75,7 @@ Dans « Portefeuille d’exécution du gel », cliquez sur « Importer un portef
 
 En mode un vers plusieurs, tous les tokens sélectionnés partagent un même portefeuille de signature. En mode plusieurs vers plusieurs, le 1er portefeuille correspond au 1er token et le nombre de portefeuilles cochés ne peut pas dépasser le nombre de tokens sélectionnés ; lorsque vous retirez un token, les portefeuilles au-delà de la limite sont automatiquement décochés.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Portefeuille d’exécution du gel, état vide"><figcaption><p>Importez le portefeuille d’exécution du gel. La liste reste vide tant que rien n’est importé</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Portefeuille d’exécution du gel, état vide"><figcaption><p>Importez le portefeuille d’exécution du gel. La liste reste vide tant que rien n’est importé</p></figcaption></figure>
 
 ### 7. Cliquer sur « Exécuter la sélection » et garder la page ouverte
 
@@ -83,7 +83,7 @@ Cochez d’abord les tokens à surveiller et les portefeuilles correspondants, v
 
 Sans événement, le journal d’exécution rappelle qu’après le démarrage vous pouvez y consulter les ordres d’achat détectés et les résultats. Utilisez « Vider le journal » pour effacer l’historique. Sous le journal figure « Frais : 5 % ».
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="File de tokens et journal d’exécution, frais 5 %"><figcaption><p>Cliquez sur « Exécuter la sélection » dans la file de tokens et consultez les résultats dans le journal d’exécution. En bas : frais 5 %</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="File de tokens et journal d’exécution, frais 5 %"><figcaption><p>Cliquez sur « Exécuter la sélection » dans la file de tokens et consultez les résultats dans le journal d’exécution. En bas : frais 5 %</p></figcaption></figure>
 
 Si les notifications Telegram sont activées, le groupe reçoit aussi les alertes. La capture ci-dessous sert uniquement à illustrer le format du message, pas le résultat de cette procédure.
 

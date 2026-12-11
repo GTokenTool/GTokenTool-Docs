@@ -38,9 +38,9 @@ Unter „Startart“ wählst du:
 * **Nur Innenpool bündeln**: nur Erstellung + Kauf im Innenpool, kein Wechsel nach außen;
 * **Erstellen und direkt in den Außenpool**: nach dem Auffüllen des Innenpools folgt der Erstkauf auf PancakeSwap; mindestens 3 Wallets (1 Erstellung, 1 Innenpool, 1 Außenpool).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Flap-Innenpool: zuerst Netzwerk prüfen, dann Startart wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Flap-Innenpool: zuerst Netzwerk prüfen, dann Startart wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Startart: nur Innenpool bündeln / erstellen und direkt in den Außenpool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Startart: nur Innenpool bündeln / erstellen und direkt in den Außenpool</p></figcaption></figure>
 
 ### 2. Wallets vorbereiten
 
@@ -51,7 +51,7 @@ Klicke unter „Batch-Wallets“ auf „Wallet erzeugen“ oder „Wallet import
 
 Wallet 1 erstellt und zahlt alle Servicegebühren; jedes Wallet behält etwa 0,001 BNB Gas. Weiter geht es mit „Weiter“.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Wallets vorbereiten: erzeugen oder importieren, das erste erstellt und zahlt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Wallets vorbereiten: erzeugen oder importieren, das erste erstellt und zahlt</p></figcaption></figure>
 
 ### 3. Token-Daten eintragen
 
@@ -64,7 +64,7 @@ Trage unter „Token-Informationen“ ein:
 
 Danach wird „Weiter“ klickbar; fehlt ein Bild oder der Name, nennt der Assistent oben direkt, was fehlt.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Token ausfüllen: Logo, Name, Kürzel, Beschreibung, Pool-Währung und Social-Links</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Token ausfüllen: Logo, Name, Kürzel, Beschreibung, Pool-Währung und Social-Links</p></figcaption></figure>
 
 ### 4. Steuer einstellen (optional)
 
@@ -79,7 +79,7 @@ Ohne Handelssteuer kannst du diesen Schritt überspringen. Brauchst du einen Tok
 
 Die Seite zeigt laufend „Summe aktuell x %“; weiter geht es nur bei 100 %.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Die vier Steueranteile müssen zusammen 100 % ergeben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Die vier Steueranteile müssen zusammen 100 % ergeben</p></figcaption></figure>
 
 ### 5. Vault aktivieren (optional)
 
@@ -87,7 +87,7 @@ Wenn du die Steuer nach Vault-Regeln konfigurieren willst, aktiviere unter „Me
 
 Reihenfolge: Vault-Factory wählen (oder Adresse einfügen) → „Vault-Parameter lesen“ → Felder nach Vault-Vorgabe füllen → weiter. Ohne Vault lässt du den Haken weg.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Der Vault ist optional und setzt aktive Steuer plus BNB-Pool-Währung voraus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Der Vault ist optional und setzt aktive Steuer plus BNB-Pool-Währung voraus</p></figcaption></figure>
 
 ### 6. Käufe einstellen
 
@@ -101,7 +101,7 @@ Unter „Käufe einstellen“ teilt die Seite die Wallets in eine Innenpool- und
 
 Wallet 1 erstellt und zahlt alle Servicegebühren und kann gleichzeitig mitkaufen; die übrigen werden der Reihe nach auf Innen- und Außenpool verteilt.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Käufe einstellen: Kaufbeträge Zeile für Zeile, die Seite summiert die Gebühren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Käufe einstellen: Kaufbeträge Zeile für Zeile, die Seite summiert die Gebühren</p></figcaption></figure>
 
 ### 7. Prüfen und erstellen
 
@@ -113,11 +113,11 @@ Unter „Prüfen und erstellen“ klickst du zuerst auf **Konfiguration prüfen*
 
 Nach **Erstellen bestätigen** signiert die Seite lokal und sendet: Plattform-Servicegebühr, Token-Erstellung und Käufe der Wallets gehen als Bundle raus. Bei Erfolg zeigt die Seite „x Transaktionen gesendet“ und die Contract-Adresse des Tokens.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Prüfen und erstellen: erst Konfiguration prüfen, dann Erstellung bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Prüfen und erstellen: erst Konfiguration prüfen, dann Erstellung bestätigen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Prüfung bestanden: nichts gesendet, nichts berechnet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Prüfung bestanden: nichts gesendet, nichts berechnet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Erstellt: Token-Adresse und abgeschlossene Schritte</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Erstellt: Token-Adresse und abgeschlossene Schritte</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

@@ -26,7 +26,7 @@ description: "توليد عناوين ومفاتيح خاصة لمحافظ Solan
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**. وتنبّه الصفحة إلى أن عملية توليد المحافظ تُنجَز كلها على حاسوبك المحلي.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="نموذج توليد المحافظ بالجملة"><figcaption><p>توليد عناوين محافظ SOL بالجملة (إدخال العدد / توليد المحافظ / تصدير Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="نموذج توليد المحافظ بالجملة"><figcaption><p>توليد عناوين محافظ SOL بالجملة (إدخال العدد / توليد المحافظ / تصدير Excel)</p></figcaption></figure>
 
 ### 2. أدخل العدد وولّد
 

@@ -21,11 +21,11 @@ Halaman ini hanya membuat koleksi, tanpa penjualan berbayar dan bonus undangan. 
 
 Buka [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56), hubungkan dompet. Jaringan saat ini harus sudah men-deploy factory koleksi NFT; halaman akan langsung memberi tahu apakah didukung.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Isi info koleksi NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Isi info koleksi NFT</p></figcaption></figure>
 
 ### 2. Isi info koleksi
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Isi nama, simbol, jumlah, alamat kepemilikan, dan sampul</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Isi nama, simbol, jumlah, alamat kepemilikan, dan sampul</p></figcaption></figure>
 
 * **Nama NFT**: nama koleksi, misalnya `G Token Pass`.
 * **Simbol NFT**: simbol koleksi, misalnya `GTP`.
@@ -40,7 +40,7 @@ Halaman menghitung alamat kontrak hasil deploy lebih dulu; bisa diperiksa sebelu
 
 Periksa biaya deploy lalu klik `Buat NFT`, dan bayar biaya serta gas di dompet. Setelah berhasil, halaman menampilkan alamat kontrak NFT.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Periksa biaya deploy lalu klik "Buat NFT"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Periksa biaya deploy lalu klik "Buat NFT"</p></figcaption></figure>
 
 ## Hasil dan catatan
 

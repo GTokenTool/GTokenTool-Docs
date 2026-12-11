@@ -26,7 +26,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWall
 
 Pastikan bahasa Mandarin dan jaringan **Solana Mainnet** di kanan atas. Halaman menjelaskan: proses pembuatan dompet sepenuhnya dilakukan di komputer lokal.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Formulir buat dompet massal"><figcaption><p>Buat alamat dompet SOL massal (masukkan jumlah / buat dompet / ekspor Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Formulir buat dompet massal"><figcaption><p>Buat alamat dompet SOL massal (masukkan jumlah / buat dompet / ekspor Excel)</p></figcaption></figure>
 
 ### 2. Masukkan jumlah dan buat
 

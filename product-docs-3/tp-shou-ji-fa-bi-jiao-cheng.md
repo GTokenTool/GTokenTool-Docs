@@ -26,9 +26,9 @@ Buka dompet TP (atau OKX Web3 Wallet), beralih ke chain tempat token akan diterb
 
 Di kolom alamat "Discover" masukkan situs resmi platform: [www.gtokentool.com](https://www.gtokentool.com/), lalu klik "Hubungkan dompet".
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Buka situs GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Buka situs GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
 
 ### 3. Klik modul buat token
 

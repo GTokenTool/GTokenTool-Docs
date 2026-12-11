@@ -23,17 +23,17 @@ description: "Raydium के पुराने (V2 / AMM) आधिकारि
 
 1. Market ID तैयार होने के बाद Raydium का लिक्विडिटी वाला पेज खोलें (आधिकारिक डोमेन और एंट्री बदल सकते हैं, [raydium.io](https://raydium.io) पर मौजूदा नेविगेशन ही मान्य है; पुराने डॉक्स में अक्सर `v2.raydium.io/pools` मिलता है)। अगर Market ID समय पर सहेज नहीं पाए, तो Solana एक्सप्लोरर पर बनाने वाला हैश खोजकर ट्रांज़ैक्शन के विवरण में भी उसे ढूँढ़ सकते हैं:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. वॉलेट कनेक्ट करें → पूल बनाएँ → OpenBook मार्केट ID भरें।
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. दोनों तरफ़ की संख्या और शुरुआत का समय सेट करें → इनिशियलाइज़ करने की पुष्टि करें। आम तौर पर वॉलेट में **कई** ट्रांज़ैक्शन अप्रूव करने पड़ते हैं; कोई साइन छूट जाए तो काम फ़ेल हो जाता है।
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. AMM / पूल ID सहेज लें। शुरुआत का समय न आया हो तो इंटरफ़ेस पर पोज़िशन कुछ समय नहीं दिख सकती।
 
@@ -41,13 +41,13 @@ description: "Raydium के पुराने (V2 / AMM) आधिकारि
 
 1. Raydium के «लिक्विडिटी / Portfolio» में अपनी पोज़िशन खोजें।
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. हटाने का विकल्प चुनें, LP की संख्या या अनुपात भरें (MAX का मतलब पूरा) → वॉलेट में पुष्टि करें।
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 GTokenTool का [लिक्विडिटी हटाएँ](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) भी इस्तेमाल कर सकते हैं (सेवा शुल्क **0.005 SOL**)।
 

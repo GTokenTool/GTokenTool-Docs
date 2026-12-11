@@ -30,7 +30,7 @@ Il n’y a ici ni champ « prix cible », ni RaydiumV2, ni RaydiumV3, ni un cont
 
 L’intervalle d’exécution (s) va de 0 à 1 par défaut, le slippage (%) est à 10 et le GAS est sur « par défaut » avec la valeur 500000. Les paramètres avancés sont désactivés par défaut : multi-thread, multi-tokens simultanés, nombre de cycles. L’aide des paramètres avancés indique : « Toutes les options facultatives sont regroupées ici, repliées par défaut ; n’y touchez pas si vous n’en avez pas besoin. »
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Paramètres par défaut du mode dump, multi-thread désactivé"><figcaption><p>Sélectionnez « dump ». Le montant fixe par défaut est 1000 et le multi-thread est désactivé par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Paramètres par défaut du mode dump, multi-thread désactivé"><figcaption><p>Sélectionnez « dump ». Le montant fixe par défaut est 1000 et le multi-thread est désactivé par défaut</p></figcaption></figure>
 
 ### 3. Activer « multi-thread » pour envoyer plusieurs transactions en parallèle
 
@@ -38,13 +38,13 @@ Une fois « multi-thread » activé, les paramètres avancés affichent « 1 opt
 
 Si vous n’avez pas besoin d’envoyer plusieurs transactions en parallèle, laissez « multi-thread » désactivé.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Multi-thread activé en mode dump, 4 par défaut, intervalle de 3 à 4 secondes"><figcaption><p>Une fois « multi-thread » activé, 1 option est signalée, 4 transactions simultanées par défaut, avec un intervalle de 3 à 4 secondes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Multi-thread activé en mode dump, 4 par défaut, intervalle de 3 à 4 secondes"><figcaption><p>Une fois « multi-thread » activé, 1 option est signalée, 4 transactions simultanées par défaut, avec un intervalle de 3 à 4 secondes</p></figcaption></figure>
 
 ### 4. Cliquer sur « Démarrer » et garder la page ouverte
 
 Dans le « Journal d’exécution », cliquez sur « Démarrer » et, pour terminer, sur « Arrêter ». Sans token sélectionné, « Prix actuel » peut afficher $ NaN. À droite s’affiche « Frais : 0.001 SOL ». Gardez la page ouverte pendant l’exécution. Cet article ne contient aucune capture de résultat.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL</p></figcaption></figure>
 
 ## Résultat et points importants
 

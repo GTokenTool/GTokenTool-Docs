@@ -27,7 +27,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery
 
 Choisissez **Solana Mainnet**, puis cliquez sur « Connect ». Vous arrivez par défaut sur l’onglet « Portefeuille actuel ».
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Récupération du rent sur le portefeuille actuel"><figcaption><p>Fermer des comptes et récupérer du SOL (portefeuille actuel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Récupération du rent sur le portefeuille actuel"><figcaption><p>Fermer des comptes et récupérer du SOL (portefeuille actuel)</p></figcaption></figure>
 
 ### 2. Lire les consignes de sécurité et filtrer les comptes
 
@@ -38,7 +38,7 @@ Ouvrez impérativement « Consignes de sécurité, à lire une fois » :
 3. Le montant récupéré dépend uniquement de la fermeture du compte, pas du nombre de tokens qu’il contient (1 token ou 100 000 tokens donnent le même rent).
 4. Le montant estimé peut différer légèrement du montant réel : la transaction fait foi.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Consignes de sécurité"><figcaption><p>Fenêtre des consignes de sécurité</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Consignes de sécurité"><figcaption><p>Fenêtre des consignes de sécurité</p></figcaption></figure>
 
 Utilisez le filtre « Tous / Comptes vides », puis « Tout sélectionner » ou cochez les lignes une à une. Vous pouvez activer « Récupérer les comptes vides » pour fermer aussi les comptes vides.
 
@@ -46,7 +46,7 @@ Utilisez le filtre « Tous / Comptes vides », puis « Tout sélectionner » ou 
 
 Après avoir vérifié « Récupération estimée » et le nombre de comptes à fermer, lancez la récupération avec le bouton de la page et confirmez dans le portefeuille. La ligne de frais indique que les frais de service de cette transaction sont de 5 %.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Liste des tokens et récupération des comptes vides"><figcaption><p>Liste des tokens et interrupteur « Récupérer les comptes vides »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Liste des tokens et récupération des comptes vides"><figcaption><p>Liste des tokens et interrupteur « Récupérer les comptes vides »</p></figcaption></figure>
 
 {% hint style="danger" %}
 Une fois un compte non vide brûlé, l’opération est irréversible. Vérifiez encore une fois qu’aucun token ni NFT de valeur ne figure dans la liste.
@@ -56,7 +56,7 @@ Une fois un compte non vide brûlé, l’opération est irréversible. Vérifiez
 
 Passez à l’onglet « Importer des portefeuilles par lots » (l’URL devient `rentRecovery?mode=batch`) ; la procédure est décrite dans le guide par lots. Vous pouvez aussi passer par l’[entrée par lots](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) (qui redirige vers le mode par lots de la même page).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Onglet d'import de portefeuilles par lots"><figcaption><p>Mode « Importer des portefeuilles par lots » de la même page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Onglet d'import de portefeuilles par lots"><figcaption><p>Mode « Importer des portefeuilles par lots » de la même page</p></figcaption></figure>
 
 ## Résultats et points importants
 

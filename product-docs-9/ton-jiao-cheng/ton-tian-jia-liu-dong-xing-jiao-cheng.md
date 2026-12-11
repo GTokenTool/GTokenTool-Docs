@@ -21,13 +21,13 @@ Die Plattformgebühr beträgt **2 TON pro Wallet-Aktion**, Gas on-chain kommt ex
 
 Öffne die Seite: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Liquidität hinzufügen"><figcaption><p>Seite zum Hinzufügen von Liquidität</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Liquidität hinzufügen"><figcaption><p>Seite zum Hinzufügen von Liquidität</p></figcaption></figure>
 
 ### 2. Handelspaar wählen
 
 Bestätige unter „Handelspaar wählen“ Basis-Token und Quote-Token und wähle den passenden STON.fi-Pool.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Handelspaar wählen"><figcaption><p>Roter Rahmen: Paar wie TON / USD₮ bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Handelspaar wählen"><figcaption><p>Roter Rahmen: Paar wie TON / USD₮ bestätigen</p></figcaption></figure>
 
 ### 3. Einsatz festlegen
 
@@ -38,19 +38,19 @@ Trage unter „Einsatz festlegen“ die Menge einer Seite ein:
 
 Nach der Einzahlung erhältst du LP-Token entsprechend deinem Anteil.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Einsatz festlegen"><figcaption><p>Roter Rahmen: Menge auf der TON- oder USD₮-Seite eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Einsatz festlegen"><figcaption><p>Roter Rahmen: Menge auf der TON- oder USD₮-Seite eintragen</p></figcaption></figure>
 
 ### 4. Vorschau prüfen
 
 Rechts zeigt die „Transaktionsvorschau“ beide Einsatzmengen, die voraussichtlichen LP, deinen LP-Anteil nach der Einzahlung, Slippage, Gebühr und Netzwerk-Gas.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Transaktionsvorschau"><figcaption><p>Vorschau: Einsatzmengen, voraussichtliche LP, Slippage und Gebühr</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Transaktionsvorschau"><figcaption><p>Vorschau: Einsatzmengen, voraussichtliche LP, Slippage und Gebühr</p></figcaption></figure>
 
 ### 5. Liquidität hinzufügen
 
 Klicke auf „Liquidität hinzufügen“ und bestätige die Transaktion in der Wallet. Sobald sie on-chain ist, landen die LP in deiner Wallet und die Reserven beider Pool-Seiten steigen entsprechend.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Schaltfläche Liquidität hinzufügen"><figcaption><p>Roter Rahmen: nach dem Verbinden der Wallet auf „Liquidität hinzufügen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Schaltfläche Liquidität hinzufügen"><figcaption><p>Roter Rahmen: nach dem Verbinden der Wallet auf „Liquidität hinzufügen“ klicken</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

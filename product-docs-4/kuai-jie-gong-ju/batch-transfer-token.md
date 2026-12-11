@@ -19,19 +19,19 @@ La herramienta de transferencia en lote está pensada para desarrolladores y pro
 
 Abre [Airdrop en lote](https://gtokentool.com/sendertoken?chainId=56), conecta el monedero y confirma la red.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Conecta el monedero y confirma la red</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Conecta el monedero y confirma la red</p></figcaption></figure>
 
 ### 2. Indica el activo y la lista
 
 Si dejas vacía la dirección del token, se envía la moneda nativa; si indicas un contrato ERC-20, se aprueba una vez por el total. Puedes subir direcciones e importes en CSV/TXT o pegarlos directamente, una línea por entrada.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Con las direcciones y los importes, a la derecha aparece el número de entradas válidas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Con las direcciones y los importes, a la derecha aparece el número de entradas válidas</p></figcaption></figure>
 
 ### 3. Revisa la comisión y envía
 
 Si pasas de 200 direcciones se divide automáticamente en lotes, y la comisión se cobra por lote; revisa el importe y pulsa enviar, confirmando lote a lote en el monedero.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Revisa la comisión y envía</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Revisa la comisión y envía</p></figcaption></figure>
 
 ## Resultado y avisos
 

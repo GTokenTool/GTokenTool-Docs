@@ -19,7 +19,7 @@
 
 تعرض الصفحة سعر الطاقة الحالي في السوق، والحد الأدنى والأعلى للطلب، والمدد المدعومة.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="طلب استئجار الطاقة"><figcaption><p>أدخل الكمية والمدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="طلب استئجار الطاقة"><figcaption><p>أدخل الكمية والمدة</p></figcaption></figure>
 
 ### 2. اربط المحفظة
 
@@ -39,7 +39,7 @@
 
 مثال: استئجار 100,000 طاقة لمدة ساعة يعرض في الصفحة نحو **8.75 TRX**، ويُقدَّر أن يكفي 3 تحويلات TRC-20 عادية.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="عرض سعر الطاقة"><figcaption><p>معلومات الطلب والمبلغ المستحق والتحويلات المقدرة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="عرض سعر الطاقة"><figcaption><p>معلومات الطلب والمبلغ المستحق والتحويلات المقدرة</p></figcaption></figure>
 
 ### 6. ادفع وتأكد من الوصول
 

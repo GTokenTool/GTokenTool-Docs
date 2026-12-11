@@ -21,19 +21,19 @@ description: "عضوية القيمة السوقية: تُفتح على BNB Chai
 
 افتح [عضوية القيمة السوقية](https://www.gtokentool.com/bot?chainId=56)، واربط المحفظة على BNB Chain. وتعرض الصفحة «تاريخ الانتهاء» و«حالة المعاملة»، ويُملأ حقل العنوان تلقائيًا بالمحفظة الحالية.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>بعد ربط المحفظة أدخل العنوان المراد فتح العضوية له</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>بعد ربط المحفظة أدخل العنوان المراد فتح العضوية له</p></figcaption></figure>
 
 ### 2. اختر نوع الفتح
 
 في «نوع الفتح» اختر العضوية الشهرية، ويقرأ «سعر الرسوم» على اليمين قيمة هذه المرة من العقد لحظيًا.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>اختر نوع الفتح، ويُقرأ السعر لحظيًا</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>اختر نوع الفتح، ويُقرأ السعر لحظيًا</p></figcaption></figure>
 
 ### 3. اختياري: أدخل مُحيلًا أو استخدم رابط الدعوة
 
 إذا أدخلت عنوان مُحيل صالحًا، يحصل كل منكما على مكافأة 20% من المدة بعد الفتح. ويتولّد «رابط الدعوة الخاص بي» أسفل الصفحة تلقائيًا بعد ربط المحفظة، فأرسله، وعند فتح الطرف الآخر له يُملأ عنوان المُحيل باسمك تلقائيًا.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>يتولّد رابط الدعوة الخاص بك بعد ربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>يتولّد رابط الدعوة الخاص بك بعد ربط المحفظة</p></figcaption></figure>
 
 ### 4. راجع السعر وافتح العضوية
 

@@ -25,15 +25,15 @@ Mendukung dua cara partisipasi: **peluncuran biasa** bisa diikuti dompet apa pun
 
 Buka [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56), hubungkan dompet di kanan atas. Jaringan di atas halaman adalah chain yang dipakai deploy kali ini; setelah berganti jaringan, biaya layanan dan fitur yang tersedia ikut berubah.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Isi parameter peluncuran baru</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Isi parameter peluncuran baru</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Pilih khusus Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Pilih khusus Binance AI</p></figcaption></figure>
 
 ### 2. Isi parameter peluncuran
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Isi alamat token, harga satuan, jumlah per bagian, dan alamat penerima</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Isi alamat token, harga satuan, jumlah per bagian, dan alamat penerima</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Peluncuran biasa atau khusus Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Peluncuran biasa atau khusus Binance AI</p></figcaption></figure>
 
 Dengan contoh BNB Chain, isi:
 
@@ -49,7 +49,7 @@ Setelah membuka "Lanjutan: atur total mint dan batas per alamat", Anda bisa memb
 * **Total mint (bagian)**: total bagian yang bisa di-mint.
 * **Batas mint per alamat (bagian)**: maksimal bagian per alamat, untuk mencegah satu alamat menghabiskan semuanya.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Atur total dan batas per alamat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Atur total dan batas per alamat</p></figcaption></figure>
 
 ### 4. Periksa biaya dan buat
 
@@ -61,7 +61,7 @@ Di bawah halaman ditampilkan:
 
 Setelah yakin, klik `Konfirmasi buat`, lalu bayar biaya deploy dan gas di dompet. Setelah deploy berhasil, mint langsung dibuka.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Periksa biaya deploy lalu kirim dan konfirmasi di dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Periksa biaya deploy lalu kirim dan konfirmasi di dompet</p></figcaption></figure>
 
 ## Hasil dan catatan
 
@@ -69,11 +69,11 @@ Setelah yakin, klik `Konfirmasi buat`, lalu bayar biaya deploy dan gas di dompet
 * Di [Peluncuran saya](https://www.gtokentool.com/createInscription/list?chainId=56) Anda bisa melihat progres penjualan dan kapan saja `Tutup mint` atau `Buka mint`. Setelah ditutup, mint baru tidak diterima; token yang sudah dikirim tidak terpengaruh.
 * Semua proyek muncul di [Daftar peluncuran](https://www.gtokentool.com/fwlist); pengguna bisa mencari berdasarkan alamat token.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Kelola status mint di "Peluncuran saya"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Kelola status mint di "Peluncuran saya"</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Daftar peluncuran</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Daftar peluncuran</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>Halaman detail yang dilihat pengguna</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>Halaman detail yang dilihat pengguna</p></figcaption></figure>
 
 ## FAQ
 

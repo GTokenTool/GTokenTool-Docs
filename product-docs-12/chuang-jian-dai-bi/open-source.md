@@ -14,27 +14,27 @@ description: "Officiële website van GTokenTool: https://www.gtokentool.com"
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Ga naar de Core-keten om de broncode te verifiëren.
 
 #### Vul je eigen contract in zoals hieronder en kies de parameters uit de afbeelding.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Kopieer de broncode uit het open-sourcepaneel en vul de constructorparameters op de juiste plek in de code in. Wil je geen reclame in je contract, verwijder dan de platform-URL bovenaan de code.
 
 #### Let op: op dit platform heb je geen constructorparameters nodig om te verifiëren. Genereert de block explorer ze automatisch, maak dat veld dan leeg.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### Kies `Optimization` op «yes» om de optimizer te gebruiken.
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Klik na het instellen onderaan op `Verify and Publish`; daarmee is je contract open source.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### Verbind met GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

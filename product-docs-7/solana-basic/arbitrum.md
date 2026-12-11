@@ -19,37 +19,37 @@ Arbitrum شبكة Layer 2 على Ethereum، ورسوم الغاز فيها أق�
 
 افتح [صفحة التبديل في Uniswap](https://app.uniswap.org/swap?chain=arbitrum)، وحوّل شبكة المحفظة إلى Arbitrum، واربط المحفظة، ثم افتح صفحة مجمعات V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>ربط شبكة Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>ربط شبكة Arbitrum</p></figcaption></figure>
 
 ### 2. أنشئ مركزًا جديدًا
 
 اضغط «New Position» واختر العملتين اللتين ستوفّر بهما السيولة.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>إنشاء مركز جديد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>إنشاء مركز جديد</p></figcaption></figure>
 
 ### 3. أدخل نطاق السعر
 
 اضبط Min Price وMax Price. كلما ضاق النطاق ارتفعت كفاءة رأس المال، لكن احتمال خروج السعر من النطاق يصبح أكبر.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>ضبط نطاق السعر</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>ضبط نطاق السعر</p></figcaption></figure>
 
 ### 4. اختر فئة الرسوم
 
 0.05% مناسبة لأزواج العملات المستقرة، و0.3% للأصول العادية، و1% للأصول قليلة التداول.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>اختيار الرسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>اختيار الرسوم</p></figcaption></figure>
 
 ### 5. أدخل كميات الطرفين
 
 املأ كمية كل عملة كما تطلب الصفحة، وراجع النسبة وبيانات المركز المتوقعة.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>إدخال الكميات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>إدخال الكميات</p></figcaption></figure>
 
 ### 6. وافق وأرسل
 
 أول استخدام لعملة معينة يتطلب موافقة أولًا، ثم أكّد الإضافة في المحفظة. بعد النجاح يظهر مركز NFT في صفحة المجمعات.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>تأكيد الإضافة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>تأكيد الإضافة</p></figcaption></figure>
 
 سحب السيولة يتم من إدارة المراكز في صفحة المجمع نفسها.
 

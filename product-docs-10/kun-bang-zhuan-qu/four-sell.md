@@ -21,7 +21,7 @@ description: "Elinizdeki FOUR.MEME iç havuz tokenlarını birden fazla adresten
 
 Bu sayfa **cüzdan bağlantısı istemez**: cüzdanlar özel anahtar içe aktarılarak veya doğrudan oluşturularak eklenir, özel anahtarlar yalnızca yerel makinede kullanılır.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
 
 ### 2. Token adresini girin ve FOUR.MEME’i seçin
 
@@ -31,7 +31,7 @@ Ardından «DEX seçimi» bölümünde **FOUR.MEME** seçeneğine tıklayın. Sa
 
 «Bu token FOUR.MEME’den mezun oldu» uyarısı görürseniz iç havuz kapanmıştır; **SWAP(V2)** veya **SWAP(V3)** seçeneğine geçin.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Token adresini girin, FOUR.MEME’i seçin ve havuzun kullanılabilir olduğunu doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Token adresini girin, FOUR.MEME’i seçin ve havuzun kullanılabilir olduğunu doğrulayın</p></figcaption></figure>
 
 ### 3. Kaymayı ayarlayın
 
@@ -48,7 +48,7 @@ Meme tokenlarının fiyatı çok dalgalanır, kayma çok küçükse işlem kolay
 
 İçe aktarma bitince pencereyi kapatın; cüzdanlar aşağıdaki tabloda görünür. Her cüzdanda ağ ücreti için bir miktar BNB bırakın, en az 0.001 BNB önerilir.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarabilir veya doğrudan yeni cüzdan oluşturabilirsiniz</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarabilir veya doğrudan yeni cüzdan oluşturabilirsiniz</p></figcaption></figure>
 
 ### 5. Satış miktarlarını satır satır girin
 
@@ -60,7 +60,7 @@ Tablodaki «Satış miktarı (token kısaltması)» sütununda her cüzdan için
 
 Tablonun üstündeki «toplam satış» tüm cüzdanların miktarını özetler; toplam miktarın doğru olduğunu kontrol edin.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Üç cüzdan için satış miktarlarını girin; hizmet ücreti kademeli olarak özetlenir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Üç cüzdan için satış miktarlarını girin; hizmet ücreti kademeli olarak özetlenir</p></figcaption></figure>
 
 ### 6. «Tek tıkla sat» düğmesine tıklayın
 
@@ -74,7 +74,7 @@ Tablonun üstündeki «toplam satış» tüm cüzdanların miktarını özetler;
 
 Başarılı olduğunda «Durum» alanı **Zincire yazıldı** olur ve altında bu bundle’deki her işlem listelenir (her cüzdanın onayı, satışı ve 1. cüzdanın ödediği hizmet ücreti); her hash’i «Blok gezgini» düğmesiyle görüntüleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Satış başarılı: onay, satış ve hizmet ücreti zincire paketlendi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Satış başarılı: onay, satış ve hizmet ücreti zincire paketlendi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

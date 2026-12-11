@@ -28,7 +28,7 @@ description: Пошаговый разбор выпуска токена в се
 
 В открывшемся окне выберите **Wallets**, затем **Tonkeeper** и подтвердите подключение в кошельке.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Нажмите «Подключить кошелёк» в правом верхнем углу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Нажмите «Подключить кошелёк» в правом верхнем углу</p></figcaption></figure>
 
 ### 2. Заполните данные токена
 
@@ -44,7 +44,7 @@ description: Пошаговый разбор выпуска токена в се
 
 **Описание:** необязательно, одно предложение о проекте.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Заполните данные токена</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Заполните данные токена</p></figcaption></figure>
 
 ### 3. Проверьте комиссии и выполните деплой
 
@@ -52,7 +52,7 @@ description: Пошаговый разбор выпуска токена в се
 
 Убедившись, что всё верно, нажмите «Развернуть», подтвердите транзакцию в Tonkeeper и оплатите комиссии, затем дождитесь подтверждения в сети. (В заголовке окна кошелька может быть указано Keeper — это тот же кошелёк. Пока кошелёк не подключён, кнопка называется «Подключить кошелёк» и меняется на «Развернуть» только после подключения.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Подтвердите транзакцию в кошельке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Подтвердите транзакцию в кошельке</p></figcaption></figure>
 
 ### 4. После деплоя
 

@@ -23,13 +23,13 @@ Snapshots braucht man vor allem für Airdrops sowie für Abstimmungs- oder Beloh
 
 Öffne [Token-Snapshot](https://sol.gtokentool.com/zh-CN/Token/Snapshot) und wähle als Netzwerk **Main** (Mainnet). Ein Wallet musst du nicht verbinden.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Snapshot-Seite öffnen und Mainnet wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Snapshot-Seite öffnen und Mainnet wählen</p></figcaption></figure>
 
 ### 2. Token-Adresse eingeben
 
 Füge unter „Token-Adresse“ die Adresse des Tokens ein. Ist sie erkannt, erscheinen darunter Name und Icon – prüfe, ob es wirklich der gesuchte Token ist.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Token-Adresse eingeben, Daten werden angezeigt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Token-Adresse eingeben, Daten werden angezeigt</p></figcaption></figure>
 
 ### 3. Filter setzen und auf „Jetzt Snapshot“ klicken
 

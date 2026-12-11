@@ -19,13 +19,13 @@ Met deze tool krijg je in één keer een reeks gloednieuwe adressen, elk met een
 
 Open de pagina en vul in de kaart «Wallets in bulk genereren» het veld «Aantal» in. Het veld accepteert alleen hele getallen, minimaal 1; laat je het leeg of vul je 0 in, dan verschijnt er een rode melding en wordt «Genereren» geweigerd.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Vul het aantal in; zolang er niets is gegenereerd, zijn «Alles kopiëren» en «Privésleuteltabel downloaden» grijs</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Vul het aantal in; zolang er niets is gegenereerd, zijn «Alles kopiëren» en «Privésleuteltabel downloaden» grijs</p></figcaption></figure>
 
 ### 2. Klik op genereren en pak adressen en privésleutels
 
 Klik op «Genereren». Je browser maakt het gekozen aantal wallets lokaal aan, met per regel een adres en een privésleutel en rechts de knop «Privésleutel kopiëren». De privésleutels gaan niet via een server, dus de snelheid hangt alleen van dit apparaat af.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Resultaat: één wallet per regel, adres boven en privésleutel eronder (in de afbeelding afgeschermd)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Resultaat: één wallet per regel, adres boven en privésleutel eronder (in de afbeelding afgeschermd)</p></figcaption></figure>
 
 ### 3. Exporteer een back-up
 
@@ -36,11 +36,11 @@ Exporteer direct na het genereren. Dat kan op twee manieren:
 
 Na het klikken bevestigt een melding dat het kopiëren of downloaden is gelukt. Het resultaat bestaat alleen op deze pagina: bij verversen of sluiten is de lijst leeg, dus exporteer eerst en ga daarna verder.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Melding na «Alles kopiëren»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Melding na «Alles kopiëren»</p></figcaption></figure>
 
 Onderaan de pagina staat nog een beveiligingsmelding over precies dit punt: privésleutels worden alleen lokaal gemaakt en nooit geüpload, maar staan ze op dit apparaat, dan staan ze op dit apparaat.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Beveiligingsmelding onderaan de pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Beveiligingsmelding onderaan de pagina</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

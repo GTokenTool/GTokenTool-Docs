@@ -38,9 +38,9 @@ description: "Создание токена Flap и первая покупка 
 * **Только внутренний рынок**: только создание и покупки на внутреннем рынке, перехода на внешний не будет;
 * **Создание с прямым запуском на внешний рынок**: после заполнения внутреннего рынка сразу продолжается первая покупка на PancakeSwap, нужно минимум 3 кошелька (1 создание, 1 внутренний рынок, 1 внешний рынок).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Внутренний рынок Flap: сначала проверяем сеть, затем выбираем способ запуска</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Внутренний рынок Flap: сначала проверяем сеть, затем выбираем способ запуска</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Способ запуска: только внутренний рынок / создание с прямым запуском на внешний</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Способ запуска: только внутренний рынок / создание с прямым запуском на внешний</p></figcaption></figure>
 
 ### 2. Подготовьте кошельки
 
@@ -51,7 +51,7 @@ description: "Создание токена Flap и первая покупка 
 
 Первый кошелёк создаёт токен и оплачивает все комиссии; на каждом кошельке оставьте около 0.001 BNB на газ. Когда всё готово, нажмите «Далее».
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Подготовка кошельков: генерируем или импортируем кошельки, первый отвечает за создание и оплату</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Подготовка кошельков: генерируем или импортируем кошельки, первый отвечает за создание и оплату</p></figcaption></figure>
 
 ### 3. Заполните данные токена
 
@@ -64,7 +64,7 @@ description: "Создание токена Flap и первая покупка 
 
 После заполнения кнопка «Далее» станет активной; если не хватает изображения или названия, вверху мастер сразу подскажет, чего не хватает.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Данные токена: логотип, название, символ, описание, базовый токен и социальные ссылки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Данные токена: логотип, название, символ, описание, базовый токен и социальные ссылки</p></figcaption></figure>
 
 ### 4. Настройте налог (необязательно)
 
@@ -79,7 +79,7 @@ description: "Создание токена Flap и первая покупка 
 
 Страница в реальном времени показывает «Текущая сумма x%»; продолжить можно только при 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Сумма четырёх пунктов распределения налога должна составлять 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Сумма четырёх пунктов распределения налога должна составлять 100%</p></figcaption></figure>
 
 ### 5. Включите Vault (необязательно)
 
@@ -87,7 +87,7 @@ description: "Создание токена Flap и первая покупка 
 
 Порядок действий: выберите фабрику Vault (или вставьте адрес) → нажмите «Считать параметры Vault» → заполните поля, которые требует Vault → переходите к следующему шагу. Если Vault не нужен, оставьте пункт неотмеченным.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Vault (казна) — необязательная функция: нужны включённый налог и базовый токен BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Vault (казна) — необязательная функция: нужны включённый налог и базовый токен BNB</p></figcaption></figure>
 
 ### 6. Настройте покупки
 
@@ -101,7 +101,7 @@ description: "Создание токена Flap и первая покупка 
 
 Первый кошелёк создаёт токен и оплачивает все комиссии, а также может участвовать в покупках; остальные кошельки по порядку распределяются на внутренний и внешний рынок.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Настройка покупок: заполняем суммы построчно, страница суммирует комиссию</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Настройка покупок: заполняем суммы построчно, страница суммирует комиссию</p></figcaption></figure>
 
 ### 7. Проверьте и создайте
 
@@ -113,11 +113,11 @@ description: "Создание токена Flap и первая покупка 
 
 После нажатия **Подтвердить создание** страница подпишет транзакции локально и отправит их: комиссия платформы, создание токена и покупки с кошельков уходят одним bundle. После успеха отобразятся «Отправлено x транзакций» и адрес контракта созданного токена.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Проверка и создание: сначала проверяем конфигурацию, затем подтверждаем создание</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Проверка и создание: сначала проверяем конфигурацию, затем подтверждаем создание</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Проверка пройдена: транзакции не отправлены и комиссия не списана</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Проверка пройдена: транзакции не отправлены и комиссия не списана</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Токен создан: показаны адрес токена и выполненные шаги</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Токен создан: показаны адрес токена и выполненные шаги</p></figcaption></figure>
 
 ## Результат и важные замечания
 

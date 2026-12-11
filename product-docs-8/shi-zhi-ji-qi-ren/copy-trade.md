@@ -23,7 +23,7 @@ Les portefeuilles d’exécution sont ceux déjà importés dans le [bot de capi
 
 Ouvrez [Copy trading](https://www.gtokentool.com/bot/follow?chainId=56), vérifiez que le menu réseau du haut indique BNB Chain, cliquez sur « Connecter le portefeuille » en haut à droite et choisissez **Injected** (portefeuille d’extension de navigateur, comme MetaMask). Les portefeuilles d’exécution et l’envoi de transactions ne sont accessibles qu’après connexion.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Choix de Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Choix de Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
 ### 2. Choisissez le DEX, saisissez l’adresse du token et le palier de frais
 
@@ -31,7 +31,7 @@ Dans « Réglages du copy trading », choisissez d’abord le DEX (sur BNB Chain
 
 Si vous choisissez un DEX V3, sélectionnez aussi le niveau de frais : PancakeSwap V3 propose 0.01 % / 0.05 % / 0.25 % / 1 %, Uniswap V3 propose 0.01 % / 0.05 % / 0.3 % / 1 % ; les paliers sans pool sur ce DEX sont grisés. Les prix diffèrent d’un palier à l’autre : c’est à vous de choisir celui à suivre. Laissez « Devise de cotation (pool) » vide pour un pool en monnaie native (BNB), ou choisissez USDT ou une autre devise de cotation.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Choix du DEX et saisie de l’adresse : la paire et les pools surveillés sont détectés automatiquement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Choix du DEX et saisie de l’adresse : la paire et les pools surveillés sont détectés automatiquement</p></figcaption></figure>
 
 ### 3. Définissez la liste blanche, la fourchette de montant et le sens
 
@@ -41,7 +41,7 @@ Si vous choisissez un DEX V3, sélectionnez aussi le niveau de frais : PancakeSw
 
 Cochez enfin le sens : pour les achats, « Suivre l’achat » ou « Vendre à l’inverse » ; pour les ventes, « Suivre la vente » ou « Acheter à l’inverse ». Les deux interrupteurs peuvent n’en activer qu’un. Notez le fait essentiel rappelé sous ce bloc : une fois la règle déclenchée, la transaction part directement, sans seconde confirmation, avec 5 % de frais de service sur chaque montant.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Liste blanche, fourchette de montant, ratio, slippage et sens des ordres</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Liste blanche, fourchette de montant, ratio, slippage et sens des ordres</p></figcaption></figure>
 
 ### 4. Préparez les portefeuilles d’exécution
 
@@ -49,19 +49,19 @@ Dépliez la carte « Portefeuilles d’exécution » : elle liste le vivier part
 
 S’il en manque ou si vous voulez changer de série, cliquez sur « Gérer les portefeuilles » à droite de la carte pour ouvrir « Portefeuilles du bot » et y importer des clés privées ou générer de nouveaux portefeuilles. Le vivier n’est pas modifiable pendant une session : arrêtez d’abord le copy trading.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Portefeuilles d’exécution : adresses, soldes et ordre de copie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Portefeuilles d’exécution : adresses, soldes et ordre de copie</p></figcaption></figure>
 
 ### 5. Lancez le copy trading
 
 Cliquez sur « Lancer le copy trading » pour démarrer la surveillance. Pendant l’exécution, une barre rouge « Copy trading en cours » apparaît en haut du panneau, suivie de quatre compteurs : analysées / correspondances / exécutées / ignorées. Les réglages sont alors verrouillés : cliquez sur « Arrêter le copy trading » pour les modifier. Naviguer vers d’autres pages du site ne l’arrête pas ; fermer ou rafraîchir la page ou changer de blockchain l’arrête.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Clic sur « Lancer le copy trading » pour surveiller les transactions du pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Clic sur « Lancer le copy trading » pour surveiller les transactions du pool</p></figcaption></figure>
 
 ## Résultat et points importants
 
 Une fois lancé, le journal écrit ligne par ligne : la paire et le nombre de pools surveillés, les réglages réellement appliqués, puis chaque copie ou chaque motif d’exclusion.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Journal d’exécution : pools surveillés, réglages appliqués et transactions filtrées</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Journal d’exécution : pools surveillés, réglages appliqués et transactions filtrées</p></figcaption></figure>
 
 * Dans le journal, le hash marqué « source » est la transaction d’un tiers qui a déclenché la copie, et celui marqué « transaction » est la vôtre ; chaque hash ouvre l’explorateur de blocs.
 * Les exclusions apparaissent sous deux formes : les filtres (hors liste blanche, adresse exclue, sens non activé) sont regroupés sur une ligne « filtres sur la dernière minute » avec le nombre de transactions ; les motifs ponctuels (montant hors fourchette, solde insuffisant, réserve de gas trop faible) sont écrits immédiatement. « Masquer les ignorées » permet de les cacher.

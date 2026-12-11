@@ -25,19 +25,19 @@ description: "Pump.fun-Token mit mehreren importierten Wallets im selben Jito-Bu
 
 Der Seitentitel lautet „Importierte Wallets im Batch kaufen“. Klicke auf **Connect**, um die Wallet zu verbinden.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Ganze Seite „Importierte Wallets im Batch kaufen“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Kauftoken, Wallet-Liste und Beschleunigungs-Trinkgeld</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Ganze Seite „Importierte Wallets im Batch kaufen“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Kauftoken, Wallet-Liste und Beschleunigungs-Trinkgeld</p></figcaption></figure>
 
 ### 2. Kauftoken eintragen
 
 Trage unter „01 Kauftoken“ gemäß „Token-Adresse auswählen oder eingeben“ den Token ein oder wähle ihn aus.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Leeres Eingabefeld für den Kauftoken"><figcaption><p>Die Adresse des Tokens auswählen oder eingeben, den du kaufen willst</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Leeres Eingabefeld für den Kauftoken"><figcaption><p>Die Adresse des Tokens auswählen oder eingeben, den du kaufen willst</p></figcaption></figure>
 
 ### 3. (Optional) An eine bestimmte Adresse kaufen
 
 Der Platzhalter von „Token an eine bestimmte Adresse kaufen (optional)“ sagt: Die gekauften Token gehen an die angegebene Adresse; ohne Angabe wird auf das jeweilige Konto gekauft. Der Button „Aktuelles Wallet“ lässt sich wie auf der Seite beschrieben nutzen.
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Optionales Feld für die Zieladresse"><figcaption><p>Optional eine Empfängeradresse eintragen; ohne Angabe wird auf das jeweilige importierte Konto gekauft</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Optionales Feld für die Zieladresse"><figcaption><p>Optional eine Empfängeradresse eintragen; ohne Angabe wird auf das jeweilige importierte Konto gekauft</p></figcaption></figure>
 
 ### 4. Wallets importieren und Kaufmengen eintragen
 
@@ -47,13 +47,13 @@ Klicke unter „02 Wallet-Liste“ auf „Wallet importieren“. Der Leerzustand
 Private Schlüssel werden nur lokal zum Signieren verwendet. Gib sie niemals weiter. Nach dem Import kannst du mit „Wallets aktualisieren“ die Guthaben prüfen und dann die Kaufmenge je Zeile eintragen.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Leerzustand der Wallet-Liste im Batch-Kauf"><figcaption><p>Nach dem Import die Kaufmenge je Zeile eintragen; ohne Import bleibt die Liste leer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Leerzustand der Wallet-Liste im Batch-Kauf"><figcaption><p>Nach dem Import die Kaufmenge je Zeile eintragen; ohne Import bleibt die Liste leer</p></figcaption></figure>
 
 ### 5. Bribe-Trinkgeld festlegen und absenden
 
 Wähle unter „03 Beschleunigungs-Trinkgeld“ Standard / Schnell / Sehr schnell oder ein eigenes Trinkgeld. Ohne Verbindung zeigt der Button **Connect**; nach dem Verbinden und Prüfen der Gesamtkaufmenge sendest du über den Button auf der Seite ab und bestätigst in der Wallet. Landet das Bundle nicht on-chain, fallen laut Leitfaden weder Servicegebühr noch Trinkgeld an (dieses Tutorial zeigt keinen Screenshot eines erfolgreichen Hashes).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Beschleunigungs-Trinkgeld und Gebühr 0,005 SOL"><figcaption><p>Stufe für das Bribe-Trinkgeld wählen; die Gebühr wird mit 0,005 SOL angezeigt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Beschleunigungs-Trinkgeld und Gebühr 0,005 SOL"><figcaption><p>Stufe für das Bribe-Trinkgeld wählen; die Gebühr wird mit 0,005 SOL angezeigt</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

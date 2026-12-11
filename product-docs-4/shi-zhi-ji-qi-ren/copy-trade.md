@@ -23,7 +23,7 @@ Los monederos de ejecución son los mismos que importaste en el [bot de capitali
 
 Abre [Copy trading](https://www.gtokentool.com/bot/follow?chainId=56), confirma en el menú superior que estás en BNB Chain y pulsa «Conectar monedero» arriba a la derecha; elige **Injected** (extensión del navegador, por ejemplo MetaMask). Tras conectar se ven los monederos de ejecución y se pueden enviar transacciones.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige DEX, token y nivel de comisión
 
@@ -31,7 +31,7 @@ En «Ajustes de copy trading» elige primero el DEX (en BNB Chain: PancakeSwap V
 
 Si eliges un DEX V3, también hay que elegir el nivel de comisión: PancakeSwap V3 tiene 0,01 % / 0,05 % / 0,25 % / 1 % y Uniswap V3 tiene 0,01 % / 0,05 % / 0,3 % / 1 %; los niveles sin pool en ese DEX aparecen en gris. Cada nivel tiene un precio distinto y tú decides cuál seguir. Si dejas vacía la «Moneda de cotización (pool)», se usa el pool nativo (BNB); también puedes elegir USDT u otra.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Elige DEX y token; el panel encuentra el par y los pools monitorizados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Elige DEX y token; el panel encuentra el par y los pools monitorizados</p></figcaption></figure>
 
 ### 3. Configura lista blanca, rango de importe y dirección
 
@@ -41,7 +41,7 @@ El **rango de importe a vigilar** se indica en la moneda de cotización (BNB en 
 
 Por último marca la dirección: las compras se pueden «seguir comprando» o «vender al revés», y las ventas «seguir vendiendo» o «comprar al revés»; se puede activar solo uno de los dos interruptores. Ten en cuenta el aviso de debajo: al cumplirse las reglas se envía directamente, sin segunda confirmación, y cada operación cuesta un 5 % del importe ejecutado.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Lista blanca, rango de importe, proporción, slippage y dirección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Lista blanca, rango de importe, proporción, slippage y dirección</p></figcaption></figure>
 
 ### 4. Prepara los monederos de ejecución
 
@@ -49,19 +49,19 @@ Despliega la tarjeta «Monederos de ejecución»: es el mismo grupo que usa el b
 
 Si faltan monederos o quieres cambiar de grupo, pulsa «Gestionar monederos» a la derecha para abrir «Monederos del bot» e importar o generar; no se puede cambiar el grupo con el copy trading en marcha: hay que detenerlo primero.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Monederos de ejecución: dirección, saldos y orden de copy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Monederos de ejecución: dirección, saldos y orden de copy</p></figcaption></figure>
 
 ### 5. Inicia el copy trading
 
 Pulsa «Iniciar copy trading» para empezar a vigilar. Durante la ejecución aparece arriba una barra roja «Copy trading en marcha» con cuatro contadores: escaneadas / coincidentes / ejecutadas / omitidas; los ajustes quedan bloqueados y para cambiarlos hay que pulsar «Detener copy trading». Cambiar a otras páginas del sitio no lo detiene; cerrar o refrescar la página o cambiar de cadena sí.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Pulsa «Iniciar copy trading» para vigilar las operaciones del pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Pulsa «Iniciar copy trading» para vigilar las operaciones del pool</p></figcaption></figure>
 
 ## Resultado y avisos
 
 Al iniciar, el registro escribe línea a línea: el par y el número de pools vigilados, los ajustes vigentes y cada operación copiada u omitida con su motivo.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Registro: pools vigilados, ajustes vigentes y operaciones filtradas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Registro: pools vigilados, ajustes vigentes y operaciones filtradas</p></figcaption></figure>
 
 * El hash marcado «Origen» es la transacción ajena que dispara el copy; el marcado «Transacción» es la tuya; ambos se pueden abrir en el explorador de bloques.
 * Las omisiones son de dos tipos: los filtros (no estar en la lista blanca, coincidir con una dirección excluida, no tener activada la dirección) se agrupan en «filtradas en el último minuto» con el número; los importes fuera de rango, saldo insuficiente o gas reservado insuficiente se escriben al momento. «Ocultar omitidas» esconde esas líneas.

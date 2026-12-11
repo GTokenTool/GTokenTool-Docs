@@ -33,15 +33,15 @@ Sağ üst köşedeki **Connect** düğmesine tıklayarak cüzdanı bağlayın; a
 
 Sayfanın üst kısmında "Piyasa değeri yönetimi" ve "Çalışma geçmişi" olmak üzere iki sekme ile "Tam ekran" bulunur. Altında "Veri raporu" ("mevcut veriler her 40 saniyede bir otomatik yenilenir" etiketiyle) ve "Bakiye doğrulama" yer alır.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Piyasa değeri yönetimi sayfası, solda piyasa değeri, varsayılan DEX PumpFun AMM"><figcaption><p>"Piyasa değeri" girişinden piyasa değeri yönetimine girin, cüzdanı bağlayın ve ağın Solana Mainnet olduğunu doğrulayın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Piyasa değeri yönetimi sayfası, solda piyasa değeri, varsayılan DEX PumpFun AMM"><figcaption><p>"Piyasa değeri" girişinden piyasa değeri yönetimine girin, cüzdanı bağlayın ve ağın Solana Mainnet olduğunu doğrulayın</p></figcaption></figure>
 
 ### 2. Token çiftini ve DEX’i seçin
 
 "Token çifti" (01) bölümünde "Hedef token seç"e tıklayarak hedef tokeni girin. "Temel token (değer tokeni)" varsayılan olarak SOL’dur (ekran görüntüsünde adres So11...1112 olarak görünür). Tıkladığınızda "Temel token seç" penceresi açılır; liste şöyledir: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Token çifti: hedef token seçimi, temel token SOL, DEX PumpFun AMM"><figcaption><p>Hedef tokeni ve temel tokeni seçin. "Piyasa değeri" girişinde varsayılan DEX PumpFun AMM’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Token çifti: hedef token seçimi, temel token SOL, DEX PumpFun AMM"><figcaption><p>Hedef tokeni ve temel tokeni seçin. "Piyasa değeri" girişinde varsayılan DEX PumpFun AMM’dir</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Temel token seçme penceresi"><figcaption><p>Temel token seçin: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Temel token seçme penceresi"><figcaption><p>Temel token seçin: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 "DEX seçimi" "Piyasa değeri" girişinde varsayılan olarak PumpFun AMM’dir. Açılır menüde toplam 11 madde vardır ve etiketler sırasıyla şöyledir: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Menüde Letsbonk veya LetsBonk adı yok; Raydium Auto, RaydiumV2 veya RaydiumV3 adlı bir seçenek de bulunmuyor, sayfada ayrı bir "Havuz türü" kontrolü de yok.
 
@@ -49,9 +49,9 @@ Sayfa içi açıklamada Raydium Auto’nun AMM v4 / CPMM / CLMM arasından havuz
 
 Token çiftinin altında "Kullanmadan önce okuyun" uyarısı yer alır: alımda kayma değeri çok yüksek ayarlanmamalı, alımlar çok hızlı yapılmamalı, aksi halde sandwich botlarının saldırısına uğrama riski vardır; birden fazla taban havuz varsa ilgili DEX’i seçin. Hatalı ayar veya yanlış havuz seçiminden doğan ekonomik kayıplardan platform sorumlu değildir. Sayfadaki uyarılar esas alınmalıdır.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX seçimi açılır menüsünün ilk yarısı"><figcaption><p>DEX seçiminin ilk yarısı: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX seçimi açılır menüsünün ilk yarısı"><figcaption><p>DEX seçiminin ilk yarısı: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="DEX seçimi açılır menüsünün ikinci yarısı"><figcaption><p>DEX seçiminin ikinci yarısı: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="DEX seçimi açılır menüsünün ikinci yarısı"><figcaption><p>DEX seçiminin ikinci yarısı: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Cüzdanları içe aktarın
 
@@ -59,7 +59,7 @@ Token çiftinin altında "Kullanmadan önce okuyun" uyarısı yer alır: alımda
 
 "Tümünü sat", seçili cüzdanlardaki hedef tokeni satmak için kullanılır. Bu sayfa yalnızca düğmenin işlevini açıklar, "Tümünü sat" çalıştırılmadı. Her kullanımdan önce güncel bakiyeleri görmek için "Cüzdanları yenile"ye tıklamanız önerilir. Özel anahtarları rehberlerde veya sohbetlerde yapıştırmayın.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Cüzdan listesi boş durumu"><figcaption><p>Eklemek için "Cüzdan içe aktar"a tıklayın. İçe aktarılmadığında liste boştur</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Cüzdan listesi boş durumu"><figcaption><p>Eklemek için "Cüzdan içe aktar"a tıklayın. İçe aktarılmadığında liste boştur</p></figcaption></figure>
 
 ### 4. Önce dört moda bakın, sonra "Fiyat yükselt" örneğiyle parametreleri ayarlayın
 
@@ -74,13 +74,13 @@ Gelişmiş ayarların açıklaması şöyledir: "Tüm isteğe bağlı özellikle
 
 Bu sayfa örnek olarak "Fiyat yükselt"i kullanır: modun "Fiyat yükselt" olduğunu doğrulayın, tutarı, işlem aralığını, kaymayı ve GAS’i kontrol edin, ardından gerekiyorsa gelişmiş ayarları açın.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Fiyat yükseltme modunun varsayılan tutarı, işlem parametreleri ve gelişmiş ayarları"><figcaption><p>"Fiyat yükselt" örneği: varsayılan sabit 0.01 SOL, işlem aralığı 0-1 saniye, kayma %10, GAS varsayılan 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Fiyat yükseltme modunun varsayılan tutarı, işlem parametreleri ve gelişmiş ayarları"><figcaption><p>"Fiyat yükselt" örneği: varsayılan sabit 0.01 SOL, işlem aralığı 0-1 saniye, kayma %10, GAS varsayılan 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Fiyat düşürme modunun varsayılan parametreleri"><figcaption><p>Fiyat düşürme moduna genel bakış. Tam adımlar için çok iş parçacıklı hızlı fiyat düşürme rehberine bakın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Fiyat düşürme modunun varsayılan parametreleri"><figcaption><p>Fiyat düşürme moduna genel bakış. Tam adımlar için çok iş parçacıklı hızlı fiyat düşürme rehberine bakın</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="İşlem hacmi artırma modunun varsayılan parametreleri"><figcaption><p>İşlem hacmi artırma moduna genel bakış: alım ve satış olasılıkları, alım tutarı aralığı, satış tutarı yüzdesi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="İşlem hacmi artırma modunun varsayılan parametreleri"><figcaption><p>İşlem hacmi artırma moduna genel bakış: alım ve satış olasılıkları, alım tutarı aralığı, satış tutarı yüzdesi</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Sandwich korumalı hacim artırma modunun varsayılan parametreleri"><figcaption><p>Sandwich korumalı hacim artırma moduna genel bakış. Tam adımlar için sandwich korumalı hacim artırma rehberine bakın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Sandwich korumalı hacim artırma modunun varsayılan parametreleri"><figcaption><p>Sandwich korumalı hacim artırma moduna genel bakış. Tam adımlar için sandwich korumalı hacim artırma rehberine bakın</p></figcaption></figure>
 
 ### 5. "Başlat"a tıklayın ve çalışma günlüğünü inceleyin
 
@@ -88,7 +88,7 @@ Bu sayfa örnek olarak "Fiyat yükselt"i kullanır: modun "Fiyat yükselt" oldu�
 
 "Başlat"a tıkladıktan sonra sayfayı açık tutun, bitirmek istediğinizde "Durdur"a tıklayın. Çalışma sonuçları günlükte görünür. Bu sayfada işlem sonucu ekran görüntüsü yoktur.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir. Token seçilmediğinde güncel fiyat $ NaN olarak görünebilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir. Token seçilmediğinde güncel fiyat $ NaN olarak görünebilir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

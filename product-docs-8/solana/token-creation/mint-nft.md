@@ -28,13 +28,13 @@ Ouvrez la page de création : [https://sol.gtokentool.com/zh-CN/Token/createToke
 
 Cliquez sur « Connecter le portefeuille », confirmez la connexion dans le portefeuille, puis sélectionnez le nœud **Main** (mainnet). Les captures ci-dessous utilisent le testnet ; pour une création réelle, choisissez Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Connecter le portefeuille et choisir le mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le mainnet</p></figcaption></figure>
 
 ### 2. Choisir le mode NFT et renseigner les informations
 
 Dans « Mode de token », sélectionnez « NFT » : la page bascule sur les champs dédiés. Importez l’image du NFT, puis renseignez les informations suivantes :
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Choisir le mode NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Choisir le mode NFT</p></figcaption></figure>
 
 **Nom complet du NFT** : le nom du NFT, 32 caractères maximum.
 
@@ -46,7 +46,7 @@ Dans « Mode de token », sélectionnez « NFT » : la page bascule sur les cham
 
 Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter des liens` » et remplissez uniquement les champs utiles.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Ajouter des liens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Ajouter des liens</p></figcaption></figure>
 
 **Site officiel** : l’URL du site du projet.
 
@@ -60,7 +60,7 @@ Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter 
 
 Une fois les options avancées ouvertes, choisissez si vous renoncez, dès la création, aux autorités suivantes :
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Autorités</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Autorités</p></figcaption></figure>
 
 * **Renoncer à l’autorité de mise à jour** : une fois renoncé, les métadonnées du NFT (nom, symbole, image, etc.) ne pourront plus être modifiées.
 * **Renoncer à l’autorité de gel** : une fois renoncé, les tokens détenus dans les portefeuilles ne pourront plus être gelés.
@@ -70,7 +70,7 @@ Une fois les options avancées ouvertes, choisissez si vous renoncez, dès la cr
 
 Après vérification, cliquez sur le bouton « `Confirm` ». Le portefeuille affiche la transaction : cliquez sur « `Confirm` » dans le portefeuille pour payer les frais et finaliser la création.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
 
 ### 6. Consulter les informations du NFT
 

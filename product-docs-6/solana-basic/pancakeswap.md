@@ -20,47 +20,47 @@ PancakeSwap — самый популярный DEX в сети BSC. Ниже о
 
 Откройте PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc) и нажмите «Подключить кошелёк» в правом верхнем углу.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Открываем PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Открываем PancakeSwap</p></figcaption></figure>
 
 Выберите MetaMask и подтвердите подключение в кошельке.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Выбираем кошелёк</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Выбираем кошелёк</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Подключение выполнено</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Подключение выполнено</p></figcaption></figure>
 
 ### 2. Откройте страницу ликвидности и выберите V2
 
 В меню выберите «Заработать» → «Ферма / Ликвидность» или сразу откройте [страницу позиций ликвидности](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Переходим в раздел ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Переходим в раздел ликвидности</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Страница позиций ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Страница позиций ликвидности</p></figcaption></figure>
 
 Нажмите «Добавить ликвидность».
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Добавление ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Добавление ликвидности</p></figcaption></figure>
 
 ### 3. Выберите торговую пару
 
 Выберите два токена: обычно слева BNB или USDT, справа — ваш собственный токен.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Выбираем торговую пару</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Выбираем торговую пару</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Ищем свой токен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Ищем свой токен</p></figcaption></figure>
 
 После выбора пары обязательно нажмите «Добавить ликвидность V2». V3 подходит только для стандартных токенов; токены с механиками нужно добавлять в V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Выбираем V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Выбираем V2</p></figcaption></figure>
 
 ### 4. Введите суммы, одобрите токены и добавьте ликвидность
 
 Введите суммы для обеих сторон пары согласно вашему плану. Их соотношение и есть начальная цена: например, 1000 USDT и 1000 токенов дают стартовую цену 1 USDT за токен.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Вводим суммы для обеих сторон</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Вводим суммы для обеих сторон</p></figcaption></figure>
 
 Одобрите по очереди USDT и свой токен.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Одобряем токены</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Одобряем токены</p></figcaption></figure>
 
 После успешного одобрения нажмите «Добавить» и подтвердите транзакцию в кошельке. Когда всё готово, вернитесь на страницу ликвидности — там появится информация о пуле.
 
@@ -70,25 +70,25 @@ PancakeSwap — самый популярный DEX в сети BSC. Ниже о
 
 На странице ликвидности найдите свою позицию и нажмите «Управление парой».
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Управление позицией</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Управление позицией</p></figcaption></figure>
 
 Нажмите «Удалить».
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Вывод ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Вывод ликвидности</p></figcaption></figure>
 
 Выберите долю вывода: 50% — половина, `Макс.` — все 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Выбираем долю вывода</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Выбираем долю вывода</p></figcaption></figure>
 
 Нажмите одобрение и подтвердите его в кошельке.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Одобрение</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Одобрение</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Подтверждение в кошельке</p></figcaption></figure>
 
 Снова нажмите «Удалить» и последовательно подтвердите транзакции — ликвидность будет выведена. После возврата на страницу ликвидности позиция исчезнет.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Подтверждаем вывод</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Подтверждаем вывод</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Ждём подтверждения в сети</p></figcaption></figure>
 

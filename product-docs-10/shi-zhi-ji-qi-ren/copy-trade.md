@@ -23,7 +23,7 @@ Dört temel ayar var: beyaz liste «kimi takip edeceğinizi», tutar aralığı 
 
 [Copy trading](https://www.gtokentool.com/bot/follow?chainId=56) sayfasını açın, üstteki ağ menüsünde BNB Chain seçili olduğunu doğrulayın, sağ üstteki «Cüzdanı bağla»ya tıklayın ve **Injected** seçeneğini seçin (MetaMask gibi tarayıcı eklentisi cüzdanları). Cüzdan bağlandıktan sonra işlem cüzdanlarını görebilir ve işlem gönderebilirsiniz.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. DEX’i seçin, token adresini girin, ücret kademesini belirleyin
 
@@ -31,7 +31,7 @@ Dört temel ayar var: beyaz liste «kimi takip edeceğinizi», tutar aralığı 
 
 V3 bir DEX seçtiyseniz işlem ücreti kademesini de seçmelisiniz: PancakeSwap V3’te 0.01% / 0.05% / 0.25% / 1%, Uniswap V3’te 0.01% / 0.05% / 0.3% / 1%. Bu DEX’te havuzu olmayan kademeler pasif görünür. Kademeler arasında fiyat farklıdır; hangisini takip edeceğinize siz karar verirsiniz. «Fiyatlandırma coini (havuz)» boş bırakılırsa yerel coin (BNB) havuzu kullanılır; USDT gibi başka bir fiyatlandırma coini de seçebilirsiniz.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX’i seçin, token adresini girin; panel işlem çiftini ve izlenen havuzları bulur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX’i seçin, token adresini girin; panel işlem çiftini ve izlenen havuzları bulur</p></figcaption></figure>
 
 ### 3. Beyaz listeyi, tutar aralığını ve yönü ayarlayın
 
@@ -41,7 +41,7 @@ V3 bir DEX seçtiyseniz işlem ücreti kademesini de seçmelisiniz: PancakeSwap 
 
 Son olarak yönü işaretleyin: alım emirleri için «Alımı takip et» veya «Tersine sat», satım emirleri için «Satımı takip et» veya «Tersine al» seçilebilir; iki anahtardan yalnızca birini açabilirsiniz. Bu bölümün altında yazan kritik bilgiyi unutmayın: kural eşleştiğinde işlem doğrudan gönderilir, ikinci onay istenmez ve her işlemden tutarın %5’i hizmet ücreti olarak alınır.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Beyaz liste, tutar aralığı, oran, kayma ve alım satım yönü</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Beyaz liste, tutar aralığı, oran, kayma ve alım satım yönü</p></figcaption></figure>
 
 ### 4. İşlem cüzdanlarını hazırlayın
 
@@ -49,19 +49,19 @@ Son olarak yönü işaretleyin: alım emirleri için «Alımı takip et» veya �
 
 Cüzdan yetmiyorsa veya başka bir grup kullanmak istiyorsanız kartın sağındaki «Cüzdanları yönet»e tıklayıp «Bot cüzdanları»nı açın ve orada özel anahtar içe aktarın ya da yeni cüzdan oluşturun. Copy trading çalışırken cüzdan havuzu değiştirilemez; önce durdurmanız gerekir.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>İşlem cüzdanları: adres, bakiye ve copy trading sırası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>İşlem cüzdanları: adres, bakiye ve copy trading sırası</p></figcaption></figure>
 
 ### 5. Copy trading’i başlatın
 
 «Copy trading’i başlat»a tıklayın, izleme başlar. Çalışma sırasında panelin üstünde kırmızı «Copy trading çalışıyor» şeridi görünür; yanında tara / eşleştir / yürüt / atla olmak üzere dört sayaç yer alır. Bu sırada ayarlar kilitlenir; değiştirmek için önce «Copy trading’i durdur»a basın. Sitedeki başka sayfalara geçmek durdurmaz; sayfayı kapatmak, yenilemek veya ağı değiştirmek durdurur.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>«Copy trading’i başlat»a tıklayarak havuz işlemlerini izlemeye başlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>«Copy trading’i başlat»a tıklayarak havuz işlemlerini izlemeye başlayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 
 Başlattıktan sonra günlük satır satır yazar: izlenmeye başlanan işlem çiftleri ve havuz sayısı, gerçekte devreye giren ayarlar, her kopyalanan işlem veya atlama nedeni.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Çalışma günlüğü: izlenen havuzlar, devredeki ayarlar ve elenen işlemler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Çalışma günlüğü: izlenen havuzlar, devredeki ayarlar ve elenen işlemler</p></figcaption></figure>
 
 * Günlükte «kaynak emir» olarak işaretlenen hash, kopyalamayı tetikleyen başkasının işlemidir; «işlem» olarak işaretlenen sizin gönderdiğinizdir. Hash’e tıklayıp blok gezgininde açabilirsiniz.
 * Atlamalar iki biçimde yazılır: beyaz listede olmama, hariç tutulan adrese denk gelme, ilgili yönün kapalı olması gibi filtreler «son 1 dakikada filtrelenen» tek satırında toplanır ve işlem adedi verilir; tutarın aralık dışında kalması, cüzdan bakiyesinin yetmemesi, gas payının yetmemesi gibi durumlar o anda bir atlama satırı olarak yazılır. «Atlananları gizle» ile atlanan satırları gizleyebilirsiniz.

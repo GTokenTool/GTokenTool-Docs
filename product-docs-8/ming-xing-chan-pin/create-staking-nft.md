@@ -23,11 +23,11 @@ Le processus de création est presque identique à [Créer un staking minier](cr
 
 Ouvrez [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), connectez le portefeuille et choisissez le réseau.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Saisie des paramètres du staking NFT minier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Saisie des paramètres du staking NFT minier</p></figcaption></figure>
 
 ### 2. Renseignez les paramètres de minage
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Saisie du contrat NFT, du token de récompense et de la récompense quotidienne</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Saisie du contrat NFT, du token de récompense et de la récompense quotidienne</p></figcaption></figure>
 
 * **Date de début** : les intérêts ne courent qu’à partir de ce moment.
 * **Durée de minage (jours)** : pendant combien de jours le pool fonctionne.
@@ -38,7 +38,7 @@ Ouvrez [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.
 
 ### 3. Limites facultatives
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Réglage de la période de verrouillage et d’un plafond par adresse, entre autres options</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Réglage de la période de verrouillage et d’un plafond par adresse, entre autres options</p></figcaption></figure>
 
 Une fois les interrupteurs correspondants activés, vous pouvez définir :
 
@@ -52,7 +52,7 @@ La page calcule le total de récompenses en temps réel : vérifiez le solde de 
 
 Après vérification, cliquez sur `Confirmer la création du staking NFT`, puis approuvez le token de récompense et payez les frais de déploiement et le gas dans le portefeuille. Une fois le déploiement réussi, le pool apparaît immédiatement dans la [liste des stakings NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Vérification des frais avant la confirmation de la création du staking NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Vérification des frais avant la confirmation de la création du staking NFT</p></figcaption></figure>
 
 ## Résultat et points importants
 

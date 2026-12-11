@@ -18,19 +18,19 @@ Vertragsadresse und ABI einfügen – die Seite listet daraus automatisch alle l
 
 In der Karte „Vertrag und ABI“ die Adresse eintragen, die ABI einfügen und `ABI parsen` klicken. Klappt das, steht darunter `Lesbare Methoden: X · Schreibbare Methoden: Y`. Geparste Verträge landen im Dropdown „Gespeicherte Verträge“ des lokalen Browsers und lassen sich beim nächsten Mal direkt auswählen.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>ABI einfügen und die Zahl der lesbaren / schreibbaren Methoden sehen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>ABI einfügen und die Zahl der lesbaren / schreibbaren Methoden sehen</p></figcaption></figure>
 
 ### 2. Methode wählen
 
 Die Karte „Methode wählen“ trennt Lesen und Schreiben in zwei Gruppen; auf den Buttons steht die vollständige Signatur, zum Beispiel `balanceOf(address)` oder `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Lesen und Schreiben in zwei Gruppen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Lesen und Schreiben in zwei Gruppen</p></figcaption></figure>
 
 ### 3. Parameter eintragen und lesen
 
 Nach Auswahl einer Lesemethode die Parameter nach den Feldhinweisen eintragen (Arrays mit Komma trennen) und `Lesen` klicken. Das Ergebnis steht in der Karte „Ausführung“: `1 Durchlauf: 1 erfolgreich · 0 fehlgeschlagen`, darunter Durchlauf, Status und Rückgabewert.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Nach dem Lesen von balanceOf kommt der rohe uint256-Wert zurück</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Nach dem Lesen von balanceOf kommt der rohe uint256-Wert zurück</p></figcaption></figure>
 
 Rückgabewerte sind On-Chain-Rohwerte ohne Umrechnung auf die Dezimalstellen: Ein ERC-20-Guthaben teilst du selbst durch `10^decimals` – der Wert im Bild durch 10^18 ergibt die Token-Menge.
 
@@ -38,7 +38,7 @@ Rückgabewerte sind On-Chain-Rohwerte ohne Umrechnung auf die Dezimalstellen: Ei
 
 Bei einer Schreibmethode erscheint die Karte „Aufrufmodus“: `Anzahl` 1 ist ein einzelner Aufruf, maximal 50; `Intervall pro Runde (ms)` 0 heißt direkt nach der vorigen Runde, maximal 60000 Millisekunden. Für die Signatur hast du zwei Wege: `Verbundene Wallet (jede Transaktion bestätigen)` oder `Lokaler privater Schlüssel (ohne Einzelbestätigung)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Schreibmethoden: Anzahl, Intervall und Signaturweg einstellbar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Schreibmethoden: Anzahl, Intervall und Signaturweg einstellbar</p></figcaption></figure>
 
 Vor dem Schreiben kannst du mit `Statischer Aufruf (kostet kein Gas)` einmal durchlaufen und Rückgabewert oder konkreten Fehlergrund abholen; passt alles, dann `Transaktion senden` oder `Transaktion N-mal wiederholen`. `Stopp` mitten in der Schleife betrifft nur die folgenden Runden – bereits gesendete Transaktionen lassen sich nicht zurückholen.
 

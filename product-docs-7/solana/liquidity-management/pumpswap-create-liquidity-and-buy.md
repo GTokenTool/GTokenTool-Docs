@@ -22,7 +22,7 @@ description: "أنشئ مجمعًا على PumpSwap من صفحة إنشاء ا�
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-09-createpool-pumpswap.png" alt="صفحة CreatePool لنوع PumpSwap فارغة"><figcaption><p>إنشاء مجمع سيولة · PumpSwap (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-pumpswap.png" alt="صفحة CreatePool لنوع PumpSwap فارغة"><figcaption><p>إنشاء مجمع سيولة · PumpSwap (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر تبويب المنصة «PumpSwap»
 

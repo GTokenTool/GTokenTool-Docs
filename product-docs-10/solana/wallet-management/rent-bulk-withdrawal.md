@@ -31,7 +31,7 @@ Açın: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](ht
 
 “Toplu cüzdan içe aktarma” sekmesinde olduğunuzu doğrulayın; başlık hâlâ “Hesap kapatma – Solana kirasını geri alma”dır, alt metin ise atıl hesapları toplu kapatıp kirayı geri almayı anlatır.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Toplu kira geri alma formu"><figcaption><p>Toplu cüzdan içe aktarma: hizmet ücreti, cüzdanları içe aktarma ve tüm hesapları kapatma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Toplu kira geri alma formu"><figcaption><p>Toplu cüzdan içe aktarma: hizmet ücreti, cüzdanları içe aktarma ve tüm hesapları kapatma</p></figcaption></figure>
 
 [Kira geri alma](rent-withdrawal.md) sayfasından sekmeyi değiştirerek de buraya gelebilirsiniz.
 
@@ -39,7 +39,7 @@ Açın: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](ht
 
 “Cüzdan içe aktar”a tıklayıp “Yerel cüzdan asistanı” veya “Elle cüzdan içe aktarma”yı seçin. Elle içe aktarmada özel anahtarları satır satır yapıştırın ya da dosya yükleyin; sistem yinelenenleri ayıklar. “Aynı anda yerel cüzdan asistanına kaydet” seçeneğini işaretleyebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Toplu içe aktarma penceresi"><figcaption><p>Cüzdan içe aktarma penceresi (her satıra bir özel anahtar)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Toplu içe aktarma penceresi"><figcaption><p>Cüzdan içe aktarma penceresi (her satıra bir özel anahtar)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Özel anahtarlar yalnızca yerelde imzalanır. Özel anahtar kullanan işlevlerden sonra cüzdanınızı değiştirmeniz önerilir; zahmetli diye güvenlikten vazgeçmeyin.
@@ -61,7 +61,7 @@ Varsayılan olarak yalnızca boş hesaplar işlenir. “Tüm hesapları kapat”
 
 Özeti kontrol edip (toplam hesap sayısı, geri alınabilir SOL, seçili adet vb.) “Geri al”a tıklayın ve imzayı tamamlayın. Bittikten sonra “Cüzdanı yenile” ile durumu kontrol edin.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Toplu cüzdan listesi"><figcaption><p>Cüzdan listesi: adres, hesap sayısı, geri alınabilir SOL ve durum</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Toplu cüzdan listesi"><figcaption><p>Cüzdan listesi: adres, hesap sayısı, geri alınabilir SOL ve durum</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Boş olmayan hesapları kapatmak token/NFT yakar ve geri alınamaz.

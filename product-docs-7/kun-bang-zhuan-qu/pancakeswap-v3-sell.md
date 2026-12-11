@@ -21,13 +21,13 @@ description: "بِع عملات مجمع السيولة المركّزة Pancake
 
 ادخل إلى `https://www.gtokentool.com/FourSell?chainId=56`، وتأكد أن الشبكة أعلى اليمين هي **BNB Chain**. الصفحة لا تحتاج ربط محفظة.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة واختر SWAP(V3)
 
 أدخل عنوان عقد العملة، وتأكد من اسمها ورمزها وعدد خاناتها العشرية؛ ثم اضغط **SWAP(V3)** في «اختيار DEX».
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>اختيار SWAP(V3) وعملة المجمع الأساسية وفئة الرسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>اختيار SWAP(V3) وعملة المجمع الأساسية وفئة الرسوم</p></figcaption></figure>
 
 ### 3. اختر عملة المجمع الأساسية
 
@@ -56,13 +56,13 @@ description: "بِع عملات مجمع السيولة المركّزة Pancake
 
 يُترك لكل محفظة 0.001 BNB على الأقل للغاز.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>إدارة المحافظ: استيراد مفاتيح خاصة أو توليد محافظ جديدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>إدارة المحافظ: استيراد مفاتيح خاصة أو توليد محافظ جديدة</p></figcaption></figure>
 
 ### 7. أدخل كمية البيع في كل صف
 
 في عمود «كمية البيع (رمز العملة)» أدخل الكمية لكل محفظة؛ وإذا كانت الكميات متساوية استخدم «تطبيق على الكل»، ولبيع كل الكمية اضغط «الحد الأقصى» في الصف. ويجب ملء كل صف.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>ثلاث محافظ بكميات بيع مستقلة، ورسوم الخدمة مجمّعة بالسعر المتدرج</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>ثلاث محافظ بكميات بيع مستقلة، ورسوم الخدمة مجمّعة بالسعر المتدرج</p></figcaption></figure>
 
 ### 8. اضغط «بيع بنقرة»
 
@@ -70,7 +70,7 @@ description: "بِع عملات مجمع السيولة المركّزة Pancake
 
 بعد النجاح تظهر «الحالة» على **تم التأكيد على السلسلة**، وتُعرض أسفلها الموافقة والبيع لكل محفظة ورسوم الخدمة التي دفعتها المحفظة الأولى.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>نجاح البيع: الموافقة والبيع ورسوم الخدمة كلها مؤكدة على السلسلة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>نجاح البيع: الموافقة والبيع ورسوم الخدمة كلها مؤكدة على السلسلة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

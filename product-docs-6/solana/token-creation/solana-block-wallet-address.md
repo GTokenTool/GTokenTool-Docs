@@ -22,7 +22,7 @@ description: Замораживайте и размораживайте отде
 
 Подключите кошелёк и выберите в списке сетей **Main** (мейннет).
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
 
 ### 2. Выберите способ: одна заморозка / разморозка
 
@@ -30,13 +30,13 @@ description: Замораживайте и размораживайте отде
 
 При работе с одним адресом нажмите «Заморозка / разморозка». Функция замораживает или размораживает один кошелёк держателя либо токен-аккаунт. Замороженный аккаунт не может ни получать этот токен, ни отправлять его.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Заморозка одного аккаунта</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Заморозка одного аккаунта</p></figcaption></figure>
 
 ### 3. Укажите адрес и выполните «Заморозку» или «Разморозку»
 
 Сначала введите адрес токена в поле «Адрес токена». После загрузки в блоке «Сводка операции» справа появится адрес права на заморозку и информация о том, есть ли право у текущего кошелька (продолжить можно, только если указано, что право у текущего кошелька есть).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Ввод адреса токена</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Ввод адреса токена</p></figcaption></figure>
 
 Затем в блоке «Адрес операции» по порядку:
 
@@ -46,33 +46,33 @@ description: Замораживайте и размораживайте отде
 
 После заполнения в сводке операции справа отобразятся тикер токена, баланс целевого адреса и статус заморозки. Проверьте данные, нажмите кнопку справа и подтвердите транзакцию в кошельке.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Выбор типа адреса, ввод адреса и выбор действия</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Выбор типа адреса, ввод адреса и выбор действия</p></figcaption></figure>
 
 ### 4. Массовая заморозка / разморозка
 
 Если нужно обработать сразу много адресов, нажмите «Массовая заморозка / разморозка». Сначала выполняется фильтрация адресов держателей, затем для выбранных аккаунтов применяется заморозка или разморозка.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Массовая заморозка</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Массовая заморозка</p></figcaption></figure>
 
 **① Введите адрес токена**: как и в одиночной операции, сначала укажите адрес токена.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Ввод адреса токена</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Ввод адреса токена</p></figcaption></figure>
 
 **② Выберите тип адреса и действие**: тип адреса — «Адрес кошелька держателя» или «Адрес аккаунта держателя»; действие — «Заморозить» или «Разморозить».
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Выбор типа адреса и действия</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Выбор типа адреса и действия</p></figcaption></figure>
 
 **③ Задайте условия фильтрации (необязательно)**: можно указать «Стоимость позиции» (≥ сколько SOL) и «Баланс токена» (≥ сколько). Стоимость позиции пересчитывается в количество токенов по текущей цене; если заполнить оба поля, останутся адреса, подходящие хотя бы под одно условие.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Необязательные поля стоимости позиции и баланса токена</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Необязательные поля стоимости позиции и баланса токена</p></figcaption></figure>
 
 **④ Заполните белый список (необязательно)**: по одному адресу кошелька в строке. Адреса из белого списка не будут заморожены.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Белый список (исключения)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Белый список (исключения)</p></figcaption></figure>
 
 **⑤ Сформируйте список на заморозку**: нажмите «Найти адреса держателей» — подходящие адреса попадут в «Чёрный список», а также отобразится их количество. Проверьте список построчно, отправьте массовую операцию и подтвердите транзакцию в кошельке.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Поиск адресов держателей и формирование списка на заморозку</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Поиск адресов держателей и формирование списка на заморозку</p></figcaption></figure>
 
 ## Результат и важные замечания
 

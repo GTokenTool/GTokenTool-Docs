@@ -28,13 +28,13 @@ Abre la página: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://so
 
 Pulsa «Conectar monedero», confirma en el monedero y elige el nodo **Main** (red principal). Al conectar, arriba a la derecha aparece tu dirección. La imagen usa la red de prueba; para emitir de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Conectar el monedero</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige el modo, rellena los datos y sube el logo
 
 En «Modo de token» elige «Token estándar» y rellena:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
 
 **Nombre completo**: el nombre (por ejemplo GTokenTool); admite inglés, chino o mixto, máximo 32 caracteres.
 
@@ -54,7 +54,7 @@ En «Modo de token» elige «Token estándar» y rellena:
 
 Si quieres mostrar redes sociales, activa «`Añadir contacto`» y rellena lo que necesites; el resto puede quedar vacío.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
 
 **Web**: enlace del proyecto.
 
@@ -68,7 +68,7 @@ Si quieres mostrar redes sociales, activa «`Añadir contacto`» y rellena lo qu
 
 **Contrato vanity**: si quieres personalizar la dirección del contrato, genera una dirección con la función vanity y úsala al crear.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Generar contrato vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Generar contrato vanity</p></figcaption></figure>
 
 **Permisos**: decide si renuncias a los permisos de actualización, congelación y acuñación, y si acuñas en otra dirección.
 
@@ -77,7 +77,7 @@ Si quieres mostrar redes sociales, activa «`Añadir contacto`» y rellena lo qu
 * **Renunciar a acuñación**: después no se pueden crear tokens nuevos; el suministro queda fijo. Suele dar confianza a los inversores.
 * **Acuñar en una dirección**: los tokens van a la dirección indicada, no al monedero emisor.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
 
 {% hint style="warning" %}
 Renunciar a los permisos es irreversible. Si luego vas a añadir liquidez en Raydium, hay que renunciar a la congelación y a la acuñación; el permiso de actualización es opcional, pero al renunciar ya no podrás cambiar los metadatos.
@@ -87,13 +87,13 @@ Renunciar a los permisos es irreversible. Si luego vas a añadir liquidez en Ray
 
 Revisa todo y pulsa «`Confirm`»; el monedero pide confirmar la transacción y, al pagar, la creación termina.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Confirmar en el monedero</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Confirmar en el monedero</p></figcaption></figure>
 
 ### 6. Consulta el token
 
 Si sale bien, la página muestra una ventana con la dirección del token; cópiala y guárdala. También puedes buscarla en el explorador de Solana [https://solscan.io](https://solscan.io).
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-08-25_11-08-47.png" alt=""><figcaption><p>Datos del token en el explorador</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-08-47.png" alt=""><figcaption><p>Datos del token en el explorador</p></figcaption></figure>
 
 ## Resultado y avisos
 

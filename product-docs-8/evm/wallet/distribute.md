@@ -21,11 +21,11 @@ Trois étapes : générer les relais, envoyer les fonds, suivre la progression.
 
 À l’étape 01, indiquez le nombre de relais, puis cliquez sur « Générer 1 relais » ou lancez la génération pour le nombre saisi. Les relais sont créés localement, rien à préparer en amont.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>Étape 01 : saisie du nombre de relais et génération des portefeuilles relais</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>Étape 01 : saisie du nombre de relais et génération des portefeuilles relais</p></figcaption></figure>
 
 Une fois la génération faite, la page affiche la phrase de récupération. Vérifiez qu’elle est bien sauvegardée hors ligne, cochez « J’ai sauvegardé la phrase de récupération », puis passez à l’étape suivante.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Sauvegarde de la phrase de récupération après génération des relais</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Sauvegarde de la phrase de récupération après génération des relais</p></figcaption></figure>
 
 ### 2. Envoyez les fonds
 
@@ -37,7 +37,7 @@ Une fois la génération faite, la page affiche la phrase de récupération. Vé
 
 La page affiche le gas des relais, les frais de service, le gas du portefeuille émetteur et le montant estimé à l’arrivée.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>Étape 02 : portefeuille émetteur, montant et adresse de réception</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>Étape 02 : portefeuille émetteur, montant et adresse de réception</p></figcaption></figure>
 
 ### 3. Suivez la progression
 

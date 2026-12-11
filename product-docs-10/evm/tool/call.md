@@ -18,19 +18,19 @@ Sözleşme adresini ve ABI’yi yapıştırın; sayfa ABI’ye göre tüm okunab
 
 «Sözleşme ve ABI» kartına adresi girin, ABI’yi yapıştırın ve `ABI’yi ayrıştır`a tıklayın. Ayrıştırma başarılı olduğunda altında `Okunabilir metot X · Yazılabilir metot Y` görünür. Ayrıştırılan sözleşmeler bu tarayıcıdaki «Kayıtlı sözleşmeler» açılır listesine eklenir; sonraki sefer doğrudan seçebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>ABI’yi yapıştırıp okunabilir / yazılabilir metot sayılarını görün</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>ABI’yi yapıştırıp okunabilir / yazılabilir metot sayılarını görün</p></figcaption></figure>
 
 ### 2. Çağırmak istediğiniz metodu seçin
 
 «Metot seç» kartı salt okunur ve yazma olmak üzere iki gruba ayrılır; düğmelerin üzerinde tam imza yazar, örneğin `balanceOf(address)`, `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Salt okunur ve yazma metotları iki grupta listelenir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Salt okunur ve yazma metotları iki grupta listelenir</p></figcaption></figure>
 
 ### 3. Parametreleri girip okuyun
 
 Salt okunur bir metot seçtikten sonra alan ipuçlarına göre parametreleri girin (dizileri virgülle ayırın) ve `Oku`ya tıklayın. Sonuç «Yürütme sonucu» kartında görünür: `Toplam 1 kez: başarılı 1 · başarısız 0`; altında kaçıncı çağrı olduğu, durum ve dönüş değeri yer alır.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>balanceOf okunduktan sonra ham uint256 değeri döner</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>balanceOf okunduktan sonra ham uint256 değeri döner</p></figcaption></figure>
 
 Dönüş değeri zincirdeki ham değerdir, ondalık basamağa göre çevrilmez: ERC-20 bakiyesini kendiniz `10^decimals` değerine bölmelisiniz; görseldeki sayıyı 10^18’e bölerseniz token miktarını elde edersiniz.
 
@@ -38,7 +38,7 @@ Dönüş değeri zincirdeki ham değerdir, ondalık basamağa göre çevrilmez: 
 
 Yazma metodu seçtiğinizde «Çağrı biçimi» kartı da açılır: `Çağrı sayısı` alanına 1 yazarsanız tek çağrı olur, en fazla 50 girilebilir; `Turlar arası bekleme (ms)` alanına 0 yazarsanız bir tur biter bitmez sonraki başlar, en fazla 60000 ms. İmzalama yöntemi iki seçenekten biri: `Bağlı cüzdan (her işlemde onay)` veya `Yerel özel anahtar (işlem başına onay yok)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Yazma metotlarında sayı, aralık ve imzalama yöntemi ayarlanabilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Yazma metotlarında sayı, aralık ve imzalama yöntemi ayarlanabilir</p></figcaption></figure>
 
 Yazmadan önce `Statik çağrı (gas harcamaz)` ile bir kez deneyip dönüş değerini veya somut hata nedenini görebilirsiniz; sorun yoksa `İşlemi gönder` veya `İşlemi N kez tekrarla`ya tıklayın. Döngü sırasında `Durdur`a basmak yalnızca sonraki turları etkiler; gönderilmiş işlemler geri alınamaz.
 

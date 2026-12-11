@@ -22,19 +22,19 @@ Meteora, Solana üzerinde likidite altyapısı sunar (dinamik havuzlar, DLMM vb.
 
 1. Meteora uygulamasını açın: [https://app.meteora.ag](https://app.meteora.ag) (havuz türü girişleri resmi sitenin menüsüne göre değişebilir). Create Pool / havuz oluştur bölümünü bulun:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Create Pool / havuz oluştur’u seçin ve projenize göre havuz türünü belirleyin (dalgalı havuz / stabil havuz vb.; bazı meme seçenekleri likiditeyi kalıcı olarak kilitleyebilir, açıklamayı dikkatle okuyun).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Base (sizin tokeniniz) ve Quote (SOL/USDC vb.) tarafını seçin, fiyatı belirlemek için başlangıç miktarlarını girin.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. Cüzdanda onayladıktan sonra havuz sayfasına geçersiniz; Deposit / Withdraw / Swap ile yönetebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### Havuz kaldırma
 

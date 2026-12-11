@@ -38,7 +38,7 @@ description: "Добавление и вывод ликвидности V2 в GT
 * Если базовый токен не записан, страница предложит выбрать его и маршрут самостоятельно.
 * При наличии пары сразу отобразится её адрес; если пары нет, при добавлении ликвидности она будет создана по пропорции.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Добавление ликвидности V2: адрес токена, маршрут, суммы сторон и комиссия платформы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Добавление ликвидности V2: адрес токена, маршрут, суммы сторон и комиссия платформы</p></figcaption></figure>
 
 ### 3. Выберите базовый токен, укажите суммы и проскальзывание
 
@@ -62,7 +62,7 @@ description: "Добавление и вывод ликвидности V2 в GT
 
 Сторону нативной монеты маршрут разберёт и вернёт вам в BNB.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Вывод ликвидности V2: после чтения LP обе стороны возвращаются по пропорции</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Вывод ликвидности V2: после чтения LP обе стороны возвращаются по пропорции</p></figcaption></figure>
 
 ## Результат и важные замечания
 

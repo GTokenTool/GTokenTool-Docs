@@ -35,7 +35,7 @@ Yanlış DEX seçilirse fiyat teklifi okunamaz.
 
 [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) adresini açın ve sağ üstteki ağın **BNB Chain** olduğunu doğrulayın. Sayfa cüzdan bağlantısı istemez.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
 
 «DEX seçimi» bölümünde ilgili seçeneğe tıklayın: FOUR.MEME, SWAP(V2) veya SWAP(V3).
 

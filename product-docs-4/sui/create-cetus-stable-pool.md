@@ -26,32 +26,32 @@ Crear liquidez: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Elige la moneda base y la de cotización
 
 * **Moneda base**: tu token o el que vas a añadir (al conectar se elige entre los del monedero);
 * **Moneda de cotización**: en el desplegable, SUI, USDC o USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Par"><figcaption><p>Par: moneda base y de cotización</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Par"><figcaption><p>Par: moneda base y de cotización</p></figcaption></figure>
 
 ### 3. Fija el precio inicial
 
 «Precio de apertura» es cuántas monedas de cotización vale 1 moneda base; por ejemplo `0.001` significa que 1 token base se valora en 0,001 de cotización.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Precio inicial"><figcaption><p>Precio de apertura: cotización por 1 token base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Precio inicial"><figcaption><p>Precio de apertura: cotización por 1 token base</p></figcaption></figure>
 
 ### 4. Indica las cantidades
 
 Rellena la cantidad de la moneda de cotización; la de la base se calcula con el precio inicial. También puedes usar las proporciones 20 % / 50 % / 80 % / 100 %.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Cantidades"><figcaption><p>Cantidades: cotización manual, base automática</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Cantidades"><figcaption><p>Cantidades: cotización manual, base automática</p></figcaption></figure>
 
 ### 5. Pulsa «Crear» y firma
 
 Revisa el par, el precio inicial, las cantidades y la «Comisión 1 SUI» que muestra la página; pulsa crear y confirma y paga en el monedero.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Crear y comisión"><figcaption><p>Revisa 1 SUI, pulsa el botón y firma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Crear y comisión"><figcaption><p>Revisa 1 SUI, pulsa el botón y firma</p></figcaption></figure>
 
 ## Resultado y avisos
 

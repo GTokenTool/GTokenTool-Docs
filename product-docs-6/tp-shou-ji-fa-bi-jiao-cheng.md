@@ -26,9 +26,9 @@ description: Пошаговая инструкция по выпуску ток�
 
 В адресной строке раздела «Обзор» введите адрес платформы: [www.gtokentool.com](https://www.gtokentool.com/), откройте его и нажмите «Подключить кошелёк».
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Откройте сайт GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Откройте сайт GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Подключите кошелёк</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Подключите кошелёк</p></figcaption></figure>
 
 ### 3. Нажмите на блок создания токена
 

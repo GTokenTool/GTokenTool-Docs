@@ -22,7 +22,7 @@ Hesap dondurma sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/manag
 
 Cüzdanı bağlayın ve ağ düğümü olarak **Main** (ana ağ) seçin.
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
 
 ### 2. İşlem yöntemini seçin: tek dondurma / dondurmayı kaldırma
 
@@ -30,13 +30,13 @@ Sayfanın üstünde iki yöntem var: “Dondur / dondurmayı kaldır” tek adre
 
 Tek işlem için “Dondur / dondurmayı kaldır”a tıklayın. Bu, bir sahip cüzdanını veya token hesabını dondurur ya da dondurmasını kaldırır. Dondurulmuş hesap o tokenı ne alabilir ne de gönderebilir.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Tek dondurma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Tek dondurma</p></figcaption></figure>
 
 ### 3. Adresi girin, “Dondur” veya “Dondurmayı kaldır”ı çalıştırın
 
 Önce “Token adresi” alanına token adresini girin. Yükleme tamamlandığında sağdaki “İşlem özeti” dondurma yetkisi adresini ve bağlı cüzdanın yetkiye sahip olup olmadığını gösterir (yalnızca “Bağlı cüzdan yetkiye sahip” yazdığında devam edebilirsiniz).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Token adresi girme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Token adresi girme</p></figcaption></figure>
 
 Ardından “İşlem adresi” bölümünde sırasıyla şunları tamamlayın:
 
@@ -46,33 +46,33 @@ Ardından “İşlem adresi” bölümünde sırasıyla şunları tamamlayın:
 
 Doldurduktan sonra sağdaki işlem özeti token sembolünü, hedef adresin bakiyesini ve dondurma durumunu gösterir. Kontrol ettikten sonra sağdaki düğmeye tıklayın ve işlemi cüzdanda onaylayın.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Adres türünü seçme, adresi girme ve yapılacak işlemi seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Adres türünü seçme, adresi girme ve yapılacak işlemi seçme</p></figcaption></figure>
 
 ### 4. Toplu dondurma / dondurmayı kaldırma
 
 Aynı anda birden fazla adresi işlemek gerektiğinde “Toplu dondur / dondurmayı kaldır”a tıklayın. Araç önce sahip adreslerini filtreler, sonra seçilen hesaplarda dondurma veya dondurmayı kaldırma işlemini topluca uygular.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Toplu dondurma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Toplu dondurma</p></figcaption></figure>
 
 **① Token adresini girin**: Tek işlemde olduğu gibi önce token adresini girin.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Token adresi girme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Token adresi girme</p></figcaption></figure>
 
 **② Adres türünü ve yapılacak işlemi seçin**: Adres türü olarak “Sahip cüzdan adresi” veya “Sahip hesabı adresi” seçilebilir; yapılacak işlem için “Dondur” ya da “Dondurmayı kaldır”ı seçin.
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Adres türü ve yapılacak işlemi seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Adres türü ve yapılacak işlemi seçme</p></figcaption></figure>
 
 **③ Filtre koşullarını ayarlayın (isteğe bağlı)**: “Pozisyon değeri” (≥ kaç SOL) ve “Token bakiyesi” (≥ kaç) alanlarını doldurabilirsiniz. Pozisyon değeri güncel fiyata göre token miktarına çevrilir; iki alan da doldurulursa koşullardan birini sağlayan adresler listede kalır.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Pozisyon değeri ve token bakiyesi isteğe bağlı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Pozisyon değeri ve token bakiyesi isteğe bağlı</p></figcaption></figure>
 
 **④ Beyaz listeyi girin (isteğe bağlı)**: Her satıra bir cüzdan adresi yazın. Beyaz listedeki adresler dondurulmaz.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Beyaz liste (hariç tutulanlar)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Beyaz liste (hariç tutulanlar)</p></figcaption></figure>
 
 **⑤ Dondurma listesini oluşturun**: “Sahip cüzdan adreslerini sorgula”ya tıklayın; koşulları sağlayan adresler “karalisteye” eklenir ve adres sayısı gösterilir. Listeyi tek tek kontrol edin, ardından toplu işlemi gönderin ve işlemi cüzdanda onaylayın.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Sahip cüzdan adreslerini sorgulama ve dondurma listesini oluşturma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Sahip cüzdan adreslerini sorgulama ve dondurma listesini oluşturma</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

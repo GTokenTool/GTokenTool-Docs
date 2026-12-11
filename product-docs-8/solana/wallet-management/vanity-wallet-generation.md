@@ -27,7 +27,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](ht
 
 Vérifiez en haut à droite que la langue est le chinois et le réseau **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Page de génération d'adresses vanity"><figcaption><p>Génération d'adresses vanity (Base58, 58 caractères)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Page de génération d'adresses vanity"><figcaption><p>Génération d'adresses vanity (Base58, 58 caractères)</p></figcaption></figure>
 
 ### 2. Renseigner le préfixe, le suffixe et les options
 
@@ -35,9 +35,9 @@ Vérifiez en haut à droite que la langue est le chinois et le réseau **Solana 
 * **Sensible à la casse** : « Non » par défaut ; passez à « Oui » si la casse exacte est importante.
 * **Nombre de threads** : 1 / 4 / 8 / 16, valeur par défaut 1. Augmentez-la si votre machine le permet pour accélérer la recherche.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Préfixe et suffixe"><figcaption><p>Saisir le préfixe et le suffixe vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Préfixe et suffixe"><figcaption><p>Saisir le préfixe et le suffixe vanity</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Activer la sensibilité à la casse"><figcaption><p>Passer « Sensible à la casse » sur « Oui »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Activer la sensibilité à la casse"><figcaption><p>Passer « Sensible à la casse » sur « Oui »</p></figcaption></figure>
 
 {% hint style="warning" %}
 N’utilisez pas les caractères interdits en Base58 : `0`, `O`, `I`, `l`. Un motif trop long peut ne jamais aboutir.
@@ -47,7 +47,7 @@ N’utilisez pas les caractères interdits en Base58 : `0`, `O`, `I`, `l`. Un mo
 
 Cliquez sur « Générer » : la page affiche le nombre déjà généré, la vitesse, la difficulté et le temps estimé. Dès qu’une correspondance est trouvée, **sauvegardez immédiatement la clé privée**, puis importez-la dans Phantom ou un autre portefeuille. Pour interrompre, cliquez sur « Arrêter ».
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Génération et arrêt"><figcaption><p>Nombre de threads et boutons « Générer / Arrêter »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Génération et arrêt"><figcaption><p>Nombre de threads et boutons « Générer / Arrêter »</p></figcaption></figure>
 
 {% hint style="danger" %}
 La clé privée donne le contrôle total des actifs. Sauvegardez-la hors ligne, n’envoyez pas de capture d’écran dans une messagerie : en cas de perte, elle est irrécupérable. Une adresse vanity attire davantage l’attention, protégez-la d’autant plus.

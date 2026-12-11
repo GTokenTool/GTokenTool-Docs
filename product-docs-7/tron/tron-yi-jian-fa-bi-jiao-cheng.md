@@ -23,7 +23,7 @@
 
 تأكد أولًا أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، ثم اضغط «ربط المحفظة» واختر TronLink في نافذة المحفظة ووافق. يعرض قسم «باقة الطاقة» أعلى الصفحة طاقة العنوان الحالي ونطاقه الترددي؛ لا تحتاج إلى ستاكينغ مسبق، فعند الضغط على «بدء الإنشاء» يُستأجر الناقص تلقائيًا بسعر السوق.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="ربط المحفظة"><figcaption><p>تأكد من الشبكة أعلى اليمين واربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="ربط المحفظة"><figcaption><p>تأكد من الشبكة أعلى اليمين واربط المحفظة</p></figcaption></figure>
 
 ### 2. اختر نوع العملة
 
@@ -34,7 +34,7 @@
 
 إن أردت عملة عادية فقط فاختر العملة القياسية.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="اختيار نوع العملة"><figcaption><p>اختر العملة القياسية أو العملة مع الضريبة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="اختيار نوع العملة"><figcaption><p>اختر العملة القياسية أو العملة مع الضريبة</p></figcaption></figure>
 
 ### 3. املأ بيانات العملة
 
@@ -44,7 +44,7 @@
 * **إجمالي العرض**: يُسك بالكامل مرة واحدة إلى عنوان المسؤول عند النشر، ولا يحتوي العقد على دالة إصدار إضافي، لذا لا يتغير الإجمالي بعد النشر.
 * **عنوان المسؤول**: عنوان المحفظة التي ستحتفظ بالعملة، وعادةً المحفظة المتصلة حاليًا. يُسجل كمالك العقد (owner) ولا يحتفظ إلا بصلاحيتي نقل الملكية (transferOwnership) والتخلي عنها (renounceOwnership)، دون أي مدخل للإيقاف المؤقت أو القائمة السوداء أو تعديل نسبة الضريبة.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="تعبئة بيانات العملة"><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="تعبئة بيانات العملة"><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
 
 ### 4. راجع الرسوم ثم أنشئ
 
@@ -56,7 +56,7 @@
 
 تأكد أن إجمالي «المتوقع» في حدود رصيد المحفظة، ثم اضغط «بدء الإنشاء» وراجع المعاملة في نافذة TronLink وأكدها. بعد التأكيد على السلسلة تعرض الصفحة عنوان العقد الجديد، والنص المصدري للعقد المستخدم في هذا النشر.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="مراجعة الرسوم والإنشاء"><figcaption><p>راجع الرسوم ثم اضغط «بدء الإنشاء»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="مراجعة الرسوم والإنشاء"><figcaption><p>راجع الرسوم ثم اضغط «بدء الإنشاء»</p></figcaption></figure>
 
 ### 5. إن أردت فتح الكود (اختياري)
 

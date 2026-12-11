@@ -31,7 +31,7 @@ Für das Einsammeln musst du keine Haupt-Wallet verbinden: Die Assets kommen aus
 
 Beim Einsammeln von TRX werden Gebühr und Bandbreitenkosten vom Quell-Wallet abgezogen.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Ziel festlegen"><figcaption><p>Zieladresse und Betrag pro Wallet eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Ziel festlegen"><figcaption><p>Zieladresse und Betrag pro Wallet eintragen</p></figcaption></figure>
 
 ### 3. Quell-Wallets importieren
 
@@ -39,7 +39,7 @@ Füge die privaten Schlüssel ins Feld ein, einen pro Zeile; Komma oder Leerzeic
 
 Die Schlüssel bleiben nur im Arbeitsspeicher dieser Seite und werden lokal zum Signieren verwendet: kein Upload, kein Eintrag im Browser-Speicher, keine Übertragung an einen Server. Nutze ausschließlich temporäre Wallets fürs Einsammeln und gib nie den Schlüssel deiner Haupt-Wallet an.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Quell-Wallets importieren"><figcaption><p>Ein Schlüssel pro Zeile, signiert wird nur lokal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Quell-Wallets importieren"><figcaption><p>Ein Schlüssel pro Zeile, signiert wird nur lokal</p></figcaption></figure>
 
 ### 4. Kosten und fehlerhafte Adressen prüfen
 
@@ -48,7 +48,7 @@ Die Schlüssel bleiben nur im Arbeitsspeicher dieser Seite und werden lokal zum 
 
 Adressen, deren Guthaben nicht für die Gebühr reicht, werden zuerst als fehlerhaft aufgelistet und nicht signiert.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Kosten prüfen"><figcaption><p>Gebühr von 2 TRX pro Adresse prüfen, dann auf „Einsammeln starten“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Kosten prüfen"><figcaption><p>Gebühr von 2 TRX pro Adresse prüfen, dann auf „Einsammeln starten“ klicken</p></figcaption></figure>
 
 ### 5. Einsammeln starten
 

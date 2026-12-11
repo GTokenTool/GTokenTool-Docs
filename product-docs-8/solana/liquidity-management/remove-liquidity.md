@@ -22,7 +22,7 @@ Pris en charge : **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 Ouvrez la page : [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Formulaire de retrait de liquidité à l'état vide"><figcaption><p>Retirer de la liquidité sur Solana (non connecté / frais 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Formulaire de retrait de liquidité à l'état vide"><figcaption><p>Retirer de la liquidité sur Solana (non connecté / frais 0.005 SOL)</p></figcaption></figure>
 
 ### 2. Renseigner le token, le token de cotation et le type de pool
 

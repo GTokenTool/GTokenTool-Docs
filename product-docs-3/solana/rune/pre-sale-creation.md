@@ -22,11 +22,11 @@ Tautan buat pra-penjualan SOL: [https://sol.gtokentool.com/zh-CN/presale](https:
 
 Masuk ke halaman buat Rune, klik "`Connect`" di kanan atas untuk menghubungkan dompet, dan pilih node jaringan Main. Demo ini memakai testnet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
 
 ### 2. Isi parameter
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>Isi parameter</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>Isi parameter</p></figcaption></figure>
 
 **Nama:** atur nama tema yang akan dibuat.
 
@@ -44,7 +44,7 @@ Masuk ke halaman buat Rune, klik "`Connect`" di kanan atas untuk menghubungkan d
 
 ### 3. Klik "OK", buat pra-penjualan
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>Konfirmasi dompet pertama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt=""><figcaption><p>Konfirmasi dompet pertama</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>Konfirmasi dompet kedua</p></figcaption></figure>
 

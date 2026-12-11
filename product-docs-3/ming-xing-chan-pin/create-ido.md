@@ -22,11 +22,11 @@ Saat membuat IDO Anda menyelesaikan pengaturan dasar seperti waktu, kuota, kurs,
 
 Buka [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), hubungkan dompet, dan pilih jaringan. Biaya deploy dan biaya platform ditampilkan sesuai jaringan saat ini.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Isi parameter IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Isi parameter IDO</p></figcaption></figure>
 
 ### 2. Atur waktu mulai dan selesai
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Atur waktu mulai dan selesai pembelian</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Atur waktu mulai dan selesai pembelian</p></figcaption></figure>
 
 * **Waktu mulai**: pengguna baru bisa membeli setelah waktu ini tiba.
 * **Waktu selesai**: harus lebih lambat dari waktu mulai.
@@ -35,7 +35,7 @@ Setelah dibuat, kedua waktu ini bisa diubah di konsol.
 
 ### 3. Pilih koin pembayaran dan kurs
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Pilih koin pembayaran dan kurs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Pilih koin pembayaran dan kurs</p></figcaption></figure>
 
 * **Koin yang dibayar pengguna (koin penggalangan)**: menentukan apa yang dipakai pengguna untuk membeli; bisa BNB atau alamat ERC-20 apa pun. Ini bukan token proyek yang akhirnya diterima pengguna.
 * **Pembelian minimum / maksimum**: batas bawah dan atas per alamat. Kosong berarti tanpa batas.
@@ -51,7 +51,7 @@ Pilih salah satu mata pembayaran:
 * **Bayar langsung dengan koin pembayaran**: bonus undangan dikirim langsung ke pengundang memakai koin partisipasi saat pengguna membeli, langsung masuk.
 * **Bayar dengan token proyek**: bonus dikonversi ke token proyek dan diambil bersama bagian pembelian pengguna. Untuk opsi ini, ikat token proyek dan deposit dulu di konsol.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Atur tingkat bonus referral</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Atur tingkat bonus referral</p></figcaption></figure>
 
 ### 5. Alamat vanity (opsional)
 
@@ -59,7 +59,7 @@ Di "Alamat vanity" isi akhiran heksadesimal, klik `Mulai pindai`; halaman akan m
 
 ### 6. Pilih templat situs proyek
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Pilih templat situs proyek</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Pilih templat situs proyek</p></figcaption></figure>
 
 Saat membuat, Anda bisa memilih satu templat situs proyek untuk putaran IDO ini; konsol akan memakai templat yang sama secara default:
 
@@ -69,7 +69,7 @@ Saat membuat, Anda bisa memilih satu templat situs proyek untuk putaran IDO ini;
 * **#4 Zen**: nuansa kertas krem, poster penuh dengan kartu pembelian di kanan.
 * **#5 Vista**: nuansa kertas krim, tampilan yang terbuka saat scroll dengan panel pembelian di kanan.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Pilih templat situs proyek</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Pilih templat situs proyek</p></figcaption></figure>
 
 ### 7. Periksa biaya dan buat
 
@@ -77,7 +77,7 @@ Di bawah halaman ditampilkan biaya layanan deploy dan "biaya platform 2% dari da
 
 Setelah berhasil, halaman memberikan domain sementara untuk IDO ini yang bisa langsung dibuka.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Periksa biaya lalu buat IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Periksa biaya lalu buat IDO</p></figcaption></figure>
 
 ## Hasil dan catatan
 

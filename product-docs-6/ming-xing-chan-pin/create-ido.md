@@ -22,11 +22,11 @@ IDO — это публичная подписка на токены проек�
 
 Откройте [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), подключите кошелёк и выберите сеть. Плата за деплой и комиссия платформы показываются в валюте текущей сети.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Заполните параметры IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Заполните параметры IDO</p></figcaption></figure>
 
 ### 2. Задайте начало и конец
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Задайте время начала и окончания подписки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Задайте время начала и окончания подписки</p></figcaption></figure>
 
 * **Время начала**: подписка открывается только после этого момента.
 * **Время окончания**: должно быть позже времени начала.
@@ -35,7 +35,7 @@ IDO — это публичная подписка на токены проек�
 
 ### 3. Выберите, чем платят пользователи и по какому курсу
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Выберите валюту оплаты и курс обмена</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Выберите валюту оплаты и курс обмена</p></figcaption></figure>
 
 * **Валюта пользователя (собираемая монета)**: определяет, чем пользователи покупают, — можно выбрать BNB или указать адрес любого ERC-20. Это не тот токен проекта, который они получат в итоге.
 * **Минимальная / максимальная покупка**: нижний и верхний порог вложений для одного адреса. Пустое поле означает отсутствие ограничения.
@@ -51,7 +51,7 @@ IDO — это публичная подписка на токены проек�
 * **Выплачивать сразу в валюте оплаты**: награда пригласившему уходит в монете участия в момент подписки и зачисляется сразу.
 * **Выплачивать в токене проекта**: награда пересчитывается в токены проекта и выдаётся вместе с собственными токенами пользователя. Для этого варианта нужно заранее привязать токен проекта в консоли и внести его на баланс.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Настройте уровни реферальных наград</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Настройте уровни реферальных наград</p></figcaption></figure>
 
 ### 5. Vanity-адрес (необязательно)
 
@@ -59,7 +59,7 @@ IDO — это публичная подписка на токены проек�
 
 ### 6. Выберите шаблон сайта проекта
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Выберите шаблон сайта проекта</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Выберите шаблон сайта проекта</p></figcaption></figure>
 
 При создании можно выбрать для этого раунда IDO один шаблон сайта проекта, и консоль по умолчанию будет использовать его же:
 
@@ -69,7 +69,7 @@ IDO — это публичная подписка на токены проек�
 * **#4 Тихий порядок**: тёплая бумага и дзен, полноэкранный постер и карточка участия справа.
 * **#5 Горизонт**: кремовый «бумажный» фон, кадры раскрываются при прокрутке, панель участия справа.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Выберите шаблон сайта проекта</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Выберите шаблон сайта проекта</p></figcaption></figure>
 
 ### 7. Сверьте расходы и создайте IDO
 
@@ -77,7 +77,7 @@ IDO — это публичная подписка на токены проек�
 
 После создания страница выдаст этому раунду IDO временный домен — по нему можно сразу открыть сайт проекта.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Сверьте расходы и создайте IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Сверьте расходы и создайте IDO</p></figcaption></figure>
 
 ## Результат и важные замечания
 

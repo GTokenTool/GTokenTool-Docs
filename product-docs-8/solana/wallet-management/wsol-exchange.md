@@ -22,19 +22,19 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https:
 
 Le sens par défaut est **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Formulaire d'emballage WSOL"><figcaption><p>Sens de l'emballage : SOL en haut, WSOL en bas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Formulaire d'emballage WSOL"><figcaption><p>Sens de l'emballage : SOL en haut, WSOL en bas</p></figcaption></figure>
 
 ### 2. Saisir le montant et confirmer l’emballage
 
 Saisissez le montant, ou utilisez **25 % / 50 % / 75 % / MAX**. Vérifiez que le taux est bien de 1:1, puis cliquez sur connecter / confirmer et signez dans le portefeuille.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Confirmation de l'emballage"><figcaption><p>1 SOL = 1 WSOL ; confirmez puis signez</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Confirmation de l'emballage"><figcaption><p>1 SOL = 1 WSOL ; confirmez puis signez</p></figcaption></figure>
 
 ### 3. Basculer vers le déballage (WSOL → SOL)
 
 Cliquez sur la flèche « Échanger » au centre pour passer à WSOL → SOL. Les boutons de pourcentage disparaissent ; la page rappelle systématiquement que WSOL vers SOL ne se fait que pour la totalité.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Sens de déballage WSOL"><figcaption><p>Basculer vers WSOL → SOL (totalité uniquement)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Sens de déballage WSOL"><figcaption><p>Basculer vers WSOL → SOL (totalité uniquement)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Le déballage ne se fait que pour la totalité. Si vous ne voulez convertir qu’une partie de vos WSOL, passez d’abord par un autre outil, ou n’emballez que la quantité nécessaire.

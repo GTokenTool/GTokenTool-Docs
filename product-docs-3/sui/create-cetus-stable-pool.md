@@ -26,32 +26,32 @@ Buat likuiditas: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPoo
 
 Pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet"; disarankan Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Pilih koin dasar dan koin acuan
 
 * **Koin dasar**: pilih token yang Anda terbitkan atau akan ditambahkan ke pool (setelah dompet terhubung, pilih dari token dompet);
 * **Koin acuan**: klik dropdown koin acuan dan pilih SUI, USDC, atau USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Pilih pasangan token"><figcaption><p>Pasangan token: koin dasar dan koin acuan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Pilih pasangan token"><figcaption><p>Pasangan token: koin dasar dan koin acuan</p></figcaption></figure>
 
 ### 3. Atur harga awal
 
 "Harga pembukaan" berarti berapa koin acuan untuk 1 koin dasar; misalnya isi `0,001` berarti 1 koin dasar dihargai 0,001 koin acuan.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Atur harga awal"><figcaption><p>Harga pembukaan: jumlah koin acuan untuk 1 koin dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Atur harga awal"><figcaption><p>Harga pembukaan: jumlah koin acuan untuk 1 koin dasar</p></figcaption></figure>
 
 ### 4. Isi jumlah setoran
 
 Isi jumlah koin acuan; jumlah koin dasar dihitung otomatis sesuai harga awal; bisa juga memakai rasio pintasan 20% / 50% / 80% / 100%.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Isi jumlah setoran"><figcaption><p>Jumlah setoran: isi koin acuan, koin dasar dihitung otomatis</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Isi jumlah setoran"><figcaption><p>Jumlah setoran: isi koin acuan, koin dasar dihitung otomatis</p></figcaption></figure>
 
 ### 5. Klik "Buat" dan tanda tangani
 
 Periksa pasangan token, harga awal, jumlah, serta "Biaya 1 SUI" di halaman, klik tombol buat, lalu konfirmasi transaksi dan bayar biaya pembuatan pool di dompet.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Buat dan biaya"><figcaption><p>Periksa biaya 1 SUI, klik tombol dan tanda tangani di dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Buat dan biaya"><figcaption><p>Periksa biaya 1 SUI, klik tombol dan tanda tangani di dompet</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -22,7 +22,7 @@ description: "Выберите Meteora DLMM на общей странице с�
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="CreatePool DLMM без подключения"><figcaption><p>Создание пула ликвидности · Meteora DLMM стейблпул (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="CreatePool DLMM без подключения"><figcaption><p>Создание пула ликвидности · Meteora DLMM стейблпул (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите тип пула «DLMM стейблпул»
 

@@ -37,7 +37,7 @@ Ouvrez la page d’auto-freeze : [https://sol.gtokentool.com/zh-CN/market/autoFr
 
 Dans « Paramètres de suivi », ouvrez « Paramètres avancés » (facultatif, replié par défaut). Sur cette page, « Notification Telegram » est désactivée par défaut : activez-la manuellement, puis saisissez dans « ID du groupe » l’ID copié à l’étape précédente ; le texte indicatif est « Saisissez l’ID de votre groupe Telegram ».
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Activer la notification Telegram et saisir l’ID du groupe"><figcaption><p>Sur la page d’auto-freeze, la notification Telegram est désactivée par défaut ; activez-la puis renseignez « ID du groupe »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Activer la notification Telegram et saisir l’ID du groupe"><figcaption><p>Sur la page d’auto-freeze, la notification Telegram est désactivée par défaut ; activez-la puis renseignez « ID du groupe »</p></figcaption></figure>
 
 L’auto-freeze et les alertes Telegram sont deux interrupteurs indépendants : vous pouvez n’envoyer que les alertes, n’activer que l’auto-freeze, ou activer les deux. Après la saisie, gardez la page ouverte. La capture ci-dessous montre un ancien format d’alerte : elle sert seulement à illustrer la structure du message, pas le résultat de cette procédure.
 

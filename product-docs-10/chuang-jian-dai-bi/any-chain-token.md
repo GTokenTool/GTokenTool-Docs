@@ -26,14 +26,14 @@ Ana sitenin oluşturma sayfası yalnızca yaygın ağları kapsar. Hedef zincir 
 ### 1. Sayfayı açın ve cüzdanı bağlayın
 
 [token.gtokentool.com](https://token.gtokentool.com/) adresini açın, sağ üstteki «Cüzdanı bağla»ya tıklayın ve cüzdanda dağıtım yapacağınız ağa geçin. Sayfanın üst kısmındaki «Geçerli ağ», cüzdanın bulunduğu ağı gösterir.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlandıktan sonra üst kısımda adres, FEE ve geçerli ağ oluşturma alanının üzerinde görünür</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlandıktan sonra üst kısımda adres, FEE ve geçerli ağ oluşturma alanının üzerinde görünür</p></figcaption></figure>
 
 
 ### 2. Token modunu seçin
 
 - **Standart token**: yalnızca ad, sembol, ondalık basamak, toplam arz ve sahip bilgisi vardır, sözleşme temizdir.
 - **Yalnızca işlem vergili token**: standart tokena pazarlama vergisi, yakma vergisi ve pazarlama cüzdanı eklenir.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>«Yalnızca işlem vergili token» seçildiğinde pazarlama vergisi, yakma vergisi ve pazarlama cüzdanı alanları açılır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>«Yalnızca işlem vergili token» seçildiğinde pazarlama vergisi, yakma vergisi ve pazarlama cüzdanı alanları açılır</p></figcaption></figure>
 
 
 ### 3. Token bilgilerini doldurun
@@ -41,13 +41,13 @@ Ana sitenin oluşturma sayfası yalnızca yaygın ağları kapsar. Hedef zincir 
 Sırasıyla token adını, sembolünü, ondalık basamağını, toplam arzı ve yönetici adresini girin. Yalnızca işlem vergili tokenı seçtiyseniz pazarlama vergisini, yakma vergisini ve vergileri alacak pazarlama cüzdanını da doldurun.
 
 «Açık kaynak parametreleri» varsayılan olarak kapalıdır; birlikte ayarlamak isterseniz açıp doldurun.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Token adını, sembolünü, ondalık basamağını, toplam arzı ve yönetici adresini doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Token adını, sembolünü, ondalık basamağını, toplam arzı ve yönetici adresini doldurun</p></figcaption></figure>
 
 
 ### 4. Ücreti kontrol edin ve dağıtın
 
 Sayfa, FEE alanında bu dağıtımın ücretini gösterir; zincir üstü gas ayrıca ödenir. Bilgileri doğruladıktan sonra «Token oluştur»a tıklayın, cüzdan penceresinde ağı ve tutarı kontrol edip işlemi onaylayın.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Dağıtımdan sonra «Token araçları» bölümünden sözleşme sahipliğinden vazgeçebilirsiniz</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Dağıtımdan sonra «Token araçları» bölümünden sözleşme sahipliğinden vazgeçebilirsiniz</p></figcaption></figure>
 
 
 ## Dağıtım tamamlandıktan sonra

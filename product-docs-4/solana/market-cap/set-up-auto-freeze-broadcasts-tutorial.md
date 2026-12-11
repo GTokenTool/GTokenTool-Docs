@@ -37,7 +37,7 @@ Abre [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentool
 
 En «Ajustes de monitoreo» abre «Ajustes avanzados» (opcional, cerrado por defecto). En esta página «Notificación de Telegram» está **desactivada** por defecto: actívala y pega el ID en «ID del grupo», con el marcador «Introduce el ID de tu grupo de Telegram».
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Activar la notificación y pegar el ID"><figcaption><p>La página tiene la notificación desactivada; actívala y rellena el ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Activar la notificación y pegar el ID"><figcaption><p>La página tiene la notificación desactivada; actívala y rellena el ID</p></figcaption></figure>
 
 La congelación automática y los avisos de Telegram son dos interruptores independientes: puedes solo avisar, solo congelar o ambas cosas. Deja la página abierta. La imagen es un formato antiguo, solo para ver la estructura.
 

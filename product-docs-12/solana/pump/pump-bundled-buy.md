@@ -25,19 +25,19 @@ Open: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com
 
 De paginatitel is “Batchaankoop met geïmporteerde wallets”. Klik op **Connect** om je wallet te verbinden.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Volledige pagina batchaankoop met geïmporteerde wallets zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: te kopen token, walletlijst en versnellingstip</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Volledige pagina batchaankoop met geïmporteerde wallets zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: te kopen token, walletlijst en versnellingstip</p></figcaption></figure>
 
 ### 2. Het te kopen token invullen
 
 Vul bij “01 Te kopen token” het token in of kies het, volgens “Kies of voer een tokenadres in”.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Leeg invoerveld voor het te kopen token"><figcaption><p>Kies of voer het adres in van het token dat je wilt kopen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Leeg invoerveld voor het te kopen token"><figcaption><p>Kies of voer het adres in van het token dat je wilt kopen</p></figcaption></figure>
 
 ### 3. (Optioneel) kopen naar een opgegeven adres
 
 De plaatsaanduiding bij “Token kopen naar een opgegeven adres (optioneel)” legt uit: de gekochte TOKEN gaat naar het opgegeven adres; laat je het leeg, dan wordt er gekocht voor het bijbehorende account. Je kunt de knop “Huidige wallet” gebruiken (volgens de aanwijzing op de pagina).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Optioneel veld voor het adres waar de tokens naartoe gaan"><figcaption><p>Vul optioneel een ontvangstadres in; laat je het leeg, dan gaat de aankoop naar het bijbehorende geïmporteerde account</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Optioneel veld voor het adres waar de tokens naartoe gaan"><figcaption><p>Vul optioneel een ontvangstadres in; laat je het leeg, dan gaat de aankoop naar het bijbehorende geïmporteerde account</p></figcaption></figure>
 
 ### 4. Wallets importeren en het aankoopbedrag invullen
 
@@ -47,13 +47,13 @@ Klik in “02 Walletlijst” op “Wallets importeren”. De lege lijst meldt: e
 Privésleutels worden alleen lokaal gebruikt om te ondertekenen. Stuur je privésleutel nooit naar anderen. Na het importeren kun je met “Wallets verversen” de saldi controleren en daarna per regel het aankoopbedrag invullen.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Lege walletlijst voor batchaankoop"><figcaption><p>Vul na het importeren het aankoopbedrag per regel in; zonder import is de lijst leeg</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Lege walletlijst voor batchaankoop"><figcaption><p>Vul na het importeren het aankoopbedrag per regel in; zonder import is de lijst leeg</p></figcaption></figure>
 
 ### 5. De Jito-tip instellen en versturen
 
 Kies bij “03 Versnellingstip” standaard, snel, extreem snel of een eigen tip. Zonder verbinding is de knop **Connect**; na het verbinden en controleren van het totaal aantal te kopen tokens verstuur je met de knop op de pagina en bevestig je in je wallet. Komt het bundle niet on-chain, dan worden er volgens de gids geen servicekosten en tip gerekend (deze tutorial laat geen schermafbeelding van een geslaagde hash zien).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Versnellingstip en kosten van 0.005 SOL"><figcaption><p>Kies een tipniveau; de kosten staan op 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Versnellingstip en kosten van 0.005 SOL"><figcaption><p>Kies een tipniveau; de kosten staan op 0.005 SOL</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

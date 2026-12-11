@@ -26,7 +26,7 @@ GTokenTool का **बैच में वॉलेट जनरेट कर�
 
 ऊपर दाईं ओर देखें कि भाषा चीनी और नेटवर्क **Solana Mainnet** है। पेज बताएगा कि वॉलेट बनाने की पूरी प्रक्रिया आपके लोकल कंप्यूटर पर ही होती है।
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="बैच में वॉलेट जनरेट करने का फ़ॉर्म"><figcaption><p>बैच में SOL वॉलेट पते बनाना (संख्या भरें / वॉलेट जनरेट करें / Excel एक्सपोर्ट करें)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="बैच में वॉलेट जनरेट करने का फ़ॉर्म"><figcaption><p>बैच में SOL वॉलेट पते बनाना (संख्या भरें / वॉलेट जनरेट करें / Excel एक्सपोर्ट करें)</p></figcaption></figure>
 
 ### 2. संख्या भरें और जनरेट करें
 

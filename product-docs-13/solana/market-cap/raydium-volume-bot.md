@@ -28,9 +28,9 @@ Raydium एंट्री खोलें: [https://sol.gtokentool.com/zh-CN/ma
 
 जाँचें कि बाईं ओर नेविगेशन Raydium है, दाईं ओर «यह मॉड्यूल · Raydium ज़ोन» लिखा है, और «DEX चुनें» में डिफ़ॉल्ट रूप से Raydium AMM चुना है। ऊपर दाईं ओर **Connect** पर क्लिक करें और पक्का करें कि नेटवर्क **Solana Mainnet** है और भाषा चीनी है। इस लेख के सारे स्क्रीनशॉट वॉलेट कनेक्ट न होने की खाली स्थिति के हैं।
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Raydium एंट्री से मार्केट कैप मैनेजमेंट, डिफ़ॉल्ट DEX Raydium AMM"><figcaption><p>Raydium एंट्री पर पेज का शीर्षक फिर भी मार्केट कैप मैनेजमेंट है, डिफ़ॉल्ट DEX Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Raydium एंट्री से मार्केट कैप मैनेजमेंट, डिफ़ॉल्ट DEX Raydium AMM"><figcaption><p>Raydium एंट्री पर पेज का शीर्षक फिर भी मार्केट कैप मैनेजमेंट है, डिफ़ॉल्ट DEX Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="टोकन जोड़ी, DEX चुनें में डिफ़ॉल्ट Raydium AMM"><figcaption><p>Jup एंट्री जैसा ही टोकन जोड़ी वाला हिस्सा, बस डिफ़ॉल्ट DEX Raydium AMM है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="टोकन जोड़ी, DEX चुनें में डिफ़ॉल्ट Raydium AMM"><figcaption><p>Jup एंट्री जैसा ही टोकन जोड़ी वाला हिस्सा, बस डिफ़ॉल्ट DEX Raydium AMM है</p></figcaption></figure>
 
 पेज पर RaydiumV2, RaydiumV3 या अलग «पूल प्रकार» कंट्रोल नहीं है। Raydium परिवार में पूल बदलना हो तो «DEX चुनें» में Raydium AMM, Raydium CPMM या Raydium CLMM चुन लें। पूरी 11 आइटम वाली सूची, और पेज के अंदर लिखे «Raydium Auto» तथा ड्रॉपडाउन मेन्यू के मेल न खाने की बात [मार्केट कैप मैनेजमेंट बॉट ट्यूटोरियल](jup-volume-bot.md) में देखें।
 
@@ -42,7 +42,7 @@ Raydium एंट्री खोलें: [https://sol.gtokentool.com/zh-CN/ma
 
 «रन लॉग» में भी वही बटन हैं — «शुरू करें», «रोकें», «लॉग साफ़ करें», «लिक्विडिटी पूल देखें» — और दाईं ओर «शुल्क: 0.001 SOL» दिखता है। «शुरू करें» पर क्लिक करने के बाद यह पेज खुला रखें, और काम ख़त्म करना हो तो «रोकें» पर क्लिक करें। इस लेख में नतीजों के स्क्रीनशॉट नहीं हैं, और «लिक्विडिटी पूल देखें» या «सब बेचें» पर क्लिक नहीं किया गया।
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="रन लॉग: शुरू करें, रोकें, शुल्क 0.001 SOL"><figcaption><p>Raydium एंट्री का रन लॉग Jup एंट्री जैसा ही है, शुल्क 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="रन लॉग: शुरू करें, रोकें, शुल्क 0.001 SOL"><figcaption><p>Raydium एंट्री का रन लॉग Jup एंट्री जैसा ही है, शुल्क 0.001 SOL</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

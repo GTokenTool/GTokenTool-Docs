@@ -18,7 +18,7 @@ description: "TON के टेस्ट टोकन लेने के पू
 
 टेस्ट टोकन लेने का पता खोलें: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) और «`संदेश भेजें`» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Telegram में «शुरू करें» पर क्लिक करें
 

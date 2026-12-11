@@ -21,7 +21,7 @@ Başlamadan önce iki şeyi doğrulayın:
 
 “Ücret çekme”yi açın, cüzdandaki token listesinden bir Token-2022 tokenı seçin veya token adresini doğrudan yapıştırın. Sayfa mint’i zincir üzerinde okur ve transfer ücreti yapılandırması olup olmadığını kontrol eder.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Token-2022 tokenı girme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Token-2022 tokenı girme</p></figcaption></figure>
 
 ### 2. Çekim yetkisini elinde tutan cüzdanı bağlayın
 

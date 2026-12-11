@@ -22,7 +22,7 @@ GTokenTool का **लिक्विडिटी हटाने** वाल�
 
 पेज खोलें: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="लिक्विडिटी हटाने का खाली फ़ॉर्म"><figcaption><p>Solana से लिक्विडिटी हटाना (कनेक्ट नहीं / शुल्क 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="लिक्विडिटी हटाने का खाली फ़ॉर्म"><figcaption><p>Solana से लिक्विडिटी हटाना (कनेक्ट नहीं / शुल्क 0.005 SOL)</p></figcaption></figure>
 
 ### 2. टोकन, कोट टोकन और पूल टाइप भरें
 

@@ -19,19 +19,19 @@ De **NFT-bulktool van GTokenTool** is een efficiënte manier om NFT's on-chain t
 
 Open [NFT's in bulk versturen](https://gtokentool.com/sendernft?chainId=56), verbind je wallet en vul het adres van het ERC-721-contract in dat je wilt versturen.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Het NFT-contractadres invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Het NFT-contractadres invullen</p></figcaption></figure>
 
 ### 2. Goedkeuren en ontvangstadressen invullen
 
 Geef eerst het bulkcontract toestemming om dit NFT-contract over te dragen (dat hoeft maar één keer) en vul daarna regel voor regel «ontvangstadres,TokenID» in; maximaal 200 regels per batch.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Ontvangstadressen en TokenID's invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Ontvangstadressen en TokenID's invullen</p></figcaption></figure>
 
 ### 3. Controleren en versturen
 
 Controleer de servicekosten, klik op versturen en bevestig de transactie in je wallet.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Na controle versturen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Na controle versturen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

@@ -21,9 +21,9 @@ Uniswap ist der meistgenutzte dezentrale Exchange auf Ethereum. Diese Anleitung 
 
 Klicke nach dem Öffnen oben rechts auf Wallet verbinden.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Uniswap öffnen</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Uniswap öffnen</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 2. V2 wählen
 
@@ -41,7 +41,7 @@ Trage die Mengen beider Token wie auf der Seite angefordert ein; die andere Seit
 
 Klicke auf „Review“, dann auf „Create“ und bestätige zum Schluss die Transaktion in der Wallet.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>Mengen eingeben</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Mengen eingeben</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Wallet bestätigen</p></figcaption></figure>
 

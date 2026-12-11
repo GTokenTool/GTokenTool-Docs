@@ -28,9 +28,9 @@ description: "स्टैंडर्ड टोकन बनाने का �
 
 ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें, पॉपअप में **Injected** चुनें (ब्राउज़र एक्सटेंशन वॉलेट, जैसे MetaMask), और जाँच लें कि वॉलेट का मौजूदा नेटवर्क पेज वाले नेटवर्क से मेल खाता है।
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. स्टैंडर्ड टोकन चुनें और जानकारी भरें
 
@@ -42,7 +42,7 @@ description: "स्टैंडर्ड टोकन बनाने का �
 * **कुल सप्लाई**: डिप्लॉय के समय एक बार में ओनर के पते पर मिंट होने वाली मात्रा।
 * **ओनर का पता**: डिफ़ॉल्ट रूप से अभी कनेक्ट वॉलेट, दूसरा पता भी भर सकते हैं।
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>टोकन की जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>टोकन की जानकारी भरें</p></figcaption></figure>
 
 ### 3. शुल्क जाँचें और डिप्लॉय करें
 
@@ -53,7 +53,7 @@ description: "स्टैंडर्ड टोकन बनाने का �
 
 «टोकन बनाएँ» पर क्लिक करें, अपने वॉलेट में नेटवर्क, प्लेटफ़ॉर्म शुल्क और गैस जाँचें, ट्रांज़ैक्शन की पुष्टि करें और चेन पर आने का इंतज़ार करें। वॉलेट कनेक्ट न हो तो बटन के पास पहले कनेक्ट करने का संकेत दिखेगा।
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
 
 ### 4. डिप्लॉय होने के बाद
 

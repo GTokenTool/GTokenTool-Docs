@@ -27,7 +27,7 @@ Recolección en lote: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/
 
 Confirma que la red es «Mainnet»; también puedes cambiar desde «Este módulo».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Elige el token e indica la dirección de recolección
 
@@ -35,19 +35,19 @@ Confirma que la red es «Mainnet»; también puedes cambiar desde «Este módulo
 * **Dirección de recolección**: todos los monederos envían aquí;
 * **Cantidad por monedero**: vacío significa todo; con SUI nativo se descuenta antes el gas.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Ajustes"><figcaption><p>Ajustes: token, dirección de destino y cantidad por monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Ajustes"><figcaption><p>Ajustes: token, dirección de destino y cantidad por monedero</p></figcaption></figure>
 
 ### 3. Confirma las comisiones
 
 La comisión se cobra por monedero de origen (0,1 SUI cada uno) y se paga con la transacción de ese monedero. La página muestra el total estimado; los monederos sin saldo, omitidos o fallidos no se cobran.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Comisión"><figcaption><p>Comisión: 0,1 SUI por monedero de origen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Comisión"><figcaption><p>Comisión: 0,1 SUI por monedero de origen</p></figcaption></figure>
 
 ### 4. Importa los monederos de origen
 
 En «Importar monederos de origen» pega una clave por línea o sube un archivo; admite `suiprivkey…`, Base64 o Hex. Las claves solo se usan en la memoria local para firmar; no se suben ni se guardan en el navegador.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Importar"><figcaption><p>Importar: las claves solo se firman en local</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Importar"><figcaption><p>Importar: las claves solo se firman en local</p></figcaption></figure>
 
 ### 5. Empieza la recolección
 

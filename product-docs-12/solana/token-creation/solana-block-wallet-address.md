@@ -22,7 +22,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/Token/management/actions/freez
 
 Verbind je wallet en kies bij de netwerknode **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Wallet verbinden en netwerk kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Wallet verbinden en netwerk kiezen</p></figcaption></figure>
 
 ### 2. De werkwijze kiezen: één adres of bulk
 
@@ -30,13 +30,13 @@ Boven aan de pagina staan twee opties: “Bevriezen / deblokkeren” voor één 
 
 Klik voor één adres op “Bevriezen / deblokkeren”. Daarmee bevries of deblokkeer je één houderwallet of tokenaccount. Een bevroren account kan het token niet ontvangen en niet versturen.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Eén account bevriezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Eén account bevriezen</p></figcaption></figure>
 
 ### 3. Het adres invullen en “Bevriezen” of “Deblokkeren” uitvoeren
 
 Vul eerst bij “Tokenadres” het tokenadres in. Na het laden toont “Samenvatting” rechts het adres van het bevriesrecht en of de huidige wallet dat recht heeft (je kunt pas verder als er “De huidige wallet heeft het recht” staat).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Tokenadres invoeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Tokenadres invoeren</p></figcaption></figure>
 
 Vul daarna bij “Adres” de volgende velden in:
 
@@ -46,33 +46,33 @@ Vul daarna bij “Adres” de volgende velden in:
 
 Daarna toont de samenvatting rechts het tokensymbool, het saldo van het doeladres en de status. Controleer alles en klik op de knop rechts; bevestig de transactie in je wallet.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Adrestype kiezen, adres invoeren en actie selecteren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Adrestype kiezen, adres invoeren en actie selecteren</p></figcaption></figure>
 
 ### 4. Bulk bevriezen / deblokkeren
 
 Moet je meerdere adressen in één keer aanpakken, klik dan op “Bulk bevriezen / deblokkeren”. Eerst worden houderadressen gefilterd, daarna worden de geselecteerde accounts in één keer bevroren of gedeblokkeerd.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Bulk bevriezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Bulk bevriezen</p></figcaption></figure>
 
 **① Tokenadres invoeren**: net als bij één adres vul je eerst het tokenadres in.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Tokenadres invoeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Tokenadres invoeren</p></figcaption></figure>
 
 **② Adrestype en actie kiezen**: als adrestype kies je “Walletadres van de houder” of “Houderaccountadres”; als actie “Bevriezen” of “Deblokkeren”.
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Adrestype en actie kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Adrestype en actie kiezen</p></figcaption></figure>
 
 **③ Filters instellen (optioneel)**: je kunt “Portefeuillewaarde” (≥ hoeveel SOL) en “Tokenbalans” (≥ hoeveel) invullen. De portefeuillewaarde wordt tegen de actuele koers omgerekend naar een tokenhoeveelheid; vul je beide in, dan blijven adressen die aan één van de twee voorwaarden voldoen staan.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Portefeuillewaarde en tokenbalans zijn optioneel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Portefeuillewaarde en tokenbalans zijn optioneel</p></figcaption></figure>
 
 **④ Whitelist invullen (optioneel)**: één walletadres per regel. Adressen op de whitelist worden niet bevroren.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Whitelist (uitzonderingen)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Whitelist (uitzonderingen)</p></figcaption></figure>
 
 **⑤ De lijst genereren**: klik op “Houderadressen opzoeken”. Adressen die aan de voorwaarden voldoen, komen in de “Blocklist” te staan, met het aantal erbij. Loop de lijst na, verstuur de bulkactie en bevestig de transactie in je wallet.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Houderadressen opzoeken en de lijst genereren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Houderadressen opzoeken en de lijst genereren</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

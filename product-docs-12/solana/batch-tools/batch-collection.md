@@ -28,7 +28,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.
 
 Kies rechtsboven **Solana Mainnet** en klik indien nodig op "Connect" om je wallet te verbinden.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Bovenkant van de pagina voor bulkinzameling"><figcaption><p>Bulkinzameling: ontvangstinstellingen en walletlijst</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Bovenkant van de pagina voor bulkinzameling"><figcaption><p>Bulkinzameling: ontvangstinstellingen en walletlijst</p></figcaption></figure>
 
 ### 2. Vul het ontvangstadres en het token in
 
@@ -42,15 +42,15 @@ Klik in de walletlijst op "Wallet importeren". Je kunt kiezen uit:
 * **Lokale wallet-assistent**: gebruik wallets die al op dit apparaat zijn opgeslagen
 * **Handmatig importeren**: plak of upload privésleutels (één per regel)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menu voor wallet importeren"><figcaption><p>Ingang voor het importeren van wallets</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menu voor wallet importeren"><figcaption><p>Ingang voor het importeren van wallets</p></figcaption></figure>
 
 Bij de eerste handmatige import toont de pagina een veiligheidswaarschuwing: privésleutels worden alleen lokaal gebruikt om te ondertekenen en worden niet door het platform opgeslagen; een Web3-omgeving blijft risicovol, dus gebruik bij voorkeur een aparte wallet met een klein bedrag en controleer of je de officiële site bezoekt.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Veiligheidswaarschuwing bij importeren"><figcaption><p>Veiligheidswaarschuwing vóór het importeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Veiligheidswaarschuwing bij importeren"><figcaption><p>Veiligheidswaarschuwing vóór het importeren</p></figcaption></figure>
 
 Plak in het importvenster je privésleutels of upload een bestand, geef aan of je ze ook in de lokale wallet-assistent wilt opslaan en bevestig de import.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Venster voor handmatig wallets importeren"><figcaption><p>Handmatig wallets importeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Venster voor handmatig wallets importeren"><figcaption><p>Handmatig wallets importeren</p></figcaption></figure>
 
 Na het importeren zie je in de lijst het adres, het SOL-saldo en meer. Met "Vernieuwen" werk je de saldi bij en met verwijderen haal je wallets weg die je niet nodig hebt.
 
@@ -62,9 +62,9 @@ Kies bij "Wijze van innen" één optie (stel niet meerdere tegenstrijdige opties
 * **Bedrag innen**: elke wallet maakt een vast bedrag over
 * **Saldo behouden**: elke wallet houdt een opgegeven bedrag achter en maakt de rest over
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Wijze van innen: alles versturen"><figcaption><p>Wijze van innen: alles versturen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Wijze van innen: alles versturen"><figcaption><p>Wijze van innen: alles versturen</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Wijze van innen: vast bedrag of saldo behouden"><figcaption><p>Wijze van innen: bedrag innen / saldo behouden (kosten 0.0005 SOL per adres)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Wijze van innen: vast bedrag of saldo behouden"><figcaption><p>Wijze van innen: bedrag innen / saldo behouden (kosten 0.0005 SOL per adres)</p></figcaption></figure>
 
 ### 5. Vink de wallets aan en start het innen
 

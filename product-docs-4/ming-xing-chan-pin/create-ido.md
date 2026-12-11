@@ -22,11 +22,11 @@ Al crear el IDO se configuran las bases: fechas, límites, tipo de cambio y reco
 
 Abre [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), conecta el monedero y elige la red. La comisión de despliegue y la de plataforma se muestran según la red actual.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Rellena los parámetros del IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Rellena los parámetros del IDO</p></figcaption></figure>
 
 ### 2. Configura las fechas
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Configura el inicio y el fin de la suscripción</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Configura el inicio y el fin de la suscripción</p></figcaption></figure>
 
 * **Inicio**: los usuarios solo pueden suscribirse a partir de esta fecha.
 * **Fin**: debe ser posterior al inicio.
@@ -35,7 +35,7 @@ Ambas fechas se pueden cambiar después en la consola.
 
 ### 3. Elige con qué pagan los usuarios y el tipo de cambio
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Elige la moneda de pago y el tipo de cambio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Elige la moneda de pago y el tipo de cambio</p></figcaption></figure>
 
 * **Moneda que pagan los usuarios (moneda de recaudación)**: con qué compran, BNB o cualquier dirección ERC-20. No es el token que reciben al final.
 * **Compra mínima / máxima**: inversión mínima y máxima por dirección; vacío significa sin límite.
@@ -51,7 +51,7 @@ Hay dos monedas de pago:
 * **Pagar al momento con la moneda de pago**: la recompensa se envía al referidor en la moneda de participación al suscribirse el usuario.
 * **Pagar con el token del proyecto**: la recompensa se convierte en tokens y se reclama junto con la suscripción del usuario. Para esta opción hay que vincular antes el token del proyecto en la consola y depositar saldo.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Configura los niveles de recompensa por referidos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Configura los niveles de recompensa por referidos</p></figcaption></figure>
 
 ### 5. Dirección vanity (opcional)
 
@@ -59,7 +59,7 @@ En «Dirección vanity» indica un sufijo hexadecimal y pulsa «Empezar a escane
 
 ### 6. Elige la plantilla de web del proyecto
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Elige la plantilla de web del proyecto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Elige la plantilla de web del proyecto</p></figcaption></figure>
 
 Al crear puedes elegir una plantilla para esta ronda de IDO; la consola la mantiene por defecto:
 
@@ -69,7 +69,7 @@ Al crear puedes elegir una plantilla para esta ronda de IDO; la consola la manti
 * **#4 Zen secuencial**: papel marfil, póster a sangre con tarjeta de suscripción a la derecha.
 * **#5 Horizonte**: papel cremoso, escenas que se despliegan al hacer scroll con panel de suscripción a la derecha.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Elige la plantilla de web del proyecto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Elige la plantilla de web del proyecto</p></figcaption></figure>
 
 ### 7. Revisa las comisiones y crea
 
@@ -77,7 +77,7 @@ Al pie aparecen la comisión de despliegue y «2 % de comisión de plataforma so
 
 Si todo va bien, la página asigna a esta ronda un dominio temporal que puedes abrir para ver la web del proyecto.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Revisa las comisiones y crea el IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Revisa las comisiones y crea el IDO</p></figcaption></figure>
 
 ## Resultado y avisos
 

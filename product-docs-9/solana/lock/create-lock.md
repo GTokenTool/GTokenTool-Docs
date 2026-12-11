@@ -29,7 +29,7 @@ Der Dokumentationsbaum enthält derzeit nur die Seite „Sperre erstellen“. Di
 
 Prüfe oben rechts Chinesisch und **Solana Mainnet** und klicke auf „Connect“.
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Leeres Formular zum Erstellen einer Sperre"><figcaption><p>Sperre erstellen (nicht verbunden / Gebühr: 0,02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Leeres Formular zum Erstellen einer Sperre"><figcaption><p>Sperre erstellen (nicht verbunden / Gebühr: 0,02 SOL)</p></figcaption></figure>
 
 ### 2. Token oder LP wählen
 
@@ -55,7 +55,7 @@ Bestätige die Gebührenzeile **Gebühr: 0,02 SOL**, sende ab und zahle in der W
 
 Öffne: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Leere Liste in der Sperrverwaltung"><figcaption><p>Sperrverwaltung (Wallet verbinden / Gebühr: kostenlos)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Leere Liste in der Sperrverwaltung"><figcaption><p>Sperrverwaltung (Wallet verbinden / Gebühr: kostenlos)</p></figcaption></figure>
 
 Mit einem anderen Wallet siehst du dieselben Einträge nicht. Ansehen und Filtern sind **kostenlos**; der Status ist meist gesperrt / abholbar / abgeholt.
 

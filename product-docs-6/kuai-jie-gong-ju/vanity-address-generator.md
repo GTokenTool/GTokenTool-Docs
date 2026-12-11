@@ -18,13 +18,13 @@ description: "Vanity-адрес контракта: перебирает salt д
 
 Откройте [Генератор vanity-адресов контрактов](https://gtokentool.com/tool/vanity?chainId=56), подключите кошелёк и проверьте сеть.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Подключите кошелёк и переходите к генератору vanity-адресов контрактов</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Подключите кошелёк и переходите к генератору vanity-адресов контрактов</p></figcaption></figure>
 
 ### 2. Задайте префикс и суффикс и запустите перебор
 
 Укажите нужный префикс или суффикс адреса и нажмите «Начать перебор»; вычисления идут локально и бесплатны.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Скопируйте байткод и разверните контракт
 

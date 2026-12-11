@@ -24,14 +24,14 @@ Dengan alat kirim massal, kirim TON native atau token Jetton ke banyak alamat se
 
 Buka halaman kirim massal [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), klik "Hubungkan dompet" di kanan atas, pilih Tonkeeper, dan konfirmasi.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Klik "Hubungkan dompet" di kanan atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Klik "Hubungkan dompet" di kanan atas</p></figcaption></figure>
 
 ### 2. Pilih objek pengiriman
 
 * Kirim **TON native**: alamat token dikosongkan.
 * Kirim **token lain (Jetton)**: isi alamat kontrak utama token; halaman otomatis membaca nama, simbol, dan desimal.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Alamat token kosong berarti mengirim TON native</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Alamat token kosong berarti mengirim TON native</p></figcaption></figure>
 
 ### 3. Isi alamat penerima
 
@@ -52,7 +52,7 @@ Alamat dan jumlah berpasangan per baris, jumlahnya harus sama:
 
 Di atas dua kolom tampil jumlah entri valid; alamat berformat salah dan baris tanpa jumlah ditandai merah; perbaiki dulu sebelum lanjut.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Alamat dan jumlah berpasangan per baris; pratinjau pasangan di bawah</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Alamat dan jumlah berpasangan per baris; pratinjau pasangan di bawah</p></figcaption></figure>
 
 ### 5. Periksa pratinjau dan kirim
 

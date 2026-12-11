@@ -31,11 +31,11 @@ Orca는 Solana의 주요 DEX 중 하나입니다. Orca 공식 UI에서 풀을 �
 
 3. 거래를 확인하고 포지션 정보를 저장합니다. 유동성 / Portfolio에서 볼 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. 제거 시 포지션 페이지에서 유동성을 줄이거나 포지션을 닫으며 지갑 확인을 기준으로 합니다.
 

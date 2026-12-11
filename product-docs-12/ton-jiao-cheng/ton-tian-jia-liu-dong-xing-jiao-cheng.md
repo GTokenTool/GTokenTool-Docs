@@ -21,13 +21,13 @@ De servicekosten zijn **2 TON per walletactie**, netwerkkosten apart; je kunt ee
 
 Open de pagina: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Liquiditeit toevoegen"><figcaption><p>De pagina om liquiditeit toe te voegen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Liquiditeit toevoegen"><figcaption><p>De pagina om liquiditeit toe te voegen</p></figcaption></figure>
 
 ### 2. Het handelspaar kiezen
 
 Controleer bij «Handelspaar kiezen» de basis- en quote-token en selecteer de juiste STON.fi-pool.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Handelspaar kiezen"><figcaption><p>Rood kader: controleer het paar, bijvoorbeeld TON / USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Handelspaar kiezen"><figcaption><p>Rood kader: controleer het paar, bijvoorbeeld TON / USD₮</p></figcaption></figure>
 
 ### 3. De inleg instellen
 
@@ -38,19 +38,19 @@ Vul bij «Inleg instellen» de hoeveelheid van één kant in:
 
 Na het toevoegen krijg je LP-tokens naar je aandeel in de pool.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Inleg instellen"><figcaption><p>Rood kader: vul een hoeveelheid in bij TON of bij USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Inleg instellen"><figcaption><p>Rood kader: vul een hoeveelheid in bij TON of bij USD₮</p></figcaption></figure>
 
 ### 4. De preview controleren
 
 Rechts toont «Transactiepreview» de inleg aan beide kanten, het verwachte aantal LP, je LP-aandeel na het toevoegen, de slippage, de servicekosten en de netwerkkosten.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Transactiepreview"><figcaption><p>Transactiepreview: inleg, verwachte LP, slippage en servicekosten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Transactiepreview"><figcaption><p>Transactiepreview: inleg, verwachte LP, slippage en servicekosten</p></figcaption></figure>
 
 ### 5. Liquiditeit toevoegen
 
 Klik op «Liquiditeit toevoegen» en bevestig de transactie in je wallet. Zodra de transactie on-chain is, staat de LP in je wallet en groeien de reserves aan beide kanten van de pool mee.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Knop liquiditeit toevoegen"><figcaption><p>Rood kader: verbind je wallet en klik op «Liquiditeit toevoegen»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Knop liquiditeit toevoegen"><figcaption><p>Rood kader: verbind je wallet en klik op «Liquiditeit toevoegen»</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

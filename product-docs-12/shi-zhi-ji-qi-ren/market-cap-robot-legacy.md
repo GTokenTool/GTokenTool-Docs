@@ -32,7 +32,7 @@ Open de pagina van de marktkapitalisatie-bot, klik rechtsboven op wallet verbind
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Keten kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Keten kiezen</p></figcaption></figure>
 
 ### 2. Basisconfiguratie
 
@@ -60,7 +60,7 @@ Er zijn vier modi: pump, dump, handelsvolume opvoeren en kopen laag / verkopen h
 
 Wil je dat wallets tegelijk handelen, klik dan eerst op `Goedkeuren` en daarna op `Alles in één keer kopen`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parameters van de pump-modus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parameters van de pump-modus</p></figcaption></figure>
 
 #### Dump-modus:
 
@@ -74,7 +74,7 @@ Wil je dat wallets tegelijk handelen, klik dan eerst op `Goedkeuren` en daarna o
 
 Wil je dat wallets tegelijk handelen, klik dan eerst op `Goedkeuren` en daarna op `Alles in één keer verkopen`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parameters van de dump-modus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parameters van de dump-modus</p></figcaption></figure>
 
 #### Modus handelsvolume opvoeren:
 
@@ -89,7 +89,7 @@ Wil je dat wallets tegelijk handelen, klik dan eerst op `Goedkeuren` en daarna o
 * **Gebruik van wallets:** na elkaar of willekeurig
 * **gasLimit**_**gasPrice**_**, wallets tegelijk laten handelen:** meerdere wallets kopen en verkopen tegelijk (<mark style="color:purple;">niet ondersteund in deze modus</mark>), met een instelbaar aantal uitvoeringen (standaard één)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parameters van de modus handelsvolume opvoeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parameters van de modus handelsvolume opvoeren</p></figcaption></figure>
 
 #### Modus kopen laag / verkopen hoog:
 
@@ -103,7 +103,7 @@ Wil je dat wallets tegelijk handelen, klik dan eerst op `Goedkeuren` en daarna o
 * **Gebruik van wallets:** na elkaar of willekeurig
 * **gasLimit**_**gasPrice**_**, wallets tegelijk laten handelen:** meerdere wallets kopen en verkopen tegelijk (<mark style="color:purple;">niet ondersteund in deze modus</mark>), met een instelbaar aantal uitvoeringen (standaard één)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parameters van de modus kopen laag / verkopen hoog</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parameters van de modus kopen laag / verkopen hoog</p></figcaption></figure>
 
 ### 4. Wallets importeren
 

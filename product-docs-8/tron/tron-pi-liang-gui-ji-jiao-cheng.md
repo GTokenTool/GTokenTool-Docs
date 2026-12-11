@@ -31,7 +31,7 @@ La collecte groupée ne demande pas de connecter votre portefeuille principal : 
 
 Pour une collecte de TRX, les frais de service et les frais de bande passante sont prélevés sur le portefeuille source.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Définir la destination"><figcaption><p>Renseignez l’adresse de collecte et le montant par portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Définir la destination"><figcaption><p>Renseignez l’adresse de collecte et le montant par portefeuille</p></figcaption></figure>
 
 ### 3. Importer les portefeuilles sources
 
@@ -39,7 +39,7 @@ Collez les clés privées dans le champ prévu, une par ligne ; la virgule et l�
 
 Les clés privées ne servent qu’à signer localement, dans la mémoire de cette page : elles ne sont ni envoyées, ni écrites dans le stockage du navigateur, ni transmises à un serveur. N’indiquez que des portefeuilles temporaires dédiés à la collecte, jamais la clé privée de votre portefeuille principal.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Importer les portefeuilles sources"><figcaption><p>Une clé privée par ligne ; la signature reste locale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Importer les portefeuilles sources"><figcaption><p>Une clé privée par ligne ; la signature reste locale</p></figcaption></figure>
 
 ### 4. Vérifier les frais et les adresses en anomalie
 
@@ -48,7 +48,7 @@ Les clés privées ne servent qu’à signer localement, dans la mémoire de cet
 
 Les adresses dont le solde ne couvre pas les frais de service sont d’abord signalées comme anomalies : aucune signature n’est envoyée pour elles.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Vérifier les frais"><figcaption><p>Vérifiez les 2 TRX de frais par adresse, puis cliquez sur « Lancer la collecte »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Vérifier les frais"><figcaption><p>Vérifiez les 2 TRX de frais par adresse, puis cliquez sur « Lancer la collecte »</p></figcaption></figure>
 
 ### 5. Lancer la collecte
 

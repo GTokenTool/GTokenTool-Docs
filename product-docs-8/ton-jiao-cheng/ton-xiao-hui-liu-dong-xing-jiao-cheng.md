@@ -26,13 +26,13 @@ En haut de page, choisissez le mode d’opération :
 * **Opération par portefeuille** : utilisez le portefeuille connecté, une signature par étape ;
 * **Opération par clé privée** : importez une clé privée ou une phrase de récupération et signez localement.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Burn de liquidité"><figcaption><p>Page de burn de liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Burn de liquidité"><figcaption><p>Page de burn de liquidité</p></figcaption></figure>
 
 ### 2. Trouver et sélectionner la position LP
 
 Après avoir connecté ou importé un portefeuille, cliquez sur « Actualiser » : la page liste dans « Ma liquidité » les pools détenus par l’adresse, le solde de LP et la part. Vérifiez le pool, puis cliquez sur « Sélectionner ».
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="Position LP"><figcaption><p>Cadre rouge : sélectionnez la position LP à brûler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="Position LP"><figcaption><p>Cadre rouge : sélectionnez la position LP à brûler</p></figcaption></figure>
 
 ### 3. Saisir la quantité et confirmer le caractère irréversible
 

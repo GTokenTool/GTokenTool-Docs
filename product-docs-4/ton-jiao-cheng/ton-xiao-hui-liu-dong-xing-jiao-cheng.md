@@ -26,13 +26,13 @@ Arriba puedes elegir el modo:
 * **Operación con monedero**: usa el conectado y firma en cada paso;
 * **Operación con clave privada**: importa clave o frase semilla y firma en local.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Quemar liquidez"><figcaption><p>Página de quema de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Quemar liquidez"><figcaption><p>Página de quema de liquidez</p></figcaption></figure>
 
 ### 2. Encuentra y elige la posición de LP
 
 Conecta o importa el monedero y pulsa «Refrescar»; «Mi liquidez» lista el pool, el saldo de LP y la participación. Revisa el pool y pulsa «Elegir».
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="Posición de LP"><figcaption><p>Recuadro: elige la posición de LP a quemar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="Posición de LP"><figcaption><p>Recuadro: elige la posición de LP a quemar</p></figcaption></figure>
 
 ### 3. Indica la cantidad y confirma lo irreversible
 

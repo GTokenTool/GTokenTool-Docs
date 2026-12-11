@@ -21,7 +21,7 @@ Ouvrez la page : [https://ton.gtokentool.com/management](https://ton.gtokentool.
 
 Cliquez sur « Connecter le portefeuille » en haut à droite, choisissez Tonkeeper et confirmez. Une fois connecté, la page liste les Jetton détenus ou gérés par le portefeuille.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Gestion des tokens"><figcaption><p>Gestion des tokens : liste, recherche et ouverture d’un token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Gestion des tokens"><figcaption><p>Gestion des tokens : liste, recherche et ouverture d’un token</p></figcaption></figure>
 
 ### 2. Trouver le token
 
@@ -32,7 +32,7 @@ Cliquez sur « Connecter le portefeuille » en haut à droite, choisissez Tonkee
 
 La fiche affiche le nom, le symbole, l’offre totale, le nombre d’adresses détentrices, les décimales, l’adresse de l’administrateur et l’état des métadonnées. L’administrateur voit également les entrées « Émettre », « Modifier le token » et « Renoncer à la propriété » ; la carte « Mon portefeuille » à droite permet de transférer directement.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Fiche du token"><figcaption><p>Cadre rouge : émettre, modifier le token, renoncer à la propriété</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Fiche du token"><figcaption><p>Cadre rouge : émettre, modifier le token, renoncer à la propriété</p></figcaption></figure>
 
 ### 4. Transférer
 

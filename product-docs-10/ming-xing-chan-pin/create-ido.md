@@ -22,11 +22,11 @@ IDO oluştururken süre, kota, kur ve referans ödülleri gibi temel ayarları t
 
 [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56) sayfasını açın, cüzdanı bağlayın ve ağı seçin. Dağıtım ücreti ve platform işlem ücreti geçerli ağa göre gösterilir.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>IDO parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>IDO parametrelerini girin</p></figcaption></figure>
 
 ### 2. Başlangıç ve bitiş zamanını ayarlayın
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Katılım başlangıç ve bitiş zamanını ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Katılım başlangıç ve bitiş zamanını ayarlayın</p></figcaption></figure>
 
 * **Başlangıç zamanı**: bu saatten sonra kullanıcılar katılabilir.
 * **Bitiş zamanı**: başlangıçtan sonra olmalıdır.
@@ -35,7 +35,7 @@ Oluşturduktan sonra bu iki zaman konsoldan yeniden değiştirilebilir.
 
 ### 3. Kullanıcıların neyle ödeyeceğini ve hangi kurdan alacağını seçin
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Ödeme para birimini ve kuru seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Ödeme para birimini ve kuru seçin</p></figcaption></figure>
 
 * **Kullanıcının ödeyeceği coin (toplama coini)**: kullanıcının neyle alacağını belirler; BNB seçebilir veya herhangi bir ERC-20 adresi girebilirsiniz. Burada seçilen, kullanıcının sonunda alacağı proje tokenı değildir.
 * **En az alım / en çok alım**: tek adresin alt ve üst yatırım sınırı. Boş bırakılırsa sınırsızdır.
@@ -51,7 +51,7 @@ Dağıtım para birimi iki seçenekten biri:
 * **Ödeme coiniyle hemen dağıt**: davet ödülü, kullanıcı katılırken doğrudan katılım coiniyle davet edene gönderilir ve anında hesaba geçer.
 * **Proje tokenıyla dağıt**: ödül proje tokenına çevrilir ve kullanıcının kendi payıyla birlikte talep edilir. Bu seçenek için önce konsolda proje tokenını bağlayıp önceden yatırmanız gerekir.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Referans ödülü kademelerini ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Referans ödülü kademelerini ayarlayın</p></figcaption></figure>
 
 ### 5. Vanity adres (isteğe bağlı)
 
@@ -59,7 +59,7 @@ Dağıtım para birimi iki seçenekten biri:
 
 ### 6. Proje sitesi şablonunu seçin
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Proje sitesi şablonunu seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Proje sitesi şablonunu seçin</p></figcaption></figure>
 
 Oluştururken bu IDO turu için bir proje sitesi şablonu seçebilirsiniz; konsol da oluşturmadan sonra varsayılan olarak aynı şablonu kullanır:
 
@@ -69,7 +69,7 @@ Oluştururken bu IDO turu için bir proje sitesi şablonu seçebilirsiniz; konso
 * **#4 Sessiz düzen**: krem kâğıt dokusu, zen havası; tam genişlik poster ve sağda katılım kartı.
 * **#5 Ufuk**: krem kâğıt hissi; kaydırdıkça açılan görsel ve sağda katılım paneli.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Proje sitesi şablonunu seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Proje sitesi şablonunu seçin</p></figcaption></figure>
 
 ### 7. Ücretleri kontrol edip oluşturun
 
@@ -77,7 +77,7 @@ Sayfanın altında dağıtım hizmet ücreti ve «toplanan tutar üzerinden %2 p
 
 Oluşturma başarılı olduğunda sayfa bu IDO turuna geçici bir alan adı atar; proje sitesini doğrudan açıp görebilirsiniz.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Ücretleri kontrol edip IDO’yu oluşturun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Ücretleri kontrol edip IDO’yu oluşturun</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

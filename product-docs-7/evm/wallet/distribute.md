@@ -21,11 +21,11 @@ description: "وزّع رأس المال التشغيلي عبر عدة محاف
 
 في STEP 01 أدخل عدد المحافظ الوسيطة، واضغط «توليد محفظة وسيطة واحدة» أو ولّد حسب العدد. تُولّد المحافظ الوسيطة محليًا دون حاجة إلى تجهيز مسبق.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: أدخل عدد المحافظ الوسيطة وولّدها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: أدخل عدد المحافظ الوسيطة وولّدها</p></figcaption></figure>
 
 بعد التوليد تعرض الصفحة العبارة الاستردادية. تأكد من حفظها دون اتصال، وحدّد «حفظت العبارة الاستردادية»، ثم اضغط التالي.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>احفظ العبارة الاستردادية بعد توليد المحافظ الوسيطة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>احفظ العبارة الاستردادية بعد توليد المحافظ الوسيطة</p></figcaption></figure>
 
 ### 2. أرسل المال
 
@@ -37,7 +37,7 @@ description: "وزّع رأس المال التشغيلي عبر عدة محاف
 
 وتعرض الصفحة غاز المحافظ الوسيطة ورسوم الخدمة وغاز محفظة الدفع والمبلغ المتوقع وصوله.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: أدخل محفظة الدفع والمبلغ وعنوان الاستلام</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: أدخل محفظة الدفع والمبلغ وعنوان الاستلام</p></figcaption></figure>
 
 ### 3. تابع التقدم
 

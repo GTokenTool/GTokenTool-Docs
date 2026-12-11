@@ -28,9 +28,9 @@ Hat dein Token eine Transfersteuer, Dividenden (auch LP-Dividenden) oder ein Hal
 
 Kommst du über den Liquiditäts-Einstieg im Token-Dashboard, ist die LP-Token-Adresse des aktuellen Pools schon vorbelegt – dann kannst du direkt zu Schritt 3 springen.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Paar wählen und LP-Token-Adresse auflösen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Paar wählen und LP-Token-Adresse auflösen</p></figcaption></figure>
 
 ### 2. LP-Token-Adresse auflösen
 
@@ -46,7 +46,7 @@ Alternativ in den manuellen Modus wechseln und die Vertragsadresse des LP-Tokens
 * **Freigabezeitpunkt**: muss in der Zukunft liegen.
 * **Name der Sperre**: wird in den Vertrag geschrieben, darf leer bleiben, z. B. „Liquidität 2 Jahre gesperrt“.
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Paar wählen, LP-Adresse auflösen und Sperrparameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Paar wählen, LP-Adresse auflösen und Sperrparameter eintragen</p></figcaption></figure>
 
 ### 4. Absenden
 
@@ -54,7 +54,7 @@ Beim ersten Sperren gibst du dem Sperrvertrag zuerst eine Freigabe (Approve) fü
 
 Klick auf `Liquidität sperren bestätigen` und bestätige Freigabe und Sperrtransaktion in deiner Wallet. Danach findest du die LP-Sperre in [Meine Sperren](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Nach der Prüfung „Senden“ klicken und in der Wallet freigeben und sperren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Nach der Prüfung „Senden“ klicken und in der Wallet freigeben und sperren</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 
@@ -63,7 +63,7 @@ Klick auf `Liquidität sperren bestätigen` und bestätige Freigabe und Sperrtra
 * Vor Ablauf kannst du `Sperrdauer verlängern` oder `Sperrmenge erhöhen`; weniger sperren geht nicht.
 * Die Sperre bremst den Handel nicht: Nutzer kaufen und verkaufen weiter, nur die Liquidität ist bis zur Freigabe blockiert.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Nach dem Anlegen in „Meine Sperren“ sichtbar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Nach dem Anlegen in „Meine Sperren“ sichtbar</p></figcaption></figure>
 
 ## FAQ
 

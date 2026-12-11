@@ -32,7 +32,7 @@ Rendez-vous sur `https://www.gtokentool.com/bundle` et vérifiez que le réseau 
 
 L’Espace Four n’est disponible que sur le mainnet BNB Chain ; si un message « BNB Chain uniquement » apparaît en haut de la page, changez d’abord de réseau.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Espace Four : créer un token Four.meme et réaliser le premier achat depuis plusieurs portefeuilles dans le même bloc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Espace Four : créer un token Four.meme et réaliser le premier achat depuis plusieurs portefeuilles dans le même bloc</p></figcaption></figure>
 
 ### 2. Renseigner les informations du token et ajouter un logo
 
@@ -44,7 +44,7 @@ Dans « Informations du token », renseignez :
 * **Description** : une phrase pour présenter le token.
 * **Site officiel / X / Telegram** : facultatif ; si vous les renseignez, ils sont intégrés aux paramètres de création.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Renseigner les informations du token, ajouter le logo, liens sociaux facultatifs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Renseigner les informations du token, ajouter le logo, liens sociaux facultatifs</p></figcaption></figure>
 
 ### 3. Choisir le token de base
 
@@ -52,7 +52,7 @@ Le token de base est **BNB** par défaut, pour acheter directement en BNB ; vous
 
 À droite s’affichent le montant total de la levée, le montant du premier palier et les paliers de prix de ce pool ; les paramètres varient d’un pool à l’autre, fiez-vous à l’affichage de la page.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Choisir le token de base ; à droite, le montant de la levée et les paliers de prix</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Choisir le token de base ; à droite, le montant de la levée et les paliers de prix</p></figcaption></figure>
 
 ### 4. Configurer la taxe (facultatif)
 
@@ -65,7 +65,7 @@ Sans taxe, le token est standard : aucun prélèvement à l’achat ni à la ven
 
 La page affiche en temps réel le « total actuel x % » ; l’envoi n’est possible que si le total atteint 100 %.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Une fois la taxe activée, la somme des quatre parts doit faire 100 %</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Une fois la taxe activée, la somme des quatre parts doit faire 100 %</p></figcaption></figure>
 
 ### 5. Importer ou générer les portefeuilles
 
@@ -81,7 +81,7 @@ Points importants :
 * Prévoyez environ 0,001 BNB de gas d’achat par portefeuille ;
 * Les clés privées ne servent qu’à signer en local, elles ne sont ni envoyées ni enregistrées ; remplacez les portefeuilles après usage.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Gestion des portefeuilles : importer une clé privée ou générer directement un nouveau portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Gestion des portefeuilles : importer une clé privée ou générer directement un nouveau portefeuille</p></figcaption></figure>
 
 ### 6. Définir le montant d’achat de chaque portefeuille
 
@@ -89,7 +89,7 @@ Renseignez ligne par ligne la colonne « Montant d’achat (BNB) » du tableau. 
 
 La page totalise le « Total des achats » et les frais de service. Avec 3 portefeuilles, **5 transactions** seront envoyées : création + frais de service + 3 achats.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>Générer 3 portefeuilles et saisir un montant d’achat ligne par ligne</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Générer 3 portefeuilles et saisir un montant d’achat ligne par ligne</p></figcaption></figure>
 
 ### 7. Cliquer sur « Créer et acheter en premier »
 
@@ -104,9 +104,9 @@ Après avoir vérifié les frais de service et le total des achats, cliquez sur 
 
 En cas de succès, l’**adresse du contrat du token** créé s’affiche en dessous : vous pouvez la copier, ou cliquer sur « Aller au bot de capitalisation » pour poursuivre avec cette adresse.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Vérifier les frais de service et le total des achats, puis créer et acheter en premier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Vérifier les frais de service et le total des achats, puis créer et acheter en premier</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Création réussie : l’adresse du token et les étapes terminées s’affichent</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Création réussie : l’adresse du token et les étapes terminées s’affichent</p></figcaption></figure>
 
 ## Résultat et points importants
 

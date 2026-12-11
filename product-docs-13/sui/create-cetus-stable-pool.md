@@ -26,32 +26,32 @@ GTokenTool का लिक्विडिटी टूल Cetus पर टो�
 
 ऊपर दाईं ओर नेटवर्क «मेननेट» होने की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें; Sui Wallet (Slush) इस्तेमाल करना बेहतर है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. बेस टोकन और कोट टोकन चुनें
 
 * **बेस टोकन**: आपका जारी किया टोकन या जिसे पूल में डालना है, चुनें (वॉलेट कनेक्ट करने के बाद वॉलेट के टोकन में से);
 * **कोट टोकन**: कोट टोकन की ड्रॉपडाउन खोलकर SUI, USDC या USDT चुनें।
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="टोकन जोड़ी चुनना"><figcaption><p>टोकन जोड़ी: बेस टोकन और कोट टोकन</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="टोकन जोड़ी चुनना"><figcaption><p>टोकन जोड़ी: बेस टोकन और कोट टोकन</p></figcaption></figure>
 
 ### 3. शुरुआती कीमत सेट करें
 
 «ओपनिंग प्राइस» बताता है कि 1 बेस टोकन कितने कोट टोकन के बराबर है; जैसे `0.001` भरने का मतलब है कि 1 बेस टोकन की कीमत 0.001 कोट टोकन है।
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="शुरुआती कीमत सेट करना"><figcaption><p>ओपनिंग प्राइस: 1 बेस टोकन के बदले मिलने वाले कोट टोकन</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="शुरुआती कीमत सेट करना"><figcaption><p>ओपनिंग प्राइस: 1 बेस टोकन के बदले मिलने वाले कोट टोकन</p></figcaption></figure>
 
 ### 4. पूल में डालने वाली संख्या भरें
 
 कोट टोकन की संख्या भरें; बेस टोकन की संख्या ओपनिंग प्राइस से अपने आप निकाली जाती है। 20% / 50% / 80% / 100% के शॉर्टकट भी इस्तेमाल कर सकते हैं।
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="पूल में डालने वाली संख्या भरना"><figcaption><p>पूल में संख्या: कोट टोकन की संख्या भरें, बेस टोकन अपने आप निकलेगा</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="पूल में डालने वाली संख्या भरना"><figcaption><p>पूल में संख्या: कोट टोकन की संख्या भरें, बेस टोकन अपने आप निकलेगा</p></figcaption></figure>
 
 ### 5. «बनाएँ» पर क्लिक करें और साइन करें
 
 टोकन जोड़ी, शुरुआती कीमत, संख्या और पेज पर दिखने वाला «शुल्क 1 SUI» जाँचें, बनाने वाले बटन पर क्लिक करें और वॉलेट में ट्रांज़ैक्शन की पुष्टि करके पूल-निर्माण शुल्क चुकाएँ।
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="बनाना और शुल्क"><figcaption><p>शुल्क 1 SUI जाँचें, बटन पर क्लिक करें और वॉलेट में साइन करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="बनाना और शुल्क"><figcaption><p>शुल्क 1 SUI जाँचें, बटन पर क्लिक करें और वॉलेट में साइन करें</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

@@ -28,9 +28,9 @@ Ouvrez l’entrée Raydium : [https://sol.gtokentool.com/zh-CN/market/jupMarket?
 
 Vérifiez que la navigation de gauche est Raydium, que la colonne de droite affiche « ce module · espace Raydium » et que « Choix du DEX » est sur Raydium AMM. Cliquez sur **Connect** en haut à droite, puis vérifiez que le réseau est **Solana Mainnet** et la langue, le chinois. Les captures de cet article montrent l’état vide, portefeuille non connecté.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Entrée Raydium de la gestion de la capitalisation, DEX par défaut Raydium AMM"><figcaption><p>Le titre de la page de l’entrée Raydium reste Gestion de la capitalisation, avec Raydium AMM comme DEX par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Entrée Raydium de la gestion de la capitalisation, DEX par défaut Raydium AMM"><figcaption><p>Le titre de la page de l’entrée Raydium reste Gestion de la capitalisation, avec Raydium AMM comme DEX par défaut</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Paire de tokens, Choix du DEX sur Raydium AMM"><figcaption><p>La zone de paire est identique à l’entrée Jup, seul le DEX par défaut change : Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Paire de tokens, Choix du DEX sur Raydium AMM"><figcaption><p>La zone de paire est identique à l’entrée Jup, seul le DEX par défaut change : Raydium AMM</p></figcaption></figure>
 
 La page ne propose ni RaydiumV2, ni RaydiumV3, ni un contrôle « type de pool » séparé. Pour changer de pool dans la famille Raydium, sélectionnez Raydium AMM, Raydium CPMM ou Raydium CLMM dans « Choix du DEX ». La liste complète des 11 entrées, ainsi que l’incohérence entre « Raydium Auto » de l’aide intégrée et le menu déroulant, sont décrites dans [Bot de gestion de la capitalisation](jup-volume-bot.md).
 
@@ -42,7 +42,7 @@ Comme dans le tutoriel principal : choisissez le token cible et le token de base
 
 Dans le « Journal d’exécution », les boutons sont également « Démarrer », « Arrêter », « Vider le journal » et « Vérifier le pool de liquidité » ; à droite s’affiche « Frais : 0.001 SOL ». Après avoir cliqué sur « Démarrer », gardez la page ouverte et cliquez sur « Arrêter » pour terminer. Cet article ne contient aucune capture de résultat, et nous n’avons cliqué ni sur « Vérifier le pool de liquidité », ni sur « Tout vendre ».
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Le journal d’exécution de l’entrée Raydium est identique à celui de l’entrée Jup, avec 0.001 SOL de frais</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Le journal d’exécution de l’entrée Raydium est identique à celui de l’entrée Jup, avec 0.001 SOL de frais</p></figcaption></figure>
 
 ## Résultat et points importants
 

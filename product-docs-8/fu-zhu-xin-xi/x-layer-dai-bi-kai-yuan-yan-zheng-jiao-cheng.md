@@ -16,7 +16,7 @@ Rendre un token open source, c’est exposer publiquement et intégralement le c
 
 Une fois la page ouverte, sélectionnez la chaîne X Layer et connectez le portefeuille.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Connectez le portefeuille et sélectionnez la chaîne X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Connectez le portefeuille et sélectionnez la chaîne X Layer</p></figcaption></figure>
 
 ### **2. Sélectionner le token pour ouvrir la console**
 
@@ -36,7 +36,7 @@ Une fois la page ouverte, sélectionnez la chaîne X Layer et connectez le porte
 
 Une fois les champs remplis, cliquez sur « Suivant ».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Renseignez les paramètres correspondants</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Renseignez les paramètres correspondants</p></figcaption></figure>
 
 ### 7. Sélectionner les paramètres correspondants
 
@@ -50,7 +50,7 @@ Une fois les champs remplis, cliquez sur « Suivant ».
 
 **Version de la machine virtuelle :** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Sélectionnez les paramètres correspondants</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Sélectionnez les paramètres correspondants</p></figcaption></figure>
 
 ### 8. Copier le code source
 
@@ -60,11 +60,11 @@ Revenez à la console et cliquez sur « Copier le code source ».
 
 Une fois le code copié, collez-le dans la page de vérification.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Collez le code source du contrat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Collez le code source du contrat</p></figcaption></figure>
 
 ### 9. Cliquer sur « Soumettre »
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Cliquez sur « Soumettre »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Cliquez sur « Soumettre »</p></figcaption></figure>
 
 Patientez quelques instants : la publication aboutit.
 
@@ -72,7 +72,7 @@ Patientez quelques instants : la publication aboutit.
 
 Cliquez sur l’adresse du contrat, puis sur « Contrat » : le contrat apparaît comme publié et vérifié.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Code source du contrat vérifié</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Code source du contrat vérifié</p></figcaption></figure>
 
 ### Rejoindre GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

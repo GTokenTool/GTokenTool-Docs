@@ -23,31 +23,31 @@ Burada anlatılan, [Solana’da NFT oluşturma rehberi](mint-nft.md) ile aynı �
 
 Token oluşturma sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), “Cüzdanı bağla”ya tıklayın ve ağ düğümü olarak **Main** (ana ağ) seçin. Aşağıdaki ekran görüntüsü test ağıyla alınmıştır; gerçek oluşturmada Main’i seçin.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
 
 “Cüzdanı bağla”ya tıkladığınızda bir cüzdan seçim penceresi açılır; Phantom cüzdanını seçin ve cüzdanda bağlantıyı onaylayın. Cüzdanda 0.05 SOL’luk hizmet ücreti ile hesap kirası, ağ ücreti gibi ek kalemleri karşılayacak yeterli SOL bulunmalıdır; kesin tutar formu göndermeden önce sayfada görünen değerdir.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Phantom cüzdanını seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Phantom cüzdanını seçme</p></figcaption></figure>
 
 Bağlantı kurulduğunda sağ üstte cüzdan adresiniz görünür.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Sağ üstte cüzdan adresinin gösterimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>Sağ üstte cüzdan adresinin gösterimi</p></figcaption></figure>
 
 ### 2. NFT modunu seçin
 
 “Token modu” açılır kutusuna tıklayıp “NFT”yi seçin. Sayfa NFT alanlarına geçer.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>NFT modunu seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT modunu seçme</p></figcaption></figure>
 
 ### 3. NFT görselini yükleyin
 
 Logo alanına tıklayın ve NFT olarak kullanılacak görseli seçin. Sayfada önerilen boyut 1000×1000 pikseldir; png, jpg ve gif formatları desteklenir. Görsel yüklenemiyorsa ağınızı değiştirip yeniden deneyin. Yükleme başarılı olduğunda görsel ve dosya adı yükleme alanında görünür.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>NFT görselini yükleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>NFT görselini yükleme</p></figcaption></figure>
 
 ### 4. NFT bilgilerini girin
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>NFT bilgilerini doldurma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>NFT bilgilerini doldurma</p></figcaption></figure>
 
 **NFT adı**: NFT’nin adı, en fazla 32 karakter.
 
@@ -59,7 +59,7 @@ Logo alanına tıklayın ve NFT olarak kullanılacak görseli seçin. Sayfada ö
 
 Aşağıdaki alanların tümü isteğe bağlıdır; kullanmadıklarınızı boş bırakabilirsiniz:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>İsteğe bağlı bilgileri doldurma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>İsteğe bağlı bilgileri doldurma</p></figcaption></figure>
 
 **Resmi site**: Projenin resmi site bağlantısı.
 
@@ -75,7 +75,7 @@ Aşağıdaki alanların tümü isteğe bağlıdır; kullanmadıklarınızı boş
 
 “Gelişmiş seçenekler” anahtarını açtığınızda oluşturma sırasında aşağıdaki yetkilerden vazgeçip vazgeçmeyeceğinize karar verebilirsiniz:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Gelişmiş seçenekler</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Gelişmiş seçenekler</p></figcaption></figure>
 
 **Güncelleme yetkisinden vazgeçme**: Vazgeçtikten sonra NFT’nin meta verileri (ad, sembol, görsel vb.) artık değiştirilemez.
 

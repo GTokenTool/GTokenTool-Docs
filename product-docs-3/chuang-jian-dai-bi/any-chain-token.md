@@ -26,14 +26,14 @@ Halaman pembuatan situs utama hanya terhubung ke jaringan umum. Jika chain tujua
 ### 1. Buka halaman dan hubungkan dompet
 
 Buka [token.gtokentool.com](https://token.gtokentool.com/), klik "Hubungkan dompet" di kanan atas, lalu pilih jaringan yang ingin dipakai di dompet. "Jaringan saat ini" di bagian atas halaman akan menampilkan jaringan dompet.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Setelah dompet terhubung, alamat tampil di atas; FEE dan jaringan saat ini ada di atas area pembuatan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Setelah dompet terhubung, alamat tampil di atas; FEE dan jaringan saat ini ada di atas area pembuatan</p></figcaption></figure>
 
 
 ### 2. Pilih mode token
 
 - **Token standar**: hanya nama, simbol, desimal, total supply, dan pemilik — kontrak bersih.
 - **Token pajak murni**: menambahkan pajak marketing, pajak burn, dan dompet marketing di atas token standar.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Memilih "Token pajak murni" memunculkan pajak marketing, pajak burn, dan dompet marketing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Memilih "Token pajak murni" memunculkan pajak marketing, pajak burn, dan dompet marketing</p></figcaption></figure>
 
 
 ### 3. Isi informasi token
@@ -41,13 +41,13 @@ Buka [token.gtokentool.com](https://token.gtokentool.com/), klik "Hubungkan domp
 Isi nama token, simbol, desimal, total supply, dan alamat admin secara berurutan. Jika memilih token pajak murni, isi juga pajak marketing, pajak burn, dan dompet marketing penerima pajak.
 
 "Parameter open source" tertutup secara default; buka dan isi jika ingin mengaturnya sekaligus.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Isi nama token, simbol, desimal, total supply, dan alamat admin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Isi nama token, simbol, desimal, total supply, dan alamat admin</p></figcaption></figure>
 
 
 ### 4. Periksa biaya lalu deploy
 
 Halaman menampilkan biaya deploy kali ini di area FEE; gas on-chain dibayar terpisah. Setelah memastikan informasi, klik "Buat token", periksa jaringan dan nominal di popup dompet, lalu konfirmasi transaksi.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Setelah deploy, kepemilikan kontrak bisa dilepas di "Alat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Setelah deploy, kepemilikan kontrak bisa dilepas di "Alat token"</p></figcaption></figure>
 
 
 ## Setelah deploy selesai

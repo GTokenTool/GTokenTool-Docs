@@ -26,7 +26,7 @@ Les étapes complètes (choix de la paire, import des portefeuilles, quatre mode
 
 Ouvrez [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). La navigation de gauche est « Capitalisation » et le DEX par défaut est PumpFun AMM. Vous pouvez aussi passer par [l’entrée Raydium](raydium-volume-bot.md). Cliquez sur **Connect** en haut à droite et vérifiez que le réseau est **Solana Mainnet**. Les captures de cet article montrent l’état vide, portefeuille non connecté.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Page de gestion de la capitalisation, DEX par défaut PumpFun AMM"><figcaption><p>Ouvrez la page de gestion de la capitalisation. Ce n’est pas une interface Letsbonk dédiée</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Page de gestion de la capitalisation, DEX par défaut PumpFun AMM"><figcaption><p>Ouvrez la page de gestion de la capitalisation. Ce n’est pas une interface Letsbonk dédiée</p></figcaption></figure>
 
 ### 2. Sélectionner « Bonk » dans « Choix du DEX »
 
@@ -34,7 +34,7 @@ Dans « Paire », ouvrez « Choix du DEX ». Le menu compte 11 entrées, dont «
 
 Après avoir sélectionné « Bonk », choisissez le token cible et le token de base, cliquez sur « Importer un portefeuille » dans la « Liste des portefeuilles », puis réglez le mode pump, dump, volume ou volume anti-MEV. Ces étapes sont identiques au tutoriel principal et ne sont pas répétées ici.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Bonk visible dans le menu Choix du DEX"><figcaption><p>Sélectionnez « Bonk » dans le choix du DEX. Le menu ne contient pas le nom Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Bonk visible dans le menu Choix du DEX"><figcaption><p>Sélectionnez « Bonk » dans le choix du DEX. Le menu ne contient pas le nom Letsbonk</p></figcaption></figure>
 
 ### 3. Démarrer selon le parcours habituel de la gestion de la capitalisation
 

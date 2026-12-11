@@ -23,13 +23,13 @@ Das automatische Einfrieren beobachtet die von dir gewählten Solana-Token und b
 
 Klicke oben rechts auf **Connect** und prüfe, dass das Netzwerk **Solana Mainnet** ist.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Seite Automatisches Einfrieren, oben rechts Connect und Solana Mainnet"><figcaption><p>Seite öffnen, Wallet verbinden und Netzwerk Solana Mainnet prüfen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Seite Automatisches Einfrieren, oben rechts Connect und Solana Mainnet"><figcaption><p>Seite öffnen, Wallet verbinden und Netzwerk Solana Mainnet prüfen</p></figcaption></figure>
 
 ### 2. Überwachungsmodus wählen
 
 Wähle unter „Überwachungseinstellungen“ den Modus. Standardmäßig ist „Ein-zu-viele-Überwachung“ aktiv: Ein einziges Wallet überwacht alle gewählten Token. Bei „Mehr-zu-mehr-Überwachung“ sind Wallet und Token einander zugeordnet, das 1. Wallet gehört zum 1. Token, und so weiter. Teilen sich alle Token ein Signatur-Wallet, nimm „Ein-zu-viele“; braucht jeder Token ein eigenes Wallet, nimm „Mehr-zu-mehr“.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Überwachungseinstellungen: Ein-zu-viele, automatisches Einfrieren, automatisch anhängen, erweiterte Einstellungen"><figcaption><p>Standardmäßig „Ein-zu-viele-Überwachung“. Automatisches Einfrieren und automatisches Anhängen sind standardmäßig aus</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Überwachungseinstellungen: Ein-zu-viele, automatisches Einfrieren, automatisch anhängen, erweiterte Einstellungen"><figcaption><p>Standardmäßig „Ein-zu-viele-Überwachung“. Automatisches Einfrieren und automatisches Anhängen sind standardmäßig aus</p></figcaption></figure>
 
 ### 3. Bei Bedarf „Automatisches Einfrieren“ und „Automatisch anhängen“ einschalten
 
@@ -45,19 +45,19 @@ Automatisches Einfrieren und Telegram-Hinweise sind zwei getrennte Schalter: nur
 
 **Telegram-Benachrichtigung:** auf dieser Seite standardmäßig aus. Eingeschaltet erscheint „Gruppen-ID“ mit dem Platzhalter „Deine Telegram-Gruppen-ID eingeben“. Wie du die ID bekommst und den Broadcast-Bot einlädst, steht unter [Auto-Freeze-Broadcasts einrichten](set-up-auto-freeze-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Eingeschaltete Telegram-Benachrichtigung und Gruppen-ID"><figcaption><p>Auf dieser Seite ist die Telegram-Benachrichtigung standardmäßig aus; einschalten und „Gruppen-ID“ eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Eingeschaltete Telegram-Benachrichtigung und Gruppen-ID"><figcaption><p>Auf dieser Seite ist die Telegram-Benachrichtigung standardmäßig aus; einschalten und „Gruppen-ID“ eintragen</p></figcaption></figure>
 
 **Auslöser:** standardmäßig alles. „Nach Kaufgröße filtern“ ist standardmäßig aus. Eingeschaltet erscheinen „SOL-Kaufmenge ≥“ und „TOKEN-Kaufmenge ≥“ mit dem Platzhalter „Leer lassen, wenn diese Bedingung nicht gilt“. Ein USDC-Feld gibt es hier nicht.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Nach Kaufgröße filtern: SOL-Kaufmenge und TOKEN-Kaufmenge"><figcaption><p>Nach dem Einschalten von „Nach Kaufgröße filtern“ Bedingungen über SOL- oder TOKEN-Kaufmenge setzen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Nach Kaufgröße filtern: SOL-Kaufmenge und TOKEN-Kaufmenge"><figcaption><p>Nach dem Einschalten von „Nach Kaufgröße filtern“ Bedingungen über SOL- oder TOKEN-Kaufmenge setzen</p></figcaption></figure>
 
 **Freeze-Whitelist:** Adressen auf der Whitelist werden nicht eingefroren. Eingeschaltet trägst du sie nach „eine Wallet-Adresse pro Zeile“ ein.
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Freeze-Whitelist, Platzhalter eine Wallet-Adresse pro Zeile"><figcaption><p>Freeze-Whitelist: eine Wallet-Adresse pro Zeile</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Freeze-Whitelist, Platzhalter eine Wallet-Adresse pro Zeile"><figcaption><p>Freeze-Whitelist: eine Wallet-Adresse pro Zeile</p></figcaption></figure>
 
 **DEX-Auswahl / Pool-Route:** Standardwert ist PumpFun Swap, zur Wahl stehen derzeit Raydium CLMM und PumpFun Swap. Gleichzeitig schreibt der „Hinweis“ der Seite: „Derzeit werden USDC-Liquiditätspools von Raydium CLMM beim Hinzufügen und Überwachen unterstützt; achte darauf, dass das überwachende Wallet genug SOL, Token und etwas USDC hat.“ sowie „Willst du Token nachlegen, stoppe zuerst die Überwachung. Klappt das Stoppen nicht, lade die Seite neu.“ Im Dropdown steht PumpFun Swap, im Hinweis derzeit nur Raydium CLMM. Richte dich nach dem Pool, den du tatsächlich überwachen willst, wähle den passenden DEX auf der Seite und beachte die Hinweise.
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="DEX-Dropdown: Raydium CLMM und PumpFun Swap"><figcaption><p>Die DEX-Auswahl umfasst derzeit Raydium CLMM und PumpFun Swap, Standard ist PumpFun Swap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="DEX-Dropdown: Raydium CLMM und PumpFun Swap"><figcaption><p>Die DEX-Auswahl umfasst derzeit Raydium CLMM und PumpFun Swap, Standard ist PumpFun Swap</p></figcaption></figure>
 
 ### 5. Token in die Warteschlange aufnehmen
 
@@ -65,7 +65,7 @@ Die „Token-Warteschlange“ bietet „Token hinzufügen“, „Auswahl lösche
 
 Nach „Token hinzufügen“ oder „+ Token hinzufügen“ öffnet sich dasselbe Fenster „Token-Überwachung hinzufügen“ wie auf der Copy-Sell-Seite: Token-Adresse eingeben, eine pro Zeile, unten die Zahl nach dem Entdoppeln, dann „Leeren“ oder „Bestätigen“.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Fenster Token-Überwachung hinzufügen"><figcaption><p>Token in die Warteschlange aufnehmen, eine Adresse pro Zeile</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Fenster Token-Überwachung hinzufügen"><figcaption><p>Token in die Warteschlange aufnehmen, eine Adresse pro Zeile</p></figcaption></figure>
 
 Willst du Token nachlegen, stoppe zuerst die Überwachung. Klappt das Stoppen nicht, lade die Seite neu.
 
@@ -75,7 +75,7 @@ Klicke unter „Wallet zum Ausführen des Einfrierens“ auf „Wallet importier
 
 Im Ein-zu-viele-Modus nutzen alle gewählten Token ein Signatur-Wallet. Im Mehr-zu-mehr-Modus gehört das 1. Wallet zum 1. Token; die Zahl der angehakten Wallets darf die Zahl der gewählten Token nicht übersteigen. Entfernst du Token, werden überzählige Wallets automatisch abgehakt.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Wallet zum Ausführen des Einfrierens, leerer Zustand"><figcaption><p>Wallet zum Ausführen des Einfrierens importieren. Ohne Import ist die Liste leer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Wallet zum Ausführen des Einfrierens, leerer Zustand"><figcaption><p>Wallet zum Ausführen des Einfrierens importieren. Ohne Import ist die Liste leer</p></figcaption></figure>
 
 ### 7. Auf „Auswahl ausführen“ klicken und die Seite offen lassen
 
@@ -83,7 +83,7 @@ Hake zuerst die Token und die zugehörigen Wallets an, prüfe die Überwachungsr
 
 Ohne Ereignisse weist das Ausführungslog darauf hin, dass nach dem Start erfasste Kaufaufträge und Ergebnisse sichtbar sind. Mit „Log leeren“ räumst du die Liste auf. Darunter steht „Gebühr: 5 %“.
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="Token-Warteschlange und Ausführungslog, Gebühr 5 %"><figcaption><p>In der Token-Warteschlange „Auswahl ausführen“ klicken und die Ergebnisse im Ausführungslog verfolgen. Unten steht Gebühr 5 %</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="Token-Warteschlange und Ausführungslog, Gebühr 5 %"><figcaption><p>In der Token-Warteschlange „Auswahl ausführen“ klicken und die Ergebnisse im Ausführungslog verfolgen. Unten steht Gebühr 5 %</p></figcaption></figure>
 
 Ist die Telegram-Benachrichtigung eingeschaltet, kommen die Hinweise auch in der Gruppe an. Der Screenshot dient nur dem Abgleich des Formats, nicht dem Ergebnis dieses Durchlaufs.
 

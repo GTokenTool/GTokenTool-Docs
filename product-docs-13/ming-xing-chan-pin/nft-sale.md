@@ -22,11 +22,11 @@ NFT बिक्री में चेन पर भुगतान वाल�
 
 [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) खोलें और वॉलेट कनेक्ट करें। पेज जाँच लेता है कि मौजूदा नेटवर्क पर NFT बिक्री फ़ैक्टरी डिप्लॉय है या नहीं।
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>NFT बिक्री के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>NFT बिक्री के पैरामीटर भरें</p></figcaption></figure>
 
 ### 2. बुनियादी जानकारी भरें
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>बिक्री का नाम, NFT कॉन्ट्रैक्ट और भुगतान की करेंसी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>बिक्री का नाम, NFT कॉन्ट्रैक्ट और भुगतान की करेंसी भरें</p></figcaption></figure>
 
 * **बिक्री का नाम**: जैसे `G Token Pass`।
 * **बिक्री का सिंबल**: जैसे `GTP`।
@@ -34,14 +34,14 @@ NFT बिक्री में चेन पर भुगतान वाल�
 
 ### 3. दिखाने वाली सामग्री भरें
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>कवर और दिखाने वाली सामग्री अपलोड करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>कवर और दिखाने वाली सामग्री अपलोड करें</p></figcaption></figure>
 
 * **NFT की इमेज**: मिंटिंग पेज पर दिखने वाली इमेज, अपलोड कर सकते हैं या लिंक पेस्ट कर सकते हैं।
 * **ग्रुप लिंक**: Telegram ग्रुप का लिंक, जैसे `https://t.me/gtoken`, जो भाग लेने वालों को दिखेगा।
 
 ### 4. बिक्री के नियम सेट करें
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>कीमत, खरीद सीमा और समय सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>कीमत, खरीद सीमा और समय सेट करें</p></figcaption></figure>
 
 * **मिंट की कीमत**: उपयोगकर्ता को एक NFT मिंट करने के लिए कितना देना होगा।
 * **भुगतान की करेंसी**: उस चेन की आम भुगतान करेंसी चुन सकते हैं, या हाथ से ERC-20 पता भर सकते हैं।
@@ -62,7 +62,7 @@ NFT बिक्री में चेन पर भुगतान वाल�
 
 पुष्टि के बाद `NFT बिक्री बनाएँ` दबाएँ और वॉलेट में शुल्क व गैस चुकाएँ। बनने के बाद पेज बिक्री कॉन्ट्रैक्ट का पता दिखाता है।
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>शुल्क मिलाकर बिक्री बनाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>शुल्क मिलाकर बिक्री बनाएँ</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

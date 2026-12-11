@@ -20,7 +20,7 @@ GTokenTool का **बैच में लिक्विडिटी हटा
 
 पेज खोलें: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="बैच में लिक्विडिटी हटाने का खाली पेज"><figcaption><p>बैच में लिक्विडिटी हटाना (पोज़िशन 0 / सेवा शुल्क 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="बैच में लिक्विडिटी हटाने का खाली पेज"><figcaption><p>बैच में लिक्विडिटी हटाना (पोज़िशन 0 / सेवा शुल्क 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. पोज़िशन का अवलोकन और सूची देखें
 

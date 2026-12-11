@@ -22,7 +22,7 @@ Projekte nutzen das für Deflationspläne oder Burn-Aktionen und als Zeichen lan
 
 Klicke oben rechts auf Wallet verbinden, wähle Phantom und als Netzwerk **Main** (Mainnet). Der Screenshot zeigt das Testnet – für den echten Einsatz bitte Main wählen.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
 
 ### 2. Token zum Verbrennen eingeben
 

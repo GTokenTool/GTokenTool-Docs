@@ -26,17 +26,17 @@ Ob du ändern kannst, hängt am Update-Recht (Update Authority): Nur wenn du bei
 
 Verbinde das Wallet und wähle als Netzwerk **Main** (Mainnet).
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Wallet verbinden und Mainnet wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Wallet verbinden und Mainnet wählen</p></figcaption></figure>
 
 ### 2. Token eingeben und Update-Recht prüfen
 
 Gib die Token-Adresse ein; die Seite lädt und zeigt die aktuellen Angaben des Tokens.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Token eingeben und Daten laden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Token eingeben und Daten laden</p></figcaption></figure>
 
 Hält das verbundene Wallet das Update-Recht nicht, meldet die Seite unten, dass keine Änderung möglich ist. Wechsle dann auf das Wallet mit dem Update-Recht; wurde das Recht bereits aufgegeben, lassen sich die Angaben gar nicht mehr ändern.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>So sieht es ohne Recht aus</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>So sieht es ohne Recht aus</p></figcaption></figure>
 
 ### 3. Neue Token-Angaben eintragen
 

@@ -18,13 +18,13 @@ Tip: installeer eerst de MetaMask-extensie, handleiding: [https://docs.gtokentoo
 
 Open de [Vanity-contracttool](https://gtokentool.com/tool/vanity?chainId=56), verbind je wallet en controleer het netwerk.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Na het verbinden van je wallet kom je in de vanity-contracttool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Na het verbinden van je wallet kom je in de vanity-contracttool</p></figcaption></figure>
 
 ### 2. Stel prefix of suffix in en start het zoeken
 
 Vul de gewenste prefix of suffix in en klik op zoeken; het zoeken rekent lokaal en is gratis.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Kopieer de bytecode en deploy
 

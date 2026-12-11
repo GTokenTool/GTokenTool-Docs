@@ -25,7 +25,7 @@ Unterstützte Pooltypen: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2
 
 Prüfe Chinesisch und **Solana Mainnet** und klicke auf „Connect“.
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Leeres Formular zum Verbrennen von Liquidität"><figcaption><p>Liquidität verbrennen (nicht verbunden / Gebühr 0,01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Leeres Formular zum Verbrennen von Liquidität"><figcaption><p>Liquidität verbrennen (nicht verbunden / Gebühr 0,01 SOL)</p></figcaption></figure>
 
 ### 2. Token eintragen, Quote-Währung und Pooltyp wählen
 

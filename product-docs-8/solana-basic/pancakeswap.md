@@ -20,47 +20,47 @@ PancakeSwap est le DEX le plus utilisé sur BSC. Ce tutoriel suit le parcours V2
 
 Rendez-vous sur PancakeSwap : [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc), puis cliquez sur « Connecter le portefeuille » en haut à droite.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Ouvrir PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Ouvrir PancakeSwap</p></figcaption></figure>
 
 Choisissez MetaMask et confirmez dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Choisir le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Choisir le portefeuille</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Connexion réussie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Connexion réussie</p></figcaption></figure>
 
 ### 2. Ouvrir la page de liquidité et choisir V2
 
 Dans le menu, ouvrez « Gagner » → « Fermes / Liquidité », ou accédez directement à la [page des positions de liquidité](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Accéder à la liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Accéder à la liquidité</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Page des positions de liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Page des positions de liquidité</p></figcaption></figure>
 
 Cliquez sur « Ajouter de la liquidité ».
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Ajouter de la liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Ajouter de la liquidité</p></figcaption></figure>
 
 ### 3. Choisir la paire
 
 Sélectionnez deux tokens : en général BNB ou USDT à gauche, et votre propre token à droite.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Choisir la paire</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Choisir la paire</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Rechercher votre token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Rechercher votre token</p></figcaption></figure>
 
 Une fois la paire choisie, sélectionnez bien « Ajouter de la liquidité V2 ». Le V3 ne convient qu’aux tokens standards ; un token avec des mécanismes doit passer par le V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Choisir V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Choisir V2</p></figcaption></figure>
 
 ### 4. Saisir les quantités, approuver et ajouter
 
 Indiquez les quantités des deux tokens selon votre plan. Leur ratio fixe le prix initial : par exemple, 1000 USDT + 1000 tokens donnent un prix de lancement de 1 U.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Saisir les quantités des deux côtés</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Saisir les quantités des deux côtés</p></figcaption></figure>
 
 Approuvez successivement l’USDT puis votre token.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Approuver le token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Approuver le token</p></figcaption></figure>
 
 Une fois l’approbation confirmée, cliquez sur « Ajouter » et validez dans le portefeuille. De retour sur la page de liquidité, les informations du pool s’affichent.
 
@@ -70,25 +70,25 @@ Une fois l’approbation confirmée, cliquez sur « Ajouter » et validez dans l
 
 Sur la page de liquidité, retrouvez votre position et cliquez sur « Gérer cette paire ».
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Gérer la position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Gérer la position</p></figcaption></figure>
 
 Cliquez sur « Retirer ».
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Retirer de la liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Retirer de la liquidité</p></figcaption></figure>
 
 Choisissez la part à retirer : 50 % pour la moitié, `Max` pour la totalité.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Choisir la part à retirer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Choisir la part à retirer</p></figcaption></figure>
 
 Cliquez sur « Approuver » et validez dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Approbation</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Approbation</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
 
 Cliquez de nouveau sur « Retirer » et validez la transaction étape par étape pour récupérer votre liquidité. De retour sur la page de liquidité, la position aura disparu.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Confirmer le retrait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Confirmer le retrait</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>En attente de confirmation on-chain</p></figcaption></figure>
 

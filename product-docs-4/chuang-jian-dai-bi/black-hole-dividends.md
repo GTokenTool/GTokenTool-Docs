@@ -26,15 +26,15 @@ Los dividendos dependen del volumen real y de las quemas de los usuarios; no apa
 
 Abre la página de emisión [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), elige la red en el menú superior, pulsa «Conectar monedero» y selecciona **Injected** (monedero de extensión como MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige dividendos black hole y rellena los datos básicos
 
 En «Seleccionar tipo de token» pulsa **Dividendos black hole** y rellena nombre, símbolo, decimales, suministro total y dirección del monedero de marketing.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Elige dividendos black hole y rellena los datos básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Elige dividendos black hole y rellena los datos básicos</p></figcaption></figure>
 
 ### 3. Rellena el par de trading y los dividendos
 
@@ -50,13 +50,13 @@ Abre «Opciones de funciones» según necesites; cada interruptor despliega sus 
 * **Comisión de transferencia**: las transferencias entre monederos también pagan impuesto (por defecto solo las operaciones en DEX).
 * **Recompensas por referidos**: el usuario transfiere 1 token para vincular a un referidor y recibe recompensas por nivel.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Elige el par y la moneda de dividendos; abre las opciones según necesites</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Elige el par y la moneda de dividendos; abre las opciones según necesites</p></figcaption></figure>
 
 ### 4. Revisa las tarifas y despliega
 
 Baja a «Desplegar», comprueba que la tarifa de plataforma es **0,01 BNB** y que la comisión de red del monedero se calcula aparte. Pulsa «Crear token», revisa red, tarifa y gas en el monedero, confirma y espera.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 5. Después del despliegue
 

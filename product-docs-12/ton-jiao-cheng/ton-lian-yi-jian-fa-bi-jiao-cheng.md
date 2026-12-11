@@ -28,7 +28,7 @@ Open de aanmaakpagina [https://ton.gtokentool.com/create](https://ton.gtokentool
 
 Kies in het venster **Wallets** en daarna **Tonkeeper**; bevestig de verbinding in je wallet.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Klik rechtsboven op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Klik rechtsboven op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Tokeninfo invullen
 
@@ -44,7 +44,7 @@ Kies in het venster **Wallets** en daarna **Tonkeeper**; bevestig de verbinding 
 
 **Beschrijving:** optioneel, één zin over het project.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Tokeninfo invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Tokeninfo invullen</p></figcaption></figure>
 
 ### 3. Kosten controleren en deployen
 
@@ -52,7 +52,7 @@ Onderaan de pagina staat bij «Kostenoverzicht» de servicekosten van **5 TON**;
 
 Klopt alles, klik dan op «Deploy», bevestig de transactie in Tonkeeper en betaal de kosten. Wacht tot de transactie on-chain is. (Het walletvenster kan «Keeper» heten; dat is dezelfde wallet. Zolang er geen wallet is verbonden, heet de knop «Wallet verbinden» en pas daarna «Deploy».)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>De transactie in je wallet bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>De transactie in je wallet bevestigen</p></figcaption></figure>
 
 ### 4. Na de deploy
 

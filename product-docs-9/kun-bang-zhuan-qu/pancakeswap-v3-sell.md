@@ -21,13 +21,13 @@ Der Unterschied zu V2: **Ein Token-Paar kann mehrere Gebührenstufen haben** (0,
 
 Öffne `https://www.gtokentool.com/FourSell?chainId=56` und prüfe, dass oben rechts **BNB Chain** steht. Diese Seite braucht keine Wallet-Verbindung.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
 
 ### 2. Token-Adresse eintragen und SWAP(V3) wählen
 
 Trage die Contract-Adresse des Tokens ein, prüfe Name, Kürzel und Dezimalstellen und klicke unter „DEX-Auswahl“ auf **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) wählen sowie Pool-Währung und Fee Tier festlegen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) wählen sowie Pool-Währung und Fee Tier festlegen</p></figcaption></figure>
 
 ### 3. Pool-Währung wählen
 
@@ -54,13 +54,13 @@ Klicke auf „Wallet erzeugen“ oder „Wallet importieren“:
 
 Jedes Wallet behält mindestens 0,001 BNB für Gas.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder neue Wallets erzeugen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder neue Wallets erzeugen</p></figcaption></figure>
 
 ### 7. Verkaufsmenge Zeile für Zeile eintragen
 
 In der Spalte „Verkaufsmenge (Kürzel)“ trägst du die Menge je Wallet ein; bei gleichen Mengen hilft „Auf alle anwenden“, für den vollen Bestand klickst du „Max“ in der Zeile. Jede Zeile muss gefüllt sein.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Drei Wallets mit eigener Verkaufsmenge, Servicegebühr gestaffelt summiert</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Drei Wallets mit eigener Verkaufsmenge, Servicegebühr gestaffelt summiert</p></figcaption></figure>
 
 ### 8. „Ein-Klick-Verkauf“ klicken
 
@@ -68,7 +68,7 @@ Danach läuft **Kurse holen → Nonces holen → Paket simulieren → lokal sign
 
 Bei Erfolg steht **Auf der Chain**, darunter Freigabe, Verkauf und die Servicegebühr von Wallet 1.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Verkauft: Freigaben, Verkäufe und Servicegebühr sind im Block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Verkauft: Freigaben, Verkäufe und Servicegebühr sind im Block</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

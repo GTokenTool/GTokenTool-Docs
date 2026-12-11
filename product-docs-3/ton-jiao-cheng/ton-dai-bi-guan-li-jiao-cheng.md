@@ -21,7 +21,7 @@ Buka halaman: [https://ton.gtokentool.com/management](https://ton.gtokentool.com
 
 Klik "Hubungkan dompet" di kanan atas, pilih Tonkeeper, dan konfirmasi. Setelah terhubung, halaman mencantumkan Jetton yang dipegang atau dikelola dompet.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Daftar kelola token"><figcaption><p>Kelola token: daftar, pencarian, dan buka token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Daftar kelola token"><figcaption><p>Kelola token: daftar, pencarian, dan buka token</p></figcaption></figure>
 
 ### 2. Temukan token
 
@@ -32,7 +32,7 @@ Klik "Hubungkan dompet" di kanan atas, pilih Tonkeeper, dan konfirmasi. Setelah 
 
 Halaman detail menampilkan nama, simbol, total supply, jumlah alamat pemegang, desimal, alamat admin, dan status metadata. Admin juga melihat pintu "Mint tambahan", "Edit token", "Lepas kepemilikan"; "Dompet saya" di kanan bisa langsung transfer.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Halaman detail token"><figcaption><p>Kotak merah: mint tambahan, edit token, lepas kepemilikan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Halaman detail token"><figcaption><p>Kotak merah: mint tambahan, edit token, lepas kepemilikan</p></figcaption></figure>
 
 ### 4. Transfer
 

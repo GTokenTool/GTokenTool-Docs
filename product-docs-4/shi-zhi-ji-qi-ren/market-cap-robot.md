@@ -21,19 +21,19 @@ El bot se ejecuta en tu propia pestaña del navegador y no sube nada al servidor
 
 Abre [Bot de capitalización](https://www.gtokentool.com/bot/robot?chainId=56), elige la cadena en el menú de red superior y pulsa «Conectar monedero» arriba a la derecha; elige **Injected** (extensión del navegador, por ejemplo MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Indica el token y elige el pool
 
 En «1 · Activo» pega el contrato del token y el panel lee los pools disponibles. El nodo por defecto es el de la plataforma (con membresía, el público no cobra); el pool se puede elegir «automático por liquidez» o «manual».
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Indica el token y elige nodo y pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Indica el token y elige nodo y pool</p></figcaption></figure>
 
 ### 3. Elige la estrategia y ajusta los parámetros
 
 En «2 · Estrategia» elige compra, venta, volumen, compraventa por bandas o volumen anti-sándwich. Después ajusta el intervalo de importe por transacción, la espera entre grupos y el slippage; en «Ajustes avanzados» puedes configurar el precio objetivo y el reparto entre monederos.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Elige la estrategia y ajusta importe, intervalo y slippage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Elige la estrategia y ajusta importe, intervalo y slippage</p></figcaption></figure>
 
 ### 4. Prepara los monederos y ejecuta
 
@@ -41,9 +41,9 @@ En «3 · Ejecución» pulsa «Gestionar monederos» para generar o importar los
 
 Elige el modo «Seguro» o «Rápido» y el número de monederos por ronda. En la primera ejecución conviene usar 1 monedero por ronda y un importe pequeño; cuando el registro muestre operaciones y motivos de fallo normales, amplía.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Monederos del bot: genera o importa monederos en lote</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Monederos del bot: genera o importa monederos en lote</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Elige la forma de ejecución y los monederos por ronda y empieza</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Elige la forma de ejecución y los monederos por ronda y empieza</p></figcaption></figure>
 
 ### 5. Consulta el registro y detén
 

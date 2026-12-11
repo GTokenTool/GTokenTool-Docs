@@ -28,7 +28,7 @@ description: "اختر Raydium AMM V4 في صفحة إنشاء السيولة ا
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="صفحة CreatePool لنوع AMM V4 فارغة"><figcaption><p>إنشاء مجمع سيولة · Raydium AMM V4 (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="صفحة CreatePool لنوع AMM V4 فارغة"><figcaption><p>إنشاء مجمع سيولة · Raydium AMM V4 (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر نوع المجمع «AMM V4»
 

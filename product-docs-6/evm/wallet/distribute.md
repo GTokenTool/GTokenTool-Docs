@@ -21,11 +21,11 @@ description: Раздаёт стартовые средства через не�
 
 В STEP 01 укажите количество промежуточных кошельков и нажмите «Создать 1 промежуточный» либо создайте их по числу. Промежуточные кошельки создаются локально, готовить их заранее не нужно.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: укажите количество и создайте промежуточные кошельки</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: укажите количество и создайте промежуточные кошельки</p></figcaption></figure>
 
 После создания страница покажет сид-фразу. Убедитесь, что сохранили её офлайн, отметьте «Сид-фраза сохранена» и переходите к следующему шагу.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Сохраните сид-фразу созданных промежуточных кошельков</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Сохраните сид-фразу созданных промежуточных кошельков</p></figcaption></figure>
 
 ### 2. Отправьте деньги
 
@@ -37,7 +37,7 @@ description: Раздаёт стартовые средства через не�
 
 Страница покажет газ промежуточных переводов, плату за услугу, газ кошелька-отправителя и сумму к зачислению.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: укажите кошелёк-отправитель, сумму и адрес получателя</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: укажите кошелёк-отправитель, сумму и адрес получателя</p></figcaption></figure>
 
 ### 3. Следите за прогрессом
 

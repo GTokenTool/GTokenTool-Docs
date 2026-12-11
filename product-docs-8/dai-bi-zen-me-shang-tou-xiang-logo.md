@@ -20,7 +20,7 @@ Pour qu’un logo s’affiche, il faut donc déposer une demande auprès de chaq
 
 Sur Ave, le logo, les informations sur la devise et les liens sociaux se demandent en une seule fois. Aujourd’hui, il suffit de payer.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Affichage de l’icône sur Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Affichage de l’icône sur Ave</p></figcaption></figure>
 
 | Élément | Détail |
 | --- | --- |
@@ -36,7 +36,7 @@ Sur Ave, le logo, les informations sur la devise et les liens sociaux se demande
 
 Le logo sur TokenPocket s’obtient via leur page GitHub officielle, en suivant leur procédure : payer ne suffit pas. La méthode est détaillée ici : [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo dans le portefeuille TokenPocket</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo dans le portefeuille TokenPocket</p></figcaption></figure>
 
 | Élément | Détail |
 | --- | --- |
@@ -54,7 +54,7 @@ Le logo sur le portefeuille Bitget (anciennement BK Wallet) se demande en géné
 
 Lien de demande : [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo sur BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Logo sur BK</p></figcaption></figure>
 
 | Élément | Détail |
 | --- | --- |
@@ -98,7 +98,7 @@ Il s’agit de l’icône demandée dans l’explorateur de la chaîne du token.
 
 CoinMarketCap (CMC) et CoinGecko (CG) sont des agrégateurs de données bien connus dans l’écosystème crypto. Figurer sur CMC et CG signale en général une certaine reconnaissance du projet et aide au marketing.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Page du token sur CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Page du token sur CoinMarketCap</p></figcaption></figure>
 
 | Élément | Détail |
 | --- | --- |

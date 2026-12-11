@@ -23,13 +23,13 @@ Snapshot umum dipakai untuk distribusi airdrop, menentukan hak voting atau dafta
 
 Buka halaman [Snapshot token](https://sol.gtokentool.com/zh-CN/Token/Snapshot), lalu pilih node jaringan **Main** (mainnet). Fitur ini tidak perlu menghubungkan dompet.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Buka halaman snapshot token dan pilih mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Buka halaman snapshot token dan pilih mainnet</p></figcaption></figure>
 
 ### 2. Masukkan alamat token
 
 Tempel alamat token yang akan di-snapshot di "Alamat token". Setelah dikenali, di bawah tampil nama dan ikon token; pastikan itu token yang Anda maksud.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Masukkan alamat token dan tampilkan info token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Masukkan alamat token dan tampilkan info token</p></figcaption></figure>
 
 ### 3. Atur kondisi filter, klik "Snapshot sekarang"
 

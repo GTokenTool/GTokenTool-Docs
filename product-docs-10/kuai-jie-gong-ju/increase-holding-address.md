@@ -19,19 +19,19 @@ description: "Proje ekosistemi büyümeye devam ediyor; token tutan adres sayıs
 
 [Adres sayısını artır](https://gtokentool.com/increaseAddr?chainId=56) sayfasını açın, cüzdanı bağlayın ve ağı doğrulayın.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdan bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. Tokenı ve miktarları girin
 
 Token adresini, her adrese gönderilecek miktarı ve oluşturulacak adres sayısını girin; bir işlemde en fazla 200 adres olabilir, fazlası otomatik olarak partilere bölünür.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Tokenı, adres başına miktarı ve toplam adres sayısını girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Tokenı, adres başına miktarı ve toplam adres sayısını girin</p></figcaption></figure>
 
 ### 3. Hizmet ücretini kontrol edin ve gönderin
 
 Hizmet ücreti parti bazında alınır; kontrol ettikten sonra gönder düğmesine tıklayın ve cüzdanda onaylayın.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Hizmet ücretini kontrol ettikten sonra gönderin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Hizmet ücretini kontrol ettikten sonra gönderin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

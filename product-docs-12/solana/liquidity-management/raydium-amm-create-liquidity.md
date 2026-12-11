@@ -28,7 +28,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool
 
 Controleer rechtsboven of de taal op Chinees staat en het netwerk op **Solana Mainnet**, en klik op "Connect" om de wallet met je tokens te verbinden.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4, leeg formulier"><figcaption><p>Liquiditeitspool aanmaken · Raydium AMM V4 (kosten: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4, leeg formulier"><figcaption><p>Liquiditeitspool aanmaken · Raydium AMM V4 (kosten: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Kies pooltype "AMM V4"
 

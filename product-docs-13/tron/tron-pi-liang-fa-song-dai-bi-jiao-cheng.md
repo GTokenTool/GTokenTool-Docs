@@ -23,14 +23,14 @@ GTokenTool का बैच ट्रांसफ़र टूल **एक व�
 
 ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें, TronLink को अनुमति दें और नेटवर्क «मेननेट» पर ही रखें।
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="वॉलेट कनेक्ट करें"><figcaption><p>ऊपर दाईं ओर नेटवर्क जाँचें और वॉलेट कनेक्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="वॉलेट कनेक्ट करें"><figcaption><p>ऊपर दाईं ओर नेटवर्क जाँचें और वॉलेट कनेक्ट करें</p></figcaption></figure>
 
 ### 2. कौन-सी संपत्ति भेजनी है चुनें
 
 * **टोकन का पता खाली छोड़ें**: मूल TRX भेजा जाएगा।
 * **TRC-20 कॉन्ट्रैक्ट पता भरें**: वह टोकन भेजा जाएगा। पहली बार भेजते समय इस बैच की कुल राशि को बैच कॉन्ट्रैक्ट को अप्रूव करना होता है; फिर एक ही कॉल में आपकी अनुमति से एक-एक करके राशि भेजी जाती है, हर पते के लिए अलग सिग्नेचर नहीं करना पड़ता।
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="भेजने वाली संपत्ति चुनें"><figcaption><p>खाली छोड़ने पर TRX, कॉन्ट्रैक्ट पता भरने पर TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="भेजने वाली संपत्ति चुनें"><figcaption><p>खाली छोड़ने पर TRX, कॉन्ट्रैक्ट पता भरने पर TRC-20</p></figcaption></figure>
 
 ### 3. पाने वालों की सूची तैयार करें
 
@@ -41,7 +41,7 @@ GTokenTool का बैच ट्रांसफ़र टूल **एक व�
 
 पेज पर सूची का टेम्पलेट डाउनलोड भी मिलता है। कुल राशि गिनने से पहले दोहराए गए पते अपने आप एक ट्रांसफ़र में जोड़ दिए जाते हैं और पेज पर दिखा दिए जाते हैं।
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="पाने वालों की सूची तैयार करें"><figcaption><p>सूची पेस्ट करें या CSV / TXT / XLSX अपलोड करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="पाने वालों की सूची तैयार करें"><figcaption><p>सूची पेस्ट करें या CSV / TXT / XLSX अपलोड करें</p></figcaption></figure>
 
 ### 4. राशि सेट करें
 
@@ -52,7 +52,7 @@ GTokenTool का बैच ट्रांसफ़र टूल **एक व�
 
 राशि टोकन के दशमलव अंकों के हिसाब से सही होनी चाहिए।
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="राशि सेट करें"><figcaption><p>एक जैसी राशि या सीमा में रैंडम</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="राशि सेट करें"><figcaption><p>एक जैसी राशि या सीमा में रैंडम</p></figcaption></figure>
 
 ### 5. प्रीव्यू और शुल्क जाँचें
 
@@ -65,7 +65,7 @@ GTokenTool का बैच ट्रांसफ़र टूल **एक व�
 
 सूची में 200 से ज़्यादा पते हों तो उसे अपने आप लगातार बैचों में बाँटा जाता है और हर बैच का 30 TRX अलग लगता है।
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="प्रीव्यू और शुल्क जाँचें"><figcaption><p>पेयरिंग प्रीव्यू और शुल्क जाँचकर «एयरड्रॉप शुरू करें» दबाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="प्रीव्यू और शुल्क जाँचें"><figcaption><p>पेयरिंग प्रीव्यू और शुल्क जाँचकर «एयरड्रॉप शुरू करें» दबाएँ</p></figcaption></figure>
 
 ### 6. सिग्नेचर करके भेजें
 

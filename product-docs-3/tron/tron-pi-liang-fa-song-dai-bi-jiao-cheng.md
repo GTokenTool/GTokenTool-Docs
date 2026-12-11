@@ -23,14 +23,14 @@ Buka halaman: [https://tron.gtokentool.com/batchSender](https://tron.gtokentool.
 
 Klik "Hubungkan dompet" di kanan atas dan otorisasi TronLink; jaringan tetap di "Mainnet".
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Hubungkan dompet"><figcaption><p>Pastikan jaringan di kanan atas dan hubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Hubungkan dompet"><figcaption><p>Pastikan jaringan di kanan atas dan hubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih aset airdrop
 
 * **Alamat token kosong**: mengirim TRX native.
 * **Isi alamat kontrak TRC-20**: mengirim token tersebut. Pada pengiriman pertama, total batch ini perlu diotorisasi ke kontrak massal lebih dulu; setelah itu satu pemanggilan mentransfer kuota Anda per alamat, tanpa tanda tangan per alamat.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Pilih aset airdrop"><figcaption><p>Kosong = kirim TRX; isi alamat kontrak = kirim TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Pilih aset airdrop"><figcaption><p>Kosong = kirim TRX; isi alamat kontrak = kirim TRC-20</p></figcaption></figure>
 
 ### 3. Siapkan daftar penerima
 
@@ -41,7 +41,7 @@ Dua cara:
 
 Halaman menyediakan templat daftar. Sebelum menghitung total, alamat duplikat otomatis digabung menjadi satu dan dicantumkan di halaman.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Siapkan daftar penerima"><figcaption><p>Tempel daftar atau unggah CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Siapkan daftar penerima"><figcaption><p>Tempel daftar atau unggah CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Atur jumlah
 
@@ -52,7 +52,7 @@ Setelah daftar diisi, atur jumlah dengan dua cara:
 
 Jumlah harus sesuai desimal token.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Atur jumlah"><figcaption><p>Nominal seragam atau acak rentang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Atur jumlah"><figcaption><p>Nominal seragam atau acak rentang</p></figcaption></figure>
 
 ### 5. Periksa pratinjau dan biaya
 
@@ -65,7 +65,7 @@ Biaya terdiri dari dua bagian:
 
 Daftar lebih dari 200 alamat otomatis dipotong menjadi batch berurutan, masing-masing 30 TRX.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Periksa pratinjau dan biaya"><figcaption><p>Periksa pratinjau pasangan dan biaya lalu klik "Mulai airdrop"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Periksa pratinjau dan biaya"><figcaption><p>Periksa pratinjau pasangan dan biaya lalu klik "Mulai airdrop"</p></figcaption></figure>
 
 ### 6. Tanda tangan dan kirim
 

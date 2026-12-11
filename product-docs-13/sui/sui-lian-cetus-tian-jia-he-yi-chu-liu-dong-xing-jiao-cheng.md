@@ -26,13 +26,13 @@ description: "Sui चेन पर Cetus लिक्विडिटी जो�
 
 टोकन का पता डालें और «सभी पूल» पर क्लिक करें:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 बने हुए पूल की जानकारी मिल जाती है; उस पंक्ति पर क्लिक करके पूल के विवरण वाले पेज पर जाएँ:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ description: "Sui चेन पर Cetus लिक्विडिटी जो�
 
 आम तौर पर डिफ़ॉल्ट स्लिपेज ही काफ़ी होता है। जोड़ने वाली लिक्विडिटी की राशि चुनें, लिक्विडिटी जोड़ने पर क्लिक करें और खुलने वाले वॉलेट में ट्रांज़ैक्शन की पुष्टि करते ही लिक्विडिटी जुड़ जाती है।
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

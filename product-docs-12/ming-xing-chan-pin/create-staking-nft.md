@@ -23,11 +23,11 @@ Het aanmaken werkt bijna hetzelfde als bij [Stakingpool aanmaken](create-mining.
 
 Open [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), verbind je wallet en kies het netwerk.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Vul de parameters van de NFT-stakingpool in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Vul de parameters van de NFT-stakingpool in</p></figcaption></figure>
 
 ### 2. Vul de parameters in
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Vul het NFT-contract, de beloningstoken en de dagelijkse beloning in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Vul het NFT-contract, de beloningstoken en de dagelijkse beloning in</p></figcaption></figure>
 
 * **Begintijd**: vanaf dat moment loopt de rente.
 * **Looptijd (dagen)**: hoeveel dagen de pool draait.
@@ -38,7 +38,7 @@ Open [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.co
 
 ### 3. Optionele beperkingen
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Stel optionele beperkingen in als vergrendelperiode en maximum per adres</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Stel optionele beperkingen in als vergrendelperiode en maximum per adres</p></figcaption></figure>
 
 Na het aanzetten van de bijbehorende schakelaars kun je instellen:
 
@@ -52,7 +52,7 @@ De pagina berekent live het totale aantal beloningstokens; controleer vóór het
 
 Controleer de parameters en klik op `NFT-stakingpool aanmaken`; keur in je wallet de beloningstoken goed en betaal de deploymentkosten en de gas. Na een geslaagde deployment verschijnt de pool direct in de [lijst met NFT-stakingpools](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Controleer de kosten en bevestig het aanmaken van de NFT-stakingpool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Controleer de kosten en bevestig het aanmaken van de NFT-stakingpool</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

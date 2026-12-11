@@ -18,7 +18,7 @@ TON testnet hanya dipakai untuk menguji penerbitan token, kirim massal, dan oper
 
 Klik tautan bot token uji: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot), klik "`Kirim pesan`".
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Klik mulai di Telegram
 

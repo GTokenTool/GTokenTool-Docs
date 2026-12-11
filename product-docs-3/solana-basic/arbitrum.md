@@ -19,37 +19,37 @@ Arbitrum adalah Layer 2 Ethereum dengan gas lebih murah daripada mainnet. Uniswa
 
 Buka [halaman swap Uniswap](https://app.uniswap.org/swap?chain=arbitrum), beralih jaringan dompet ke Arbitrum, hubungkan dompet, lalu buka halaman Pools V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Terhubung ke jaringan Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Terhubung ke jaringan Arbitrum</p></figcaption></figure>
 
 ### 2. Buat posisi baru
 
 Klik "New Position" dan pilih dua token yang ingin diberi likuiditas.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Buat posisi baru</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Buat posisi baru</p></figcaption></figure>
 
 ### 3. Isi rentang harga
 
 Atur Min Price dan Max Price. Semakin sempit rentang, semakin tinggi efisiensi modal, tetapi semakin mudah harga keluar dari rentang.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Atur rentang harga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Atur rentang harga</p></figcaption></figure>
 
 ### 4. Pilih tingkat fee
 
 0,05% cocok untuk pasangan stablecoin, 0,3% untuk aset umum, 1% untuk aset minor.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Pilih fee</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Pilih fee</p></figcaption></figure>
 
 ### 5. Masukkan jumlah kedua sisi
 
 Isi jumlah kedua token sesuai petunjuk halaman, lalu periksa rasio dan estimasi info posisi.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Masukkan jumlah</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Masukkan jumlah</p></figcaption></figure>
 
 ### 6. Otorisasi dan kirim
 
 Penggunaan pertama suatu token memerlukan otorisasi, lalu konfirmasi penambahan di dompet. Setelah berhasil, NFT posisi tampil di halaman Pools.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Konfirmasi penambahan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Konfirmasi penambahan</p></figcaption></figure>
 
 Penarikan likuiditas dilakukan di manajemen posisi pada halaman Pools yang sama.
 

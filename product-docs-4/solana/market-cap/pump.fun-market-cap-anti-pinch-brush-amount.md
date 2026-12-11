@@ -36,13 +36,13 @@ La página sugiere bajar el GAS en anti-sándwich; si ya te han hecho sándwich,
 
 Ajustes avanzados cerrados: multihilo, varios tokens, token como comisión, préstamo flash y rondas. «Token como comisión» y «préstamo flash» son las opciones extra frente a «subida». La ayuda dice: «Las funciones opcionales están aquí, cerradas por defecto; si no las necesitas, no las toques».
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Anti-sándwich"><figcaption><p>Elige anti-sándwich; en avanzados aparecen token como comisión y préstamo flash</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Anti-sándwich"><figcaption><p>Elige anti-sándwich; en avanzados aparecen token como comisión y préstamo flash</p></figcaption></figure>
 
 ### 3. Pulsa «Iniciar» y mantén la página abierta
 
 En el registro pulsa «Iniciar» y, para parar, «Detener». Sin token, el precio puede ser $ NaN. A la derecha, «Comisión: 0,001 SOL». Mantén la página abierta.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL</p></figcaption></figure>
 
 ## Resultado y avisos
 

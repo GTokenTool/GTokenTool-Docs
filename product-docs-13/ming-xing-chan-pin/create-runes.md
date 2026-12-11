@@ -29,15 +29,15 @@ GTokenTool का नई लॉन्चिंग टूल इस पूरी 
 
 [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) खोलें और ऊपर दाईं ओर वॉलेट कनेक्ट करें। पेज के ऊपर दिखता नेटवर्क ही इस बार डिप्लॉय के लिए इस्तेमाल होगा; नेटवर्क बदलने पर सेवा शुल्क और उपलब्ध फ़ीचर भी बदल जाते हैं।
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>लॉन्चिंग के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>लॉन्चिंग के पैरामीटर भरें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Binance AI ख़ास चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Binance AI ख़ास चुनें</p></figcaption></figure>
 
 ### 2. लॉन्चिंग के पैरामीटर भरें
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>टोकन का पता, यूनिट प्राइस, प्रति हिस्सा मात्रा और प्राप्ति पता भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>टोकन का पता, यूनिट प्राइस, प्रति हिस्सा मात्रा और प्राप्ति पता भरें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>सामान्य लॉन्चिंग या Binance AI ख़ास</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>सामान्य लॉन्चिंग या Binance AI ख़ास</p></figcaption></figure>
 
 BNB Chain के उदाहरण से भरें:
 
@@ -53,7 +53,7 @@ BNB Chain के उदाहरण से भरें:
 * **कुल मिंट मात्रा (हिस्से)**: कुल कितने हिस्से मिंट हो सकते हैं।
 * **प्रति पता मिंट ऊपरी सीमा (हिस्से)**: हर पता ज़्यादा से ज़्यादा कितने हिस्से मिंट कर सकता है, ताकि कोई एक पता सब कुछ न खींच ले।
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>कुल मात्रा और प्रति पता ऊपरी सीमा सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>कुल मात्रा और प्रति पता ऊपरी सीमा सेट करें</p></figcaption></figure>
 
 ### 4. शुल्क मिलाएँ और बनाएँ
 
@@ -65,7 +65,7 @@ BNB Chain के उदाहरण से भरें:
 
 सब सही है, यह पक्का करके `बनाना पक्का करें` दबाएँ और वॉलेट में डिप्लॉयमेंट शुल्क व गैस चुकाएँ। डिप्लॉय सफल होते ही लॉन्चिंग में मिंटिंग खुल जाती है।
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>डिप्लॉयमेंट शुल्क मिलाकर सबमिट करें और वॉलेट में पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>डिप्लॉयमेंट शुल्क मिलाकर सबमिट करें और वॉलेट में पुष्टि करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 
@@ -73,11 +73,11 @@ BNB Chain के उदाहरण से भरें:
 * [मेरी लॉन्चिंग](https://www.gtokentool.com/createInscription/list?chainId=56) में बिक्री की प्रगति देखी जा सकती है और कभी भी `मिंटिंग बंद करें` या `मिंटिंग खोलें` किया जा सकता है। बंद करने के बाद नई मिंटिंग स्वीकार नहीं होती, पर पहले भेजे गए टोकन पर कोई असर नहीं पड़ता।
 * सभी प्रोजेक्ट [लॉन्चिंग सूची](https://www.gtokentool.com/fwlist) में दिखते हैं, उपयोगकर्ता टोकन के पते से खोज सकते हैं।
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>«मेरी लॉन्चिंग» में मिंटिंग की स्थिति मैनेज करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>«मेरी लॉन्चिंग» में मिंटिंग की स्थिति मैनेज करें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>लॉन्चिंग सूची</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>लॉन्चिंग सूची</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>उपयोगकर्ता को दिखने वाला लॉन्चिंग विवरण पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>उपयोगकर्ता को दिखने वाला लॉन्चिंग विवरण पेज</p></figcaption></figure>
 
 ## अक्सर पूछे जाने वाले प्रश्न (FAQ)
 

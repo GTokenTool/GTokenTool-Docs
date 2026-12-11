@@ -38,9 +38,9 @@ Dans « Mode de lancement », choisissez :
 * **Achat groupé sur le marché interne uniquement** : création + achats internes seulement, sans passage au marché externe ;
 * **Créer et lancer directement sur le marché externe** : une fois le marché interne rempli, le premier achat se poursuit sur PancakeSwap ; au moins 3 portefeuilles sont nécessaires (1 pour la création, 1 pour le marché interne, 1 pour le marché externe).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Marché interne Papillon : vérifier d’abord le réseau, puis choisir le mode de lancement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Marché interne Papillon : vérifier d’abord le réseau, puis choisir le mode de lancement</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Mode de lancement : achat groupé interne uniquement / création et lancement direct externe</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Mode de lancement : achat groupé interne uniquement / création et lancement direct externe</p></figcaption></figure>
 
 ### 2. Préparer les portefeuilles
 
@@ -51,7 +51,7 @@ Dans « Portefeuilles par lots », cliquez sur « Générer un portefeuille » o
 
 Le premier portefeuille crée le token et paie l’ensemble des frais de service ; prévoyez environ 0,001 BNB de gas par portefeuille. Cliquez ensuite sur « Suivant ».
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Préparer les portefeuilles : générer ou importer, le premier assure la création et le paiement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Préparer les portefeuilles : générer ou importer, le premier assure la création et le paiement</p></figcaption></figure>
 
 ### 3. Renseigner les informations du token
 
@@ -64,7 +64,7 @@ Dans « Informations du token », renseignez :
 
 Une fois les champs remplis, « Suivant » devient cliquable ; s’il manque une image ou un nom, l’assistant indique en haut ce qui fait défaut.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Renseigner le token : logo, nom, symbole, description, token de base et liens sociaux</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Renseigner le token : logo, nom, symbole, description, token de base et liens sociaux</p></figcaption></figure>
 
 ### 4. Configurer la taxe (facultatif)
 
@@ -79,7 +79,7 @@ Si vous n’avez pas besoin de taxe de trading, passez cette étape. Pour un tok
 
 La page affiche en temps réel le « total actuel x % » ; vous ne pouvez continuer qu’à 100 %.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>La somme des quatre parts de taxe doit faire 100 %</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>La somme des quatre parts de taxe doit faire 100 %</p></figcaption></figure>
 
 ### 5. Activer le vault (facultatif)
 
@@ -87,7 +87,7 @@ Pour configurer la taxe selon les règles d’un vault, cochez « Activer le vau
 
 Ordre des opérations : choisir la factory de vault (ou coller une adresse) → cliquer sur « Lire les paramètres du vault » → renseigner les champs demandés par le vault → passer à l’étape suivante. Sans vault, laissez la case décochée.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Le vault (Vault) est une option : il faut d’abord activer la taxe et utiliser BNB comme token de base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Le vault (Vault) est une option : il faut d’abord activer la taxe et utiliser BNB comme token de base</p></figcaption></figure>
 
 ### 6. Configurer les achats
 
@@ -101,7 +101,7 @@ Ordre des opérations : choisir la factory de vault (ou coller une adresse) → 
 
 Le premier portefeuille crée le token et paie l’ensemble des frais de service ; il peut aussi participer aux achats. Les autres portefeuilles sont répartis entre achats internes et externes.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Configurer les achats : saisir chaque montant ligne par ligne, la page totalise les frais</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Configurer les achats : saisir chaque montant ligne par ligne, la page totalise les frais</p></figcaption></figure>
 
 ### 7. Vérifier et créer
 
@@ -113,11 +113,11 @@ Le premier portefeuille crée le token et paie l’ensemble des frais de service
 
 Après avoir cliqué sur **Confirmer la création**, la page signe en local et envoie : frais de service, création du token et achats de chaque portefeuille partent dans le même bundle. En cas de succès, la page affiche « x transactions envoyées » et l’adresse du contrat du token créé.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Vérifier et créer : vérifier d’abord la configuration, puis confirmer la création</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Vérifier et créer : vérifier d’abord la configuration, puis confirmer la création</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Vérification réussie : aucune transaction envoyée, aucun frais prélevé</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Vérification réussie : aucune transaction envoyée, aucun frais prélevé</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Création réussie : l’adresse du token et les étapes terminées s’affichent</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Création réussie : l’adresse du token et les étapes terminées s’affichent</p></figcaption></figure>
 
 ## Résultat et points importants
 

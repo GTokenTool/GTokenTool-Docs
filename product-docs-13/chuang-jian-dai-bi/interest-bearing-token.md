@@ -22,15 +22,15 @@ description: "कंपाउंड ब्याज टोकन: होल्�
 
 टोकन जारी करने का पेज [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) खोलें, ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें, ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें और **Injected** चुनें (ब्राउज़र एक्सटेंशन वॉलेट, जैसे MetaMask)।
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. कंपाउंड ब्याज चुनें और बुनियादी जानकारी भरें
 
 «टोकन टाइप चुनें» में **कंपाउंड ब्याज टोकन** पर क्लिक करें और टोकन का नाम, सिंबल, दशमलव अंक, कुल सप्लाई और मार्केटिंग वॉलेट का पता भरें।
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>कंपाउंड ब्याज चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>कंपाउंड ब्याज चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
 
 ### 3. कंपाउंड और फ़ीस सेट करें
 
@@ -38,13 +38,13 @@ description: "कंपाउंड ब्याज टोकन: होल्�
 
 फिर ज़रूरत के हिसाब से खरीद/बिक्री टैक्स और मार्केटिंग रिटर्न जैसे पैरामीटर सेट करें। कंपाउंड वाले टोकन का ट्रेडिंग लॉजिक ज़्यादा जटिल होता है और गैस भी स्टैंडर्ड टोकन से ज़्यादा लगता है।
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>कंपाउंड पैरामीटर और फ़ीस सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>कंपाउंड पैरामीटर और फ़ीस सेट करें</p></figcaption></figure>
 
 ### 4. शुल्क जाँचें और डिप्लॉय करें
 
 जाँचें कि «इस बार का प्लेटफ़ॉर्म डिप्लॉयमेंट शुल्क» **0.05 BNB** है; वॉलेट का नेटवर्क शुल्क अलग से लगेगा। «टोकन बनाएँ» पर क्लिक करें, वॉलेट में नेटवर्क, प्लेटफ़ॉर्म शुल्क और गैस जाँचें, ट्रांज़ैक्शन की पुष्टि करें और चेन पर आने का इंतज़ार करें।
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
 
 ### 5. डिप्लॉय होने के बाद
 

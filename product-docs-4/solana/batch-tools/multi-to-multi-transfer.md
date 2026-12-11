@@ -36,7 +36,7 @@ Elige **Solana Mainnet** arriba a la derecha. En «Preparar»:
 
 Comprueba que el número de filas coincide y pulsa «Siguiente». El pie indica unos **0,001 SOL** por pareja.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Paso 1"><figcaption><p>Muchos a muchos · paso 1: preparar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Paso 1"><figcaption><p>Muchos a muchos · paso 1: preparar</p></figcaption></figure>
 
 ### 2. «Confirmar»: cantidad e intervalo
 

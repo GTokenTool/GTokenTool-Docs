@@ -14,27 +14,27 @@ description: "Официальный сайт G TOKEN: https://www.gtokentool.co
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Перейдите к проверке кода в сети CORE.
 
 #### Заполните данные своего контракта и выберите параметры, как показано ниже.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Скопируйте исходный код из панели параметров открытого кода и вставьте его вместе с аргументами конструктора. Если реклама не нужна, удалите адрес платформы в самом начале кода контракта.
 
 #### Важно: контракты платформы открываются без аргументов конструктора. Если обозреватель блоков подставил их автоматически, очистите поле.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `В поле Optimization выберите «yes» — включите оптимизацию.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### После настройки нажмите `Verify and Publish` внизу — открытие кода завершено.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### Связь с GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

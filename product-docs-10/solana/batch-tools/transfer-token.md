@@ -27,7 +27,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](http
 
 Sağ üstten **Solana Mainnet** seçin ve “Connect” düğmesine tıklayarak cüzdanı bağlayın. Bağlantı kurulunca onay alanında bakiye gibi bilgileri görürsünüz.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Toplu transfer formu"><figcaption><p>Toplu transfer formu (gönderilecek varlık / alıcı adresler / onay)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Toplu transfer formu"><figcaption><p>Toplu transfer formu (gönderilecek varlık / alıcı adresler / onay)</p></figcaption></figure>
 
 ### 2. Göndereceğiniz varlığı seçin
 
@@ -58,9 +58,9 @@ Sistem yinelenen adresleri ayıklar ve kalan adres sayısını gösterir. Sağda
 * **Sabit miktar**: tüm adreslere aynı miktar yazılır
 * **Aralıkta rastgele**: her adrese minimum ile maksimum arasında rastgele miktar yazılır
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Sabit miktarla otomatik doldurma"><figcaption><p>Miktarı otomatik doldurma: sabit miktar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Sabit miktarla otomatik doldurma"><figcaption><p>Miktarı otomatik doldurma: sabit miktar</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Aralıkta rastgele otomatik doldurma"><figcaption><p>Miktarı otomatik doldurma: aralıkta rastgele</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Aralıkta rastgele otomatik doldurma"><figcaption><p>Miktarı otomatik doldurma: aralıkta rastgele</p></figcaption></figure>
 
 ### 5. Kontrol edin ve işlemi gönderin
 

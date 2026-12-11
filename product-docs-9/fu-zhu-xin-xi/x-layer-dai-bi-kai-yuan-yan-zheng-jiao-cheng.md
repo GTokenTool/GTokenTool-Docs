@@ -18,7 +18,7 @@ Zuerst in die Token-Verwaltung: [https://www.gtokentool.com/managetokens?chainId
 
 Dort die X-Layer-Chain wählen und die Wallet verbinden.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Wallet verbinden und die X-Layer-Chain wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Wallet verbinden und die X-Layer-Chain wählen</p></figcaption></figure>
 
 ### **2. Token auswählen und das Dashboard öffnen**
 
@@ -38,7 +38,7 @@ Dort die X-Layer-Chain wählen und die Wallet verbinden.
 
 Danach auf „`Weiter`“ klicken.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Die passenden Parameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Die passenden Parameter eintragen</p></figcaption></figure>
 
 ### 7. Die passenden Optionen wählen
 
@@ -52,7 +52,7 @@ Danach auf „`Weiter`“ klicken.
 
 **EVM-Version:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Die passenden Optionen wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Die passenden Optionen wählen</p></figcaption></figure>
 
 ### 8. Quellcode kopieren
 
@@ -62,11 +62,11 @@ Zurück ins Dashboard und auf „`Quellcode kopieren`“ klicken.
 
 Den kopierten Code in die Verifizierungsseite einfügen.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Vertrags-Quellcode einfügen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Vertrags-Quellcode einfügen</p></figcaption></figure>
 
 ### 9. Auf „Absenden“ klicken
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Auf „Absenden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Auf „Absenden“ klicken</p></figcaption></figure>
 
 Nach kurzer Wartezeit ist der Code offengelegt.
 
@@ -74,7 +74,7 @@ Nach kurzer Wartezeit ist der Code offengelegt.
 
 Vertragsadresse anklicken und auf „`Vertrag`“ gehen – dort steht der Quellcode offen.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Vertrags-Quellcode verifiziert</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Vertrags-Quellcode verifiziert</p></figcaption></figure>
 
 ## Verbinde dich mit GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -26,9 +26,9 @@ La página muestra la dirección del contrato de lock de la red actual; cambia s
 
 Abre [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), conecta el monedero y elige la red.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Rellena los parámetros del bloqueo de tokens</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Rellena los parámetros del bloqueo de tokens</p></figcaption></figure>
 
 ### 2. Rellena los datos del bloqueo
 
@@ -37,13 +37,13 @@ Abre [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Fecha de desbloqueo**: debe ser futura; solo se puede desbloquear al llegar.
 * **Nombre del bloqueo**: se escribe en el contrato; puedes dejarlo vacío. Por ejemplo, «Vesting del equipo», hasta 200 caracteres.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Rellena token, cantidad, fecha de desbloqueo y nombre</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Rellena token, cantidad, fecha de desbloqueo y nombre</p></figcaption></figure>
 
 ### 3. Envía
 
 La primera vez hay que aprobar el token al contrato de lock; si la aprobación ya cubre la cantidad, se omite y se bloquea directamente.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Pulsa «Confirmar bloqueo» y completa la aprobación y el bloqueo en el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Pulsa «Confirmar bloqueo» y completa la aprobación y el bloqueo en el monedero</p></figcaption></figure>
 
 Pulsa «Confirmar bloqueo» y completa en el monedero la aprobación y la transacción de bloqueo. Si todo va bien, verás el bloqueo en [Mis bloqueos](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ Pulsa «Confirmar bloqueo» y completa en el monedero la aprobación y la transa
 
 El detalle completo está en [Mis bloqueos: desbloquear, ampliar y añadir](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Tras crear el bloqueo, aparece en «Mis bloqueos»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tras crear el bloqueo, aparece en «Mis bloqueos»</p></figcaption></figure>
 
 ## Preguntas frecuentes
 

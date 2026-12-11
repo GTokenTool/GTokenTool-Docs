@@ -21,13 +21,13 @@ description: "किसी मौजूदा STON.fi पूल में लि
 
 पेज खोलें: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="लिक्विडिटी जोड़ें"><figcaption><p>लिक्विडिटी जोड़ने का पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="लिक्विडिटी जोड़ें"><figcaption><p>लिक्विडिटी जोड़ने का पेज</p></figcaption></figure>
 
 ### 2. ट्रेडिंग जोड़ी चुनें
 
 «ट्रेडिंग जोड़ी चुनें» में बेस टोकन और क्वोट टोकन की पुष्टि करें और उससे जुड़ा STON.fi पूल चुनें।
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="ट्रेडिंग जोड़ी चुनें"><figcaption><p>लाल बॉक्स: TON / USD₮ जैसी ट्रेडिंग जोड़ी की पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="ट्रेडिंग जोड़ी चुनें"><figcaption><p>लाल बॉक्स: TON / USD₮ जैसी ट्रेडिंग जोड़ी की पुष्टि करें</p></figcaption></figure>
 
 ### 3. डालने की मात्रा सेट करें
 
@@ -38,19 +38,19 @@ description: "किसी मौजूदा STON.fi पूल में लि
 
 पूल जोड़ने के बाद आपके LP हिस्से के हिसाब से LP टोकन मिलते हैं।
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="डालने की मात्रा सेट करें"><figcaption><p>लाल बॉक्स: TON या USD₮ की किसी एक तरफ़ मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="डालने की मात्रा सेट करें"><figcaption><p>लाल बॉक्स: TON या USD₮ की किसी एक तरफ़ मात्रा भरें</p></figcaption></figure>
 
 ### 4. ट्रेड प्रीव्यू जाँचें
 
 दाईं ओर «ट्रेड प्रीव्यू» इस बार डाली जाने वाली दोनों मात्राएँ, अनुमानित LP, पूल जोड़ने के बाद LP में आपका हिस्सा, स्लिपेज, सेवा शुल्क और नेटवर्क गैस दिखाता है।
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="ट्रेड प्रीव्यू"><figcaption><p>ट्रेड प्रीव्यू: डाली जाने वाली मात्रा, अनुमानित LP, स्लिपेज और सेवा शुल्क</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="ट्रेड प्रीव्यू"><figcaption><p>ट्रेड प्रीव्यू: डाली जाने वाली मात्रा, अनुमानित LP, स्लिपेज और सेवा शुल्क</p></figcaption></figure>
 
 ### 5. लिक्विडिटी जोड़ें
 
 «लिक्विडिटी जोड़ें» पर क्लिक करें और वॉलेट में ट्रांज़ैक्शन की पुष्टि करें। ऑन-चेन होने का इंतज़ार करने के बाद LP आपके वॉलेट में आ जाता है और पूल में दोनों तरफ़ का भंडार बढ़ जाता है।
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="लिक्विडिटी जोड़ने का बटन"><figcaption><p>लाल बॉक्स: वॉलेट कनेक्ट करने के बाद «लिक्विडिटी जोड़ें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="लिक्विडिटी जोड़ने का बटन"><figcaption><p>लाल बॉक्स: वॉलेट कनेक्ट करने के बाद «लिक्विडिटी जोड़ें» पर क्लिक करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

@@ -28,7 +28,7 @@ description: "تجميع الأرصدة بالجملة على Solana: جمع SOL
 
 اختر **Solana Mainnet** أعلى اليمين، واضغط «Connect» لربط المحفظة عند الحاجة.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="أعلى صفحة تجميع الأرصدة"><figcaption><p>تجميع الأرصدة: إعدادات الاستلام وقائمة المحافظ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="أعلى صفحة تجميع الأرصدة"><figcaption><p>تجميع الأرصدة: إعدادات الاستلام وقائمة المحافظ</p></figcaption></figure>
 
 ### 2. املأ عنوان الاستلام وعملة التجميع
 
@@ -42,15 +42,15 @@ description: "تجميع الأرصدة بالجملة على Solana: جمع SOL
 * **مساعد المحفظة المحلي**: استخدام محافظ محفوظة على جهازك
 * **استيراد يدوي**: لصق المفاتيح الخاصة أو رفعها (مفتاح في كل سطر)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="قائمة استيراد المحافظ"><figcaption><p>مدخل استيراد المحافظ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="قائمة استيراد المحافظ"><figcaption><p>مدخل استيراد المحافظ</p></figcaption></figure>
 
 عند الاستيراد اليدوي الأول تعرض الصفحة توضيحًا أمنيًا: المفتاح الخاص يُستخدم محليًا للتوقيع فقط ولا تحفظه المنصة؛ وبيئة Web3 تبقى محفوفة بالمخاطر، لذا يُفضّل استخدام محفظة مخصّصة بمبلغ صغير والتأكد من أنك في الموقع الرسمي.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="تنبيه أمني قبل الاستيراد"><figcaption><p>التنبيه الأمني قبل الاستيراد</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="تنبيه أمني قبل الاستيراد"><figcaption><p>التنبيه الأمني قبل الاستيراد</p></figcaption></figure>
 
 في نافذة الاستيراد ألصق المفتاح الخاص أو ارفع ملفًا، ويمكنك اختيار حفظه في مساعد المحفظة المحلي في الوقت نفسه، ثم أكّد الاستيراد.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="نافذة الاستيراد اليدوي للمحافظ"><figcaption><p>استيراد المحافظ يدويًا</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="نافذة الاستيراد اليدوي للمحافظ"><figcaption><p>استيراد المحافظ يدويًا</p></figcaption></figure>
 
 بعد الاستيراد تعرض القائمة العنوان ورصيد SOL وغيرهما. ويمكنك «التحديث» لتحديث الأرصدة، والحذف لإزالة المحافظ غير المطلوبة.
 
@@ -62,9 +62,9 @@ description: "تجميع الأرصدة بالجملة على Solana: جمع SOL
 * **كمية التجميع**: تحويل كمية ثابتة من كل محفظة
 * **الاحتفاظ برصيد**: ترك كمية محددة في كل محفظة وتحويل الباقي
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="طريقة التجميع: إرسال الكل"><figcaption><p>طريقة التجميع: إرسال الكل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="طريقة التجميع: إرسال الكل"><figcaption><p>طريقة التجميع: إرسال الكل</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="طريقة التجميع: كمية محددة أو الاحتفاظ برصيد"><figcaption><p>طريقة التجميع: كمية التجميع / الاحتفاظ برصيد (الرسوم 0.0005 SOL لكل عنوان)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="طريقة التجميع: كمية محددة أو الاحتفاظ برصيد"><figcaption><p>طريقة التجميع: كمية التجميع / الاحتفاظ برصيد (الرسوم 0.0005 SOL لكل عنوان)</p></figcaption></figure>
 
 ### 5. حدّد المحافظ ونفّذ التجميع
 

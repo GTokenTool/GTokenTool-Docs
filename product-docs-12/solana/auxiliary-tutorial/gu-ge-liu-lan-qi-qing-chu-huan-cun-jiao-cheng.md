@@ -24,25 +24,25 @@ Chrome-menu → **Instellingen** → **Privacy en beveiliging**.
 
 Open **Site-instellingen** (of «Cookies en sitegegevens»).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Bekijk de rechten en gegevens per site
 
 Open de lijst «Rechten en opgeslagen gegevens van sites op je apparaat bekijken».
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Zoek de site en verwijder de gegevens
 
 Zoek op `gtokentool` of het volledige domein → open die site → **Gegevens verwijderen** / wissen.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Ga terug naar de site en ververs hard
 
 Open GTokenTool opnieuw en ververs met `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`); verbind daarna opnieuw je wallet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

@@ -22,7 +22,7 @@ GTokenTool का **लिक्विडिटी पूल बनाने** �
 
 ऊपर दाईं ओर भाषा चीनी और नेटवर्क **Solana Mainnet** है — देख लें, फिर «Connect» पर क्लिक करके उस वॉलेट को कनेक्ट करें जिसमें टोकन हैं।
 
-<figure><img src="../../.gitbook/assets/liq-08-createpool-clmm.png" alt="CreatePool CLMM का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Raydium CLMM स्टेबल पूल (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="CreatePool CLMM का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Raydium CLMM स्टेबल पूल (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
 
 ### 2. पूल टाइप «CLMM स्टेबल पूल» चुनें
 

@@ -21,7 +21,7 @@ Entra en `https://www.gtokentool.com/FourSell?chainId=56` y comprueba que la red
 
 Esta página **no requiere conectar monedero**: los monederos se añaden importando claves privadas o generándolos, y las claves solo se usan en tu equipo.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página de venta en un clic: confirma BNB Chain arriba a la derecha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Página de venta en un clic: confirma BNB Chain arriba a la derecha</p></figcaption></figure>
 
 ### 2. Introduce el token y elige FOUR.MEME
 
@@ -31,7 +31,7 @@ Luego pulsa **FOUR.MEME** en «Selección de DEX». La página comprueba si el t
 
 Si aparece «Este token ya se graduó de FOUR.MEME», el pool interno está cerrado: elige **SWAP(V2)** o **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Introduce el token, elige FOUR.MEME y confirma que el pool está disponible</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Introduce el token, elige FOUR.MEME y confirma que el pool está disponible</p></figcaption></figure>
 
 ### 3. Ajusta el slippage
 
@@ -48,7 +48,7 @@ Pulsa «Generar monederos» o «Importar monederos» para abrir la gestión de m
 
 Cierra el diálogo al terminar y los monederos aparecerán en la tabla. Deja algo de BNB en cada uno para el gas, al menos 0,001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Gestión de monederos: importa claves privadas o genera monederos nuevos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Gestión de monederos: importa claves privadas o genera monederos nuevos</p></figcaption></figure>
 
 ### 5. Rellena la cantidad a vender fila por fila
 
@@ -60,7 +60,7 @@ En la columna «Cantidad a vender (símbolo)» indica la cantidad de cada monede
 
 El «Total a vender» de arriba suma todas las cantidades; comprueba que el total no esté mal.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Tres monederos con su cantidad y la comisión escalonada sumada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Tres monederos con su cantidad y la comisión escalonada sumada</p></figcaption></figure>
 
 ### 6. Pulsa «Vender en un clic»
 
@@ -74,7 +74,7 @@ Al pulsarlo, la página ejecuta en orden:
 
 Si todo va bien, el «Estado» pasa a **En cadena** y debajo aparece cada transacción del paquete (la aprobación y la venta de cada monedero, y la comisión que paga el primero); puedes abrir cada hash en el «Explorador de bloques».
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Venta completada: aprobación, venta y comisión empaquetadas en cadena</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Venta completada: aprobación, venta y comisión empaquetadas en cadena</p></figcaption></figure>
 
 ## Resultado y avisos
 

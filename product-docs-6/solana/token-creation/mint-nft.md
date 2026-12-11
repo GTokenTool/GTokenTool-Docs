@@ -28,13 +28,13 @@ description: "Создание NFT на Solana: выберите режим NFT,
 
 Нажмите «Подключить кошелёк», подтвердите подключение в кошельке и выберите в списке сетей **Main** (мейннет). На скриншоте ниже показан тестнет — для реального создания выбирайте Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Подключение кошелька и выбор мейннета</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Подключение кошелька и выбор мейннета</p></figcaption></figure>
 
 ### 2. Выберите режим NFT и заполните данные
 
 В блоке «Режим токена» выберите «NFT» — страница переключится на поля для NFT. Загрузите изображение NFT и заполните данные:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Выбор режима NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Выбор режима NFT</p></figcaption></figure>
 
 **Полное название NFT**: название NFT, максимум 32 символа.
 
@@ -46,7 +46,7 @@ description: "Создание NFT на Solana: выберите режим NFT,
 
 Если хотите показать ссылки проекта на соцсети, включите переключатель «`Добавить контакты`» и заполните нужные поля.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Добавление контактов</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Добавление контактов</p></figcaption></figure>
 
 **Официальный сайт**: ссылка на сайт проекта.
 
@@ -60,7 +60,7 @@ description: "Создание NFT на Solana: выберите режим NFT,
 
 После раскрытия дополнительных параметров можно решить, отказываться ли при создании от перечисленных прав:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Настройки прав</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Настройки прав</p></figcaption></figure>
 
 * **Отказ от права на обновление**: после отказа изменить метаданные NFT (название, тикер, изображение и т. д.) будет нельзя.
 * **Отказ от права на заморозку**: после отказа заморозить токены в кошельке держателя будет нельзя.
@@ -70,7 +70,7 @@ description: "Создание NFT на Solana: выберите режим NFT,
 
 Проверьте все данные и нажмите кнопку «`Confirm`». Кошелёк покажет запрос на подтверждение транзакции — нажмите «`Confirm`» в кошельке и оплатите комиссию, после этого создание завершится.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Подтверждение в кошельке</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Подтверждение в кошельке</p></figcaption></figure>
 
 ### 6. Посмотрите данные NFT
 

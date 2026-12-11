@@ -28,9 +28,9 @@ Standart token en çok kullanılan türdür: sözleşme temizdir, işlem vergisi
 
 Sağ üstteki «Cüzdanı bağla»ya tıklayın, açılan pencerede **Injected** seçeneğini (MetaMask gibi tarayıcı eklentisi cüzdanları) seçin ve cüzdanın o anki ağının sayfayla aynı olduğunu kontrol edin.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. Standart tokenı seçin ve bilgileri girin
 
@@ -42,7 +42,7 @@ Sağ üstteki «Cüzdanı bağla»ya tıklayın, açılan pencerede **Injected**
 * **Toplam arz**: dağıtım sırasında sahip adresine bir defada basılan miktar.
 * **Sahip adresi**: varsayılan olarak bağlı cüzdanınızdır, başka bir adres de girebilirsiniz.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Token bilgilerini doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Token bilgilerini doldurun</p></figcaption></figure>
 
 ### 3. Ücreti kontrol edin ve dağıtın
 
@@ -53,7 +53,7 @@ Sayfada «Dağıtım» bölümüne inin:
 
 «Token oluştur»a tıklayın, cüzdanınızda ağı, platform ücretini ve gas’ı kontrol edip işlemi onaylayın ve zincire yazılmasını bekleyin. Cüzdan bağlı değilse düğme sizi önce bağlantı kurmaya yönlendirir.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
 
 ### 4. Dağıtım tamamlandıktan sonra
 

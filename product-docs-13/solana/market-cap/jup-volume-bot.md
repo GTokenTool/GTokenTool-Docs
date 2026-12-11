@@ -33,15 +33,15 @@ description: "मार्केट कैप मैनेजमेंट पे
 
 पेज के ऊपर «मार्केट कैप मैनेजमेंट» और «रन हिस्ट्री» दो टैब हैं, साथ में «फ़ुल स्क्रीन»। उसके नीचे «डेटा रिपोर्ट» (जिस पर «मौजूदा डेटा हर 40 सेकंड में अपने आप रीफ़्रेश होता है» लिखा है) और «बैलेंस जाँचें» हैं।
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="मार्केट कैप मैनेजमेंट पेज, बाईं ओर मार्केट कैप, डिफ़ॉल्ट DEX PumpFun AMM"><figcaption><p>«मार्केट कैप» एंट्री से मार्केट कैप मैनेजमेंट खोलें, वॉलेट कनेक्ट करें और नेटवर्क Solana Mainnet जाँचें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="मार्केट कैप मैनेजमेंट पेज, बाईं ओर मार्केट कैप, डिफ़ॉल्ट DEX PumpFun AMM"><figcaption><p>«मार्केट कैप» एंट्री से मार्केट कैप मैनेजमेंट खोलें, वॉलेट कनेक्ट करें और नेटवर्क Solana Mainnet जाँचें</p></figcaption></figure>
 
 ### 2. टोकन जोड़ी और DEX चुनें
 
 «टोकन जोड़ी» (01) में «लक्ष्य टोकन चुनें» पर क्लिक करके लक्ष्य टोकन भरें। «बेस टोकन (वैल्यू टोकन)» डिफ़ॉल्ट रूप से SOL है (स्क्रीनशॉट में पता So11...1112 दिखता है)। क्लिक करने पर «बेस टोकन चुनें» विंडो खुलती है, जिसकी सूची है: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN।
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="टोकन जोड़ी: लक्ष्य टोकन चुनें, बेस टोकन SOL, DEX PumpFun AMM"><figcaption><p>लक्ष्य टोकन और बेस टोकन चुनें। «मार्केट कैप» एंट्री पर डिफ़ॉल्ट DEX, PumpFun AMM है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="टोकन जोड़ी: लक्ष्य टोकन चुनें, बेस टोकन SOL, DEX PumpFun AMM"><figcaption><p>लक्ष्य टोकन और बेस टोकन चुनें। «मार्केट कैप» एंट्री पर डिफ़ॉल्ट DEX, PumpFun AMM है</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="बेस टोकन चुनने की विंडो"><figcaption><p>बेस टोकन चुनें: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="बेस टोकन चुनने की विंडो"><figcaption><p>बेस टोकन चुनें: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 «DEX चुनें» «मार्केट कैप» एंट्री पर डिफ़ॉल्ट रूप से PumpFun AMM होता है। ड्रॉपडाउन मेन्यू में कुल 11 आइटम हैं, जिनके लेबल क्रम से हैं: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe। मेन्यू में Letsbonk या LetsBonk नाम नहीं है, और Raydium Auto, RaydiumV2, RaydiumV3 नाम के विकल्प भी नहीं हैं; पेज पर अलग «पूल प्रकार» कंट्रोल भी नहीं है।
 
@@ -49,9 +49,9 @@ description: "मार्केट कैप मैनेजमेंट पे
 
 टोकन जोड़ी के नीचे «इस्तेमाल से पहले ज़रूर पढ़ें» वाली सलाह है: खरीद का स्लिपेज बहुत ज़्यादा न रखें, खरीदारी बहुत तेज़ न करें, वरना सैंडविच बॉट के हमले का जोखिम रहता है; अगर कई पूल हैं तो उसी के हिसाब से DEX चुनें। सेटिंग या ग़लत पूल चुनने से हुए आर्थिक नुकसान की ज़िम्मेदारी प्लेटफ़ॉर्म की नहीं होगी। पेज पर दिए निर्देश ही मान्य हैं।
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX चुनें ड्रॉपडाउन का पहला हिस्सा"><figcaption><p>DEX चुनें का पहला हिस्सा: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX चुनें ड्रॉपडाउन का पहला हिस्सा"><figcaption><p>DEX चुनें का पहला हिस्सा: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="DEX चुनें ड्रॉपडाउन का दूसरा हिस्सा"><figcaption><p>DEX चुनें का दूसरा हिस्सा: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="DEX चुनें ड्रॉपडाउन का दूसरा हिस्सा"><figcaption><p>DEX चुनें का दूसरा हिस्सा: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. वॉलेट इम्पोर्ट करें
 
@@ -59,7 +59,7 @@ description: "मार्केट कैप मैनेजमेंट पे
 
 «सब बेचें» चुने हुए वॉलेट में मौजूद लक्ष्य टोकन बेचने के लिए है। इस लेख में सिर्फ़ बटन का काम बताया गया है, «सब बेचें» चलाया नहीं गया। हर बार इस्तेमाल से पहले «वॉलेट रीफ़्रेश करें» पर क्लिक करके नया बैलेंस देख लें। ट्यूटोरियल या चैट में प्राइवेट की पेस्ट न करें।
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="वॉलेट सूची की खाली स्थिति"><figcaption><p>«वॉलेट इम्पोर्ट करें» पर क्लिक करके जोड़ें। इम्पोर्ट न होने तक सूची खाली रहती है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="वॉलेट सूची की खाली स्थिति"><figcaption><p>«वॉलेट इम्पोर्ट करें» पर क्लिक करके जोड़ें। इम्पोर्ट न होने तक सूची खाली रहती है</p></figcaption></figure>
 
 ### 4. पहले चारों मोड देखें, फिर «प्राइस पुश» के उदाहरण से पैरामीटर सेट करें
 
@@ -74,13 +74,13 @@ description: "मार्केट कैप मैनेजमेंट पे
 
 इस लेख में «प्राइस पुश» उदाहरण लिया गया है: मोड «प्राइस पुश» होने की पुष्टि करें, रकम, निष्पादन अंतराल, स्लिपेज और GAS जाँचें, फिर ज़रूरत के हिसाब से एडवांस सेटिंग खोलें।
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="प्राइस पुश मोड की डिफ़ॉल्ट रकम, निष्पादन पैरामीटर और एडवांस सेटिंग"><figcaption><p>«प्राइस पुश» के उदाहरण से: डिफ़ॉल्ट फ़िक्स्ड 0.01 SOL, निष्पादन अंतराल 0 से 1 सेकंड, स्लिपेज 10%, GAS डिफ़ॉल्ट 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="प्राइस पुश मोड की डिफ़ॉल्ट रकम, निष्पादन पैरामीटर और एडवांस सेटिंग"><figcaption><p>«प्राइस पुश» के उदाहरण से: डिफ़ॉल्ट फ़िक्स्ड 0.01 SOL, निष्पादन अंतराल 0 से 1 सेकंड, स्लिपेज 10%, GAS डिफ़ॉल्ट 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="डंपिंग मोड के डिफ़ॉल्ट पैरामीटर"><figcaption><p>डंपिंग मोड एक नज़र में। पूरे चरण मार्केट कैप मल्टी-थ्रेडेड तेज़ डंपिंग ट्यूटोरियल में देखें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="डंपिंग मोड के डिफ़ॉल्ट पैरामीटर"><figcaption><p>डंपिंग मोड एक नज़र में। पूरे चरण मार्केट कैप मल्टी-थ्रेडेड तेज़ डंपिंग ट्यूटोरियल में देखें</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="वॉल्यूम बढ़ाने वाले मोड के डिफ़ॉल्ट पैरामीटर"><figcaption><p>वॉल्यूम बढ़ाने वाला मोड एक नज़र में: खरीद और बिक्री की संभावना, खरीद रकम की सीमा, बिक्री रकम का प्रतिशत</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="वॉल्यूम बढ़ाने वाले मोड के डिफ़ॉल्ट पैरामीटर"><figcaption><p>वॉल्यूम बढ़ाने वाला मोड एक नज़र में: खरीद और बिक्री की संभावना, खरीद रकम की सीमा, बिक्री रकम का प्रतिशत</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="एंटी-सैंडविच वॉल्यूम मोड के डिफ़ॉल्ट पैरामीटर"><figcaption><p>एंटी-सैंडविच वॉल्यूम मोड एक नज़र में। पूरे चरण मार्केट कैप एंटी-सैंडविच वॉल्यूम ट्यूटोरियल में देखें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="एंटी-सैंडविच वॉल्यूम मोड के डिफ़ॉल्ट पैरामीटर"><figcaption><p>एंटी-सैंडविच वॉल्यूम मोड एक नज़र में। पूरे चरण मार्केट कैप एंटी-सैंडविच वॉल्यूम ट्यूटोरियल में देखें</p></figcaption></figure>
 
 ### 5. «शुरू करें» पर क्लिक करें और रन लॉग देखें
 
@@ -88,7 +88,7 @@ description: "मार्केट कैप मैनेजमेंट पे
 
 «शुरू करें» पर क्लिक करने के बाद यह पेज खुला रखें, और काम ख़त्म करना हो तो «रोकें» पर क्लिक करें। नतीजे लॉग में दिखते हैं। इस लेख में नतीजों के स्क्रीनशॉट नहीं हैं।
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="रन लॉग: शुरू करें, रोकें, शुल्क 0.001 SOL"><figcaption><p>«शुरू करें» पर क्लिक करें। शुल्क 0.001 SOL है। टोकन न चुना हो तो मौजूदा कीमत $ NaN दिख सकती है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="रन लॉग: शुरू करें, रोकें, शुल्क 0.001 SOL"><figcaption><p>«शुरू करें» पर क्लिक करें। शुल्क 0.001 SOL है। टोकन न चुना हो तो मौजूदा कीमत $ NaN दिख सकती है</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

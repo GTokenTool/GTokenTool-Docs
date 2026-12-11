@@ -37,7 +37,7 @@ Otomatik dondurma sayfasını açın: [https://sol.gtokentool.com/zh-CN/market/a
 
 "İzleme ayarları" bölümünde "Gelişmiş ayarlar"ı açın (isteğe bağlı, varsayılan olarak kapalıdır). Bu sayfada "Telegram bildirimi" varsayılan olarak kapalıdır; elle açmanız gerekir. Ardından "Grup ID" alanına bir önceki adımda kopyaladığınız grup ID’sini girin; alanın ipucu metni "Telegram grup ID’nizi girin" şeklindedir.
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram bildirimini açıp grup ID’sini girme"><figcaption><p>Otomatik dondurma sayfasında Telegram bildirimi varsayılan olarak kapalıdır; açtıktan sonra "Grup ID" alanını doldurun</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram bildirimini açıp grup ID’sini girme"><figcaption><p>Otomatik dondurma sayfasında Telegram bildirimi varsayılan olarak kapalıdır; açtıktan sonra "Grup ID" alanını doldurun</p></figcaption></figure>
 
 Otomatik dondurma ile Telegram bildirimi iki ayrı anahtardır: yalnızca uyarı gönderebilir, yalnızca otomatik dondurmayı açabilir veya ikisini birlikte çalıştırabilirsiniz. Girdikten sonra sayfayı açık tutun. Aşağıdaki görsel eski bir bildirim biçiminden örnektir; yalnızca mesaj yapısını karşılaştırmak içindir, bu işlemin sonucu değildir.
 

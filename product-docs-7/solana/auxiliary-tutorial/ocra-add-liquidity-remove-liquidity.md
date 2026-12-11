@@ -23,19 +23,19 @@ Orca من منصات DEX الرئيسية على Solana. ويمكنك إضافة
 
 1. افتح مدخل السيولة/المجمعات في [https://www.orca.so](https://www.orca.so) (وتذكر الوثائق القديمة `orca.so/create-pool`)، واربط المحفظة. ثم املأ بيانات العملة:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. اختر زوج العملات ونوع المجمع، وأدخل الكميات أو النطاق السعري.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. أكّد المعاملة؛ واحفظ بيانات المركز. ويمكنك مراجعته في السيولة / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. عند السحب قلّل السيولة في صفحة المركز أو أغلق المركز، والمرجع تأكيد المحفظة.
 

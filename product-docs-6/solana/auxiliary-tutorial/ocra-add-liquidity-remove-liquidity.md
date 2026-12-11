@@ -23,19 +23,19 @@ Orca — одна из основных DEX на Solana. Пул можно со�
 
 1. Откройте раздел ликвидности и пулов на [https://www.orca.so](https://www.orca.so) (в старых материалах часто встречается `orca.so/create-pool`) и подключите кошелёк. Заполните данные токена:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Выберите торговую пару и тип пула, введите количество или диапазон цен.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Подтвердите транзакцию; сохраните данные позиции. Посмотреть её можно в разделе ликвидности / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Для вывода уменьшите ликвидность или закройте позицию на странице позиции — итог зависит от подтверждения в кошельке.
 

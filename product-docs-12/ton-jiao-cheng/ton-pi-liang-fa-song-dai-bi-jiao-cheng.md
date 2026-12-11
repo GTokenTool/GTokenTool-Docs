@@ -24,14 +24,14 @@ Met de tool voor bulkverzending stuur je in één keer TON of Jetton naar meerde
 
 Open de pagina voor bulkverzending [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), klik rechtsboven op «Wallet verbinden», kies Tonkeeper en bevestig.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Klik rechtsboven op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Klik rechtsboven op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kiezen wat je verstuurt
 
 * **TON**: laat het tokenadres leeg.
 * **Een ander token (Jetton)**: vul het hoofdcontractadres van het token in; de pagina leest naam, afkorting en decimalen automatisch uit.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Laat je het tokenadres leeg, dan verstuur je TON</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Laat je het tokenadres leeg, dan verstuur je TON</p></figcaption></figure>
 
 ### 3. Ontvangstadressen invullen
 
@@ -52,7 +52,7 @@ Adressen en bedragen horen regel voor regel bij elkaar en moeten evenveel zijn:
 
 Boven de twee kolommen zie je hoeveel regels geldig zijn; adressen met een verkeerd formaat en regels zonder bedrag worden rood gemarkeerd. Los ze op voordat je verdergaat.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Adressen en bedragen regel voor regel; onderaan zie je de paren in de preview</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Adressen en bedragen regel voor regel; onderaan zie je de paren in de preview</p></figcaption></figure>
 
 ### 5. Preview controleren en versturen
 

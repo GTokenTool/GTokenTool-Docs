@@ -25,7 +25,7 @@ Links vul je bij «Verzendadressen (privésleutels)» één privésleutel per re
 
 Bij het verlaten van een veld worden dubbele regels automatisch verwijderd, en onderaan zie je «Verzendwallets: N / ontvangstadressen: N». Pas als beide getallen gelijk zijn, kun je verder.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Vul per regel de privésleutel en het ontvangstadres in en klik op «Volgende» (de privésleutels zijn in de afbeelding afgeschermd)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Vul per regel de privésleutel en het ontvangstadres in en klik op «Volgende» (de privésleutels zijn in de afbeelding afgeschermd)</p></figcaption></figure>
 
 ### 2. Bedragsmodus en verzendinterval kiezen
 
@@ -36,7 +36,7 @@ Klik op «Volgende» om naar de bevestigingspagina te gaan. Boven aan de pagina 
 
 De tabel toont per paar «verzendwallet / saldo / ontvangstadres / aantal». Is het saldo niet genoeg voor de overboeking, de servicekosten en de gas, dan wordt het aantal rood gemarkeerd en zie je daaronder waarom. Met het vernieuwingspictogram naast «Saldo» lees je het saldo opnieuw uit.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Bevestigingspagina: bedragsmodus, verzendinterval en de controlelijst per paar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Bevestigingspagina: bedragsmodus, verzendinterval en de controlelijst per paar</p></figcaption></figure>
 
 ### 3. Servicekosten controleren en versturen
 
@@ -44,7 +44,7 @@ Onderaan de pagina staan de servicekosten van de huidige keten, bijvoorbeeld op 
 
 Bij het versturen ondertekent de privésleutel van de bronwallet lokaal en wordt de transactie direct uitgezonden; je hoeft niet per transactie in een browserwallet te bevestigen. Tussendoor kun je op «Stoppen» klikken; dat stopt alleen de paren die nog moeten. Mislukte paren kun je los opnieuw proberen en het resultaat kun je als CSV exporteren om af te stemmen.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>De servicekosten per walletpaar staan onderaan de pagina; controleer ze nog één keer voor het versturen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>De servicekosten per walletpaar staan onderaan de pagina; controleer ze nog één keer voor het versturen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

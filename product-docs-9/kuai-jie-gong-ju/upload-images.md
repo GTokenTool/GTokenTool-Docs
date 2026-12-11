@@ -15,13 +15,13 @@ description: "Bilder im Batch hochladen: mehrere Bilder auf einmal, zurück komm
 
 Öffne [Bilder im Batch hochladen](https://gtokentool.com/tool/upload?chainId=56), klick auf Hochladen und wähle lokale Bilder – gängige Formate sind kein Problem.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Tool: Bilder im Batch hochladen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Tool: Bilder im Batch hochladen</p></figcaption></figure>
 
 ### 2. Hochladen und Links kopieren
 
 Nach dem Upload kommen Links zurück, die du direkt in Verträge schreiben kannst – einzeln kopieren und verwenden.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Nach dem Upload die Bild-Links kopieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Nach dem Upload die Bild-Links kopieren</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

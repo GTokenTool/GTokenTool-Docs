@@ -35,7 +35,7 @@ Kies je de verkeerde DEX, dan leest de pagina geen koers.
 
 Open [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) en controleer of het netwerk rechtsboven **BNB Chain** is. De pagina vraagt geen walletverbinding.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>De pagina voor verkopen in één klik: controleer rechtsboven BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>De pagina voor verkopen in één klik: controleer rechtsboven BNB Chain</p></figcaption></figure>
 
 Klik bij «DEX-keuze» op de juiste optie: FOUR.MEME, SWAP(V2) of SWAP(V3).
 

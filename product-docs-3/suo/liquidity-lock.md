@@ -26,9 +26,9 @@ Buka [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/l
 
 Jika Anda masuk dari pintu likuiditas di konsol token, halaman akan otomatis mengisi alamat token LP pool saat ini, dan Anda bisa langsung ke langkah 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Pilih pasangan trading dan uraikan alamat token LP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Pilih pasangan trading dan uraikan alamat token LP</p></figcaption></figure>
 
 ### 2. Uraikan alamat token LP
 
@@ -44,7 +44,7 @@ Anda juga bisa beralih ke mode manual dan mengisi langsung alamat kontrak token 
 * **Waktu buka**: harus waktu di masa depan.
 * **Nama kunci**: ditulis ke kontrak, boleh kosong, misalnya "Likuiditas dikunci 2 tahun".
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Pilih pasangan, uraikan alamat LP, dan isi parameter kunci</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Pilih pasangan, uraikan alamat LP, dan isi parameter kunci</p></figcaption></figure>
 
 ### 4. Kirim
 
@@ -52,7 +52,7 @@ Kunci pertama memerlukan otorisasi token LP ke kontrak kunci; jika alokasi otori
 
 Klik `Konfirmasi kunci likuiditas`, lalu selesaikan otorisasi dan transaksi kunci di dompet. Setelah berhasil, kunci LP ini terlihat di [Riwayat kunci saya](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Setelah yakin, klik "Kirim" dan selesaikan otorisasi serta kunci di dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Setelah yakin, klik "Kirim" dan selesaikan otorisasi serta kunci di dompet</p></figcaption></figure>
 
 ## Hasil dan catatan
 
@@ -61,7 +61,7 @@ Klik `Konfirmasi kunci likuiditas`, lalu selesaikan otorisasi dan transaksi kunc
 * Sebelum jatuh tempo, Anda bisa `Tambah durasi kunci` atau `Tambah jumlah kunci`; kontrak tidak mendukung pengurangan jumlah kunci.
 * Kunci tidak memengaruhi trading; pengguna tetap bisa jual-beli normal, hanya likuiditas pool yang tidak bisa ditarik sebelum jatuh tempo.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Setelah dibuat, lihat di "Riwayat kunci saya"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Setelah dibuat, lihat di "Riwayat kunci saya"</p></figcaption></figure>
 
 ## FAQ
 

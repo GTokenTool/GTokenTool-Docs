@@ -72,9 +72,9 @@ description: Что такое выпуск токена, какую сеть в
 * У одних токенов права есть, у других нет (например, у стандартного). Если у созданного вами токена есть права, по умолчанию они принадлежат адресу кошелька, который оплатил выпуск. Через нашу панель управления или инструмент управления правами эти права можно использовать или отозвать.
 * [Управление токенами в Solana](https://sol.gtokentool.com/), [панель управления мультичейн-токенами BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Какой кошелёк нужен для выпуска?
 

@@ -22,15 +22,15 @@ description: "Токен с дивидендами держателям: тор�
 
 Откройте страницу выпуска [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), выберите сеть в меню вверху, нажмите «Подключить кошелёк» в правом верхнем углу и выберите **Injected** (браузерное расширение, например MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
 
 ### 2. Выберите дивиденды держателям и заполните основные данные
 
 В разделе «Выбрать тип токена» нажмите **Дивиденды держателям** и заполните название токена, символ, точность, общий объём выпуска и адрес маркетингового кошелька.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Выбор дивидендов держателям и заполнение основных данных</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Выбор дивидендов держателям и заполнение основных данных</p></figcaption></figure>
 
 ### 3. Заполните торговую пару и настройки дивидендов
 
@@ -38,13 +38,13 @@ description: "Токен с дивидендами держателям: тор�
 
 В блоке «Опции» включите «Настройки комиссии покупки и продажи» и задайте налог на покупку и продажу и долю дивидендов; порог выплаты и другие детали указываются в раскрывшихся настройках. У токенов с дивидендами после включения комиссии налоги на дивиденды при покупке и продаже не могут быть одновременно нулевыми, иначе дивиденды не начисляются.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Выберите монету дивидендов и настройте комиссии</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Выберите монету дивидендов и настройте комиссии</p></figcaption></figure>
 
 ### 4. Проверьте комиссию и выполните деплой
 
 Убедитесь, что «Комиссия платформы за деплой» — **0.05 BNB**; комиссия сети считается отдельно. Нажмите «Создать токен», проверьте в кошельке сеть, комиссию платформы и газ, подтвердите транзакцию и дождитесь включения в блок.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
 
 ### 5. После деплоя
 

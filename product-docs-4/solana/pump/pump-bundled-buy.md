@@ -25,19 +25,19 @@ Abre [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com/
 
 El título es «Compra en lote con monederos importados». Pulsa **Connect**.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Página"><figcaption><p>Sin conectar: token, monederos y propina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Página"><figcaption><p>Sin conectar: token, monederos y propina</p></figcaption></figure>
 
 ### 2. Indica el token
 
 En «01 Token a comprar», con «Elige o introduce la dirección del token», indica o elige el token.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Token"><figcaption><p>Elige o introduce el token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Token"><figcaption><p>Elige o introduce el token</p></figcaption></figure>
 
 ### 3. (Opcional) Comprar a una dirección concreta
 
 «Comprar el token a una dirección concreta (opcional)»: los tokens van a esa dirección; si se deja vacío, van a la cuenta correspondiente. Puedes usar «Monedero actual» según la página.
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Destino"><figcaption><p>Opcional; si se deja vacío, compra a cada monedero importado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Destino"><figcaption><p>Opcional; si se deja vacío, compra a cada monedero importado</p></figcaption></figure>
 
 ### 4. Importa monederos e indica los importes
 
@@ -47,13 +47,13 @@ En «02 Lista de monederos» pulsa «Importar monedero». Vacío avisa. La tabla
 La clave solo se usa para firmar en local. No la envíes a nadie. Tras importar, refresca para revisar saldos y rellena la cantidad de cada fila.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Monederos"><figcaption><p>Importa y rellena cada fila; sin importar, la lista está vacía</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Monederos"><figcaption><p>Importa y rellena cada fila; sin importar, la lista está vacía</p></figcaption></figure>
 
 ### 5. Propina y envío
 
 En «03 Propina de aceleración» elige por defecto / rápida / máxima o personalizada. Sin conectar, el botón es **Connect**; al conectar, revisa el total y envía, confirmando en el monedero. Si el bundle no entra, según la guía no se cobran comisión ni propina.
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Propina"><figcaption><p>Elige el nivel; la comisión es 0,005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Propina"><figcaption><p>Elige el nivel; la comisión es 0,005 SOL</p></figcaption></figure>
 
 ## Resultado y avisos
 

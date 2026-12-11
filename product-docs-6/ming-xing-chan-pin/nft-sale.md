@@ -22,11 +22,11 @@ description: Деплой контракта продажи NFT с платны�
 
 Откройте [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) и подключите кошелёк. Страница проверит, развёрнута ли в текущей сети фабрика продаж NFT.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Заполните параметры продажи NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Заполните параметры продажи NFT</p></figcaption></figure>
 
 ### 2. Заполните базовые данные
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Укажите название продажи, контракт NFT и валюту оплаты</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Укажите название продажи, контракт NFT и валюту оплаты</p></figcaption></figure>
 
 * **Название продажи**: например `G Token Pass`.
 * **Символ продажи**: например `GTP`.
@@ -34,14 +34,14 @@ description: Деплой контракта продажи NFT с платны�
 
 ### 3. Заполните материалы для показа
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Загрузите обложку и материалы для показа</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Загрузите обложку и материалы для показа</p></figcaption></figure>
 
 * **Изображение NFT**: картинка, которая показывается на странице минта; можно загрузить файлом или вставить ссылку.
 * **Ссылка на сообщество**: ссылка на группу в Telegram, например `https://t.me/gtoken`, — её увидят участники.
 
 ### 4. Задайте правила продажи
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Задайте цену, лимиты и время</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Задайте цену, лимиты и время</p></figcaption></figure>
 
 * **Цена минта**: сколько пользователь платит за один NFT.
 * **Валюта оплаты**: можно выбрать распространённую монету сети или вручную указать адрес ERC-20.
@@ -62,7 +62,7 @@ description: Деплой контракта продажи NFT с платны�
 
 Подтвердите и нажмите `Создать продажу NFT`, затем оплатите в кошельке услугу и газ. После успешного создания страница покажет адрес контракта продажи.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Сверьте расходы и создайте продажу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Сверьте расходы и создайте продажу</p></figcaption></figure>
 
 ## Результат и важные замечания
 

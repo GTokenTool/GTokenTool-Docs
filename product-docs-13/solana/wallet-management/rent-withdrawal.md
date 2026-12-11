@@ -27,7 +27,7 @@ Solana पर हर टोकन अकाउंट में लगभग **0.
 
 **Solana Mainnet** चुनें और «Connect» पर क्लिक करें। डिफ़ॉल्ट रूप से «अभी का वॉलेट» टैब खुला रहता है।
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="किराया वसूली - अभी का वॉलेट"><figcaption><p>अकाउंट बंद करें - Solana से किराया वापस लें (अभी का वॉलेट)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="किराया वसूली - अभी का वॉलेट"><figcaption><p>अकाउंट बंद करें - Solana से किराया वापस लें (अभी का वॉलेट)</p></figcaption></figure>
 
 ### 2. सुरक्षा सूचना पढ़ें और अकाउंट छाँटें
 
@@ -38,7 +38,7 @@ Solana पर हर टोकन अकाउंट में लगभग **0.
 3. वसूली की राशि अकाउंट बंद होने से ही आती है, उसके अंदर के टोकन की संख्या से कोई लेना-देना नहीं (1 टोकन हो या 1 लाख, यानी 1,00,000 टोकन — किराया वही रहता है)।
 4. अनुमानित राशि और असली राशि में थोड़ा फ़र्क़ हो सकता है; असली लेन-देन को आधार मानें।
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="सुरक्षा सूचना"><figcaption><p>सुरक्षा सूचना की विंडो</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="सुरक्षा सूचना"><figcaption><p>सुरक्षा सूचना की विंडो</p></figcaption></figure>
 
 «सभी / खाली अकाउंट» फ़िल्टर इस्तेमाल करें, फिर «सब चुनें» दबाएँ या एक-एक करके टिक करें। «खाली अकाउंट भी बंद करें» चालू करके खाली अकाउंट भी साथ में बंद किए जा सकते हैं।
 
@@ -46,7 +46,7 @@ Solana पर हर टोकन अकाउंट में लगभग **0.
 
 «अनुमानित वसूली» और बंद होने वाले अकाउंट की संख्या जाँचें, फिर पेज के बटन से वसूली शुरू करें और वॉलेट में पुष्टि करें। शुल्क वाली पंक्ति में इस ट्रांज़ैक्शन का सेवा शुल्क 5% दिखेगा।
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="टोकन सूची और खाली अकाउंट बंद करना"><figcaption><p>टोकन सूची और «खाली अकाउंट भी बंद करें» का स्विच</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="टोकन सूची और खाली अकाउंट बंद करना"><figcaption><p>टोकन सूची और «खाली अकाउंट भी बंद करें» का स्विच</p></figcaption></figure>
 
 {% hint style="danger" %}
 भरे हुए अकाउंट एक बार बर्न होने पर वापस नहीं आते। एक बार और देख लें कि सूची में कोई कीमती टोकन या NFT नहीं बचा है।
@@ -56,7 +56,7 @@ Solana पर हर टोकन अकाउंट में लगभग **0.
 
 «बैच में वॉलेट इम्पोर्ट» टैब पर स्विच करें (URL `rentRecovery?mode=batch` हो जाएगा); प्रक्रिया बैच वाले ट्यूटोरियल में है। [बैच वाले एंट्री पॉइंट](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) से भी जा सकते हैं (यह उसी पेज के बैच मोड पर ले जाता है)।
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="बैच में वॉलेट इम्पोर्ट का टैब"><figcaption><p>उसी पेज का «बैच में वॉलेट इम्पोर्ट» मोड</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="बैच में वॉलेट इम्पोर्ट का टैब"><figcaption><p>उसी पेज का «बैच में वॉलेट इम्पोर्ट» मोड</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

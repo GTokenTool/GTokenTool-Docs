@@ -30,7 +30,7 @@ Abre [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 Confirma el idioma y **Solana Mainnet** y pulsa «Connect» con el monedero que tiene el token.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="AMM V4"><figcaption><p>Crear pool · Raydium AMM V4 (0,08 SOL por pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="AMM V4"><figcaption><p>Crear pool · Raydium AMM V4 (0,08 SOL por pool)</p></figcaption></figure>
 
 ### 2. Elige «AMM V4»
 

@@ -21,11 +21,11 @@ Drei Schritte: Zwischen-Wallets erzeugen → Geld schicken → Fortschritt anseh
 
 In STEP 01 die Zahl der Zwischenstationen eintragen und „1 Zwischen-Wallet erzeugen“ klicken oder direkt die gewählte Anzahl erzeugen. Die Wallets entstehen lokal, du musst nichts vorbereiten.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: Anzahl eintragen und Zwischen-Wallets erzeugen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: Anzahl eintragen und Zwischen-Wallets erzeugen</p></figcaption></figure>
 
 Danach zeigt die Seite die Seed-Phrase. Wenn sie offline gesichert ist, „Seed-Phrase habe ich gesichert“ anhaken und weiter.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Nach dem Erzeugen die Seed-Phrase sichern</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Nach dem Erzeugen die Seed-Phrase sichern</p></figcaption></figure>
 
 ### 2. Geld schicken
 
@@ -37,7 +37,7 @@ In STEP 02 eintragen:
 
 Die Seite zeigt Gas für die Stationen, Servicegebühr, Gas der Geber-Wallet und den erwarteten Eingang.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: Geber-Wallet, Betrag und Zieladresse eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: Geber-Wallet, Betrag und Zieladresse eintragen</p></figcaption></figure>
 
 ### 3. Fortschritt verfolgen
 

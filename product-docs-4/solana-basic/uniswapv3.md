@@ -19,7 +19,7 @@ Uniswap V3 usa «liquidez concentrada»: puedes aportar liquidez solo en un rang
 
 Pulsa «Pools» → «+ New Position» y elige dos tokens.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Nueva posición V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Nueva posición V3</p></figcaption></figure>
 
 ### 2. Elige la comisión
 
@@ -29,35 +29,35 @@ Pulsa «Pools» → «+ New Position» y elige dos tokens.
 
 Min Price es el precio mínimo, Max Price el máximo y Current Price el precio actual. Cuanto más estrecho el rango, mayor eficiencia de capital, pero más fácil que el precio salga y deje de generar comisiones.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Configura el rango de precios</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Configura el rango de precios</p></figcaption></figure>
 
 ### 4. Introduce cantidades y autoriza
 
 La primera vez que aportas un token hay que autorizarlo. Con USDT, por ejemplo: pulsa «Approve USDT» y, cuando termine, «Add».
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Autoriza e introduce cantidades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Autoriza e introduce cantidades</p></figcaption></figure>
 
 ### 5. Confirma la operación
 
 Pulsa «Add» de nuevo y espera a que se registre. Cuando termine, la posición aparece en la página Pools.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Confirma la liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Confirma la liquidez</p></figcaption></figure>
 
 ### 6. Consulta el comprobante de la posición
 
 Pulsa «In range» para ver el NFT que representa la posición. Muestra el par, la comisión, el ID y el rango de precios.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>NFT de la posición V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>NFT de la posición V3</p></figcaption></figure>
 
 ### 7. Retira liquidez
 
 En la página Pools pulsa «Remove Liquidity» y elige la cantidad; para retirar todo pulsa `Max` y después «Remove».
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Retirar liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Retirar liquidez</p></figcaption></figure>
 
 Confirma otra vez y espera. El NFT de la posición puede permanecer, pero en Uniswap aparecerá como Inactive (no activa).
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Confirma la retirada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Confirma la retirada</p></figcaption></figure>
 
 ## Resultado y avisos
 

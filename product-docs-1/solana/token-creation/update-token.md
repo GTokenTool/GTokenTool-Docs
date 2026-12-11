@@ -26,17 +26,17 @@ description: '업데이트 권한을 유지한 상태에서 토큰 이름, 심�
 
 지갑을 연결하고 네트워크 노드에서 **Main**(메인넷)을 선택합니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>지갑 연결 및 메인넷 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>지갑 연결 및 메인넷 선택</p></figcaption></figure>
 
 ### 2. 토큰 입력 및 업데이트 권한 확인
 
 토큰 주소를 입력하면 페이지가 해당 토큰의 현재 정보를 불러와 표시합니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>토큰 주소 입력 후 정보 로드</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>토큰 주소 입력 후 정보 로드</p></figcaption></figure>
 
 현재 지갑에 업데이트 권한이 없으면 페이지 아래에 수정할 수 없다고 표시됩니다. 이때는 업데이트 권한을 보유한 지갑으로 바꾸세요. 업데이트 권한이 이미 포기되었다면 해당 토큰 정보는 더 이상 수정할 수 없습니다.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>권한이 없을 때의 화면</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>권한이 없을 때의 화면</p></figcaption></figure>
 
 ### 3. 새 토큰 자료 입력
 

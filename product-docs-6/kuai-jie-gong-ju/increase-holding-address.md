@@ -19,19 +19,19 @@ description: "Массовая отправка токенов на новые �
 
 Откройте [увеличение числа держателей](https://gtokentool.com/increaseAddr?chainId=56), подключите кошелёк и проверьте сеть.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выбираем Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выбираем Injected</p></figcaption></figure>
 
 ### 2. Укажите токен и количество
 
 Заполните адрес токена, количество токенов на каждый адрес и число адресов для генерации; за одну транзакцию обрабатывается не более 200 адресов, при превышении отправка автоматически разбивается на партии.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Указываем токен, сумму на адрес и общее число адресов</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Указываем токен, сумму на адрес и общее число адресов</p></figcaption></figure>
 
 ### 3. Проверьте комиссию и отправьте
 
 Комиссия взимается по партиям; проверьте сумму, нажмите «Отправить» и подтвердите в кошельке.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Проверяем комиссию и отправляем</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Проверяем комиссию и отправляем</p></figcaption></figure>
 
 ## Результат и важные замечания
 

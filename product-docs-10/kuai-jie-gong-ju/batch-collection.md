@@ -18,19 +18,19 @@ description: "Birden fazla cüzdandaki BNB veya BEP20 tokenını tek tıkla beli
 
 [Toplu toplama](https://gtokentool.com/collection?chainId=56) sayfasını açın. Token adresini boş bırakırsanız yerel coin toplanır. «Toplanacak adres» alanına hedef adresi, «Her cüzdandan ne kadar» alanına tutar yazın; bu alanı boş bırakırsanız gas payı ayrıldıktan sonra kalan tutarın tamamı aktarılır.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Token adresi, toplama hedefi ve cüzdan başına tutar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Token adresi, toplama hedefi ve cüzdan başına tutar</p></figcaption></figure>
 
 ### 2. Kaynak cüzdanları içe aktarın
 
 Her cüzdanın özel anahtarını bir satıra yazın veya virgül/boşlukla ayırın. Özel anahtarlar yalnızca yerel imzalama için sayfa belleğinde tutulur; yüklenmez, diske yazılmaz. İçe aktardıktan sonra tanınan cüzdanlar ve bakiyeler listelenir.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>İçe aktarma sonrası tanınan cüzdanlar ve bakiyeler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>İçe aktarma sonrası tanınan cüzdanlar ve bakiyeler</p></figcaption></figure>
 
 ### 3. Toplamayı başlatın ve cüzdanda onaylayın
 
 Hedef adresi ve cüzdan sayısını kontrol edip «Toplamayı başlat»a tıklayın. Her cüzdan gas ücretini kendi öder; bakiyesi yetmeyenler atlanır ve nedeni belirtilir.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Kontrol ettikten sonra toplamayı başlatın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Kontrol ettikten sonra toplamayı başlatın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

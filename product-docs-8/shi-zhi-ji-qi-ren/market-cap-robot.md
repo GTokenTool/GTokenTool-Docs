@@ -21,19 +21,19 @@ Le bot tourne dans votre propre onglet de navigateur et n’envoie rien à un se
 
 Ouvrez [Bot de capitalisation](https://www.gtokentool.com/bot/robot?chainId=56), sélectionnez la chaîne dans le menu réseau en haut, cliquez sur « Connecter le portefeuille » en haut à droite et choisissez **Injected** (portefeuille d’extension de navigateur, comme MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choix de Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choix de Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
 ### 2. Saisissez l’adresse du token et choisissez le pool
 
 Collez l’adresse du contrat du token dans « 1 · Actif négocié » : le panneau lit automatiquement les pools disponibles. Le nœud par défaut est celui de la plateforme (gratuit avec l’abonnement, via les nœuds publics). Pour le pool, choisissez « Automatique selon la liquidité » ou « Sélection manuelle ».
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Saisie de l’adresse du token, choix du nœud et du pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Saisie de l’adresse du token, choix du nœud et du pool</p></figcaption></figure>
 
 ### 3. Choisissez une stratégie et réglez les paramètres
 
 Dans « 2 · Stratégie », sélectionnez une stratégie : achat, vente, génération de volume, achat bas / vente haut ou volume anti-sandwich. Réglez ensuite la fourchette de montant par transaction, l’intervalle entre deux séries et le slippage ; « Réglages avancés » permet de configurer le prix cible et la répartition entre portefeuilles.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Choix de la stratégie et réglage du montant, de l’intervalle et du slippage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Choix de la stratégie et réglage du montant, de l’intervalle et du slippage</p></figcaption></figure>
 
 ### 4. Préparez les portefeuilles et lancez l’exécution
 
@@ -41,9 +41,9 @@ Dans « 3 · Exécution », cliquez sur « Gérer les portefeuilles » pour gén
 
 Choisissez le mode d’exécution, « Prudent » ou « Rapide », et le nombre de portefeuilles par tour. Pour un premier lancement, partez sur 1 portefeuille par tour avec de petits montants, et n’augmentez qu’une fois les exécutions et les motifs d’échec du journal conformes à vos attentes.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Portefeuilles du bot : génération ou import de portefeuilles par lots</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Portefeuilles du bot : génération ou import de portefeuilles par lots</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Réglage du mode d’exécution et du nombre de portefeuilles par tour, puis lancement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Réglage du mode d’exécution et du nombre de portefeuilles par tour, puis lancement</p></figcaption></figure>
 
 ### 5. Suivez le journal et arrêtez le bot
 

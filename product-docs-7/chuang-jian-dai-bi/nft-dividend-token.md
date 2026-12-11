@@ -22,15 +22,15 @@ description: "عملة أرباح NFT + LP: ضريبة التداول تُوزع
 
 افتح [صفحة الإصدار](https://www.gtokentool.com/tokenfactory?chainId=56)، اختر الشبكة ثم «ربط المحفظة» و**Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
 
 ### 2. اختر النوع واملأ الأساسيات
 
 في «اختيار نوع العملة» اضغط **أرباح NFT + LP**، واملأ الاسم والرمز والفواصل والعرض ومحفظة التسويق.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح NFT + LP واملأ الأساسيات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح NFT + LP واملأ الأساسيات</p></figcaption></figure>
 
 ### 3. املأ NFT والزوج وإعدادات الأرباح
 
@@ -39,13 +39,13 @@ description: "عملة أرباح NFT + LP: ضريبة التداول تُوزع
 * **الحد الأدنى لإضافة السيولة**: الكمية الفعلية من عملة الزوج الداخلة إلى Pair؛ وأي إضافة أقل تُرجع العملية.
 * **البورصة/المسار وعملة المجمع وعملة الأرباح**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>املأ عقد NFT ومبلغ الأرباح والزوج</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>املأ عقد NFT ومبلغ الأرباح والزوج</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 تأكد أن رسوم النشر **0.05 BNB**، والغاز منفصل. اضغط «إنشاء العملة» وأكد.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 5. بعد النشر
 

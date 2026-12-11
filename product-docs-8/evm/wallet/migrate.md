@@ -20,7 +20,7 @@ La migration déplace les tokens et la monnaie native d’anciens portefeuilles 
 
 Saisissez une clé privée par ligne dans « Clés privées des portefeuilles sources », puis l’adresse du nouveau portefeuille dans « Adresse de destination ». Une adresse copiée depuis la page de retrait de Binance, sans `0x`, se colle telle quelle.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Saisie des clés privées sources et de l’adresse de destination</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Saisie des clés privées sources et de l’adresse de destination</p></figcaption></figure>
 
 ### 2. Activez l’avance de gas si besoin
 
@@ -35,7 +35,7 @@ Lorsqu’un portefeuille source ne contient que des tokens et plus de monnaie na
 
 Cliquez sur « Scanner les actifs » : la page liste les tokens, les soldes, les décimales et les frais de service.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Vérification de la liste des actifs après le scan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Vérification de la liste des actifs après le scan</p></figcaption></figure>
 
 ### 4. Vérifiez la liste et migrez
 

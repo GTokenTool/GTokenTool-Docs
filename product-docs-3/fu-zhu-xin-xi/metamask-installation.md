@@ -30,9 +30,9 @@ Buka [halaman unduhan MetaMask](https://metamask.io/download/) dan pilih browser
 
 Pastikan ikon rubah dan penerbit `metamask.io`, klik "Add to Chrome" → "Tambahkan ekstensi". Setelah selesai, sematkan ikon di toolbar browser agar mudah dibuka lagi.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Cari MetaMask di Chrome Web Store, pastikan penerbitnya metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Cari MetaMask di Chrome Web Store, pastikan penerbitnya metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Klik "Add to Chrome" untuk memasang ekstensi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Klik "Add to Chrome" untuk memasang ekstensi</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Klik "Tambahkan ekstensi" di popup browser</p></figcaption></figure>
 

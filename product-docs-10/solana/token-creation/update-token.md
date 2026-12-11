@@ -26,17 +26,17 @@ Token güncelleme sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/ma
 
 Cüzdanı bağlayın ve ağ düğümü olarak **Main** (ana ağ) seçin.
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Cüzdanı bağlama ve ana ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Cüzdanı bağlama ve ana ağ seçimi</p></figcaption></figure>
 
 ### 2. Tokenı girin, güncelleme yetkiniz olup olmadığını kontrol edin
 
 Token adresini girin; sayfa tokenı yükler ve mevcut bilgilerini gösterir.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Token adresini girip bilgileri yükleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Token adresini girip bilgileri yükleme</p></figcaption></figure>
 
 Bağlı cüzdanın güncelleme yetkisi yoksa sayfanın altında değişiklik yapılamayacağı belirtilir. Bu durumda güncelleme yetkisini elinde tutan cüzdana geçin; yetkiden tamamen vazgeçilmişse o tokenın bilgileri artık değiştirilemez.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Yetki olmadığında görünüm</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Yetki olmadığında görünüm</p></figcaption></figure>
 
 ### 3. Yeni token bilgilerini girin
 

@@ -28,13 +28,13 @@ Open de tokenmaker: [https://sol.gtokentool.com/zh-CN/Token/createToken](https:/
 
 Klik op “Wallet verbinden”, bevestig de verbinding in je wallet en kies bij de netwerknode **Main** (mainnet). De schermafbeelding hieronder is gemaakt op testnet; kies bij het echte werk Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Wallet verbinden en mainnet kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Wallet verbinden en mainnet kiezen</p></figcaption></figure>
 
 ### 2. De NFT-modus kiezen en de NFT-info invullen
 
 Kies bij “Tokenmodus” de optie “NFT”; de pagina toont dan de velden voor een NFT. Upload de afbeelding en vul het volgende in:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>NFT-modus kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT-modus kiezen</p></figcaption></figure>
 
 **Volledige NFT-naam**: de naam van de NFT, maximaal 32 tekens.
 
@@ -46,7 +46,7 @@ Kies bij “Tokenmodus” de optie “NFT”; de pagina toont dan de velden voor
 
 Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`” aan en vul alleen de velden in die je nodig hebt.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Contactgegevens toevoegen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Contactgegevens toevoegen</p></figcaption></figure>
 
 **Officiële website**: link naar de website van het project.
 
@@ -60,7 +60,7 @@ Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`�
 
 Na het openen van de geavanceerde opties bepaal je of je bij het aanmaken afstand doet van de volgende rechten:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Rechten instellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Rechten instellen</p></figcaption></figure>
 
 * **Afstand doen van updaterecht**: daarna kun je de metadata van de NFT (naam, symbool, afbeelding enz.) niet meer wijzigen.
 * **Afstand doen van bevriesrecht**: daarna kun je tokens in wallets van houders niet meer bevriezen.
@@ -70,7 +70,7 @@ Na het openen van de geavanceerde opties bepaal je of je bij het aanmaken afstan
 
 Controleer alle gegevens en klik op “`Confirm`”. Je wallet vraagt om de transactie te bevestigen; klik daar op “`Confirm`” om de kosten te betalen. Daarmee is de NFT aangemaakt.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
 
 ### 6. De NFT-info bekijken
 

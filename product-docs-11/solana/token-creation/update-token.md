@@ -26,17 +26,17 @@ Apri la pagina di aggiornamento del token: [https://sol.gtokentool.com/zh-CN/Tok
 
 Collega il portafoglio e scegli il nodo **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della mainnet</p></figcaption></figure>
 
 ### 2. Inserisci il token e verifica l'autorità di aggiornamento
 
 Inserisci l'indirizzo del token: la pagina lo carica e mostra i dati attuali.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>Inserimento dell'indirizzo per caricare i dati del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Inserimento dell'indirizzo per caricare i dati del token</p></figcaption></figure>
 
 Se il portafoglio collegato non ha l'autorità di aggiornamento, in fondo alla pagina compare l'avviso che la modifica non è possibile. In quel caso passa a un portafoglio che possiede l'autorità; se invece l'autorità è già stata rinunciata, i dati di quel token non si possono più modificare.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>Come appare la pagina senza autorità</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Come appare la pagina senza autorità</p></figcaption></figure>
 
 ### 3. Compila i nuovi dati del token
 

@@ -28,13 +28,13 @@ Open de kloonpagina: [https://sol.gtokentool.com/zh-CN/Token/cloneToken](https:/
 
 Rechtsboven op de pagina kun je van taal wisselen. Kies de netwerknode **Main**, klik op wallet verbinden en bevestig in je wallet. De schermafbeelding hieronder is gemaakt op testnet; kies bij het echte werk Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Wallet verbinden en netwerk kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Wallet verbinden en netwerk kiezen</p></figcaption></figure>
 
 ### 2. Het contractadres van het token invoeren
 
 Plak het contractadres van het token dat je wilt klonen in het invoerveld.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Tokenadres invoeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Tokenadres invoeren</p></figcaption></figure>
 
 Weet je het contractadres nog niet, dan vind je het op een platform met marktdata of on-chain. Hier zie je waar het contractadres op een paar veelgebruikte platforms staat:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Zodra je een adres invoert, leest de tool de gegevens van het originele token in en vult die in het formulier: volledige naam, symbool, decimalen, totale supply, beschrijving en logo. Controleer het resultaat en zorg dat dit het token is dat je wilt klonen.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Tokeninfo bekijken</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Tokeninfo bekijken</p></figcaption></figure>
 
 ### 4. De kloongegevens en rechten aanpassen
 
@@ -66,7 +66,7 @@ Pas aan wat je nodig hebt, bijvoorbeeld een andere volledige naam of een nieuw l
 
 Bepaal daarna bij de rechten of je afstand doet van het update-, bevries- en mintrecht. Die rechten werken hetzelfde als bij een gewoon token; zie het onderdeel “Geavanceerde opties” in [Solana-token maken in één klik](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Tokeninfo aanpassen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Tokeninfo aanpassen</p></figcaption></figure>
 
 ### 5. Versturen en het klonen afronden
 

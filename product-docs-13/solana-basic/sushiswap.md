@@ -19,51 +19,51 @@ SushiSwap ऑटोमेटेड मार्केट मेकर (AMM) प�
 
 [https://www.sushi.com/pools](https://www.sushi.com/pools) खोलें, `Create Position` पर क्लिक करें और वॉलेट कनेक्ट करें।
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>SushiSwap पूल पेज खोलें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>SushiSwap पूल पेज खोलें</p></figcaption></figure>
 
 ### 2. नेटवर्क और ट्रेडिंग जोड़ी चुनें
 
 ऊपर दाईं ओर नेटवर्क सही है यह जाँचें, फिर वे दो टोकन चुनें जिनमें लिक्विडिटी जोड़नी है।
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>नेटवर्क और ट्रेडिंग जोड़ी चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>नेटवर्क और ट्रेडिंग जोड़ी चुनें</p></figcaption></figure>
 
 ### 3. फ़ीस और कीमत रेंज चुनें
 
 एसेट के प्रकार के हिसाब से फ़ीस दर चुनें और कीमत रेंज सेट करें।
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>फ़ीस और रेंज चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>फ़ीस और रेंज चुनें</p></figcaption></figure>
 
 ### 4. लिक्विडिटी की मात्रा भरें और अप्रूवल दें
 
 दोनों तरफ़ की मात्रा भरें और पेज के निर्देश के हिसाब से अप्रूवल पूरा करें।
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>मात्रा भरें और अप्रूवल दें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>मात्रा भरें और अप्रूवल दें</p></figcaption></figure>
 
 ### 5. प्रीव्यू देखें और पुष्टि करें
 
 `Preview` पर क्लिक करके ब्यौरा देखें।
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>प्रीव्यू</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>प्रीव्यू</p></figcaption></figure>
 
 पुष्टि करने के बाद `Add Liquidity` पर क्लिक करें और वॉलेट में ट्रांज़ैक्शन की पुष्टि करें। काम पूरा होने पर LP टोकन वॉलेट में आ जाते हैं।
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>लिक्विडिटी जोड़ें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>लिक्विडिटी जोड़ें</p></figcaption></figure>
 
 ### 6. लिक्विडिटी हटाएँ
 
 `Pools` → `My Positions` पर क्लिक करें, अपनी पोज़िशन ढूँढ़ें और उसे खोलें।
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>मेरी पोज़िशन</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>मेरी पोज़िशन</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>पोज़िशन का ब्यौरा</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>पोज़िशन का ब्यौरा</p></figcaption></figure>
 
 `Decrease Liquidity` पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>लिक्विडिटी कम करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>लिक्विडिटी कम करें</p></figcaption></figure>
 
 निकालने की मात्रा भरें, `Remove` पर क्लिक करें और वॉलेट में पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>निकालने की पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>निकालने की पुष्टि करें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

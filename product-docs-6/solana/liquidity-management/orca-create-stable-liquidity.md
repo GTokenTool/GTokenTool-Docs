@@ -22,7 +22,7 @@ description: "Выберите Orca на общей странице созда�
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca без подключения"><figcaption><p>Создание пула ликвидности · Orca (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca без подключения"><figcaption><p>Создание пула ликвидности · Orca (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите вкладку платформы «Orca»
 

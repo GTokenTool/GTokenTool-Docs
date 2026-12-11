@@ -26,9 +26,9 @@ description: "اقفل رموز LP (سند السيولة) في DEX، فأعلن
 
 وإذا دخلت من مدخل السيولة في لوحة تحكم العملة، فستمتلئ الصفحة تلقائيًا بعنوان رموز LP الخاصة بالمجمع الحالي، ويمكنك الانتقال مباشرة إلى الخطوة 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>اختيار زوج التداول واستخراج عنوان رموز LP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>اختيار زوج التداول واستخراج عنوان رموز LP</p></figcaption></figure>
 
 ### 2. استخرج عنوان رموز LP
 
@@ -44,7 +44,7 @@ description: "اقفل رموز LP (سند السيولة) في DEX، فأعلن
 * **وقت فك القفل**: يجب أن يكون وقتًا في المستقبل.
 * **اسم القفل**: يُكتب في العقد، ويمكن تركه فارغًا، مثل «قفل السيولة لمدة سنتين».
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>اختيار الزوج واستخراج عنوان LP وإدخال معاملات القفل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>اختيار الزوج واستخراج عنوان LP وإدخال معاملات القفل</p></figcaption></figure>
 
 ### 4. أرسل
 
@@ -52,7 +52,7 @@ description: "اقفل رموز LP (سند السيولة) في DEX، فأعلن
 
 اضغط `تأكيد قفل السيولة` وأكمل الموافقة ومعاملة القفل في المحفظة. بعد النجاح يمكنك رؤية قفل LP هذا في [سجلات القفل](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>بعد المراجعة اضغط «إرسال» وأكمل الموافقة والقفل في المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>بعد المراجعة اضغط «إرسال» وأكمل الموافقة والقفل في المحفظة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 
@@ -61,7 +61,7 @@ description: "اقفل رموز LP (سند السيولة) في DEX، فأعلن
 * قبل الاستحقاق يمكنك `زيادة مدة القفل` أو `زيادة الكمية المقفلة`؛ والعقد لا يدعم تخفيض الكمية المقفلة.
 * القفل لا يؤثر على التداول، فيمكن للمستخدمين الشراء والبيع بشكل طبيعي، لكن لا يمكن سحب سيولة المجمع قبل فك القفل.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>بعد الإنشاء يظهر القفل في «سجلات القفل»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>بعد الإنشاء يظهر القفل في «سجلات القفل»</p></figcaption></figure>
 
 ## الأسئلة الشائعة
 

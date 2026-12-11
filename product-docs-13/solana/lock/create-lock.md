@@ -29,7 +29,7 @@ GTokenTool का **लॉक बनाने** वाला टूल आपक
 
 ऊपर दाईं ओर भाषा और **Solana Mainnet** जाँचें, फिर «Connect» पर क्लिक करें।
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="लॉक बनाने का खाली फ़ॉर्म"><figcaption><p>लॉक बनाना (वॉलेट कनेक्ट नहीं / शुल्क: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="लॉक बनाने का खाली फ़ॉर्म"><figcaption><p>लॉक बनाना (वॉलेट कनेक्ट नहीं / शुल्क: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. टोकन या LP चुनें
 
@@ -55,7 +55,7 @@ GTokenTool का **लॉक बनाने** वाला टूल आपक
 
 पेज खोलें: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="लॉक प्रबंधन की खाली सूची"><figcaption><p>लॉक प्रबंधन (कृपया वॉलेट कनेक्ट करें / शुल्क: मुफ़्त)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="लॉक प्रबंधन की खाली सूची"><figcaption><p>लॉक प्रबंधन (कृपया वॉलेट कनेक्ट करें / शुल्क: मुफ़्त)</p></figcaption></figure>
 
 किसी दूसरे वॉलेट से वही रिकॉर्ड नहीं दिखेंगे। देखना और फ़िल्टर करना **मुफ़्त** है; स्थिति आम तौर पर लॉक हो रहा है / निकाला जा सकता है / निकाल लिया गया होती है।
 

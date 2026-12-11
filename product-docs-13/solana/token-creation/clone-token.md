@@ -28,13 +28,13 @@ GTokenTool का टोकन क्लोन टूल किसी मौज�
 
 पेज के ऊपर दाईं ओर से भाषा बदली जा सकती है। नेटवर्क नोड में **Main** चुनें, फिर वॉलेट कनेक्ट करें और वॉलेट में पुष्टि करें। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली काम करते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
 
 ### 2. जिस टोकन को क्लोन करना है उसका कॉन्ट्रैक्ट पता डालें
 
 इनपुट बॉक्स में क्लोन करने वाले टोकन का कॉन्ट्रैक्ट पता पेस्ट करें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>टोकन पता डालना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>टोकन पता डालना</p></figcaption></figure>
 
 अगर कॉन्ट्रैक्ट पता नहीं पता, तो उसे किसी तीसरे पक्ष के मार्केट प्लेटफ़ॉर्म या ब्लॉकचेन पर खोज सकते हैं। नीचे कुछ आम प्लेटफ़ॉर्म दिए हैं, जहाँ कॉन्ट्रैक्ट पता दिखता है:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 पता डालने के बाद टूल मूल टोकन की जानकारी पढ़कर फ़ॉर्म में अपने आप भर देता है — टोकन का पूरा नाम, सिंबल, प्रेसिज़न, कुल सप्लाई, विवरण और Logo। पहले पढ़ा गया नतीजा जाँचें कि यही वह टोकन है जिसे आप क्लोन करना चाहते हैं।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>टोकन की जानकारी देखना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>टोकन की जानकारी देखना</p></figcaption></figure>
 
 ### 4. क्लोन की जानकारी और अधिकार सेटिंग बदलें
 
@@ -66,7 +66,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 इसके बाद अधिकार सेटिंग में तय करें कि अपडेट, फ़्रीज़ और अतिरिक्त मिंट जैसे अधिकार छोड़ने हैं या नहीं। इन अधिकारों का मतलब सामान्य टोकन बनाने जैसा ही है; [Solana पर एक क्लिक में टोकन बनाने के ट्यूटोरियल](token-creation.md) का «एडवांस विकल्प सेट करें» सेक्शन देख सकते हैं।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>टोकन की जानकारी बदलना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>टोकन की जानकारी बदलना</p></figcaption></figure>
 
 ### 5. सबमिट करके क्लोन पूरा करें
 

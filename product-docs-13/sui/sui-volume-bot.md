@@ -28,19 +28,19 @@ GTokenTool का Sui मार्केट कैप बॉट बैच वॉ
 
 पेज खुलने पर ऊपर दाईं ओर नेटवर्क «मेननेट» होने की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें; Sui Wallet (Slush) इस्तेमाल करना बेहतर है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. टोकन जोड़ी चुनें
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="टोकन जोड़ी"><figcaption><p>टोकन जोड़ी: बेस टोकन और टारगेट टोकन</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="टोकन जोड़ी"><figcaption><p>टोकन जोड़ी: बेस टोकन और टारगेट टोकन</p></figcaption></figure>
 
 **बेस टोकन (वैल्यू टोकन):** बेस टोकन वाले हिस्से पर क्लिक करें और खुलने वाली विंडो में SUI, USDC या USDT चुनें:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="बेस टोकन चुनना"><figcaption><p>बेस टोकन: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="बेस टोकन चुनना"><figcaption><p>बेस टोकन: SUI / USDC / USDT</p></figcaption></figure>
 
 **टारगेट टोकन:** टारगेट टोकन वाले हिस्से पर क्लिक करें और खुलने वाली विंडो में Sui टोकन का पूरा टाइप डालें (फ़ॉर्मैट `0x…::module::SYMBOL`, जैसे `0x0eab…369c::echo::ECHO`), खोजें और चुनें। ऑन-चेन टोकन खोजने के लिए पहले वॉलेट कनेक्ट करना ज़रूरी है।
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="टारगेट टोकन चुनना"><figcaption><p>टारगेट टोकन: पूरा टोकन टाइप डालकर खोजें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="टारगेट टोकन चुनना"><figcaption><p>टारगेट टोकन: पूरा टोकन टाइप डालकर खोजें</p></figcaption></figure>
 
 ### 3. मोड चुनें और पैरामीटर सेट करें
 
@@ -48,9 +48,9 @@ GTokenTool का Sui मार्केट कैप बॉट बैच वॉ
 * **बेचें (डंप):** टारगेट कीमत मौजूदा कीमत से नीचे होनी चाहिए; राशि बेचने वाले टोकन की संख्या है।
 * **वॉल्यूम बनाएँ:** बेतरतीब खरीद और बिक्री; खरीद/बिक्री की संभावना, राशि और न्यूनतम सीमा सेट की जा सकती है।
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="बिक्री मोड के पैरामीटर"><figcaption><p>बेचें (डंप) मोड के पैरामीटर</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="बिक्री मोड के पैरामीटर"><figcaption><p>बेचें (डंप) मोड के पैरामीटर</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="वॉल्यूम मोड के पैरामीटर"><figcaption><p>वॉल्यूम बनाने वाले मोड के पैरामीटर</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="वॉल्यूम मोड के पैरामीटर"><figcaption><p>वॉल्यूम बनाने वाले मोड के पैरामीटर</p></figcaption></figure>
 
 निष्पादन के पैरामीटर:
 
@@ -68,13 +68,13 @@ GTokenTool का Sui मार्केट कैप बॉट बैच वॉ
 * आयात के बाद «वॉलेट रीफ़्रेश करें» से बैलेंस अपडेट करें, «सभी हटाएँ» से साफ़ करें;
 * ट्रेडिंग में सिर्फ़ टिक किए गए वॉलेट हिस्सा लेते हैं।
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="बॉट वॉलेट"><figcaption><p>बॉट वॉलेट: वॉलेट आयात करें और ट्रेडिंग के लिए टिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="बॉट वॉलेट"><figcaption><p>बॉट वॉलेट: वॉलेट आयात करें और ट्रेडिंग के लिए टिक करें</p></figcaption></figure>
 
 ### 5. चलाना शुरू करें
 
 «मार्केट कैप बॉट» टैब पर लौटें, वॉलेट टिक करें और «शुरू करें» पर क्लिक करें; रन लॉग रीयल-टाइम में दिखता रहता है। रोकने के लिए «रोकें» पर क्लिक करें। हर रन का एक रिकॉर्ड सेव होता है।
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="रन लॉग"><figcaption><p>रन लॉग: शुरू / रोकें, लॉग और मौजूदा कीमत</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="रन लॉग"><figcaption><p>रन लॉग: शुरू / रोकें, लॉग और मौजूदा कीमत</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

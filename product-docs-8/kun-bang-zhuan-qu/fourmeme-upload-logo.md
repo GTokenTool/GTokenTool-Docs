@@ -31,7 +31,7 @@ Ouvrez l’[Espace Four](https://www.gtokentool.com/bundle) et, dans « Informat
 
 Une fois l’aperçu affiché correctement à gauche, renseignez le nom, le symbole et la description du token, puis suivez le [guide FOUR : créer un token et acheter en groupe](four-create-and-buy.md) pour terminer la création.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Coller le lien d’image static.four.meme dans le champ Logo URL de l’Espace Four</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Coller le lien d’image static.four.meme dans le champ Logo URL de l’Espace Four</p></figcaption></figure>
 
 ## Résultat et points importants
 

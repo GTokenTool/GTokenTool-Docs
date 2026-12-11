@@ -22,7 +22,7 @@ Proje ekipleri bunu genellikle deflasyon planlarını uygulamak veya yakma etkin
 
 Sağ üstten cüzdanı bağla’ya tıklayın, Phantom cüzdanını seçin ve ağ düğümü olarak **Main** (ana ağ) seçin. Aşağıdaki ekran görüntüsü test ağıyla alınmıştır; gerçek işlemde Main’i seçin.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
 
 ### 2. Yakılacak tokenı girin
 

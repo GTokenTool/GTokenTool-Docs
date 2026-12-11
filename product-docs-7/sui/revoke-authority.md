@@ -26,7 +26,7 @@ description: "التخلي عن الصلاحيات على سلسلة Sui: إلغ
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة»، ويُفضّل استخدام Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. ابحث عن العملة أو اخترها
 
@@ -43,7 +43,7 @@ description: "التخلي عن الصلاحيات على سلسلة Sui: إلغ
 
 حدد ما تحتاجه، وبعد المراجعة اضغط «التخلي عن الصلاحيات المحددة». وتنبّهك الصفحة: «هذه العملية غير قابلة للتراجع، فلا تتخلَّ إلا عن الصلاحيات التي لا تحتاجها قطعًا».
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
 
 ### 4. أكد في المحفظة
 

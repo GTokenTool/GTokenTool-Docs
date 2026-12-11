@@ -16,7 +16,7 @@ description: "فتح الكود لعملة على X Layer عبر مستكشف OK
 
 وبعد الدخول اختر سلسلة X Layer واربط المحفظة.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>ربط المحفظة واختيار سلسلة X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>ربط المحفظة واختيار سلسلة X Layer</p></figcaption></figure>
 
 ### **2. اختر العملة وادخل لوحة التحكم**
 
@@ -36,7 +36,7 @@ description: "فتح الكود لعملة على X Layer عبر مستكشف OK
 
 بعد الإدخال اضغط «`التالي`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>إدخال المعاملات المطلوبة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>إدخال المعاملات المطلوبة</p></figcaption></figure>
 
 ### 7. اختر المعاملات المقابلة
 
@@ -50,7 +50,7 @@ description: "فتح الكود لعملة على X Layer عبر مستكشف OK
 
 **إصدار الجهاز الوهمي:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>اختيار المعاملات المقابلة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>اختيار المعاملات المقابلة</p></figcaption></figure>
 
 ### 8. انسخ الكود المصدري
 
@@ -60,11 +60,11 @@ description: "فتح الكود لعملة على X Layer عبر مستكشف OK
 
 بعد النسخ الصقه في صفحة فتح الكود.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>لصق كود العقد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>لصق كود العقد</p></figcaption></figure>
 
 ### 9. اضغط «إرسال»
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>اضغط «إرسال»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>اضغط «إرسال»</p></figcaption></figure>
 
 انتظر قليلًا ليُفتح الكود بنجاح.
 
@@ -72,7 +72,7 @@ description: "فتح الكود لعملة على X Layer عبر مستكشف OK
 
 اضغط عنوان العقد ثم «`العقد`»، وتجد أن كود العقد مفتوح.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>كود العقد موثّق</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>كود العقد موثّق</p></figcaption></figure>
 
 ## تواصل مع GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

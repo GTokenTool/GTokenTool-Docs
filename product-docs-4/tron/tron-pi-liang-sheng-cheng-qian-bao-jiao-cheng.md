@@ -23,7 +23,7 @@ Abre [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com/wallet).
 
 La página no requiere conectar monedero; basta con indicar la cantidad.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Generar monederos en lote"><figcaption><p>Generación de monederos en lote</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Generar monederos en lote"><figcaption><p>Generación de monederos en lote</p></figcaption></figure>
 
 ### 2. Indica la cantidad
 
@@ -33,7 +33,7 @@ En «Cantidad de monederos» escribe cuántos quieres; no hay tope por generaci�
 
 Pulsa «Generar» y el par de claves se crea en la página con números aleatorios locales, por la misma ruta secp256k1 que usa TronWeb, sin subir nada al servidor. Durante el proceso se muestra «Generando… x / total» y una barra de progreso; si son muchos, puedes pulsar «Detener» y los ya generados se conservan. Al terminar, la tabla lista la dirección y la clave de cada monedero.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Resultado"><figcaption><p>Resultado (las claves están ocultas)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Resultado"><figcaption><p>Resultado (las claves están ocultas)</p></figcaption></figure>
 
 ### 4. Exporta o copia
 

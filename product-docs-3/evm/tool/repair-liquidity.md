@@ -20,19 +20,19 @@ Pilih `Factory V2` dan `Mata uang (sisi lain pool)` lebih dulu, lalu isi alamat 
 
 Dua kolom `Cadangan target` diisi **total akhir** pool, bukan jumlah yang ditambahkan kali ini; "Saat ini …" di bawah kotak input adalah cadangan on-chain yang ada. Setelah diisi, klik `Baca pool dan hitung selisih` — langkah ini harus diklik lagi agar "Rincian perhitungan" di bawah menyegarkan sesuai target baru.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Pilih factory dan mata uang, isi total cadangan target</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Pilih factory dan mata uang, isi total cadangan target</p></figcaption></figure>
 
 ### 2. Periksa rincian perhitungan
 
 "Rincian perhitungan" mengunci selisih di sini: alamat pasangan, cadangan saat ini, cadangan target, jumlah yang perlu ditambah kali ini, perkiraan LP yang diperoleh, dan harga (harga tidak berubah jika rasio target dan saat ini hampir sama). Selisih berasal dari `calculateTokenAmount` on-chain; halaman juga menghitung sekali secara lokal sebagai pembanding, dan jika keduanya berbeda halaman akan meminta Anda memeriksa dulu dan tidak melanjutkan.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Ringkasan cadangan saat ini, target, dan tambahan kali ini</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Ringkasan cadangan saat ini, target, dan tambahan kali ini</p></figcaption></figure>
 
 ### 3. Eksekusi perbaikan likuiditas
 
 Kartu "Eksekusi" menampilkan saldo kedua sisi; baris yang saldonya kurang ditandai merah. Klik `Eksekusi perbaikan likuiditas`, lalu ikuti progresnya: langkah 1 otorisasi token ke kontrak perbaikan, jika sisi lain juga token langkah 2 otorisasi mata uang, terakhir kirim transaksi perbaikan likuiditas. Sisi koin native dibayar dengan `msg.value`, tanpa otorisasi.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Saldo kurang ditandai merah agar tidak gagal setelah diklik</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Saldo kurang ditandai merah agar tidak gagal setelah diklik</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -28,13 +28,13 @@ description: "أدخل عنوان عقد عملة موجودة ليُقرأ تل
 
 يمكنك تبديل اللغة في أعلى يمين الصفحة. اختر عقدة شبكة **Main**، ثم اضغط ربط المحفظة وأكّد داخل المحفظة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند التنفيذ الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
 
 ### 2. أدخل عنوان عقد العملة التي تريد استنساخها
 
 الصق عنوان عقد العملة المطلوب استنساخها في حقل الإدخال.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>أدخل عنوان العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>أدخل عنوان العملة</p></figcaption></figure>
 
 إن لم تكن تعرف عنوان العقد بعد، فيمكنك إيجاده في منصات أسعار خارجية أو على الشبكة. وفيما يلي موضع عنوان العقد في بعض المنصات الشائعة:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 بعد إدخال العنوان تقرأ الأداة بيانات العملة الأصلية وتملأ النموذج تلقائيًا، بما في ذلك الاسم الكامل والرمز والفواصل وإجمالي العرض والوصف والشعار. راجع النتيجة أولًا وتأكد من أنها العملة التي تريد استنساخها.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>راجع بيانات العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>راجع بيانات العملة</p></figcaption></figure>
 
 ### 4. عدّل بيانات النسخة وإعدادات الصلاحيات
 
@@ -66,7 +66,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 ثم قرر في إعدادات الصلاحيات ما إذا كنت ستتنازل عن صلاحيات التحديث والتجميد والسك وغيرها. ومعاني الصلاحيات هي نفسها في الإصدار العادي، ويمكنك الرجوع إلى «إعداد الخيارات المتقدمة» في [إنشاء عملة على Solana بنقرة واحدة](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>عدّل بيانات العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>عدّل بيانات العملة</p></figcaption></figure>
 
 ### 5. أرسل الطلب لإتمام الاستنساخ
 

@@ -32,7 +32,7 @@ Volume-бот: [https://robotv2.gtokentool.com/#/marketbot](https://robotv2.gtok
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Подключение кошелька</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Выбор сети</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Выбор сети</p></figcaption></figure>
 
 ### 2. Базовая настройка
 
@@ -60,7 +60,7 @@ Volume-бот: [https://robotv2.gtokentool.com/#/marketbot](https://robotv2.gtok
 
 Если используете одновременную торговлю кошельками, сначала нажмите «`Одобрить`», а затем «`Купить в один клик`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Параметры режима пампа</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Параметры режима пампа</p></figcaption></figure>
 
 #### Режим дампа:
 
@@ -74,7 +74,7 @@ Volume-бот: [https://robotv2.gtokentool.com/#/marketbot](https://robotv2.gtok
 
 Если используете одновременную торговлю кошельками, сначала нажмите «`Одобрить`», а затем «`Продать в один клик`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Параметры режима дампа</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Параметры режима дампа</p></figcaption></figure>
 
 #### Режим накрутки объёма:
 
@@ -89,7 +89,7 @@ Volume-бот: [https://robotv2.gtokentool.com/#/marketbot](https://robotv2.gtok
 * **Порядок кошельков:** по порядку, случайно
 * **gasLimit**_\_**gasPrice**_\_**одновременная торговля кошельками:** несколько кошельков покупают и продают одновременно (<mark style="color:purple;">в режиме накрутки объёма не поддерживается</mark>), число выполнений настраивается (по умолчанию одно)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Параметры режима накрутки объёма</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Параметры режима накрутки объёма</p></figcaption></figure>
 
 #### Режим торговли на колебаниях:
 
@@ -103,7 +103,7 @@ Volume-бот: [https://robotv2.gtokentool.com/#/marketbot](https://robotv2.gtok
 * **Порядок кошельков:** по порядку, случайно
 * **gasLimit**_\_**gasPrice**_\_**одновременная торговля кошельками:** несколько кошельков покупают и продают одновременно (<mark style="color:purple;">в режиме торговли на колебаниях не поддерживается</mark>), число выполнений настраивается (по умолчанию одно)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Параметры режима торговли на колебаниях</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Параметры режима торговли на колебаниях</p></figcaption></figure>
 
 ### 4. Импортируйте кошельки
 

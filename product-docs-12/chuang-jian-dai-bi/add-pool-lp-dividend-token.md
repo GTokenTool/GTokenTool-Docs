@@ -22,15 +22,15 @@ Het dividend gaat alleen naar LP's, dus er moet eerst liquiditeit zijn. Met «Mi
 
 Open de aanmaakpagina [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), kies in het netwerkmenu bovenaan een netwerk en klik rechtsboven op «Wallet verbinden». Kies **Injected** (een wallet als browserextensie, zoals MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Kies pool toevoegen (LP-dividend) en vul de basisgegevens in
 
 Klik in «Tokentype kiezen» op **Pool toevoegen (LP-dividendtoken)** en vul de tokennaam, het symbool, de decimalen, de totale voorraad en het adres van het marketingwallet in.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Kies pool toevoegen (LP-dividend) en vul de basisgegevens in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Kies pool toevoegen (LP-dividend) en vul de basisgegevens in</p></figcaption></figure>
 
 ### 3. Vul het handelspaar en de dividendinstellingen in
 
@@ -38,13 +38,13 @@ Vul de «Minimale liquiditeitsinleg» in als het bedrag van de pairmunt dat daad
 
 Kies daarna de exchange/route, het pooltoken en het dividendtoken. Zet «Aan- en verkoopkosten» aan en stel de tarieven voor kopen en verkopen plus het LP-dividendaandeel in.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Vul de minimale liquiditeitsinleg in en kies het handelspaar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Vul de minimale liquiditeitsinleg in en kies het handelspaar</p></figcaption></figure>
 
 ### 4. Controleer de kosten en deploy
 
 Controleer dat «Servicekosten voor deze deployment» **0.05 BNB** zijn; de netwerkkosten van je wallet komen erbij. Klik op «Token maken», controleer in je wallet netwerk, platformkosten en gas, en wacht na het bevestigen tot de transactie on-chain staat.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
 
 ### 5. Na de deployment
 

@@ -24,14 +24,14 @@ description: "TON में बैच ट्रांसफ़र के पू�
 
 बैच सेंड पेज खोलें [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें, Tonkeeper चुनें और कनेक्शन की पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. भेजने की चीज़ चुनें
 
 * **TON मूल करेंसी** भेजनी है: टोकन का पता खाली छोड़ दें।
 * **दूसरा टोकन (Jetton)** भेजना है: टोकन का मास्टर कॉन्ट्रैक्ट पता भरें; पेज अपने आप नाम, सिंबल और डेसिमल पढ़ लेता है।
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>टोकन का पता खाली रहने पर TON मूल करेंसी भेजी जाती है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>टोकन का पता खाली रहने पर TON मूल करेंसी भेजी जाती है</p></figcaption></figure>
 
 ### 3. प्राप्तकर्ता के पते भरें
 
@@ -52,7 +52,7 @@ description: "TON में बैच ट्रांसफ़र के पू�
 
 दोनों कॉलम के ऊपर मान्य पंक्तियों की संख्या दिखती है; ग़लत फ़ॉर्मैट वाले पते और जिन पंक्तियों में राशि नहीं भरी, लाल दिखते हैं — पहले उन्हें ठीक करें, फिर आगे बढ़ें।
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>पता और राशि पंक्ति-दर-पंक्ति; नीचे जोड़ियों का प्रीव्यू दिखता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>पता और राशि पंक्ति-दर-पंक्ति; नीचे जोड़ियों का प्रीव्यू दिखता है</p></figcaption></figure>
 
 ### 5. प्रीव्यू जाँचें और भेजें
 

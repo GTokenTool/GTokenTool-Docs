@@ -25,13 +25,13 @@ Het genereren gebeurt volledig lokaal in de browser, zonder server en zonder kos
 
 Open: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Pagina voor bulkwallet-aanmaak"><figcaption><p>Pagina voor bulkwallet-aanmaak: vul een aantal in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Pagina voor bulkwallet-aanmaak"><figcaption><p>Pagina voor bulkwallet-aanmaak: vul een aantal in</p></figcaption></figure>
 
 ### 2. Vul het aantal in en genereer de wallets
 
 Vul in hoeveel wallets je wilt maken en klik op «Wallets genereren». De browser maakt lokaal adressen en privésleutels aan en toont ze in de tabel eronder.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Resultaat van het genereren"><figcaption><p>Wallets genereren: lijst met adressen en privésleutels</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Resultaat van het genereren"><figcaption><p>Wallets genereren: lijst met adressen en privésleutels</p></figcaption></figure>
 
 ### 3. Exporteer naar Excel en maak een back-up
 

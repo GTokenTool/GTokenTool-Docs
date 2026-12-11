@@ -18,7 +18,7 @@ Tonkeeper adalah salah satu dompet paling umum di ekosistem TON, mendukung ekste
 
 Buka tautan toko di atas, klik "Tambahkan ke Chrome".
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Muncul popup; klik "Tambahkan ekstensi".
 

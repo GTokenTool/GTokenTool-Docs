@@ -19,7 +19,7 @@ description: "Позиции в концентрированной ликвид�
 
 Нажмите «Пулы» → «+ Новая позиция» и выберите два токена.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Создаём позицию V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Создаём позицию V3</p></figcaption></figure>
 
 ### 2. Выберите ставку комиссии
 
@@ -29,35 +29,35 @@ description: "Позиции в концентрированной ликвид�
 
 Min Price — минимальная цена, Max Price — максимальная, Current Price — текущая цена сделки. Чем уже диапазон, тем эффективнее используется капитал, но тем быстрее цена выйдет за его пределы и комиссии перестанут начисляться.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Задаём ценовой диапазон</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Задаём ценовой диапазон</p></figcaption></figure>
 
 ### 4. Введите суммы и одобрите токены
 
 Для первого предоставления ликвидности в каком-либо токене нужно сначала дать одобрение. На примере USDT: нажмите «Approve USDT», а после успешного одобрения — «Add».
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Одобряем токены и вводим суммы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Одобряем токены и вводим суммы</p></figcaption></figure>
 
 ### 5. Подтвердите добавление
 
 Ещё раз нажмите «Add» для подтверждения и дождитесь подтверждения транзакции в сети. После успеха позиция появится на странице пулов.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Подтверждаем добавление ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Подтверждаем добавление ликвидности</p></figcaption></figure>
 
 ### 6. Посмотрите NFT позиции
 
 Нажмите «In range», чтобы увидеть NFT, которая представляет эту позицию. На ней указаны пара, ставка комиссии, ID и ценовой диапазон.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>NFT позиции V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>NFT позиции V3</p></figcaption></figure>
 
 ### 7. Выведите ликвидность
 
 На странице пулов нажмите «Remove Liquidity» и введите сумму вывода; чтобы вывести всё, нажмите `Max`, затем «Remove».
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Вывод ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Вывод ликвидности</p></figcaption></figure>
 
 Подтвердите ещё раз и дождитесь подтверждения в сети. После вывода NFT позиции сохраняется, но в Uniswap отображается как Inactive (неактивная).
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Подтверждаем вывод</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Подтверждаем вывод</p></figcaption></figure>
 
 ## Результат и важные замечания
 

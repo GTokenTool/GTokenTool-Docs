@@ -19,13 +19,13 @@ Bu özellik ücretsizdir ve cüzdan bağlamanız gerekmez. Analiz sonuçları ya
 
 GTokenTool Solana araçlarında “Sözleşme güvenlik analizi”ni açın (sağdaki token yönetimi menüsünde “Sözleşme güvenlik riski”). Sayfanın sağ üstündeki ağın **Solana Mainnet** (ana ağ) olduğunu doğrulayın. Bu özellik cüzdan bağlamadan da kullanılabilir.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Doğru ağı seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Doğru ağı seçme</p></figcaption></figure>
 
 ### 2. Token adresini girin, “Analiz et”e tıklayın
 
 “Token adresi” kutusuna kontrol edilecek tokenın sözleşme adresini yapıştırın, ardından “Analiz et”e tıklayın.
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Token girin, analiz edin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Token girin, analiz edin</p></figcaption></figure>
 
 ### 3. Temel bilgileri ve risk analizini görüntüleyin
 
@@ -41,7 +41,7 @@ Analiz tamamlandığında sayfa sırasıyla şunları gösterir:
 * **Meta veriler değiştirilebilir**: Meta veriler hâlâ değiştirilebildiği için ad, sembol veya simge sonradan değiştirilebilir.
 * **En büyük 10 sahibin payı**: En büyük 10 sahip adresinin toplam payı. Oran yüksekse yoğunlaşma fazladır ve büyük satışlar fiyatı kolayca düşürebilir.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Temel bilgiler ve risk analizi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Temel bilgiler ve risk analizi</p></figcaption></figure>
 
 ### 4. Likidite havuzlarını ve sahiplik dağılımını görüntüleyin
 
@@ -51,7 +51,7 @@ Aşağı kaydırmaya devam edin:
 
 **Sahiplik dağılımı**: Sahip adresi sayısını, en büyük 10 sahibin payını ve en büyük 10 sahip adresinin sırasını, adresini, payını ve token miktarını gösterir.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Likidite havuzları ve sahiplik dağılımı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Likidite havuzları ve sahiplik dağılımı</p></figcaption></figure>
 
 ## Sonuç nasıl okunur
 

@@ -19,19 +19,19 @@ De **tool om houdersadressen in bulk toe te voegen van GTokenTool** is gemaakt o
 
 Open [houdersadressen toevoegen](https://gtokentool.com/increaseAddr?chainId=56), verbind je wallet en controleer het netwerk.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Token en aantallen invullen
 
 Vul het tokenadres, het aantal per adres en het aantal adressen in; per transactie gaan er maximaal 200 adressen en daarboven splitst de tool automatisch.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Token, aantal per adres en het totale aantal adressen invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Token, aantal per adres en het totale aantal adressen invullen</p></figcaption></figure>
 
 ### 3. Servicekosten controleren en versturen
 
 De servicekosten worden per batch gerekend; controleer ze, klik op versturen en bevestig in je wallet.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Servicekosten controleren en versturen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Servicekosten controleren en versturen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

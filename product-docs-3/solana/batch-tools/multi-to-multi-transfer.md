@@ -36,7 +36,7 @@ Pilih **Solana Mainnet** di kanan atas. Di "Persiapan" isi:
 
 Setelah memastikan jumlah baris sama dan alamat benar, klik "Berikutnya". Di bawah halaman tampil biaya sekitar **0,001 SOL** (per pasangan).
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Langkah persiapan transfer banyak ke banyak"><figcaption><p>Transfer banyak ke banyak · langkah 1 persiapan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Langkah persiapan transfer banyak ke banyak"><figcaption><p>Transfer banyak ke banyak · langkah 1 persiapan</p></figcaption></figure>
 
 ### 2. "Konfirmasi": atur jumlah dan interval
 

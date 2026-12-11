@@ -35,7 +35,7 @@ Bei falschem DEX lässt sich kein Kurs lesen.
 
 Öffne [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) und prüfe, dass oben rechts **BNB Chain** steht. Die Seite braucht keine Wallet-Verbindung.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
 
 Klicke unter „DEX-Auswahl“ die passende Stufe an: FOUR.MEME, SWAP(V2) oder SWAP(V3).
 

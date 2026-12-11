@@ -21,9 +21,9 @@ Uniswap, Ethereum’da en çok kullanılan merkeziyetsiz borsadır. Bu rehberde 
 
 Sayfa açıldıktan sonra sağ üstten cüzdanı bağlayın.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Uniswap’ı açın</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Uniswap’ı açın</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
 
 ### 2. V2’yi seçin
 
@@ -41,7 +41,7 @@ Sayfadaki yönlendirmeye göre iki tokenın miktarını girin; sistem mevcut hav
 
 «Gözden geçir» düğmesine tıklayın, her şey doğruysa «Oluştur» düğmesine basın ve son olarak işlemi cüzdanda onaylayın.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>Miktarları girin</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Miktarları girin</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Cüzdan onayı</p></figcaption></figure>
 

@@ -8,33 +8,33 @@
 
 1. اضغط «Earn» ثم «Liquidity Pools» للدخول إلى صفحة مجمعات السيولة واختر «V3»، ثم اضغط زر «Add Liquidity» في الصفحة أو زر «Deposit» بجانب المجمع في القائمة.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-20-17.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v3.png" alt=""><figcaption></figcaption></figure>
 
 2. بعد الضغط على «Add Liquidity» أو «Deposit» تنتقل إلى صفحة إضافة السيولة. هنا لا يمكن تعديل مستوى الرسوم ولا نطاق السعر، ويكفي إدخال كمية العملة التي تريد إضافتها ثم الضغط على «Supply».
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-21-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. بعد تأكيد التزويد والتوقيع تُضاف السيولة إلى المجمع، وتظهر نافذة «Add Liquidity Completed». وبعد نجاح العملية ستجد في صفحة تفاصيل المجمع أن قيمة السيولة المضافة وكمية العملات قد تحدّثت.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-22-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-preview.png" alt=""><figcaption></figcaption></figure>
 
 ### V1/V2 <a href="#v1-v2" id="v1-v2"></a>
 
 1. اضغط «Earn» ثم «Liquidity Pools» للدخول إلى صفحة مجمعات السيولة واختر «V1» أو «V2»، ثم اضغط زر «Add Liquidity» في الصفحة أو زر «Deposit» بجانب المجمع في القائمة.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-23-32.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-20.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v1.png" alt=""><figcaption></figcaption></figure>
 
 2. اختر العملتين اللتين تريد إضافة سيولة لهما (في V1 يجب أن تكون إحداهما TRX)، وأدخل الكمية، ثم اضغط «Supply».
 
 > ملاحظة: تحسب المنصة كمية العملة الثانية المطلوبة اعتمادًا على السعر النسبي للزوج في هذا المجمع.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-58.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. في نافذة تأكيد تزويد السيولة اضغط «Confirm Supply».
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-25-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-confirm.png" alt=""><figcaption></figcaption></figure>
 
 4. تعرض الصفحة رسالة بأن الإضافة بانتظار تأكيد محفظتك؛ اضغط «Accept» في نافذة طلب التوقيع من TronLink.
 

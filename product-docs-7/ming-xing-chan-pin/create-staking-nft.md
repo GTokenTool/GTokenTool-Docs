@@ -21,11 +21,11 @@ description: "أنشئ مجمع ستاكينغ NFT: يودع المستخدمو�
 
 افتح [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56)، واربط المحفظة واختر الشبكة.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>إدخال معاملات ستاكينغ NFT للتعدين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>إدخال معاملات ستاكينغ NFT للتعدين</p></figcaption></figure>
 
 ### 2. أدخل معاملات التعدين
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>إدخال عقد NFT وعملة المكافأة والمكافأة اليومية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>إدخال عقد NFT وعملة المكافأة والمكافأة اليومية</p></figcaption></figure>
 
 * **وقت البداية**: لا يبدأ احتساب الفائدة قبل حلوله.
 * **مدة التعدين (أيام)**: عدد الأيام التي يعمل فيها المجمع.
@@ -36,7 +36,7 @@ description: "أنشئ مجمع ستاكينغ NFT: يودع المستخدمو�
 
 ### 3. قيود اختيارية
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>ضبط فترة القفل والحد الأقصى لكل عنوان وغيرها من القيود الاختيارية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>ضبط فترة القفل والحد الأقصى لكل عنوان وغيرها من القيود الاختيارية</p></figcaption></figure>
 
 بعد تفعيل المفتاح المقابل يمكن ضبط:
 
@@ -50,7 +50,7 @@ description: "أنشئ مجمع ستاكينغ NFT: يودع المستخدمو�
 
 بعد التأكد من المعاملات اضغط `تأكيد إنشاء ستاكينغ NFT`، وأكمل في المحفظة موافقة عملة المكافأة ودفع رسوم النشر والغاز. وبعد نجاح النشر يظهر المجمع فورًا في [قائمة ستاكينغ NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>راجع الرسوم ثم أكّد إنشاء ستاكينغ NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>راجع الرسوم ثم أكّد إنشاء ستاكينغ NFT</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

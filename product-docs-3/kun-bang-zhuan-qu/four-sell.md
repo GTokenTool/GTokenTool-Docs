@@ -21,7 +21,7 @@ Buka `https://www.gtokentool.com/FourSell?chainId=56`, pastikan jaringan di kana
 
 Halaman ini **tidak memerlukan koneksi dompet**: dompet ditambahkan dengan impor private key atau pembuatan langsung, dan private key hanya dipakai di perangkat lokal.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Halaman jual sekali klik: pastikan BNB Chain di kanan atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Halaman jual sekali klik: pastikan BNB Chain di kanan atas</p></figcaption></figure>
 
 ### 2. Isi alamat token dan pilih FOUR.MEME
 
@@ -31,7 +31,7 @@ Lalu klik **FOUR.MEME** di "Pilihan DEX". Halaman akan memeriksa apakah token in
 
 Jika muncul "Token ini sudah graduate dari FOUR.MEME", pasar internal sudah ditutup — pilih **SWAP(V2)** atau **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Isi alamat token, pilih FOUR.MEME, dan pastikan pool tersedia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Isi alamat token, pilih FOUR.MEME, dan pastikan pool tersedia</p></figcaption></figure>
 
 ### 3. Atur slippage
 
@@ -48,7 +48,7 @@ Klik "Buat dompet" atau "Impor dompet" untuk membuka manajemen dompet.
 
 Setelah impor selesai, tutup popup dan dompet muncul di tabel. Setiap dompet harus menyisakan BNB untuk gas, disarankan minimal 0,001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Manajemen dompet: impor private key atau buat dompet baru</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Manajemen dompet: impor private key atau buat dompet baru</p></figcaption></figure>
 
 ### 5. Isi jumlah jual per baris
 
@@ -60,7 +60,7 @@ Di kolom "Jumlah jual (simbol token)", isi jumlah yang akan dijual untuk setiap 
 
 "Total jual" di atas tabel merangkum jumlah semua dompet; pastikan totalnya benar.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Tiga dompet mengisi jumlah jual masing-masing; biaya layanan bertingkat dirangkum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Tiga dompet mengisi jumlah jual masing-masing; biaya layanan bertingkat dirangkum</p></figcaption></figure>
 
 ### 6. Klik "Jual sekali klik"
 
@@ -74,7 +74,7 @@ Setelah klik, halaman menjalankan secara berurutan:
 
 Setelah berhasil, "Status" berubah menjadi **sudah on-chain**, dan di bawah tercantum setiap transaksi dalam batch (otorisasi dan penjualan setiap dompet, serta biaya layanan yang dibayar dompet pertama); setiap hash bisa dibuka lewat "Block explorer".
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Penjualan berhasil: otorisasi, penjualan, dan biaya layanan sudah dikemas on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Penjualan berhasil: otorisasi, penjualan, dan biaya layanan sudah dikemas on-chain</p></figcaption></figure>
 
 ## Hasil dan catatan
 

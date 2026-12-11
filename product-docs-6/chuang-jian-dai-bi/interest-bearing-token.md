@@ -22,15 +22,15 @@ description: "Токен со сложным процентом: баланс р
 
 Откройте страницу выпуска [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), выберите сеть в меню вверху, нажмите «Подключить кошелёк» в правом верхнем углу и выберите **Injected** (браузерное расширение, например MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
 
 ### 2. Выберите сложный процент и заполните основные данные
 
 В разделе «Выбрать тип токена» нажмите **Сложный процент** и заполните название токена, символ, точность, общий объём выпуска и адрес маркетингового кошелька.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Выбор сложного процента и заполнение основных данных</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Выбор сложного процента и заполнение основных данных</p></figcaption></figure>
 
 ### 3. Настройте сложный процент и комиссии
 
@@ -38,13 +38,13 @@ description: "Токен со сложным процентом: баланс р
 
 Затем при необходимости настройте налог на покупку и продажу, маркетинговый возврат и остальные параметры. Торговая логика у таких токенов сложнее, поэтому газ выше, чем у стандартного токена.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Настройка параметров начисления и комиссий</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Настройка параметров начисления и комиссий</p></figcaption></figure>
 
 ### 4. Проверьте комиссию и выполните деплой
 
 Убедитесь, что «Комиссия платформы за деплой» — **0.05 BNB**; комиссия сети считается отдельно. Нажмите «Создать токен», проверьте в кошельке сеть, комиссию платформы и газ, подтвердите транзакцию и дождитесь включения в блок.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
 
 ### 5. После деплоя
 

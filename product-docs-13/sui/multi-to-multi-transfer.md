@@ -27,7 +27,7 @@ GTokenTool बैच डिस्ट्रिब्यूशन का «कई 
 
 ऊपर दाईं ओर नेटवर्क «मेननेट» होने की पुष्टि करें; दाईं ओर «यह मॉड्यूल» से भी यहाँ आया जा सकता है। पेज «तैयारी → पुष्टि → बैच भेजें» — इन तीन चरणों में चलता है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. टोकन और राशि मोड चुनें
 
@@ -42,9 +42,9 @@ GTokenTool बैच डिस्ट्रिब्यूशन का «कई 
 * **भेजने वाले वॉलेट (प्राइवेट की)**: हर पंक्ति में एक प्राइवेट की पेस्ट करें, या फ़ाइल अपलोड करें; सिर्फ़ Ed25519 Sui प्राइवेट की समर्थित हैं;
 * **प्राप्तकर्ता पता**: हर पंक्ति में एक पता, या फ़ाइल अपलोड करें; डुप्लीकेट पते अपने आप हट जाते हैं।
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="कई से कई सेटिंग"><figcaption><p>राशि मोड, भेजने वाले वॉलेट और प्राप्तकर्ता पते</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="कई से कई सेटिंग"><figcaption><p>राशि मोड, भेजने वाले वॉलेट और प्राप्तकर्ता पते</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="संख्या और भेजना"><figcaption><p>प्रति प्राप्तकर्ता संख्या, बैलेंस जाँच और भेजने-पाने का मेल</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="संख्या और भेजना"><figcaption><p>प्रति प्राप्तकर्ता संख्या, बैलेंस जाँच और भेजने-पाने का मेल</p></figcaption></figure>
 
 ### 4. हर प्राप्तकर्ता पते की संख्या सेट करें
 

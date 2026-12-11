@@ -19,51 +19,51 @@ SushiSwap منصة لامركزية تعمل بآلية صانع السوق ال
 
 ادخل إلى [https://www.sushi.com/pools](https://www.sushi.com/pools)، واضغط `Create Position`، ثم اربط المحفظة.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>فتح مجمعات SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>فتح مجمعات SushiSwap</p></figcaption></figure>
 
 ### 2. اختر الشبكة والزوج
 
 تأكد من صحة الشبكة أعلى اليمين، ثم اختر العملتين اللتين ستضيف السيولة بهما.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>اختيار الشبكة والزوج</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>اختيار الشبكة والزوج</p></figcaption></figure>
 
 ### 3. اختر الرسوم ونطاق السعر
 
 اختر فئة الرسوم حسب نوع الأصل، واضبط نطاق السعر.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>اختيار الرسوم والنطاق</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>اختيار الرسوم والنطاق</p></figcaption></figure>
 
 ### 4. أدخل كمية السيولة ووافق
 
 املأ كمية كل من العملتين، وأكمل الموافقة كما تطلب الصفحة.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>إدخال الكمية والموافقة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>إدخال الكمية والموافقة</p></figcaption></figure>
 
 ### 5. راجع وأكّد
 
 اضغط `Preview` لعرض التفاصيل.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>معاينة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>معاينة</p></figcaption></figure>
 
 بعد المراجعة اضغط `Add Liquidity` وأكّد المعاملة في المحفظة. عند الانتهاء تصل رموز LP إلى محفظتك.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>إضافة السيولة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>إضافة السيولة</p></figcaption></figure>
 
 ### 6. سحب السيولة
 
 اضغط `Pools` ← `My Positions`، ثم اعثر على المركز وافتحه.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>مراكزي</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>مراكزي</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>تفاصيل المركز</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>تفاصيل المركز</p></figcaption></figure>
 
 اضغط `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>تقليل السيولة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>تقليل السيولة</p></figcaption></figure>
 
 املأ الكمية المراد سحبها، واضغط `Remove`، وأكّد في المحفظة.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>تأكيد السحب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>تأكيد السحب</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -35,7 +35,7 @@ La recolección no requiere conectar el monedero principal: los activos vienen d
 
 Al recolectar TRX, la comisión y el ancho de banda se descuentan del monedero de origen.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Configurar el destino"><figcaption><p>Indica la dirección y cuánto enviar por monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Configurar el destino"><figcaption><p>Indica la dirección y cuánto enviar por monedero</p></figcaption></figure>
 
 ### 3. Importa los monederos de origen
 
@@ -43,7 +43,7 @@ Pega las claves privadas en el cuadro, una por línea, o separadas por comas o e
 
 Las claves solo viven en la memoria de esta página para firmar en local: no se suben, no se guardan en el navegador y no se envían a ningún servidor. Usa solo monederos temporales, nunca la clave de tu monedero principal.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Importar los monederos"><figcaption><p>Una clave por línea; solo se firma en local</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Importar los monederos"><figcaption><p>Una clave por línea; solo se firma en local</p></figcaption></figure>
 
 ### 4. Revisa comisiones y direcciones anómalas
 
@@ -52,7 +52,7 @@ Las claves solo viven en la memoria de esta página para firmar en local: no se 
 
 Las direcciones sin saldo para la comisión se listan como anómalas y no se firman.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Revisar las comisiones"><figcaption><p>Revisa los 2 TRX por dirección y pulsa «Iniciar recolección»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Revisar las comisiones"><figcaption><p>Revisa los 2 TRX por dirección y pulsa «Iniciar recolección»</p></figcaption></figure>
 
 ### 5. Inicia la recolección
 

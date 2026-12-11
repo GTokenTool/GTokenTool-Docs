@@ -29,15 +29,15 @@ Er zijn twee manieren om deel te nemen: aan een **gewone launch** kan elke walle
 
 Open [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) en verbind rechtsboven je wallet. Het netwerk bovenin de pagina is de keten waarop je deployt; na een netwerkwissel veranderen servicekosten en beschikbare functies mee.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Vul de launchparameters in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Vul de launchparameters in</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Kies Binance AI-exclusief</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Kies Binance AI-exclusief</p></figcaption></figure>
 
 ### 2. Vul de launchparameters in
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Vul tokenadres, prijs per eenheid, tokens per eenheid en ontvangstadres in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Vul tokenadres, prijs per eenheid, tokens per eenheid en ontvangstadres in</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Gewone launch of Binance AI-exclusief</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Gewone launch of Binance AI-exclusief</p></figcaption></figure>
 
 Op BNB Chain vul je bijvoorbeeld in:
 
@@ -53,7 +53,7 @@ Met «Geavanceerd: totale mintlimiet en maximum per adres» kun je beperken:
 * **Totaal aantal eenheden**: hoeveel eenheden er in totaal gemint kunnen worden.
 * **Maximum per adres (eenheden)**: hoeveel eenheden één adres maximaal kan minten, om te voorkomen dat één adres alles opkoopt.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Stel het totaal en het maximum per adres in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Stel het totaal en het maximum per adres in</p></figcaption></figure>
 
 ### 4. Controleer de kosten en maak de launch
 
@@ -65,7 +65,7 @@ Onderaan de pagina staat:
 
 Klopt alles, klik dan op `Launch aanmaken` en betaal de deploymentkosten en de gas in je wallet. Na een geslaagde deployment is minten direct open.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Controleer de deploymentkosten, dien in en bevestig in je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Controleer de deploymentkosten, dien in en bevestig in je wallet</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 
@@ -73,11 +73,11 @@ Klopt alles, klik dan op `Launch aanmaken` en betaal de deploymentkosten en de g
 * In [Mijn launches](https://www.gtokentool.com/createInscription/list?chainId=56) zie je de verkoopvoortgang en kun je op elk moment `Minten sluiten` of `Minten openen`. Na sluiten worden geen nieuwe mints meer geaccepteerd; tokens die al zijn uitgegeven blijven gewoon geldig.
 * Alle projecten verschijnen in de [launchlijst](https://www.gtokentool.com/fwlist), waar gebruikers op tokenadres kunnen zoeken.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Beheer de mintstatus in «Mijn launches»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Beheer de mintstatus in «Mijn launches»</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>De launchlijst</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>De launchlijst</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>De launchdetailpagina zoals gebruikers die zien</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>De launchdetailpagina zoals gebruikers die zien</p></figcaption></figure>
 
 ## Veelgestelde vragen (FAQ)
 

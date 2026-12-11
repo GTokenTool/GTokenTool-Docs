@@ -19,37 +19,37 @@ Arbitrum is een Layer 2 op Ethereum en de gas is er lager dan op het mainnet. Un
 
 Open de [swap-pagina van Uniswap](https://app.uniswap.org/swap?chain=arbitrum), zet je wallet op Arbitrum, verbind de wallet en open daarna de V3-poolpagina.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Netwerk Arbitrum verbinden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Netwerk Arbitrum verbinden</p></figcaption></figure>
 
 ### 2. Nieuwe positie aanmaken
 
 Klik op «New Position» en kies de twee tokens waarvoor je liquiditeit wilt leveren.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Nieuwe positie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Nieuwe positie</p></figcaption></figure>
 
 ### 3. Prijsbereik invullen
 
 Stel Min Price en Max Price in. Hoe smaller het bereik, hoe efficiënter je kapitaal, maar hoe sneller de prijs eruit loopt.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Prijsbereik instellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Prijsbereik instellen</p></figcaption></figure>
 
 ### 4. Fee tier kiezen
 
 0.05% past bij stablecoinparen, 0.3% bij gangbare assets en 1% bij kleinere assets.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Fee kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Fee kiezen</p></figcaption></figure>
 
 ### 5. Aantallen aan beide kanten invoeren
 
 Vul de aantallen van beide tokens in volgens de aanwijzingen op de pagina en controleer de verhouding en de geschatte positiegegevens.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Aantallen invoeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Aantallen invoeren</p></figcaption></figure>
 
 ### 6. Goedkeuren en versturen
 
 De eerste keer dat je een token gebruikt, moet je goedkeuren; bevestig daarna het toevoegen in je wallet. Na afloop staat de NFT van je positie op de poolpagina.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Toevoegen bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Toevoegen bevestigen</p></figcaption></figure>
 
 Liquiditeit verwijderen doe je via het beheer van je positie op dezelfde poolpagina.
 

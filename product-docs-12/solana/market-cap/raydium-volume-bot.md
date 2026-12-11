@@ -28,9 +28,9 @@ Open de Raydium-ingang: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0
 
 Controleer dat links in de navigatie Raydium staat en rechts «Deze module · Raydium-zone», en dat «DEX-keuze» standaard op Raydium AMM staat. Klik rechtsboven op **Connect** en controleer dat het netwerk **Solana Mainnet** is en de taal Chinees. Alle screenshots in dit artikel tonen de lege staat zonder verbonden wallet.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Marktkapitalisatiebeheer via de Raydium-ingang, standaard DEX Raydium AMM"><figcaption><p>De paginatitel van de Raydium-ingang blijft marktkapitalisatiebeheer; de standaard DEX is Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Marktkapitalisatiebeheer via de Raydium-ingang, standaard DEX Raydium AMM"><figcaption><p>De paginatitel van de Raydium-ingang blijft marktkapitalisatiebeheer; de standaard DEX is Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Handelspaar, DEX-keuze staat standaard op Raydium AMM"><figcaption><p>Hetzelfde handelspaar-blok als bij de Jup-ingang, alleen staat de standaard DEX op Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Handelspaar, DEX-keuze staat standaard op Raydium AMM"><figcaption><p>Hetzelfde handelspaar-blok als bij de Jup-ingang, alleen staat de standaard DEX op Raydium AMM</p></figcaption></figure>
 
 Op de pagina staan geen RaydiumV2, RaydiumV3 of een aparte besturing voor «pooltype». Wil je binnen de Raydium-familie van pool wisselen, kies dan in «DEX-keuze» voor Raydium AMM, Raydium CPMM of Raydium CLMM. De volledige lijst met 11 opties, en het verschil tussen «Raydium Auto» in de uitleg op de pagina en het dropdownmenu, staan in [Volume bot voor Jupiter](jup-volume-bot.md).
 
@@ -42,7 +42,7 @@ Net als in de hoofdtutorial: kies in «Handelspaar» de doeltoken en de basistok
 
 De knoppen in «Uitvoeringslog» zijn dezelfde: «Start», «Stop», «Log wissen» en «Liquiditeitspool opzoeken», met rechts «Kosten: 0.001 SOL». Laat de pagina open staan nadat je op «Start» hebt geklikt en klik op «Stop» als je wilt stoppen. Dit artikel bevat geen screenshot van een resultaat en er is niet op «Liquiditeitspool opzoeken» of «Alles verkopen» geklikt.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Het uitvoeringslog van de Raydium-ingang is gelijk aan dat van de Jup-ingang; de kosten zijn 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Het uitvoeringslog van de Raydium-ingang is gelijk aan dat van de Jup-ingang; de kosten zijn 0.001 SOL</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

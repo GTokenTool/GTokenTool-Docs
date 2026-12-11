@@ -21,7 +21,7 @@ Platform hizmet ücreti **cüzdan işlemi başına 2 TON**'dur, zincir üstü ga
 
 Sayfayı açın: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Likidite oluşturma"><figcaption><p>Likidite oluşturma sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Likidite oluşturma"><figcaption><p>Likidite oluşturma sayfası</p></figcaption></figure>
 
 ### 2. Cüzdanı hazırlayın
 
@@ -30,13 +30,13 @@ Sayfayı açın: [https://ton.gtokentool.com/fluidity/create](https://ton.gtoken
 
 İçe aktarmadan sonra sayfa cüzdan adresini ve TON bakiyesini gösterir.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Cüzdanı hazırlama"><figcaption><p>Cüzdanı bağlayın veya aşağıda özel anahtar / kurtarma ifadesi içe aktarın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Cüzdanı hazırlama"><figcaption><p>Cüzdanı bağlayın veya aşağıda özel anahtar / kurtarma ifadesi içe aktarın</p></figcaption></figure>
 
 ### 3. DEX seçin
 
 "DEX seçimi" bölümünde **STON.fi**'yi onaylayın. Şu anda yalnızca STON.fi destekleniyor, diğer DEX’lerin entegrasyonu sürüyor.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="DEX seçimi"><figcaption><p>Kırmızı kutu: STON.fi’yi seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="DEX seçimi"><figcaption><p>Kırmızı kutu: STON.fi’yi seçin</p></figcaption></figure>
 
 ### 4. Token A ve Token B’yi ayarlayın
 
@@ -46,7 +46,7 @@ Sayfayı açın: [https://ton.gtokentool.com/fluidity/create](https://ton.gtoken
 
 İlk yatırımın oranı havuzun başlangıç fiyatıdır. Örneğin 100 TON ve 10,000 token koyarsanız başlangıç fiyatı 1 TON = 100 token olur.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B ayarlama"><figcaption><p>Kırmızı kutu: Token B’yi seçin, sonra iki taraftaki miktarları girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B ayarlama"><figcaption><p>Kırmızı kutu: Token B’yi seçin, sonra iki taraftaki miktarları girin</p></figcaption></figure>
 
 ### 5. Kayma ve ücretleri kontrol edin
 
@@ -54,13 +54,13 @@ Sayfayı açın: [https://ton.gtokentool.com/fluidity/create](https://ton.gtoken
 * **Hizmet ücreti**: Cüzdan işlemi başına 2 TON, ayrıca zincir üstü gas ödenir;
 * Cüzdandaki TON ve Jetton bakiyesinin yeterli olduğunu kontrol edin.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Kayma ve ücretler"><figcaption><p>Kırmızı kutu: kayma; altta hizmet ücreti açıklaması</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Kayma ve ücretler"><figcaption><p>Kırmızı kutu: kayma; altta hizmet ücreti açıklaması</p></figcaption></figure>
 
 ### 6. Likiditeyi oluşturun
 
 "Likidite oluştur"a tıklayın ve işlemi cüzdanda onaylayın. Zincire yazılması tamamlandığında havuz STON.fi’de görünür ve LP cüzdanınıza gelir.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Likidite oluşturma düğmesi"><figcaption><p>Kırmızı kutu: likidite oluştur; cüzdan bağlanıp bilgiler girildikten sonra düğme etkinleşir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Likidite oluşturma düğmesi"><figcaption><p>Kırmızı kutu: likidite oluştur; cüzdan bağlanıp bilgiler girildikten sonra düğme etkinleşir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

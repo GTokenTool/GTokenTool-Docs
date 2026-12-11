@@ -28,9 +28,9 @@ description: "خطوات إنشاء العملة القياسية: اختر ال
 
 اضغط «ربط المحفظة» أعلى اليمين، واختر **Injected** (محفظة إضافة مثل MetaMask)، وتأكد أن شبكة المحفظة تطابق الصفحة.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة من القائمة العلوية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة من القائمة العلوية</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
 
 ### 2. اختر العملة القياسية واملأ البيانات
 
@@ -42,7 +42,7 @@ description: "خطوات إنشاء العملة القياسية: اختر ال
 * **إجمالي العرض**: يُسك مرة واحدة إلى عنوان المالك.
 * **عنوان المالك**: المحفظة المتصلة أو أي عنوان آخر.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
 
 ### 3. راجع الرسوم وانشر
 
@@ -53,7 +53,7 @@ description: "خطوات إنشاء العملة القياسية: اختر ال
 
 اضغط «إنشاء العملة»، راجع الشبكة والرسوم والغاز في محفظتك، وأكد ثم انتظر الإدراج. قبل ربط المحفظة يطالب الزر بالربط أولًا.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>راجع رسوم المنصة واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>راجع رسوم المنصة واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 4. بعد النشر
 

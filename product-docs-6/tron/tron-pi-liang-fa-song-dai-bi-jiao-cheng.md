@@ -23,14 +23,14 @@
 
 Нажмите «Подключить кошелёк» в правом верхнем углу и подтвердите доступ для TronLink; сеть оставьте «мейннет».
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Подключение кошелька"><figcaption><p>Проверьте сеть в правом верхнем углу и подключите кошелёк</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Подключение кошелька"><figcaption><p>Проверьте сеть в правом верхнем углу и подключите кошелёк</p></figcaption></figure>
 
 ### 2. Выберите актив для эйрдропа
 
 * **Адрес токена не заполнен**: отправляется нативный TRX.
 * **Указан адрес контракта TRC-20**: отправляется этот токен. При первой отправке нужно сначала одобрить общую сумму партии для контракта массовой отправки; дальше один вызов переводит вашу сумму по адресам, подписывать каждый адрес отдельно не нужно.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Выбор актива для эйрдропа"><figcaption><p>Пусто — отправляется TRX, указан адрес контракта — TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Выбор актива для эйрдропа"><figcaption><p>Пусто — отправляется TRX, указан адрес контракта — TRC-20</p></figcaption></figure>
 
 ### 3. Подготовьте список получателей
 
@@ -41,7 +41,7 @@
 
 На странице можно скачать шаблон списка. Перед подсчётом итога повторяющиеся адреса автоматически объединяются в один платёж и показываются на странице.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Список получателей"><figcaption><p>Вставьте список или загрузите CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Список получателей"><figcaption><p>Вставьте список или загрузите CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Задайте суммы
 
@@ -52,7 +52,7 @@
 
 Сумма должна соответствовать точности токена.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Настройка сумм"><figcaption><p>Единая сумма или случайные значения в диапазоне</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Настройка сумм"><figcaption><p>Единая сумма или случайные значения в диапазоне</p></figcaption></figure>
 
 ### 5. Проверьте пары и расходы
 
@@ -65,7 +65,7 @@
 
 Список длиннее 200 адресов автоматически режется на последовательные партии, за каждую списывается 30 TRX.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Проверка пар и расходов"><figcaption><p>Проверьте пары и расходы, затем нажмите «Начать эйрдроп»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Проверка пар и расходов"><figcaption><p>Проверьте пары и расходы, затем нажмите «Начать эйрдроп»</p></figcaption></figure>
 
 ### 6. Подпишите и отправьте
 

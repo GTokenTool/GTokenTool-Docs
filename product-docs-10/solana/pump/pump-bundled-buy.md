@@ -25,19 +25,19 @@ description: "Birden fazla içe aktarılan cüzdanla pump.fun tokenını aynı J
 
 Sayfa başlığı “İçe aktarılan cüzdanlarla toplu alım”. **Connect** ile cüzdanı bağlayın.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="İçe aktarılan cüzdanlarla toplu alım, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: alınacak token, cüzdan listesi ve hızlandırma bahşişi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="İçe aktarılan cüzdanlarla toplu alım, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: alınacak token, cüzdan listesi ve hızlandırma bahşişi</p></figcaption></figure>
 
 ### 2. Alınacak tokenı girin
 
 “01 Alınacak token” bölümünde “lütfen token adresini seçin veya girin” metnine göre tokenı girin veya seçin.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Alınacak token boş giriş"><figcaption><p>Alınacak token adresini seçin veya girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Alınacak token boş giriş"><figcaption><p>Alınacak token adresini seçin veya girin</p></figcaption></figure>
 
 ### 3. (İsteğe bağlı) Belirtilen adrese alım
 
 “Alınacak tokenı belirtilen adrese gönder (isteğe bağlı)” alanının yer tutucu açıklaması: alınan TOKEN belirtilen adrese gönderilir, doldurulmazsa ilgili hesaba alınır. “Mevcut cüzdan” düğmesi kullanılabilir (sayfadaki yönlendirmeye göre).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Belirtilen adrese alım, isteğe bağlı"><figcaption><p>İsteğe bağlı olarak alım adresi girilebilir; boş bırakılırsa ilgili içe aktarılan hesaba alınır</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Belirtilen adrese alım, isteğe bağlı"><figcaption><p>İsteğe bağlı olarak alım adresi girilebilir; boş bırakılırsa ilgili içe aktarılan hesaba alınır</p></figcaption></figure>
 
 ### 4. Cüzdanları içe aktarıp alım miktarını girin
 
@@ -47,13 +47,13 @@ Sayfa başlığı “İçe aktarılan cüzdanlarla toplu alım”. **Connect** i
 Özel anahtarlar yalnızca yerel imzalama için kullanılır. Özel anahtarları başkalarına göndermeyin. İçe aktardıktan sonra “Cüzdanları yenile” ile bakiyeyi kontrol edip her satırın alım miktarını girebilirsiniz.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Toplu alım cüzdan listesi boş durumu"><figcaption><p>Cüzdanları içe aktardıktan sonra her satırın alım miktarını girin; içe aktarılmadığında liste boştur</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Toplu alım cüzdan listesi boş durumu"><figcaption><p>Cüzdanları içe aktardıktan sonra her satırın alım miktarını girin; içe aktarılmadığında liste boştur</p></figcaption></figure>
 
 ### 5. Bahşişi ayarlayıp gönderin
 
 “03 Hızlandırma bahşişi”nde varsayılan / hızlı / çok hızlı veya özel bahşiş seçin. Bağlantı yokken düğme **Connect** olur; bağlanıp toplam alım miktarını kontrol ettikten sonra sayfadaki düğmeye göre gönderin ve cüzdanda onaylayın. Kılavuza göre bundle zincire yazılmazsa hizmet ücreti ve bahşiş doğmaz (bu rehber başarılı hash ekran görüntüsü içermez).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Hızlandırma bahşişi ve ücret 0.005 SOL"><figcaption><p>Bahşiş kademesini seçin; ücret 0.005 SOL olarak görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Hızlandırma bahşişi ve ücret 0.005 SOL"><figcaption><p>Bahşiş kademesini seçin; ücret 0.005 SOL olarak görünür</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

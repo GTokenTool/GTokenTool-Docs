@@ -22,13 +22,13 @@ Tutorial ini mengikuti urutan "hubungkan dompet → pilih token → masukkan jum
 
 Buka situs resmi STON.fi: [https://app.ston.fi/pools](https://app.ston.fi/pools), klik `Connect Wallet` di kanan atas untuk menghubungkan dompet.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Muncul daftar dompet; pilih Tonkeeper, lalu popup ekstensi dompet muncul; klik hubungkan dompet.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ Muncul daftar dompet; pilih Tonkeeper, lalu popup ekstensi dompet muncul; klik h
 
 Klik `Add liquidity` di halaman dan pilih token yang akan ditambahkan ke pool.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Masukkan alamat kontrak token dan tentukan jumlah token yang akan ditambahkan.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Konfirmasi transaksi
 

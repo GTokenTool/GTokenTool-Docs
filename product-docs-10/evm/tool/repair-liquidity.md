@@ -20,19 +20,19 @@ Likidite onarımında «ne kadar ekleyeceğim» değil, «havuzda sonunda ne kad
 
 İki `Hedef rezerv` alanına havuzun **nihai toplamı** yazılır, bu sefer eklenecek miktar değil. Giriş kutusunun altındaki «Mevcut …» zincirdeki mevcut rezervdir. Doldurduktan sonra `Havuzu oku ve farkı hesapla`ya tıklayın; bu adımı yeniden tetiklemeniz gerekir, ancak o zaman aşağıdaki «Hesaplama detayı» yeni hedefe göre yenilenir.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Fabrika ve para birimini seçin, hedef toplam rezervi girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Fabrika ve para birimini seçin, hedef toplam rezervi girin</p></figcaption></figure>
 
 ### 2. Hesaplama detayını kontrol edin
 
 «Hesaplama detayı» farkı burada netleştirir: işlem çifti adresi, mevcut rezerv, hedef rezerv, bu sefer tamamlanması gereken miktar, tahmini kazanılacak LP ve fiyat (hedef oran mevcut oranla örtüştüğünde fiyat değişmez). Fark zincirdeki `calculateTokenAmount` sonucundan gelir; sayfa bunu yerel olarak bir kez daha hesaplayıp karşılaştırır, iki sonuç uyuşmazsa önce kontrol etmenizi, devam etmemenizi önerir.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Mevcut rezerv, hedef rezerv ve tamamlanacak miktar bir arada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Mevcut rezerv, hedef rezerv ve tamamlanacak miktar bir arada</p></figcaption></figure>
 
 ### 3. Likidite onarımını çalıştırın
 
 «Yürüt» kartı önce iki taraftaki bakiyeyi listeler; bakiyesi yetmeyen satır kırmızı uyarıyla işaretlenir. `Likidite onarımını çalıştır`a tıklayın; adımlar sırayla ilerler: 1. adımda token onarım sözleşmesine onaylanır, diğer taraf da token ise 2. adımda o para birimi onaylanır ve son olarak likidite onarımı işlemi gönderilir. Yerel coin tarafı `msg.value` ile ödendiği için onay gerekmez.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Bakiye yetmezse kırmızı görünür; düğmeye basıp başarısız olmayı beklemezsiniz</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Bakiye yetmezse kırmızı görünür; düğmeye basıp başarısız olmayı beklemezsiniz</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

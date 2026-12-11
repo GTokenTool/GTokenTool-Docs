@@ -26,7 +26,7 @@ Gestionar tokens: [https://sui.gtokentool.com/zh-CN/Token/management](https://su
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Busca o elige el token
 
@@ -43,7 +43,7 @@ Pulsa la pestaña «Renunciar a permisos»; la página muestra la dirección del
 
 Marca lo que necesites y pulsa «Renunciar a los permisos seleccionados». La página avisa de que «es irreversible; abandona solo los permisos que ya no necesites».
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Renunciar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Renunciar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
 
 ### 4. Confirma en el monedero
 

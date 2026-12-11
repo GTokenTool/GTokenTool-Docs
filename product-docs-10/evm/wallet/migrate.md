@@ -20,7 +20,7 @@ Cüzdan varlıklarını taşıma, eski cüzdanlardaki tokenları ve ana coini ye
 
 «Kaynak cüzdan özel anahtarları» alanına her satıra bir özel anahtar yazın; «Hedef adres» alanına yeni cüzdanın adresini girin. Binance çekim sayfasından kopyalanan adres `0x` olmadan da doğrudan yapıştırılabilir.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Kaynak cüzdan özel anahtarlarını ve hedef adresi girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Kaynak cüzdan özel anahtarlarını ve hedef adresi girin</p></figcaption></figure>
 
 ### 2. Gerekirse gas desteğini açın
 
@@ -35,7 +35,7 @@ Kaynak cüzdanda yalnızca token kaldıysa ve gas ödeyecek ana coin yoksa «Gas
 
 «Varlıkları tara»ya tıklayın; sayfa tokenları, bakiyeleri, ondalık basamakları ve hizmet ücretini listeler.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Tarama sonrası varlık listesini kontrol edin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Tarama sonrası varlık listesini kontrol edin</p></figcaption></figure>
 
 ### 4. Listeyi kontrol edip taşıyın
 

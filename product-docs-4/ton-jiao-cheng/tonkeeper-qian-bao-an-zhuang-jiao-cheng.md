@@ -18,7 +18,7 @@ Tonkeeper es uno de los monederos más usados del ecosistema TON y tiene extensi
 
 Abre el enlace de la tienda y pulsa «Añadir a Chrome».
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 En el diálogo, pulsa «Añadir extensión».
 

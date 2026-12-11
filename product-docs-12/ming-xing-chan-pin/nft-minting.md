@@ -23,11 +23,11 @@ Deze pagina maakt alleen de collectie aan, zonder betaald minten en verwijzingsb
 
 Open [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) en verbind je wallet. Op het huidige netwerk moet de NFT-collectiefactory al gedeployed zijn; de pagina meldt direct of dat zo is.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Vul de gegevens van de NFT-collectie in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Vul de gegevens van de NFT-collectie in</p></figcaption></figure>
 
 ### 2. Vul de collectiegegevens in
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Vul naam, symbool, aantal, eigenaaradres en omslag in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Vul naam, symbool, aantal, eigenaaradres en omslag in</p></figcaption></figure>
 
 * **NFT-naam**: de naam van de collectie, bijvoorbeeld `G Token Pass`.
 * **NFT-symbool**: het symbool van de collectie, bijvoorbeeld `GTP`.
@@ -42,7 +42,7 @@ De pagina berekent vooraf het contractadres na de deployment, zodat je dat nog k
 
 Controleer de deploymentkosten en klik op `NFT aanmaken`; betaal de kosten en de gas in je wallet. Na een geslaagde aanmaak toont de pagina het NFT-contractadres.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Controleer de deploymentkosten en klik op «NFT aanmaken»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Controleer de deploymentkosten en klik op «NFT aanmaken»</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

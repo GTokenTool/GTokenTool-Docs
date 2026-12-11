@@ -28,7 +28,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol
 
 En haut à droite, choisissez **Solana Mainnet**, puis cliquez sur « Connect » si nécessaire pour connecter le portefeuille.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Haut de la page de collecte groupée"><figcaption><p>Collecte groupée : paramètres de réception et liste des portefeuilles</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Haut de la page de collecte groupée"><figcaption><p>Collecte groupée : paramètres de réception et liste des portefeuilles</p></figcaption></figure>
 
 ### 2. Renseigner l’adresse de réception et le token à collecter
 
@@ -42,15 +42,15 @@ Dans la liste des portefeuilles, cliquez sur « Importer un portefeuille ». Deu
 * **Assistant portefeuille local** : utiliser les portefeuilles déjà enregistrés sur cet appareil
 * **Import manuel** : coller ou importer des clés privées (une par ligne)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menu d'import de portefeuilles"><figcaption><p>Entrée d'import de portefeuilles</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menu d'import de portefeuilles"><figcaption><p>Entrée d'import de portefeuilles</p></figcaption></figure>
 
 Lors du premier import manuel, la page affiche un avertissement de sécurité : la clé privée ne sert à signer qu’en local et n’est pas conservée par la plateforme ; l’environnement Web3 reste risqué, utilisez donc un portefeuille dédié avec un petit montant et vérifiez que vous êtes sur le site officiel.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Avertissement de sécurité avant import"><figcaption><p>Avertissement de sécurité avant l'import</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Avertissement de sécurité avant import"><figcaption><p>Avertissement de sécurité avant l'import</p></figcaption></figure>
 
 Dans la fenêtre d’import, collez les clés privées ou importez un fichier, choisissez si vous voulez aussi les enregistrer dans l’assistant portefeuille local, puis confirmez l’import.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Fenêtre d'import manuel de portefeuilles"><figcaption><p>Import manuel de portefeuilles</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Fenêtre d'import manuel de portefeuilles"><figcaption><p>Import manuel de portefeuilles</p></figcaption></figure>
 
 Une fois l’import terminé, la liste affiche les adresses, le solde SOL, etc. Utilisez « Actualiser » pour mettre à jour les soldes et la suppression pour retirer les portefeuilles inutiles.
 
@@ -62,9 +62,9 @@ Dans « Choisir le mode de collecte », sélectionnez une seule option (évitez 
 * **Montant à collecter** : transférer un montant fixe depuis chaque portefeuille
 * **Conserver un solde** : garder un montant défini sur chaque portefeuille et transférer le reste
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Mode de collecte : tout envoyer"><figcaption><p>Mode de collecte : tout envoyer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Mode de collecte : tout envoyer"><figcaption><p>Mode de collecte : tout envoyer</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Mode de collecte : montant défini ou solde conservé"><figcaption><p>Mode de collecte : montant à collecter / conserver un solde (frais 0.0005 SOL / adresse)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Mode de collecte : montant défini ou solde conservé"><figcaption><p>Mode de collecte : montant à collecter / conserver un solde (frais 0.0005 SOL / adresse)</p></figcaption></figure>
 
 ### 5. Sélectionner les portefeuilles et lancer la collecte
 

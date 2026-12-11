@@ -23,7 +23,7 @@ description: "انقل عملات المحفظة الحالية أو المحا�
 
 اختر **Solana Mainnet** أعلى اليمين، واضغط «Connect» لربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="ترحيل الأصول من محفظة واحدة"><figcaption><p>المحفظة المصدر: محفظة واحدة / عدة محافظ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="ترحيل الأصول من محفظة واحدة"><figcaption><p>المحفظة المصدر: محفظة واحدة / عدة محافظ</p></figcaption></figure>
 
 ### 2. محفظة واحدة: حدّد الأصول وأدخل عنوان الاستلام
 
@@ -31,7 +31,7 @@ description: "انقل عملات المحفظة الحالية أو المحا�
 
 وفي «أدخل عنوان الاستلام» اكتب العنوان المستهدف. ويعرض أسفل الصفحة عدد المحافظ المحددة وعدد العملات والرسوم التقديرية.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="قائمة العملات"><figcaption><p>تحديث القائمة وتحديد الأصول وخيار «تضمين تحويل SOL»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="قائمة العملات"><figcaption><p>تحديث القائمة وتحديد الأصول وخيار «تضمين تحويل SOL»</p></figcaption></figure>
 
 ### 3. عدة محافظ: استورد ثم رحّل (اختياري)
 
@@ -42,11 +42,11 @@ description: "انقل عملات المحفظة الحالية أو المحا�
 
 عند الاستيراد اليدوي ألصق المفاتيح الخاصة سطرًا لكل مفتاح أو ارفع ملفًا؛ ويتخلص النظام من التكرار. ويمكنك أيضًا تحديد «الحفظ في مساعد المحفظة المحلي في الوقت نفسه».
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="وضع عدة محافظ"><figcaption><p>وضع عدة محافظ: استيراد المحافظ ثم الترحيل بالجملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="وضع عدة محافظ"><figcaption><p>وضع عدة محافظ: استيراد المحافظ ثم الترحيل بالجملة</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="قائمة استيراد المحافظ"><figcaption><p>قائمة الاستيراد: مساعد المحفظة المحلي / استيراد المحافظ يدويًا</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="قائمة استيراد المحافظ"><figcaption><p>قائمة الاستيراد: مساعد المحفظة المحلي / استيراد المحافظ يدويًا</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="نافذة استيراد المحافظ"><figcaption><p>الاستيراد اليدوي: مفتاح خاص في كل سطر، مع إمكانية رفع ملف</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="نافذة استيراد المحافظ"><figcaption><p>الاستيراد اليدوي: مفتاح خاص في كل سطر، مع إمكانية رفع ملف</p></figcaption></figure>
 
 {% hint style="warning" %}
 المفتاح الخاص يُستخدم محليًا للتوقيع فقط. وبعد الانتهاء من العمليات التي تتضمن مفاتيح خاصة يُنصح بتغيير المحفظة؛ ولا تلصق المفتاح الخاص في بيئة غير موثوقة.
@@ -56,7 +56,7 @@ description: "انقل عملات المحفظة الحالية أو المحا�
 
 بعد التأكد من صحة عنوان الاستلام والأصول المحددة اضغط زر الترحيل وأكّد التوقيع في المحفظة. وقد تتقلب رسوم الشبكة الفعلية قليلًا، والمرجع هو النتيجة على السلسلة.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="عنوان الاستلام والرسوم"><figcaption><p>عنوان الاستلام والملخص والرسوم، والتوقيع بعد Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="عنوان الاستلام والرسوم"><figcaption><p>عنوان الاستلام والملخص والرسوم، والتوقيع بعد Connect</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

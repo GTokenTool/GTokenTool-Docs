@@ -28,13 +28,13 @@ GTokenTool का NFT बनाने वाला फ़ीचर Solana पर
 
 «वॉलेट कनेक्ट करें» पर क्लिक करें, वॉलेट में कनेक्शन की पुष्टि करें और नेटवर्क नोड में **Main** (मेननेट) चुनें। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली काम करते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और मेननेट चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और मेननेट चुनें</p></figcaption></figure>
 
 ### 2. NFT मोड चुनें और NFT की जानकारी भरें
 
 «टोकन मोड» में «NFT» चुनें; पेज NFT भरने के फ़ील्ड दिखाने लगेगा। NFT की तस्वीर अपलोड करने के बाद ये जानकारी भरें:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>NFT मोड चुनना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT मोड चुनना</p></figcaption></figure>
 
 **NFT का पूरा नाम**: NFT का नाम, अधिकतम 32 अक्षर।
 
@@ -46,7 +46,7 @@ GTokenTool का NFT बनाने वाला फ़ीचर Solana पर
 
 अगर आप प्रोजेक्ट के सोशल लिंक दिखाना चाहते हैं, तो «`संपर्क जानकारी जोड़ें`» स्विच चालू करें और जो चाहिए वही भरें।
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
 
 **आधिकारिक वेबसाइट**: प्रोजेक्ट की वेबसाइट का लिंक।
 
@@ -60,7 +60,7 @@ GTokenTool का NFT बनाने वाला फ़ीचर Solana पर
 
 एडवांस विकल्प खोलने के बाद तय कर सकते हैं कि बनाते समय ये अधिकार छोड़ने हैं या नहीं:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>अधिकार सेटिंग</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>अधिकार सेटिंग</p></figcaption></figure>
 
 * **अपडेट अधिकार छोड़ें**: छोड़ने के बाद NFT का मेटाडेटा (नाम, सिंबल, तस्वीर आदि) बदला नहीं जा सकेगा।
 * **फ़्रीज़ अधिकार छोड़ें**: छोड़ने के बाद धारकों के वॉलेट में मौजूद टोकन फ़्रीज़ नहीं किए जा सकेंगे।
@@ -70,7 +70,7 @@ GTokenTool का NFT बनाने वाला फ़ीचर Solana पर
 
 सारी जानकारी जाँच लें, फिर «`Confirm`» बटन पर क्लिक करें। वॉलेट में ट्रांज़ैक्शन की पुष्टि का पॉपअप आएगा; वॉलेट में «`Confirm`» पर क्लिक करके शुल्क दें और NFT बन जाएगा।
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
 
 ### 6. NFT की जानकारी देखें
 

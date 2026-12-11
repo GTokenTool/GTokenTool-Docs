@@ -18,7 +18,7 @@ Beim Inscriben wird kein Mint-Vertrag aufgerufen: Ein UTF-8-Text oder Hex-Daten 
 
 In der Karte „Inschrift-Daten“ oben rechts zwischen `Textmodus` und `Hex` wechseln. Unter `Vorlagen` gibt es „Allgemeiner Text · Raw“, „BSC-20-Mint-Vorlage“ und „Eigenes JSON“; `Vorlage einfügen` schreibt sie ins Feld, danach nach Bedarf anpassen. Unter dem Feld stehen live die Bytes, etwa `59 bytes · maximal 64 KB pro Inschrift`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Vorlage einfügen oder selbst schreiben – die Bytes stehen darunter</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Vorlage einfügen oder selbst schreiben – die Bytes stehen darunter</p></figcaption></figure>
 
 Kodiert wird unverändert als UTF-8: Die JSON-Reihenfolge bleibt, Zeichen werden nicht automatisch ergänzt – was du eingibst, steht genauso on-chain.
 
@@ -26,7 +26,7 @@ Kodiert wird unverändert als UTF-8: Die JSON-Reihenfolge bleibt, Zeichen werden
 
 Rechts listet die „Transaktionsvorschau“ alles Wichtige vor der Signatur: Sende-Wallet, Empfängeradresse (die eigene Wallet), mitgesendeter Betrag `0 BNB`, Wallet-Guthaben, geschätztes Gas und Gasverbrauch sowie die endgültige Calldata und den Inhalts-Hash.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Vor der Signatur calldata und geschätztes Gas prüfen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Vor der Signatur calldata und geschätztes Gas prüfen</p></figcaption></figure>
 
 Mit `Kopieren` oben rechts an der Calldata legst du eine Kopie ab; der Inhalts-Hash muss zu den Daten passen, die du anderswo geprüft hast.
 
@@ -34,13 +34,13 @@ Mit `Kopieren` oben rechts an der Calldata legst du eine Kopie ab; der Inhalts-H
 
 Unter „Erweiterte Einstellungen“ kannst du `Gas Price (Gwei)` (leer = automatisch), `Gas Limit` (leer = automatische Schätzung), `Anzahl` (1–50 pro Wallet) und minimale/maximale Verzögerung (Sekunden) setzen; im Batch-Modus zusätzlich `Gleichzeitige Wallets` (1 bis 5, Standard 1 = nacheinander).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Erweitert: Gas, Anzahl, Verzögerung und Parallelität</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Erweitert: Gas, Anzahl, Verzögerung und Parallelität</p></figcaption></figure>
 
 ### 4. Prüfen und inscriben
 
 Auf `Prüfen und inscriben` klicken; das Fenster „Inschrift-Transaktion bestätigen“ zeigt Wallet, Chain, Empfängeradresse, Betrag, Datengröße und die kompletten Daten, die geschrieben werden. Passt alles, `Signieren und senden` klicken und in der Wallet bestätigen.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>Das Bestätigungsfenster zeigt Wallet, Chain, Datengröße und den vollen Inhalt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>Das Bestätigungsfenster zeigt Wallet, Chain, Datengröße und den vollen Inhalt</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

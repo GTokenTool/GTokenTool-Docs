@@ -28,19 +28,19 @@ Bot: [https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool.com/zh-CN/
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Elige el par
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Par"><figcaption><p>Par: moneda base y token objetivo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Par"><figcaption><p>Par: moneda base y token objetivo</p></figcaption></figure>
 
 **Moneda base (de valor):** pulsa la zona de la moneda base y elige SUI, USDC o USDT:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Elegir la moneda base"><figcaption><p>Moneda base: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Elegir la moneda base"><figcaption><p>Moneda base: SUI / USDC / USDT</p></figcaption></figure>
 
 **Token objetivo:** pulsa su zona y escribe el tipo completo del token de Sui (formato `0x…::module::SYMBOL`, por ejemplo `0x0eab…369c::echo::ECHO`), busca y elige. Hay que conectar el monedero para buscar tokens en la cadena.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Elegir el token"><figcaption><p>Token objetivo: escribe el tipo completo y busca</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Elegir el token"><figcaption><p>Token objetivo: escribe el tipo completo y busca</p></figcaption></figure>
 
 ### 3. Elige el modo y ajusta los parámetros
 
@@ -48,9 +48,9 @@ Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda 
 * **Venta (bajar):** el precio objetivo debe ser menor que el actual; el importe es la cantidad de tokens a vender.
 * **Volumen:** compras y ventas aleatorias, con probabilidad, importe y umbral mínimo configurables.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Modo venta"><figcaption><p>Parámetros del modo venta (bajar)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Modo venta"><figcaption><p>Parámetros del modo venta (bajar)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Modo volumen"><figcaption><p>Parámetros del modo volumen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Modo volumen"><figcaption><p>Parámetros del modo volumen</p></figcaption></figure>
 
 Parámetros de ejecución:
 
@@ -68,13 +68,13 @@ Pulsa la pestaña «Monederos del bot» (o «Gestionar monederos») y luego «Im
 * Después puedes «Refrescar monederos» para actualizar saldos y «Eliminar todos» para vaciar;
 * Solo los monederos marcados participan.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Monederos"><figcaption><p>Monederos del bot: importa y marca los que participan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Monederos"><figcaption><p>Monederos del bot: importa y marca los que participan</p></figcaption></figure>
 
 ### 5. Arranca
 
 Vuelve a la pestaña «Bot», marca los monederos y pulsa «Iniciar»; el registro se emite en tiempo real y puedes pulsar «Detener» para parar. Cada ejecución guarda un registro.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Registro"><figcaption><p>Registro: iniciar / detener, log y precio actual</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Registro"><figcaption><p>Registro: iniciar / detener, log y precio actual</p></figcaption></figure>
 
 ## Resultado y avisos
 

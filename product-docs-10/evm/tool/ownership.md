@@ -18,7 +18,7 @@ Sahiplik aracı önce sözleşmenin `owner()` değerini okur ve mevcut sahibi ka
 
 «Token sözleşmesi» kartına token adresini girin ve `Sahibi oku`ya tıklayın. Kutunun altında zincirin bildirdiği ad, kısaltma ve ondalık basamak görünür; adresi yanlış kopyalamadığınızı böylece doğrularsınız. Alt satırda `Mevcut sahip: 0x…` yazar. Sözleşmede `owner()` metodu yoksa sayfa okumanın başarısız olduğunu bildirir.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>owner() okunur, kutunun altında token bilgileri ve mevcut sahip görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>owner() okunur, kutunun altında token bilgileri ve mevcut sahip görünür</p></figcaption></figure>
 
 Mevcut cüzdan sahip değilse kartın altında «Mevcut cüzdan 0x… bu sözleşmenin sahibi değil (0x…), lütfen sahiplik cüzdanına geçip işlemi tekrarlayın» uyarısı çıkar ve iki işlem düğmesi gri kalır.
 
@@ -26,13 +26,13 @@ Mevcut cüzdan sahip değilse kartın altında «Mevcut cüzdan 0x… bu sözle�
 
 «Sahipliği devret» kartına yeni sahip adresini girin, `Sahipliği devret`e tıklayın ve cüzdanda onaylayın. İşlem durumu simülasyondan imza beklemeye, oradan onaylandıya geçer. Örnek görselde bağlı cüzdan bu sözleşmenin sahibi olmadığı için düğme gridir; sahip cüzdanına geçtiğinizde düğme tıklanabilir olur.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Yeni sahip adresini girip devri gönderin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Yeni sahip adresini girip devri gönderin</p></figcaption></figure>
 
 ### 3. Sahipliği bırakma
 
 «Sahipliği bırak» kartı önce sonuçları açıklar: bırakmadan önce pazarlama cüzdanına ve temettülere ödemelerin ulaştığını doğrulayın. İşlem ücretleri «eşik ayarla» değerine ulaşana kadar birikir ve ancak o zaman otomatik olarak takas edilir; işlem hacmi düşük, likidite çok az ya da yakılan token miktarı fazlaysa bu eşiğe uzun süre ulaşılamayabilir ve bıraktıktan sonra eşiği düşürmek mümkün olmaz. `Sahipliği bırakmanın geri alınamaz olduğunu ve geri getirilemeyeceğini anlıyorum` kutusunu işaretleyin, ardından kırmızı `Sahipliği bırak` düğmesine tıklayın (onu da yalnızca sahip cüzdanı tıklayabilir).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Onay kutusunu işaretledikten sonra bırakma gönderilebilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Onay kutusunu işaretledikten sonra bırakma gönderilebilir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

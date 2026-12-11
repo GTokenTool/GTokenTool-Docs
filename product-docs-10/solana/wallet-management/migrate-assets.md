@@ -23,7 +23,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAsset
 
 Sağ üstten **Solana Mainnet** seçin ve “Connect” ile cüzdanınızı bağlayın.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Tek cüzdanla varlık taşıma"><figcaption><p>Kaynak cüzdan: tek cüzdan / çok cüzdan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Tek cüzdanla varlık taşıma"><figcaption><p>Kaynak cüzdan: tek cüzdan / çok cüzdan</p></figcaption></figure>
 
 ### 2. Tek cüzdan: varlıkları işaretleyin ve alıcı adresi girin
 
@@ -31,7 +31,7 @@ Varsayılan “Tek cüzdan” modu bağlı cüzdanı tarar. “Listeyi yenile”
 
 “Alıcı adresi girin” alanına hedef adresi yazın. Alt bölümde seçili cüzdan sayısı, token sayısı ve tahmini ücret özetlenir.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Token listesi"><figcaption><p>Listeyi yenileme, varlık seçimi ve “SOL transferini dahil et”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Token listesi"><figcaption><p>Listeyi yenileme, varlık seçimi ve “SOL transferini dahil et”</p></figcaption></figure>
 
 ### 3. Çok cüzdan: içe aktarıp sonra taşıyın (isteğe bağlı)
 
@@ -42,11 +42,11 @@ Varsayılan “Tek cüzdan” modu bağlı cüzdanı tarar. “Listeyi yenile”
 
 Elle içe aktarmada özel anahtarları satır satır yapıştırın veya dosya yükleyin; sistem yinelenenleri ayıklar. “Aynı anda yerel cüzdan asistanına kaydet” seçeneğini de işaretleyebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Çok cüzdan modu"><figcaption><p>Çok cüzdan modu: cüzdanları içe aktarıp toplu taşıma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Çok cüzdan modu"><figcaption><p>Çok cüzdan modu: cüzdanları içe aktarıp toplu taşıma</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Cüzdan içe aktarma menüsü"><figcaption><p>İçe aktarma menüsü: yerel cüzdan asistanı / elle cüzdan içe aktarma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Cüzdan içe aktarma menüsü"><figcaption><p>İçe aktarma menüsü: yerel cüzdan asistanı / elle cüzdan içe aktarma</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Cüzdan içe aktarma penceresi"><figcaption><p>Elle içe aktarma: her satıra bir özel anahtar, dosya da yüklenebilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Cüzdan içe aktarma penceresi"><figcaption><p>Elle içe aktarma: her satıra bir özel anahtar, dosya da yüklenebilir</p></figcaption></figure>
 
 {% hint style="warning" %}
 Özel anahtarlar yalnızca yerelde imzalama için kullanılır. Özel anahtar içeren işlemleri bitirdikten sonra cüzdanınızı değiştirmeniz önerilir; özel anahtarı güvenmediğiniz bir ortama asla yapıştırmayın.
@@ -56,7 +56,7 @@ Elle içe aktarmada özel anahtarları satır satır yapıştırın veya dosya y
 
 Alıcı adresin ve seçili varlıkların doğru olduğunu doğruladıktan sonra taşıma düğmesine tıklayın ve cüzdanınızda imzayı onaylayın. Gerçek ağ ücreti biraz değişebilir; geçerli olan zincir üstü sonuçtur.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Alıcı adres ve ücret"><figcaption><p>Alıcı adres, özet ve ücret; Connect sonrası imzalama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Alıcı adres ve ücret"><figcaption><p>Alıcı adres, özet ve ücret; Connect sonrası imzalama</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

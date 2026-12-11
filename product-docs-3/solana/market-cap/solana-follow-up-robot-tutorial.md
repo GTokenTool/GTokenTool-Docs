@@ -23,7 +23,7 @@ Buka halaman bot copy-sell: [https://sol.gtokentool.com/zh-CN/market/followUpSel
 
 Klik **Connect** di kanan atas untuk menghubungkan dompet, dan pastikan jaringan **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Halaman bot copy-sell, kanan atas Connect dan Solana Mainnet"><figcaption><p>Masuk halaman bot copy-sell, hubungkan dompet dan pastikan jaringan Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Halaman bot copy-sell, kanan atas Connect dan Solana Mainnet"><figcaption><p>Masuk halaman bot copy-sell, hubungkan dompet dan pastikan jaringan Solana Mainnet</p></figcaption></figure>
 
 ### 2. Pilih mode pemantauan dan tambahkan token
 
@@ -31,11 +31,11 @@ Di "Token pantau" pilih mode. Halaman default memilih "Pemantauan banyak ke bany
 
 Jika belum ada token, daftar menampilkan "Belum ada token. Tambahkan alamat token untuk membuat tugas pemantauan pertama."
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Token pantau: satu ke banyak dan banyak ke banyak, daftar kosong"><figcaption><p>Pilih "Satu ke banyak" atau "Banyak ke banyak", lalu tambahkan token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Token pantau: satu ke banyak dan banyak ke banyak, daftar kosong"><figcaption><p>Pilih "Satu ke banyak" atau "Banyak ke banyak", lalu tambahkan token</p></figcaption></figure>
 
 Klik "+ Tambah token", lalu di jendela "Tambah pemantauan token" isi sesuai "Masukkan alamat token, satu per baris". Di bawah jendela tampil jumlah alamat setelah duplikat dihapus. Klik "Kosongkan" untuk mengisi ulang, atau "OK" untuk menambah.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Jendela tambah pemantauan token"><figcaption><p>Masukkan alamat token satu per baris, konfirmasi untuk menambah</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Jendela tambah pemantauan token"><figcaption><p>Masukkan alamat token satu per baris, konfirmasi untuk menambah</p></figcaption></figure>
 
 ### 3. Atur aturan jual
 
@@ -43,13 +43,13 @@ Di "Aturan jual", rute pool likuiditas saat ini RAYDIUM CLMM dengan tanda "diduk
 
 "Filter berdasarkan ukuran order beli" dan "Jual semua lalu copy-sell" bisa dinyalakan sesuai kebutuhan. Setelah menyalakan "Filter berdasarkan ukuran order beli", isi "Nilai USDC minimal" dan "Jumlah token minimal"; kosong berarti tanpa batas. Setelah menyalakan "Jual semua lalu copy-sell", isi "Ambang USDC": saat ambang tercapai, seluruh posisi dijual sekali, lalu lanjut mengikuti order beli berikutnya. Jika filter tidak dinyalakan, setiap order beli yang tertangkap akan dipantau.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Aturan jual: RAYDIUM CLMM, koin dasar USDC"><figcaption><p>Aturan jual: rute pool likuiditas RAYDIUM CLMM, koin dasar USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Aturan jual: RAYDIUM CLMM, koin dasar USDC"><figcaption><p>Aturan jual: rute pool likuiditas RAYDIUM CLMM, koin dasar USDC</p></figcaption></figure>
 
 ### 4. Atur notifikasi Telegram (opsional)
 
 "Notifikasi dan infrastruktur" bersifat opsional; tanpa diisi pemantauan tetap berjalan. Halaman copy-sell default menyalakan "Notifikasi Telegram". Isi ID grup Telegram Anda di "ID grup"; placeholder-nya "Masukkan ID grup Telegram Anda". Cara mendapatkan ID grup dan mengundang bot siaran ada di [Mengatur siaran copy-sell](set-up-follow-up-selling-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notifikasi Telegram dan ID grup"><figcaption><p>Halaman copy-sell default menyalakan notifikasi Telegram; isi ID grup di "ID grup"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notifikasi Telegram dan ID grup"><figcaption><p>Halaman copy-sell default menyalakan notifikasi Telegram; isi ID grup di "ID grup"</p></figcaption></figure>
 
 ### 5. Impor dompet eksekusi
 
@@ -59,7 +59,7 @@ Disarankan klik "Muat ulang dompet" sebelum setiap penggunaan untuk melihat sald
 
 Dalam mode satu ke banyak, satu dompet memantau semua token terpilih. Dalam mode banyak ke banyak, dompet ke-1 untuk token ke-1; FAQ halaman mensyaratkan jumlah dompet tercentang harus sama dengan jumlah token terpilih, dan panduan menyebut jumlah centang tidak boleh melebihi jumlah token terpilih.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Status kosong dompet eksekusi"><figcaption><p>Impor dompet eksekusi. Daftar kosong jika belum diimpor</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Status kosong dompet eksekusi"><figcaption><p>Impor dompet eksekusi. Daftar kosong jika belum diimpor</p></figcaption></figure>
 
 ### 6. Periksa pemeriksaan sebelum mulai, klik "Mulai token yang belum dipantau"
 
@@ -67,13 +67,13 @@ Di "Mulai pemantauan" lihat "Pemeriksaan sebelum mulai". Jika belum siap, akan m
 
 Jika token dan dompet belum siap, "Mulai token yang belum dipantau" tidak aktif.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Pemeriksaan sebelum mulai, mulai token, hentikan yang dipilih"><figcaption><p>Setelah pemeriksaan sebelum mulai lolos, klik "Mulai token yang belum dipantau"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Pemeriksaan sebelum mulai, mulai token, hentikan yang dipilih"><figcaption><p>Setelah pemeriksaan sebelum mulai lolos, klik "Mulai token yang belum dipantau"</p></figcaption></figure>
 
 ### 7. Biarkan halaman terbuka, lihat log eksekusi
 
 Setelah dimulai, biarkan halaman ini terbuka. Log eksekusi saat tidak ada event menampilkan: "Belum ada event. Setelah pemantauan dimulai, order beli yang tertangkap, hasil penjualan, dan tautan transaksi akan tampil di sini." Klik "Kosongkan log" untuk menghapus catatan. Di bawah log tertulis "Biaya penjualan · 5%" dan "Sesi lokal · private key tidak dikustodikan".
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Log eksekusi kosong, bawah menampilkan biaya penjualan 5%"><figcaption><p>Log eksekusi. Di bawah tampil biaya penjualan 5% serta sesi lokal, private key tidak dikustodikan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Log eksekusi kosong, bawah menampilkan biaya penjualan 5%"><figcaption><p>Log eksekusi. Di bawah tampil biaya penjualan 5% serta sesi lokal, private key tidak dikustodikan</p></figcaption></figure>
 
 Jika siaran Telegram sudah diatur, grup juga akan menerima pesan terkait penjualan. Gambar berikut hanya untuk membandingkan format pesan, bukan hasil operasi ini.
 

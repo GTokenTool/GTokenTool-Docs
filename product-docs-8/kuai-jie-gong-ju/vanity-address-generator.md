@@ -18,13 +18,13 @@ Astuce : installez d’abord l’extension MetaMask. Guide : [https://docs.gtoke
 
 Ouvrez [Adresses vanity de contrats](https://gtokentool.com/tool/vanity?chainId=56), connectez votre portefeuille et vérifiez le réseau.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>L’outil d’adresses vanity de contrats une fois le portefeuille connecté</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>L’outil d’adresses vanity de contrats une fois le portefeuille connecté</p></figcaption></figure>
 
 ### 2. Définissez le préfixe ou le suffixe et lancez le balayage
 
 Indiquez le préfixe ou le suffixe souhaité, puis lancez le balayage. Le calcul se fait en local et reste gratuit.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Copiez le bytecode et déployez
 

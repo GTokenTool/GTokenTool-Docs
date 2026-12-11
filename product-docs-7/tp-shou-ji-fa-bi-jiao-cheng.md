@@ -26,9 +26,9 @@ description: "الخطوات الكاملة لإصدار عملة من هاتف 
 
 في شريط العنوان داخل «Discover» أدخل موقع المنصة: [www.gtokentool.com](https://www.gtokentool.com/)، وبعد فتحه اضغط «ربط المحفظة».
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>فتح موقع GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>فتح موقع GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
 
 ### 3. اضغط وحدة إنشاء العملة
 

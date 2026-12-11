@@ -19,37 +19,37 @@ Arbitrum, Ethereum’un Layer 2 ağıdır ve ağ ücretleri ana ağdan düşükt
 
 [Uniswap takas sayfasını](https://app.uniswap.org/swap?chain=arbitrum) açın, cüzdan ağını Arbitrum’a çevirin, cüzdanı bağlayın ve V3 havuzları sayfasını açın.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Arbitrum ağına bağlanın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Arbitrum ağına bağlanın</p></figcaption></figure>
 
 ### 2. Yeni pozisyon oluşturun
 
 «New Position» düğmesine tıklayın ve likidite sağlayacağınız iki tokenı seçin.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Yeni pozisyon</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Yeni pozisyon</p></figcaption></figure>
 
 ### 3. Fiyat aralığını girin
 
 Min Price ve Max Price değerlerini ayarlayın. Aralık daraldıkça sermaye verimliliği artar, ancak fiyatın aralık dışına çıkması kolaylaşır.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Fiyat aralığını ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Fiyat aralığını ayarlayın</p></figcaption></figure>
 
 ### 4. İşlem ücreti kademesini seçin
 
 0.05% stablecoin çiftleri için, 0.3% standart varlıklar için, 1% ise niş varlıklar için uygundur.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Ücret kademesini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Ücret kademesini seçin</p></figcaption></figure>
 
 ### 5. İki tarafın miktarını girin
 
 Sayfadaki yönlendirmeye göre iki tokenın miktarını girin, oranı ve tahmini pozisyon bilgilerini doğrulayın.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Miktarları girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Miktarları girin</p></figcaption></figure>
 
 ### 6. Onay verin ve gönderin
 
 Bir tokenı ilk kez kullanırken önce onay vermeniz gerekir; ardından cüzdanda eklemeyi onaylayın. İşlem başarılı olduğunda pozisyon NFT’si havuzlar sayfasında görünür.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Eklemeyi onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Eklemeyi onaylayın</p></figcaption></figure>
 
 Likiditeyi çekme işlemi aynı havuzlar sayfasındaki pozisyon yönetiminden yapılır.
 

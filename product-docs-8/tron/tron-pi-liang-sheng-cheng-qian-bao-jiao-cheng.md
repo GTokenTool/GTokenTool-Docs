@@ -19,7 +19,7 @@ Ouvrez la page : [https://tron.gtokentool.com/wallet](https://tron.gtokentool.co
 
 Aucun portefeuille à connecter : il suffit d’indiquer une quantité pour générer.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Générer des portefeuilles par lots"><figcaption><p>Génération de portefeuilles par lots</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Générer des portefeuilles par lots"><figcaption><p>Génération de portefeuilles par lots</p></figcaption></figure>
 
 ### 2. Saisir la quantité
 
@@ -29,7 +29,7 @@ Dans « Nombre de portefeuilles à générer », indiquez la quantité voulue ; 
 
 Cliquez sur « Générer » : les paires de clés sont produites dans la page à partir de nombres aléatoires locaux, par le même chemin secp256k1 que TronWeb, sans aucun envoi vers un serveur. Pendant l’opération, « Génération… x / total » et une barre de progression s’affichent ; pour de gros volumes, vous pouvez cliquer sur « Arrêter » à tout moment, les portefeuilles déjà générés sont conservés. À la fin, le tableau liste l’adresse et la clé privée de chaque portefeuille.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Résultat de la génération"><figcaption><p>Résultat de la génération (les clés privées sont masquées sur la capture)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Résultat de la génération"><figcaption><p>Résultat de la génération (les clés privées sont masquées sur la capture)</p></figcaption></figure>
 
 ### 4. Exporter ou copier
 

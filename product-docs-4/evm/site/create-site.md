@@ -22,7 +22,7 @@ Ahora la publicación es gratuita; el dominio propio se compra y se configura po
 
 Abre la página de publicación y conecta el monedero; cuando la dirección aparece arriba a la derecha, «Monedero propietario» la muestra y todas las operaciones de guardado y publicación se firman con ella.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Rellena a la izquierda y revisa la vista previa a la derecha</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Rellena a la izquierda y revisa la vista previa a la derecha</p></figcaption></figure>
 
 ### 2. Rellena los datos del proyecto
 
@@ -32,7 +32,7 @@ Indica el nombre, la dirección del contrato (opcional), la red, el tipo de proy
 
 En «Plantilla» elige una y en «Tema» los colores. La lista de revisión de la derecha comprueba plantilla, textos, nombre del proyecto, cumplimiento y SEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 plantillas y 3 temas; se cambian con un clic</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 plantillas y 3 temas; se cambian con un clic</p></figcaption></figure>
 
 ### 4. Ajusta textos, SEO y contacto
 
@@ -44,7 +44,7 @@ En «Publicar» confirma el subdominio; si usas un dominio propio, indícalo y a
 
 Pulsa «Publicar web» (o antes «Guardar borrador») y firma en el monedero. Se recomienda publicar solo con la revisión en verde; la dirección final es `{prefijo}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Subdominio, dominio propio y botón de publicar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Subdominio, dominio propio y botón de publicar</p></figcaption></figure>
 
 ## Resultado y avisos
 

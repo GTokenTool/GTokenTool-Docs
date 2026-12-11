@@ -24,14 +24,14 @@ Avec l’outil d’envoi par lots, envoyez du TON natif ou des Jetton à plusieu
 
 Ouvrez la page d’envoi par lots [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), cliquez sur « Connecter le portefeuille » en haut à droite, choisissez Tonkeeper et confirmez la connexion.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Cliquez sur « Connecter le portefeuille » en haut à droite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Cliquez sur « Connecter le portefeuille » en haut à droite</p></figcaption></figure>
 
 ### 2. Choisir l’actif à envoyer
 
 * Pour envoyer du **TON natif** : laissez le champ d’adresse du token vide.
 * Pour envoyer **un autre token (Jetton)** : saisissez l’adresse du contrat principal ; la page récupère automatiquement le nom, le symbole et les décimales.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Laissez l’adresse du token vide pour envoyer du TON natif</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Laissez l’adresse du token vide pour envoyer du TON natif</p></figcaption></figure>
 
 ### 3. Renseigner les adresses de réception
 
@@ -52,7 +52,7 @@ Adresses et montants se correspondent ligne par ligne, avec un nombre de lignes 
 
 Le nombre de lignes valides s’affiche en haut des deux colonnes ; les adresses mal formées et les lignes sans montant sont surlignées en rouge, corrigez-les avant de continuer.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Adresses et montants se correspondent ligne par ligne ; l’aperçu des paires s’affiche en dessous</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Adresses et montants se correspondent ligne par ligne ; l’aperçu des paires s’affiche en dessous</p></figcaption></figure>
 
 ### 5. Vérifier l’aperçu et envoyer
 

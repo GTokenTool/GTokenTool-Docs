@@ -23,19 +23,19 @@ Orca ist eine der führenden DEXs auf Solana. Du kannst Pools in der offiziellen
 
 1. Öffne den Liquiditäts- bzw. Pool-Einstieg auf [https://www.orca.so](https://www.orca.so) (ältere Dokumente nennen oft `orca.so/create-pool`) und verbinde die Wallet. Trage die Token-Informationen ein:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Wähle Token-Paar und Pooltyp und gib Menge oder Preisbereich ein.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Bestätige die Transaktion und speichere die Positionsinformationen. Ansehen kannst du sie unter Liquidität / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Beim Abziehen reduzierst du auf der Positionsseite die Liquidität oder schließt die Position; maßgeblich ist die Bestätigung in der Wallet.
 

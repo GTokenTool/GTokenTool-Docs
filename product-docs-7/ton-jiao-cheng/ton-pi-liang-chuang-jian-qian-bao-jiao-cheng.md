@@ -23,19 +23,19 @@ description: إنشاء عناوين ومفاتيح خاصة لمحافظ TON V4
 
 لا تحتاج الصفحة إلى ربط محفظة، أدخل العدد وابدأ الإنشاء.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="مولّد المحافظ"><figcaption><p>مدخل مولّد المحافظ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="مولّد المحافظ"><figcaption><p>مدخل مولّد المحافظ</p></figcaption></figure>
 
 ### 2. أدخل العدد
 
 في «إدخال العدد» أدخل عدد المحافظ المطلوب إنشاؤها. لا يوجد حد أقصى 500؛ وكلما زاد العدد طال وقت الإنشاء.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="إدخال عدد المحافظ"><figcaption><p>أدخل العدد في الحقل (المربع الأحمر)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="إدخال عدد المحافظ"><figcaption><p>أدخل العدد في الحقل (المربع الأحمر)</p></figcaption></figure>
 
 ### 3. اضغط إنشاء محافظ
 
 بعد الضغط على «إنشاء محافظ» تعرض الصفحة «جارٍ الإنشاء x / الإجمالي» وشريط تقدم، ويتحدث الجدول كل 25 محفظة. ويمكن الضغط على «إيقاف» في أي لحظة أثناء الإنشاء، فتُحفظ المحافظ التي أُنشئت.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="تقدم الإنشاء"><figcaption><p>المربع الأحمر: التقدم وزر «إيقاف»؛ وأسفله المحافظ المُنشأة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="تقدم الإنشاء"><figcaption><p>المربع الأحمر: التقدم وزر «إيقاف»؛ وأسفله المحافظ المُنشأة</p></figcaption></figure>
 
 بعد اكتمال الإنشاء يعرض الجدول عنوان كل محفظة ومفتاحها الخاص (العبارة الاستردادية)، والخطوة التالية هي التصدير إلى Excel.
 
@@ -45,7 +45,7 @@ description: إنشاء عناوين ومفاتيح خاصة لمحافظ TON V4
 
 وإذا كنت ستُنشئ دفعة تالية فصدّر الحالية أولًا؛ فالدفعة الجديدة تحل محل الجدول الحالي ولا تُضاف إليه.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="تصدير Excel"><figcaption><p>المربع الأحمر: بعد اكتمال الإنشاء اضغط «تصدير Excel»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="تصدير Excel"><figcaption><p>المربع الأحمر: بعد اكتمال الإنشاء اضغط «تصدير Excel»</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

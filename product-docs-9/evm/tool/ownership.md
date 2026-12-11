@@ -18,7 +18,7 @@ Das Ownership-Tool liest zuerst `owner()` und zeigt dir den aktuellen Eigentüme
 
 In der Karte „Token-Vertrag“ die Token-Adresse eintragen und `Eigentümer lesen` klicken. Unter dem Feld erscheinen Name, Symbol und Dezimalstellen aus dem Vertrag – so siehst du sofort, ob die Adresse stimmt; darunter steht `Aktueller Eigentümer: 0x…`. Hat der Vertrag keine Methode `owner()`, meldet die Seite einen Lesefehler.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>owner() lesen: darunter Token-Infos und aktueller Eigentümer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>owner() lesen: darunter Token-Infos und aktueller Eigentümer</p></figcaption></figure>
 
 Ist die verbundene Wallet nicht der Eigentümer, steht unter der Karte „Die aktuelle Wallet 0x… ist nicht Eigentümer dieses Vertrags (0x…), bitte mit der Eigentümer-Wallet verbinden“ – beide Aktionsbuttons bleiben grau.
 
@@ -26,13 +26,13 @@ Ist die verbundene Wallet nicht der Eigentümer, steht unter der Karte „Die ak
 
 In der Karte „Eigentum übertragen“ die neue Eigentümeradresse eintragen, `Eigentum übertragen` klicken und in der Wallet bestätigen. Der Status läuft von der Simulation über „wartet auf Signatur“ bis bestätigt. Im Beispiel-Screenshot ist nicht der Eigentümer verbunden, deshalb ist der Button grau; mit der Eigentümer-Wallet wird er klickbar.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Neue Eigentümeradresse eintragen und die Übertragung absenden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Neue Eigentümeradresse eintragen und die Übertragung absenden</p></figcaption></figure>
 
 ### 3. Eigentum aufgeben
 
 Die Karte „Eigentum aufgeben“ erklärt zuerst die Folgen: Vorher prüfen, dass Marketing-Wallet und Dividenden angekommen sind; Gebühren werden erst ab der „eingestellten Schwelle“ automatisch getauscht, und bei wenig Volumen, dünner Liquidität oder zu viel Verbrennung wird diese Schwelle womöglich lange nicht erreicht – nach dem Aufgeben lässt sie sich nicht mehr senken. Häkchen bei `Mir ist klar, dass das Aufgeben endgültig ist und sich nicht rückgängig machen lässt` setzen, dann den roten Button `Eigentum aufgeben` klicken (ebenfalls nur mit der Eigentümer-Wallet möglich).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Erst nach dem Häkchen lässt sich das Aufgeben absenden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Erst nach dem Häkchen lässt sich das Aufgeben absenden</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

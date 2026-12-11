@@ -36,13 +36,13 @@ La page indique que l’on peut baisser le GAS en mode « volume anti-MEV » ; s
 
 Les paramètres avancés sont désactivés par défaut : multi-thread, multi-tokens simultanés, token comme frais, flash loan, nombre de cycles. « Token comme frais » et « flash loan » sont les options propres au volume anti-MEV par rapport au mode pump. L’aide des paramètres avancés indique : « Toutes les options facultatives sont regroupées ici, repliées par défaut ; n’y touchez pas si vous n’en avez pas besoin. »
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Mode volume anti-MEV : montant, paramètres d’exécution, token comme frais et flash loan"><figcaption><p>Sélectionnez « volume anti-MEV ». Les paramètres avancés affichent « token comme frais » et « flash loan », désactivés par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Mode volume anti-MEV : montant, paramètres d’exécution, token comme frais et flash loan"><figcaption><p>Sélectionnez « volume anti-MEV ». Les paramètres avancés affichent « token comme frais » et « flash loan », désactivés par défaut</p></figcaption></figure>
 
 ### 3. Cliquer sur « Démarrer » et garder la page ouverte
 
 Dans le « Journal d’exécution », cliquez sur « Démarrer » et, pour terminer, sur « Arrêter ». Sans token sélectionné, « Prix actuel » peut afficher $ NaN. À droite s’affiche « Frais : 0.001 SOL ». Gardez la page ouverte pendant l’exécution. Cet article ne contient aucune capture de résultat.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL</p></figcaption></figure>
 
 ## Résultat et points importants
 

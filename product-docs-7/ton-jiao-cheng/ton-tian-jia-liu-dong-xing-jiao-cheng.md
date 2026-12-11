@@ -21,13 +21,13 @@ description: إضافة سيولة إلى مجمع STON.fi موجود، مع م�
 
 افتح الصفحة: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="إضافة السيولة"><figcaption><p>صفحة إضافة السيولة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="إضافة السيولة"><figcaption><p>صفحة إضافة السيولة</p></figcaption></figure>
 
 ### 2. اختر زوج التداول
 
 في «اختيار زوج التداول» تأكد من عملة الأساس وعملة التسعير، واختر مجمع STON.fi المقابل.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="اختيار زوج التداول"><figcaption><p>المربع الأحمر: تأكد من زوج مثل TON / USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="اختيار زوج التداول"><figcaption><p>المربع الأحمر: تأكد من زوج مثل TON / USD₮</p></figcaption></figure>
 
 ### 3. حدد كمية الإيداع
 
@@ -38,19 +38,19 @@ description: إضافة سيولة إلى مجمع STON.fi موجود، مع م�
 
 بعد الإضافة تحصل على وحدات LP حسب حصتك.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="تحديد كمية الإيداع"><figcaption><p>المربع الأحمر: أدخل الكمية في جهة TON أو USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="تحديد كمية الإيداع"><figcaption><p>المربع الأحمر: أدخل الكمية في جهة TON أو USD₮</p></figcaption></figure>
 
 ### 4. راجع معاينة المعاملة
 
 تعرض «معاينة المعاملة» على اليمين كميتي الإيداع وLP المتوقع ونسبة حصتك بعد الإضافة والانزلاق السعري ورسوم الخدمة وغاز الشبكة.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="معاينة المعاملة"><figcaption><p>معاينة المعاملة: كمية الإيداع وLP المتوقع والانزلاق والرسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="معاينة المعاملة"><figcaption><p>معاينة المعاملة: كمية الإيداع وLP المتوقع والانزلاق والرسوم</p></figcaption></figure>
 
 ### 5. أضف السيولة
 
 اضغط «إضافة سيولة» وأكد المعاملة في المحفظة. بعد اكتمال التأكيد على السلسلة تدخل وحدات LP إلى محفظتك، ويزداد احتياطي الجهتين في المجمع بالتوازي.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="زر إضافة السيولة"><figcaption><p>المربع الأحمر: بعد ربط المحفظة اضغط «إضافة سيولة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="زر إضافة السيولة"><figcaption><p>المربع الأحمر: بعد ربط المحفظة اضغط «إضافة سيولة»</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

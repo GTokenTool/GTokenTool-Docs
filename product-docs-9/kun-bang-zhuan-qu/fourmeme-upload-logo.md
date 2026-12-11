@@ -31,7 +31,7 @@ Die Four.meme-Seite kann sich ändern; wichtig ist nur ein Bildlink, der sich in
 
 Wenn die Vorschau links korrekt erscheint, trage Token-Name, Kürzel und Beschreibung ein und schließe die Erstellung nach [FOUR: Token erstellen und im Bundle kaufen](four-create-and-buy.md) ab.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Den static.four.meme-Link im Four-Bereich als Logo-URL einfügen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Den static.four.meme-Link im Four-Bereich als Logo-URL einfügen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

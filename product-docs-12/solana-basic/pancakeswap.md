@@ -20,47 +20,47 @@ PancakeSwap is de meest gebruikte DEX op BSC. Deze handleiding volgt de standaar
 
 Ga naar PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc) en klik rechtsboven op wallet verbinden.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>PancakeSwap openen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>PancakeSwap openen</p></figcaption></figure>
 
 Kies MetaMask en bevestig in je wallet.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Wallet kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Wallet kiezen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Verbinding gelukt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Verbinding gelukt</p></figcaption></figure>
 
 ### 2. Liquiditeitspagina openen en V2 kiezen
 
 Ga in het menu naar «Earn» → «Farms / Liquidity», of open direct de [pagina met je liquiditeitsposities](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Naar liquiditeit</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Naar liquiditeit</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Overzicht van je liquiditeitsposities</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Overzicht van je liquiditeitsposities</p></figcaption></figure>
 
 Klik op «Add liquidity».
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Liquiditeit toevoegen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Liquiditeit toevoegen</p></figcaption></figure>
 
 ### 3. Handelspaar kiezen
 
 Kies twee tokens: meestal BNB of USDT links en je eigen token rechts.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Handelspaar kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Handelspaar kiezen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Je eigen token zoeken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Je eigen token zoeken</p></figcaption></figure>
 
 Na het kiezen van het paar moet je beslist «Add V2 liquidity» selecteren. V3 is alleen geschikt voor standaardtokens; tokens met een eigen mechanisme horen in V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>V2 kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>V2 kiezen</p></figcaption></figure>
 
 ### 4. Aantallen invoeren, goedkeuren en toevoegen
 
 Vul de aantallen van beide tokens in volgens je planning. De verhouding tussen die twee is de startprijs: 1000 USDT + 1000 tokens betekent bijvoorbeeld een startprijs van 1U.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Aantallen aan beide kanten invoeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Aantallen aan beide kanten invoeren</p></figcaption></figure>
 
 Keur eerst USDT goed en daarna je eigen token.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Tokens goedkeuren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Tokens goedkeuren</p></figcaption></figure>
 
 Klik na een geslaagde goedkeuring op «Add» en bevestig in je wallet. Daarna zie je de poolgegevens terug op de liquiditeitspagina.
 
@@ -70,25 +70,25 @@ Klik na een geslaagde goedkeuring op «Add» en bevestig in je wallet. Daarna zi
 
 Zoek je positie op de liquiditeitspagina en klik op «Manage this pair».
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Positie beheren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Positie beheren</p></figcaption></figure>
 
 Klik op «Remove».
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Liquiditeit verwijderen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Liquiditeit verwijderen</p></figcaption></figure>
 
 Kies hoeveel je terugtrekt: 50% voor de helft, `Max` voor 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Percentage kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Percentage kiezen</p></figcaption></figure>
 
 Klik op goedkeuren en bevestig in je wallet.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Goedkeuren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Goedkeuren</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
 
 Klik nogmaals op «Remove» en bevestig de transactie stap voor stap; daarmee haal je de liquiditeit eruit. Terug op de liquiditeitspagina is je positie verdwenen.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Verwijderen bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Verwijderen bevestigen</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Wachten tot de transactie on-chain staat</p></figcaption></figure>
 

@@ -27,7 +27,7 @@ description: "Локальная генерация vanity-адресов Solana
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Страница генерации vanity-адресов"><figcaption><p>Генерация vanity-адреса (Base58, 58 символов)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Страница генерации vanity-адресов"><figcaption><p>Генерация vanity-адреса (Base58, 58 символов)</p></figcaption></figure>
 
 ### 2. Задайте префикс, суффикс и параметры
 
@@ -35,9 +35,9 @@ description: "Локальная генерация vanity-адресов Solana
 * **Учитывать регистр**: по умолчанию «Нет»; если нужен точный регистр, переключите на «Да».
 * **Число потоков**: 1 / 4 / 8 / 16, по умолчанию 1. Если позволяет мощность компьютера, увеличьте значение, чтобы ускорить перебор.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Префикс и суффикс"><figcaption><p>Ввод префикса и суффикса vanity-адреса</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Префикс и суффикс"><figcaption><p>Ввод префикса и суффикса vanity-адреса</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Включение учёта регистра"><figcaption><p>Переключатель «Учитывать регистр» в положении «Да»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Включение учёта регистра"><figcaption><p>Переключатель «Учитывать регистр» в положении «Да»</p></figcaption></figure>
 
 {% hint style="warning" %}
 Не используйте запрещённые в Base58 символы: `0`, `O`, `I`, `l`. Слишком длинный шаблон может не совпасть за очень долгое время.
@@ -47,7 +47,7 @@ description: "Локальная генерация vanity-адресов Solana
 
 Нажмите «Создать»: страница покажет число найденных вариантов, скорость, сложность и ожидаемое время. Как только адрес найден, **сразу сохраните приватный ключ**, а затем импортируйте его в Phantom или другой кошелёк. Чтобы остановить перебор, нажмите «Стоп».
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Генерация и остановка"><figcaption><p>Число потоков и кнопки «Создать / Стоп»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Генерация и остановка"><figcaption><p>Число потоков и кнопки «Создать / Стоп»</p></figcaption></figure>
 
 {% hint style="danger" %}
 Приватный ключ даёт полный контроль над активами. Храните его офлайн, не отправляйте скриншоты в мессенджеры: при потере ключ не восстановить. Vanity-адрес заметнее обычного, поэтому и хранить его нужно строже.

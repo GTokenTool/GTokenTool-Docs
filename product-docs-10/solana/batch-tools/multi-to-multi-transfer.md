@@ -36,7 +36,7 @@ Sağ üstten **Solana Mainnet** seçin. “Hazırlık” bölümünde şunları 
 
 Satır sayılarının eşit ve adreslerin doğru olduğunu kontrol ettikten sonra “İleri”ye tıklayın. Sayfanın altında ücretin yaklaşık **0.001 SOL** olduğu (çift başına) belirtilir.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Çoktan çoğa transfer hazırlık adımı"><figcaption><p>Çoktan çoğa transfer · 1. adım: hazırlık</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Çoktan çoğa transfer hazırlık adımı"><figcaption><p>Çoktan çoğa transfer · 1. adım: hazırlık</p></figcaption></figure>
 
 ### 2. “Onay”: miktar ve aralık ayarları
 

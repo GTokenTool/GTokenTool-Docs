@@ -19,13 +19,13 @@ TronLink'in hem mobil uygulaması hem de tarayıcı eklentisi vardır. Uygulamay
 
 TronLink'in resmi sitesini açın: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/) ve Google Chrome simgesine tıklayın; eklenti kurulum sayfasına yönlendirilirsiniz.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Google Chrome simgesine tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Google Chrome simgesine tıklayın</p></figcaption></figure>
 
 Ya da doğrudan bağlantıyla eklenti kurulum sayfasına gidin:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) adresinden kurulum sayfasını açın ve «Add To Chrome» (Chrome'a ekle) düğmesine tıklayın.
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Chrome'a ekleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Chrome'a ekleyin</p></figcaption></figure>
 
 Açılan pencerede «Eklentiyi ekle»ye tıklayın.
 

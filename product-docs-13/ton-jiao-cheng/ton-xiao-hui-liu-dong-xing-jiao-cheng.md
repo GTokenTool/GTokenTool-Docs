@@ -26,13 +26,13 @@ description: "LP टोकन ब्लैक होल पते पर भे�
 * **वॉलेट ऑपरेशन**: कनेक्ट किया हुआ वॉलेट इस्तेमाल करें; हर चरण पर एक साइन;
 * **प्राइवेट की ऑपरेशन**: प्राइवेट की या रिकवरी फ्रेज़ इंपोर्ट करके लोकल साइन करें।
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="लिक्विडिटी बर्न करें"><figcaption><p>लिक्विडिटी बर्न करने का पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="लिक्विडिटी बर्न करें"><figcaption><p>लिक्विडिटी बर्न करने का पेज</p></figcaption></figure>
 
 ### 2. LP पोज़िशन खोजें और चुनें
 
 वॉलेट कनेक्ट या इंपोर्ट करने के बाद «रीफ़्रेश» पर क्लिक करें; पेज «मेरी लिक्विडिटी» में पते के पास मौजूद पूल, LP बैलेंस और हिस्सा दिखाता है। पूल जाँचकर «चुनें» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP पोज़िशन"><figcaption><p>लाल बॉक्स: जिस LP पोज़िशन को बर्न करना है उसे चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="LP पोज़िशन"><figcaption><p>लाल बॉक्स: जिस LP पोज़िशन को बर्न करना है उसे चुनें</p></figcaption></figure>
 
 ### 3. बर्न करने की मात्रा भरें और वापस न होने की पुष्टि करें
 

@@ -23,7 +23,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets
 
 Kies rechtsboven **Solana Mainnet** en klik op "Connect" om je wallet te verbinden.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Assets migreren met één wallet"><figcaption><p>Bronwallet: één wallet / meerdere wallets</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Assets migreren met één wallet"><figcaption><p>Bronwallet: één wallet / meerdere wallets</p></figcaption></figure>
 
 ### 2. Eén wallet: vink assets aan en vul het ontvangstadres in
 
@@ -31,7 +31,7 @@ De standaardmodus "Eén wallet" scant de wallet die nu verbonden is. Klik op "Li
 
 Vul bij "Ontvangstadres" het doeladres in. Onderaan zie je het aantal geselecteerde wallets, het aantal tokens en de geschatte kosten.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Tokenlijst"><figcaption><p>Lijst vernieuwen, assets aanvinken en "SOL meenemen"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Tokenlijst"><figcaption><p>Lijst vernieuwen, assets aanvinken en "SOL meenemen"</p></figcaption></figure>
 
 ### 3. Meerdere wallets: eerst importeren, dan migreren (optioneel)
 
@@ -42,11 +42,11 @@ Schakel over naar "Meerdere wallets" en klik op "Wallet importeren". Je kunt kie
 
 Bij handmatig importeren plak je de privésleutels regel voor regel of upload je een bestand; dubbele regels worden verwijderd. Je kunt ook "Ook opslaan in de lokale wallet-assistent" aanvinken.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Modus met meerdere wallets"><figcaption><p>Modus met meerdere wallets: na het importeren in bulk migreren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Modus met meerdere wallets"><figcaption><p>Modus met meerdere wallets: na het importeren in bulk migreren</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menu voor wallet importeren"><figcaption><p>Importmenu: lokale wallet-assistent / handmatig wallets importeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menu voor wallet importeren"><figcaption><p>Importmenu: lokale wallet-assistent / handmatig wallets importeren</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Venster voor het importeren van wallets"><figcaption><p>Handmatig importeren: één privésleutel per regel, bestand uploaden kan ook</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Venster voor het importeren van wallets"><figcaption><p>Handmatig importeren: één privésleutel per regel, bestand uploaden kan ook</p></figcaption></figure>
 
 {% hint style="warning" %}
 Privésleutels worden alleen lokaal gebruikt om te ondertekenen. Ben je klaar met een actie waarbij privésleutels nodig waren, wissel dan bij voorkeur van wallet; plak privésleutels nooit in een omgeving die je niet vertrouwt.
@@ -56,7 +56,7 @@ Privésleutels worden alleen lokaal gebruikt om te ondertekenen. Ben je klaar me
 
 Controleer het ontvangstadres en de aangevinkte assets en klik op de migratieknop; bevestig daarna de handtekening in je wallet. De werkelijke netwerkkosten kunnen iets afwijken; het resultaat on-chain is leidend.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Ontvangstadres en kosten"><figcaption><p>Ontvangstadres, samenvatting en kosten; onderteken na Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Ontvangstadres en kosten"><figcaption><p>Ontvangstadres, samenvatting en kosten; onderteken na Connect</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

@@ -32,13 +32,13 @@ description: Отказ от прав на дополнительную эмис
 
 Подключите кошелёк и выберите в списке сетей **Main** (мейннет).
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Подключение кошелька и выбор мейннета</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Подключение кошелька и выбор мейннета</p></figcaption></figure>
 
 ### 2. Введите адрес токена и загрузите данные
 
 Укажите адрес токена в поле «Адрес токена» и загрузите данные. Страница покажет информацию о токене (название, стандарт, общий объём выпуска), а ниже в блоке «Управление правами» появятся три пункта: отказ от права на заморозку, отказ от права на эмиссию и отказ от права на обновление.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Ввод данных токена и загрузка</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Ввод данных токена и загрузка</p></figcaption></figure>
 
 ### 3. Проверьте, есть ли у вас соответствующее право
 
@@ -48,7 +48,7 @@ description: Отказ от прав на дополнительную эмис
 
 Если напротив права указано «Отозвано», значит у текущего кошелька этого права нет и действие недоступно. Работать можно только с правами, которые вам принадлежат.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Право уже отозвано</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Право уже отозвано</p></figcaption></figure>
 
 ### 4. Выберите права для отказа и подтвердите
 

@@ -26,17 +26,17 @@ description: "عدّل اسم العملة ورمزها وشعارها ووصف�
 
 اربط المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة.
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة الرئيسية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة الرئيسية</p></figcaption></figure>
 
 ### 2. أدخل العملة وتأكد من امتلاك صلاحية التحديث
 
 أدخل عنوان العملة، فتحمّل الصفحة بياناتها الحالية وتعرضها.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>أدخل العملة لتحميل بياناتها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>أدخل العملة لتحميل بياناتها</p></figcaption></figure>
 
 إن لم تكن المحفظة الحالية تحمل صلاحية التحديث، فستعرض الصفحة في أسفلها أنه لا يمكن التعديل. عندئذ بدّل إلى المحفظة التي تحمل صلاحية التحديث؛ وإن كانت الصلاحية قد أُلغيت بالفعل فلن يمكن تعديل بيانات هذه العملة.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>الواجهة عند عدم امتلاك الصلاحية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>الواجهة عند عدم امتلاك الصلاحية</p></figcaption></figure>
 
 ### 3. املأ بيانات العملة الجديدة
 

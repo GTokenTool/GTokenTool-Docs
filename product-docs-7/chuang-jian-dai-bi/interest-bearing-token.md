@@ -22,15 +22,15 @@ description: "عملة الفائدة المركبة للحائزين: الرص�
 
 افتح [صفحة الإصدار](https://www.gtokentool.com/tokenfactory?chainId=56)، اختر الشبكة ثم «ربط المحفظة» و**Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
 
 ### 2. اختر النوع واملأ الأساسيات
 
 في «اختيار نوع العملة» اضغط **الفائدة المركبة للحائزين**، واملأ الاسم والرمز والفواصل والعرض ومحفظة التسويق.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>اختر الفائدة المركبة واملأ الأساسيات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>اختر الفائدة المركبة واملأ الأساسيات</p></figcaption></figure>
 
 ### 3. اضبط الفائدة والرسوم
 
@@ -38,13 +38,13 @@ description: "عملة الفائدة المركبة للحائزين: الرص�
 
 ثم اضبط ضريبة الشراء والبيع ومعطيات التسويق وإعادة التغذية حسب الحاجة. منطق التداول أعقد والغاز أعلى من القياسي.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>اضبط معطيات الفائدة والرسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>اضبط معطيات الفائدة والرسوم</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 تأكد أن رسوم النشر **0.05 BNB**، والغاز منفصل. اضغط «إنشاء العملة» وأكد.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 5. بعد النشر
 

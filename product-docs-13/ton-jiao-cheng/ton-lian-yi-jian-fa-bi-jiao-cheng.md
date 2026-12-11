@@ -28,7 +28,7 @@ GTokenTool की TON साइट पर टोकन का नाम, सि�
 
 खुलने वाली विंडो में **Wallets** चुनें, फिर **Tonkeeper** चुनें, और वॉलेट में लौटकर कनेक्शन की पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. टोकन की जानकारी भरें
 
@@ -44,7 +44,7 @@ GTokenTool की TON साइट पर टोकन का नाम, सि�
 
 **परिचय:** वैकल्पिक, एक वाक्य में प्रोजेक्ट का परिचय।
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>टोकन की जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>टोकन की जानकारी भरें</p></figcaption></figure>
 
 ### 3. शुल्क जाँचें और डिप्लॉय करें
 
@@ -52,7 +52,7 @@ GTokenTool की TON साइट पर टोकन का नाम, सि�
 
 जानकारी सही होने पर «डिप्लॉय करें» पर क्लिक करें, Tonkeeper में ट्रांज़ैक्शन की पुष्टि करके शुल्क दें और ऑन-चेन होने का इंतज़ार करें। (वॉलेट की पॉपअप में शीर्षक Keeper भी दिख सकता है — वही वॉलेट है; जब तक वॉलेट कनेक्ट नहीं है, बटन «वॉलेट कनेक्ट करें» दिखाता है और कनेक्ट होने के बाद «डिप्लॉय करें» हो जाता है।)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>वॉलेट में ट्रांज़ैक्शन की पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>वॉलेट में ट्रांज़ैक्शन की पुष्टि करें</p></figcaption></figure>
 
 ### 4. डिप्लॉयमेंट के बाद
 

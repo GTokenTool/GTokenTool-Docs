@@ -22,11 +22,11 @@ Jika hanya ingin koleksi NFT yang bisa terus di-mint tanpa harga dan bonus, guna
 
 Buka [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56), hubungkan dompet. Halaman akan memeriksa apakah jaringan saat ini sudah men-deploy factory penjualan NFT.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Isi parameter penjualan NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Isi parameter penjualan NFT</p></figcaption></figure>
 
 ### 2. Isi info dasar
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Isi nama penjualan, kontrak NFT, dan koin pembayaran</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Isi nama penjualan, kontrak NFT, dan koin pembayaran</p></figcaption></figure>
 
 * **Nama penjualan**: misalnya `G Token Pass`.
 * **Simbol penjualan**: misalnya `GTP`.
@@ -34,14 +34,14 @@ Buka [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Isi materi tampilan
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Unggah sampul dan materi tampilan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Unggah sampul dan materi tampilan</p></figcaption></figure>
 
 * **Gambar NFT**: gambar yang tampil di halaman mint; bisa diunggah atau ditempel tautannya.
 * **Tautan grup**: tautan grup Telegram, misalnya `https://t.me/gtoken`, yang ditampilkan ke peserta.
 
 ### 4. Atur aturan penjualan
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Atur harga, batas pembelian, dan waktu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Atur harga, batas pembelian, dan waktu</p></figcaption></figure>
 
 * **Harga mint**: berapa yang dibayar pengguna untuk mint satu NFT.
 * **Koin pembayaran**: pilih koin pembayaran umum di chain tersebut, atau isi alamat ERC-20 manual.
@@ -62,7 +62,7 @@ Di bawah halaman ditampilkan:
 
 Setelah yakin, klik `Buat penjualan NFT`, lalu bayar biaya dan gas di dompet. Setelah berhasil, halaman menampilkan alamat kontrak penjualan.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Periksa biaya lalu buat penjualan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Periksa biaya lalu buat penjualan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

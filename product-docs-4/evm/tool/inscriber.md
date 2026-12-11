@@ -18,7 +18,7 @@ Una inscripción no llama a un contrato de acuñación: coloca un texto UTF-8 o 
 
 En la esquina superior derecha de la tarjeta «Datos de la inscripción», cambia entre «Modo texto» y «Hexadecimal»; en «Plantilla» puedes elegir «Texto genérico · Raw», «Plantilla BSC-20 Mint» o «JSON personalizado»; al pulsar «Rellenar plantilla» se escribe en el cuadro y luego lo ajustas. Debajo del cuadro se muestran los bytes en tiempo real, por ejemplo «59 bytes · límite 64 KB por inscripción».
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Rellena una plantilla o escribe el contenido; debajo aparecen los bytes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Rellena una plantilla o escribe el contenido; debajo aparecen los bytes</p></figcaption></figure>
 
 La página codifica en UTF-8 tal cual: no altera el orden del JSON ni añade caracteres; lo que escribes es lo que sube a la cadena.
 
@@ -26,7 +26,7 @@ La página codifica en UTF-8 tal cual: no altera el orden del JSON ni añade car
 
 A la derecha, «Vista previa» lista toda la información clave antes de firmar: monedero emisor, dirección de destino (el propio monedero), importe adjunto `0 BNB`, saldo del monedero, gas estimado y consumo, y el calldata final con el hash del contenido.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Revisa el calldata final y el gas estimado antes de firmar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Revisa el calldata final y el gas estimado antes de firmar</p></figcaption></figure>
 
 Puedes pulsar «Copiar» junto a Calldata para guardar una copia; el hash del contenido debe coincidir con el que hayas comprobado en otro sitio.
 
@@ -34,13 +34,13 @@ Puedes pulsar «Copiar» junto a Calldata para guardar una copia; el hash del co
 
 En «Ajustes avanzados» puedes rellenar «Gas Price (Gwei)» (vacío = automático), «Gas Limit» (vacío = estimación automática), «Número de ejecuciones» (1–50 por monedero) y el retardo mínimo/máximo (segundos); en modo lote también se elige «Monederos en paralelo» (de 1 a 5; 1 es secuencial).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Ajustes avanzados: gas, ejecuciones, retardo y paralelismo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Ajustes avanzados: gas, ejecuciones, retardo y paralelismo</p></figcaption></figure>
 
 ### 4. Comprueba e inscribe
 
 Pulsa «Comprobar e inscribir» y se abre la ventana «Confirmar transacción de inscripción»: monedero, cadena, destino, importe adjunto, tamaño de datos y el contenido completo que se va a escribir. Revísalo y pulsa «Firmar y enviar», confirmando en el monedero.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>La ventana de confirmación lista monedero, cadena, tamaño y contenido</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>La ventana de confirmación lista monedero, cadena, tamaño y contenido</p></figcaption></figure>
 
 ## Resultado y avisos
 

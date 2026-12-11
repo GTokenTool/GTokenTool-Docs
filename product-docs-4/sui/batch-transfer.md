@@ -26,13 +26,13 @@ Transferencia en lote: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero». A la derecha, «Este módulo» permite cambiar entre los cuatro modos; ahora estás en «uno a muchos».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Elige el token a enviar
 
 En «Destino del airdrop» pulsa el token y elige SUI o el token concreto; a la derecha se muestran tipo, decimales y saldo.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Elegir el token"><figcaption><p>Destino del airdrop: elige el token y mira el saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Elegir el token"><figcaption><p>Destino del airdrop: elige el token y mira el saldo</p></figcaption></figure>
 
 ### 3. Rellena las direcciones de destino
 
@@ -42,7 +42,7 @@ En «Dirección de destino» escribe dirección e importe por línea (`direcció
 * **Pegar**: una por línea, o separadas por comas o espacios;
 * Si solo pones direcciones, usa «Importe único» a la derecha para completar de una vez.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Direcciones"><figcaption><p>Destinos: sube un archivo o escribe dirección e importe</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Direcciones"><figcaption><p>Destinos: sube un archivo o escribe dirección e importe</p></figcaption></figure>
 
 ### 4. Configura los importes
 
@@ -51,13 +51,13 @@ En «Importe» elige «Importe único» o «Aleatorio por rango», indica el val
 * **Importe único**: la misma cantidad para todas las direcciones;
 * **Aleatorio por rango**: genera un importe al azar entre mínimo y máximo para cada una.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Importes"><figcaption><p>Importe único o aleatorio, aplicado a todas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Importes"><figcaption><p>Importe único o aleatorio, aplicado a todas</p></figcaption></figure>
 
 ### 5. Envía y confirma en el monedero
 
 Revisa direcciones e importes (el número debe corresponder línea a línea con las direcciones de la izquierda) y pulsa enviar; confirma en el monedero.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Comisiones y envío"><figcaption><p>Comisiones: revisa el total y la comisión y envía</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Comisiones y envío"><figcaption><p>Comisiones: revisa el total y la comisión y envía</p></figcaption></figure>
 
 ## Resultado y avisos
 

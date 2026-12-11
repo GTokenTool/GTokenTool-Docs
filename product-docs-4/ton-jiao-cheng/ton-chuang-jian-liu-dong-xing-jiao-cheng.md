@@ -21,7 +21,7 @@ La comisión de plataforma es de **2 TON por operación de monedero**, más el g
 
 Abre [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create).
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Crear liquidez"><figcaption><p>Página de creación de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Crear liquidez"><figcaption><p>Página de creación de liquidez</p></figcaption></figure>
 
 ### 2. Prepara el monedero
 
@@ -30,13 +30,13 @@ Abre [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/flu
 
 Tras importar, la página muestra la dirección y el saldo de TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Preparar el monedero"><figcaption><p>Conecta el monedero o importa clave/frase semilla abajo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Preparar el monedero"><figcaption><p>Conecta el monedero o importa clave/frase semilla abajo</p></figcaption></figure>
 
 ### 3. Elige el DEX
 
 En «DEX» confirma **STON.fi**. Ahora solo se admite STON.fi; los demás DEX están en integración.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Elegir DEX"><figcaption><p>Recuadro: elige STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Elegir DEX"><figcaption><p>Recuadro: elige STON.fi</p></figcaption></figure>
 
 ### 4. Configura Token A y Token B
 
@@ -46,7 +46,7 @@ En «DEX» confirma **STON.fi**. Ahora solo se admite STON.fi; los demás DEX es
 
 La proporción del primer depósito es el precio inicial del pool. Por ejemplo, 100 TON y 10.000 tokens dan un precio inicial de 1 TON = 100 tokens.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B"><figcaption><p>Recuadro: elige Token B y rellena ambas cantidades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B"><figcaption><p>Recuadro: elige Token B y rellena ambas cantidades</p></figcaption></figure>
 
 ### 5. Revisa slippage y comisiones
 
@@ -54,13 +54,13 @@ La proporción del primer depósito es el precio inicial del pool. Por ejemplo, 
 * **Comisión**: 2 TON por operación de monedero, más gas;
 * Confirma que tienes TON y Jetton suficiente.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage y comisiones"><figcaption><p>Recuadro: slippage; debajo, la comisión</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage y comisiones"><figcaption><p>Recuadro: slippage; debajo, la comisión</p></figcaption></figure>
 
 ### 6. Crea la liquidez
 
 Pulsa «Crear liquidez» y confirma en el monedero. Cuando la transacción se confirme, el pool aparece en STON.fi y los LP entran en tu monedero.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Botón de creación"><figcaption><p>Recuadro: «Crear liquidez»; se activa al conectar y rellenar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Botón de creación"><figcaption><p>Recuadro: «Crear liquidez»; se activa al conectar y rellenar</p></figcaption></figure>
 
 ## Resultado y avisos
 

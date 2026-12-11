@@ -23,11 +23,11 @@ Diese Seite legt nur die Kollektion an – ohne bezahltes Minting und ohne Empfe
 
 Öffne [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) und verbinde die Wallet. Das aktuelle Netzwerk muss die NFT-Kollektion-Factory haben; die Seite sagt direkt, ob es unterstützt wird.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Kollektion-Infos eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Kollektion-Infos eintragen</p></figcaption></figure>
 
 ### 2. Kollektion-Infos eintragen
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Name, Symbol, Auflage, Eigentümeradresse und Cover eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Name, Symbol, Auflage, Eigentümeradresse und Cover eintragen</p></figcaption></figure>
 
 * **NFT-Name**: Name der Kollektion, zum Beispiel `G Token Pass`.
 * **NFT-Symbol**: Kürzel, zum Beispiel `GTP`.
@@ -42,7 +42,7 @@ Die Seite berechnet vorab die Vertragsadresse nach dem Deployment – vor dem Er
 
 Deployment-Gebühr prüfen, `NFT erstellen` klicken und Gebühr plus Gas in der Wallet zahlen. Danach zeigt die Seite die NFT-Vertragsadresse.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Deployment-Gebühr prüfen und „NFT erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Deployment-Gebühr prüfen und „NFT erstellen“ klicken</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

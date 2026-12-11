@@ -19,7 +19,7 @@ Sayfayı açın: [https://tron.gtokentool.com/energy](https://tron.gtokentool.co
 
 Sayfa, piyasadaki güncel enerji fiyatını, en küçük/en büyük sipariş miktarını ve desteklenen süreleri gösterir.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Enerji kiralama siparişi"><figcaption><p>Kiralama miktarını ve süreyi girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Enerji kiralama siparişi"><figcaption><p>Kiralama miktarını ve süreyi girin</p></figcaption></figure>
 
 ### 2. Cüzdanı bağlayın
 
@@ -39,7 +39,7 @@ Formu doldurduğunuzda sağ tarafta sipariş bilgileri, ödenecek tutar ve «Tah
 
 Örneğin: 1 saat için 100.000 enerji kiraladığınızda sayfa yaklaşık **8.75 TRX** teklif eder ve bununla yaklaşık 3 sıradan TRC-20 transferi yapabileceğiniz öngörülür.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Enerji teklifi"><figcaption><p>Sipariş bilgileri, ödenecek tutar ve tahmini transfer sayısı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Enerji teklifi"><figcaption><p>Sipariş bilgileri, ödenecek tutar ve tahmini transfer sayısı</p></figcaption></figure>
 
 ### 6. Ödeyin ve hesaba geçişi doğrulayın
 

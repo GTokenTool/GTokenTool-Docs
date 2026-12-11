@@ -22,11 +22,11 @@ IDO طريقة يطرح بها المشروع عملته للاكتتاب الع
 
 افتح [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56)، واربط المحفظة واختر الشبكة. وتُعرض رسوم النشر ورسوم المنصة بحسب الشبكة الحالية.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>إدخال معاملات IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>إدخال معاملات IDO</p></figcaption></figure>
 
 ### 2. اضبط وقت البداية والنهاية
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>تحديد وقت بدء الاكتتاب وانتهائه</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>تحديد وقت بدء الاكتتاب وانتهائه</p></figcaption></figure>
 
 * **وقت البداية**: لا يمكن للمستخدم الاكتتاب قبل حلوله.
 * **وقت النهاية**: يجب أن يكون بعد وقت البداية.
@@ -35,7 +35,7 @@ IDO طريقة يطرح بها المشروع عملته للاكتتاب الع
 
 ### 3. اختر ما يدفعه المستخدم وبأي سعر صرف
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>اختيار عملة الدفع وسعر الصرف</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>اختيار عملة الدفع وسعر الصرف</p></figcaption></figure>
 
 * **العملة التي يدفعها المستخدم (عملة الجمع)**: تحدد ما يشتري به المستخدم، ويمكن اختيار BNB أو إدخال أي عنوان ERC-20. وهذه ليست عملة المشروع التي يستلمها في النهاية.
 * **أدنى شراء / أعلى شراء**: الحد الأدنى والأعلى للمساهمة من عنوان واحد. وتركه فارغًا يعني بلا حد.
@@ -51,7 +51,7 @@ IDO طريقة يطرح بها المشروع عملته للاكتتاب الع
 * **التوزيع الفوري بعملة الدفع**: تُدفع مكافأة الإحالة للمُحيل بعملة المشاركة لحظة اكتتاب المستخدم وتصل فورًا.
 * **التوزيع بعملة المشروع**: تُحوَّل المكافأة إلى عملة المشروع وتُستلم مع حصة المستخدم نفسه. ويتطلب هذا الخيار ربط عملة المشروع في لوحة التحكم وتجهيز رصيد مسبق.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>ضبط مستويات مكافآت الإحالة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>ضبط مستويات مكافآت الإحالة</p></figcaption></figure>
 
 ### 5. عنوان مميز (اختياري)
 
@@ -59,7 +59,7 @@ IDO طريقة يطرح بها المشروع عملته للاكتتاب الع
 
 ### 6. اختر قالب موقع المشروع
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>اختيار قالب موقع المشروع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>اختيار قالب موقع المشروع</p></figcaption></figure>
 
 يمكنك عند الإنشاء اختيار قالب موقع لهذه الجولة، وتستخدم لوحة التحكم القالب نفسه افتراضيًا بعد الإنشاء:
 
@@ -69,7 +69,7 @@ IDO طريقة يطرح بها المشروع عملته للاكتتاب الع
 * **#4 سكون**: ورق كريمي بروح هادئة، ملصق بعرض كامل مع بطاقة اكتتاب على اليمين.
 * **#5 آفاق**: إحساس الورق الكريمي، ومشاهد تنكشف بالتمرير مع لوحة اكتتاب على اليمين.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>اختيار قالب موقع المشروع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>اختيار قالب موقع المشروع</p></figcaption></figure>
 
 ### 7. راجع الرسوم وأنشئ
 
@@ -77,7 +77,7 @@ IDO طريقة يطرح بها المشروع عملته للاكتتاب الع
 
 بعد نجاح الإنشاء تمنح الصفحة هذه الجولة نطاقًا مؤقتًا، ويمكن فتحه لمشاهدة موقع المشروع مباشرة.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>راجع الرسوم ثم أنشئ IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>راجع الرسوم ثم أنشئ IDO</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -28,13 +28,13 @@ Diese Anleitung beschreibt den Standard-SPL-Token. Token mit Transfergebühr fin
 
 Klicke auf „Wallet verbinden“, bestätige die Verbindung im Wallet und wähle als Netzwerk **Main** (Mainnet). Nach dem Verbinden steht deine Wallet-Adresse oben rechts. Der Screenshot zeigt das Testnet – für echte Token bitte **Main** wählen.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 2. Modus wählen, Token-Daten eintragen, Logo hochladen
 
 Wähle unter „Token-Modus“ zuerst den Modus (hier „Standard-Token“, weil ein Standard-SPL-Token entsteht) und fülle dann die Token-Daten aus:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
 
 **Token-Name**: der vollständige Name (z. B. GTokenTool); Englisch, Chinesisch oder gemischt, maximal 32 Zeichen.
 
@@ -54,7 +54,7 @@ Wähle unter „Token-Modus“ zuerst den Modus (hier „Standard-Token“, weil
 
 Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzufügen`“ ein und fülle nur die Felder aus, die du brauchst – der Rest kann leer bleiben.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
 
 **Website**: Link zur Projektseite.
 
@@ -68,7 +68,7 @@ Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzuf
 
 **Vanity-Contract**: Wenn dir das Aussehen der Contract-Adresse wichtig ist, generiere zuerst mit der Vanity-Funktion eine Adresse und erstelle den Token damit.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Vanity-Contract generieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Vanity-Contract generieren</p></figcaption></figure>
 
 **Berechtigungen**: Hier legst du fest, ob du beim Erstellen auf Update-, Freeze- und Mint-Recht verzichtest und ob der Token an eine andere Adresse geprägt wird.
 
@@ -77,7 +77,7 @@ Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzuf
 * **Mint-Recht aufgeben**: Danach können keine neuen Token mehr geprägt werden, das Gesamtangebot ist fix. Der Verzicht auf das Mint-Recht wirkt auf Investoren meist beruhigend.
 * **An eine feste Adresse prägen**: Der Token geht an die von dir eingetragene Adresse statt an das Wallet, mit dem du erstellst.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Erweiterte Einstellungen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Erweiterte Einstellungen</p></figcaption></figure>
 
 {% hint style="warning" %}
 Ein aufgegebenes Recht lässt sich nicht zurückholen. Wenn du später Liquidität auf Raydium hinzufügen willst, musst du Freeze- und Mint-Recht aufgeben; beim Update-Recht entscheidest du selbst – nach dem Verzicht sind die Metadaten aber endgültig fix.
@@ -87,7 +87,7 @@ Ein aufgegebenes Recht lässt sich nicht zurückholen. Wenn du später Liquidit�
 
 Prüfe alle Angaben und klicke auf `Confirm`. Das Wallet fragt die Transaktion ab; bestätige dort mit `Confirm` und bezahle die Gebühr – damit ist der Token angelegt.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Bestätigung im Wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Bestätigung im Wallet</p></figcaption></figure>
 
 ### 6. Token-Daten prüfen
 

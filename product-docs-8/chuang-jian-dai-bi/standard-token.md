@@ -28,9 +28,9 @@ Ouvrez la [page de création de token](https://www.gtokentool.com/tokenfactory?c
 
 Cliquez sur « Connecter le portefeuille » en haut à droite, choisissez **Injected** dans la fenêtre (portefeuille en extension de navigateur, comme MetaMask) et vérifiez que le réseau du portefeuille correspond à celui de la page.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Sélectionnez le réseau dans le menu en haut de page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Sélectionnez le réseau dans le menu en haut de page</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choisissez Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choisissez Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
 ### 2. Choisir le token standard et renseigner les informations
 
@@ -42,7 +42,7 @@ Dans « Choisir le type de token », cliquez sur **Token standard**, puis rensei
 * **Offre totale** : la quantité frappée en une fois au profit de l’adresse du propriétaire lors du déploiement.
 * **Adresse du propriétaire** : par défaut celle du portefeuille connecté, une autre adresse reste possible.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Renseignez les informations du token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Renseignez les informations du token</p></figcaption></figure>
 
 ### 3. Vérifier les frais et déployer
 
@@ -53,7 +53,7 @@ Descendez jusqu’à la section « Déploiement » :
 
 Cliquez sur « Créer le token », vérifiez le réseau, les frais de plateforme et le gas dans votre portefeuille, puis confirmez la transaction et attendez qu’elle soit on-chain. Tant que le portefeuille n’est pas connecté, le bouton vous invite à le faire.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Vérifiez les frais de plateforme, puis cliquez sur « Créer le token »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Vérifiez les frais de plateforme, puis cliquez sur « Créer le token »</p></figcaption></figure>
 
 ### 4. Une fois le déploiement terminé
 

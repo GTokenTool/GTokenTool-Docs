@@ -24,11 +24,11 @@ Si vous voulez seulement une collection que l’on peut frapper en continu, sans
 
 Ouvrez [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) et connectez le portefeuille. La page vérifie si la factory de ventes NFT est déployée sur le réseau courant.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Saisie des paramètres de la vente NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Saisie des paramètres de la vente NFT</p></figcaption></figure>
 
 ### 2. Renseignez les informations de base
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Saisie du nom de la vente, du contrat NFT et de la devise de paiement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Saisie du nom de la vente, du contrat NFT et de la devise de paiement</p></figcaption></figure>
 
 * **Nom de la vente** : par exemple `G Token Pass`.
 * **Symbole de la vente** : par exemple `GTP`.
@@ -36,14 +36,14 @@ Ouvrez [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.c
 
 ### 3. Ajoutez les visuels
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Téléversement du visuel de couverture et des éléments de présentation</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Téléversement du visuel de couverture et des éléments de présentation</p></figcaption></figure>
 
 * **Image du NFT** : l’image affichée sur la page de mint ; téléversez-la ou collez un lien.
 * **Lien du groupe** : le lien du groupe Telegram, par exemple `https://t.me/gtoken`, affiché aux participants.
 
 ### 4. Définissez les règles de vente
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Réglage du prix, des limites d’achat et des dates</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Réglage du prix, des limites d’achat et des dates</p></figcaption></figure>
 
 * **Prix de mint** : ce que l’utilisateur paie pour un NFT.
 * **Devise de paiement** : les devises courantes de la chaîne, ou l’adresse d’un ERC-20 saisie à la main.
@@ -64,7 +64,7 @@ Le bas de page affiche :
 
 Après vérification, cliquez sur `Créer la vente NFT` et payez les frais et le gas dans le portefeuille. Une fois la création réussie, la page affiche l’adresse du contrat de vente.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Vérification des frais avant la création de la vente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Vérification des frais avant la création de la vente</p></figcaption></figure>
 
 ## Résultat et points importants
 

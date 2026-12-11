@@ -32,7 +32,7 @@ Token-Namen, Adressen und Guthaben in den Screenshots dienen nur als Beispiel �
 
 Der Four-Bereich läuft nur im BNB Chain Mainnet; erscheint oben der Hinweis „nur BNB Chain“, wechsle zuerst das Netzwerk.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four-Bereich: Four.meme-Token anlegen und mit mehreren Wallets im selben Block erstkaufen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Four-Bereich: Four.meme-Token anlegen und mit mehreren Wallets im selben Block erstkaufen</p></figcaption></figure>
 
 ### 2. Token-Daten eintragen und Logo hochladen
 
@@ -44,7 +44,7 @@ Trage unter „Token-Informationen“ ein:
 * **Beschreibung**: ein Satz zum Token.
 * **Website / X / Telegram**: optional; wenn angegeben, fließen sie in die Erstellungsparameter ein.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Token-Daten, Logo-Upload und optional die Social-Links</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Token-Daten, Logo-Upload und optional die Social-Links</p></figcaption></figure>
 
 ### 3. Pool-Währung wählen
 
@@ -52,7 +52,7 @@ Trage unter „Token-Informationen“ ein:
 
 Rechts siehst du Gesamtvolumen der Runde, erste Stufe und Preisstaffel des Pools; die Werte unterscheiden sich je Pool – maßgeblich ist die Anzeige.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Pool-Währung wählen, rechts Gesamtvolumen und Preisstaffel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Pool-Währung wählen, rechts Gesamtvolumen und Preisstaffel</p></figcaption></figure>
 
 ### 4. Steuer einstellen (optional)
 
@@ -65,7 +65,7 @@ Ohne Steuer ist es ein Standard-Token, Käufe und Verkäufe bleiben steuerfrei. 
 
 Die Seite zeigt laufend „Summe aktuell x %“; absenden lässt sich nur bei genau 100 %.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Nach Aktivierung der Steuer müssen die vier Anteile zusammen 100 % ergeben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Nach Aktivierung der Steuer müssen die vier Anteile zusammen 100 % ergeben</p></figcaption></figure>
 
 ### 5. Wallets importieren oder erzeugen
 
@@ -81,7 +81,7 @@ Hinweise:
 * jedes Wallet behält etwa 0,001 BNB für Gas;
 * der Schlüssel signiert nur lokal, wird nicht hochgeladen und nicht gespeichert; tausche die Wallets nach der Nutzung aus.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder direkt neue Wallets erzeugen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder direkt neue Wallets erzeugen</p></figcaption></figure>
 
 ### 6. Kaufbetrag je Wallet festlegen
 
@@ -89,7 +89,7 @@ Trage in der Spalte „Kaufbetrag (BNB)“ Zeile für Zeile ein. Bei gleichen Be
 
 Die Seite summiert „Kaufsumme“ und Servicegebühr. Bei 3 Wallets sind es **5 Transaktionen**: Erstellung + Servicegebühr + 3 Käufe.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>3 Wallets erzeugen und die Kaufbeträge Zeile für Zeile eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>3 Wallets erzeugen und die Kaufbeträge Zeile für Zeile eintragen</p></figcaption></figure>
 
 ### 7. „Erstellen und erstkaufen“ klicken
 
@@ -104,9 +104,9 @@ Prüfe Servicegebühr und Kaufsumme und klicke dann auf „Erstellen und erstkau
 
 Danach zeigt die Seite die **Contract-Adresse des Tokens**; du kannst sie kopieren oder über „Zum Marktkapitalisierungs-Bot“ mit dieser Adresse weiterarbeiten.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Servicegebühr und Kaufsumme prüfen, dann erstellen und erstkaufen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Servicegebühr und Kaufsumme prüfen, dann erstellen und erstkaufen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Erstellt: Token-Adresse und abgeschlossene Schritte</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Erstellt: Token-Adresse und abgeschlossene Schritte</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

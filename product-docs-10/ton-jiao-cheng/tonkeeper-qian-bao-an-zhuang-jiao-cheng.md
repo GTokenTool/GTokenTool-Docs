@@ -18,7 +18,7 @@ Tonkeeper, TON ekosisteminde en çok kullanılan cüzdanlardan biridir; tarayıc
 
 Yukarıdaki mağaza bağlantısını açın ve "Chrome’a ekle"ye tıklayın.
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Bir açılır pencere çıkar, "Uzantıyı ekle"ye tıklayın.
 

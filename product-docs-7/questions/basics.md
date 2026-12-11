@@ -75,9 +75,9 @@ description: ما هو الإصدار، أي سلسلة تختار، وهل تح
 * بعض العملات لها صلاحيات وبعضها لا (مثل العملة القياسية). إن كانت لعملتك صلاحيات، فهي افتراضيًا للمحفظة التي دفعت رسوم الإصدار. من لوحة التحكم أو أداة إدارة الصلاحيات يمكنك استخدامها أو التنازل عنها.
 * [إدارة عملات Solana](https://sol.gtokentool.com/)، [لوحة عملات BSC متعددة السلاسل](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. ما المحفظة المطلوبة للإصدار؟
 

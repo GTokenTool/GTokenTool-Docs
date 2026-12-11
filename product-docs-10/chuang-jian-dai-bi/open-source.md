@@ -14,27 +14,27 @@ description: "G TOKEN resmi sitesi: https://www.gtokentool.com"
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Core zincirine girip kodu doğrulayarak açık kaynak yapın.
 
 #### Sözleşmenizi aşağıdaki şekilde doldurup görseldeki parametreleri seçin.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Açık kaynak parametreleri panelindeki kaynak kodu ve constructor parametrelerini kopyalayıp ilgili alanlara yapıştırın. Sözleşme kodunda reklam istemiyorsanız en üstteki platform adresini silmeniz yeterli.
 
 #### Not: Bu platformda açık kaynak yapmak için constructor parametresi gerekmez; blok gezgini bunları otomatik oluşturduysa temizleyin.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Optimization için «yes» seçin, yani iyileştirmeyi açın.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Ayarlar tamamlandıktan sonra alttaki `Verify and Publish` düğmesine tıklayın; açık kaynak işlemi tamamlanır.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### GTokenTool ile bağlantı <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

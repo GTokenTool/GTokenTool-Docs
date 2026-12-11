@@ -28,9 +28,9 @@ description: "افتح مجموعة أدوات إدارة القيمة السو�
 
 تأكد من أن التنقل الأيسر هو Raydium، وأن الشريط الأيمن «هذه الوحدة · قسم Raydium»، وأن «اختيار DEX» افتراضيًا Raydium AMM. اضغط **Connect** في أعلى اليمين، وتأكد من أن الشبكة **Solana Mainnet** واللغة العربية. جميع لقطات هذا الدرس لحالة فارغة قبل ربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="الدخول إلى إدارة القيمة السوقية من مدخل Raydium، وDEX الافتراضي Raydium AMM"><figcaption><p>عنوان صفحة مدخل Raydium يبقى «إدارة القيمة السوقية»، وDEX الافتراضي Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="الدخول إلى إدارة القيمة السوقية من مدخل Raydium، وDEX الافتراضي Raydium AMM"><figcaption><p>عنوان صفحة مدخل Raydium يبقى «إدارة القيمة السوقية»، وDEX الافتراضي Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="زوج العملات، واختيار DEX افتراضيًا Raydium AMM"><figcaption><p>منطقة زوج العملات نفسها كما في مدخل Jup، لكن DEX الافتراضي هو Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="زوج العملات، واختيار DEX افتراضيًا Raydium AMM"><figcaption><p>منطقة زوج العملات نفسها كما في مدخل Jup، لكن DEX الافتراضي هو Raydium AMM</p></figcaption></figure>
 
 لا يوجد في الصفحة RaydiumV2 أو RaydiumV3 ولا تحكم منفصل «نوع المجمع». ولتبديل المجمع داخل عائلة Raydium، غيّر «اختيار DEX» إلى Raydium AMM أو Raydium CPMM أو Raydium CLMM. وللقائمة الكاملة المكوّنة من 11 خيارًا، وحالة عدم تطابق «Raydium Auto» في شرح الصفحة مع القائمة المنسدلة، راجع [روبوت إدارة القيمة السوقية](jup-volume-bot.md).
 
@@ -42,7 +42,7 @@ description: "افتح مجموعة أدوات إدارة القيمة السو�
 
 أزرار «سجل التشغيل» هي نفسها «بدء» و«إيقاف» و«مسح السجل» و«استعلام مجمع السيولة»، ويظهر على اليمين «الرسوم: 0.001 SOL». بعد الضغط على «بدء» أبقِ الصفحة الحالية مفتوحة، وعند الحاجة إلى الإنهاء اضغط «إيقاف». ولا يتضمن هذا الدرس لقطات لنتائج التنفيذ، ولم يتم الضغط على «استعلام مجمع السيولة» أو «بيع الكل».
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="سجل التشغيل: بدء، إيقاف، الرسوم 0.001 SOL"><figcaption><p>سجل التشغيل في مدخل Raydium كما في مدخل Jup، والرسوم 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="سجل التشغيل: بدء، إيقاف، الرسوم 0.001 SOL"><figcaption><p>سجل التشغيل في مدخل Raydium كما في مدخل Jup، والرسوم 0.001 SOL</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

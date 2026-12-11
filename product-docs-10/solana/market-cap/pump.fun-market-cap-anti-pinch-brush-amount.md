@@ -36,13 +36,13 @@ Sayfa, sandwich korumalı hacim artırma sırasında GAS’in düşürülebilece
 
 Gelişmiş ayarlar varsayılan olarak kapalıdır: çok iş parçacıklı, birden fazla tokeni birlikte artırma, ücret olarak token kullanımı, flash loan, tur sayısı. Bunlardan "ücret olarak token kullanımı" ve "flash loan", fiyat yükseltmeye göre bu moda özgü ek seçeneklerdir. Gelişmiş ayarların açıklaması şöyledir: "Tüm isteğe bağlı özellikler burada toplanır ve varsayılan olarak kapalıdır; ihtiyacınız yoksa dokunmayın."
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Sandwich korumalı hacim artırma modu: tutar, işlem parametreleri, ücret olarak token kullanımı ve flash loan"><figcaption><p>"Sandwich korumalı hacim artır" seçin. Gelişmiş ayarlarda "ücret olarak token kullanımı" ve "flash loan" görünür, varsayılan olarak kapalıdır</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Sandwich korumalı hacim artırma modu: tutar, işlem parametreleri, ücret olarak token kullanımı ve flash loan"><figcaption><p>"Sandwich korumalı hacim artır" seçin. Gelişmiş ayarlarda "ücret olarak token kullanımı" ve "flash loan" görünür, varsayılan olarak kapalıdır</p></figcaption></figure>
 
 ### 3. "Başlat"a tıklayın ve sayfayı açık tutun
 
 "Çalışma günlüğü" bölümünde "Başlat"a tıklayın, bitirmek istediğinizde "Durdur"a tıklayın. Token seçilmediğinde "Güncel fiyat" $ NaN olarak görünebilir. Sağ tarafta "Ücret: 0.001 SOL" görünür. Çalışma sırasında sayfayı açık tutun. Bu sayfada işlem sonucu ekran görüntüsü yoktur.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>"Başlat"a tıklayın. Ücret 0.001 SOL’dir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

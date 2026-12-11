@@ -31,7 +31,7 @@ description: "ارفع الشعار أولًا على Four.meme أو أي مكا
 
 بعد التأكد من ظهور المعاينة على اليسار، أدخل اسم العملة ورمزها ووصفها، ثم أكمل الإنشاء حسب [درس إنشاء عملة FOUR والشراء المجمّع](four-create-and-buy.md).
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>لصق رابط صورة static.four.meme في حقل Logo URL في قسم Four</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>لصق رابط صورة static.four.meme في حقل Logo URL في قسم Four</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

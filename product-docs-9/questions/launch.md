@@ -22,7 +22,7 @@ Ein Token braucht Handel, um Wert zu schaffen – „fertig nach dem Erstellen�
 
 * Manche Wallets zeigen ihn nicht automatisch; füge ihn manuell als benutzerdefinierten Token hinzu.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Wie verifiziere ich den Quellcode?
 
@@ -44,7 +44,7 @@ Ein Token braucht Handel, um Wert zu schaffen – „fertig nach dem Erstellen�
 
 * Regeln je Wallet/Chain/Plattform: kostenpflichtig (Ave, TP), automatisch (OKX bei Solana), manuell mit Website und Socials (BSC, ETH), Datenübernahme von CMC/CG (PancakeSwap, Trust). Logo-Anfragen an den Gruppenadmin [@xuxugege](https://t.me/xuxugege).
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. Warum gibt es keinen Preis?
 

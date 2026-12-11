@@ -22,7 +22,7 @@ description: "Вывод ликвидности из прямых пулов Ray
 
 Откройте страницу: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Пустая форма вывода ликвидности"><figcaption><p>Вывод ликвидности в Solana (кошелёк не подключён / комиссия 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Пустая форма вывода ликвидности"><figcaption><p>Вывод ликвидности в Solana (кошелёк не подключён / комиссия 0.005 SOL)</p></figcaption></figure>
 
 ### 2. Укажите токен, токен котировки и тип пула
 

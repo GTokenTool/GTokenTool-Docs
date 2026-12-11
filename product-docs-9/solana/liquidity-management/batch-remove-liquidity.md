@@ -20,7 +20,7 @@ Die Servicegebühr der Plattform beträgt **0,001 SOL pro gewählter Position** 
 
 Öffne: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Leerer Zustand für Liquidität im Batch entfernen"><figcaption><p>Liquidität im Batch entfernen (Positionen 0 / Servicegebühr 0,001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Leerer Zustand für Liquidität im Batch entfernen"><figcaption><p>Liquidität im Batch entfernen (Positionen 0 / Servicegebühr 0,001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Positionsübersicht und Liste prüfen
 

@@ -26,13 +26,13 @@ Batch-Transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token]
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“. Rechts unter „Dieses Modul“ wechselst du zwischen den vier Modi; aktuell ist „einer an viele“ aktiv.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token zum Senden wählen
 
 Klicke unter „Airdrop-Objekt“ auf den Token und wähle SUI oder den konkreten Token; rechts erscheinen Token-Typ, Dezimalstellen und Wallet-Guthaben.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Airdrop-Token wählen"><figcaption><p>Airdrop-Objekt: Token wählen und Guthaben prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Airdrop-Token wählen"><figcaption><p>Airdrop-Objekt: Token wählen und Guthaben prüfen</p></figcaption></figure>
 
 ### 3. Empfängeradressen eintragen
 
@@ -42,7 +42,7 @@ Trage unter „Empfängeradressen“ zeilenweise Adresse und Betrag ein (`Adress
 * **Direkt einfügen**: eine Adresse pro Zeile oder durch Komma/Leerzeichen getrennt;
 * Bei reinen Adressen füllst du die Beträge rechts über „Einheitlicher Betrag“ nach.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Empfängeradressen eintragen"><figcaption><p>Empfängeradressen: Datei hochladen oder Adressen und Beträge zeilenweise eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Empfängeradressen eintragen"><figcaption><p>Empfängeradressen: Datei hochladen oder Adressen und Beträge zeilenweise eintragen</p></figcaption></figure>
 
 ### 4. Betrag festlegen
 
@@ -51,13 +51,13 @@ Wähle im Bereich „Betrag“ „Einheitlicher Betrag“ oder „Zufällig im B
 * **Einheitlicher Betrag**: alle Adressen bekommen denselben Betrag;
 * **Zufällig im Bereich**: jeder Adresse wird ein Zufallsbetrag zwischen Minimum und Maximum zugewiesen.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Betrag festlegen"><figcaption><p>Betrag: einheitlich oder Zufall im Bereich, dann auf alle anwenden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Betrag festlegen"><figcaption><p>Betrag: einheitlich oder Zufall im Bereich, dann auf alle anwenden</p></figcaption></figure>
 
 ### 5. Senden und in der Wallet bestätigen
 
 Prüfe Empfängeradressen und Beträge (die Anzahl muss Zeile für Zeile zu den Adressen links passen), klicke auf die Senden-Schaltfläche und bestätige die Transaktion in der Wallet.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Kosten und Senden"><figcaption><p>Kostenbereich: Summe und Gebühr prüfen, dann senden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Kosten und Senden"><figcaption><p>Kostenbereich: Summe und Gebühr prüfen, dann senden</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

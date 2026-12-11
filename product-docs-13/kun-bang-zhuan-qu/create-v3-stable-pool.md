@@ -24,9 +24,9 @@ GTokenTool का V3 स्टेबल पूल सिर्फ़ प्र�
 
 कनेक्शन सफल होने पर ऊपर दाईं ओर आपका वॉलेट पता दिखेगा।
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>V3 स्टेबल पूल बनाने का पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>V3 स्टेबल पूल बनाने का पेज</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें: ब्राउज़र वॉलेट चुनें और BNB Chain पर स्विच करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें: ब्राउज़र वॉलेट चुनें और BNB Chain पर स्विच करें</p></figcaption></figure>
 
 ### 2. बेस टोकन चुनें
 
@@ -34,7 +34,7 @@ GTokenTool का V3 स्टेबल पूल सिर्फ़ प्र�
 
 बेस टोकन यानी पूल की दूसरी तरफ़ का स्टेबलकॉइन; आगे भरी जाने वाली हर कीमत इसी टोकन में गिनी जाती है।
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>एक्सचेंज और बेस टोकन चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>एक्सचेंज और बेस टोकन चुनें</p></figcaption></figure>
 
 ### 3. प्रोजेक्ट टोकन का पता भरें
 
@@ -44,7 +44,7 @@ GTokenTool का V3 स्टेबल पूल सिर्फ़ प्र�
 स्टेबल पूल सिर्फ़ स्टैंडर्ड टोकन को समर्थन देता है। टैक्स, ट्रांसफ़र पर कटौती या दूसरे मैकेनिज़्म वाले टोकन के लिए V2 लिक्विडिटी पूल बनाएँ, स्टेबल पूल का इस्तेमाल न करें।
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>प्रोजेक्ट टोकन का पता भरें और सिंबल, दशमलव स्थान व बैलेंस जाँचें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>प्रोजेक्ट टोकन का पता भरें और सिंबल, दशमलव स्थान व बैलेंस जाँचें</p></figcaption></figure>
 
 ### 4. ट्रेड कीमत और पूल मात्रा भरें
 
@@ -53,7 +53,7 @@ GTokenTool का V3 स्टेबल पूल सिर्फ़ प्र�
 
 पेज 0.01% फ़ीस के हिसाब से लिक्विडिटी सिर्फ़ प्रोजेक्ट टोकन वाली तरफ़ रखता है: प्रोजेक्ट टोकन token0 हो तो रेंज मौजूदा कीमत से ऊपर खुलती है, और token1 हो तो मौजूदा कीमत से नीचे। कीमत भरने से पहले प्रोजेक्ट टोकन और बेस टोकन का क्रम जाँच लें, ताकि रेंज उलटी न खुले।
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>बेस टोकन चुनें, टोकन पता, कीमत और पूल मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>बेस टोकन चुनें, टोकन पता, कीमत और पूल मात्रा भरें</p></figcaption></figure>
 
 ### 5. «अभी पूल जोड़ें» पर क्लिक करें
 
@@ -61,7 +61,7 @@ GTokenTool का V3 स्टेबल पूल सिर्फ़ प्र�
 
 उस टोकन का पहली बार इस्तेमाल करते समय पहले पूल बनाने वाले रूट को अप्रूवल देना पड़ता है, और वॉलेट दो बार पुष्टि माँगेगा: **अप्रूवल** और **पूल बनाना**। ट्रांज़ैक्शन सफल होने पर पेज «पूल बन गया» और ट्रांज़ैक्शन हैश दिखाता है।
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>पूल बन गया: ट्रांज़ैक्शन हैश दिख रहा है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>पूल बन गया: ट्रांज़ैक्शन हैश दिख रहा है</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

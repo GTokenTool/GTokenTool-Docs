@@ -27,7 +27,7 @@ Token oluşturma: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://s
 
 Sayfaya girdikten sonra sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya tıklayın ve açılan cüzdan eklentisinde yetki verin. Bağlantı kurulduğunda sağ üstte cüzdan adresiniz görünür.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Temel bilgileri girin
 
@@ -38,7 +38,7 @@ Sayfadaki **Temel bilgiler** bölümünde doldurulması gereken dört alan var:
 * **Ondalık basamak:** 9 önerilir; 9 seçildiğinde toplam arzın üst sınırı 10,000,000,000’dir.
 * **Toplam arz:** Yalnızca tam sayı girin; tamamı bağlı cüzdana basılır.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Temel bilgileri doldurma"><figcaption><p>Temel bilgiler: ad, sembol, ondalık basamak, toplam arz</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Temel bilgileri doldurma"><figcaption><p>Temel bilgiler: ad, sembol, ondalık basamak, toplam arz</p></figcaption></figure>
 
 ### 3. Logo ve açıklama yükleyin (isteğe bağlı)
 
@@ -52,19 +52,19 @@ Sayfadaki **Temel bilgiler** bölümünde doldurulması gereken dört alan var:
 * **Kara listeyi aç:** Oluşturduktan sonra **Token yönetimi → Engelle** bölümünden belirli adresleri kara listeye ekleyebilirsiniz.
 * **Özel son ek:** Son ek, modül adının bir parçası olarak sözleşmeye yazılır; yalnızca küçük harf kullanılabilir.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Özellik seçenekleri"><figcaption><p>Özellik seçenekleri: kara liste, özel son ek</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Özellik seçenekleri"><figcaption><p>Özellik seçenekleri: kara liste, özel son ek</p></figcaption></figure>
 
 ### 5. Oluşturmayı doğrulayın ve imzalayın
 
 **Dağıtım ücreti: 10 SUI** (ağ ücreti ayrıca ödenir) bilgisini kontrol edin, **Oluştur**’a tıklayın ve cüzdanınızda yetkiyi onaylayıp ücreti ödeyin:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Oluştur düğmesi ve ücret"><figcaption><p>Oluşturma alanı: 10 SUI dağıtım ücreti</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Oluştur düğmesi ve ücret"><figcaption><p>Oluşturma alanı: 10 SUI dağıtım ücreti</p></figcaption></figure>
 
 Dağıtım başarılı olduğunda işlemi ve token bilgilerini [Sui blok gezgininde](https://suiscan.xyz/) görebilirsiniz:
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan’da token sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Suiscan’da token sayfası</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Suiscan’da token bilgileri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Suiscan’da token bilgileri</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

@@ -21,11 +21,11 @@ description: Деплой коллекции ERC-721 — название, си�
 
 Откройте [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) и подключите кошелёк. В текущей сети должна быть развёрнута фабрика коллекций NFT — страница сразу покажет, поддерживается ли она.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Заполните данные коллекции NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Заполните данные коллекции NFT</p></figcaption></figure>
 
 ### 2. Заполните данные коллекции
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Укажите название, символ, количество, адрес владельца и обложку</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Укажите название, символ, количество, адрес владельца и обложку</p></figcaption></figure>
 
 * **Название NFT**: название коллекции, например `G Token Pass`.
 * **Символ NFT**: обозначение коллекции, например `GTP`.
@@ -40,7 +40,7 @@ description: Деплой коллекции ERC-721 — название, си�
 
 Сверьте плату за деплой и нажмите `Создать NFT`, затем оплатите в кошельке услугу и газ. После успешного создания страница покажет адрес контракта NFT.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Сверьте плату за деплой и нажмите «Создать NFT»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Сверьте плату за деплой и нажмите «Создать NFT»</p></figcaption></figure>
 
 ## Результат и важные замечания
 

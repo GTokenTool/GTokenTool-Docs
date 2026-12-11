@@ -23,7 +23,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAsset
 
 En haut à droite, choisissez **Solana Mainnet**, puis cliquez sur « Connect » pour connecter le portefeuille.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Migration d'actifs depuis un portefeuille unique"><figcaption><p>Portefeuille source : unique / plusieurs</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Migration d'actifs depuis un portefeuille unique"><figcaption><p>Portefeuille source : unique / plusieurs</p></figcaption></figure>
 
 ### 2. Portefeuille unique : cocher les actifs et saisir l’adresse de réception
 
@@ -31,7 +31,7 @@ Le mode « Portefeuille unique », sélectionné par défaut, scanne le portefeu
 
 Saisissez l’adresse cible dans « Saisir l’adresse de réception ». En bas, la page récapitule le nombre de portefeuilles sélectionnés, le nombre de tokens et les frais estimés.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Liste des tokens"><figcaption><p>Actualiser la liste, cocher les actifs et « Inclure le transfert de SOL »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Liste des tokens"><figcaption><p>Actualiser la liste, cocher les actifs et « Inclure le transfert de SOL »</p></figcaption></figure>
 
 ### 3. Plusieurs portefeuilles : importer puis migrer (facultatif)
 
@@ -42,11 +42,11 @@ Passez en mode « Plusieurs portefeuilles », puis cliquez sur « Importer un po
 
 En import manuel, collez les clés privées ligne par ligne ou importez un fichier ; le système déduplique les doublons. Vous pouvez aussi cocher « Enregistrer également dans l’assistant portefeuille local ».
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Mode plusieurs portefeuilles"><figcaption><p>Mode plusieurs portefeuilles : migrer par lots après l'import</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Mode plusieurs portefeuilles"><figcaption><p>Mode plusieurs portefeuilles : migrer par lots après l'import</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menu d'import de portefeuilles"><figcaption><p>Menu d'import : assistant portefeuille local / import manuel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menu d'import de portefeuilles"><figcaption><p>Menu d'import : assistant portefeuille local / import manuel</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Fenêtre d'import de portefeuille"><figcaption><p>Import manuel : une clé privée par ligne, fichier accepté</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Fenêtre d'import de portefeuille"><figcaption><p>Import manuel : une clé privée par ligne, fichier accepté</p></figcaption></figure>
 
 {% hint style="warning" %}
 La clé privée ne sert qu’à signer en local. Après toute opération impliquant une clé privée, changez de portefeuille ; ne collez jamais une clé privée dans un environnement non fiable.
@@ -56,7 +56,7 @@ La clé privée ne sert qu’à signer en local. Après toute opération impliqu
 
 Après avoir vérifié l’adresse de réception et les actifs cochés, cliquez sur le bouton de migration et confirmez la signature dans le portefeuille. Les frais de réseau réels peuvent varier légèrement : le résultat on-chain fait foi.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Adresse de réception et frais"><figcaption><p>Adresse de réception, récapitulatif et frais, signature après « Connect »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Adresse de réception et frais"><figcaption><p>Adresse de réception, récapitulatif et frais, signature après « Connect »</p></figcaption></figure>
 
 ## Résultats et points importants
 

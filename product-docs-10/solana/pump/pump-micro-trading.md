@@ -25,13 +25,13 @@ description: "İçe aktarılan cüzdanlarla pump.fun tokenına sürekli küçük
 
 Sayfa başlığı “Mikro işlem”. **Connect** ile cüzdanı bağlayın.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Mikro işlem, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: işlem yapılacak token, cüzdan listesi, işlem ayarları ve boş yürütme günlüğü</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Mikro işlem, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: işlem yapılacak token, cüzdan listesi, işlem ayarları ve boş yürütme günlüğü</p></figcaption></figure>
 
 ### 2. İşlem yapılacak tokenı ve platformu seçin
 
 “01 İşlem tokenı” bölümünde “lütfen token adresini seçin veya girin” metnine göre tokenı girin ve işlem platformunu doğrulayın (ekran görüntüsünde **Pump**). Açılır seçenekler arasında Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca vb. bulunur. Token birleşik eğriden çıktıysa sayfa devam edemeyebilir; tokenın gerçekten bulunduğu platformu seçmeniz gerekir.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="İşlem tokenı boş giriş ve platform"><figcaption><p>İşlem yapılacak token adresini girip işlem platformunu doğrulayın (örnekte Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="İşlem tokenı boş giriş ve platform"><figcaption><p>İşlem yapılacak token adresini girip işlem platformunu doğrulayın (örnekte Pump)</p></figcaption></figure>
 
 ### 3. İşlem cüzdanlarını içe aktarın
 
@@ -41,7 +41,7 @@ Sayfa başlığı “Mikro işlem”. **Connect** ile cüzdanı bağlayın.
 Özel anahtarları sohbete yapıştırmayın. İçe aktardıktan sonra yenileyerek bakiyeyi kontrol edebilirsiniz; bakiyesi tek işlem tutarı ile ayrılan ücretlerin altında kalan cüzdan atlanabilir.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Mikro işlem cüzdan listesi boş durumu"><figcaption><p>İşlem için kullanılacak cüzdanları içe aktarın; içe aktarılmadığında liste boştur</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Mikro işlem cüzdan listesi boş durumu"><figcaption><p>İşlem için kullanılacak cüzdanları içe aktarın; içe aktarılmadığında liste boştur</p></figcaption></figure>
 
 ### 4. İşlem parametrelerini ayarlayın
 
@@ -55,13 +55,13 @@ Sayfa başlığı “Mikro işlem”. **Connect** ile cüzdanı bağlayın.
 
 Bağlantı yokken düğme **Connect** olur; bağlanıp cüzdanları işaretledikten sonra sayfadaki düğmeye göre başlatın. Ücret **işlem başına 0.001 SOL** olarak görünür. Parametreleri değiştirmek isterseniz önce durdurun, sonra yeniden başlatın.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="İşlem ayarları ve ücretler"><figcaption><p>Tek işlem alım tutarını, uygulama aralığını, cüzdan sırasını, gas ve tur sayısını ayarlayın; ücret işlem başına 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="İşlem ayarları ve ücretler"><figcaption><p>Tek işlem alım tutarını, uygulama aralığını, cüzdan sırasını, gas ve tur sayısını ayarlayın; ücret işlem başına 0.001 SOL</p></figcaption></figure>
 
 ### 5. Yürütme günlüğünü görüntüleyin
 
 “Yürütme günlüğü” çalışmadığında 0’dır. Boş tablo ipucu: her yürütme cüzdan, zaman ve işlem hash’iyle burada görünür. Bu rehber yalnızca boş günlüğü gösterir, gerçek hash ekran görüntüsü almaz.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Boş yürütme günlüğü"><figcaption><p>Başlamadan önce yürütme günlüğü boştur; başladıktan sonra her işlem için zaman, cüzdan ve hash görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Boş yürütme günlüğü"><figcaption><p>Başlamadan önce yürütme günlüğü boştur; başladıktan sonra her işlem için zaman, cüzdan ve hash görünür</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

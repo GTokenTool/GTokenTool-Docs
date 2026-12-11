@@ -22,11 +22,11 @@ Yalnızca sürekli basım yapılabilen bir NFT koleksiyonu istiyor, fiyat ve get
 
 [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) sayfasını açın ve cüzdanı bağlayın. Sayfa, geçerli ağda NFT satış fabrikasının dağıtılmış olup olmadığını kontrol eder.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>NFT satış parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>NFT satış parametrelerini girin</p></figcaption></figure>
 
 ### 2. Temel bilgileri girin
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Satış adını, NFT sözleşmesini ve ödeme para birimini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Satış adını, NFT sözleşmesini ve ödeme para birimini girin</p></figcaption></figure>
 
 * **Satış adı**: örneğin `G Token Pass`.
 * **Satış kısaltması**: örneğin `GTP`.
@@ -34,14 +34,14 @@ Yalnızca sürekli basım yapılabilen bir NFT koleksiyonu istiyor, fiyat ve get
 
 ### 3. Görsel malzemeleri girin
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Kapak ve tanıtım görsellerini yükleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Kapak ve tanıtım görsellerini yükleyin</p></figcaption></figure>
 
 * **NFT görseli**: basım sayfasında gösterilecek görsel; yükleyebilir veya bağlantı yapıştırabilirsiniz.
 * **Grup bağlantısı**: Telegram grup bağlantısı, örneğin `https://t.me/gtoken`; katılımcılara gösterilir.
 
 ### 4. Satış kurallarını ayarlayın
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Fiyat, alım limiti ve zamanı ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Fiyat, alım limiti ve zamanı ayarlayın</p></figcaption></figure>
 
 * **Basım fiyatı**: kullanıcının bir NFT basmak için ne kadar ödeyeceği.
 * **Ödeme para birimi**: ağın yaygın ödeme coinlerinden biri seçilebilir veya ERC-20 adresi elle girilebilir.
@@ -62,7 +62,7 @@ Sayfanın altında şunlar gösterilir:
 
 Onayladıktan sonra `NFT satışı oluştur`a tıklayın ve cüzdanda ücreti ve gas’ı ödeyin. Oluşturma başarılı olduğunda sayfa satış sözleşmesi adresini gösterir.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Ücretleri kontrol edip satışı oluşturun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Ücretleri kontrol edip satışı oluşturun</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

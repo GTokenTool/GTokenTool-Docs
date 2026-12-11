@@ -27,7 +27,7 @@ Token maken: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gt
 
 Controleer rechtsboven of het netwerk op **Mainnet** staat en klik op «Wallet verbinden». Autoriseer de verbinding in de wallet-extensie die verschijnt. Zodra de verbinding tot stand is, zie je rechtsboven je walletadres.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Vul de basisgegevens in
 
@@ -38,7 +38,7 @@ In het blok «Basisgegevens» vul je vier velden in:
 * **Decimalen:** 9 wordt aanbevolen; bij 9 decimalen is de maximale totale voorraad 10,000,000,000.
 * **Totale voorraad:** vul alleen een geheel getal in; alles wordt naar de verbonden wallet gemint.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Basisgegevens invullen"><figcaption><p>Basisgegevens: naam, symbool, decimalen en totale voorraad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Basisgegevens invullen"><figcaption><p>Basisgegevens: naam, symbool, decimalen en totale voorraad</p></figcaption></figure>
 
 ### 3. Upload het logo en een beschrijving (optioneel)
 
@@ -52,19 +52,19 @@ Met «Functie-opties» bepaal je wat het on-chain contract kan. Na uitgifte kun 
 * **Blacklist inschakelen:** na uitgifte kun je via «Tokenbeheer → Blokkeren» gekozen adressen op de blacklist zetten.
 * **Eigen achtervoegsel:** het achtervoegsel komt als onderdeel van de modulenaam in het contract en mag alleen uit kleine letters bestaan.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Functie-opties"><figcaption><p>Functie-opties: blacklist en eigen achtervoegsel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Functie-opties"><figcaption><p>Functie-opties: blacklist en eigen achtervoegsel</p></figcaption></figure>
 
 ### 5. Controleer de uitgifte en onderteken
 
 Controleer «Deploymentkosten: **10 SUI**» (netwerkgas komt daar bovenop), klik op «Uitgeven» en keur de betaling in je wallet goed:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Uitgeefknop en kosten"><figcaption><p>Uitgifteblok: deploymentkosten 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Uitgeefknop en kosten"><figcaption><p>Uitgifteblok: deploymentkosten 10 SUI</p></figcaption></figure>
 
 Na een geslaagde deployment bekijk je de transactie en tokeninfo in de [Sui-explorer](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Tokenpagina in Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Tokenpagina in Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Tokeninfo in Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Tokeninfo in Suiscan</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

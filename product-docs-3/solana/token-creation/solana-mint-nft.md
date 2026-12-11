@@ -23,31 +23,31 @@ Fitur ini sama dengan [Solana: tutorial membuat NFT](mint-nft.md); artikel terse
 
 Buka halaman penerbitan: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), klik "Hubungkan dompet", dan pilih node jaringan **Main** (mainnet). Gambar di bawah memakai testnet; untuk pembuatan nyata pilih Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Klik hubungkan dompet dan pilih jaringan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Klik hubungkan dompet dan pilih jaringan</p></figcaption></figure>
 
 Setelah klik "Hubungkan dompet", muncul jendela pilihan dompet; pilih Phantom dan konfirmasi di dompet. Dompet harus berisi SOL cukup untuk biaya layanan 0,05 SOL serta sewa akun dan biaya jaringan; jumlah pastinya mengikuti halaman sebelum dikirim.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Pilih dompet Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Pilih dompet Phantom</p></figcaption></figure>
 
 Setelah berhasil, alamat dompet tampil di kanan atas.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Alamat dompet tampil di kanan atas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>Alamat dompet tampil di kanan atas</p></figcaption></figure>
 
 ### 2. Pilih mode NFT
 
 Klik dropdown "Mode token" dan pilih "NFT". Halaman beralih ke kolom pengisian NFT.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Pilih mode NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Pilih mode NFT</p></figcaption></figure>
 
 ### 3. Unggah gambar NFT
 
 Klik area Logo dan pilih gambar yang akan dijadikan NFT. Ukuran yang disarankan 1000×1000 piksel, mendukung png, jpg, gif. Jika gambar gagal diunggah, ganti jaringan lalu coba lagi. Setelah berhasil, gambar dan nama file tampil di area unggah.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Unggah gambar NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Unggah gambar NFT</p></figcaption></figure>
 
 ### 4. Isi info NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Isi info NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Isi info NFT</p></figcaption></figure>
 
 **Nama lengkap NFT**: nama NFT, maksimal 32 karakter.
 
@@ -59,7 +59,7 @@ Klik area Logo dan pilih gambar yang akan dijadikan NFT. Ukuran yang disarankan 
 
 Semua kolom berikut opsional; yang tidak perlu boleh dikosongkan:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Isi info opsional</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Isi info opsional</p></figcaption></figure>
 
 **Situs**: tautan situs proyek.
 
@@ -75,7 +75,7 @@ Semua kolom berikut opsional; yang tidak perlu boleh dikosongkan:
 
 Setelah menyalakan sakelar "Opsi lanjutan", Anda bisa menentukan apakah saat pembuatan melepas otoritas berikut:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Opsi lanjutan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Opsi lanjutan</p></figcaption></figure>
 
 **Lepas otoritas update**: setelah dilepas, metadata NFT (nama, simbol, gambar, dll.) tidak bisa diubah.
 

@@ -75,9 +75,9 @@ Neben der [Ein-Klick-Ausgabe](https://sol.gtokentool.com/zh-CN/Token/createToken
 * Manche Token haben Rechte, manche nicht (Standard). Falls ja, liegen sie bei der Wallet, die die Gebühr gezahlt hat. Über Konsole oder Rechte-Tool nutzt oder verzichtest du darauf.
 * [Solana-Token verwalten](https://sol.gtokentool.com/), [BSC-Multi-Chain-Konsole](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Welche Wallet brauche ich?
 

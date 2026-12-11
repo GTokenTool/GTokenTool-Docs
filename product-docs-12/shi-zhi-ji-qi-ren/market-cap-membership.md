@@ -21,19 +21,19 @@ Deze pagina gaat alleen over afsluiten en opvragen; de bot zelf staat op de pagi
 
 Open [Marktkapitalisatie-abonnement](https://www.gtokentool.com/bot?chainId=56) en verbind je wallet op BNB Chain. De pagina toont «Vervaldatum» en «Transactiestatus», en het adresveld is standaard gevuld met je huidige wallet.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Vul na het verbinden het adres in waarvoor je het abonnement afsluit</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Vul na het verbinden het adres in waarvoor je het abonnement afsluit</p></figcaption></figure>
 
 ### 2. Kies het abonnementstype
 
 Kies bij «Abonnementstype» het maandabonnement; rechts leest «Prijs» de kosten van deze keer live uit het contract.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Kies het type; de prijs wordt live gelezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Kies het type; de prijs wordt live gelezen</p></figcaption></figure>
 
 ### 3. Optioneel: vul een verwijzer in of gebruik een uitnodigingslink
 
 Vul je een geldig verwijzersadres in, dan krijgen jij en de verwijzer na het afsluiten allebei 20% extra looptijd. «Mijn uitnodigingslink» onderaan de pagina wordt automatisch gemaakt zodra je je wallet verbindt; stuur de link door en bij de ontvanger wordt jouw adres automatisch als verwijzer ingevuld.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Na het verbinden van je wallet krijg je je eigen uitnodigingslink</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Na het verbinden van je wallet krijg je je eigen uitnodigingslink</p></figcaption></figure>
 
 ### 4. Controleer de prijs en sluit af
 

@@ -21,11 +21,11 @@ Tres pasos: generar monederos intermediarios → enviar el dinero → seguir el 
 
 En el PASO 01 indica el número de intermediarios y pulsa «Generar 1 intermediario» o genera según la cantidad. Los intermediarios se crean en local y no hay que preparar nada más.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>PASO 01: indica el número de intermediarios y genéralos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>PASO 01: indica el número de intermediarios y genéralos</p></figcaption></figure>
 
 Tras generarlos, la página muestra la frase semilla. Confirma que la has guardado sin conexión, marca «He guardado la frase semilla» y pasa al siguiente paso.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Guarda la frase semilla al generar los intermediarios</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Guarda la frase semilla al generar los intermediarios</p></figcaption></figure>
 
 ### 2. Envía el dinero
 
@@ -37,7 +37,7 @@ En el PASO 02 rellena:
 
 La página muestra el gas de los intermediarios, la comisión, el gas del monedero de origen y el importe estimado que llega.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>PASO 02: indica el monedero de origen, el importe y el destino</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>PASO 02: indica el monedero de origen, el importe y el destino</p></figcaption></figure>
 
 ### 3. Sigue el progreso
 

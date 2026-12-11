@@ -18,7 +18,7 @@ description: "Все блокировки токенов и LP, созданны
 
 Откройте [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), подключите кошелёк, с которого создавали блокировку, и выберите нужную сеть.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Мои блокировки: блокировки токенов и LP в одном списке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Мои блокировки: блокировки токенов и LP в одном списке</p></figcaption></figure>
 
 В списке одновременно показываются блокировки токенов и LP: номер записи, тип, адрес токена или LP, название блокировки, сумма блокировки, разблокированная сумма, время разблокировки и статус.
 
@@ -36,7 +36,7 @@ description: "Все блокировки токенов и LP, созданны
 
 ### 4. Продлите срок
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>После нажатия «Увеличить срок блокировки» указываем более позднее время разблокировки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>После нажатия «Увеличить срок блокировки» указываем более позднее время разблокировки</p></figcaption></figure>
 
 Справа от записи нажмите `Увеличить срок блокировки` и выберите время позже текущего времени разблокировки. После подтверждения сумма блокировки не меняется — сдвигается только время разблокировки.
 

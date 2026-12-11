@@ -28,7 +28,7 @@ Chrome वेब स्टोर खोलें, `Sui Wallet` या `Slush` �
 
 इंस्टॉल होने के बाद ब्राउज़र के ऊपर दाईं ओर एक्सटेंशन बार से वॉलेट खोलें:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Slush वॉलेट का स्वागत पेज"><figcaption><p>Slush (पहले Sui Wallet) का स्वागत पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Slush वॉलेट का स्वागत पेज"><figcaption><p>Slush (पहले Sui Wallet) का स्वागत पेज</p></figcaption></figure>
 
 ### 2. अकाउंट बनाएँ या आयात करें
 
@@ -39,7 +39,7 @@ Chrome वेब स्टोर खोलें, `Sui Wallet` या `Slush` �
 * **Private key**: प्राइवेट की से मौजूदा अकाउंट आयात करें
 * **Ledger**: हार्डवेयर वॉलेट कनेक्ट करें
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="अकाउंट बनाने का तरीका चुनना"><figcaption><p>अकाउंट बनाने का तरीका: सोशल लॉगिन / 12 शब्दों का फ्रेज़ / प्राइवेट की / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="अकाउंट बनाने का तरीका चुनना"><figcaption><p>अकाउंट बनाने का तरीका: सोशल लॉगिन / 12 शब्दों का फ्रेज़ / प्राइवेट की / Ledger</p></figcaption></figure>
 
 ### 3. रिकवरी फ्रेज़ का बैकअप लें और पासवर्ड सेट करें
 
@@ -73,9 +73,9 @@ Chrome वेब स्टोर खोलें, `Sui Wallet` या `Slush` �
 * मोबाइल पर अकाउंट बनाने की प्रक्रिया एक्सटेंशन जैसी ही है: «Passphrase» चुनकर 12 शब्दों का अकाउंट बनाएँ या आयात करें (सोशल लॉगिन/प्राइवेट की से आयात भी हो सकता है), रिकवरी फ्रेज़ सेव करें और पासवर्ड सेट करें।
 * डेवलपर «Profile → Network» में मेननेट / टेस्टनेट / डेवनेट बदल सकते हैं; टेस्ट SUI Sui के आधिकारिक फ़ॉसेट से मिलता है: [https://faucet.sui.io/](https://faucet.sui.io/)।
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Slush मोबाइल ऐप का स्वागत पेज"><figcaption><p>Slush मोबाइल ऐप: स्वागत पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Slush मोबाइल ऐप का स्वागत पेज"><figcaption><p>Slush मोबाइल ऐप: स्वागत पेज</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush मोबाइल ऐप पर अकाउंट बनाना"><figcaption><p>Slush मोबाइल ऐप: अकाउंट बनाने का तरीका चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Slush मोबाइल ऐप पर अकाउंट बनाना"><figcaption><p>Slush मोबाइल ऐप: अकाउंट बनाने का तरीका चुनें</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

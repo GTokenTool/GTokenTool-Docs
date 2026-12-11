@@ -26,7 +26,7 @@ Tokenbeheer: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gto
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Zoek of kies het token
 
@@ -38,7 +38,7 @@ Voer in «Token zoeken» het tokenadres in en klik op «Zoeken»; je kunt ook di
 
 Klik na het kiezen van het token boven aan de pagina op het tabblad «Tokens minten». Vul in het invoerveld per regel «adres,aantal» in, of klik op «Bestand uploaden» om een bestand te importeren; met «Aantal automatisch invullen» vul je ontbrekende aantallen in één keer aan.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
 
 ### 4. Klik op «Minten» en bevestig in je wallet
 

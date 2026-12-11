@@ -23,7 +23,7 @@ Ouvrez la page du bot de copy-sell : [https://sol.gtokentool.com/zh-CN/market/fo
 
 Cliquez sur **Connect** en haut à droite pour connecter le portefeuille et vérifiez que le réseau est **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Page du bot de copy-sell, Connect et Solana Mainnet en haut à droite"><figcaption><p>Ouvrez la page du bot de copy-sell, connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Page du bot de copy-sell, Connect et Solana Mainnet en haut à droite"><figcaption><p>Ouvrez la page du bot de copy-sell, connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
 
 ### 2. Choisir le mode de suivi et ajouter des tokens
 
@@ -31,11 +31,11 @@ Dans « Tokens suivis », choisissez le mode. La page sélectionne par défaut �
 
 Tant qu’il n’y a aucun token, la liste affiche « Aucun token pour l’instant. Ajoutez une adresse de token pour créer votre premier suivi. »
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Tokens suivis : suivi un vers plusieurs et plusieurs vers plusieurs, liste vide"><figcaption><p>Choisissez « suivi un vers plusieurs » ou « suivi plusieurs vers plusieurs », puis ajoutez des tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Tokens suivis : suivi un vers plusieurs et plusieurs vers plusieurs, liste vide"><figcaption><p>Choisissez « suivi un vers plusieurs » ou « suivi plusieurs vers plusieurs », puis ajoutez des tokens</p></figcaption></figure>
 
 Cliquez sur « + Ajouter un token » et, dans la fenêtre « Ajouter un suivi de token », saisissez les adresses selon « Saisissez l’adresse du token, une par ligne ». Le bas de la fenêtre affiche le nombre d’adresses après dédoublonnage. Vous pouvez cliquer sur « Vider » pour recommencer, ou sur « Confirmer » pour ajouter.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Fenêtre Ajouter un suivi de token"><figcaption><p>Saisissez l’adresse du token, une par ligne, puis confirmez pour ajouter</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Fenêtre Ajouter un suivi de token"><figcaption><p>Saisissez l’adresse du token, une par ligne, puis confirmez pour ajouter</p></figcaption></figure>
 
 ### 3. Définir les règles de vente
 
@@ -43,13 +43,13 @@ Dans « Règles de vente », la route de pool de liquidité est actuellement RAY
 
 « Filtrer par taille d’ordre d’achat » et « Liquider puis poursuivre le copy-sell » s’activent selon vos besoins. Une fois « Filtrer par taille d’ordre d’achat » activé, vous pouvez renseigner « Montant USDC minimum » et « Quantité de tokens minimum » ; laissez vide pour ne pas limiter. Une fois « Liquider puis poursuivre le copy-sell » activé, vous pouvez renseigner un « Seuil USDC » : au seuil atteint, la position est d’abord vendue en totalité, puis le bot continue de suivre les ordres d’achat suivants. Sans filtre, chaque ordre d’achat détecté est suivi.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Règles de vente : RAYDIUM CLMM, token de base USDC"><figcaption><p>Règles de vente : route de pool de liquidité RAYDIUM CLMM, token de base USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Règles de vente : RAYDIUM CLMM, token de base USDC"><figcaption><p>Règles de vente : route de pool de liquidité RAYDIUM CLMM, token de base USDC</p></figcaption></figure>
 
 ### 4. Configurer les notifications Telegram (facultatif)
 
 « Notifications et infrastructure » est facultatif : le suivi fonctionne même sans rien remplir. Sur la page de copy-sell, « Notification Telegram » est activée par défaut. Saisissez l’ID de votre groupe Telegram dans « ID du groupe » ; le texte indicatif est « Saisissez l’ID de votre groupe Telegram ». Pour obtenir l’ID du groupe et inviter le bot d’alerte, voir [Configurer les alertes de copy-sell](set-up-follow-up-selling-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notification Telegram et ID du groupe"><figcaption><p>La page de copy-sell active la notification Telegram par défaut ; renseignez l’ID du groupe dans « ID du groupe »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notification Telegram et ID du groupe"><figcaption><p>La page de copy-sell active la notification Telegram par défaut ; renseignez l’ID du groupe dans « ID du groupe »</p></figcaption></figure>
 
 ### 5. Importer le portefeuille d’exécution
 
@@ -59,7 +59,7 @@ Cliquez sur « Actualiser les portefeuilles » avant chaque utilisation pour voi
 
 En mode un vers plusieurs, un portefeuille surveille tous les tokens sélectionnés. En mode plusieurs vers plusieurs, le 1er portefeuille correspond au 1er token ; la FAQ de la page exige que le nombre de portefeuilles cochés soit identique au nombre de tokens sélectionnés, et la notice précise qu’il ne peut pas le dépasser.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Portefeuille d’exécution, état vide"><figcaption><p>Importez le portefeuille d’exécution. La liste reste vide tant que rien n’est importé</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Portefeuille d’exécution, état vide"><figcaption><p>Importez le portefeuille d’exécution. La liste reste vide tant que rien n’est importé</p></figcaption></figure>
 
 ### 6. Vérifier les contrôles avant démarrage, puis lancer
 
@@ -67,13 +67,13 @@ Dans « Démarrer le suivi », consultez les « Contrôles avant démarrage ». 
 
 Tant que les tokens et les portefeuilles ne sont pas prêts, « Démarrer les tokens non suivis » reste indisponible.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Contrôles avant démarrage, Démarrer les tokens non suivis, Arrêter la sélection"><figcaption><p>Après avoir vérifié les contrôles avant démarrage, cliquez sur « Démarrer les tokens non suivis »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Contrôles avant démarrage, Démarrer les tokens non suivis, Arrêter la sélection"><figcaption><p>Après avoir vérifié les contrôles avant démarrage, cliquez sur « Démarrer les tokens non suivis »</p></figcaption></figure>
 
 ### 7. Garder la page ouverte et consulter le journal d’exécution
 
 Une fois le suivi lancé, gardez la page ouverte. Sans événement, le journal d’exécution affiche : « Aucun événement. Une fois le suivi lancé, les ordres d’achat détectés, les ventes et les liens de transaction s’afficheront ici. » Utilisez « Vider le journal » pour effacer l’historique. Sous le journal figurent « frais de vente · 5 % » et « session locale · clés non gardées ».
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Journal d’exécution vide, frais de vente 5 % en bas"><figcaption><p>Journal d’exécution. En bas : frais de vente 5 %, session locale et clés non gardées</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Journal d’exécution vide, frais de vente 5 % en bas"><figcaption><p>Journal d’exécution. En bas : frais de vente 5 %, session locale et clés non gardées</p></figcaption></figure>
 
 Si les alertes Telegram sont configurées, le groupe reçoit aussi les messages de vente. La capture ci-dessous sert uniquement à illustrer le format du message, pas le résultat de cette procédure.
 

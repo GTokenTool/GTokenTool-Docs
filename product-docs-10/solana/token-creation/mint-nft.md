@@ -28,13 +28,13 @@ Token oluşturma sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/cre
 
 “Cüzdanı bağla”ya tıklayın, cüzdanda bağlantıyı onaylayın ve ağ düğümü olarak **Main** (ana ağ) seçin. Aşağıdaki ekran görüntüsü test ağıyla alınmıştır; gerçek oluşturmada Main’i seçin.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Cüzdanı bağlama ve ana ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Cüzdanı bağlama ve ana ağ seçimi</p></figcaption></figure>
 
 ### 2. NFT modunu seçin, NFT bilgilerini girin
 
 “Token modu”ndan “NFT”yi seçin; sayfa NFT alanlarına geçer. NFT görselini yükledikten sonra aşağıdaki bilgileri doldurun:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>NFT modunu seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT modunu seçme</p></figcaption></figure>
 
 **NFT adı**: NFT’nin adı, en fazla 32 karakter.
 
@@ -46,7 +46,7 @@ Token oluşturma sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/cre
 
 Projenin sosyal bağlantılarını göstermek istiyorsanız “`İletişim bilgileri ekle`” anahtarını açın ve gereken alanları doldurun.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>İletişim bilgileri ekleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>İletişim bilgileri ekleme</p></figcaption></figure>
 
 **Resmi site**: Projenin resmi site bağlantısı.
 
@@ -60,7 +60,7 @@ Projenin sosyal bağlantılarını göstermek istiyorsanız “`İletişim bilgi
 
 Gelişmiş seçenekleri açtığınızda oluşturma sırasında aşağıdaki yetkilerden vazgeçip vazgeçmeyeceğinize karar verebilirsiniz:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Yetki ayarları</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Yetki ayarları</p></figcaption></figure>
 
 * **Güncelleme yetkisinden vazgeçme**: Vazgeçtikten sonra NFT’nin meta verileri (ad, sembol, görsel vb.) artık değiştirilemez.
 * **Dondurma yetkisinden vazgeçme**: Vazgeçtikten sonra token sahiplerinin cüzdanlarındaki tokenlar dondurulamaz.
@@ -70,7 +70,7 @@ Gelişmiş seçenekleri açtığınızda oluşturma sırasında aşağıdaki yet
 
 Tüm bilgileri kontrol edip “`Confirm`” düğmesine tıklayın. Cüzdanda işlem onayı açılır; cüzdanda “`Confirm`”e tıklayarak ücreti ödeyin, oluşturma tamamlanır.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Cüzdanda onaylama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Cüzdanda onaylama</p></figcaption></figure>
 
 ### 6. NFT bilgilerini görüntüleyin
 

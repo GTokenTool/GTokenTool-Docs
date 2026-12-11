@@ -24,9 +24,9 @@ Buka [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.c
 
 Setelah berhasil, alamat dompet Anda tampil di kanan atas.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>Halaman buat stable pool V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>Halaman buat stable pool V3</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Hubungkan dompet: pilih dompet browser dan beralih ke BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Hubungkan dompet: pilih dompet browser dan beralih ke BNB Chain</p></figcaption></figure>
 
 ### 2. Pilih koin base pool
 
@@ -34,7 +34,7 @@ Setelah berhasil, alamat dompet Anda tampil di kanan atas.
 
 Koin base pool adalah stablecoin di sisi lain pool; harga yang diisi nanti dihitung dalam koin ini.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Pilih bursa dan koin base pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Pilih bursa dan koin base pool</p></figcaption></figure>
 
 ### 3. Masukkan alamat token proyek
 
@@ -44,7 +44,7 @@ Isi alamat kontrak token proyek di "Alamat token". Setelah kontrak terbaca, di b
 Stable pool hanya mendukung token standar. Token dengan pajak, potongan transfer, atau mekanisme lain harus memakai pool likuiditas V2, bukan stable pool.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Masukkan alamat token proyek, cek simbol, desimal, dan saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Masukkan alamat token proyek, cek simbol, desimal, dan saldo</p></figcaption></figure>
 
 ### 4. Isi harga transaksi dan jumlah penambahan pool
 
@@ -53,7 +53,7 @@ Stable pool hanya mendukung token standar. Token dengan pajak, potongan transfer
 
 Dengan fee 0,01%, halaman hanya menempatkan likuiditas di sisi token proyek: jika token proyek adalah token0, rentang dibuka di atas harga saat ini; jika token1, rentang dibuka di bawah harga saat ini. Sebelum mengisi harga, pastikan urutan token proyek dan koin base pool agar rentang tidak terbalik.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Pilih koin base pool, isi alamat token, harga, dan jumlah penambahan pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Pilih koin base pool, isi alamat token, harga, dan jumlah penambahan pool</p></figcaption></figure>
 
 ### 5. Klik "Tambah pool sekarang"
 
@@ -61,7 +61,7 @@ Pastikan "Biaya : 0,02 BNB" dan jumlah penambahan pool, lalu klik "Tambah pool s
 
 Penggunaan pertama token ini memerlukan otorisasi ke rute pembuatan pool; dompet akan menampilkan dua konfirmasi: **otorisasi** dan **buat pool**. Setelah transaksi berhasil, halaman menampilkan "Pool berhasil dibuat" dan hash transaksi.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Pool berhasil dibuat: hash transaksi ditampilkan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Pool berhasil dibuat: hash transaksi ditampilkan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

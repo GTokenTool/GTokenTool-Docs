@@ -32,7 +32,7 @@ description: "Создание токена на Four.meme и первая по�
 
 Раздел Four доступен только в мейннете BNB Chain; если вверху страницы появилось сообщение «Только BNB Chain», сначала переключите сеть.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Раздел Four: создание токена Four.meme и первая покупка с нескольких кошельков в одном блоке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Раздел Four: создание токена Four.meme и первая покупка с нескольких кошельков в одном блоке</p></figcaption></figure>
 
 ### 2. Заполните данные токена и загрузите логотип
 
@@ -44,7 +44,7 @@ description: "Создание токена на Four.meme и первая по�
 * **Описание**: одна фраза о токене.
 * **Сайт / X / Telegram**: необязательно; если заполнить, данные попадут в параметры создания.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Заполняем данные токена, загружаем логотип, социальные ссылки — по желанию</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Заполняем данные токена, загружаем логотип, социальные ссылки — по желанию</p></figcaption></figure>
 
 ### 3. Выберите базовый токен
 
@@ -52,7 +52,7 @@ description: "Создание токена на Four.meme и первая по�
 
 Справа отобразятся общая сумма сбора, сумма первой ступени и ценовая лестница для этого пула; у разных базовых токенов параметры отличаются, ориентируйтесь на то, что показывает страница.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Выбираем базовый токен — справа показаны общая сумма сбора и ценовая лестница</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Выбираем базовый токен — справа показаны общая сумма сбора и ценовая лестница</p></figcaption></figure>
 
 ### 4. Настройте налог (необязательно)
 
@@ -65,7 +65,7 @@ description: "Создание токена на Four.meme и первая по�
 
 Страница в реальном времени показывает «Текущая сумма x%»; отправить можно только при 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>После включения налога сумма четырёх пунктов должна составлять 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>После включения налога сумма четырёх пунктов должна составлять 100%</p></figcaption></figure>
 
 ### 5. Импортируйте или сгенерируйте кошельки
 
@@ -81,7 +81,7 @@ description: "Создание токена на Four.meme и первая по�
 * на каждом кошельке оставьте около 0.001 BNB на газ для покупки;
 * приватные ключи используются только для локальной подписи, не загружаются на сервер и не сохраняются на диск; после использования кошельки лучше заменить.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Управление кошельками: импортируйте приватные ключи или сразу сгенерируйте новые кошельки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Управление кошельками: импортируйте приватные ключи или сразу сгенерируйте новые кошельки</p></figcaption></figure>
 
 ### 6. Задайте сумму покупки для каждого кошелька
 
@@ -89,7 +89,7 @@ description: "Создание токена на Four.meme и первая по�
 
 Страница посчитает «Итого покупка» и комиссию. Например, для 3 кошельков будет отправлено **5 транзакций**: создание + комиссия + 3 покупки.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>Генерируем 3 кошелька и заполняем суммы покупки построчно</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Генерируем 3 кошелька и заполняем суммы покупки построчно</p></figcaption></figure>
 
 ### 7. Нажмите «Создать и купить первым»
 
@@ -104,9 +104,9 @@ description: "Создание токена на Four.meme и первая по�
 
 После успеха ниже отобразится **адрес контракта созданного токена**: его можно скопировать или нажать «Перейти к боту капитализации» и продолжить работу с этим адресом.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Проверяем комиссию и итоговую сумму покупок, нажимаем «Создать и купить первым»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Проверяем комиссию и итоговую сумму покупок, нажимаем «Создать и купить первым»</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Токен создан: показаны адрес токена и выполненные шаги</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Токен создан: показаны адрес токена и выполненные шаги</p></figcaption></figure>
 
 ## Результат и важные замечания
 

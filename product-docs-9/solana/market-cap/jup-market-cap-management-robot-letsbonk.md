@@ -26,7 +26,7 @@ Die vollständigen Schritte (Token-Paar wählen, Wallets importieren, vier Modi,
 
 Öffne [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). Links steht „Market Cap“, Standard-DEX ist PumpFun AMM. Auch über den [Raydium-Einstieg](raydium-volume-bot.md) kommst du hinein. Klicke oben rechts auf **Connect** und prüfe Netzwerk **Solana Mainnet**. Die Screenshots hier zeigen den leeren Zustand ohne verbundenes Wallet.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Seite für Marktkapitalisierung, Standard-DEX PumpFun AMM"><figcaption><p>Seite für Marktkapitalisierung öffnen. Das ist keine eigene Letsbonk-Oberfläche</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Seite für Marktkapitalisierung, Standard-DEX PumpFun AMM"><figcaption><p>Seite für Marktkapitalisierung öffnen. Das ist keine eigene Letsbonk-Oberfläche</p></figcaption></figure>
 
 ### 2. In der „DEX-Auswahl“ „Bonk“ wählen
 
@@ -34,7 +34,7 @@ Die vollständigen Schritte (Token-Paar wählen, Wallets importieren, vier Modi,
 
 Nach „Bonk“ wählst du Ziel- und Basis-Token, klickst in der „Wallet-Liste“ auf „Wallet importieren“ und stellst Pump, Dump, Volumen-Generierung oder Anti-Sandwich-Volumen ein. Die Schritte sind wie im Haupttutorial und werden hier nicht wiederholt.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="In der DEX-Auswahl ist Bonk zu sehen"><figcaption><p>In der DEX-Auswahl „Bonk“ wählen. Der Name Letsbonk steht nicht im Menü</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="In der DEX-Auswahl ist Bonk zu sehen"><figcaption><p>In der DEX-Auswahl „Bonk“ wählen. Der Name Letsbonk steht nicht im Menü</p></figcaption></figure>
 
 ### 3. Nach den üblichen Schritten starten
 

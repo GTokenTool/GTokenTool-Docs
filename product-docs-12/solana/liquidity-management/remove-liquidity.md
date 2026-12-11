@@ -22,7 +22,7 @@ Ondersteund: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 Open de pagina: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Leeg formulier voor liquiditeit verwijderen"><figcaption><p>Liquiditeit verwijderen op Solana (niet verbonden / kosten 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Leeg formulier voor liquiditeit verwijderen"><figcaption><p>Liquiditeit verwijderen op Solana (niet verbonden / kosten 0.005 SOL)</p></figcaption></figure>
 
 ### 2. Vul het token, de quote-token en het pooltype in
 

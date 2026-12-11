@@ -23,13 +23,13 @@ description: "Продажа токенов из пула PancakeSwap V2 с не
 
 Подключать кошелёк не нужно: кошельки добавляются импортом приватного ключа или генерацией.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Страница продажи в один клик: проверяем BNB Chain в правом верхнем углу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Страница продажи в один клик: проверяем BNB Chain в правом верхнем углу</p></figcaption></figure>
 
 ### 2. Введите адрес токена и выберите SWAP(V2)
 
 Вставьте адрес контракта токена, проверьте название, символ и точность, а затем в блоке «Выбор DEX» нажмите **SWAP(V2)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>Выбираем SWAP(V2), указываем адрес токена и базовый токен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>Выбираем SWAP(V2), указываем адрес токена и базовый токен</p></figcaption></figure>
 
 ### 3. Выберите базовый токен
 
@@ -50,7 +50,7 @@ description: "Продажа токенов из пула PancakeSwap V2 с не
 
 На каждом кошельке оставьте минимум 0.001 BNB на газ.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Управление кошельками: импортируем приватные ключи или генерируем новые</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Управление кошельками: импортируем приватные ключи или генерируем новые</p></figcaption></figure>
 
 ### 6. Заполните суммы продажи построчно
 
@@ -60,7 +60,7 @@ description: "Продажа токенов из пула PancakeSwap V2 с не
 * чтобы продать всё, нажмите «Макс.» в нужной строке;
 * заполнять нужно каждую строку — если оставить пустую, система укажет, какой кошелёк пропущен.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Три кошелька со своими суммами продажи; комиссия суммируется по ступеням</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Три кошелька со своими суммами продажи; комиссия суммируется по ступеням</p></figcaption></figure>
 
 ### 7. Нажмите «Продать в один клик»
 
@@ -68,7 +68,7 @@ description: "Продажа токенов из пула PancakeSwap V2 с не
 
 После успеха «Статус» покажет **в сети**, а ниже появится список одобрений, продаж и комиссии, которую оплатил первый кошелёк; каждый хэш можно открыть по кнопке «Обозреватель блоков».
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Продажа выполнена: одобрения, продажи и комиссия упакованы в блок</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Продажа выполнена: одобрения, продажи и комиссия упакованы в блок</p></figcaption></figure>
 
 ## Результат и важные замечания
 

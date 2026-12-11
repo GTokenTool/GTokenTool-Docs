@@ -18,7 +18,7 @@ Tonkeeper ist eine der meistgenutzten Wallets im TON-Ökosystem und als Browser-
 
 Öffne den Store-Link oben und klicke auf „Zu Chrome hinzufügen“.
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Im Pop-up klickst du auf „Erweiterung hinzufügen“.
 

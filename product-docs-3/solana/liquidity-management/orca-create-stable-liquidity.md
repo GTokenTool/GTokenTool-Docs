@@ -24,7 +24,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](
 
 Pastikan Mandarin dan **Solana Mainnet**, klik "Connect".
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca kosong"><figcaption><p>Buat pool likuiditas · Orca (biaya: 0,08 SOL setiap pembuatan pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca kosong"><figcaption><p>Buat pool likuiditas · Orca (biaya: 0,08 SOL setiap pembuatan pool)</p></figcaption></figure>
 
 ### 2. Pilih tab platform "Orca"
 

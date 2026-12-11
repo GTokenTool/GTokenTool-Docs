@@ -23,11 +23,11 @@ Der Ablauf entspricht [Staking-Mining erstellen](create-mining.md); der Untersch
 
 Öffne [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), verbinde die Wallet und wähle das Netzwerk.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT-Staking-Parameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>NFT-Staking-Parameter eintragen</p></figcaption></figure>
 
 ### 2. Mining-Parameter eintragen
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT-Vertrag, Belohnungs-Token und Tagesbelohnung eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>NFT-Vertrag, Belohnungs-Token und Tagesbelohnung eintragen</p></figcaption></figure>
 
 * **Startzeit**: erst dann beginnt die Verzinsung.
 * **Laufzeit (Tage)**: wie viele Tage der Pool läuft.
@@ -38,7 +38,7 @@ Der Ablauf entspricht [Staking-Mining erstellen](create-mining.md); der Untersch
 
 ### 3. Optionale Limits
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Sperrfrist, Limit pro Adresse und weitere optionale Grenzen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Sperrfrist, Limit pro Adresse und weitere optionale Grenzen</p></figcaption></figure>
 
 Nach dem Aktivieren des jeweiligen Schalters lässt sich einstellen:
 
@@ -52,7 +52,7 @@ Die Seite berechnet live die Gesamtbelohnung; vor dem Absenden das Guthaben an B
 
 Parameter bestätigen, `NFT-Staking erstellen bestätigen` klicken und in der Wallet die Freigabe der Belohnungs-Token plus Deployment-Gebühr und Gas bestätigen. Danach steht der Pool sofort in der [NFT-Staking-Liste](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Gebühren prüfen und das NFT-Staking erstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Gebühren prüfen und das NFT-Staking erstellen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

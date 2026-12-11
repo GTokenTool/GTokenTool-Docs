@@ -33,15 +33,15 @@ description: "اختر زوج العملات وDEX في صفحة إدارة ال
 
 وتحتوي أعلى الصفحة على تبويبَي «إدارة القيمة السوقية» و«سجل التشغيل»، إضافة إلى «ملء الشاشة». وأسفلهما «تقرير البيانات» (موسوم بـ«تُحدَّث البيانات الحالية تلقائيًا كل 40 ثانية») و«التحقق من الرصيد».
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="صفحة إدارة القيمة السوقية، وعلى اليسار القيمة السوقية، وDEX الافتراضي PumpFun AMM"><figcaption><p>ادخل إلى إدارة القيمة السوقية من مدخل «القيمة السوقية»، واربط المحفظة، وتأكد من أن الشبكة Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="صفحة إدارة القيمة السوقية، وعلى اليسار القيمة السوقية، وDEX الافتراضي PumpFun AMM"><figcaption><p>ادخل إلى إدارة القيمة السوقية من مدخل «القيمة السوقية»، واربط المحفظة، وتأكد من أن الشبكة Solana Mainnet</p></figcaption></figure>
 
 ### 2. اختر زوج العملات والـ DEX
 
 في «زوج العملات» (01) اضغط «اختيار العملة المستهدفة» وأدخل العملة المستهدفة. و«العملة الأساسية (عملة القيمة)» افتراضيًا SOL (ويظهر عنوانها في اللقطة كـ So11...1112). وبعد الضغط تظهر نافذة «اختيار العملة الأساسية» بالقائمة التالية: SOL / Wrapped SOL، وUSDC / USD Coin، وUSDT / USDT، وUSD1 / USD1، وANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="زوج العملات: اختر العملة المستهدفة، والعملة الأساسية SOL، والـ DEX هو PumpFun AMM"><figcaption><p>اختر العملة المستهدفة والعملة الأساسية. ومدخل «القيمة السوقية» يكون الـ DEX الافتراضي فيه PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="زوج العملات: اختر العملة المستهدفة، والعملة الأساسية SOL، والـ DEX هو PumpFun AMM"><figcaption><p>اختر العملة المستهدفة والعملة الأساسية. ومدخل «القيمة السوقية» يكون الـ DEX الافتراضي فيه PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="نافذة اختيار العملة الأساسية"><figcaption><p>اختر العملة الأساسية: SOL وUSDC وUSDT وUSD1 وANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="نافذة اختيار العملة الأساسية"><figcaption><p>اختر العملة الأساسية: SOL وUSDC وUSDT وUSD1 وANTFUN</p></figcaption></figure>
 
 و«اختيار DEX» في مدخل «القيمة السوقية» افتراضيًا PumpFun AMM. وتضم القائمة المنسدلة 11 خيارًا بترتيب التسميات التالي: Raydium AMM، Raydium CPMM، Raydium CLMM، Bonk، PUMP، PumpFun AMM، BoopFun، Moonit، Meteora، Orca، Believe. ولا يوجد في القائمة اسم Letsbonk أو LetsBonk، ولا خيارات باسم Raydium Auto أو RaydiumV2 أو RaydiumV3، ولا يوجد في الصفحة تحكم منفصل «نوع المجمع».
 
@@ -49,9 +49,9 @@ description: "اختر زوج العملات وDEX في صفحة إدارة ال
 
 وتحت زوج العملات تنبيه «اقرأ قبل الاستخدام»: لا يُستحسن رفع الانزلاق السعري كثيرًا عند الشراء، ولا التسرّع في الشراء، وإلا كان هناك خطر التعرض لهجوم روبوتات الاعتراض؛ وإن كانت هناك عدة مجمعات فاختر الـ DEX المناسب. والمنصة لا تتحمل أي مسؤولية عن الخسائر الاقتصادية الناتجة عن الإعداد الخاطئ أو اختيار المجمع الخطأ. ويُعتمد ما تعرضه الصفحة.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="النصف الأول من قائمة اختيار DEX"><figcaption><p>النصف الأول من اختيار DEX: Raydium AMM وRaydium CPMM وRaydium CLMM وBonk وPUMP وPumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="النصف الأول من قائمة اختيار DEX"><figcaption><p>النصف الأول من اختيار DEX: Raydium AMM وRaydium CPMM وRaydium CLMM وBonk وPUMP وPumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="النصف الثاني من قائمة اختيار DEX"><figcaption><p>النصف الثاني من اختيار DEX: PumpFun AMM وBoopFun وMoonit وMeteora وOrca وBelieve</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="النصف الثاني من قائمة اختيار DEX"><figcaption><p>النصف الثاني من اختيار DEX: PumpFun AMM وBoopFun وMoonit وMeteora وOrca وBelieve</p></figcaption></figure>
 
 ### 3. استورد المحافظ
 
@@ -59,7 +59,7 @@ description: "اختر زوج العملات وDEX في صفحة إدارة ال
 
 و«بيع الكل» يُستخدم لبيع العملة المستهدفة في المحافظ المحددة. وهذا الدرس يوضح وظيفة الأزرار فقط، ولم تُنفَّذ عملية «بيع الكل». ويُستحسن الضغط على «تحديث المحافظ» قبل كل استخدام لعرض أحدث الأرصدة. ولا تلصق المفتاح الخاص في الدروس أو المحادثات.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="قائمة المحافظ في حالة فارغة"><figcaption><p>اضغط «استيراد محفظة» للإضافة. والقائمة فارغة قبل الاستيراد</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="قائمة المحافظ في حالة فارغة"><figcaption><p>اضغط «استيراد محفظة» للإضافة. والقائمة فارغة قبل الاستيراد</p></figcaption></figure>
 
 ### 4. اطّلع على الأنماط الأربعة أولًا، ثم اضبط المعاملات باستخدام «رفع السعر» كمثال
 
@@ -74,13 +74,13 @@ description: "اختر زوج العملات وDEX في صفحة إدارة ال
 
 ويستخدم هذا الدرس «رفع السعر» كمثال: تأكد من أن النمط «رفع السعر»، وراجع المبلغ وفاصل التنفيذ والانزلاق السعري وGAS، ثم شغّل الإعدادات المتقدمة حسب الحاجة.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="المبلغ الافتراضي ومعاملات التنفيذ والإعدادات المتقدمة في نمط رفع السعر"><figcaption><p>باستخدام «رفع السعر» كمثال: ثابت 0.01 SOL افتراضيًا، وفاصل التنفيذ 0 إلى 1 ثانية، والانزلاق السعري 10%، وGAS افتراضيًا 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="المبلغ الافتراضي ومعاملات التنفيذ والإعدادات المتقدمة في نمط رفع السعر"><figcaption><p>باستخدام «رفع السعر» كمثال: ثابت 0.01 SOL افتراضيًا، وفاصل التنفيذ 0 إلى 1 ثانية، والانزلاق السعري 10%، وGAS افتراضيًا 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="المعاملات الافتراضية لنمط تصريف السوق"><figcaption><p>نظرة على نمط تصريف السوق. وللخطوات الكاملة راجع درس التصريف السريع متعدد الخيوط</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="المعاملات الافتراضية لنمط تصريف السوق"><figcaption><p>نظرة على نمط تصريف السوق. وللخطوات الكاملة راجع درس التصريف السريع متعدد الخيوط</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="المعاملات الافتراضية لنمط زيادة حجم التداول"><figcaption><p>نظرة على نمط زيادة حجم التداول: احتمالات الشراء والبيع، ونطاق مبلغ الشراء، ونسبة مبلغ البيع</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="المعاملات الافتراضية لنمط زيادة حجم التداول"><figcaption><p>نظرة على نمط زيادة حجم التداول: احتمالات الشراء والبيع، ونطاق مبلغ الشراء، ونسبة مبلغ البيع</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="المعاملات الافتراضية لنمط الحجم المضاد للاعتراض"><figcaption><p>نظرة على نمط الحجم المضاد للاعتراض. وللخطوات الكاملة راجع درس الحجم المضاد للاعتراض</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="المعاملات الافتراضية لنمط الحجم المضاد للاعتراض"><figcaption><p>نظرة على نمط الحجم المضاد للاعتراض. وللخطوات الكاملة راجع درس الحجم المضاد للاعتراض</p></figcaption></figure>
 
 ### 5. اضغط «بدء» وراجع سجل التشغيل
 
@@ -88,7 +88,7 @@ description: "اختر زوج العملات وDEX في صفحة إدارة ال
 
 بعد الضغط على «بدء» أبقِ الصفحة الحالية مفتوحة، وعند الحاجة إلى الإنهاء اضغط «إيقاف». وتظهر نتائج التشغيل في السجل. ولا يتضمن هذا الدرس لقطات لنتائج التنفيذ.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="سجل التشغيل: بدء، إيقاف، الرسوم 0.001 SOL"><figcaption><p>اضغط «بدء». والرسوم 0.001 SOL. وعند عدم اختيار عملة قد يظهر السعر الحالي كـ $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="سجل التشغيل: بدء، إيقاف، الرسوم 0.001 SOL"><figcaption><p>اضغط «بدء». والرسوم 0.001 SOL. وعند عدم اختيار عملة قد يظهر السعر الحالي كـ $ NaN</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

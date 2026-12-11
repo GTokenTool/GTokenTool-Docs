@@ -23,17 +23,17 @@ description: "شرح مساعد لإنشاء السيولة وسحبها في و
 
 1. بعد تجهيز Market ID افتح صفحات السيولة في Raydium (قد يتغير النطاق الرسمي والمدخل، فاعتمد تنقّل [raydium.io](https://raydium.io) الحالي؛ وتذكر الوثائق القديمة `v2.raydium.io/pools`). وإن لم تحفظ Market ID في الوقت المناسب فيمكنك البحث عن تجزئة الإنشاء في مستكشف Solana والعثور عليه في تفاصيل المعاملة:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. اربط المحفظة ← أنشئ المجمع ← أدخل معرّف سوق OpenBook.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. اضبط كميات الجانبين ووقت الافتتاح ← أكّد التهيئة. وتحتاج عادة إلى الموافقة على **عدة معاملات** في المحفظة؛ وتخطي توقيع واحد يؤدي إلى الفشل.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. احفظ معرّف AMM/المجمع. وقبل وصول وقت الافتتاح قد لا يظهر المركز في الواجهة.
 
@@ -41,13 +41,13 @@ description: "شرح مساعد لإنشاء السيولة وسحبها في و
 
 1. اعثر على مركزك في «السيولة / Portfolio» في Raydium.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. اختر السحب وأدخل كمية LP أو النسبة (MAX للسحب الكامل) ← أكّد في المحفظة.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 ويمكنك أيضًا استخدام [سحب السيولة](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) من GTokenTool (رسوم الخدمة **0.005 SOL**).
 

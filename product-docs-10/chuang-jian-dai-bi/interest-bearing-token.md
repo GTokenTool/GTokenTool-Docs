@@ -22,15 +22,15 @@ Uzun vadeli elde tutmayı açıkça teşvik etmek isteyen projeler için uygundu
 
 Token çıkarma sayfasını [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) açın, üst kısımdaki ağ menüsünden ağı seçin, sağ üstteki «Cüzdanı bağla»ya tıklayıp **Injected** seçeneğini (MetaMask gibi tarayıcı eklentisi cüzdanları) seçin.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. Bileşik faizi seçin ve temel bilgileri girin
 
 «Token türünü seç» bölümünde **Bileşik faizli token** seçeneğine tıklayın, token adını, sembolünü, ondalık basamağını, toplam arzı ve pazarlama cüzdanı adresini doldurun.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Bileşik faizi seçin ve temel bilgileri doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Bileşik faizi seçin ve temel bilgileri doldurun</p></figcaption></figure>
 
 ### 3. Faizi ve işlem ücretlerini ayarlayın
 
@@ -38,13 +38,13 @@ Token çıkarma sayfasını [https://www.gtokentool.com/tokenfactory?chainId=56]
 
 Ardından ihtiyacınıza göre alım/satım vergisini ve pazarlama geri dönüşü gibi parametreleri ayarlayın. Faiz türü tokenlarda işlem mantığı daha karmaşık olduğundan gas da standart tokendan yüksek olur.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Faiz parametrelerini ve işlem ücretlerini ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Faiz parametrelerini ve işlem ücretlerini ayarlayın</p></figcaption></figure>
 
 ### 4. Ücreti kontrol edin ve dağıtın
 
 «Bu dağıtımın platform hizmet ücreti»nin **0.05 BNB** olduğunu doğrulayın; cüzdanın ağ ücreti ayrıca hesaplanır. «Token oluştur»a tıklayın, cüzdanınızda ağı, platform ücretini ve gas’ı kontrol edip işlemi onaylayın ve zincire yazılmasını bekleyin.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
 
 ### 5. Dağıtım tamamlandıktan sonra
 

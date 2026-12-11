@@ -22,15 +22,15 @@ Geeignet für Projekte mit einem klaren Anreiz zum langfristigen Halten. Die Zin
 
 Öffne die Ausgabeseite [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), wähle das Netzwerk im Menü oben und klicke oben rechts auf „Wallet verbinden“; wähle **Injected** (Browser-Wallet wie MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Zins-Token wählen und Basisdaten eintragen
 
 Klicke bei „Token-Typ wählen“ auf **Zins-Token (Zinseszins)** und trage Token-Name, Symbol, Dezimalstellen, Gesamtangebot und die Marketing-Wallet ein.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Zins-Token wählen und Basisdaten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Zins-Token wählen und Basisdaten eintragen</p></figcaption></figure>
 
 ### 3. Zinseszins und Gebühren einstellen
 
@@ -38,13 +38,13 @@ Klicke bei „Token-Typ wählen“ auf **Zins-Token (Zinseszins)** und trage Tok
 
 Danach stellst du nach Bedarf Kauf-/Verkaufssteuer und Marketing-Rückfluss ein. Die Handelslogik ist komplexer als beim Standard-Token, das Gas entsprechend höher.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Zinseszins-Parameter und Gebühren einstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Zinseszins-Parameter und Gebühren einstellen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und deployen
 
 Prüfe, dass die „Servicegebühr für dieses Deployment“ **0,05 BNB** beträgt; die Netzwerkgebühr der Wallet kommt dazu. Klicke „Token erstellen“, prüfe Netzwerk, Plattformgebühr und Gas in der Wallet und warte nach dem Bestätigen auf die Chain.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
 
 ### 5. Nach dem Deployment
 

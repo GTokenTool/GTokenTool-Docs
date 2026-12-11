@@ -22,7 +22,7 @@ Een token moet na de uitgifte in omloop komen om waarde te krijgen; «klaar» be
 
 * Niet elke wallet toont tokens automatisch; voeg ze handmatig toe via «token toevoegen».
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Hoe maak ik het contract open source en verifieer ik de code?
 
@@ -60,7 +60,7 @@ Een token moet na de uitgifte in omloop komen om waarde te krijgen; «klaar» be
 * **Data-aanlevering:** sommige platforms (zoals PancakeSwap of de Trust-wallet) halen gegevens uit CMC en CG.
 * Voor een logo kun je terecht bij de groepsbeheerder [@xuxugege](https://t.me/xuxugege)
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. Waarom heeft mijn token geen prijs?
 

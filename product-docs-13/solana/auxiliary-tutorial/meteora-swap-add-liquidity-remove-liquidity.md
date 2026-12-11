@@ -22,19 +22,19 @@ Meteora, Solana पर लिक्विडिटी की सुविधा 
 
 1. Meteora ऐप खोलें: [https://app.meteora.ag](https://app.meteora.ag) (पूल प्रकार की एंट्री वेबसाइट के नेविगेशन पर निर्भर है)। Create Pool / पूल बनाने का विकल्प खोजें:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Create Pool / पूल बनाएँ चुनें, और प्रोजेक्ट के हिसाब से पूल प्रकार चुनें (वोलैटाइल पूल / स्टेबल पूल आदि; कुछ meme विकल्पों में लिक्विडिटी हमेशा के लिए लॉक हो सकती है, इसलिए जानकारी ध्यान से पढ़ें)।
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Base (आपका टोकन) और Quote (SOL/USDC आदि) चुनें, और शुरुआती संख्या भरकर कीमत तय करें।
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. वॉलेट में पुष्टि के बाद पूल का पेज खुलता है, जहाँ Deposit / Withdraw / Swap से सब कुछ मैनेज कर सकते हैं।
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### पूल से लिक्विडिटी हटाना
 

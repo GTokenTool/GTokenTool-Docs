@@ -25,15 +25,15 @@ description: "أطلق إصدارًا جديدًا بسعر وحدة ثابت، 
 
 افتح [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56)، واربط المحفظة أعلى اليمين. والشبكة أعلى الصفحة هي السلسلة المستخدمة في هذا النشر، وبتغيير الشبكة تتغير رسوم الخدمة والميزات المتاحة.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>إدخال معاملات الإصدار الجديد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>إدخال معاملات الإصدار الجديد</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>اختيار Binance AI المخصص</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>اختيار Binance AI المخصص</p></figcaption></figure>
 
 ### 2. أدخل معاملات الإصدار الجديد
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>إدخال عنوان العملة وسعر الوحدة وكمية الوحدة وعنوان الاستلام</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>إدخال عنوان العملة وسعر الوحدة وكمية الوحدة وعنوان الاستلام</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>إصدار عادي أو Binance AI المخصص</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>إصدار عادي أو Binance AI المخصص</p></figcaption></figure>
 
 وعلى BNB Chain مثلًا أدخل:
 
@@ -49,7 +49,7 @@ description: "أطلق إصدارًا جديدًا بسعر وحدة ثابت، 
 * **إجمالي كمية السك (وحدات)**: كم وحدة يمكن سكها في المجموع.
 * **الحد الأقصى للسك لعنوان واحد (وحدات)**: أقصى عدد وحدات يسكها كل عنوان، لمنع عنوان واحد من استهلاك الكمية كلها.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>تحديد الإجمالي والحد الأقصى لكل عنوان</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>تحديد الإجمالي والحد الأقصى لكل عنوان</p></figcaption></figure>
 
 ### 4. راجع الرسوم وأنشئ
 
@@ -61,7 +61,7 @@ description: "أطلق إصدارًا جديدًا بسعر وحدة ثابت، 
 
 بعد التأكد اضغط `تأكيد الإنشاء`، وادفع رسوم النشر والغاز في المحفظة. وبعد نجاح النشر يُفتح السك فورًا.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>راجع رسوم النشر ثم اضغط إرسال وأكّد في المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>راجع رسوم النشر ثم اضغط إرسال وأكّد في المحفظة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 
@@ -69,11 +69,11 @@ description: "أطلق إصدارًا جديدًا بسعر وحدة ثابت، 
 * في [إصداراتي](https://www.gtokentool.com/createInscription/list?chainId=56) يمكن رؤية تقدم البيع، و`إيقاف السك` أو `تشغيل السك` في أي وقت. وبعد الإيقاف لا تُقبل عمليات سك جديدة، ولا تتأثر العملات التي أُرسلت بالفعل.
 * تظهر كل المشاريع في [قائمة الإصدارات الجديدة](https://www.gtokentool.com/fwlist)، ويمكن للمستخدمين البحث بعنوان العملة.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>إدارة حالة السك في «إصداراتي»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>إدارة حالة السك في «إصداراتي»</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>قائمة الإصدارات الجديدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>قائمة الإصدارات الجديدة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>صفحة التفاصيل كما يراها المستخدم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>صفحة التفاصيل كما يراها المستخدم</p></figcaption></figure>
 
 ## الأسئلة الشائعة
 

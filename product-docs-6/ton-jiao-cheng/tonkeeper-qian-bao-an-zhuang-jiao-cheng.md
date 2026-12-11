@@ -18,7 +18,7 @@ Tonkeeper — один из самых популярных кошельков �
 
 Откройте ссылку на магазин выше и нажмите «Добавить в Chrome».
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Появится окно — нажмите «Добавить расширение».
 

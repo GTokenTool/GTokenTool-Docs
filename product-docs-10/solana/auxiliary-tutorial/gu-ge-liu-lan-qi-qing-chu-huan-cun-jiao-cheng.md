@@ -24,25 +24,25 @@ Chrome menüsü → **Ayarlar** → **Gizlilik ve güvenlik**.
 
 **Site ayarları**nı (veya "Çerezler ve site verileri"ni) açın.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Sitelerin izinlerini ve verilerini görüntüleyin
 
 "Sitelerin izinlerini ve cihazınızda depolanan verilerini görüntüle" listesine girin.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Hedef siteyi arayın ve silin
 
 `gtokentool` veya ilgili alan adını arayın → siteyi açın → **Verileri sil** / temizle.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Siteye dönüp zorla yenileyin
 
 GTokenTool’u yeniden açın, `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) ile zorla yenileyin ve cüzdanı yeniden bağlamayı deneyin.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

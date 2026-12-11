@@ -25,7 +25,7 @@ Soldaki «Gönderim adresi (özel anahtar)» alanına her satıra bir özel anah
 
 Giriş alanından çıktığınızda yinelenen kayıtlar otomatik temizlenir; altında «Gönderim cüzdanı: N / Alıcı adres: N» gösterilir, iki sayı eşit olduğunda sonraki adıma geçebilirsiniz.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Özel anahtarları ve alıcı adresleri satır satır girdikten sonra «İleri» düğmesine tıklayın (görselde özel anahtarlar maskelenmiştir)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Özel anahtarları ve alıcı adresleri satır satır girdikten sonra «İleri» düğmesine tıklayın (görselde özel anahtarlar maskelenmiştir)</p></figcaption></figure>
 
 ### 2. Tutar modunu ve gönderim aralığını seçin
 
@@ -36,7 +36,7 @@ Giriş alanından çıktığınızda yinelenen kayıtlar otomatik temizlenir; al
 
 Tablo her çifti «gönderim cüzdanı / bakiye / alıcı adres / miktar» olarak listeler; bakiyesi transfer, hizmet ücreti ve ağ ücretini karşılamayan çiftlerde miktar kırmızı işaretlenir ve altında nedeni belirtilir. «Bakiye» yanındaki yenile simgesine tıklayarak bakiyeyi yeniden okuyabilirsiniz.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Onay sayfası: tutar modu, gönderim aralığı ve çift bazlı kontrol tablosu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Onay sayfası: tutar modu, gönderim aralığı ve çift bazlı kontrol tablosu</p></figcaption></figure>
 
 ### 3. Hizmet ücretini kontrol edin ve gönderin
 
@@ -44,7 +44,7 @@ Sayfanın altında o anki zincirin hizmet ücreti yazar; örneğin BNB Chain’d
 
 Gönderim sırasında kaynak cüzdanın özel anahtarı yerel olarak imzalar ve doğrudan yayınlar; tarayıcı cüzdanında tek tek onay vermeniz gerekmez. İşlem sırasında «Durdur» düğmesine tıklayabilirsiniz, yalnızca sonraki çiftleri durdurur; başarısız çiftleri ayrı ayrı yeniden deneyebilir ve sonucu mutabakat için CSV olarak dışa aktarabilirsiniz.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>Cüzdan çifti başına hizmet ücreti sayfanın altında yazar; göndermeden önce bir kez daha kontrol edin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>Cüzdan çifti başına hizmet ücreti sayfanın altında yazar; göndermeden önce bir kez daha kontrol edin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

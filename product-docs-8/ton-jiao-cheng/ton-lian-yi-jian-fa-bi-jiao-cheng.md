@@ -28,7 +28,7 @@ Ouvrez la page d’émission [https://ton.gtokentool.com/create](https://ton.gto
 
 Dans la fenêtre qui s’ouvre, choisissez **Wallets**, puis **Tonkeeper**, et confirmez la connexion dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Cliquez sur « Connecter le portefeuille » en haut à droite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Cliquez sur « Connecter le portefeuille » en haut à droite</p></figcaption></figure>
 
 ### 2. Renseigner les informations du token
 
@@ -44,7 +44,7 @@ Dans la fenêtre qui s’ouvre, choisissez **Wallets**, puis **Tonkeeper**, et c
 
 **Description :** facultative, une phrase pour présenter le projet.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Renseignez les informations du token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Renseignez les informations du token</p></figcaption></figure>
 
 ### 3. Vérifier les frais et déployer
 
@@ -52,7 +52,7 @@ Le « Détail des frais » en bas de page indique les frais de service de **5 TO
 
 Une fois les informations vérifiées, cliquez sur « Déployer », confirmez la transaction dans Tonkeeper et réglez les frais, puis attendez la confirmation on-chain. (Le titre de la fenêtre du portefeuille peut afficher Keeper : c’est le même portefeuille. Tant que le portefeuille n’est pas connecté, le bouton affiche « Connecter le portefeuille » et ne devient « Déployer » qu’après la connexion.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Confirmez la transaction dans le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Confirmez la transaction dans le portefeuille</p></figcaption></figure>
 
 ### 4. Après le déploiement
 

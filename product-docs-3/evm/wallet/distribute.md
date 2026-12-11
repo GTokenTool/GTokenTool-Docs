@@ -21,11 +21,11 @@ Tiga langkah: buat dompet relay → kirim dana → pantau progres.
 
 Di STEP 01 isi jumlah relay, klik "Buat 1 relay" atau buat sesuai jumlah. Dompet relay dibuat lokal, tidak perlu disiapkan terpisah.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: isi jumlah relay dan buat dompet relay</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: isi jumlah relay dan buat dompet relay</p></figcaption></figure>
 
 Setelah dibuat, halaman menampilkan seed phrase. Pastikan sudah disimpan offline, centang "Seed phrase sudah saya simpan", lalu klik berikutnya.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Simpan seed phrase setelah dompet relay dibuat</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Simpan seed phrase setelah dompet relay dibuat</p></figcaption></figure>
 
 ### 2. Kirim dana
 
@@ -37,7 +37,7 @@ Masuk STEP 02 dan isi:
 
 Halaman menampilkan gas relay, biaya layanan, gas dompet sumber, dan perkiraan dana yang diterima.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: isi dompet sumber, nominal, dan alamat tujuan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: isi dompet sumber, nominal, dan alamat tujuan</p></figcaption></figure>
 
 ### 3. Pantau progres
 

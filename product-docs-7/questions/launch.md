@@ -22,7 +22,7 @@ description: الشعار وإضافة السيولة والقفل وإدارة 
 
 * بعض المحافظ لا تعرضها تلقائيًا؛ أضفها يدويًا كعملة مخصصة.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. كيف أفتح الكود وأتحقق من العقد بعد الإصدار؟
 
@@ -60,7 +60,7 @@ description: الشعار وإضافة السيولة والقفل وإدارة 
 * **تكامل بيانات:** بعض المنصات (PancakeSwap وTrust) تسحب بيانات CMC وCG.
 * لطلب الشعار راجع مشرف المجموعة [@xuxugege](https://t.me/xuxugege)
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. لماذا لا يوجد سعر للعملة؟
 

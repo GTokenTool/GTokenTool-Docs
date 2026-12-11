@@ -33,15 +33,15 @@ Klicke oben rechts auf **Connect** und prüfe Netzwerk **Solana Mainnet** und Sp
 
 Oben auf der Seite gibt es die Tabs „Market-Cap-Management“ und „Laufhistorie“ sowie „Vollbild“. Darunter folgen „Datenbericht“ (mit dem Hinweis „Die Daten aktualisieren sich alle 40 Sekunden automatisch“) und „Bestand prüfen“.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Seite Market-Cap-Management, links Market Cap, Standard-DEX PumpFun AMM"><figcaption><p>Über „Market Cap“ ins Market-Cap-Management, Wallet verbinden und Netzwerk Solana Mainnet prüfen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Seite Market-Cap-Management, links Market Cap, Standard-DEX PumpFun AMM"><figcaption><p>Über „Market Cap“ ins Market-Cap-Management, Wallet verbinden und Netzwerk Solana Mainnet prüfen</p></figcaption></figure>
 
 ### 2. Token-Paar und DEX wählen
 
 Klicke im „Token-Paar“ (01) auf „Ziel-Token wählen“ und trage den Ziel-Token ein. „Basis-Token (Wert-Token)“ ist standardmäßig SOL (im Screenshot als So11...1112). Ein Klick öffnet das Fenster „Basis-Token wählen“ mit der Liste: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Token-Paar: Ziel-Token wählen, Basis-Token SOL, DEX PumpFun AMM"><figcaption><p>Ziel- und Basis-Token wählen. Beim Einstieg „Market Cap“ ist PumpFun AMM der Standard-DEX</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Token-Paar: Ziel-Token wählen, Basis-Token SOL, DEX PumpFun AMM"><figcaption><p>Ziel- und Basis-Token wählen. Beim Einstieg „Market Cap“ ist PumpFun AMM der Standard-DEX</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Fenster Basis-Token wählen"><figcaption><p>Basis-Token wählen: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Fenster Basis-Token wählen"><figcaption><p>Basis-Token wählen: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 Die „DEX-Auswahl“ steht beim Einstieg „Market Cap“ auf PumpFun AMM. Das Dropdown hat 11 Einträge, in dieser Reihenfolge: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Es gibt dort weder Letsbonk noch LetsBonk noch Optionen namens Raydium Auto, RaydiumV2 oder RaydiumV3, und auf der Seite existiert kein eigenes Bedienelement „Pool-Typ“.
 
@@ -49,9 +49,9 @@ Der Seitentext erwähnt, Raydium Auto wähle automatisch unter AMM v4 / CPMM / C
 
 Unter dem Token-Paar warnt „Vor der Nutzung lesen“: Slippage beim Kauf nicht zu hoch und nicht zu schnell kaufen, sonst drohen Sandwich-Angriffe; gibt es mehrere Pools, den passenden DEX wählen. Für Verluste durch falsche Einstellungen oder Pool-Wahl haftet die Plattform nicht. Maßgeblich sind die Hinweise auf der Seite.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Erste Hälfte des DEX-Dropdowns"><figcaption><p>Erste Hälfte der DEX-Auswahl: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Erste Hälfte des DEX-Dropdowns"><figcaption><p>Erste Hälfte der DEX-Auswahl: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Zweite Hälfte des DEX-Dropdowns"><figcaption><p>Zweite Hälfte der DEX-Auswahl: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Zweite Hälfte des DEX-Dropdowns"><figcaption><p>Zweite Hälfte der DEX-Auswahl: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Wallets importieren
 
@@ -59,7 +59,7 @@ In der „Wallet-Liste“ (06) findest du „Wallet importieren“, „Wallets a
 
 „Alles verkaufen“ verkauft den Ziel-Token aus den gewählten Wallets. Hier wird nur der Zweck erklärt, „Alles verkaufen“ wurde nicht ausgelöst. Klicke vor jeder Nutzung auf „Wallets aktualisieren“, um die aktuellen Bestände zu sehen. Klebe private Schlüssel nicht in Tutorials oder Chats.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Wallet-Liste im leeren Zustand"><figcaption><p>„Wallet importieren“ klicken. Ohne Import ist die Liste leer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Wallet-Liste im leeren Zustand"><figcaption><p>„Wallet importieren“ klicken. Ohne Import ist die Liste leer</p></figcaption></figure>
 
 ### 4. Erst die vier Modi ansehen, dann „Pump“ als Beispiel einstellen
 
@@ -74,13 +74,13 @@ Der Text zu den erweiterten Einstellungen lautet: „Alle optionalen Funktionen 
 
 Diese Anleitung nutzt „Pump“ als Beispiel: Modus auf „Pump“ prüfen, Betrag, Intervall, Slippage und GAS kontrollieren und dann bei Bedarf die erweiterten Einstellungen öffnen.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Standardbetrag, Ausführungsparameter und erweiterte Einstellungen im Modus Pump"><figcaption><p>„Pump“ als Beispiel: standardmäßig fest 0,01 SOL, Intervall 0 bis 1 Sekunde, Slippage 10 %, GAS standardmäßig 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Standardbetrag, Ausführungsparameter und erweiterte Einstellungen im Modus Pump"><figcaption><p>„Pump“ als Beispiel: standardmäßig fest 0,01 SOL, Intervall 0 bis 1 Sekunde, Slippage 10 %, GAS standardmäßig 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Standardparameter im Modus Dump"><figcaption><p>Modus Dump im Überblick. Vollständige Schritte im Tutorial Schneller Multithread-Dump</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Standardparameter im Modus Dump"><figcaption><p>Modus Dump im Überblick. Vollständige Schritte im Tutorial Schneller Multithread-Dump</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Standardparameter der Volumen-Generierung"><figcaption><p>Volumen-Generierung im Überblick: Kauf- und Verkaufswahrscheinlichkeit, Kaufbetragsbereich, Verkaufsanteil</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Standardparameter der Volumen-Generierung"><figcaption><p>Volumen-Generierung im Überblick: Kauf- und Verkaufswahrscheinlichkeit, Kaufbetragsbereich, Verkaufsanteil</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Standardparameter von Anti-Sandwich-Volumen"><figcaption><p>Anti-Sandwich-Volumen im Überblick. Vollständige Schritte im Tutorial Anti-Sandwich-Volumen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Standardparameter von Anti-Sandwich-Volumen"><figcaption><p>Anti-Sandwich-Volumen im Überblick. Vollständige Schritte im Tutorial Anti-Sandwich-Volumen</p></figcaption></figure>
 
 ### 5. Auf „Start“ klicken und das Laufprotokoll ansehen
 
@@ -88,7 +88,7 @@ Im „Laufprotokoll“ (07) gibt es „Start“ und „Stop“. Ohne gewählten 
 
 Nach „Start“ lässt du die Seite offen, zum Beenden klickst du auf „Stop“. Ergebnisse erscheinen im Protokoll. Screenshots von Ergebnissen gibt es hier nicht.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL. Ohne gewählten Token kann der aktuelle Preis als $ NaN erscheinen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL. Ohne gewählten Token kann der aktuelle Preis als $ NaN erscheinen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

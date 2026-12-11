@@ -38,9 +38,9 @@ Di "Cara peluncuran" pilih:
 * **Bundling pasar internal saja**: hanya pembuatan + pembelian pasar internal, tanpa beralih ke pasar luar;
 * **Buat dan langsung ke pasar luar**: setelah pasar internal terisi penuh, lanjut pembelian pertama di PancakeSwap — minimal 3 dompet (1 pembuat, 1 pasar internal, 1 pasar luar).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Pasar internal Flap: pastikan jaringan dulu, lalu pilih cara peluncuran</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Pasar internal Flap: pastikan jaringan dulu, lalu pilih cara peluncuran</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Cara peluncuran: bundling pasar internal saja / buat dan langsung ke pasar luar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Cara peluncuran: bundling pasar internal saja / buat dan langsung ke pasar luar</p></figcaption></figure>
 
 ### 2. Siapkan dompet
 
@@ -51,7 +51,7 @@ Di "Dompet massal" klik "Buat dompet" atau "Impor dompet":
 
 Dompet pertama membuat dan membayar seluruh biaya layanan; setiap dompet menyisakan sekitar 0,001 BNB gas. Setelah siap, klik "Berikutnya".
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Siapkan dompet: buat atau impor dompet; dompet pertama membuat dan membayar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Siapkan dompet: buat atau impor dompet; dompet pertama membuat dan membayar</p></figcaption></figure>
 
 ### 3. Isi info token
 
@@ -64,7 +64,7 @@ Di "Info token" isi:
 
 Setelah terisi, "Berikutnya" menjadi aktif; jika gambar atau nama belum ada, bagian atas wizard akan menunjukkan apa yang kurang.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Isi token: logo, nama, simbol, deskripsi, koin base pool, dan tautan sosial</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Isi token: logo, nama, simbol, deskripsi, koin base pool, dan tautan sosial</p></figcaption></figure>
 
 ### 4. Atur pajak (opsional)
 
@@ -79,7 +79,7 @@ Jika tidak perlu pajak transaksi, lewati saja. Jika perlu token berpajak, centan
 
 Halaman menampilkan "total saat ini x%" secara real-time; hanya 100% yang bisa dilanjutkan.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Total empat alokasi pajak harus 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Total empat alokasi pajak harus 100%</p></figcaption></figure>
 
 ### 5. Aktifkan vault (opsional)
 
@@ -87,7 +87,7 @@ Jika perlu mengatur pajak sesuai aturan vault, centang "Aktifkan vault" di bawah
 
 Urutan: pilih pabrik vault (atau tempel alamat) → klik "Baca parameter vault" → isi kolom sesuai kebutuhan vault → lanjutkan. Jika tidak perlu vault, biarkan tidak dicentang.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Vault bersifat opsional; pajak harus aktif dan koin base pool BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Vault bersifat opsional; pajak harus aktif dan koin base pool BNB</p></figcaption></figure>
 
 ### 6. Atur pembelian
 
@@ -101,7 +101,7 @@ Setelah masuk "Atur pembelian", halaman membagi dompet menjadi kelompok pasar in
 
 Dompet pertama membuat dan membayar seluruh biaya layanan, dan boleh ikut membeli; dompet lain dibagi untuk pembelian pasar internal dan pasar luar.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Atur pembelian: isi nominal per baris; halaman merangkum biaya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Atur pembelian: isi nominal per baris; halaman merangkum biaya</p></figcaption></figure>
 
 ### 7. Periksa dan buat
 
@@ -113,11 +113,11 @@ Setelah masuk "Periksa dan buat", klik **Periksa konfigurasi**:
 
 Klik **Konfirmasi buat**; halaman menandatangani dan mengirim secara lokal: biaya layanan platform, pembuatan token, dan pembelian tiap dompet masuk ke bundle yang sama. Setelah berhasil, muncul "sudah mengirim x transaksi" dan alamat kontrak token hasil pembuatan.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Periksa dan buat: periksa konfigurasi dulu, lalu konfirmasi pembuatan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Periksa dan buat: periksa konfigurasi dulu, lalu konfirmasi pembuatan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Pemeriksaan lolos: belum ada transaksi yang dikirim dan belum ada biaya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Pemeriksaan lolos: belum ada transaksi yang dikirim dan belum ada biaya</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Pembuatan berhasil: alamat token dan langkah yang selesai ditampilkan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Pembuatan berhasil: alamat token dan langkah yang selesai ditampilkan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

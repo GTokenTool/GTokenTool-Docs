@@ -26,13 +26,13 @@ Bu rehberde Cetus’taki mevcut bir likidite havuzuna likidite ekleme ve havuzda
 
 İlgili token adresini girin ve **Tüm havuzlar**’a tıklayın:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Oluşturulan havuz bilgilerini sorgulayabilirsiniz; havuz ayrıntı sayfasına gitmek için ilgili satıra tıklayın:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Oluşturulan havuz bilgilerini sorgulayabilirsiniz; havuz ayrıntı sayfasına g
 
 Genellikle varsayılan kayma (slippage) değerini kullanmanız yeterlidir. Eklemek istediğiniz likidite tutarını seçin, likidite ekle düğmesine tıklayın ve açılan cüzdan penceresinde işlemi onaylayarak eklemeyi tamamlayın.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

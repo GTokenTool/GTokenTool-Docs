@@ -22,7 +22,7 @@ Das Tool **Liquiditätspool erstellen** von GTokenTool bündelt das Anlegen von 
 
 Prüfe oben rechts Chinesisch und **Solana Mainnet** und klicke auf „Connect“, um die Wallet mit den Token zu verbinden.
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="CreatePool DLMM im leeren Zustand"><figcaption><p>Liquiditätspool erstellen · Meteora DLMM Stable-Pool (Gebühr: 0,08 SOL pro Anlegen)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="CreatePool DLMM im leeren Zustand"><figcaption><p>Liquiditätspool erstellen · Meteora DLMM Stable-Pool (Gebühr: 0,08 SOL pro Anlegen)</p></figcaption></figure>
 
 ### 2. Pooltyp „DLMM Stable-Pool“ wählen
 

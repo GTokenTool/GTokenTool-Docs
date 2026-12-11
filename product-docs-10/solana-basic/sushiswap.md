@@ -19,51 +19,51 @@ SushiSwap, otomatik piyasa yapıcı (AMM) modeliyle çalışan merkeziyetsiz bir
 
 [https://www.sushi.com/pools](https://www.sushi.com/pools) adresine gidin, `Create Position` düğmesine tıklayın ve cüzdanı bağlayın.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>SushiSwap havuzlarını açın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>SushiSwap havuzlarını açın</p></figcaption></figure>
 
 ### 2. Ağı ve işlem çiftini seçin
 
 Sağ üstteki ağın doğru olduğunu doğrulayın, ardından likidite ekleyeceğiniz iki tokenı seçin.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Ağı ve işlem çiftini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Ağı ve işlem çiftini seçin</p></figcaption></figure>
 
 ### 3. Ücreti ve fiyat aralığını seçin
 
 Varlık türüne göre ücret kademesini seçin ve fiyat aralığını ayarlayın.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Ücreti ve aralığı seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Ücreti ve aralığı seçin</p></figcaption></figure>
 
 ### 4. Likidite miktarını girin ve onay verin
 
 İki tarafın miktarını girin ve sayfadaki yönlendirmeyle onayı tamamlayın.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Miktarı girin ve onay verin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Miktarı girin ve onay verin</p></figcaption></figure>
 
 ### 5. Önizleyin ve onaylayın
 
 `Preview` düğmesine tıklayarak ayrıntıları inceleyin.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Önizleme</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Önizleme</p></figcaption></figure>
 
 Onayladıktan sonra `Add Liquidity` düğmesine tıklayın ve işlemi cüzdanda onaylayın. İşlem bitince LP tokenları cüzdanınıza gelir.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Likidite ekle</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Likidite ekle</p></figcaption></figure>
 
 ### 6. Likiditeyi çekin
 
 `Pools` → `My Positions` yolunu izleyin, pozisyonu bulun ve açın.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Pozisyonlarım</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Pozisyonlarım</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Pozisyon ayrıntıları</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Pozisyon ayrıntıları</p></figcaption></figure>
 
 `Decrease Liquidity` düğmesine tıklayın.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Likiditeyi azalt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Likiditeyi azalt</p></figcaption></figure>
 
 Çekilecek miktarı girin, `Remove` düğmesine tıklayın ve cüzdanda onaylayın.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Çekimi onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Çekimi onaylayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

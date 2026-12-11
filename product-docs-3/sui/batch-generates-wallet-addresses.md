@@ -25,13 +25,13 @@ Pembuatan massal sepenuhnya di browser lokal, tidak melewati server, dan tidak m
 
 Buka: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Halaman buat dompet massal"><figcaption><p>Halaman buat dompet massal: masukkan jumlah</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Halaman buat dompet massal"><figcaption><p>Halaman buat dompet massal: masukkan jumlah</p></figcaption></figure>
 
 ### 2. Masukkan jumlah dan buat dompet
 
 Isi jumlah dompet yang akan dibuat, klik "Buat dompet". Browser membuat alamat dan private key secara lokal dan menampilkannya di tabel bawah.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Hasil pembuatan dompet"><figcaption><p>Buat dompet: daftar alamat dan private key</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Hasil pembuatan dompet"><figcaption><p>Buat dompet: daftar alamat dan private key</p></figcaption></figure>
 
 ### 3. Ekspor Excel dan cadangkan
 

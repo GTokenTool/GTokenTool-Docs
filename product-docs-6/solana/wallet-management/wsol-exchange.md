@@ -22,19 +22,19 @@ description: "Обмен SOL и WSOL 1:1 в обе стороны; на стра
 
 По умолчанию выбрано направление **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Форма упаковки WSOL"><figcaption><p>Направление упаковки: SOL сверху, WSOL снизу</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Форма упаковки WSOL"><figcaption><p>Направление упаковки: SOL сверху, WSOL снизу</p></figcaption></figure>
 
 ### 2. Введите сумму и подтвердите упаковку
 
 Введите сумму или используйте **25% / 50% / 75% / MAX**. Убедившись, что курс 1:1, нажмите кнопку подключения или подтверждения и подпишите транзакцию в кошельке.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Подтверждение упаковки"><figcaption><p>1 SOL = 1 WSOL; после подтверждения подпишите транзакцию</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Подтверждение упаковки"><figcaption><p>1 SOL = 1 WSOL; после подтверждения подпишите транзакцию</p></figcaption></figure>
 
 ### 3. Переключитесь на распаковку (WSOL → SOL)
 
 Нажмите стрелку «Обмен» посередине, чтобы перейти к WSOL → SOL. Кнопки процентов скрываются; страница всегда напоминает, что WSOL обменивается на SOL только на всю сумму.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Направление распаковки WSOL"><figcaption><p>Переключение на WSOL → SOL (только вся сумма)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Направление распаковки WSOL"><figcaption><p>Переключение на WSOL → SOL (только вся сумма)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Распаковка возможна только на всю сумму. Если нужно вывести лишь часть WSOL, сначала обработайте её в другом инструменте или упаковывайте ровно столько, сколько нужно.

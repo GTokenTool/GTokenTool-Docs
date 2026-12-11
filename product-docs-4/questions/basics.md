@@ -72,9 +72,9 @@ Hoy GTokenTool no solo admite [emisión en un clic](https://sol.gtokentool.com/z
 * Algunos tokens tienen autoridad y otros no (por ejemplo, el token estándar). Si el token que creaste tiene autoridad, por defecto la tiene la dirección del monedero que pagó la emisión. Desde nuestra consola o herramienta de gestión de autoridades puedes usar esa autoridad o renunciar a ella.
 * [Gestión de tokens en Solana](https://sol.gtokentool.com/), [consola de tokens multicadena de BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. ¿Qué monedero necesito para emitir un token?
 

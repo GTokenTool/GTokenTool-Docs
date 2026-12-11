@@ -24,11 +24,11 @@ Bij het aanmaken regel je de basis: periode, limieten, wisselkoers en verwijzing
 
 Open [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), verbind je wallet en kies het netwerk. Deploymentkosten en platformkosten worden getoond in de valuta van het huidige netwerk.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Vul de IDO-parameters in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Vul de IDO-parameters in</p></figcaption></figure>
 
 ### 2. Stel begin- en eindtijd in
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Stel het begin en het einde van de inschrijving in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Stel het begin en het einde van de inschrijving in</p></figcaption></figure>
 
 * **Begintijd**: vanaf dat moment kunnen gebruikers inschrijven.
 * **Eindtijd**: moet later zijn dan de begintijd.
@@ -37,7 +37,7 @@ Beide tijden kun je na het aanmaken in de console nog wijzigen.
 
 ### 3. Kies waarmee gebruikers betalen en tegen welke koers
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Kies de betaalmunt en de wisselkoers</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Kies de betaalmunt en de wisselkoers</p></figcaption></figure>
 
 * **Betaalmunt (de munt die je inzamelt)**: bepaalt waarmee gebruikers kopen; je kunt BNB kiezen of een willekeurig ERC-20-adres invullen. Dit is niet de projecttoken die gebruikers uiteindelijk ontvangen.
 * **Minimumaankoop / maximumaankoop**: de laagste en hoogste inleg per adres. Leeg laten betekent onbeperkt.
@@ -53,7 +53,7 @@ Kies één van de twee uitbetaalwijzen:
 * **Direct in de betaalmunt**: de verwijzingsbeloning gaat op het moment van inschrijven direct in de betaalmunt naar de verwijzer.
 * **In projecttokens**: de beloning wordt omgerekend naar projecttokens en samen met het eigen aandeel van de gebruiker opgehaald. Hiervoor moet je eerst in de console de projecttoken koppelen en vooraf storten.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Stel de niveaus van de verwijzingsbeloning in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Stel de niveaus van de verwijzingsbeloning in</p></figcaption></figure>
 
 ### 5. Vanity-adres (optioneel)
 
@@ -61,7 +61,7 @@ Vul bij «Vanity-adres» een hexadecimale suffix in en klik op `Zoeken starten`;
 
 ### 6. Kies een template voor de projectwebsite
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Kies een template voor de projectwebsite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Kies een template voor de projectwebsite</p></figcaption></figure>
 
 Bij het aanmaken kies je voor deze IDO een template voor de projectwebsite; in de console wordt standaard hetzelfde template gebruikt:
 
@@ -71,7 +71,7 @@ Bij het aanmaken kies je voor deze IDO een template voor de projectwebsite; in d
 * **#4 Stille orde**: zen in papierkleur, een paginabrede poster met de inschrijfkaart rechts.
 * **#5 Horizon**: crèmepapier, een uitwaaierend beeld met het inschrijfpaneel rechts.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Kies een template voor de projectwebsite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Kies een template voor de projectwebsite</p></figcaption></figure>
 
 ### 7. Controleer de kosten en maak de IDO
 
@@ -79,7 +79,7 @@ Onderaan de pagina staan de deploymentkosten en «2% platformkosten over het opg
 
 Na een geslaagde aanmaak krijgt deze IDO een tijdelijk domein; je kunt de projectwebsite direct openen.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Controleer de kosten en maak de IDO aan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Controleer de kosten en maak de IDO aan</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

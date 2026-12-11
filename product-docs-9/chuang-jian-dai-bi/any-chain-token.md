@@ -27,14 +27,14 @@ Die reguläre Erstellungsseite deckt nur gängige Netzwerke ab. Steht deine Ziel
 
 Öffne [token.gtokentool.com](https://token.gtokentool.com/), klicke oben rechts auf „Wallet verbinden“ und wechsle in der Wallet auf die Ziel-Chain. „Aktuelles Netzwerk“ oben auf der Seite zeigt, in welchem Netzwerk die Wallet steckt.
 
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Nach dem Verbinden steht oben die Adresse; FEE und aktuelles Netzwerk liegen über dem Erstellungsbereich</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Nach dem Verbinden steht oben die Adresse; FEE und aktuelles Netzwerk liegen über dem Erstellungsbereich</p></figcaption></figure>
 
 ### 2. Token-Modus wählen
 
 - **Standard-Token**: nur Name, Symbol, Dezimalstellen, Gesamtangebot und Owner – sauberer Vertrag.
 - **Reiner Gebühren-Token**: Standard-Token plus Marketing-Steuer, Burn-Steuer und Marketing-Wallet.
 
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Bei „Reiner Gebühren-Token“ kommen Marketing-Steuer, Burn-Steuer und Marketing-Wallet dazu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Bei „Reiner Gebühren-Token“ kommen Marketing-Steuer, Burn-Steuer und Marketing-Wallet dazu</p></figcaption></figure>
 
 ### 3. Token-Daten eintragen
 
@@ -42,13 +42,13 @@ Trage Token-Name, Symbol, Dezimalstellen, Gesamtangebot und Admin-Adresse ein. B
 
 „Open-Source-Parameter“ ist standardmäßig eingeklappt – klappe den Bereich nur auf, wenn du diese Werte mitkonfigurieren willst.
 
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Token-Name, Symbol, Dezimalstellen, Gesamtangebot und Admin-Adresse eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Token-Name, Symbol, Dezimalstellen, Gesamtangebot und Admin-Adresse eintragen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und deployen
 
 Im FEE-Bereich steht die Gebühr für dieses Deployment; Gas zahlst du zusätzlich. Wenn alles passt, klicke auf „Token erstellen“ und prüfe Netzwerk und Betrag im Wallet-Dialog, bevor du bestätigst.
 
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Nach dem Deployment kannst du im Bereich „Token-Tools“ das Eigentum am Vertrag aufgeben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Nach dem Deployment kannst du im Bereich „Token-Tools“ das Eigentum am Vertrag aufgeben</p></figcaption></figure>
 
 ## Nach dem Deployment
 

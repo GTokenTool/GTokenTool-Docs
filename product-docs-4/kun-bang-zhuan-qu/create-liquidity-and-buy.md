@@ -25,7 +25,7 @@ Entra en [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://w
 
 La página no requiere conectar monedero: el monedero que crea el pool se importa con su clave privada en el paso 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Crear el pool y comprar a la vez: pool y primeras compras en el mismo bloque</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Crear el pool y comprar a la vez: pool y primeras compras en el mismo bloque</p></figcaption></figure>
 
 ### 2. Introduce la clave privada del monedero creador
 
@@ -37,7 +37,7 @@ Debajo verás la **dirección** y el **saldo de BNB** de esa clave. El pool, la 
 Usa un monedero nuevo solo para crear el pool, nunca uno donde guardes fondos a largo plazo; la clave privada solo se firma en local, no se sube ni se guarda.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Introduce la clave privada y la página muestra la dirección y el saldo de BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Introduce la clave privada y la página muestra la dirección y el saldo de BNB</p></figcaption></figure>
 
 ### 3. Rellena los parámetros de liquidez
 
@@ -48,7 +48,7 @@ Usa un monedero nuevo solo para crear el pool, nunca uno donde guardes fondos a 
 
 Las dos cantidades fijan el precio de apertura: `cantidad de TokenA ÷ cantidad de TokenB` es el precio inicial. Al rellenarlas, la página muestra el símbolo, los decimales y el saldo del monedero.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Rellena las direcciones y las cantidades de TokenA y TokenB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Rellena las direcciones y las cantidades de TokenA y TokenB</p></figcaption></figure>
 
 ### 4. Configura el interruptor de trading (opcional)
 
@@ -56,7 +56,7 @@ Si el contrato de TokenB tiene un método sin parámetros del tipo «abrir tradi
 
 Si no sabes si TokenB tiene ese método, déjalo sin marcar.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Interruptor de trading: llama al método sin parámetros de TokenB tras crear el pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Interruptor de trading: llama al método sin parámetros de TokenB tras crear el pool</p></figcaption></figure>
 
 ### 5. Importa o genera los monederos de compra
 
@@ -67,7 +67,7 @@ En «Parámetros de compra · Caja de herramientas» pulsa «Generar monederos»
 * Reserva unos 0,001 BNB de gas en cada monedero;
 * La comisión de la plataforma y el coste de crear el pool los paga el monedero creador de arriba; los de la tabla solo asumen su compra y su gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Genera 3 monederos de compra y rellena el importe de cada fila</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Genera 3 monederos de compra y rellena el importe de cada fila</p></figcaption></figure>
 
 ### 6. Pulsa «Confirmar»
 
@@ -82,7 +82,7 @@ La página simula primero todo el paquete: si alguna transacción falla, se deti
 
 Si todo va bien, el «Estado» muestra **En cadena** y debajo aparece cada transacción del paquete (con 3 monederos, 6 en total); puedes abrir cada hash en el «Explorador de bloques».
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool y compras completados: comisión, pool y compras empaquetados en el mismo bloque</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pool y compras completados: comisión, pool y compras empaquetados en el mismo bloque</p></figcaption></figure>
 
 ## Resultado y avisos
 

@@ -19,19 +19,19 @@ description: "Tek adresten birden fazla alıcıya aynı anda token gönderin. CS
 
 [Toplu NFT gönderimi](https://gtokentool.com/sendernft?chainId=56) sayfasını açın, cüzdanı bağlayın ve göndereceğiniz ERC-721 sözleşme adresini girin.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>NFT sözleşme adresini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>NFT sözleşme adresini girin</p></figcaption></figure>
 
 ### 2. Onay verin ve alıcı adresleri girin
 
 Önce bu NFT sözleşmesinin transfer yetkisini toplu araç sözleşmesine onaylayın (yalnızca bir kez), ardından «alıcı adres,TokenID» biçiminde satır satır girin; bir partide en fazla 200 satır olabilir.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Alıcı adresleri ve TokenID değerlerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Alıcı adresleri ve TokenID değerlerini girin</p></figcaption></figure>
 
 ### 3. Kontrol edin ve gönderin
 
 Hizmet ücretini kontrol ettikten sonra gönder düğmesine tıklayın ve işlemi cüzdanda onaylayın.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Kontrol ettikten sonra gönderin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Kontrol ettikten sonra gönderin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

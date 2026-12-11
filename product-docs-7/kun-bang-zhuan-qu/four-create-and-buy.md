@@ -32,7 +32,7 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 
 قسم Four متاح على الشبكة الرئيسية لـ BNB Chain فقط؛ وإذا ظهر أعلى الصفحة تنبيه «BNB Chain فقط» فبدّل الشبكة أولًا.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>قسم Four: إنشاء عملة على Four.meme وأول شراء من عدة محافظ في الكتلة نفسها</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>قسم Four: إنشاء عملة على Four.meme وأول شراء من عدة محافظ في الكتلة نفسها</p></figcaption></figure>
 
 ### 2. أدخل بيانات العملة وارفع الشعار
 
@@ -44,7 +44,7 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 * **الوصف**: جملة واحدة تعرّف بالعملة.
 * **الموقع / X / Telegram**: اختيارية، وإن أدخلتها تُكتب في معاملات الإنشاء.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>إدخال بيانات العملة ورفع الشعار، وروابط التواصل اختيارية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>إدخال بيانات العملة ورفع الشعار، وروابط التواصل اختيارية</p></figcaption></figure>
 
 ### 3. اختر عملة المجمع الأساسية
 
@@ -52,7 +52,7 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 
 يظهر على اليمين إجمالي الجمع لهذا المجمع ومبلغ الشريحة الأولى ودرجات السعر؛ وتختلف معاملات كل مجمع، فاعتمد ما تعرضه الصفحة.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>اختيار عملة المجمع الأساسية، ويظهر على اليمين إجمالي الجمع ودرجات السعر</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>اختيار عملة المجمع الأساسية، ويظهر على اليمين إجمالي الجمع ودرجات السعر</p></figcaption></figure>
 
 ### 4. اضبط الضريبة (اختياري)
 
@@ -65,7 +65,7 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 
 تعرض الصفحة «المجموع الحالي x%» مباشرة، ولا يمكن الإرسال إلا عند 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>بعد تفعيل الضريبة يجب أن يكون مجموع التوزيعات الأربعة 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>بعد تفعيل الضريبة يجب أن يكون مجموع التوزيعات الأربعة 100%</p></figcaption></figure>
 
 ### 5. استورد المحافظ أو ولّدها
 
@@ -81,7 +81,7 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 * يُترك لكل محفظة نحو 0.001 BNB غازًا للشراء؛
 * المفتاح الخاص يُستخدم للتوقيع محليًا فقط، ولا يُرفع ولا يُخزَّن على القرص؛ ويُفضّل تغيير المحافظ بعد الانتهاء.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>إدارة المحافظ: استيراد مفاتيح خاصة أو توليد محافظ جديدة مباشرة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>إدارة المحافظ: استيراد مفاتيح خاصة أو توليد محافظ جديدة مباشرة</p></figcaption></figure>
 
 ### 6. اضبط مبلغ الشراء لكل محفظة
 
@@ -89,7 +89,7 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 
 تجمع الصفحة «إجمالي الشراء» ورسوم الخدمة. وفي مثال 3 محافظ ستُرسل **5 معاملات**: الإنشاء + رسوم الخدمة + 3 عمليات شراء.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>توليد 3 محافظ وإدخال مبلغ الشراء في كل صف</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>توليد 3 محافظ وإدخال مبلغ الشراء في كل صف</p></figcaption></figure>
 
 ### 7. اضغط «إنشاء وشراء أول»
 
@@ -104,9 +104,9 @@ description: "أنشئ عملة على Four.meme واشترِ منها من عد
 
 بعد النجاح يظهر أسفل الصفحة **عنوان عقد العملة** الذي أنشأته، ويمكن نسخه أو الضغط على «إلى روبوت القيمة السوقية» للمتابعة بهذا العنوان.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>تأكد من رسوم الخدمة وإجمالي الشراء ثم اضغط إنشاء وشراء أول</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>تأكد من رسوم الخدمة وإجمالي الشراء ثم اضغط إنشاء وشراء أول</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>تم الإنشاء: يظهر عنوان العملة والخطوات المكتملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>تم الإنشاء: يظهر عنوان العملة والخطوات المكتملة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

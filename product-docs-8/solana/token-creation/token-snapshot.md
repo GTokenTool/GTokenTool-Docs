@@ -23,13 +23,13 @@ Un snapshot sert souvent à préparer un airdrop, à établir une liste de droit
 
 Ouvrez la page [Snapshot de token](https://sol.gtokentool.com/zh-CN/Token/Snapshot) et sélectionnez le nœud **Main** (mainnet). Cette fonction ne nécessite pas de connecter un portefeuille.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Ouvrir la page de snapshot et choisir le mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Ouvrir la page de snapshot et choisir le mainnet</p></figcaption></figure>
 
 ### 2. Saisir l’adresse du token
 
 Collez dans « Adresse du token » l’adresse du token à snapshoter. Une fois l’adresse reconnue, le nom et l’icône du token s’affichent en dessous : vérifiez qu’il s’agit bien du token recherché.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Saisir l’adresse et afficher les informations du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Saisir l’adresse et afficher les informations du token</p></figcaption></figure>
 
 ### 3. Définir les filtres et cliquer sur « Snapshot immédiat »
 

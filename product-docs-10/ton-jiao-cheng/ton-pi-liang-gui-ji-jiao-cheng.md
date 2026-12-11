@@ -23,7 +23,7 @@ Sayfayı açın: [https://ton.gtokentool.com/collection](https://ton.gtokentool.
 
 Toplu toplama ana cüzdanı bağlamanızı gerektirmez: Varlıklar aşağıda yapıştırdığınız cüzdanlardan gelir, hedef adres ayrıca girilir.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Toplama ayarları"><figcaption><p>Toplama ayarları girişi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Toplama ayarları"><figcaption><p>Toplama ayarları girişi</p></figcaption></figure>
 
 ### 2. Toplama hedefini ayarlayın
 
@@ -34,7 +34,7 @@ Toplu toplama ana cüzdanı bağlamanızı gerektirmez: Varlıklar aşağıda ya
 
 TON toplarken platform hizmet ücreti ve ağ gas’ı kaynak cüzdanlardan düşülür; tamamı toplanırken son işlem kalan bakiyeyi de alır, bu nedenle kaynak cüzdanların son bakiyesi 0 olur.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Toplama hedefini ayarlama"><figcaption><p>Kırmızı kutu: toplama adresini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Toplama hedefini ayarlama"><figcaption><p>Kırmızı kutu: toplama adresini girin</p></figcaption></figure>
 
 ### 3. Kaynak cüzdanları içe aktarın
 
@@ -44,7 +44,7 @@ TON toplarken platform hizmet ücreti ve ağ gas’ı kaynak cüzdanlardan düş
 
 Yeni oluşturulmuş cüzdanlar "etkin değil" olarak görünebilir: İlk toplamada cüzdan otomatik olarak dağıtılır ve etkinleştirilir; cüzdanda ilk dağıtım ve gas için yeterli TON bulunmalıdır, sayfa minimum bakiyeyi bildirir.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Kaynak cüzdanları içe aktarma"><figcaption><p>Kırmızı kutu: tanınan / çalıştırılabilir sayısı; altta cüzdan listesi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Kaynak cüzdanları içe aktarma"><figcaption><p>Kırmızı kutu: tanınan / çalıştırılabilir sayısı; altta cüzdan listesi</p></figcaption></figure>
 
 ### 4. Ücretleri kontrol edin ve toplamayı başlatın
 
@@ -54,7 +54,7 @@ Yeni oluşturulmuş cüzdanlar "etkin değil" olarak görünebilir: İlk toplama
 
 Hedef adresi, çalıştırılabilir cüzdan sayısını ve toplam hizmet ücretini kontrol ettikten sonra "Toplamayı başlat"a tıklayın. Araç cüzdanları tek tek imzalayıp gönderir; işlem bittiğinde sayfa her cüzdanın sonucunu gösterir.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Toplamayı başlatma"><figcaption><p>Kırmızı kutu: yukarıdaki ücretleri kontrol edip "Toplamayı başlat"a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Toplamayı başlatma"><figcaption><p>Kırmızı kutu: yukarıdaki ücretleri kontrol edip "Toplamayı başlat"a tıklayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

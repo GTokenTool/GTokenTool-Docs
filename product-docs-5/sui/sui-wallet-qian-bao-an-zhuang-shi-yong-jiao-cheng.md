@@ -28,7 +28,7 @@ Abra a Chrome Web Store, busque `Sui Wallet` ou `Slush`, escolha a versão ofici
 
 Depois de instalar, abra a carteira pela barra de extensões, no canto superior direito do navegador:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Tela de boas-vindas da Slush"><figcaption><p>Tela de boas-vindas da Slush (antiga Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Tela de boas-vindas da Slush"><figcaption><p>Tela de boas-vindas da Slush (antiga Sui Wallet)</p></figcaption></figure>
 
 ### 2. Crie ou importe uma conta
 
@@ -39,7 +39,7 @@ Ao clicar em `Get started`, você pode entrar com telefone/e-mail ou clicar em `
 * **Private key**: importar uma conta existente com a chave privada
 * **Ledger**: conectar uma carteira física
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Escolha do tipo de conta"><figcaption><p>Escolha do tipo de conta: login social / frase de 12 palavras / chave privada / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Escolha do tipo de conta"><figcaption><p>Escolha do tipo de conta: login social / frase de 12 palavras / chave privada / Ledger</p></figcaption></figure>
 
 ### 3. Guarde a frase de recuperação e defina a senha
 
@@ -73,9 +73,9 @@ A carteira oficial passou a se chamar **Slush** (antes Sui Wallet):
 * No celular, o fluxo de criação de conta é o mesmo da extensão: escolha «Passphrase» para criar ou importar uma conta de 12 palavras (também há login social e importação por chave privada), guarde a frase e defina a senha.
 * Desenvolvedores alternam Mainnet / Testnet / Devnet em «Profile → Network»; o SUI de teste sai no faucet oficial: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Tela de boas-vindas da Slush no celular"><figcaption><p>Slush no celular: boas-vindas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Tela de boas-vindas da Slush no celular"><figcaption><p>Slush no celular: boas-vindas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Criação de conta na Slush mobile"><figcaption><p>Slush no celular: escolha do tipo de conta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Criação de conta na Slush mobile"><figcaption><p>Slush no celular: escolha do tipo de conta</p></figcaption></figure>
 
 ## Resultado e cuidados
 

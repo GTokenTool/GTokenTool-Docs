@@ -22,19 +22,19 @@ Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Open de Meteora-app: [https://app.meteora.ag](https://app.meteora.ag) (de ingangen per pooltype volgen de navigatie van de site). Zoek Create Pool / pool aanmaken:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Kies Create Pool / pool aanmaken en kies het pooltype dat bij je project past (volatiele pool / stablepool enz.; sommige meme-opties vergrendelen de liquiditeit mogelijk permanent, lees de uitleg goed).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Kies Base (jouw token) en Quote (SOL/USDC enz.) en voer de starthoeveelheden in om de prijs te bepalen.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. Na bevestiging in je wallet kom je op de poolpagina, waar je met Deposit / Withdraw / Swap beheert.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### Liquiditeit verwijderen
 

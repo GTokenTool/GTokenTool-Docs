@@ -27,7 +27,7 @@ Ketten-Transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay
 
 Prüfe oben rechts „Mainnet“; du kannst auch rechts unter „Dieses Modul“ hierher wechseln. Die Seite führt in drei Schritten: „Erzeugen → Prüfen → Durchleiten“.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Quelle und Token wählen
 
@@ -43,7 +43,7 @@ Prüfe oben rechts „Mainnet“; du kannst auch rechts unter „Dieses Modul“
 
 Gib die endgültige Empfängeradresse ein (dort landet das restliche SUI); die Seite zeigt die Schätzung:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Einstellungen und Schätzung"><figcaption><p>Einstellungen: Quelle, Betrag, Sprünge, Empfängeradresse und Schätzung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Einstellungen und Schätzung"><figcaption><p>Einstellungen: Quelle, Betrag, Sprünge, Empfängeradresse und Schätzung</p></figcaption></figure>
 
 * **Gebühr**: nach Zwischenadressen und Sprüngen;
 * **Gas-Abzug**: nach tatsächlichem Gas on-chain;

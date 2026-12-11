@@ -23,19 +23,19 @@ Die Anzahl ist nicht auf 500 begrenzt; ein neuer Durchlauf ersetzt die aktuelle 
 
 Du musst keine Wallet verbinden – Anzahl eintragen und erzeugen.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Wallet-Generator"><figcaption><p>Einstieg in den Wallet-Generator</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Wallet-Generator"><figcaption><p>Einstieg in den Wallet-Generator</p></figcaption></figure>
 
 ### 2. Anzahl eintragen
 
 Trage unter „Anzahl eingeben“ ein, wie viele Wallets erzeugt werden sollen. Es gibt kein Limit von 500; je größer die Menge, desto länger dauert es.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Anzahl eingeben"><figcaption><p>Anzahl ins Feld eintragen (roter Rahmen)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Anzahl eingeben"><figcaption><p>Anzahl ins Feld eintragen (roter Rahmen)</p></figcaption></figure>
 
 ### 3. Wallets erzeugen
 
 Nach dem Klick auf „Wallets erzeugen“ zeigt die Seite „Erzeuge x / Gesamt“ samt Fortschrittsbalken; die Tabelle aktualisiert sich alle 25 Wallets. Du kannst jederzeit auf „Stoppen“ klicken – die bereits erzeugten Wallets bleiben erhalten.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Fortschritt"><figcaption><p>Roter Rahmen: Fortschritt und „Stoppen“; darunter die erzeugten Wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Fortschritt"><figcaption><p>Roter Rahmen: Fortschritt und „Stoppen“; darunter die erzeugten Wallets</p></figcaption></figure>
 
 Danach listet die Tabelle Adresse und privaten Schlüssel (Seed-Phrase) jedes Wallets auf – als Nächstes folgt der Excel-Export.
 
@@ -45,7 +45,7 @@ Klicke auf „Excel exportieren“, um die aktuell erzeugten Wallets komplett zu
 
 Willst du eine nächste Runde erzeugen, exportiere zuerst die aktuelle; ein neuer Durchlauf ersetzt die Tabelle, die Wallets werden nicht addiert.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Excel exportieren"><figcaption><p>Roter Rahmen: nach dem Erzeugen auf „Excel exportieren“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Excel exportieren"><figcaption><p>Roter Rahmen: nach dem Erzeugen auf „Excel exportieren“ klicken</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

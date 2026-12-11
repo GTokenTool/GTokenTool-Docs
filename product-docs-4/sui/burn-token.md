@@ -26,7 +26,7 @@ Gestionar tokens: [https://sui.gtokentool.com/zh-CN/Token/management](https://su
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Busca o elige el token
 
@@ -38,7 +38,7 @@ En «Buscar token» pega la dirección y pulsa «Buscar», o pulsa el token en �
 
 Pulsa la pestaña «Quemar» e indica en «Importe» la cantidad a destruir.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Quemar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Quemar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
 
 ### 4. Pulsa «Quemar» y confirma
 

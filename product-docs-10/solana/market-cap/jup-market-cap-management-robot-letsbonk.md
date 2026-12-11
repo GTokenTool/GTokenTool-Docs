@@ -26,7 +26,7 @@ Tam adımlar (token çifti seçimi, cüzdan içe aktarma, dört mod, ücretler v
 
 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) adresini açın. Sol menüde "Piyasa değeri", varsayılan DEX olarak PumpFun AMM görünür. [Raydium girişinden](raydium-volume-bot.md) de girebilirsiniz. Sağ üst köşedeki **Connect** düğmesine tıklayın ve ağın **Solana Mainnet** olduğunu doğrulayın. Bu sayfadaki ekran görüntüleri cüzdan bağlı değilken alınmış boş durumu gösterir.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Piyasa değeri yönetimi sayfası, varsayılan DEX PumpFun AMM"><figcaption><p>Piyasa değeri yönetimi sayfasını açın. Burası ayrı bir Letsbonk arayüzü değildir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Piyasa değeri yönetimi sayfası, varsayılan DEX PumpFun AMM"><figcaption><p>Piyasa değeri yönetimi sayfasını açın. Burası ayrı bir Letsbonk arayüzü değildir</p></figcaption></figure>
 
 ### 2. "DEX seçimi"nde "Bonk"u seçin
 
@@ -34,7 +34,7 @@ Tam adımlar (token çifti seçimi, cüzdan içe aktarma, dört mod, ücretler v
 
 "Bonk"u seçtikten sonra hedef tokeni ve temel tokeni seçin, "Cüzdan listesi"nde "Cüzdan içe aktar"a tıklayın ve fiyat yükseltme, fiyat düşürme, işlem hacmi artırma veya sandwich korumalı hacim artırma modlarından birini ayarlayın. Bu adımlar ana rehberle aynıdır; burada tekrar edilmeyecek.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX seçimi açılır menüsünde Bonk görünüyor"><figcaption><p>DEX seçiminde "Bonk"u seçin. Menüde Letsbonk adı yok</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX seçimi açılır menüsünde Bonk görünüyor"><figcaption><p>DEX seçiminde "Bonk"u seçin. Menüde Letsbonk adı yok</p></figcaption></figure>
 
 ### 3. Piyasa değeri yönetiminin normal adımlarıyla başlayın
 

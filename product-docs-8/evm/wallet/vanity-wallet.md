@@ -18,7 +18,7 @@ L’outil d’adresses vanity génère des clés privées en continu, en dérive
 
 Ouvrez la page et renseignez les caractères voulus dans « Suffixe ». Pour un préfixe, utilisez « Préfixe (facultatif) », sans le `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Saisie du préfixe ou du suffixe avant de lancer le balayage</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Saisie du préfixe ou du suffixe avant de lancer le balayage</p></figcaption></figure>
 
 ### 2. Lancez le balayage
 
@@ -28,7 +28,7 @@ Cliquez sur `Démarrer le balayage` : le navigateur génère des clés privées 
 
 Le balayage s’arrête dès qu’une adresse correspond au préfixe ou au suffixe, et la page affiche l’adresse et la clé privée. Cliquez sur `Copier la clé privée` ou `Télécharger la sauvegarde`, puis mettez immédiatement le résultat hors ligne.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Adresse et clé privée affichées une fois la correspondance trouvée</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Adresse et clé privée affichées une fois la correspondance trouvée</p></figcaption></figure>
 
 ## Résultat et points importants
 

@@ -72,9 +72,9 @@ Naast [token maken in één klik](https://sol.gtokentool.com/zh-CN/Token/createT
 * Sommige tokens hebben autoriteiten, andere niet (een standaardtoken bijvoorbeeld). Heeft je token autoriteiten, dan liggen die standaard bij het walletadres dat de uitgifte heeft betaald. Via onze console of de autoriteitentools kun je ze gebruiken of er afstand van doen.
 * [Solana-tokenbeheer](https://sol.gtokentool.com/), [BSC multichain-tokenconsole](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Welke wallet heb je nodig?
 

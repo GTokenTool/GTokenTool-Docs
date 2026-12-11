@@ -27,13 +27,13 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 
 «वॉलेट कनेक्ट करें» पर क्लिक करें, वॉलेट में कनेक्शन की पुष्टि करें और नेटवर्क नोड में **Main** (मेननेट) चुनें। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली टोकन बनाते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>वॉलेट चुनें और मेननेट से कनेक्ट करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>वॉलेट चुनें और मेननेट से कनेक्ट करें</p></figcaption></figure>
 
 ### 2. टोकन मोड चुनें, जानकारी भरें और फ़ीस सेट करें
 
 पहले «टोकन मोड» में «फ़ीस वाला टोकन» चुनें, फिर टोकन की बुनियादी जानकारी भरें:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>टोकन की जानकारी भरना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>टोकन की जानकारी भरना</p></figcaption></figure>
 
 **टोकन का नाम**: टोकन का नाम (जैसे GTOKENTOOL)। अंग्रेज़ी, चीनी या दोनों मिलाकर — अधिकतम 32 अक्षर।
 
@@ -51,7 +51,7 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 
 इसके बाद फ़ीस से जुड़ी सेटिंग भरें:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>ट्रांसफ़र दर सेट करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>ट्रांसफ़र दर सेट करना</p></figcaption></figure>
 
 **ट्रांसफ़र दर**: हर ट्रांज़ैक्शन या ट्रांसफ़र पर लिया जाने वाला फ़ीस प्रतिशत में।
 
@@ -65,7 +65,7 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 
 अगर आप प्रोजेक्ट के सोशल लिंक दिखाना चाहते हैं, तो «`संपर्क जानकारी जोड़ें`» स्विच चालू करें और जो चाहिए वही भरें।
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
 
 **आधिकारिक वेबसाइट**: प्रोजेक्ट की वेबसाइट का लिंक।
 
@@ -81,7 +81,7 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 अगर नीचे दिए एडवांस फ़ीचर समझ में न आएँ, तो उन्हें भरें या बदलें नहीं — डिफ़ॉल्ट पर ही रहने दें।
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>एडवांस सेटिंग</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>एडवांस सेटिंग</p></figcaption></figure>
 
 **अधिकार सौंपना (delegate)**: टोकन के अधिकार किसी दूसरे पते को सौंपें; वह पता कितने भी टोकन बर्न या ट्रांसफ़र कर सकेगा।
 
@@ -93,7 +93,7 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 
 **vanity कॉन्ट्रैक्ट**: अगर आप टोकन कॉन्ट्रैक्ट पते का पैटर्न खुद तय करना चाहते हैं, तो vanity कॉन्ट्रैक्ट फ़ीचर से पता जनरेट करें और उसी से टोकन बनाएँ।
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>vanity कॉन्ट्रैक्ट जनरेट करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>vanity कॉन्ट्रैक्ट जनरेट करना</p></figcaption></figure>
 
 **अधिकार सेटिंग**: तय करें कि बनाते समय ये अधिकार छोड़ने हैं या नहीं:
 
@@ -101,7 +101,7 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 * **फ़्रीज़ अधिकार छोड़ें**: छोड़ने के बाद धारकों के वॉलेट में मौजूद टोकन फ़्रीज़ नहीं किए जा सकेंगे।
 * **अतिरिक्त मिंट अधिकार छोड़ें**: छोड़ने के बाद नए टोकन मिंट नहीं हो सकेंगे और कुल सप्लाई इसी पर स्थिर हो जाएगी। अतिरिक्त मिंट का अधिकार छोड़ने से निवेशक आमतौर पर ज़्यादा निश्चिंत रहते हैं।
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>अधिकार सेटिंग</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>अधिकार सेटिंग</p></figcaption></figure>
 
 ### 6. «पुष्टि करें» पर क्लिक करके टोकन बनाएँ
 

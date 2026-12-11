@@ -21,7 +21,7 @@ description: "STON.fi पर TON टोकन के लिए लिक्व�
 
 पेज खोलें: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="लिक्विडिटी बनाएँ"><figcaption><p>लिक्विडिटी बनाने का पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="लिक्विडिटी बनाएँ"><figcaption><p>लिक्विडिटी बनाने का पेज</p></figcaption></figure>
 
 ### 2. वॉलेट तैयार करें
 
@@ -30,13 +30,13 @@ description: "STON.fi पर TON टोकन के लिए लिक्व�
 
 इंपोर्ट के बाद पेज वॉलेट पता और TON बैलेंस दिखाता है।
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="वॉलेट तैयार करें"><figcaption><p>वॉलेट कनेक्ट करें या नीचे प्राइवेट की/रिकवरी फ्रेज़ इंपोर्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="वॉलेट तैयार करें"><figcaption><p>वॉलेट कनेक्ट करें या नीचे प्राइवेट की/रिकवरी फ्रेज़ इंपोर्ट करें</p></figcaption></figure>
 
 ### 3. DEX चुनें
 
 «DEX चुनें» में **STON.fi** की पुष्टि करें। अभी सिर्फ़ STON.fi समर्थित है, दूसरे DEX जोड़े जा रहे हैं।
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="DEX चुनें"><figcaption><p>लाल बॉक्स: STON.fi चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="DEX चुनें"><figcaption><p>लाल बॉक्स: STON.fi चुनें</p></figcaption></figure>
 
 ### 4. Token A और Token B सेट करें
 
@@ -46,7 +46,7 @@ description: "STON.fi पर TON टोकन के लिए लिक्व�
 
 पहली जमा राशि का अनुपात ही पूल की शुरुआती कीमत होती है। जैसे 100 TON और 10,000 टोकन डालें, तो शुरुआती कीमत 1 TON = 100 टोकन होगी।
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B सेट करें"><figcaption><p>लाल बॉक्स: Token B चुनें, फिर दोनों तरफ़ की मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B सेट करें"><figcaption><p>लाल बॉक्स: Token B चुनें, फिर दोनों तरफ़ की मात्रा भरें</p></figcaption></figure>
 
 ### 5. स्लिपेज और शुल्क जाँचें
 
@@ -54,13 +54,13 @@ description: "STON.fi पर TON टोकन के लिए लिक्व�
 * **सेवा शुल्क**: हर वॉलेट ऑपरेशन पर 2 TON, ऑन-चेन गैस अलग से;
 * जाँचें कि वॉलेट में TON और Jetton का बैलेंस पर्याप्त है।
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="स्लिपेज और शुल्क"><figcaption><p>लाल बॉक्स: स्लिपेज; नीचे सेवा शुल्क की जानकारी</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="स्लिपेज और शुल्क"><figcaption><p>लाल बॉक्स: स्लिपेज; नीचे सेवा शुल्क की जानकारी</p></figcaption></figure>
 
 ### 6. लिक्विडिटी बनाएँ
 
 «लिक्विडिटी बनाएँ» पर क्लिक करें और वॉलेट में ट्रांज़ैक्शन की पुष्टि करें। ऑन-चेन होने का इंतज़ार करने के बाद पूल STON.fi पर दिखने लगता है और LP आपके वॉलेट में आ जाता है।
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="लिक्विडिटी बनाने का बटन"><figcaption><p>लाल बॉक्स: लिक्विडिटी बनाएँ; वॉलेट कनेक्ट करके जानकारी भरने पर बटन चालू होता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="लिक्विडिटी बनाने का बटन"><figcaption><p>लाल बॉक्स: लिक्विडिटी बनाएँ; वॉलेट कनेक्ट करके जानकारी भरने पर बटन चालू होता है</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

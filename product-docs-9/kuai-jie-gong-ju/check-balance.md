@@ -17,13 +17,13 @@ Das **Tool zum Batch-Abfragen von Wallet-Guthaben** von **GTokenTool** prüft vi
 
 Öffne [Guthaben im Batch prüfen](https://gtokentool.com/batchCheckBalance?chainId=56) und füge die Adressen in die Liste ein – getrennt durch Zeilenumbruch, Komma, Semikolon oder Leerzeichen, Duplikate fliegen automatisch raus. Bleibt die Token-Adresse leer, wird die native Währung abgefragt.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Adressen einfügen und die gültige Anzahl prüfen; Token-Adresse darf leer bleiben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Adressen einfügen und die gültige Anzahl prüfen; Token-Adresse darf leer bleiben</p></figcaption></figure>
 
 ### 2. Auf „Guthaben abfragen“ klicken
 
 Alle Adressen gehen in einer Sammelabfrage raus; das Ergebnis listet das Guthaben in nativer Währung bzw. im Token pro Adresse.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Ergebnis: Adresse, Guthaben und Summe</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Ergebnis: Adresse, Guthaben und Summe</p></figcaption></figure>
 
 ### 3. Exportieren oder weiterarbeiten
 

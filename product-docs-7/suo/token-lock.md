@@ -26,9 +26,9 @@ description: "اقفل عملات ERC-20 حتى وقت محدد، ثم افتح 
 
 افتح [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56)، واربط المحفظة واختر الشبكة.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند ربط المحفظة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>إدخال معاملات قفل العملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>إدخال معاملات قفل العملة</p></figcaption></figure>
 
 ### 2. أدخل بيانات القفل
 
@@ -37,13 +37,13 @@ description: "اقفل عملات ERC-20 حتى وقت محدد، ثم افتح 
 * **وقت فك القفل**: يجب أن يكون وقتًا في المستقبل، ولا يمكن فك القفل إلا بعد استحقاقه.
 * **اسم القفل**: يُكتب في العقد، ويمكن تركه فارغًا، مثل «قفل الفريق»، وبحد أقصى 200 حرف.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>إدخال عنوان العملة والكمية المقفلة ووقت فك القفل واسم القفل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>إدخال عنوان العملة والكمية المقفلة ووقت فك القفل واسم القفل</p></figcaption></figure>
 
 ### 3. أرسل
 
 أول قفل يتطلب منح العقد موافقة على العملة أولًا؛ وإذا كانت الموافقة كافية يُتخطى الإرسال ويُقفل مباشرة.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>اضغط «تأكيد القفل» وأكمل الموافقة والقفل في المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>اضغط «تأكيد القفل» وأكمل الموافقة والقفل في المحفظة</p></figcaption></figure>
 
 اضغط `تأكيد القفل` وأكمل الموافقة ومعاملة القفل في المحفظة. بعد النجاح يمكنك رؤية هذا القفل في [سجلات القفل](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ description: "اقفل عملات ERC-20 حتى وقت محدد، ثم افتح 
 
 الشرح الأكمل في [سجلات القفل: فك القفل والتمديد وإعادة القفل](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>بعد الإنشاء يظهر القفل في «سجلات القفل»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>بعد الإنشاء يظهر القفل في «سجلات القفل»</p></figcaption></figure>
 
 ## الأسئلة الشائعة
 

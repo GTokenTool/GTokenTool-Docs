@@ -21,11 +21,11 @@ description: "انشر مجموعة NFT بمعيار ERC-721: حدّد الاس�
 
 افتح [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56)، واربط المحفظة. ويجب أن يكون مصنع مجموعات NFT منشورًا على الشبكة الحالية، وستخبرك الصفحة مباشرة بالدعم من عدمه.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>إدخال معلومات مجموعة NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>إدخال معلومات مجموعة NFT</p></figcaption></figure>
 
 ### 2. أدخل معلومات المجموعة
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>إدخال الاسم والرمز والعدد وعنوان الملكية والغلاف</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>إدخال الاسم والرمز والعدد وعنوان الملكية والغلاف</p></figcaption></figure>
 
 * **اسم NFT**: اسم المجموعة، مثل `G Token Pass`.
 * **رمز NFT**: رمز المجموعة، مثل `GTP`.
@@ -40,7 +40,7 @@ description: "انشر مجموعة NFT بمعيار ERC-721: حدّد الاس�
 
 راجع رسوم النشر ثم اضغط `إنشاء NFT`، وادفع الرسوم والغاز في المحفظة. بعد نجاح الإنشاء تعرض الصفحة عنوان عقد NFT.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>راجع رسوم النشر ثم اضغط «إنشاء NFT»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>راجع رسوم النشر ثم اضغط «إنشاء NFT»</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

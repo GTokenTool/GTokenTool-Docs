@@ -26,32 +26,32 @@ Liquiditeit toevoegen: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/cre
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kies het basistoken en het quote-token
 
 * **Basistoken**: kies het token dat je hebt uitgegeven of waarvoor je een pool wilt maken (na het verbinden van je wallet kies je uit je eigen tokens);
 * **Quote-token**: open de lijst en kies SUI, USDC of USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Tokenpaar kiezen"><figcaption><p>Tokenpaar: basistoken en quote-token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Tokenpaar kiezen"><figcaption><p>Tokenpaar: basistoken en quote-token</p></figcaption></figure>
 
 ### 3. Stel de startprijs in
 
 «Startprijs» geeft aan hoeveel quote-tokens één basistoken waard is. Vul je bijvoorbeeld `0.001` in, dan kost één basistoken 0.001 quote-token.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Startprijs instellen"><figcaption><p>Startprijs: het aantal quote-tokens per basistoken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Startprijs instellen"><figcaption><p>Startprijs: het aantal quote-tokens per basistoken</p></figcaption></figure>
 
 ### 4. Vul het bedrag voor de pool in
 
 Vul het aantal quote-tokens in; het aantal basistokens wordt op basis van de startprijs automatisch berekend. Met de snelknoppen 20% / 50% / 80% / 100% kun je ook een deel van je saldo gebruiken.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Bedrag voor de pool invullen"><figcaption><p>Poolbedrag: vul het aantal quote-tokens in, het aantal basistokens volgt automatisch</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Bedrag voor de pool invullen"><figcaption><p>Poolbedrag: vul het aantal quote-tokens in, het aantal basistokens volgt automatisch</p></figcaption></figure>
 
 ### 5. Klik op «Aanmaken» en onderteken
 
 Controleer het tokenpaar, de startprijs, de bedragen en de «Kosten 1 SUI» op de pagina, klik op de aanmaakknop en keur de transactie en de poolkosten in je wallet goed.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Aanmaken en kosten"><figcaption><p>Controleer de kosten van 1 SUI, klik op de knop en onderteken in je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Aanmaken en kosten"><figcaption><p>Controleer de kosten van 1 SUI, klik op de knop en onderteken in je wallet</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

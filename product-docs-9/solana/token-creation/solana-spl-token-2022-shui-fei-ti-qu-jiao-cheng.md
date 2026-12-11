@@ -21,7 +21,7 @@ Prüfe vor dem Start zwei Dinge:
 
 Öffne „Gebühren abheben“ und wähle den Token-2022 aus der Token-Liste des Wallets oder füge die Token-Adresse direkt ein. Die Seite liest den Mint on-chain und prüft, ob eine Transfersteuer hinterlegt ist.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Token-2022-Token eingeben</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Token-2022-Token eingeben</p></figcaption></figure>
 
 ### 2. Wallet mit Abhebungs-Recht verbinden
 

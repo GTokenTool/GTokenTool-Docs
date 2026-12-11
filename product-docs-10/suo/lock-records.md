@@ -18,7 +18,7 @@ Token kilitleri ve LP kilitleri oluşturulduktan sonra «Kilit kayıtlarım» sa
 
 [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56) adresini açın, kilidi oluştururken kullandığınız cüzdanı bağlayın ve ilgili ağı seçin.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Kilit kayıtlarım: token kilitleri ve LP kilitleri birlikte listelenir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Kilit kayıtlarım: token kilitleri ve LP kilitleri birlikte listelenir</p></figcaption></figure>
 
 Listede token kilitleri ve LP kilitleri birlikte görünür; kayıt numarası, tür, token veya LP adresi, kilit adı, kilit miktarı, kilidi açılmış miktar, kilit açılma zamanı ve durum bilgileri yer alır.
 
@@ -36,7 +36,7 @@ Süre dolmadan kilit açma seçeneği görünmez ve sözleşme erken kilidi açm
 
 ### 4. Kilit süresini uzatın
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>«Kilit süresini artır» düğmesine tıkladıktan sonra daha ileri bir kilit açılma zamanı girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>«Kilit süresini artır» düğmesine tıkladıktan sonra daha ileri bir kilit açılma zamanı girin</p></figcaption></figure>
 
 
 Kaydın sağ tarafında `Kilit süresini artır` düğmesine tıklayın ve mevcut kilit açılma zamanından daha ileri bir tarih seçin. Onayladıktan sonra kilit miktarı aynı kalır, yalnızca kilit açılma zamanı ileri alınır.

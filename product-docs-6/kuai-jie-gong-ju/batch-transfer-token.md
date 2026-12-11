@@ -19,19 +19,19 @@ description: "Массовая отправка токенов с одного �
 
 Откройте [массовый эйрдроп](https://gtokentool.com/sendertoken?chainId=56), подключите кошелёк и проверьте сеть.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Подключаем кошелёк и проверяем сеть</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Подключаем кошелёк и проверяем сеть</p></figcaption></figure>
 
 ### 2. Укажите получателей и список
 
 Если оставить адрес токена пустым, будет отправлена нативная монета; при указании адреса ERC-20 сначала один раз одобряется общая сумма. Адреса и суммы можно загрузить файлом CSV/TXT или вставить вручную, по одной паре в строке.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Заполняем адреса и суммы — справа показывается количество корректных строк</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Заполняем адреса и суммы — справа показывается количество корректных строк</p></figcaption></figure>
 
 ### 3. Проверьте комиссию и отправьте
 
 Если адресов больше 200, отправка автоматически разбивается на партии, и комиссия взимается за каждую партию; проверьте суммы и нажмите «Отправить», подтверждая каждую партию в кошельке.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Проверяем комиссию и отправляем</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Проверяем комиссию и отправляем</p></figcaption></figure>
 
 ## Результат и важные замечания
 

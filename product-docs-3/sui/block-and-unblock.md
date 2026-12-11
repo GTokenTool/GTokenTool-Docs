@@ -26,7 +26,7 @@ Manajemen token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet"; disarankan Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Cari atau pilih token
 
@@ -42,7 +42,7 @@ Klik tab "Bekukan akun", isi alamat yang akan diblokir di "Alamat":
 * **Blokir global**: membatasi semua transfer token ini sekaligus, cocok untuk penghentian darurat
 * **Buka blokir global**: memulihkan transfer global
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
 
 Periksa alamat lalu klik tombol terkait, konfirmasi transaksi di popup dompet (biaya 1 SUI).
 
@@ -50,7 +50,7 @@ Periksa alamat lalu klik tombol terkait, konfirmasi transaksi di popup dompet (b
 
 Klik tab "Buka akun", masukkan alamat yang akan dibuka blokirnya, klik "Buka blokir", konfirmasi di dompet.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
 
 ### 5. Lihat hasil
 

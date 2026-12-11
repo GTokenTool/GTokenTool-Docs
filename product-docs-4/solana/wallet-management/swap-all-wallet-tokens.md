@@ -23,17 +23,17 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken](http
 
 Por defecto, «monedero»: conecta y pulsa «Refrescar lista».
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Origen"><figcaption><p>Origen: monedero / clave privada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Origen"><figcaption><p>Origen: monedero / clave privada</p></figcaption></figure>
 
 Si usas «clave privada», impórtala según la página (no en entornos no confiables).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Clave"><figcaption><p>Modo clave: importa y refresca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Clave"><figcaption><p>Modo clave: importa y refresca</p></figcaption></figure>
 
 ### 2. Marca los tokens a vender
 
 La lista muestra símbolo, dirección, valor y saldo. Marca a mano o pon «marcar automáticamente ≥ $» y pulsa «Marcar» (el ejemplo suele ser 1; ajústalo). La página resume seleccionados, valor y total del monedero.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Lista"><figcaption><p>Lista, umbral automático y resumen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Lista"><figcaption><p>Lista, umbral automático y resumen</p></figcaption></figure>
 
 {% hint style="warning" %}
 Liquidar es vender; hay slippage y posibilidad de fallo. Revisa la lista antes de enviar; con importes grandes, prueba primero con poco.
@@ -43,7 +43,7 @@ Liquidar es vender; hay slippage y posibilidad de fallo. Revisa la lista antes d
 
 Revisa la línea de coste (**coste: 1 %**) y envía; confirma en el monedero. Un cambio fallido no cobra comisión de plataforma, pero puede haber gastado red.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Enviar"><figcaption><p>Resumen y coste: firma tras conectar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Enviar"><figcaption><p>Resumen y coste: firma tras conectar</p></figcaption></figure>
 
 ## Resultado y avisos
 

@@ -18,7 +18,7 @@ description: خطوات كاملة للحصول على عملات اختبار T
 
 اضغط للدخول إلى عنوان الحصول على عملات الاختبار: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot)، ثم اضغط «`إرسال رسالة`».
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. اضغط «بدء» في Telegram
 

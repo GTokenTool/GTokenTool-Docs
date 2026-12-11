@@ -20,7 +20,7 @@ Platformun hizmet ücreti **seçilen her pozisyon için 0.001 SOL**’dür (sayf
 
 Sayfayı açın: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Toplu likidite kaldırma boş ekranı"><figcaption><p>Toplu likidite kaldırma (pozisyon 0 / hizmet ücreti 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Toplu likidite kaldırma boş ekranı"><figcaption><p>Toplu likidite kaldırma (pozisyon 0 / hizmet ücreti 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Pozisyon özetini ve listesini inceleyin
 

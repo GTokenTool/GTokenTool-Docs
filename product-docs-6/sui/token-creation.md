@@ -27,7 +27,7 @@ description: "Создание токена в сети Sui в один клик
 
 На открывшейся странице проверьте в правом верхнем углу, что выбрана сеть **Mainnet**, нажмите «Подключить кошелёк» и подтвердите запрос в расширении кошелька. После подключения в правом верхнем углу появится адрес вашего кошелька.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
 
 ### 2. Заполните основную информацию
 
@@ -38,7 +38,7 @@ description: "Создание токена в сети Sui в один клик
 * **Точность токена:** рекомендуется 9; при точности 9 максимальный объём эмиссии — 10,000,000,000.
 * **Общий объём эмиссии:** только целое число; вся сумма зачисляется на подключённый кошелёк.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Заполнение основной информации"><figcaption><p>Основная информация: название, тикер, точность, общий объём эмиссии</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Заполнение основной информации"><figcaption><p>Основная информация: название, тикер, точность, общий объём эмиссии</p></figcaption></figure>
 
 ### 3. Загрузите логотип и описание (необязательно)
 
@@ -52,19 +52,19 @@ description: "Создание токена в сети Sui в один клик
 * **Включить чёрный список:** после выпуска в разделе «Управление токенами → Чёрный список» можно будет вносить адреса в чёрный список.
 * **Свой суффикс:** суффикс войдёт в имя модуля контракта; допускаются только строчные латинские буквы.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Опции"><figcaption><p>Опции: чёрный список и свой суффикс</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Опции"><figcaption><p>Опции: чёрный список и свой суффикс</p></figcaption></figure>
 
 ### 5. Проверьте данные и подпишите транзакцию
 
 Убедитесь, что в поле «Стоимость развёртывания» указано **10 SUI** (комиссия сети оплачивается отдельно), нажмите «Выпустить» и подтвердите оплату в кошельке:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Кнопка выпуска и стоимость"><figcaption><p>Блок выпуска: стоимость развёртывания 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Кнопка выпуска и стоимость"><figcaption><p>Блок выпуска: стоимость развёртывания 10 SUI</p></figcaption></figure>
 
 После успешного развёртывания транзакцию и данные токена можно посмотреть в [обозревателе Sui](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Страница токена в Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Страница токена в Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Данные токена в Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Данные токена в Suiscan</p></figcaption></figure>
 
 ## Результат и важные замечания
 

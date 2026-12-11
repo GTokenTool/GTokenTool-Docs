@@ -18,19 +18,19 @@ Plak een contractadres en de ABI, en de pagina zet automatisch alle lees- en sch
 
 Vul in de kaart «Contract en ABI» het adres in, plak de ABI en klik op `ABI parseren`. Na een geslaagde parse staat eronder `X leesmethoden · Y schrijfmethoden`; geparseerde contracten komen in de keuzelijst «Opgeslagen contracten» van je browser, zodat je ze de volgende keer direct kunt kiezen.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>Plak de ABI en je ziet hoeveel lees- en schrijfmethoden er zijn</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>Plak de ABI en je ziet hoeveel lees- en schrijfmethoden er zijn</p></figcaption></figure>
 
 ### 2. Kies de methode die je wilt aanroepen
 
 De kaart «Methode kiezen» splitst de methoden in lezen en schrijven; op de knoppen staat de volledige signatuur, bijvoorbeeld `balanceOf(address)` of `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Lees- en schrijfmethoden staan in twee groepen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Lees- en schrijfmethoden staan in twee groepen</p></figcaption></figure>
 
 ### 3. Vul parameters in en lees
 
 Kies je een leesmethode, vul dan de parameters in volgens de veldhints (arrays met komma's gescheiden) en klik op `Lezen`. Het resultaat verschijnt in de kaart «Resultaat»: `1 keer in totaal: 1 geslaagd · 0 mislukt`, met daaronder per poging de status en de retourwaarde.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Na het lezen van balanceOf krijg je de ruwe uint256-waarde terug</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Na het lezen van balanceOf krijg je de ruwe uint256-waarde terug</p></figcaption></figure>
 
 De retourwaarde is de ruwe waarde van de keten, niet omgerekend naar decimalen: een ERC-20-saldo deel je zelf door `10^decimals`, dus de waarde in de afbeelding deel je door 10^18 om het aantal tokens te krijgen.
 
@@ -38,7 +38,7 @@ De retourwaarde is de ruwe waarde van de keten, niet omgerekend naar decimalen: 
 
 Kies je een schrijfmethode, dan verschijnt de kaart «Aanroepwijze»: bij `Aantal aanroepen` is 1 een enkele aanroep en is 50 het maximum; bij `Interval per ronde (ms)` betekent 0 dat de volgende ronde direct na de vorige begint, met 60000 ms als maximum. Kies één van de twee manieren van ondertekenen: `Verbonden wallet (bevestigen per transactie)` of `Lokale privésleutel (geen bevestiging per transactie)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Bij schrijfmethoden stel je aantal, interval en manier van ondertekenen in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Bij schrijfmethoden stel je aantal, interval en manier van ondertekenen in</p></figcaption></figure>
 
 Voor het wegschrijven kun je eerst `Statische aanroep (geen gas)` gebruiken; je krijgt dan de retourwaarde of de exacte reden van de fout. Klopt alles, klik dan op `Transactie versturen` of `Transactie N keer herhalen`. `Stoppen` tijdens een reeks beïnvloedt alleen de volgende rondes; transacties die al zijn verstuurd, kun je niet terugdraaien.
 

@@ -33,15 +33,15 @@ Klik rechtsboven op **Connect** om je wallet te verbinden en controleer dat het 
 
 Boven aan de pagina staan de tabbladen «Marktkapitalisatiebeheer» en «Uitvoeringsgeschiedenis», plus «Volledig scherm». Daaronder staan «Gegevensrapport» (met de vermelding «de huidige gegevens verversen automatisch elke 40 seconden») en «Saldo controleren».
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Pagina marktkapitalisatiebeheer, links Marktkapitalisatie, standaard DEX PumpFun AMM"><figcaption><p>Open marktkapitalisatiebeheer via de ingang «Marktkapitalisatie», verbind je wallet en controleer dat het netwerk Solana Mainnet is</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Pagina marktkapitalisatiebeheer, links Marktkapitalisatie, standaard DEX PumpFun AMM"><figcaption><p>Open marktkapitalisatiebeheer via de ingang «Marktkapitalisatie», verbind je wallet en controleer dat het netwerk Solana Mainnet is</p></figcaption></figure>
 
 ### 2. Kies het handelspaar en de DEX
 
 Klik in «Handelspaar» (01) op «Doeltoken kiezen» en vul de doeltoken in. «Basistoken (waardetoken)» staat standaard op SOL (in de screenshot wordt het adres getoond als So11...1112). Na een klik opent het venster «Basistoken kiezen» met de lijst: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Handelspaar: doeltoken kiezen, basistoken SOL, DEX PumpFun AMM"><figcaption><p>Kies de doeltoken en de basistoken. Bij de ingang «Marktkapitalisatie» staat de DEX standaard op PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Handelspaar: doeltoken kiezen, basistoken SOL, DEX PumpFun AMM"><figcaption><p>Kies de doeltoken en de basistoken. Bij de ingang «Marktkapitalisatie» staat de DEX standaard op PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Venster Basistoken kiezen"><figcaption><p>Basistoken kiezen: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Venster Basistoken kiezen"><figcaption><p>Basistoken kiezen: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 «DEX-keuze» staat bij de ingang «Marktkapitalisatie» standaard op PumpFun AMM. Het dropdownmenu heeft 11 opties, in deze volgorde: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. In het menu staat geen Letsbonk of LetsBonk, en ook geen Raydium Auto, RaydiumV2 of RaydiumV3; op de pagina is er ook geen aparte besturing voor «pooltype».
 
@@ -49,9 +49,9 @@ De uitleg op de pagina noemt dat Raydium Auto automatisch een pool kiest uit AMM
 
 Onder het handelspaar staat de tip «Belangrijk voor gebruik»: zet de aankoopslippage niet te hoog en koop niet te snel, anders loop je het risico om door een sandwichbot aangevallen te worden; heeft een token meerdere pools, kies dan de bijbehorende DEX. Het platform is niet verantwoordelijk voor financiële schade door verkeerde instellingen of een verkeerde poolkeuze. Wat de pagina aangeeft, is bepalend.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Eerste deel van het DEX-dropdownmenu"><figcaption><p>Eerste deel van de DEX-keuze: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Eerste deel van het DEX-dropdownmenu"><figcaption><p>Eerste deel van de DEX-keuze: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Tweede deel van het DEX-dropdownmenu"><figcaption><p>Tweede deel van de DEX-keuze: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Tweede deel van het DEX-dropdownmenu"><figcaption><p>Tweede deel van de DEX-keuze: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Wallets importeren
 
@@ -59,7 +59,7 @@ In «Walletlijst» (06) staan de knoppen «Wallet importeren», «Wallets verver
 
 «Alles verkopen» verkoopt de doeltoken in de geselecteerde wallets. Dit artikel licht alleen de knop toe; er is niet op «Alles verkopen» geklikt. Klik voor elk gebruik op «Wallets verversen» om de nieuwste saldi te zien. Plak je privésleutel niet in tutorials of chats.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Lege staat van de walletlijst"><figcaption><p>Klik op «Wallet importeren» om wallets toe te voegen. Zolang er niets is geïmporteerd, is de lijst leeg</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Lege staat van de walletlijst"><figcaption><p>Klik op «Wallet importeren» om wallets toe te voegen. Zolang er niets is geïmporteerd, is de lijst leeg</p></figcaption></figure>
 
 ### 4. Bekijk eerst de vier modi en stel daarna «pumpen» in
 
@@ -74,13 +74,13 @@ De uitleg van de geavanceerde instellingen luidt: «Alle optionele functies staa
 
 Dit artikel gebruikt «pumpen» als voorbeeld: controleer dat de modus op «Pumpen» staat, loop bedrag, uitvoeringsinterval, slippage en GAS na en open daarna zo nodig de geavanceerde instellingen.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Pumpen: standaardbedrag, uitvoeringsparameters en geavanceerde instellingen"><figcaption><p>«Pumpen» als voorbeeld: standaard vast 0.01 SOL, uitvoeringsinterval 0 tot 1 seconde, slippage 10%, GAS standaard 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Pumpen: standaardbedrag, uitvoeringsparameters en geavanceerde instellingen"><figcaption><p>«Pumpen» als voorbeeld: standaard vast 0.01 SOL, uitvoeringsinterval 0 tot 1 seconde, slippage 10%, GAS standaard 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Standaardparameters van de modus dumpen"><figcaption><p>Overzicht van de modus dumpen. De volledige stappen staan in de tutorial over dumpen met meerdere threads</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Standaardparameters van de modus dumpen"><figcaption><p>Overzicht van de modus dumpen. De volledige stappen staan in de tutorial over dumpen met meerdere threads</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Standaardparameters van de modus volume draaien"><figcaption><p>Overzicht van de modus volume draaien: koop- en verkoopkans, bereik van het koopbedrag, verkooppercentage</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Standaardparameters van de modus volume draaien"><figcaption><p>Overzicht van de modus volume draaien: koop- en verkoopkans, bereik van het koopbedrag, verkooppercentage</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Standaardparameters van de modus anti-MEV-volume"><figcaption><p>Overzicht van de modus anti-MEV-volume. De volledige stappen staan in de tutorial over anti-MEV-volume</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Standaardparameters van de modus anti-MEV-volume"><figcaption><p>Overzicht van de modus anti-MEV-volume. De volledige stappen staan in de tutorial over anti-MEV-volume</p></figcaption></figure>
 
 ### 5. Klik op «Start» en bekijk het uitvoeringslog
 
@@ -88,7 +88,7 @@ In «Uitvoeringslog» (07) staan de knoppen «Start» en «Stop». Zonder gekoze
 
 Laat de pagina open staan nadat je op «Start» hebt geklikt en klik op «Stop» als je wilt stoppen. De resultaten verschijnen in het log. Dit artikel bevat geen screenshot van een resultaat.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL. Zonder gekozen token kan de huidige prijs als $ NaN verschijnen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL. Zonder gekozen token kan de huidige prijs als $ NaN verschijnen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

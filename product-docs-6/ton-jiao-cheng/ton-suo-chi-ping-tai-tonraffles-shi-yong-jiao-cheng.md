@@ -17,13 +17,13 @@ description: >-
 
 Откройте официальный сайт Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock) и нажмите `Connect Wallet` в правом верхнем углу, чтобы подключить кошелёк.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Откроется окно выбора кошелька: если у вас установлен Tonkeeper, выберите Tonkeeper. Если установлено другое расширение-кошелёк, выберите его.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 После подключения адрес кошелька появится в правом верхнем углу.
 
@@ -33,11 +33,11 @@ description: >-
 
 Нажмите `Add lock` в центральной части страницы.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Заполните данные блокировки
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** адрес контракта, который вы блокируете.
 

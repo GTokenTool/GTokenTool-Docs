@@ -23,7 +23,7 @@ Buka halaman: [https://ton.gtokentool.com/collection](https://ton.gtokentool.com
 
 Pengumpulan massal tidak perlu menghubungkan dompet utama: aset berasal dari dompet yang ditempel di bawah, alamat tujuan diisi terpisah.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Pengaturan pengumpulan"><figcaption><p>Pintu masuk pengaturan pengumpulan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Pengaturan pengumpulan"><figcaption><p>Pintu masuk pengaturan pengumpulan</p></figcaption></figure>
 
 ### 2. Atur tujuan pengumpulan
 
@@ -34,7 +34,7 @@ Pengumpulan massal tidak perlu menghubungkan dompet utama: aset berasal dari dom
 
 Saat mengumpulkan TON, biaya layanan platform dan gas jaringan dipotong dari dompet sumber; pada pengumpulan penuh, transaksi terakhir membawa sisa saldo sehingga saldo akhir dompet sumber menjadi 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Atur tujuan pengumpulan"><figcaption><p>Kotak merah: isi alamat pengumpulan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Atur tujuan pengumpulan"><figcaption><p>Kotak merah: isi alamat pengumpulan</p></figcaption></figure>
 
 ### 3. Impor dompet sumber
 
@@ -44,7 +44,7 @@ Setelah impor, halaman menampilkan "N dompet dikenali" dan "N dompet bisa diekse
 
 Dompet yang baru dibuat mungkin menampilkan "belum aktif": pengumpulan pertama otomatis men-deploy dan mengaktifkan dompet; dompet perlu TON cukup untuk deploy pertama dan gas, halaman menampilkan saldo minimum.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Impor dompet sumber"><figcaption><p>Kotak merah: jumlah dikenali/bisa dieksekusi; di bawahnya daftar dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Impor dompet sumber"><figcaption><p>Kotak merah: jumlah dikenali/bisa dieksekusi; di bawahnya daftar dompet</p></figcaption></figure>
 
 ### 4. Periksa biaya dan mulai pengumpulan
 
@@ -54,7 +54,7 @@ Dompet yang baru dibuat mungkin menampilkan "belum aktif": pengumpulan pertama o
 
 Setelah memastikan alamat tujuan, jumlah dompet yang bisa dieksekusi, dan total biaya layanan, klik "Mulai kumpulkan". Alat menandatangani dan mengirim per dompet; setelah selesai halaman menampilkan hasil setiap dompet.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Mulai pengumpulan"><figcaption><p>Kotak merah: periksa biaya di atas lalu klik "Mulai kumpulkan"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Mulai pengumpulan"><figcaption><p>Kotak merah: periksa biaya di atas lalu klik "Mulai kumpulkan"</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -19,13 +19,13 @@ Membuat dompet massal memberi Anda sekumpulan alamat baru sekaligus, masing-masi
 
 Buka halaman, di kartu "Buat dompet massal" isi "Jumlah pembuatan". Kotak input hanya menerima bilangan bulat, minimal 1; kosong atau 0 akan ditandai merah dan tombol "Buat" diblokir.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Isi jumlah pembuatan; sebelum dibuat, "Salin semua" dan "Unduh tabel private key" berwarna abu-abu</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Isi jumlah pembuatan; sebelum dibuat, "Salin semua" dan "Unduh tabel private key" berwarna abu-abu</p></figcaption></figure>
 
 ### 2. Klik buat, dapatkan alamat dan private key
 
 Klik "Buat"; browser membuat sejumlah dompet secara lokal, setiap baris menampilkan alamat dan private key, dengan tombol "Salin private key" di kanan. Private key tidak melewati server, jadi kecepatan pembuatan hanya bergantung pada perangkat ini.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Hasil pembuatan: satu dompet per baris, alamat di atas dan private key di bawah (private key pada gambar disamarkan)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Hasil pembuatan: satu dompet per baris, alamat di atas dan private key di bawah (private key pada gambar disamarkan)</p></figcaption></figure>
 
 ### 3. Ekspor cadangan
 
@@ -36,11 +36,11 @@ Segera ekspor setelah dibuat, ada dua cara:
 
 Setelah diklik, halaman menampilkan konfirmasi sudah disalin atau diunduh. Hasil pembuatan hanya ada di halaman saat ini; refresh atau tutup halaman akan mengosongkannya, jadi ekspor dulu sebelum melakukan hal lain.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Pemberitahuan setelah klik "Salin semua"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Pemberitahuan setelah klik "Salin semua"</p></figcaption></figure>
 
 Di bawah halaman ada pengingat keamanan tentang hal ini: private key hanya dibuat lokal dan tidak diunggah, tetapi menyimpannya di perangkat ini berarti ada di perangkat ini.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Pengingat keamanan di bawah halaman</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Pengingat keamanan di bawah halaman</p></figcaption></figure>
 
 ## Hasil dan catatan
 

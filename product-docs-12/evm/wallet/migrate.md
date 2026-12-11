@@ -20,7 +20,7 @@ Wallet-assets migreren brengt de tokens en de native munt van oude wallets naar 
 
 Vul bij «Privésleutels van bronwallets» één privésleutel per regel en bij «Doeladres» het adres van de nieuwe wallet. Een adres dat je op de opnamestap van Binance hebt gekopieerd, plak je ook zonder `0x` zo in.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Vul de privésleutels van de bronwallets en het doeladres in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Vul de privésleutels van de bronwallets en het doeladres in</p></figcaption></figure>
 
 ### 2. Schakel zo nodig het voorschieten van gas in
 
@@ -35,7 +35,7 @@ Heeft een bronwallet alleen nog tokens en geen native munt voor de gas, zet dan 
 
 Klik op «Assets scannen»; de pagina toont dan per token het saldo, de decimalen en de servicekosten.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Controleer de assetlijst na het scannen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Controleer de assetlijst na het scannen</p></figcaption></figure>
 
 ### 4. Controleer de lijst en migreer
 

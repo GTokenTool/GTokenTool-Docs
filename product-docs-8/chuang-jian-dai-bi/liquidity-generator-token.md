@@ -26,15 +26,15 @@ Les taux d’achat et de vente se règlent séparément ; la part réinvestie vi
 
 Ouvrez la page d’émission [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), sélectionnez le réseau dans le menu en haut de page, cliquez sur « Connecter le portefeuille » en haut à droite et choisissez **Injected** (portefeuille en extension de navigateur, comme MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Sélectionnez le réseau dans le menu en haut de page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Sélectionnez le réseau dans le menu en haut de page</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choisissez Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choisissez Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
 ### 2. Choisir le token à retour marketing et renseigner les informations de base
 
 Dans « Choisir le type de token », cliquez sur **Token à retour marketing**, puis renseignez le nom, le symbole, les décimales, l’offre totale et l’adresse du portefeuille marketing.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Choisissez le token à retour marketing et renseignez les informations de base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Choisissez le token à retour marketing et renseignez les informations de base</p></figcaption></figure>
 
 ### 3. Renseigner la paire et les options de fonction
 
@@ -42,13 +42,13 @@ Dans « Paire et dividendes », choisissez la plateforme d’échange/routeur et
 
 Activez les « Options de fonction » selon vos besoins : ouverture du trading, réglage des frais d’achat/vente (parts marketing / réinvestissement / destruction), anti-bots, ajout d’adresses de détenteurs, limite d’achat, frais de transfert, parrainage. Sans le « Réglage des frais d’achat/vente », aucune taxe d’achat ou de vente n’est prélevée et les options citées (limite d’achat, etc.) restent sans effet.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Choisissez la paire, configurez les frais et les options selon vos besoins</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Choisissez la paire, configurez les frais et les options selon vos besoins</p></figcaption></figure>
 
 ### 4. Vérifier les frais et déployer
 
 Vérifiez que les « frais de déploiement de la plateforme pour cette opération » sont bien de **0.05 BNB** ; les frais de réseau du portefeuille sont facturés en plus. Cliquez sur « Créer le token », contrôlez le réseau, les frais de plateforme et le gas dans votre portefeuille, puis confirmez la transaction et attendez qu’elle soit on-chain.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Vérifiez les frais de plateforme, puis cliquez sur « Créer le token »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Vérifiez les frais de plateforme, puis cliquez sur « Créer le token »</p></figcaption></figure>
 
 ### 5. Une fois le déploiement terminé
 

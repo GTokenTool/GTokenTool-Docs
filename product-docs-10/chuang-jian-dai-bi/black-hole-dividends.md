@@ -26,15 +26,15 @@ Temettü gerçek işlem hacmine ve kullanıcıların kendi isteğiyle yaptığı
 
 Token çıkarma sayfasını [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) açın, üst kısımdaki ağ menüsünden ağı seçin, sağ üstteki «Cüzdanı bağla»ya tıklayıp **Injected** seçeneğini (MetaMask gibi tarayıcı eklentisi cüzdanları) seçin.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. Kara delik temettüsünü seçin ve temel bilgileri girin
 
 «Token türünü seç» bölümünde **Kara delik temettüsü** seçeneğine tıklayın, ardından token adını, sembolünü, ondalık basamağını, toplam arzı ve pazarlama cüzdanı adresini doldurun.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Kara delik temettüsünü seçin ve temel bilgileri doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Kara delik temettüsünü seçin ve temel bilgileri doldurun</p></figcaption></figure>
 
 ### 3. İşlem çiftini ve temettüyü girin
 
@@ -50,13 +50,13 @@ Aşağıdaki «Özellik seçenekleri»ni ihtiyacınıza göre açın; her anahta
 * **Transfer işlem ücreti**: cüzdanlar arası transferlerden de vergi kesilir (varsayılan olarak vergi yalnızca DEX alım satımında kesilir).
 * **Referans iadeleri**: kullanıcı, üst kaydını bağlamak için bu tokendan 1 adet transfer eder ve kademeye göre iade alır.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>İşlem çiftini ve temettü tokenını seçin, özellik seçeneklerini ihtiyaca göre açın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>İşlem çiftini ve temettü tokenını seçin, özellik seçeneklerini ihtiyaca göre açın</p></figcaption></figure>
 
 ### 4. Ücreti kontrol edin ve dağıtın
 
 Sayfada «Dağıtım» bölümüne inin, platform dağıtım hizmet ücretinin **0.01 BNB** olduğunu doğrulayın; cüzdanın ağ ücreti ayrıca hesaplanır. «Token oluştur»a tıklayın, cüzdanınızda ağı, platform ücretini ve gas’ı kontrol edip işlemi onaylayın ve zincire yazılmasını bekleyin.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
 
 ### 5. Dağıtım tamamlandıktan sonra
 

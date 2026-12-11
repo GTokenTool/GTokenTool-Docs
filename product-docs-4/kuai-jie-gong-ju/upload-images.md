@@ -15,13 +15,13 @@ description: "Sube varias imágenes de una vez y obtén enlaces listos para escr
 
 Abre [Subir imágenes en lote](https://gtokentool.com/tool/upload?chainId=56) y pulsa subir para elegir imágenes locales; admite formatos habituales.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Herramienta de subida de imágenes en lote</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Herramienta de subida de imágenes en lote</p></figcaption></figure>
 
 ### 2. Sube y copia los enlaces
 
 Al terminar la subida se devuelve un enlace listo para escribir en el contrato; cópialo uno a uno.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Copia los enlaces de las imágenes al terminar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Copia los enlaces de las imágenes al terminar</p></figcaption></figure>
 
 ## Resultado y avisos
 

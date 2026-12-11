@@ -22,7 +22,7 @@ Compatible con **Raydium AMM V4, CPMM, CLMM, PumpSwap y Meteora DAMM V2**.
 
 Abre [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Retirar"><figcaption><p>Retirar liquidez (sin conectar / 0,005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Retirar"><figcaption><p>Retirar liquidez (sin conectar / 0,005 SOL)</p></figcaption></figure>
 
 ### 2. Indica token, cotización y tipo
 

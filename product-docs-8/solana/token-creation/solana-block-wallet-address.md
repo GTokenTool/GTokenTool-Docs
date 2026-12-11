@@ -22,7 +22,7 @@ Ouvrez la page de gel de compte : [https://sol.gtokentool.com/zh-CN/Token/manage
 
 Connectez le portefeuille, puis sélectionnez le nœud **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Connecter le portefeuille et choisir le réseau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le réseau</p></figcaption></figure>
 
 ### 2. Choisir le mode : gel unitaire ou dégel
 
@@ -30,13 +30,13 @@ Deux modes sont proposés en haut de page : « Geler / Dégeler » traite une se
 
 Pour une opération unitaire, cliquez sur « Geler / Dégeler ». Ce mode permet de geler ou de dégeler un portefeuille de détenteur ou un compte de token. Un compte gelé ne peut plus recevoir ni envoyer ce token.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Gel unitaire</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Gel unitaire</p></figcaption></figure>
 
 ### 3. Saisir les adresses et lancer « Geler » ou « Dégeler »
 
 Saisissez d’abord l’adresse du token dans « Adresse du token ». Après chargement, le « Récapitulatif de l’opération » à droite affiche l’adresse de l’autorité de gel et indique si le portefeuille connecté la détient (il faut voir « Le portefeuille actuel détient l’autorité » pour continuer).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Saisir l’adresse du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Saisir l’adresse du token</p></figcaption></figure>
 
 Renseignez ensuite les champs de « Adresse de l’opération » :
 
@@ -46,33 +46,33 @@ Renseignez ensuite les champs de « Adresse de l’opération » :
 
 Une fois les champs remplis, le récapitulatif de droite affiche le symbole du token, la quantité détenue par l’adresse cible et l’état de gel. Après vérification, cliquez sur le bouton à droite et confirmez la transaction dans le portefeuille.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Choisir le type d’adresse, saisir l’adresse et sélectionner l’action</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Choisir le type d’adresse, saisir l’adresse et sélectionner l’action</p></figcaption></figure>
 
 ### 4. Gel / dégel par lots
 
 Pour traiter plusieurs adresses d’un coup, cliquez sur « Gel / Dégel par lots ». L’outil filtre d’abord les adresses de détenteurs, puis applique le gel ou le dégel aux comptes sélectionnés.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Gel par lots</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Gel par lots</p></figcaption></figure>
 
 **① Saisir l’adresse du token** : comme pour l’opération unitaire, commencez par l’adresse du token.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Saisir l’adresse du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Saisir l’adresse du token</p></figcaption></figure>
 
 **② Choisir le type d’adresse et l’action** : le type d’adresse peut être « Adresse du portefeuille de détenteur » ou « Adresse du compte de détenteur » ; l’action est « Geler » ou « Dégeler ».
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Choisir le type d’adresse et l’action</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Choisir le type d’adresse et l’action</p></figcaption></figure>
 
 **③ Définir les filtres (facultatif)** : vous pouvez indiquer une « Valeur de la position » (≥ un certain montant en SOL) et un « Solde de tokens » (≥ un certain montant). La valeur de la position est convertie en quantité de tokens au prix courant ; si les deux filtres sont renseignés, les adresses qui remplissent l’un ou l’autre sont conservées.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Valeur de la position et solde de tokens, champs facultatifs</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Valeur de la position et solde de tokens, champs facultatifs</p></figcaption></figure>
 
 **④ Renseigner la liste blanche (facultatif)** : une adresse de portefeuille par ligne. Les adresses de la liste blanche ne sont pas gelées.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Liste blanche (exclusions)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Liste blanche (exclusions)</p></figcaption></figure>
 
 **⑤ Générer la liste de gel** : cliquez sur « Rechercher les portefeuilles de détenteurs ». Les adresses correspondantes sont ajoutées à la « liste noire » et leur nombre s’affiche. Vérifiez la liste point par point, puis envoyez l’opération par lots et confirmez la transaction dans le portefeuille.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Rechercher les portefeuilles de détenteurs et générer la liste de gel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Rechercher les portefeuilles de détenteurs et générer la liste de gel</p></figcaption></figure>
 
 ## Résultat et points importants
 

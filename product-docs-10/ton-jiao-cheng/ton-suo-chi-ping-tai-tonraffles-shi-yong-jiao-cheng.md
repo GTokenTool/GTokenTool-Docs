@@ -10,13 +10,13 @@ description: "Ton Raffles, TON blok zincirindeki ilk ve en büyük Grow Communit
 
 Tonraffles resmi sitesini açın: [https://tonraffles.app/lock](https://tonraffles.app/lock) ve sağ üstteki `Connect Wallet` ile cüzdanı bağlayın.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Karşınıza cüzdan seçim sayfası çıkar; Tonkeeper kuruluysa Tonkeeper’ı seçin. Başka bir cüzdan eklentisi kuruluysa onu seçin.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Cüzdan bağlantısı tamamlandığında sağ üstte cüzdan adresiniz görünür.
 
@@ -26,11 +26,11 @@ Cüzdan bağlantısı tamamlandığında sağ üstte cüzdan adresiniz görünü
 
 Sayfanın ortasındaki `Add lock` seçeneğine tıklayın.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Kilit bilgilerini doldurun
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** Kilitleyeceğiniz ilgili sözleşme adresidir.
 

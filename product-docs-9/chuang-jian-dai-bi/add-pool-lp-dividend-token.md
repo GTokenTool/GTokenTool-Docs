@@ -22,15 +22,15 @@ Dividenden gehen ausschließlich an LPs, also muss zuerst Liquidität vorhanden 
 
 Öffne die Ausgabeseite [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), wähle das Netzwerk im Menü oben und klicke oben rechts auf „Wallet verbinden“; wähle **Injected** (Browser-Wallet wie MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Liquidität hinzufügen (LP-Dividende) wählen und Basisdaten eintragen
 
 Klicke bei „Token-Typ wählen“ auf **Liquidität hinzufügen (LP-Dividenden-Token)** und trage Token-Name, Symbol, Dezimalstellen, Gesamtangebot und die Marketing-Wallet ein.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Liquidität hinzufügen (LP-Dividende) wählen und Basisdaten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Liquidität hinzufügen (LP-Dividende) wählen und Basisdaten eintragen</p></figcaption></figure>
 
 ### 3. Handelspaar und Dividenden-Setup einstellen
 
@@ -38,13 +38,13 @@ Den „Mindestbetrag für Liquidität“ trägst du in der Menge der Paar-Währu
 
 Danach wählst du DEX/Route, Pool-Währung und Dividenden-Währung. Nach dem Öffnen der „Kauf-/Verkaufsgebühr“ legst du Kauf-/Verkaufssteuer und den LP-Dividenden-Anteil fest.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Mindestbetrag für Liquidität eintragen und Handelspaar wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Mindestbetrag für Liquidität eintragen und Handelspaar wählen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und deployen
 
 Prüfe, dass die „Servicegebühr für dieses Deployment“ **0,05 BNB** beträgt; die Netzwerkgebühr der Wallet kommt dazu. Klicke „Token erstellen“, prüfe Netzwerk, Plattformgebühr und Gas in der Wallet und warte nach dem Bestätigen auf die Chain.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
 
 ### 5. Nach dem Deployment
 

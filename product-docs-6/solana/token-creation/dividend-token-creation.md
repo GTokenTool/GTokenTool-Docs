@@ -28,7 +28,7 @@ hidden: true
 
 Нажмите «Подключить кошелёк», подтвердите подключение в кошельке и выберите в списке сетей **Main** (мейннет). На скриншоте ниже показан тестнет — для реального создания выбирайте Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
 
 ### 2. Выберите режим токена, заполните данные и настройки комиссии
 
@@ -38,7 +38,7 @@ hidden: true
 После выбора «Дивиденды держателям» страница предупредит: такой токен поддерживается только на бирже Raydium V3, другие DApp с ним не работают — используйте с осторожностью.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>Заполнение базовых данных токена</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>Заполнение базовых данных токена</p></figcaption></figure>
 
 **Название токена**: название токена (например, GTOKEN). Допускаются английские, китайские символы или их сочетание, максимум 32 символа.
 
@@ -54,7 +54,7 @@ hidden: true
 
 Затем заполните настройки комиссии:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Настройка ставки за перевод</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>Настройка ставки за перевод</p></figcaption></figure>
 
 **Ставка за перевод**: доля комиссии, которая взимается при каждой транзакции или переводе, в процентах.
 
@@ -66,7 +66,7 @@ hidden: true
 
 Если хотите показать ссылки проекта на соцсети, включите переключатель «`Добавить контакты`» и заполните нужные поля.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Добавление контактов</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>Добавление контактов</p></figcaption></figure>
 
 **Официальный сайт**: ссылка на сайт проекта.
 
@@ -82,7 +82,7 @@ hidden: true
 Если вы не разбираетесь в описанных ниже дополнительных функциях, не заполняйте и не меняйте их — оставьте значения по умолчанию.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Дополнительные настройки</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>Дополнительные настройки</p></figcaption></figure>
 
 **Делегирование прав**: передача прав на токен другому адресу. Этот адрес сможет сжигать или переводить любое количество токенов.
 
@@ -94,7 +94,7 @@ hidden: true
 
 **Vanity-контракт**: если хотите задать собственный вид адреса контракта токена, сгенерируйте адрес с помощью функции vanity-контракта, а затем создайте токен с этим адресом.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Генерация vanity-контракта</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>Генерация vanity-контракта</p></figcaption></figure>
 
 **Настройки прав**: решите, отказываться ли при создании от перечисленных прав:
 
@@ -102,7 +102,7 @@ hidden: true
 * **Отказ от права на заморозку**: после отказа заморозить токены в кошельке держателя будет нельзя.
 * **Отказ от права на дополнительную эмиссию**: после отказа выпустить новые токены будет нельзя, общий объём выпуска фиксируется. Отказ от дополнительной эмиссии обычно повышает доверие инвесторов.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Настройки прав</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>Настройки прав</p></figcaption></figure>
 
 ### 6. Нажмите «Confirm» и создайте токен
 

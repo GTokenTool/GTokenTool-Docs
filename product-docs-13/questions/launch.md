@@ -22,7 +22,7 @@ logo लगाना, पूल जोड़ना, लॉक करना, म�
 
 * कुछ वॉलेट टोकन सीधे नहीं दिखाते; «कस्टम टोकन जोड़ें» से उन्हें हाथ से जोड़ना पड़ता है।
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. टोकन जारी करने के बाद ओपन-सोर्स कैसे करें? कॉन्ट्रैक्ट कोड सत्यापित कैसे करें?
 
@@ -60,7 +60,7 @@ logo लगाना, पूल जोड़ना, लॉक करना, म�
 * **डेटा इंटीग्रेशन:** कुछ प्लेटफ़ॉर्म (जैसे PancakeSwap, Trust वॉलेट) CMC और CG का डेटा जोड़ते हैं।
 * अवतार लगवाने के लिए ग्रुप एडमिन [@xuxugege](https://t.me/xuxugege) से संपर्क करें
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. टोकन की कीमत क्यों नहीं दिखती?
 

@@ -28,9 +28,9 @@ De pagina toont het lockcontractadres van het huidige netwerk; dat adres verschi
 
 Open [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), verbind je wallet en kies het netwerk.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>De parameters van de tokenvergrendeling invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>De parameters van de tokenvergrendeling invullen</p></figcaption></figure>
 
 ### 2. De vergrendelingsgegevens invullen
 
@@ -39,13 +39,13 @@ Open [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Ontgrendeltijd**: moet in de toekomst liggen; pas daarna kun je ontgrendelen.
 * **Naam van de vergrendeling**: wordt in het contract vastgelegd en mag leeg blijven, bijvoorbeeld «Teamvergrendeling»; maximaal 200 tekens.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Tokenadres, te vergrendelen aantal, ontgrendeltijd en naam invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Tokenadres, te vergrendelen aantal, ontgrendeltijd en naam invullen</p></figcaption></figure>
 
 ### 3. Versturen
 
 De eerste keer moet je de tokens goedkeuren voor het lockcontract; is de goedgekeurde limiet al hoog genoeg, dan wordt de goedkeuring overgeslagen en wordt er direct vergrendeld.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Klik op «Vergrendelen bevestigen» en rond goedkeuring en vergrendeling af in je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Klik op «Vergrendelen bevestigen» en rond goedkeuring en vergrendeling af in je wallet</p></figcaption></figure>
 
 Klik op `Vergrendelen bevestigen` en rond de goedkeurings- en vergrendelingstransactie af in je wallet. Na succes zie je deze vergrendeling terug in [Mijn lockrecords](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -59,7 +59,7 @@ Klik op `Vergrendelen bevestigen` en rond de goedkeurings- en vergrendelingstran
 
 Een uitgebreidere uitleg staat in [Mijn lockrecords: ontgrendelen, verlengen en bijvergrendelen](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Na het aanmaken zie je de vergrendeling in «Mijn lockrecords»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Na het aanmaken zie je de vergrendeling in «Mijn lockrecords»</p></figcaption></figure>
 
 ## Veelgestelde vragen (FAQ)
 

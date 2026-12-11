@@ -17,13 +17,13 @@ description: Бесплатный инструмент, который пров�
 
 Откройте [Массовая проверка балансов](https://gtokentool.com/batchCheckBalance?chainId=56) и вставьте адреса в список. Разделять их можно переносом строки, запятой, точкой с запятой или пробелом, повторы удаляются автоматически. Если оставить адрес токена пустым, проверяется нативная монета.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Вставьте адреса и проверьте количество распознанных; поле адреса токена можно оставить пустым</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Вставьте адреса и проверьте количество распознанных; поле адреса токена можно оставить пустым</p></figcaption></figure>
 
 ### 2. Нажмите «Проверить балансы»
 
 Все адреса уходят одним пакетным запросом, а в результате по каждому адресу показывается баланс нативной монеты или токена.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Результат: адрес, баланс и итог</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Результат: адрес, баланс и итог</p></figcaption></figure>
 
 ### 3. Выгрузите результат или продолжайте работу
 

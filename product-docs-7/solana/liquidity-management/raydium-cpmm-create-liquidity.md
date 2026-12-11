@@ -22,7 +22,7 @@ description: "اختر Raydium CPMM في صفحة إنشاء السيولة ال
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-07-createpool-cpmm.png" alt="صفحة CreatePool لنوع CPMM فارغة"><figcaption><p>إنشاء مجمع سيولة · Raydium CPMM (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-cpmm.png" alt="صفحة CreatePool لنوع CPMM فارغة"><figcaption><p>إنشاء مجمع سيولة · Raydium CPMM (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر نوع المجمع «CPMM»
 

@@ -23,31 +23,31 @@ hidden: true
 
 टोकन बनाने का पेज खोलें: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), «वॉलेट कनेक्ट करें» पर क्लिक करें और नेटवर्क नोड में **Main** (मेननेट) चुनें। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली काम करते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
 
 «वॉलेट कनेक्ट करें» पर क्लिक करने पर वॉलेट चुनने की विंडो खुलेगी; Phantom चुनें और वॉलेट में कनेक्शन की पुष्टि करें। वॉलेट में पर्याप्त SOL होना चाहिए — 0.05 SOL सेवा शुल्क, साथ ही अकाउंट रेंट और नेटवर्क शुल्क जैसे ख़र्च के लिए। सटीक रकम वही मानें जो सबमिट करने से पहले पेज पर दिखे।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Phantom वॉलेट चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Phantom वॉलेट चुनें</p></figcaption></figure>
 
 कनेक्ट होने के बाद पेज के ऊपर दाईं ओर आपका वॉलेट पता दिखेगा।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>ऊपर दाईं ओर वॉलेट पता</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>ऊपर दाईं ओर वॉलेट पता</p></figcaption></figure>
 
 ### 2. NFT मोड चुनें
 
 «टोकन मोड» ड्रॉपडाउन पर क्लिक करके «NFT» चुनें। पेज NFT भरने के फ़ील्ड दिखाने लगेगा।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>NFT मोड चुनना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT मोड चुनना</p></figcaption></figure>
 
 ### 3. NFT की तस्वीर अपलोड करें
 
 Logo वाले हिस्से पर क्लिक करके वह तस्वीर चुनें जिसे NFT बनाना है। पेज 1000×1000 पिक्सेल आकार सुझाता है और png, jpg, gif फ़ॉर्मेट सपोर्ट करता है। अगर तस्वीर अपलोड न हो, तो नेटवर्क बदलकर दोबारा कोशिश करें। अपलोड होने के बाद तस्वीर और फ़ाइल का नाम अपलोड वाले हिस्से में दिखेगा।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>NFT की तस्वीर अपलोड करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>NFT की तस्वीर अपलोड करना</p></figcaption></figure>
 
 ### 4. NFT की जानकारी भरें
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>NFT की जानकारी भरना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>NFT की जानकारी भरना</p></figcaption></figure>
 
 **NFT का पूरा नाम**: NFT का नाम, अधिकतम 32 अक्षर।
 
@@ -59,7 +59,7 @@ Logo वाले हिस्से पर क्लिक करके वह 
 
 नीचे दी सारी जानकारी वैकल्पिक है; जो नहीं चाहिए उसे खाली छोड़ सकते हैं:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>वैकल्पिक जानकारी भरना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>वैकल्पिक जानकारी भरना</p></figcaption></figure>
 
 **आधिकारिक वेबसाइट**: प्रोजेक्ट की वेबसाइट का लिंक।
 
@@ -75,7 +75,7 @@ Logo वाले हिस्से पर क्लिक करके वह 
 
 «एडवांस विकल्प» स्विच चालू करने के बाद तय कर सकते हैं कि बनाते समय ये अधिकार छोड़ने हैं या नहीं:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>एडवांस विकल्प</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>एडवांस विकल्प</p></figcaption></figure>
 
 **अपडेट अधिकार छोड़ें**: छोड़ने के बाद NFT का मेटाडेटा (नाम, सिंबल, तस्वीर आदि) बदला नहीं जा सकेगा।
 

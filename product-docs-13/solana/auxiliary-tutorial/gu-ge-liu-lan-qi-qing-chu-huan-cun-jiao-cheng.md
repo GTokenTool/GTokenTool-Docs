@@ -24,25 +24,25 @@ Chrome मेन्यू → **सेटिंग** → **प्राइवे
 
 **साइट सेटिंग** (या «Cookie और साइट डेटा») खोलें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. हर साइट की अनुमतियाँ और डेटा देखें
 
 «सभी साइटों की अनुमतियाँ और आपके डिवाइस पर रखा उनका डेटा देखें» वाली सूची में जाएँ।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. लक्ष्य साइट खोजें और हटाएँ
 
 `gtokentool` या पूरा डोमेन खोजें → उस साइट को खोलें → **डेटा हटाएँ** / साफ़ करें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. साइट पर लौटकर हार्ड रीफ़्रेश करें
 
 GTokenTool फिर से खोलें, `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) से ज़बरदस्ती रीफ़्रेश करें, फिर वॉलेट कनेक्ट करके दोबारा कोशिश करें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

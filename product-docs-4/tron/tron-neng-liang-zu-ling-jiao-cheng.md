@@ -23,7 +23,7 @@ Abre [https://tron.gtokentool.com/energy](https://tron.gtokentool.com/energy).
 
 La página muestra el precio actual de la energía, el pedido mínimo y máximo y las duraciones admitidas.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Pedido de energía"><figcaption><p>Indica la cantidad y la duración</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Pedido de energía"><figcaption><p>Indica la cantidad y la duración</p></figcaption></figure>
 
 ### 2. Conecta el monedero
 
@@ -43,7 +43,7 @@ Al terminar, a la derecha aparecen los datos del pedido, el importe a pagar y la
 
 Por ejemplo: 100.000 de energía durante 1 hora cuestan unos **8,75 TRX** y permiten unas 3 transferencias TRC-20 normales.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Cotización de energía"><figcaption><p>Datos del pedido, importe y transferencias estimadas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Cotización de energía"><figcaption><p>Datos del pedido, importe y transferencias estimadas</p></figcaption></figure>
 
 ### 6. Paga y confirma la llegada
 

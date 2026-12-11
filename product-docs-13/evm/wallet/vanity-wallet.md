@@ -18,7 +18,7 @@ vanity वॉलेट लगातार प्राइवेट की बन
 
 पेज खोलकर «सफ़िक्स» में वही अक्षर भरें जो चाहिए; प्रीफ़िक्स चाहिए तो «प्रीफ़िक्स (वैकल्पिक)» में भरें, इसमें `0x` नहीं आता।
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>प्रीफ़िक्स / सफ़िक्स भरकर स्कैनिंग शुरू करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>प्रीफ़िक्स / सफ़िक्स भरकर स्कैनिंग शुरू करें</p></figcaption></figure>
 
 ### 2. स्कैनिंग शुरू करें
 
@@ -28,7 +28,7 @@ vanity वॉलेट लगातार प्राइवेट की बन
 
 जब पता प्रीफ़िक्स/सफ़िक्स से मेल खा जाता है तो स्कैनिंग रुक जाती है और पेज पर पता व प्राइवेट की दिखती है। `प्राइवेट की कॉपी करें` या `बैकअप डाउनलोड करें` दबाकर तुरंत ऑफ़लाइन सेव करें।
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>मेल खाने पर पता और प्राइवेट की दिखती है</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>मेल खाने पर पता और प्राइवेट की दिखती है</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

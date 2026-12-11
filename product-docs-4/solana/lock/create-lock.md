@@ -29,7 +29,7 @@ Abre [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtokentool.
 
 Confirma el idioma y **Solana Mainnet** y pulsa «Connect».
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Crear"><figcaption><p>Crear bloqueo (sin conectar / coste 0,02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Crear"><figcaption><p>Crear bloqueo (sin conectar / coste 0,02 SOL)</p></figcaption></figure>
 
 ### 2. Elige el token o LP
 
@@ -55,7 +55,7 @@ Confirma **coste: 0,02 SOL** y envía; paga comisión, red y alquiler. Los token
 
 Abre [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Gestión"><figcaption><p>Gestión de bloqueos (conecta el monedero / gratis)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Gestión"><figcaption><p>Gestión de bloqueos (conecta el monedero / gratis)</p></figcaption></figure>
 
 Con otro monedero no ves los mismos registros. Ver y filtrar es **gratis**; los estados suelen ser bloqueado / reclamable / reclamado.
 

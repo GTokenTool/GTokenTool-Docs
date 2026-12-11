@@ -28,7 +28,7 @@ Token çıkarma sayfasını açın [https://ton.gtokentool.com/create](https://t
 
 Açılan pencerede **Wallets** seçeneğini, ardından **Tonkeeper**'ı seçin ve cüzdana dönüp bağlantıyı onaylayın.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Sağ üstteki "Cüzdanı bağla" düğmesine tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Sağ üstteki "Cüzdanı bağla" düğmesine tıklayın</p></figcaption></figure>
 
 ### 2. Token bilgilerini girin
 
@@ -44,7 +44,7 @@ Açılan pencerede **Wallets** seçeneğini, ardından **Tonkeeper**'ı seçin v
 
 **Açıklama:** İsteğe bağlı; projeyi tek cümleyle anlatın.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Token bilgilerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Token bilgilerini girin</p></figcaption></figure>
 
 ### 3. Ücretleri kontrol edin ve dağıtın
 
@@ -52,7 +52,7 @@ Sayfanın altındaki "Ücret dökümü" bölümünde **5 TON** platform hizmet �
 
 Bilgilerin doğru olduğundan emin olduktan sonra "Dağıt"a tıklayın, Tonkeeper’da işlemi onaylayıp ücreti ödeyin ve zincire yazılmasını bekleyin. (Cüzdan penceresinin başlığı Keeper olarak görünebilir, aynı cüzdandır; cüzdan bağlı değilken düğme "Cüzdanı bağla" olarak görünür, bağlantı kurulduktan sonra "Dağıt"a dönüşür.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>İşlemi cüzdanda onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>İşlemi cüzdanda onaylayın</p></figcaption></figure>
 
 ### 4. Dağıtım tamamlandıktan sonra
 

@@ -37,7 +37,7 @@ Open de auto-freezepagina: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](
 
 Zet in «Monitorinstellingen» de «Geavanceerde instellingen» aan (optioneel, standaard ingeklapt). Op deze pagina staat «Telegram-meldingen» standaard uit; die moet je zelf aanzetten. Vul daarna bij «Groeps-ID» het ID in dat je net hebt gekopieerd; de placeholder is «Voer je Telegram-groeps-ID in».
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram-meldingen aanzetten en groeps-ID invullen"><figcaption><p>Op de auto-freezepagina staan Telegram-meldingen standaard uit; zet ze aan en vul «Groeps-ID» in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram-meldingen aanzetten en groeps-ID invullen"><figcaption><p>Op de auto-freezepagina staan Telegram-meldingen standaard uit; zet ze aan en vul «Groeps-ID» in</p></figcaption></figure>
 
 Automatisch bevriezen en Telegram-meldingen zijn twee losse schakelaars: je kunt alleen meldingen sturen, alleen automatisch bevriezen, of beide tegelijk aanzetten. Laat de pagina na het invullen open staan. De afbeelding hieronder is een ouder meldingsformaat: alleen om de opbouw van het bericht te vergelijken, niet het resultaat van deze sessie.
 

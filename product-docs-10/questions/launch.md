@@ -22,7 +22,7 @@ Token çıktıktan sonra değer üretebilmesi için dolaşıma girmesi gerekir; 
 
 * Bazı cüzdanlar tokenları doğrudan göstermez; özel token ekleme yoluyla elle eklemeniz gerekir.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Token çıktıktan sonra nasıl açık kaynak yapılır, sözleşme kodu nasıl doğrulanır?
 
@@ -60,7 +60,7 @@ Token çıktıktan sonra değer üretebilmesi için dolaşıma girmesi gerekir; 
 * **Veri entegrasyonu:** Bazı platformlar (PancakeSwap, Trust cüzdanı gibi) CMC ve CG verilerini kullanır.
 * Avatar için grup yöneticisine ulaşın [@xuxugege](https://t.me/xuxugege)
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. Token neden fiyat göstermiyor?
 

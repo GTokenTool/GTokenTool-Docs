@@ -22,19 +22,19 @@ Meteora stellt Liquiditätsinfrastruktur für Solana bereit (darunter dynamische
 
 1. Öffne die Meteora-App: [https://app.meteora.ag](https://app.meteora.ag) (die Einstiege je Pooltyp richten sich nach der Navigation der Website). Suche Create Pool / Pool erstellen:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Wähle Create Pool / Pool erstellen und je nach Projekt den Pooltyp (Volatiler Pool / Stable-Pool usw.; manche Meme-Optionen sperren Liquidität eventuell dauerhaft – lies die Hinweise genau).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Wähle Base (dein Token) und Quote (SOL/USDC usw.) und gib die Startmengen ein, um den Preis festzulegen.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. Nach der Bestätigung in der Wallet öffnet sich die Pool-Seite, auf der du mit Deposit / Withdraw / Swap arbeitest.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### Liquidität abziehen
 

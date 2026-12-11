@@ -25,13 +25,13 @@ Ouvrez : [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool
 
 Le titre de la page est « Vente par lots multi-portefeuilles ». Cliquez sur **Connect** pour connecter le portefeuille et vérifiez **Solana Mainnet**. Cette page n’a pas de liste déroulante DEX / type de pool ; les mentions PUMP / SEL de la barre supérieure sont des libellés statiques.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Page Vente par lots multi-portefeuilles, non connectée"><figcaption><p>Page avant connexion : adresse du token, liste des portefeuilles et pourboire d’accélération ; le bouton d’action affiche Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Page Vente par lots multi-portefeuilles, non connectée"><figcaption><p>Page avant connexion : adresse du token, liste des portefeuilles et pourboire d’accélération ; le bouton d’action affiche Connect</p></figcaption></figure>
 
 ### 2. Saisir l’adresse du token
 
 Dans « 01 Adresse du token », renseignez le token à vendre en suivant l’indication « Sélectionnez ou saisissez l’adresse du token ».
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Champ d’adresse du token vide"><figcaption><p>Sélectionner ou saisir le token à vendre dans le champ d’adresse</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Champ d’adresse du token vide"><figcaption><p>Sélectionner ou saisir le token à vendre dans le champ d’adresse</p></figcaption></figure>
 
 ### 3. Importer les portefeuilles de vente
 
@@ -41,7 +41,7 @@ Dans « 02 Liste des portefeuilles », cliquez sur « Importer des portefeuilles
 Importez uniquement depuis la page officielle et ne transmettez jamais une clé privée, ni dans un chat. Après l’import, cliquez d’abord sur « Actualiser les portefeuilles » pour vérifier les soldes avant de continuer.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Liste des portefeuilles vide"><figcaption><p>Liste vide : cliquez sur « Importer des portefeuilles » ; actualiser, tout supprimer, transférer et collecter restent disponibles</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Liste des portefeuilles vide"><figcaption><p>Liste vide : cliquez sur « Importer des portefeuilles » ; actualiser, tout supprimer, transférer et collecter restent disponibles</p></figcaption></figure>
 
 ### 4. Vérifier les frais et définir le pourboire
 
@@ -55,7 +55,7 @@ Dans « 03 Pourboire d’accélération », choisissez **Par défaut 0.0001** / 
 
 L’introduction en haut de page et le guide, à la ligne « qui paie les frais », indiquent aussi : la première adresse paie les frais de service, **la dernière paie le pourboire Jito**. Cela diffère de la mention du formulaire, selon laquelle le pourboire est aussi prélevé sur le premier portefeuille. Lisez les deux explications et fiez-vous au texte réellement affiché avant l’envoi.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Frais et pourboire d’accélération"><figcaption><p>Vérifier les frais de service, le pourboire et les frais de réseau, puis choisir le palier de pourboire</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Frais et pourboire d’accélération"><figcaption><p>Vérifier les frais de service, le pourboire et les frais de réseau, puis choisir le palier de pourboire</p></figcaption></figure>
 
 ## Résultat et points importants
 

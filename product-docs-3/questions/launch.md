@@ -22,7 +22,7 @@ Token hanya bernilai setelah beredar — proses tidak berhenti saat "pembuatan s
 
 * Sebagian dompet tidak langsung menampilkan token; Anda perlu menambahkannya secara manual lewat opsi tambah token kustom.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Bagaimana cara open source dan memverifikasi kode kontrak setelah penerbitan?
 
@@ -60,7 +60,7 @@ Token hanya bernilai setelah beredar — proses tidak berhenti saat "pembuatan s
 * **Integrasi data**: sebagian platform (misalnya PancakeSwap, dompet Trust) mengambil data dari CMC dan CG.
 * Untuk memasang logo, hubungi admin grup [@xuxugege](https://t.me/xuxugege).
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. Mengapa token tidak punya harga?
 

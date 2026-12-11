@@ -18,19 +18,19 @@ L’**outil de collecte groupée** de **GTokenTool** concentre en un clic les ac
 
 Ouvrez [Collecte groupée](https://gtokentool.com/collection?chainId=56). Laissez l’adresse de token vide pour collecter la monnaie native. Indiquez l’adresse cible dans « Collecter vers », et laissez « Montant par portefeuille » vide pour tout transférer après avoir gardé de quoi payer le gas.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Adresse du token, destination de la collecte et montant par portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Adresse du token, destination de la collecte et montant par portefeuille</p></figcaption></figure>
 
 ### 2. Importez les portefeuilles sources
 
 Une clé privée par portefeuille, séparées par des retours à la ligne, des virgules ou des espaces. Les clés servent uniquement à signer localement, en mémoire de la page : elles ne sont ni envoyées ni écrites sur le disque. Après l’import, la page liste les portefeuilles reconnus et leurs soldes.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>Portefeuilles reconnus et soldes après l’import</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Portefeuilles reconnus et soldes après l’import</p></figcaption></figure>
 
 ### 3. Lancez la collecte et confirmez dans le portefeuille
 
 Vérifiez l’adresse cible et le nombre de portefeuilles, puis cliquez sur « Lancer la collecte ». Chaque portefeuille paie son propre gas ; ceux qui n’ont pas assez de fonds sont ignorés avec le motif affiché.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Lancement de la collecte après vérification</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Lancement de la collecte après vérification</p></figcaption></figure>
 
 ## Résultat et points importants
 
