@@ -23,19 +23,19 @@ Open the page: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.co
 
 You don't need to connect a wallet; just enter a count and generate.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Wallet generator"><figcaption><p>The wallet generator</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Wallet generator"><figcaption><p>Wallet generator page with the Enter quantity field, the Generate wallet button and the empty WALLET / PRIVATE KEY table</p></figcaption></figure>
 
 ### 2. Enter how many to generate
 
 In **Count**, enter how many wallets you want. There is no 500 cap, and the more you generate, the longer it takes.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Enter a count"><figcaption><p>Enter the count in the field (red box)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Enter a count"><figcaption><p>The Enter quantity field filled with the number of wallets to generate</p></figcaption></figure>
 
 ### 3. Click Generate wallets
 
 After you click **Generate wallets**, the page shows "Generating x / total" with a progress bar, and the table updates every 25 wallets. You can click **Stop** at any time; wallets already generated are kept.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Generation progress"><figcaption><p>Red box: progress and the Stop button; generated wallets are listed below</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Generation progress"><figcaption><p>GENERATING progress bar with the counter, the Stop button and the wallet table below</p></figcaption></figure>
 
 When it finishes, the table lists each wallet's address and private key (mnemonic). Next, export to Excel.
 
@@ -45,7 +45,7 @@ Click **Export Excel** to export everything generated so far. The file contains 
 
 If you are about to generate another batch, export the current one first; a new batch replaces the table rather than adding to it.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Export Excel"><figcaption><p>Red box: click Export Excel once generation finishes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Export Excel"><figcaption><p>The Export Excel button next to the generated WALLET and PRIVATE KEY table</p></figcaption></figure>
 
 ## Results and notes
 
