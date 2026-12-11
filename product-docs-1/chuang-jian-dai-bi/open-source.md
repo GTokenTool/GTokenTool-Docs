@@ -20,21 +20,21 @@ description: "G TOKEN 공식 웹사이트: https://www.gtokentool.com"
 
 #### 아래 방법으로 본인의 컨트랙트를 입력하고 그림의 파라미터를 선택합니다.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### 소스 공개 파라미터 패널의 소스 코드와 생성 파라미터를 대응해 입력합니다. 광고가 싫다면 컨트랙트 코드 맨 위의 플랫폼 주소를 삭제하면 됩니다.
 
 #### 주의: 본 플랫폼은 생성 파라미터 없이도 소스 공개가 가능하며, 블록 탐색기가 자동 생성했다면 비워 두세요.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Optimization은 'yes'를 선택해 최적화합니다.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### 설정을 마친 뒤 아래의 `Verify and Publish`를 누르면 소스 공개가 완료됩니다.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### GTokenTool 연결 <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -31,7 +31,7 @@ description: レント回収ページの「ウォレットの一括インポー�
 
 「ウォレットの一括インポート」タブにいることを確認します。タイトルは引き続き「アカウントを閉じて Solana を回収」、副文は使っていないアカウントを一括で閉じてレントを回収する旨です。
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="一括レント回収フォーム"><figcaption><p>ウォレットの一括インポート：サービス料、ウォレットのインポート、全アカウントの閉鎖</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="一括レント回収フォーム"><figcaption><p>ウォレットの一括インポート：サービス料、ウォレットのインポート、全アカウントの閉鎖</p></figcaption></figure>
 
 [レント回収](rent-withdrawal.md) ページからタブを切り替えて入ることもできます。
 
@@ -39,7 +39,7 @@ description: レント回収ページの「ウォレットの一括インポー�
 
 「ウォレットをインポート」をクリックし、「ローカルウォレットアシスタント」または「ウォレットを手動でインポート」を選びます。手動の場合は 1 行ずつ秘密鍵を貼り付けるかファイルをアップロードし、システムが重複を排除します。「ローカルウォレットアシスタントへ同時保存」も選べます。
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="一括インポートのダイアログ"><figcaption><p>ウォレットのインポートダイアログ（1 行に 1 つの秘密鍵）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="一括インポートのダイアログ"><figcaption><p>ウォレットのインポートダイアログ（1 行に 1 つの秘密鍵）</p></figcaption></figure>
 
 {% hint style="warning" %}
 秘密鍵はローカル署名にのみ使われます。秘密鍵を扱う機能を使った後は、速やかにウォレットを切り替えることをおすすめします。面倒だからといって安全を怠らないでください。
@@ -61,7 +61,7 @@ description: レント回収ページの「ウォレットの一括インポー�
 
 集計（全アカウント数、受取可能 SOL、選択数など）を確認して「回収」をクリックし、署名を完了します。完了後は「ウォレットを更新」で状態を確認します。
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="一括ウォレット一覧"><figcaption><p>ウォレット一覧：アドレス、アカウント数、受取可能 SOL、状態</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="一括ウォレット一覧"><figcaption><p>ウォレット一覧：アドレス、アカウント数、受取可能 SOL、状態</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. 空でないアカウントを閉じるとトークン / NFT が破棄され、取り消せません。

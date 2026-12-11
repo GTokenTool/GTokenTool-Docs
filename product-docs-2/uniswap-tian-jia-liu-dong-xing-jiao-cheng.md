@@ -21,9 +21,9 @@ Uniswap là sàn phi tập trung phổ biến nhất trên Ethereum. Bài này t
 
 Mở xong nhấp góc phải trên để kết nối ví.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Mở Uniswap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Mở Uniswap</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn V2
 
@@ -41,9 +41,9 @@ Chọn hoặc dán địa chỉ hợp đồng hai token để tạo cặp cung c
 
 Nhấp 「Xem lại」, xác nhận đúng rồi nhấp 「Tạo」, cuối cùng xác nhận giao dịch trong ví.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>Nhập số lượng</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Nhập số lượng</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

@@ -37,29 +37,29 @@ Con lo strumento di trading in blocco del bot puoi gestire più account senza sf
 
 Apri la pagina: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket), clicca in alto a destra per collegare il portafoglio e scegli la rete Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Inserisci il token su cui operare in blocco
 
 Cerca il token tramite il suo contratto e selezionalo.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Controlla il prezzo corrente del token nel pool
 
 Dopo aver scelto il token, scorri fino al registro in fondo alla pagina per vedere il prezzo corrente del token nel pool. Con `Svuota il registro` cancelli i messaggi; se dopo averlo svuotato vuoi ricontrollare il prezzo, clicca `Controlla il pool`.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Importa i portafogli
 
 Importa i portafogli in blocco e controllane i saldi; con `Aggiorna portafogli` li aggiorni. Con `Elimina tutto` li togli tutti. Spuntati i portafogli, con `Vendi tutto` vendi in un colpo il token di destinazione che contengono. Il pulsante `Elimina` rimuove un singolo portafoglio, `Vendi` vende il token di destinazione di quel portafoglio, e l'icona di aggiornamento accanto al token ne rinfresca il saldo nel portafoglio.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Imposta i parametri
 
@@ -105,15 +105,15 @@ Se clicchi stop e i thread non si fermano, clicca più volte; scegliendo il dump
 
 **Parametri della modalità Pump:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **Parametri della modalità Dump:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **Parametri della modalità Volume di trading:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Avvia le operazioni in blocco
 

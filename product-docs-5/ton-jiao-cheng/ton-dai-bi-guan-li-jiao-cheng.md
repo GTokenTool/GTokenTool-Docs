@@ -21,7 +21,7 @@ Abra: [https://ton.gtokentool.com/management](https://ton.gtokentool.com/managem
 
 Clique em «Conectar carteira» no canto superior direito, escolha a Tonkeeper e confirme. Depois da conexão, a página lista os Jettons que a carteira possui ou administra.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Lista de tokens gerenciados"><figcaption><p>Gerenciar token: lista, busca e abertura do token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Lista de tokens gerenciados"><figcaption><p>Gerenciar token: lista, busca e abertura do token</p></figcaption></figure>
 
 ### 2. Encontre o token
 
@@ -32,7 +32,7 @@ Clique em «Conectar carteira» no canto superior direito, escolha a Tonkeeper e
 
 A página de detalhes mostra nome, símbolo, suprimento total, número de holders, decimais, endereço do administrador e o status dos metadados. Se você for o administrador, também vê as entradas «Mintar mais», «Editar token» e «Renunciar à propriedade»; o cartão «Minha carteira», à direita, permite transferir direto.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Página de detalhes do token"><figcaption><p>Em destaque: mintar mais, editar token e renunciar à propriedade</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Página de detalhes do token"><figcaption><p>Em destaque: mintar mais, editar token e renunciar à propriedade</p></figcaption></figure>
 
 ### 4. Transferir
 

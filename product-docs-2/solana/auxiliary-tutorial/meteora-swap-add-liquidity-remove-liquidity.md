@@ -22,19 +22,19 @@ Mở [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Mở ứng dụng Meteora: [https://app.meteora.ag](https://app.meteora.ag) (lối vào theo loại pool lấy theo điều hướng trang chính thức). Tìm Create Pool / tạo pool:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Chọn Create Pool / tạo pool, rồi chọn loại pool theo dự án (pool biến động / pool ổn định...; một số lựa chọn cho meme có thể khóa thanh khoản vĩnh viễn, hãy đọc kỹ mô tả).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Chọn Base (token của bạn) và Quote (SOL/USDC...), nhập số lượng ban đầu để xác định giá.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. Xác nhận trong ví xong sẽ vào trang pool, có thể quản lý bằng Deposit / Withdraw / Swap.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### Rút pool
 

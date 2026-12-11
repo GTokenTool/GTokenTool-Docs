@@ -19,7 +19,7 @@ Uniswap V3 dùng 「thanh khoản tập trung」: bạn chỉ cung cấp thanh k
 
 Nhấp 「Pool」→「+ New Position」, chọn hai token.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Tạo vị thế V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Tạo vị thế V3</p></figcaption></figure>
 
 ### 2. Chọn mức phí
 
@@ -29,35 +29,35 @@ Nhấp 「Pool」→「+ New Position」, chọn hai token.
 
 Min Price là giá thấp nhất, Max Price là giá cao nhất, Current Price là giá khớp hiện tại. Dải càng hẹp hiệu quả vốn càng cao, nhưng càng dễ ra khỏi dải và ngừng kiếm phí.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Đặt dải giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Đặt dải giá</p></figcaption></figure>
 
 ### 4. Nhập số lượng và approve
 
 Lần đầu cung cấp thanh khoản cho một coin cần approve trước. Ví dụ USDT, nhấp 「Approve USDT」, approve xong mới nhấp 「Add」.
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Approve và nhập số lượng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Approve và nhập số lượng</p></figcaption></figure>
 
 ### 5. Xác nhận thêm
 
 Nhấp 「Add」lần nữa để xác nhận, chờ giao dịch lên chuỗi. Thành công thì thấy vị thế trên trang pool.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Xác nhận thêm thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Xác nhận thêm thanh khoản</p></figcaption></figure>
 
 ### 6. Xem chứng chỉ vị thế
 
 Nhấp 「In range」để xem NFT đại diện vị thế. NFT hiển thị cặp giao dịch, mức phí, ID và dải giá.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>NFT vị thế V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>NFT vị thế V3</p></figcaption></figure>
 
 ### 7. Rút thanh khoản
 
 Trên trang pool nhấp 「Remove Liquidity」, nhập số lượng muốn rút; rút hết nhấp `Max`, rồi nhấp 「Remove」.
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Rút thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Rút thanh khoản</p></figcaption></figure>
 
 Xác nhận lần nữa và chờ lên chuỗi. Sau khi rút, NFT vị thế vẫn có thể còn nhưng trên Uniswap sẽ hiển thị Inactive (không hoạt động).
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

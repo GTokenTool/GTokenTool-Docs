@@ -23,17 +23,17 @@ Abra [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Com o Market ID em mãos, abra a página de liquidez da Raydium (domínio e entradas oficiais mudam; vale a navegação atual em [raydium.io](https://raydium.io); documentos antigos citam `v2.raydium.io/pools`). Se você não salvou o Market ID na hora, também dá para buscar o hash de criação no explorador da Solana e encontrar no detalhe da transação:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Conecte a carteira → crie o pool → informe o Market ID da OpenBook.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Defina as quantidades dos dois lados e o horário de abertura → confirme a inicialização. Normalmente a carteira pede **várias** transações; deixar de assinar uma faz a operação falhar.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. Guarde o ID do AMM / do pool. Antes do horário de abertura, a interface pode não mostrar a posição.
 
@@ -41,13 +41,13 @@ Abra [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Encontre a sua posição em “Liquidez / Portfolio” da Raydium.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Escolha remover, informe a quantidade ou o percentual de LP (MAX remove tudo) → confirme na carteira.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 Também dá para usar o [remover liquidez](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) do GTokenTool (taxa de **0.005 SOL**).
 

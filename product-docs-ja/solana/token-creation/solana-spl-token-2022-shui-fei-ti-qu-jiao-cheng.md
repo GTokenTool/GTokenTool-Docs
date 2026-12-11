@@ -21,7 +21,7 @@ description: 抽出権限を持つウォレットで、Token-2022 の送金税�
 
 「手数料の抽出」を開き、ウォレットのトークン一覧から Token-2022 トークンを選ぶか、トークンアドレスを直接貼り付けます。ページはオンチェーンで mint を読み取り、送金税設定があるか確認します。
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Token-2022 トークンを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Token-2022 トークンを入力</p></figcaption></figure>
 
 ### 2. 抽出権限を持つウォレットを接続
 

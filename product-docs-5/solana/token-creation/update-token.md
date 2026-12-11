@@ -26,17 +26,17 @@ Abra a página de atualização: [https://sol.gtokentool.com/zh-CN/Token/managem
 
 Conecte a carteira e escolha **Main** (mainnet) no seletor de rede.
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Conectar a carteira e escolher a mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Conectar a carteira e escolher a mainnet</p></figcaption></figure>
 
 ### 2. Informe o token e confira se você tem a autoridade de atualização
 
 Informe o endereço do token; a página carrega e mostra as informações atuais dele.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Informar o token para carregar as informações</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>Informar o token para carregar as informações</p></figcaption></figure>
 
 Se a carteira conectada não tiver a autoridade de atualização, a parte de baixo da página avisa que não é possível alterar. Nesse caso, troque para a carteira que detém a autoridade; se a autoridade já tiver sido renunciada, as informações do token não mudam mais.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Como fica quando não há autoridade</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>Como fica quando não há autoridade</p></figcaption></figure>
 
 ### 3. Preencha os dados novos
 

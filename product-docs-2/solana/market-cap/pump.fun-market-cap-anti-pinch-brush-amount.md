@@ -36,13 +36,13 @@ Trang có gợi ý rằng khi chạy 「Volume chống kẹp」có thể hạ GA
 
 Cài đặt nâng cao mặc định tắt: đa luồng, nhiều token cùng lúc, dùng token làm phí, flash loan, số vòng đặt lệnh. Trong đó 「Dùng token làm phí」và 「Flash loan」là hai lựa chọn mà volume chống kẹp có thêm so với đẩy giá. Phần mô tả cài đặt nâng cao là: 「Các tính năng tùy chọn đều gom ở đây, mặc định thu gọn; không cần thì đừng động vào.」
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Chế độ volume chống kẹp: số tiền, tham số thực hiện, cùng dùng token làm phí và flash loan"><figcaption><p>Chọn 「Volume chống kẹp」. Trong cài đặt nâng cao thấy 「Dùng token làm phí」và 「Flash loan」, mặc định tắt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Chế độ volume chống kẹp: số tiền, tham số thực hiện, cùng dùng token làm phí và flash loan"><figcaption><p>Chọn 「Volume chống kẹp」. Trong cài đặt nâng cao thấy 「Dùng token làm phí」và 「Flash loan」, mặc định tắt</p></figcaption></figure>
 
 ### 3. Nhấp 「Bắt đầu」và giữ trang mở
 
 Trong 「Nhật ký chạy」, nhấp 「Bắt đầu」, cần kết thúc thì nhấp 「Dừng」. Khi chưa chọn token, 「Giá hiện tại」có thể hiển thị $ NaN. Bên phải hiển thị 「Phí: 0.001 SOL」. Trong lúc chạy hãy giữ trang hiện tại luôn mở. Bài này không có ảnh kết quả chạy.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

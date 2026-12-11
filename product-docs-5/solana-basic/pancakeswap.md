@@ -20,47 +20,47 @@ O PancakeSwap é a DEX mais usada na BSC. Este tutorial segue o fluxo V2: você 
 
 Abra o PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc) e clique em conectar carteira no canto superior direito.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Abra o PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Abra o PancakeSwap</p></figcaption></figure>
 
 Escolha a MetaMask e confirme na carteira.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Escolha a carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Escolha a carteira</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Conectada com sucesso</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Conectada com sucesso</p></figcaption></figure>
 
 ### 2. Abra a página de liquidez e escolha V2
 
 No menu, vá em “Ganhar” → “Farms / Liquidez”, ou abra direto a [página de posições de liquidez](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Entre em Liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Entre em Liquidez</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Página de posições de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Página de posições de liquidez</p></figcaption></figure>
 
 Clique em “Adicionar liquidez”.
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Adicionar liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Adicionar liquidez</p></figcaption></figure>
 
 ### 3. Escolha o par
 
 Escolha as duas moedas: normalmente BNB ou USDT à esquerda e o seu token à direita.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Escolha o par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Escolha o par</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Busque o seu token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Busque o seu token</p></figcaption></figure>
 
 Depois de escolher o par, selecione **Adicionar liquidez V2**. O V3 serve só para tokens padrão; token com mecânica própria tem de ir para o V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Escolha V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Escolha V2</p></figcaption></figure>
 
 ### 4. Informe as quantidades, aprove e adicione
 
 Preencha as quantidades dos dois lados conforme o seu planejamento. A proporção entre elas define o preço inicial: 1.000 USDT + 1.000 tokens, por exemplo, significa preço de lançamento de 1 dólar.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Informe as quantidades dos dois lados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Informe as quantidades dos dois lados</p></figcaption></figure>
 
 Aprove o USDT e depois o seu token.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Aprove os tokens</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Aprove os tokens</p></figcaption></figure>
 
 Quando a aprovação passar, clique em “Adicionar” e confirme na carteira. De volta à página de liquidez, o pool já aparece.
 
@@ -70,25 +70,25 @@ Quando a aprovação passar, clique em “Adicionar” e confirme na carteira. D
 
 Na página de liquidez, encontre a sua posição e clique em “Gerenciar este par”.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Gerencie a posição</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Gerencie a posição</p></figcaption></figure>
 
 Clique em “Remover”.
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Remover liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Remover liquidez</p></figcaption></figure>
 
 Escolha quanto retirar: 50% tira metade, `Máx.` tira 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Escolha a porcentagem</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Escolha a porcentagem</p></figcaption></figure>
 
 Clique em aprovar e autorize na carteira.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Aprovação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Aprovação</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Confirme na carteira</p></figcaption></figure>
 
 Clique em “Remover” de novo e confirme a transação etapa por etapa para tirar a liquidez. Ao voltar para a página de liquidez, a posição não aparece mais.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Confirme a remoção</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Confirme a remoção</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Aguardando a confirmação on-chain</p></figcaption></figure>
 

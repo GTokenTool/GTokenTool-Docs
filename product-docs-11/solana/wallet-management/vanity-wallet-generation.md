@@ -27,7 +27,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https://sol.g
 
 Verifica in alto a destra la lingua e la rete **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Pagina di generazione indirizzo vanity"><figcaption><p>Generazione indirizzo vanity (Base58, 58 caratteri)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Pagina di generazione indirizzo vanity"><figcaption><p>Generazione indirizzo vanity (Base58, 58 caratteri)</p></figcaption></figure>
 
 ### 2. Compila prefisso, suffisso e opzioni
 
@@ -35,9 +35,9 @@ Verifica in alto a destra la lingua e la rete **Solana Mainnet**.
 * **Distinguere maiuscole e minuscole**: di default è "No"; passa a "Sì" se ti serve la corrispondenza esatta.
 * **Numero di thread**: 1 / 4 / 8 / 16, default 1. Se la macchina regge, aumentali per accelerare la ricerca.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Prefisso e suffisso"><figcaption><p>Inserimento di prefisso e suffisso</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Prefisso e suffisso"><figcaption><p>Inserimento di prefisso e suffisso</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Attivare la distinzione tra maiuscole e minuscole"><figcaption><p>"Distinguere maiuscole e minuscole" impostato su "Sì"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Attivare la distinzione tra maiuscole e minuscole"><figcaption><p>"Distinguere maiuscole e minuscole" impostato su "Sì"</p></figcaption></figure>
 
 {% hint style="warning" %}
 Non usare i caratteri esclusi da Base58: `0`, `O`, `I`, `l`. Con troppi caratteri personalizzati la ricerca può non trovare nulla per molto tempo.
@@ -47,7 +47,7 @@ Non usare i caratteri esclusi da Base58: `0`, `O`, `I`, `l`. Con troppi caratter
 
 Clicca "Genera": la pagina mostra quante combinazioni ha provato, la velocità, la difficoltà e il tempo stimato. Quando trova una corrispondenza **salva subito la chiave privata**, poi importala in Phantom o in un altro portafoglio. Per interrompere clicca "Stop".
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Generazione e interruzione"><figcaption><p>Numero di thread e pulsanti "Genera / Stop"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Generazione e interruzione"><figcaption><p>Numero di thread e pulsanti "Genera / Stop"</p></figcaption></figure>
 
 {% hint style="danger" %}
 La chiave privata è il controllo totale sugli asset. Fai un backup offline e non inviare screenshot nelle chat: se la perdi, non si recupera. Un indirizzo vanity attira più attenzione, quindi va custodito con ancora più cura.

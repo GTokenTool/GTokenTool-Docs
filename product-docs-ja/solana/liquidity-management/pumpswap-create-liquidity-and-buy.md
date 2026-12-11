@@ -22,7 +22,7 @@ GTokenTool の**流動性プール作成**ツールは、複数プラットフ�
 
 右上で言語が中国語、ネットワークが **Solana Mainnet** であることを確認し、「Connect」をクリックしてトークンを保有するウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/liq-09-createpool-pumpswap.png" alt="CreatePool PumpSwap の空状態"><figcaption><p>流動性プール作成 · PumpSwap（費用：プール作成ごとに 0.08 SOL）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-pumpswap.png" alt="CreatePool PumpSwap の空状態"><figcaption><p>流動性プール作成 · PumpSwap（費用：プール作成ごとに 0.08 SOL）</p></figcaption></figure>
 
 ### 2. プラットフォームタブ「PumpSwap」を選択
 

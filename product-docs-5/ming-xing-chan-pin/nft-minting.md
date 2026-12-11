@@ -21,11 +21,11 @@ Esta página só cria a coleção, sem venda paga e sem recompensa por indicaç�
 
 Abra [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) e conecte a carteira. A rede atual precisa ter a fábrica de coleções NFT implantada; a página avisa na hora se houver suporte.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Preencha os dados da coleção NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Preencha os dados da coleção NFT</p></figcaption></figure>
 
 ### 2. Preencha os dados da coleção
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Informe nome, símbolo, quantidade, endereço de propriedade e capa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Informe nome, símbolo, quantidade, endereço de propriedade e capa</p></figcaption></figure>
 
 * **Nome do NFT**: o nome da coleção, por exemplo `G Token Pass`.
 * **Símbolo do NFT**: o símbolo da coleção, por exemplo `GTP`.
@@ -40,7 +40,7 @@ A página calcula antes o endereço do contrato depois da implantação, para vo
 
 Confira a taxa de implantação e clique em `criar NFT`, pagando a taxa e o Gas na carteira. Criado o NFT, a página mostra o endereço do contrato.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Confira a taxa de implantação e clique em “criar NFT”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Confira a taxa de implantação e clique em “criar NFT”</p></figcaption></figure>
 
 ## Resultado e cuidados
 

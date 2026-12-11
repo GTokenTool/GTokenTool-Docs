@@ -36,7 +36,7 @@ No canto superior direito, escolha **Solana Mainnet**. Em “Preparar”, preenc
 
 Quando o número de linhas bater e os endereços estiverem conferidos, clique em “Próximo”. No rodapé, a página informa a taxa de cerca de **0.001 SOL** por par.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Etapa de preparação da transferência muitos-para-muitos"><figcaption><p>Muitos-para-muitos · passo 1: preparar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Etapa de preparação da transferência muitos-para-muitos"><figcaption><p>Muitos-para-muitos · passo 1: preparar</p></figcaption></figure>
 
 ### 2. “Definir”: quantidade e intervalo
 

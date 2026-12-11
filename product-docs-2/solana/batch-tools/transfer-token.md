@@ -27,7 +27,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://s
 
 Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」 để kết nối ví. Kết nối xong, khung xác nhận sẽ hiện số dư và các thông tin liên quan.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Biểu mẫu gửi hàng loạt"><figcaption><p>Biểu mẫu gửi hàng loạt (tài sản gửi / địa chỉ nhận / xác nhận)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Biểu mẫu gửi hàng loạt"><figcaption><p>Biểu mẫu gửi hàng loạt (tài sản gửi / địa chỉ nhận / xác nhận)</p></figcaption></figure>
 
 ### 2. Chọn tài sản cần gửi
 
@@ -58,9 +58,9 @@ Bấm 「Tự điền số lượng」, chọn:
 * **Số lượng đồng nhất**: mọi địa chỉ nhận cùng một số lượng
 * **Ngẫu nhiên theo khoảng**: mỗi địa chỉ nhận số lượng ngẫu nhiên trong khoảng min / max
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Tự điền số lượng đồng nhất"><figcaption><p>Tự điền số lượng: đồng nhất</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Tự điền số lượng đồng nhất"><figcaption><p>Tự điền số lượng: đồng nhất</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Tự điền ngẫu nhiên theo khoảng"><figcaption><p>Tự điền số lượng: ngẫu nhiên theo khoảng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Tự điền ngẫu nhiên theo khoảng"><figcaption><p>Tự điền số lượng: ngẫu nhiên theo khoảng</p></figcaption></figure>
 
 ### 5. Đối chiếu rồi gửi giao dịch
 

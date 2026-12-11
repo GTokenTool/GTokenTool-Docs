@@ -19,13 +19,13 @@ description: '지갑 연결 없이 토큰 주소만 입력하면 권한, 메타�
 
 GTokenTool Solana 도구에서 '컨트랙트 보안 분석'(오른쪽 토큰 관리 메뉴의 '컨트랙트 보안 위험')을 엽니다. 페이지 오른쪽 위 네트워크가 **Solana Mainnet**(메인넷)인지 확인합니다. 현재 기능은 지갑 연결 없이 사용할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>올바른 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>올바른 네트워크 선택</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 후 '분석' 클릭
 
 '토큰 주소' 입력란에 확인할 토큰 컨트랙트 주소를 붙여 넣고 '분석'을 누릅니다.
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>토큰 입력 후 분석 클릭</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>토큰 입력 후 분석 클릭</p></figcaption></figure>
 
 ### 3. 기본 정보와 위험 분석 확인
 
@@ -41,7 +41,7 @@ GTokenTool Solana 도구에서 '컨트랙트 보안 분석'(오른쪽 토큰 관
 * **메타데이터 수정 가능**: 메타데이터를 수정할 수 있으면 이름, 심볼, 아이콘이 나중에 바뀔 수 있습니다.
 * **상위 10개 보유 비중**: 상위 10개 보유 주소의 합계 비율. 비율이 높으면 집중도가 높아 대량 매도가 가격을 밀어내기 쉽습니다.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>기본 정보와 위험 분석</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>기본 정보와 위험 분석</p></figcaption></figure>
 
 ### 4. 유동성 풀과 보유 분포 확인
 
@@ -51,7 +51,7 @@ GTokenTool Solana 도구에서 '컨트랙트 보안 분석'(오른쪽 토큰 관
 
 **보유 분포**: 보유 주소 수, 상위 10개 비중, 상위 10개 주소의 순위·주소·비중·보유량을 표시합니다.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>유동성 풀과 보유 분포</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>유동성 풀과 보유 분포</p></figcaption></figure>
 
 ## 결과 해석
 

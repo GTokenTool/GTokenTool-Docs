@@ -105,7 +105,7 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>서비스 요금과 매수 합계 확인 후 생성 및 첫 매수 클릭</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>생성 성공: 토큰 주소와 완료 단계 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>생성 성공: 토큰 주소와 완료 단계 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

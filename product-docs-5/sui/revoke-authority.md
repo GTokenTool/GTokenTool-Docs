@@ -26,7 +26,7 @@ Gerenciar token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 No canto superior direito, confirme que a rede é a «Mainnet» e clique em «Conectar carteira». Recomendamos a Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Busque ou selecione o token
 
@@ -43,7 +43,7 @@ Clique na aba «Renunciar autoridades». A página mostra o endereço atual do t
 
 Marque conforme a necessidade e clique em «Renunciar às autoridades selecionadas». A página avisa: «Esta operação é irreversível; renuncie apenas às autoridades que você tem certeza de que não vai precisar».
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
 
 ### 4. Confirme na carteira
 

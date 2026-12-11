@@ -28,13 +28,13 @@ GTokenTool의 원클릭 발행 도구는 SPL 토큰 생성 과정을 시각적 �
 
 '지갑 연결'을 누르고 지갑에서 연결을 확인한 뒤 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 연결에 성공하면 페이지 오른쪽 위에 지갑 주소가 표시됩니다. 아래 그림은 테스트넷으로 설명하지만 실제 발행은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
 
 ### 2. 발행 모드 선택, 토큰 정보 입력, 로고 업로드
 
 먼저 '토큰 모드'에서 발행 모드를 선택합니다(이 글은 표준 SPL 토큰이므로 '표준 토큰' 선택). 그다음 아래 설명대로 토큰 정보를 입력합니다.
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>토큰 정보 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>토큰 정보 입력</p></figcaption></figure>
 
 **토큰 전체 이름**: 토큰 이름(예: GTokenTool). 영문, 한글 또는 혼용 가능하며 최대 32자입니다.
 
@@ -54,7 +54,7 @@ GTokenTool의 원클릭 발행 도구는 SPL 토큰 생성 과정을 시각적 �
 
 프로젝트 SNS 링크를 표시하려면 '`연락처 추가`' 스위치를 켜고 필요한 항목만 입력하며 나머지는 비워 둘 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
 
 **공식 웹사이트**: 프로젝트 공식 웹사이트 링크.
 
@@ -68,7 +68,7 @@ GTokenTool의 원클릭 발행 도구는 SPL 토큰 생성 과정을 시각적 �
 
 **배니티 컨트랙트**: 토큰 컨트랙트 주소 형태를 직접 정하고 싶다면 배니티 컨트랙트 기능으로 주소를 생성한 뒤 그 주소로 토큰을 만들 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>배니티 컨트랙트 생성</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>배니티 컨트랙트 생성</p></figcaption></figure>
 
 **권한 설정**: 생성 시 업데이트·동결·추가 발행 권한을 포기할지, 토큰을 다른 주소로 민팅할지 결정합니다.
 
@@ -77,7 +77,7 @@ GTokenTool의 원클릭 발행 도구는 SPL 토큰 생성 과정을 시각적 �
 * **추가 발행 권한 포기**: 포기 후에는 새 토큰을 민팅할 수 없어 총 공급량이 고정됩니다. 추가 발행 포기는 보통 투자자에게 더 안심을 줍니다.
 * **지정 주소로 민팅**: 토큰이 발행 지갑이 아니라 입력한 주소로 민팅됩니다.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>고급 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>고급 설정</p></figcaption></figure>
 
 {% hint style="warning" %}
 권한 포기는 취소할 수 없습니다. 이후 Raydium에 유동성을 추가할 계획이라면 동결 권한과 추가 발행(민팅) 권한을 포기해야 하며, 업데이트 권한은 본인이 결정할 수 있고 포기 후에는 메타데이터를 수정할 수 없습니다.
@@ -87,7 +87,7 @@ GTokenTool의 원클릭 발행 도구는 SPL 토큰 생성 과정을 시각적 �
 
 모든 정보를 확인하고 '`Confirm`' 버튼을 누릅니다. 지갑에 거래 확인이 뜨면 지갑에서 '`Confirm`'을 눌러 요금을 지불하면 생성이 완료됩니다.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
 
 ### 6. 토큰 정보 확인
 

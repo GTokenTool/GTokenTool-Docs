@@ -28,13 +28,13 @@ Mở trang tạo token: [https://sol.gtokentool.com/zh-CN/Token/createToken](htt
 
 Nhấp "Kết nối ví", xác nhận kết nối trong ví, rồi chọn nút mạng **Main** (mainnet). Ảnh dưới minh họa bằng testnet; tạo thật thì chọn Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Kết nối ví và chọn mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Kết nối ví và chọn mainnet</p></figcaption></figure>
 
 ### 2. Chọn chế độ NFT và điền thông tin
 
 Chọn "NFT" ở mục "Chế độ token", trang sẽ chuyển sang các ô dành cho NFT. Tải ảnh NFT lên rồi điền thông tin sau:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Chọn chế độ NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Chọn chế độ NFT</p></figcaption></figure>
 
 **Tên NFT**: tên của NFT, tối đa 32 ký tự.
 
@@ -46,7 +46,7 @@ Chọn "NFT" ở mục "Chế độ token", trang sẽ chuyển sang các ô dà
 
 Muốn hiển thị link mạng xã hội của dự án thì bật công tắc "`Thêm thông tin liên hệ`" và điền những mục cần dùng.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Thêm thông tin liên hệ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Thêm thông tin liên hệ</p></figcaption></figure>
 
 **Website**: link trang chủ của dự án.
 
@@ -60,7 +60,7 @@ Muốn hiển thị link mạng xã hội của dự án thì bật công tắc 
 
 Mở phần tùy chọn nâng cao, bạn quyết định có từ bỏ các quyền sau ngay khi tạo hay không:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Thiết lập quyền</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Thiết lập quyền</p></figcaption></figure>
 
 * **Từ bỏ quyền cập nhật**: từ bỏ rồi thì không sửa được metadata của NFT nữa (tên, ký hiệu, ảnh...).
 * **Từ bỏ quyền đóng băng**: từ bỏ rồi thì không đóng băng được token trong ví người nắm giữ nữa.
@@ -70,7 +70,7 @@ Mở phần tùy chọn nâng cao, bạn quyết định có từ bỏ các quy�
 
 Kiểm tra lại toàn bộ thông tin rồi nhấp nút "`Confirm`". Ví sẽ bật cửa sổ xác nhận giao dịch, nhấp "`Confirm`" trong ví để trả phí là hoàn tất.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 
 ### 6. Xem thông tin NFT
 

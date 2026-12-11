@@ -18,7 +18,7 @@ description: TON テストネットトークンの取得手順
 
 取得先：[https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) をクリックし、「`メッセージを送信`」をクリックします。
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Telegram で「開始」をクリック
 

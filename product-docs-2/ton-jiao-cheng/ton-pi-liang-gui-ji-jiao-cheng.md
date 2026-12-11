@@ -23,7 +23,7 @@ Mở trang: [https://ton.gtokentool.com/collection](https://ton.gtokentool.com/c
 
 Thu gom hàng loạt không cần kết nối ví chính: tài sản đến từ các ví bạn dán bên dưới, địa chỉ đích điền riêng.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Cài đặt thu gom"><figcaption><p>Lối vào cài đặt thu gom</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Cài đặt thu gom"><figcaption><p>Lối vào cài đặt thu gom</p></figcaption></figure>
 
 ### 2. Đặt mục tiêu thu gom
 
@@ -34,7 +34,7 @@ Thu gom hàng loạt không cần kết nối ví chính: tài sản đến từ
 
 Khi thu gom TON, phí dịch vụ nền tảng và Gas mạng được trừ từ ví nguồn; thu gom toàn bộ thì giao dịch cuối sẽ lấy nốt số dư còn lại, nên ví nguồn cuối cùng về 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Đặt mục tiêu thu gom"><figcaption><p>Khung đỏ: điền địa chỉ thu gom</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Đặt mục tiêu thu gom"><figcaption><p>Khung đỏ: điền địa chỉ thu gom</p></figcaption></figure>
 
 ### 3. Nhập ví nguồn
 
@@ -44,7 +44,7 @@ Nhập xong trang hiển thị 「Đã nhận diện N ví」và 「Chạy đư�
 
 Ví mới tạo có thể hiển thị 「Chưa kích hoạt」: lần thu gom đầu sẽ tự triển khai và kích hoạt ví, trong ví cần đủ TON cho lần triển khai đầu và Gas, trang sẽ báo số dư tối thiểu.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Nhập ví nguồn"><figcaption><p>Khung đỏ: số ví đã nhận diện/chạy được; bên dưới là danh sách ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Nhập ví nguồn"><figcaption><p>Khung đỏ: số ví đã nhận diện/chạy được; bên dưới là danh sách ví</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và bắt đầu thu gom
 
@@ -54,7 +54,7 @@ Ví mới tạo có thể hiển thị 「Chưa kích hoạt」: lần thu gom �
 
 Xác nhận địa chỉ đích, số ví chạy được và tổng phí đều đúng rồi nhấp 「Bắt đầu thu gom」. Công cụ ký và gửi lần lượt từng ví, xong sẽ hiển thị kết quả từng ví.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Bắt đầu thu gom"><figcaption><p>Khung đỏ: kiểm tra phí phía trên rồi nhấp 「Bắt đầu thu gom」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Bắt đầu thu gom"><figcaption><p>Khung đỏ: kiểm tra phí phía trên rồi nhấp 「Bắt đầu thu gom」</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

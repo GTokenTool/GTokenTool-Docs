@@ -27,7 +27,7 @@ Transferência intermediária: [https://sui.gtokentool.com/zh-CN/batchTool/batch
 
 Confirme no canto superior direito que a rede é a «Mainnet»; também dá para chegar aqui por «Este módulo», à direita. A página segue três etapas: «Gerar → Revisar → Intermediar».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Escolha a origem e o token
 
@@ -43,7 +43,7 @@ Confirme no canto superior direito que a rede é a «Mainnet»; também dá para
 
 Digite o endereço final (quem recebe o SUI restante) e a página mostra a estimativa:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Configuração e estimativa da intermediação"><figcaption><p>Configuração: origem, valor, saltos, endereço de destino e estimativa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Configuração e estimativa da intermediação"><figcaption><p>Configuração: origem, valor, saltos, endereço de destino e estimativa</p></figcaption></figure>
 
 * **Taxa:** calculada pelos endereços intermediários e pelos saltos;
 * **Gas descontado:** conforme o Gas real na rede;

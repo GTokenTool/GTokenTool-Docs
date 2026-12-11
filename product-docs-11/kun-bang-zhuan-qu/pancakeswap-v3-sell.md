@@ -21,13 +21,13 @@ La differenza rispetto a V2 è che **la stessa coppia può avere più livelli di
 
 Vai su `https://www.gtokentool.com/FourSell?chainId=56` e verifica che in alto a destra la rete sia **BNB Chain**. La pagina non richiede la connessione del portafoglio.
 
-<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e scegli SWAP(V3)
 
 Incolla l'indirizzo del contratto e controlla nome, simbolo e decimali del token; poi in "Scelta del DEX" clicca **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>Scegli SWAP(V3), poi moneta di base e fee tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>Scegli SWAP(V3), poi moneta di base e fee tier</p></figcaption></figure>
 
 ### 3. Scegli la moneta di base
 
@@ -56,13 +56,13 @@ Clicca "Genera portafogli" o "Importa portafogli":
 
 Lascia almeno 0,001 BNB di gas in ogni portafoglio.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Gestione portafogli: importa chiavi private o genera portafogli nuovi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Gestione portafogli: importa chiavi private o genera portafogli nuovi</p></figcaption></figure>
 
 ### 7. Compila le quantità da vendere, riga per riga
 
 Nella colonna "Quantità da vendere (simbolo del token)" scrivi la quantità di ogni portafoglio; se è uguale per tutti usa "Applica a tutti", per svuotare un portafoglio clicca "Massimo" sulla riga. Ogni riga va compilata.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Tre portafogli con quantità separate e commissione di servizio a scaglioni</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Tre portafogli con quantità separate e commissione di servizio a scaglioni</p></figcaption></figure>
 
 ### 8. Clicca "Vendi con un clic"
 
@@ -70,7 +70,7 @@ Dopo il clic la pagina in sequenza **prende le quotazioni → prende i nonce →
 
 A operazione riuscita lo stato è **on-chain** e sotto compaiono autorizzazione e vendita di ogni portafoglio più la commissione pagata dal primo portafoglio.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Vendita riuscita: autorizzazioni, vendite e commissione sono on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Vendita riuscita: autorizzazioni, vendite e commissione sono on-chain</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

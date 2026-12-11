@@ -28,7 +28,7 @@ GTokenTool の TON サイトでトークン名、シンボル、精度、初回�
 
 表示されたウィンドウで **Wallets** を選び、次に **Tonkeeper** を選び、ウォレットに戻って接続を確認します。
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>右上の「ウォレットを接続」をクリック</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>右上の「ウォレットを接続」をクリック</p></figcaption></figure>
 
 ### 2. トークン情報を入力
 
@@ -44,7 +44,7 @@ GTokenTool の TON サイトでトークン名、シンボル、精度、初回�
 
 **概要：** 任意。プロジェクトを 1 文で紹介します。
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
 
 ### 3. 費用を確認してデプロイ
 
@@ -52,7 +52,7 @@ GTokenTool の TON サイトでトークン名、シンボル、精度、初回�
 
 情報に間違いがないことを確認して「デプロイ」をクリックし、Tonkeeper で取引を確認して費用を支払い、オンチェーン完了を待ちます。（ウォレットのダイアログタイトルが Keeper と表示される場合がありますが、同じウォレットです。未接続時はボタンが「ウォレットを接続」で、接続後に「デプロイ」へ変わります。）
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>ウォレットで取引を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>ウォレットで取引を確認</p></figcaption></figure>
 
 ### 4. デプロイ完了後
 

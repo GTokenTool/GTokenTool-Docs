@@ -19,37 +19,37 @@ Arbitrum è un Layer 2 di Ethereum e il gas costa meno che sulla mainnet. Su Arb
 
 Apri la [pagina di scambio di Uniswap](https://app.uniswap.org/swap?chain=arbitrum), porta la rete del portafoglio su Arbitrum, connetti il portafoglio e poi apri la pagina dei pool V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Connettiti alla rete Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Connettiti alla rete Arbitrum</p></figcaption></figure>
 
 ### 2. Crea una nuova posizione
 
 Clicca "New position" e scegli i due token con cui vuoi fornire liquidità.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Crea una nuova posizione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Crea una nuova posizione</p></figcaption></figure>
 
 ### 3. Inserisci l'intervallo di prezzo
 
 Imposta Min Price e Max Price. Più l'intervallo è stretto, più alta è l'efficienza del capitale, ma più facilmente il prezzo ne esce.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Imposta l'intervallo di prezzo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Imposta l'intervallo di prezzo</p></figcaption></figure>
 
 ### 4. Scegli il livello di commissione
 
 0,05% va bene per le coppie di stablecoin, 0,3% per gli asset normali, 1% per quelli di nicchia.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Scegli la commissione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Scegli la commissione</p></figcaption></figure>
 
 ### 5. Inserisci le quantità dei due lati
 
 Segui le indicazioni della pagina e inserisci le quantità dei due token, controllando rapporto e anteprima della posizione.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Inserisci le quantità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Inserisci le quantità</p></figcaption></figure>
 
 ### 6. Autorizza e invia
 
 La prima volta che usi una valuta devi autorizzarla; poi conferma l'aggiunta nel portafoglio. A operazione riuscita l'NFT della posizione compare nella pagina dei pool.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Conferma l'aggiunta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Conferma l'aggiunta</p></figcaption></figure>
 
 Per ritirare la liquidità si passa dalla gestione della posizione nella stessa pagina dei pool.
 

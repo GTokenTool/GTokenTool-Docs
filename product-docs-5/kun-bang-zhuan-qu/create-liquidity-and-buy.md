@@ -25,7 +25,7 @@ Abra [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://www.g
 
 A página não precisa de carteira conectada; a carteira que cria o pool entra pela chave privada do passo 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Criar pool e comprar na mesma hora: pool e primeiras compras no mesmo bloco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Criar pool e comprar na mesma hora: pool e primeiras compras no mesmo bloco</p></figcaption></figure>
 
 ### 2. Informe a chave privada da carteira criadora
 
@@ -37,7 +37,7 @@ Abaixo aparecem o **endereço da carteira** e o **saldo de BNB** correspondentes
 Use uma carteira nova, só para criar o pool — nunca uma carteira em que você guarda ativos. A chave privada só assina localmente: não é enviada nem gravada em disco.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Informe a chave privada e a página mostra o endereço e o saldo de BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Informe a chave privada e a página mostra o endereço e o saldo de BNB</p></figcaption></figure>
 
 ### 3. Preencha os parâmetros da liquidez
 
@@ -48,7 +48,7 @@ Use uma carteira nova, só para criar o pool — nunca uma carteira em que você
 
 As duas quantidades definem o preço de abertura: `quantidade de TokenA ÷ quantidade de TokenB` é o preço inicial. Depois de preencher, a página mostra o símbolo, os decimais e o saldo da carteira.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Informe os endereços e as quantidades de TokenA / TokenB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Informe os endereços e as quantidades de TokenA / TokenB</p></figcaption></figure>
 
 ### 4. Configure o interruptor de negociação (opcional)
 
@@ -56,7 +56,7 @@ Se o contrato do TokenB tiver um método sem parâmetros do tipo “abrir negoci
 
 Se não tiver certeza de que o TokenB tem esse método, deixe desmarcado.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Interruptor de negociação: chama o método sem parâmetros do TokenB depois de criar o pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Interruptor de negociação: chama o método sem parâmetros do TokenB depois de criar o pool</p></figcaption></figure>
 
 ### 5. Importe ou gere as carteiras de compra
 
@@ -67,7 +67,7 @@ Em “Parâmetros de compra · Caixa de ferramentas”, clique em “Gerar carte
 * Cada carteira reserva cerca de 0,001 BNB de Gas;
 * A taxa da plataforma e o custo da criação do pool saem da carteira criadora informada acima; as carteiras da tabela pagam só a própria compra e o próprio Gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Gere 3 carteiras de compra e preencha o valor de cada linha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Gere 3 carteiras de compra e preencha o valor de cada linha</p></figcaption></figure>
 
 ### 6. Clique em “Confirmar”
 
@@ -82,7 +82,7 @@ A página simula o lote inteiro antes: se qualquer transação não passar, ela 
 
 Quando dá certo, “Status” mostra **On-chain** e a lista abaixo traz cada transação do lote (com 3 carteiras, 6 transações); o hash abre no explorador de blocos.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool e compras concluídos: taxa, criação do pool e compras no mesmo bloco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pool e compras concluídos: taxa, criação do pool e compras no mesmo bloco</p></figcaption></figure>
 
 ## Resultado e cuidados
 

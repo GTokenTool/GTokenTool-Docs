@@ -36,7 +36,7 @@ In alto a destra scegli **Solana Mainnet**. Nella sezione dei preparativi compil
 
 Controlla che il numero di righe coincida e che gli indirizzi siano corretti, poi clicca "Avanti". In fondo alla pagina la commissione indicata è di circa **0.001 SOL** per coppia.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Passaggio 1 del trasferimento molti-a-molti"><figcaption><p>Trasferimento molti-a-molti · passaggio 1: preparativi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Passaggio 1 del trasferimento molti-a-molti"><figcaption><p>Trasferimento molti-a-molti · passaggio 1: preparativi</p></figcaption></figure>
 
 ### 2. Conferma: quantità e intervalli
 

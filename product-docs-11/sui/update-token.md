@@ -24,7 +24,7 @@ Gestione token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.
 
 In alto a destra controlla che la rete sia "Mainnet" e clicca "Collega portafoglio"; meglio usare Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Cerca o seleziona il token
 

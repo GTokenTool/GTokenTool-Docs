@@ -27,7 +27,7 @@ GTokenTool 일괄 분배의 '다대일'은 **여러 지갑**의 자산을 **하�
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하거나 오른쪽 '이 모듈'에서 다른 모드에서 전환할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 선택 및 수거 수취 주소 입력
 
@@ -35,19 +35,19 @@ GTokenTool 일괄 분배의 '다대일'은 **여러 지갑**의 자산을 **하�
 * **수거 수취 주소**: 모든 지갑의 자산이 전송될 주소;
 * **지갑당 수거 수량**: 비우면 전액, 비울 경우 네이티브 SUI는 Gas를 먼저 차감.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="수거 설정"><figcaption><p>수거 설정: 토큰, 수취 주소, 지갑당 수량</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="수거 설정"><figcaption><p>수거 설정: 토큰, 수취 주소, 지갑당 수량</p></figcaption></figure>
 
 ### 3. 서비스 요금 확인
 
 서비스 요금은 원본 지갑 기준(0.1 SUI/개)으로 해당 지갑의 수거 거래와 함께 지불됩니다. 페이지에 예상 서비스 요금 총액이 표시되며 잔액 부족·건너뜀·실패 지갑은 요금을 받지 않습니다.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="서비스 요금"><figcaption><p>서비스 요금: 0.1 SUI/원본 지갑</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="서비스 요금"><figcaption><p>서비스 요금: 0.1 SUI/원본 지갑</p></figcaption></figure>
 
 ### 4. 원본 지갑 가져오기
 
 '원본 지갑 가져오기'에 한 줄에 개인키 하나를 붙여 넣거나 파일을 업로드합니다. `suiprivkey…`, Base64, Hex 형식을 지원하며 개인키는 로컬 메모리 서명에만 쓰이고 업로드되거나 브라우저 저장소에 기록되지 않습니다.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="원본 지갑 가져오기"><figcaption><p>원본 지갑 가져오기: 개인키는 로컬 서명만</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="원본 지갑 가져오기"><figcaption><p>원본 지갑 가져오기: 개인키는 로컬 서명만</p></figcaption></figure>
 
 ### 5. 수거 시작
 

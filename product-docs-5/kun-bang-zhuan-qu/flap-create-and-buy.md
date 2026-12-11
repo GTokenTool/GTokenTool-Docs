@@ -38,9 +38,9 @@ Em “Modo de lançamento”, escolha:
 * **Só no mercado interno (bundle)**: faz só a criação + as compras internas, sem ir para o mercado externo;
 * **Criar e ir direto ao mercado externo**: enche o mercado interno e segue com a primeira compra no PancakeSwap; exige pelo menos 3 carteiras (1 cria, 1 no interno, 1 no externo).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Área Flap: confirme a rede e escolha o modo de lançamento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Área Flap: confirme a rede e escolha o modo de lançamento</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Modo de lançamento: só no mercado interno ou direto ao mercado externo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Modo de lançamento: só no mercado interno ou direto ao mercado externo</p></figcaption></figure>
 
 ### 2. Prepare as carteiras
 
@@ -51,7 +51,7 @@ Em “Carteiras em lote”, clique em “Gerar carteiras” ou “Importar carte
 
 A primeira carteira cria o token e paga toda a taxa de serviço; cada carteira reserva cerca de 0,001 BNB de Gas. Quando estiver tudo pronto, clique em “Avançar”.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Prepare as carteiras: gere ou importe; a primeira cria e paga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Prepare as carteiras: gere ou importe; a primeira cria e paga</p></figcaption></figure>
 
 ### 3. Preencha as informações do token
 
@@ -64,7 +64,7 @@ Em “Informações do token”, preencha:
 
 Quando estiver tudo preenchido, “Avançar” fica clicável; se faltar imagem ou nome, o topo do assistente diz o que falta.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Preencha o token: logo, nome, símbolo, descrição, moeda de base e links sociais</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Preencha o token: logo, nome, símbolo, descrição, moeda de base e links sociais</p></figcaption></figure>
 
 ### 4. Configure o imposto (opcional)
 
@@ -79,7 +79,7 @@ Se você não precisa de imposto, pode pular. Para token com imposto, marque “
 
 A página mostra “Total atual: x%” em tempo real, e só deixa seguir quando dá 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>As quatro fatias do imposto precisam somar 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>As quatro fatias do imposto precisam somar 100%</p></figcaption></figure>
 
 ### 5. Ative o cofre (opcional)
 
@@ -87,7 +87,7 @@ Se você precisa configurar o imposto pelas regras de um cofre, marque “Ativar
 
 Ordem: escolha a fábrica de cofres (ou cole o endereço) → clique em “Ler parâmetros do cofre” → preencha os campos que o cofre pede → siga para o próximo passo. Se não precisa de cofre, deixe desmarcado.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>O cofre (Vault) é opcional e exige imposto ligado com moeda de base BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>O cofre (Vault) é opcional e exige imposto ligado com moeda de base BNB</p></figcaption></figure>
 
 ### 6. Configure as compras
 
@@ -101,7 +101,7 @@ Em “Configurar compras”, a página separa as carteiras em dois grupos, inter
 
 A primeira carteira cria o token e paga toda a taxa de serviço, e também pode participar das compras; as demais se dividem entre as compras do interno e do externo.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Configure as compras: valor linha por linha; a página soma as taxas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Configure as compras: valor linha por linha; a página soma as taxas</p></figcaption></figure>
 
 ### 7. Confira e crie
 
@@ -113,11 +113,11 @@ Em “Conferir e criar”, clique primeiro em **Conferir configuração**:
 
 Ao clicar em **Confirmar criação**, a página assina localmente e envia: taxa de serviço da plataforma, criação do token e compras de cada carteira entram juntas no bundle. Quando dá certo, aparece “x transações enviadas” e o endereço do contrato criado.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Confira e crie: confira a configuração e depois confirme a criação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Confira e crie: confira a configuração e depois confirme a criação</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Conferência aprovada: nada foi enviado nem cobrado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Conferência aprovada: nada foi enviado nem cobrado</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Criação concluída: endereço do token e etapas realizadas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Criação concluída: endereço do token e etapas realizadas</p></figcaption></figure>
 
 ## Resultado e cuidados
 

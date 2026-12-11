@@ -18,19 +18,19 @@ description: '여러 지갑 주소의 BNB 또는 BEP20 토큰을 원클릭으로
 
 [일괄 수거](https://gtokentool.com/collection?chainId=56)를 열고 토큰 주소를 비우면 네이티브 코인을 수거합니다. '수거 대상'에 목표 주소를 입력하고 '지갑당 이체량'을 비우면 Gas를 남기고 전액을 보냅니다.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-settings.png" alt=""><figcaption><p>토큰 주소, 수거 대상, 지갑당 수량</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>토큰 주소, 수거 대상, 지갑당 수량</p></figcaption></figure>
 
 ### 2. 원본 지갑 가져오기
 
 지갑마다 한 줄에 개인키를 입력하거나 쉼표/공백으로 구분합니다. 개인키는 페이지 메모리에서 로컬 서명에만 쓰이고 업로드·저장되지 않으며, 가져오면 인식된 지갑과 잔액이 나열됩니다.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-wallets.png" alt=""><figcaption><p>가져온 뒤 인식된 지갑과 잔액 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>가져온 뒤 인식된 지갑과 잔액 표시</p></figcaption></figure>
 
 ### 3. 수거 시작 및 지갑 확인
 
 목표 주소와 지갑 수를 확인하고 '수거 시작'을 누릅니다. 각 지갑이 Gas를 직접 부담하며 잔액이 부족한 지갑은 건너뛰고 이유를 설명합니다.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-submit.png" alt=""><figcaption><p>확인 후 수거 시작</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>확인 후 수거 시작</p></figcaption></figure>
 
 ## 결과와 주의사항
 

@@ -31,7 +31,7 @@ description: '렌트 회수 페이지의 지갑 일괄 가져오기 모드에서
 
 '지갑 일괄 가져오기' 탭인지 확인합니다. 제목은 여전히 '계정 닫기-렌트 회수'이고 부제는 유휴 계정을 일괄 닫아 렌트를 회수한다는 내용입니다.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="렌트 일괄 회수 양식"><figcaption><p>지갑 일괄 가져오기: 서비스 요금, 지갑 가져오기, 모든 계정 닫기</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="렌트 일괄 회수 양식"><figcaption><p>지갑 일괄 가져오기: 서비스 요금, 지갑 가져오기, 모든 계정 닫기</p></figcaption></figure>
 
 [렌트 회수](rent-withdrawal.md) 페이지에서 탭을 전환해 들어갈 수도 있습니다.
 
@@ -39,7 +39,7 @@ description: '렌트 회수 페이지의 지갑 일괄 가져오기 모드에서
 
 '지갑 가져오기'를 누르고 '로컬 지갑 도우미' 또는 '지갑 수동 가져오기'를 선택합니다. 수동 가져오기 시 행별로 개인키를 붙여 넣거나 파일을 업로드하며 시스템이 중복을 제거하고 '로컬 지갑 도우미에 함께 저장'을 체크할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="일괄 가져오기 팝업"><figcaption><p>지갑 가져오기 팝업(한 줄에 개인키 하나)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="일괄 가져오기 팝업"><figcaption><p>지갑 가져오기 팝업(한 줄에 개인키 하나)</p></figcaption></figure>
 
 {% hint style="warning" %}
 개인키는 로컬에서만 서명됩니다. 개인키가 관련된 기능을 쓴 뒤에는 지갑을 교체하는 것을 권장하며 번거롭다고 보안을 소홀히 하지 마세요.
@@ -61,7 +61,7 @@ description: '렌트 회수 페이지의 지갑 일괄 가져오기 모드에서
 
 집계(전체 계정 수, 수령 가능 SOL, 선택 수 등)를 확인하고 '회수'를 눌러 서명을 완료합니다. 완료 후 '지갑 새로고침'으로 상태를 확인합니다.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="일괄 지갑 목록"><figcaption><p>지갑 목록: 주소, 계정 수, 수령 가능 SOL, 상태</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="일괄 지갑 목록"><figcaption><p>지갑 목록: 주소, 계정 수, 수령 가능 SOL, 상태</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. 비어 있지 않은 계정을 닫으면 토큰/NFT가 소각되어 되돌릴 수 없습니다.

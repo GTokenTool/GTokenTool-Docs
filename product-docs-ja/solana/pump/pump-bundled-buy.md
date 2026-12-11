@@ -25,19 +25,19 @@ description: 複数のインポートウォレットで、同一の Jito Bundle 
 
 ページタイトルは「インポートウォレットの一括購入」です。**Connect** をクリックしてウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="インポートウォレット一括購入の未接続ページ全体"><figcaption><p>未接続時のページ全体：購入トークン、ウォレット一覧、加速チップ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="インポートウォレット一括購入の未接続ページ全体"><figcaption><p>未接続時のページ全体：購入トークン、ウォレット一覧、加速チップ</p></figcaption></figure>
 
 ### 2. 購入トークンを入力
 
 「01 購入トークン」で、「トークンアドレスを選択または入力」に従ってトークンを入力または選択します。
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="購入トークンの空入力"><figcaption><p>購入するトークンアドレスを選択または入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="購入トークンの空入力"><figcaption><p>購入するトークンアドレスを選択または入力</p></figcaption></figure>
 
 ### 3. （任意）指定アドレスへ購入
 
 「トークンを指定アドレスへ購入（任意）」のプレースホルダーには、購入した TOKEN を指定アドレスへ送り、未入力なら対応するアカウントへ購入するとあります。「現在のウォレット」ボタンも使えます（ページの案内に従ってください）。
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="指定アドレスへの購入は任意"><figcaption><p>受取アドレスは任意。未入力なら対応するインポートアカウントへ購入</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="指定アドレスへの購入は任意"><figcaption><p>受取アドレスは任意。未入力なら対応するインポートアカウントへ購入</p></figcaption></figure>
 
 ### 4. ウォレットをインポートして購入数量を入力
 
@@ -47,13 +47,13 @@ description: 複数のインポートウォレットで、同一の Jito Bundle 
 秘密鍵はローカル署名にのみ使われます。他人へ送らないでください。インポート後は「ウォレットを更新」で残高を確認してから、各行の購入数量を入力してください。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="一括購入ウォレット一覧の空状態"><figcaption><p>インポート後に各行の購入数量を入力。未インポート時は一覧が空</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="一括購入ウォレット一覧の空状態"><figcaption><p>インポート後に各行の購入数量を入力。未インポート時は一覧が空</p></figcaption></figure>
 
 ### 5. チップを設定して送信
 
 「03 加速チップ」でデフォルト / 高速 / 極速、またはカスタムチップを選択します。未接続時はボタンが **Connect** です。接続して購入総数量を確認したら、ページのボタンで送信し、ウォレットで確認します。Bundle がオンチェーンされなかった場合、ガイドによるとサービス料とチップは発生しません（このチュートリアルでは成功ハッシュのスクリーンショットは掲載していません）。
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="加速チップと費用 0.005 SOL"><figcaption><p>チップの段階を選択。費用は 0.005 SOL と表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="加速チップと費用 0.005 SOL"><figcaption><p>チップの段階を選択。費用は 0.005 SOL と表示</p></figcaption></figure>
 
 ## 結果と注意点
 

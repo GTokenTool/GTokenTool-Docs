@@ -22,13 +22,13 @@ STON.fi는 TON의 주요 AMM DEX 중 하나로 TON과 임의 Jetton으로 풀을
 
 STON.fi 공식 웹사이트 [https://app.ston.fi/pools](https://app.ston.fi/pools)를 열고 오른쪽 위 `Connect Wallet`을 눌러 지갑을 연결합니다.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 지갑 목록이 뜨면 Tonkeeper를 선택하고 지갑 확장 팝업에서 연결을 확인합니다.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ STON.fi 공식 웹사이트 [https://app.ston.fi/pools](https://app.ston.fi/pool
 
 페이지의 `Add liquidity`를 누르고 풀에 넣을 토큰을 선택합니다.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 토큰 컨트랙트 주소를 입력하고 추가할 토큰 수량을 정합니다.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 거래 확인
 

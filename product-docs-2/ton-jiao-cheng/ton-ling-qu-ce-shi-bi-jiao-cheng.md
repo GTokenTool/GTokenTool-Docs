@@ -18,7 +18,7 @@ TON trên testnet chỉ dùng để thử phát hành token, gửi hàng loạt 
 
 Nhấp vào địa chỉ nhận coin test: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot), nhấp 「`Gửi tin nhắn`」.
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Nhấp bắt đầu trong Telegram
 

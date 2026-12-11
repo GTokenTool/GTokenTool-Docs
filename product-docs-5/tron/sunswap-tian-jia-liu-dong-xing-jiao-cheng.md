@@ -8,33 +8,33 @@ Documentação oficial: [https://docs-zh.sun.io/GETSTART/Exchange/LiquidityPool/
 
 1. Clique em «Ganhar» → «Pools de liquidez» para abrir a página de pools e escolha «V3». Nela, clique em «Adicionar liquidez» ou no botão «Depositar» ao lado da pool na lista.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-20-17.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v3.png" alt=""><figcaption></figcaption></figure>
 
 2. Depois de clicar em «Adicionar liquidez» ou em «Depositar» na lista, você entra na página de depósito. O nível de taxa e a faixa de preço não são editáveis: basta informar a quantidade de um dos tokens e clicar em «Fornecer».
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-21-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. Confirme e assine para concluir a adição de liquidez. Após a assinatura, aparece o aviso «Liquidez adicionada». Se deu certo, a página de detalhes da posição passa a mostrar o valor e a quantidade de tokens atualizados.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-22-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-preview.png" alt=""><figcaption></figcaption></figure>
 
 ### V1/V2 <a href="#v1-v2" id="v1-v2"></a>
 
 1. Clique em «Ganhar» → «Pools de liquidez» para abrir a página de pools e escolha «V1» ou «V2». Nela, clique em «Adicionar liquidez» ou no botão «Depositar» ao lado da pool na lista.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-23-32.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v2.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-20.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v1.png" alt=""><figcaption></figcaption></figure>
 
 2. Escolha os dois tokens que vão formar a liquidez (no V1, um deles precisa ser TRX), informe a quantidade e clique em «Fornecer».
 
 > Obs.: a plataforma calcula a quantidade necessária do outro token pela cotação relativa do par naquela pool.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-58.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-amount.png" alt=""><figcaption></figcaption></figure>
 
 3. Na janela de confirmação, clique em «Confirmar fornecimento».
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-25-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-confirm.png" alt=""><figcaption></figcaption></figure>
 
 4. A página avisa que o depósito aguarda a confirmação da carteira; clique em «Aceitar» na janela de assinatura da TronLink.
 

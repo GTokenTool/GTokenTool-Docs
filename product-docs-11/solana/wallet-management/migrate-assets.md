@@ -23,7 +23,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](https://
 
 In alto a destra scegli **Solana Mainnet** e clicca "Connect" per collegare il portafoglio.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Migrazione con un solo portafoglio"><figcaption><p>Portafoglio di origine: singolo / multiplo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Migrazione con un solo portafoglio"><figcaption><p>Portafoglio di origine: singolo / multiplo</p></figcaption></figure>
 
 ### 2. Portafoglio singolo: seleziona gli asset e indica la destinazione
 
@@ -31,7 +31,7 @@ La modalità predefinita "Portafoglio singolo" analizza il portafoglio collegato
 
 Nel campo dell'indirizzo di destinazione inserisci quello di arrivo. In fondo trovi il riepilogo con numero di portafogli selezionati, numero di token e costo stimato.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Elenco dei token"><figcaption><p>Aggiorna l'elenco, spunta gli asset e attiva "Includi trasferimento SOL"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Elenco dei token"><figcaption><p>Aggiorna l'elenco, spunta gli asset e attiva "Includi trasferimento SOL"</p></figcaption></figure>
 
 ### 3. Più portafogli: importa e poi migra (facoltativo)
 
@@ -42,11 +42,11 @@ Passa a "Portafogli multipli" e clicca "Importa portafoglio". Puoi scegliere:
 
 Con l'importazione manuale incolli le chiavi private una per riga oppure carichi un file; i duplicati vengono eliminati. Puoi anche spuntare "Salva anche nell'assistente wallet locale".
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Modalità con più portafogli"><figcaption><p>Modalità multipla: importa i portafogli e migra in blocco</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Modalità con più portafogli"><figcaption><p>Modalità multipla: importa i portafogli e migra in blocco</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menu di importazione portafoglio"><figcaption><p>Menu: assistente wallet locale / importazione manuale</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menu di importazione portafoglio"><figcaption><p>Menu: assistente wallet locale / importazione manuale</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Finestra di importazione portafoglio"><figcaption><p>Importazione manuale: una chiave privata per riga, con caricamento file</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Finestra di importazione portafoglio"><figcaption><p>Importazione manuale: una chiave privata per riga, con caricamento file</p></figcaption></figure>
 
 {% hint style="warning" %}
 Le chiavi private servono solo in locale per firmare. Dopo un'operazione che le ha coinvolte conviene cambiare portafoglio; non incollare mai chiavi private in ambienti di cui non ti fidi.
@@ -56,7 +56,7 @@ Le chiavi private servono solo in locale per firmare. Dopo un'operazione che le 
 
 Verificati indirizzo di destinazione e asset selezionati, clicca il pulsante di migrazione e conferma la firma nel portafoglio. Le commissioni di rete effettive possono variare leggermente: fa fede il risultato on-chain.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Indirizzo di destinazione e costi"><figcaption><p>Destinazione, riepilogo e costi; dopo "Connect" si firma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Indirizzo di destinazione e costi"><figcaption><p>Destinazione, riepilogo e costi; dopo "Connect" si firma</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

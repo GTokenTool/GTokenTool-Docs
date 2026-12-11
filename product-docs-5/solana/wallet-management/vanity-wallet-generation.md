@@ -27,7 +27,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](htt
 
 Confirme o idioma no canto superior direito e a rede **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Página de geração de endereço vanity"><figcaption><p>Geração de endereço vanity (Base58, 58 caracteres)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Página de geração de endereço vanity"><figcaption><p>Geração de endereço vanity (Base58, 58 caracteres)</p></figcaption></figure>
 
 ### 2. Preencha prefixo, sufixo e opções
 
@@ -35,9 +35,9 @@ Confirme o idioma no canto superior direito e a rede **Solana Mainnet**.
 * **Diferenciar maiúsculas de minúsculas**: por padrão “não”; mude para “sim” se precisar da grafia exata.
 * **Threads**: 1 / 4 / 8 / 16, com padrão 1. Se a máquina aguentar, aumente para acelerar a busca.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Prefixo e sufixo"><figcaption><p>Preencha o prefixo e o sufixo do endereço vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Prefixo e sufixo"><figcaption><p>Preencha o prefixo e o sufixo do endereço vanity</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Ativar diferenciação de maiúsculas"><figcaption><p>Definir “diferenciar maiúsculas de minúsculas” como “sim”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Ativar diferenciação de maiúsculas"><figcaption><p>Definir “diferenciar maiúsculas de minúsculas” como “sim”</p></figcaption></figure>
 
 {% hint style="warning" %}
 Não use caracteres proibidos em Base58: `0`, `O`, `I` e `l`. Padrões longos podem demorar muito para aparecer.
@@ -47,7 +47,7 @@ Não use caracteres proibidos em Base58: `0`, `O`, `I` e `l`. Padrões longos po
 
 Clique em “Gerar”: a página mostra a quantidade já gerada, a velocidade, a dificuldade e a estimativa de tempo. Assim que o padrão for encontrado, **salve a chave privada na hora** e importe no Phantom ou em outra carteira. Para interromper, clique em “Parar”.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Gerar e parar"><figcaption><p>Threads e “Gerar / Parar”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Gerar e parar"><figcaption><p>Threads e “Gerar / Parar”</p></figcaption></figure>
 
 {% hint style="danger" %}
 A chave privada é o controle do ativo. Faça backup offline e não mande print em aplicativo de mensagem; se perder, não há como recuperar. Endereço vanity chama mais atenção e exige cuidado redobrado.

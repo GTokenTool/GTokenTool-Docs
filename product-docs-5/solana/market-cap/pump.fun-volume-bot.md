@@ -37,29 +37,29 @@ Com a ferramenta de negociação em lote do bot de valor de mercado da pump.fun,
 
 Abra a página do bot de valor de mercado da Pump.fun: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket). No canto superior direito, clique em conectar carteira e escolha a rede Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Informe o token da negociação em lote
 
 Busque o token pelo contrato e selecione o alvo.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Veja o preço atual do token no pool
 
 Com o token escolhido, role até o log no fim da tela para ver o preço atual do token no pool. “Limpar log” apaga as mensagens; se quiser conferir o preço de novo depois de limpar, clique em “Consultar pool”.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Importe as carteiras do lote
 
 Importe as carteiras e consulte os saldos; “Atualizar carteiras” atualiza os saldos e “Excluir tudo” remove todas. Marque as carteiras e clique em “Vender tudo” para vender de uma vez todo o token alvo que estiver nelas. O botão “Excluir” apaga uma carteira individualmente e “Vender” vende todo o token alvo daquela carteira. O ícone de atualizar ao lado do token atualiza o saldo daquele token na carteira.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Ajuste os parâmetros
 
@@ -105,15 +105,15 @@ Se clicar em parar e as threads não pararem, clique em parar mais algumas vezes
 
 **Parâmetros do modo subida:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **Parâmetros do modo queda:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **Parâmetros do modo girar volume:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Comece a negociar em lote
 

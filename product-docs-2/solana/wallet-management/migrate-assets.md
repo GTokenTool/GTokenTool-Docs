@@ -23,7 +23,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](ht
 
 Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」để kết nối ví.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Di chuyển tài sản một ví"><figcaption><p>Ví nguồn: một ví / nhiều ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Di chuyển tài sản một ví"><figcaption><p>Ví nguồn: một ví / nhiều ví</p></figcaption></figure>
 
 ### 2. Một ví: tích tài sản và điền địa chỉ nhận
 
@@ -31,7 +31,7 @@ Mặc định chế độ 「Một ví」sẽ quét ví đang kết nối. Có t
 
 Trong 「Nhập địa chỉ nhận」điền địa chỉ đích. Phần cuối trang tổng hợp số ví đã chọn, số token và phí dự kiến.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Danh sách token"><figcaption><p>Làm mới danh sách, tích tài sản và 「Bao gồm chuyển SOL」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Danh sách token"><figcaption><p>Làm mới danh sách, tích tài sản và 「Bao gồm chuyển SOL」</p></figcaption></figure>
 
 ### 3. Nhiều ví: nhập rồi mới di chuyển (tùy chọn)
 
@@ -42,11 +42,11 @@ Chuyển sang 「Nhiều ví」, bấm 「Nhập ví」, có thể chọn:
 
 Khi nhập thủ công, dán khóa riêng theo dòng hoặc tải tệp lên; hệ thống tự loại trùng. Cũng có thể tích 「Lưu đồng thời vào trợ lý ví cục bộ」.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Chế độ nhiều ví"><figcaption><p>Chế độ nhiều ví: nhập ví rồi di chuyển hàng loạt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Chế độ nhiều ví"><figcaption><p>Chế độ nhiều ví: nhập ví rồi di chuyển hàng loạt</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menu nhập ví"><figcaption><p>Menu nhập: trợ lý ví cục bộ / nhập ví thủ công</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menu nhập ví"><figcaption><p>Menu nhập: trợ lý ví cục bộ / nhập ví thủ công</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Hộp nhập ví"><figcaption><p>Nhập thủ công: mỗi dòng một khóa riêng, có thể tải tệp lên</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Hộp nhập ví"><figcaption><p>Nhập thủ công: mỗi dòng một khóa riêng, có thể tải tệp lên</p></figcaption></figure>
 
 {% hint style="warning" %}
 Khóa riêng chỉ dùng cục bộ để ký. Xong những thao tác có liên quan khóa riêng nên đổi sang ví khác; tuyệt đối không dán khóa riêng trong môi trường không tin cậy.
@@ -56,7 +56,7 @@ Khóa riêng chỉ dùng cục bộ để ký. Xong những thao tác có liên 
 
 Khi địa chỉ nhận và tài sản đã tích đều đúng, bấm nút di chuyển và xác nhận ký trong ví. Phí mạng thực tế có thể lệch chút ít, lấy theo kết quả on-chain.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Địa chỉ nhận và phí"><figcaption><p>Địa chỉ nhận, tổng hợp và phí; ký sau khi Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Địa chỉ nhận và phí"><figcaption><p>Địa chỉ nhận, tổng hợp và phí; ký sau khi Connect</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

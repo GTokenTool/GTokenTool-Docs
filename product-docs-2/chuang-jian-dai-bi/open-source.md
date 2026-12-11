@@ -20,21 +20,21 @@ description: "Trang chính G TOKEN: https://www.gtokentool.com"
 
 #### Điền hợp đồng của bạn và chọn tham số như hình dưới.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Sao chép mã nguồn ở bảng tham số công khai và tham số constructor tương ứng vào mã nguồn; muốn bỏ quảng cáo thì xóa địa chỉ website nền tảng ở đầu mã hợp đồng.
 
 #### Lưu ý: nền tảng này không cần tham số constructor để công khai; nếu trình duyệt khối tự sinh ra thì hãy xóa trống.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Optimization chọn 'yes' để bật tối ưu.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Thiết lập xong, nhấp `Verify and Publish` ở dưới là hoàn tất công khai.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

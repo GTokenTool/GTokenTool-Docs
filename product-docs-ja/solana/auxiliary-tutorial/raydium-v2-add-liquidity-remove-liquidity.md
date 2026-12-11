@@ -23,17 +23,17 @@ description: Raydium 旧版（V2 / AMM）公式画面で流動性を作成・削
 
 1. Market ID を用意したうえで Raydium の流動性ページを開きます（公式ドメインと入口は変更される場合があるため、[raydium.io](https://raydium.io) の現在のナビゲーションを基準にしてください。旧ドキュメントでは `v2.raydium.io/pools` がよく使われました）。Market ID を保存し忘れた場合は、Solana エクスプローラーで作成時のハッシュを検索し、取引詳細から探せます。
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. ウォレットを接続 → プールを作成 → OpenBook マーケット ID を入力。
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. 両側の数量と開始時刻を設定 → 初期化を確認。通常、ウォレットで**複数回**の取引承認が必要です。署名漏れがあると失敗します。
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. AMM / プール ID を保存します。開始時刻前は、画面にポジションが表示されない場合があります。
 
@@ -41,13 +41,13 @@ description: Raydium 旧版（V2 / AMM）公式画面で流動性を作成・削
 
 1. Raydium の「Liquidity / Portfolio」で自分のポジションを探します。
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. 削除を選び、LP 数量または比率（MAX で全量）を入力 → ウォレットで確認。
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 GTokenTool の [流動性の削除](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)（サービス料 **0.005 SOL**）も使えます。
 

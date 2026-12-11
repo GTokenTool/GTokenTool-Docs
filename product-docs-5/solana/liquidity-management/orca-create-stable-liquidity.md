@@ -22,7 +22,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool
 
 No canto superior direito, confirme o idioma e a rede **Solana Mainnet** e clique em “Connect” para conectar a carteira que tem os tokens.
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca vazio"><figcaption><p>Criação de pool · Orca (taxa: 0.08 SOL por pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca vazio"><figcaption><p>Criação de pool · Orca (taxa: 0.08 SOL por pool)</p></figcaption></figure>
 
 ### 2. Escolha a aba “Orca”
 

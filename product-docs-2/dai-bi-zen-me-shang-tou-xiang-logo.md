@@ -20,7 +20,7 @@ Vì vậy, muốn token hiển thị logo thì phải nộp riêng cho từng n�
 
 Ave cho nộp logo, thông tin coin và liên kết mạng xã hội cùng một lần; hiện tại cứ trả phí là làm được.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Logo hiển thị trên Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Logo hiển thị trên Ave</p></figcaption></figure>
 
 | Hạng mục | Mô tả |
 | --- | --- |
@@ -36,7 +36,7 @@ Ave cho nộp logo, thông tin coin và liên kết mạng xã hội cùng một
 
 Logo trên ví TP phải nộp qua trang GitHub chính thức của họ, theo đúng quy trình của họ, không phải trả tiền là xong. Cách nộp cụ thể xem tài liệu này: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo trên ví TP</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo trên ví TP</p></figcaption></figure>
 
 | Hạng mục | Mô tả |
 | --- | --- |
@@ -54,7 +54,7 @@ Logo trên ví TP phải nộp qua trang GitHub chính thức của họ, theo �
 
 Liên kết nộp: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Ảnh đại diện trên BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Ảnh đại diện trên BK</p></figcaption></figure>
 
 | Hạng mục | Mô tả |
 | --- | --- |
@@ -83,7 +83,7 @@ Liên kết nộp: [https://business.bitkeep.com/](https://business.bitkeep.com/
 
 Logo trên trình duyệt khối là biểu tượng của token khi nộp trên trình duyệt của chuỗi tương ứng. Ví dụ đã phát hành token trên BNB Chain thì nộp logo, website và thông tin trên trình duyệt BNB Chain.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>Trang token trên trình duyệt khối</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>Trang token trên trình duyệt khối</p></figcaption></figure>
 
 | Hạng mục | Mô tả |
 | --- | --- |
@@ -98,7 +98,7 @@ Logo trên trình duyệt khối là biểu tượng của token khi nộp trên
 
 CoinMarketCap (viết tắt CMC) và CoinGecko (viết tắt CG) là những nền tảng tổng hợp dữ liệu nổi tiếng trong giới crypto. Token được CMC và CG niêm yết thường cho thấy dự án có mức độ công nhận nhất định, có lợi cho việc marketing dự án.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Trang token trên CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Trang token trên CoinMarketCap</p></figcaption></figure>
 
 | Hạng mục | Mô tả |
 | --- | --- |

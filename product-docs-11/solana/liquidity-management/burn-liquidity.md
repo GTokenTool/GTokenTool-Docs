@@ -25,7 +25,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken](https://s
 
 Verifica lingua e **Solana Mainnet**, poi clicca "Connect".
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Modulo Brucia liquidità vuoto"><figcaption><p>Brucia liquidità (non connesso / commissione 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Modulo Brucia liquidità vuoto"><figcaption><p>Brucia liquidità (non connesso / commissione 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Inserisci il token e scegli quotazione e tipo di pool
 

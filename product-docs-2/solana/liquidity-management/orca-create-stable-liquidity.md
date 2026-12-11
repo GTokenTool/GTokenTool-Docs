@@ -22,7 +22,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](ht
 
 Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Orca (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Orca (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
 ### 2. Chọn tab nền tảng 「Orca」
 

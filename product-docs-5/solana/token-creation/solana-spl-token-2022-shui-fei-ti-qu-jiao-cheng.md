@@ -21,7 +21,7 @@ Confirme duas coisas antes de começar:
 
 Abra «Retirada de taxas», escolha um token Token-2022 na lista de tokens da carteira ou cole o endereço direto. A página lê o mint on-chain e verifica se ele tem a configuração de taxa de transferência.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Informar o token Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Informar o token Token-2022</p></figcaption></figure>
 
 ### 2. Conecte a carteira que detém a autoridade de retirada
 

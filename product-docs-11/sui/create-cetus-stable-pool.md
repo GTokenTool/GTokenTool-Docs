@@ -26,32 +26,32 @@ Crea liquidità: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPoo
 
 In alto a destra controlla che la rete sia "Mainnet" e clicca "Collega portafoglio"; meglio usare Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Scegli token base e token di quotazione
 
 * **Token base**: il token che hai emesso o che vuoi mettere nel pool (si sceglie tra quelli del portafoglio collegato);
 * **Token di quotazione**: apri il menu e scegli SUI, USDC o USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Scelta della coppia di token"><figcaption><p>Coppia: token base e token di quotazione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Scelta della coppia di token"><figcaption><p>Coppia: token base e token di quotazione</p></figcaption></figure>
 
 ### 3. Imposta il prezzo iniziale
 
 Il "Prezzo di apertura" indica quanti token di quotazione vale 1 token base: se scrivi `0,001`, un token base viene prezzato 0,001 token di quotazione.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Impostazione del prezzo iniziale"><figcaption><p>Prezzo di apertura: token di quotazione per 1 token base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Impostazione del prezzo iniziale"><figcaption><p>Prezzo di apertura: token di quotazione per 1 token base</p></figcaption></figure>
 
 ### 4. Inserisci la quantità da depositare
 
 Scrivi la quantità di token di quotazione: quella di token base viene calcolata in automatico sul prezzo iniziale. Puoi anche usare le scorciatoie 20% / 50% / 80% / 100%.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Quantità da depositare"><figcaption><p>Deposito: scrivi la quantità di quotazione, quella base si calcola da sola</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Quantità da depositare"><figcaption><p>Deposito: scrivi la quantità di quotazione, quella base si calcola da sola</p></figcaption></figure>
 
 ### 5. Clicca "Crea" e firma
 
 Ricontrolla coppia, prezzo iniziale, quantità e il "Costo 1 SUI" mostrato in pagina, clicca il pulsante di creazione e conferma nel portafoglio pagando il costo di creazione del pool.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Creazione e costi"><figcaption><p>Controlla il costo di 1 SUI, clicca il pulsante e firma nel portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Creazione e costi"><figcaption><p>Controlla il costo di 1 SUI, clicca il pulsante e firma nel portafoglio</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

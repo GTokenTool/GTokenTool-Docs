@@ -23,11 +23,11 @@ Quy trình tạo về cơ bản giống [Tạo staking đào coin](create-mining
 
 Mở [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), kết nối ví và chọn mạng.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Điền tham số staking NFT đào coin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Điền tham số staking NFT đào coin</p></figcaption></figure>
 
 ### 2. Điền tham số đào coin
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Điền hợp đồng NFT, token thưởng và thưởng mỗi ngày</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Điền hợp đồng NFT, token thưởng và thưởng mỗi ngày</p></figcaption></figure>
 
 * **Thời gian bắt đầu**: đến giờ này mới bắt đầu tính lãi.
 * **Thời gian đào (ngày)**: pool chạy bao nhiêu ngày.
@@ -38,7 +38,7 @@ Mở [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.co
 
 ### 3. Các giới hạn tùy chọn
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Đặt thời gian khóa, hạn mức mỗi địa chỉ và các giới hạn tùy chọn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Đặt thời gian khóa, hạn mức mỗi địa chỉ và các giới hạn tùy chọn</p></figcaption></figure>
 
 Bật công tắc tương ứng rồi đặt được:
 
@@ -52,7 +52,7 @@ Trang tự tính tổng số thưởng theo thời gian thực; trước khi g�
 
 Kiểm tra tham số rồi nhấp `Xác nhận tạo staking NFT`, approve token thưởng và trả phí triển khai cùng Gas trong ví. Triển khai xong, pool xuất hiện ngay trong [Danh sách staking NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Kiểm tra phí rồi xác nhận tạo staking NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Kiểm tra phí rồi xác nhận tạo staking NFT</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

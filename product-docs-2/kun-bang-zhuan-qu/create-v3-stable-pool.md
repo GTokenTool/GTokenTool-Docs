@@ -24,9 +24,9 @@ Vào [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.c
 
 Kết nối thành công, góc phải trên hiển thị địa chỉ ví.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>Trang tạo pool ổn định V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>Trang tạo pool ổn định V3</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Kết nối ví: chọn ví trình duyệt và chuyển sang BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Kết nối ví: chọn ví trình duyệt và chuyển sang BNB Chain</p></figcaption></figure>
 
 ### 2. Chọn coin bể gốc
 
@@ -34,7 +34,7 @@ Kết nối thành công, góc phải trên hiển thị địa chỉ ví.
 
 Coin bể gốc là stablecoin phía bên kia pool; giá điền sau đó tính theo coin này.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Chọn sàn và coin bể gốc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Chọn sàn và coin bể gốc</p></figcaption></figure>
 
 ### 3. Nhập địa chỉ token dự án
 
@@ -44,7 +44,7 @@ Coin bể gốc là stablecoin phía bên kia pool; giá điền sau đó tính 
 Pool ổn định chỉ hỗ trợ token chuẩn. Token có thuế, trừ phí chuyển khoản hoặc cơ chế khác hãy tạo pool thanh khoản V2, không dùng pool ổn định.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Nhập địa chỉ token dự án, xác nhận ký hiệu, độ chính xác và số dư</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Nhập địa chỉ token dự án, xác nhận ký hiệu, độ chính xác và số dư</p></figcaption></figure>
 
 ### 4. Điền giá giao dịch và số lượng thêm pool
 
@@ -53,7 +53,7 @@ Pool ổn định chỉ hỗ trợ token chuẩn. Token có thuế, trừ phí c
 
 Trang đặt thanh khoản chỉ ở phía token dự án theo mức phí 0.01%: token dự án là token0 thì dải mở trên giá hiện tại, là token1 thì mở dưới giá hiện tại. Trước khi điền giá, xác nhận thứ tự token dự án và coin bể gốc để tránh mở ngược dải.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Chọn coin bể gốc, điền địa chỉ token, giá và số lượng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Chọn coin bể gốc, điền địa chỉ token, giá và số lượng</p></figcaption></figure>
 
 ### 5. Nhấp 「Thêm pool ngay」
 
@@ -61,7 +61,7 @@ Xác nhận 「Phí: 0.02 BNB」và số lượng, rồi nhấp 「Thêm pool ng
 
 Lần đầu dùng token này cần approve cho route tạo pool; ví sẽ hiện hai lần xác nhận: **approve** và **tạo pool**. Thành công thì trang hiển thị 「Tạo pool thành công」và mã giao dịch.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Tạo pool thành công: hiển thị mã giao dịch</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Tạo pool thành công: hiển thị mã giao dịch</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

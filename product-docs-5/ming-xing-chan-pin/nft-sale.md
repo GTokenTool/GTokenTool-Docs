@@ -22,11 +22,11 @@ Se o que você quer é só uma coleção para cunhar quando quiser, sem preço n
 
 Abra [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) e conecte a carteira. A página verifica se a rede atual tem a fábrica de vendas de NFT implantada.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Preencha os parâmetros da venda de NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Preencha os parâmetros da venda de NFT</p></figcaption></figure>
 
 ### 2. Preencha as informações básicas
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Informe o nome da venda, o contrato do NFT e a moeda de pagamento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Informe o nome da venda, o contrato do NFT e a moeda de pagamento</p></figcaption></figure>
 
 * **Nome da venda**: por exemplo `G Token Pass`.
 * **Símbolo da venda**: por exemplo `GTP`.
@@ -34,14 +34,14 @@ Abra [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Preencha os materiais de exibição
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Envie a capa e os materiais de exibição</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Envie a capa e os materiais de exibição</p></figcaption></figure>
 
 * **Imagem do NFT**: a imagem mostrada na página de cunhagem, por upload ou link.
 * **Link do grupo**: o link do grupo no Telegram, por exemplo `https://t.me/gtoken`, exibido para quem participa.
 
 ### 4. Defina as regras da venda
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Defina preço, limites de compra e datas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Defina preço, limites de compra e datas</p></figcaption></figure>
 
 * **Preço de cunhagem**: quanto o usuário paga por NFT.
 * **Moeda de pagamento**: as moedas usuais da rede ou o endereço de um ERC-20 informado manualmente.
@@ -62,7 +62,7 @@ Na parte de baixo da página aparecem:
 
 Depois de conferir, clique em `criar venda de NFT` e pague a taxa e o Gas na carteira. Criada a venda, a página mostra o endereço do contrato.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Confira as taxas e crie a venda</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Confira as taxas e crie a venda</p></figcaption></figure>
 
 ## Resultado e cuidados
 

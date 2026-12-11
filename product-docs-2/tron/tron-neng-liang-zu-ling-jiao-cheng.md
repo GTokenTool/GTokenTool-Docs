@@ -19,7 +19,7 @@ Mở trang: [https://tron.gtokentool.com/energy](https://tron.gtokentool.com/ene
 
 Trang hiển thị giá năng lượng thị trường hiện tại, khối lượng đặt tối thiểu/tối đa và các thời hạn được hỗ trợ.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Đơn thuê năng lượng"><figcaption><p>Điền lượng thuê và thời hạn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Đơn thuê năng lượng"><figcaption><p>Điền lượng thuê và thời hạn</p></figcaption></figure>
 
 ### 2. Kết nối ví
 
@@ -39,7 +39,7 @@ Thời hạn hỗ trợ 15 phút, 1 giờ, 3 giờ và 1 ngày. Thuê lâu hơn 
 
 Ví dụ: thuê 100,000 năng lượng trong 1 giờ, báo giá khoảng **8.75 TRX**, dự kiến hoàn thành 3 giao dịch TRC-20 thông thường.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Báo giá năng lượng"><figcaption><p>Thông tin đơn, số tiền phải trả và số lần chuyển dự kiến</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Báo giá năng lượng"><figcaption><p>Thông tin đơn, số tiền phải trả và số lần chuyển dự kiến</p></figcaption></figure>
 
 ### 6. Thanh toán và xác nhận nhận năng lượng
 

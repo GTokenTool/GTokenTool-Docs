@@ -18,19 +18,19 @@ description: Raccogli in un clic BNB o token BEP20 da più portafogli su un unic
 
 Apri [Raccolta in blocco](https://gtokentool.com/collection?chainId=56): con l'indirizzo del token vuoto si raccoglie la moneta nativa; inserisci l'indirizzo di destinazione in "Raccogli verso" e, se lasci vuoto "Quanto trasferire da ogni portafoglio", viene trasferito tutto lasciando il necessario per il gas.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-settings.png" alt=""><figcaption><p>Indirizzo del token, destinazione della raccolta e quantità per portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Indirizzo del token, destinazione della raccolta e quantità per portafoglio</p></figcaption></figure>
 
 ### 2. Importa i portafogli di origine
 
 Una chiave privata per portafoglio, oppure separate da virgola o spazio. Le chiavi private restano solo nella memoria della pagina per la firma locale, non vengono caricate né salvate su disco; dopo l'importazione compaiono i portafogli riconosciuti e i saldi.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-wallets.png" alt=""><figcaption><p>Dopo l'importazione compaiono i portafogli riconosciuti con i saldi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Dopo l'importazione compaiono i portafogli riconosciuti con i saldi</p></figcaption></figure>
 
 ### 3. Avvia la raccolta e conferma nel portafoglio
 
 Controlla indirizzo di destinazione e numero di portafogli, poi clicca "Avvia la raccolta"; ogni portafoglio paga il proprio gas, e quelli con saldo insufficiente vengono saltati con il motivo indicato.
 
-<figure><img src="../.gitbook/assets/en-batch2-col-submit.png" alt=""><figcaption><p>Controlla e avvia la raccolta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Controlla e avvia la raccolta</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

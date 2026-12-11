@@ -18,7 +18,7 @@ Tonkeeper は TON エコシステムで最もよく使われるウォレット�
 
 上記のストアリンクを開き、「Chrome に追加」をクリックします。
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 ダイアログが表示されるので、「拡張機能を追加」をクリックします。
 

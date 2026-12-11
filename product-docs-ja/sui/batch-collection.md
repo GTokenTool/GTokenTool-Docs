@@ -27,7 +27,7 @@ GTokenTool 一括配布の「多対 1」モードは、**複数ウォレット**
 
 右上でネットワークが「メインネット」であることを確認します。右側の「本モジュール」から他のモードを切り替えて入ることもできます。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンを選び、回収先アドレスを入力
 
@@ -35,19 +35,19 @@ GTokenTool 一括配布の「多対 1」モードは、**複数ウォレット**
 * **回収先アドレス**：すべてのウォレットの回収資産がここへ送られます。
 * **各ウォレットの回収数量**：未入力なら全額。空欄時、ネイティブ SUI は先に Gas が差し引かれます。
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="回収設定"><figcaption><p>回収設定：トークン、受取アドレス、各ウォレットの数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="回収設定"><figcaption><p>回収設定：トークン、受取アドレス、各ウォレットの数量</p></figcaption></figure>
 
 ### 3. サービス料を確認
 
 サービス料は移行元ウォレットごとに課金され（0.1 SUI / 個）、そのウォレットの回収取引と一緒に支払われます。ページに推定サービス料合計が表示され、残高不足・スキップ・失敗のウォレットには課金されません。
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="サービス料"><figcaption><p>サービス料：0.1 SUI / 移行元ウォレット</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="サービス料"><figcaption><p>サービス料：0.1 SUI / 移行元ウォレット</p></figcaption></figure>
 
 ### 4. 移行元ウォレットをインポート
 
 「移行元ウォレットをインポート」に 1 行に 1 つの秘密鍵を貼り付けるか、ファイルをアップロードします。`suiprivkey…`、Base64、Hex 形式に対応します。秘密鍵はローカルメモリ内の署名にのみ使われ、アップロードやブラウザストレージへの保存は行われません。
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="移行元ウォレットをインポート"><figcaption><p>移行元ウォレットをインポート：秘密鍵はローカル署名のみ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="移行元ウォレットをインポート"><figcaption><p>移行元ウォレットをインポート：秘密鍵はローカル署名のみ</p></figcaption></figure>
 
 ### 5. 回収を開始
 

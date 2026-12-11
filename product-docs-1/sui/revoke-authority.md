@@ -26,7 +26,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 '권한 포기' 기능이 내장
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. Sui Wallet(Slush) 사용을 권장합니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 검색 또는 선택
 
@@ -43,7 +43,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 '권한 포기' 기능이 내장
 
 필요에 따라 체크하고 확인한 뒤 '선택 권한 포기'를 누릅니다. 페이지에 '이 작업은 되돌릴 수 없으니 더 이상 필요하지 않은 권한만 포기하세요'가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
 
 ### 4. 지갑에서 확인
 

@@ -23,19 +23,19 @@ description: '브라우저 로컬에서 TON V4R2 지갑 주소와 개인키를 �
 
 페이지는 지갑 연결이 필요 없고 수량만 입력하면 생성됩니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="지갑 생성기"><figcaption><p>지갑 생성기 입구</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="지갑 생성기"><figcaption><p>지갑 생성기 입구</p></figcaption></figure>
 
 ### 2. 생성 수량 입력
 
 '수량 입력'에 생성할 지갑 수를 입력합니다. 500 상한이 없으며 수량이 클수록 시간이 오래 걸립니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="생성 수량 입력"><figcaption><p>입력란에 수량 입력(빨간 상자)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="생성 수량 입력"><figcaption><p>입력란에 수량 입력(빨간 상자)</p></figcaption></figure>
 
 ### 3. '지갑 생성' 클릭
 
 '지갑 생성'을 누르면 '생성 중 x / 전체'와 진행률 막대가 표시되고 표는 25개마다 갱신됩니다. 생성 중 언제든 '중지'를 누를 수 있고 이미 생성된 지갑은 유지됩니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="생성 진행률"><figcaption><p>빨간 상자: 진행률과 '중지' 버튼, 아래는 생성된 지갑</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="생성 진행률"><figcaption><p>빨간 상자: 진행률과 '중지' 버튼, 아래는 생성된 지갑</p></figcaption></figure>
 
 완료 후 표에 각 지갑의 주소와 개인키(니모닉)가 나열되며 다음 단계에서 Excel로 내보냅니다.
 
@@ -45,7 +45,7 @@ description: '브라우저 로컬에서 TON V4R2 지갑 주소와 개인키를 �
 
 다음 배치를 생성하려면 먼저 현재 배치를 내보내세요. 새 배치는 현재 표를 교체하고 누적되지 않습니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Excel 내보내기"><figcaption><p>빨간 상자: 생성 완료 후 'Excel 내보내기'</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Excel 내보내기"><figcaption><p>빨간 상자: 생성 완료 후 'Excel 내보내기'</p></figcaption></figure>
 
 ## 결과와 주의사항
 

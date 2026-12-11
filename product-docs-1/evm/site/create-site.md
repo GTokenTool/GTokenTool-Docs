@@ -22,7 +22,7 @@ description: '공식 웹사이트 생성: 프로젝트 정보 입력, 템플릿 
 
 게시 페이지를 열고 지갑을 연결합니다. 오른쪽 위에 지갑 주소가 표시되고 '귀속 지갑'에도 이 주소가 표시되며 이후 모든 저장과 게시에 이 지갑으로 서명합니다.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>왼쪽에 정보 입력, 오른쪽에 실시간 미리보기</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>왼쪽에 정보 입력, 오른쪽에 실시간 미리보기</p></figcaption></figure>
 
 ### 2. 프로젝트 정보 입력
 
@@ -32,7 +32,7 @@ description: '공식 웹사이트 생성: 프로젝트 정보 입력, 템플릿 
 
 '템플릿'에서 하나를 누르고 '테마'에서 색상을 고릅니다. 오른쪽 품질 검사 목록이 템플릿, 문구, 프로젝트 이름, 컴플라이언스, SEO를 함께 검사합니다.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3가지 템플릿, 3가지 테마, 클릭으로 전환</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3가지 템플릿, 3가지 테마, 클릭으로 전환</p></figcaption></figure>
 
 ### 4. 문구, SEO, 연락처 미세 조정
 
@@ -44,7 +44,7 @@ description: '공식 웹사이트 생성: 프로젝트 정보 입력, 템플릿 
 
 '웹사이트 게시'(또는 먼저 '초안 저장')를 누르고 지갑에서 서명합니다. 품질 검사가 모두 통과했을 때 게시하는 것을 권장하며 게시 후 주소는 `{접두사}.gtokensite.com`입니다.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>서브도메인, 사용자 정의 도메인, 게시 버튼</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>서브도메인, 사용자 정의 도메인, 게시 버튼</p></figcaption></figure>
 
 ## 결과와 주의사항
 

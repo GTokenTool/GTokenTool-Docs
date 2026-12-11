@@ -19,7 +19,7 @@ Abra: [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com/wallet)
 
 A página não pede conexão de carteira; basta informar a quantidade.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Geração de carteiras em lote"><figcaption><p>Geração de carteiras em lote</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Geração de carteiras em lote"><figcaption><p>Geração de carteiras em lote</p></figcaption></figure>
 
 ### 2. Informe a quantidade
 
@@ -29,7 +29,7 @@ Em «Quantidade de carteiras», digite quantas quer gerar, sem limite por vez.
 
 Clique em «Gerar»: os pares de chaves são criados na página com números aleatórios locais, pelo mesmo caminho secp256k1 da TronWeb, e não vão para servidor nenhum. Durante o processo aparecem «Gerando… x / total» e uma barra de progresso; com muitos números, dá para clicar em «Parar» a qualquer momento e as carteiras já geradas ficam. No fim, a tabela lista endereço e chave privada de cada carteira.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Resultado da geração"><figcaption><p>Resultado da geração (chaves privadas borradas na captura)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Resultado da geração"><figcaption><p>Resultado da geração (chaves privadas borradas na captura)</p></figcaption></figure>
 
 ### 4. Exporte ou copie
 

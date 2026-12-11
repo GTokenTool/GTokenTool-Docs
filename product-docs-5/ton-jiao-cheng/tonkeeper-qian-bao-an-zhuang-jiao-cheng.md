@@ -18,7 +18,7 @@ A Tonkeeper é uma das carteiras mais usadas do ecossistema TON e existe como ex
 
 Abra o link da loja acima e clique em «Adicionar ao Chrome».
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Aparece um aviso; clique em «Adicionar extensão».
 

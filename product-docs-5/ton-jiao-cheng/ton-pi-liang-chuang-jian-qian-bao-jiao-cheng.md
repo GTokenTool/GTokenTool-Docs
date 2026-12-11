@@ -23,19 +23,19 @@ Abra: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.com/send?ta
 
 A página não pede conexão de carteira; basta informar a quantidade.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Gerador de carteiras"><figcaption><p>Entrada do gerador de carteiras</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Gerador de carteiras"><figcaption><p>Entrada do gerador de carteiras</p></figcaption></figure>
 
 ### 2. Informe a quantidade
 
 Em «Informe a quantidade», digite quantas carteiras quer gerar. Não há o limite de 500; quanto maior o número, mais demora.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Quantidade a gerar"><figcaption><p>Digite a quantidade no campo (destacado)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Quantidade a gerar"><figcaption><p>Digite a quantidade no campo (destacado)</p></figcaption></figure>
 
 ### 3. Clique em gerar carteiras
 
 Ao clicar em «Gerar carteiras», a página mostra «Gerando x / total» e uma barra de progresso, com a tabela se atualizando a cada 25 carteiras. Dá para clicar em «Parar» quando quiser, e as carteiras já geradas ficam.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Progresso da geração"><figcaption><p>Em destaque: progresso e botão «Parar»; abaixo, as carteiras geradas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Progresso da geração"><figcaption><p>Em destaque: progresso e botão «Parar»; abaixo, as carteiras geradas</p></figcaption></figure>
 
 No fim, a tabela lista endereço e chave privada (frase de recuperação) de cada carteira; o próximo passo é exportar o Excel.
 
@@ -45,7 +45,7 @@ Clique em «Exportar Excel» para baixar todas as carteiras geradas. O arquivo c
 
 Se for gerar outro lote, exporte o atual antes: o novo substitui a tabela em vez de acumular.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Exportação em Excel"><figcaption><p>Em destaque: clique em «Exportar Excel» ao terminar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Exportação em Excel"><figcaption><p>Em destaque: clique em «Exportar Excel» ao terminar</p></figcaption></figure>
 
 ## Resultado e cuidados
 

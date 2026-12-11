@@ -20,47 +20,47 @@ PancakeSwap là DEX phổ biến nhất trên BSC. Bài này theo quy trình chu
 
 Truy cập PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc), nhấp góc phải trên để kết nối ví.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Mở PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Mở PancakeSwap</p></figcaption></figure>
 
 Chọn MetaMask và xác nhận trong ví.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Chọn ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Chọn ví</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Kết nối thành công</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Kết nối thành công</p></figcaption></figure>
 
 ### 2. Mở trang thanh khoản và chọn V2
 
 Trong menu tìm 「Earn」→「Farm / Liquidity」, hoặc mở thẳng [trang vị thế thanh khoản](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Vào thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Vào thanh khoản</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Trang vị thế thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Trang vị thế thanh khoản</p></figcaption></figure>
 
 Nhấp 「Thêm thanh khoản」.
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Thêm thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Thêm thanh khoản</p></figcaption></figure>
 
 ### 3. Chọn cặp giao dịch
 
 Chọn hai token: thường bên trái chọn BNB hoặc USDT, bên phải chọn token của bạn.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Chọn cặp giao dịch</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Chọn cặp giao dịch</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Tìm token của bạn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Tìm token của bạn</p></figcaption></figure>
 
 Chọn xong cặp, nhớ chọn 「Thêm thanh khoản V2」. V3 chỉ phù hợp token chuẩn; token có cơ chế phải thêm V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Chọn V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Chọn V2</p></figcaption></figure>
 
 ### 4. Nhập số lượng, approve và thêm
 
 Điền số lượng hai bên theo kế hoạch. Tỷ lệ hai số lượng chính là giá khởi điểm: ví dụ 1000 USDT + 1000 token nghĩa là giá lên sàn 1U.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Nhập số lượng hai bên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Nhập số lượng hai bên</p></figcaption></figure>
 
 Lần lượt approve USDT và token của bạn.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Approve token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Approve token</p></figcaption></figure>
 
 Approve thành công thì nhấp 「Thêm」và xác nhận trong ví. Xong quay lại trang thanh khoản là thấy thông tin pool.
 
@@ -70,25 +70,25 @@ Approve thành công thì nhấp 「Thêm」và xác nhận trong ví. Xong quay
 
 Tìm vị thế của bạn trên trang thanh khoản, nhấp 「Quản lý cặp này」.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Quản lý vị thế</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Quản lý vị thế</p></figcaption></figure>
 
 Nhấp 「Rút」.
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Rút thanh khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Rút thanh khoản</p></figcaption></figure>
 
 Chọn tỷ lệ rút: 50% rút một nửa, `Tối đa` rút 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Chọn tỷ lệ rút</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Chọn tỷ lệ rút</p></figcaption></figure>
 
 Nhấp approve và phê duyệt trong ví.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Approve</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Approve</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 
 Nhấp 「Rút」, xác nhận từng bước để rút thanh khoản. Về trang thanh khoản, vị thế sẽ biến mất.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Chờ lên chuỗi</p></figcaption></figure>
 

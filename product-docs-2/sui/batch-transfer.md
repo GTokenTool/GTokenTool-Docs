@@ -26,13 +26,13 @@ Chuyển khoản hàng loạt: [https://sui.gtokentool.com/zh-CN/batchTool/batch
 
 Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」rồi nhấp 「Kết nối ví」. Khối 「Module này」bên phải trang cho phép chuyển giữa bốn chế độ, hiện tại là 「Một gửi nhiều」.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Chọn token cần gửi
 
 Trong 「Đối tượng airdrop」nhấp vào token, chọn SUI hoặc token cụ thể cần gửi; bên phải sẽ hiển thị kiểu token, độ chính xác và số dư ví.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Chọn token airdrop"><figcaption><p>Đối tượng airdrop: chọn token và xem số dư</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Chọn token airdrop"><figcaption><p>Đối tượng airdrop: chọn token và xem số dư</p></figcaption></figure>
 
 ### 3. Điền địa chỉ nhận
 
@@ -42,7 +42,7 @@ Trong 「Địa chỉ nhận」điền địa chỉ và số lượng theo từn
 * **Dán trực tiếp**: mỗi dòng một địa chỉ, hoặc cách nhau bằng dấu phẩy / dấu cách;
 * Nếu chỉ điền địa chỉ, có thể dùng 「Số lượng đồng nhất」ở bên phải để điền bổ sung một lần.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Điền địa chỉ nhận"><figcaption><p>Địa chỉ nhận: tải tệp lên hoặc điền địa chỉ và số lượng theo dòng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Điền địa chỉ nhận"><figcaption><p>Địa chỉ nhận: tải tệp lên hoặc điền địa chỉ và số lượng theo dòng</p></figcaption></figure>
 
 ### 4. Đặt số lượng
 
@@ -51,13 +51,13 @@ Trong khu 「Số lượng」chọn 「Số lượng đồng nhất」hoặc 「
 * **Số lượng đồng nhất**: mọi địa chỉ nhận cùng một số lượng;
 * **Ngẫu nhiên trong khoảng**: mỗi địa chỉ nhận một số lượng ngẫu nhiên giữa mức nhỏ nhất và lớn nhất.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Đặt số lượng"><figcaption><p>Số lượng: đồng nhất hoặc ngẫu nhiên trong khoảng, rồi áp dụng cho tất cả</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Đặt số lượng"><figcaption><p>Số lượng: đồng nhất hoặc ngẫu nhiên trong khoảng, rồi áp dụng cho tất cả</p></figcaption></figure>
 
 ### 5. Gửi và xác nhận trong ví
 
 Kiểm tra địa chỉ nhận và số lượng (số lượng phải khớp từng dòng với địa chỉ bên trái), nhấp nút gửi rồi xác nhận giao dịch trong ví.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Phí và gửi"><figcaption><p>Khu phí: kiểm tra tổng tiền, phí dịch vụ rồi gửi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Phí và gửi"><figcaption><p>Khu phí: kiểm tra tổng tiền, phí dịch vụ rồi gửi</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

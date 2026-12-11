@@ -19,7 +19,7 @@ Uniswap V3는 '집중 유동성'을 사용합니다. 특정 가격 구간에서�
 
 'Pools' → '+ New Position'을 누르고 두 토큰을 선택합니다.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>V3 포지션 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>V3 포지션 생성</p></figcaption></figure>
 
 ### 2. 수수료 등급 선택
 
@@ -29,35 +29,35 @@ Uniswap V3는 '집중 유동성'을 사용합니다. 특정 가격 구간에서�
 
 Min Price는 최저가, Max Price는 최고가, Current Price는 현재 체결가입니다. 구간이 좁을수록 자금 효율이 높지만 가격이 쉽게 구간을 벗어나 수수료 수익이 멈춥니다.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>가격 구간 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>가격 구간 설정</p></figcaption></figure>
 
 ### 4. 수량 입력 및 승인
 
 어떤 코인에 처음 유동성을 제공할 때는 먼저 승인이 필요합니다. USDT를 예로 들면 'Approve USDT'를 누르고 승인 후 'Add'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>승인 및 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>승인 및 수량 입력</p></figcaption></figure>
 
 ### 5. 추가 확인
 
 다시 'Add'를 눌러 확인하고 온체인 반영을 기다립니다. 성공하면 풀 페이지에서 포지션을 볼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>유동성 추가 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>유동성 추가 확인</p></figcaption></figure>
 
 ### 6. 포지션 증서 확인
 
 'In range'를 누르면 이 포지션을 나타내는 NFT를 볼 수 있습니다. 거래 쌍, 수수료, ID, 가격 구간이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>V3 포지션 NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>V3 포지션 NFT</p></figcaption></figure>
 
 ### 7. 유동성 제거
 
 풀 페이지에서 'Remove Liquidity'를 누르고 제거할 수량을 입력합니다. 전량 제거는 `Max`를 누른 뒤 'Remove'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>유동성 제거</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>유동성 제거</p></figcaption></figure>
 
 다시 확인하고 온체인 반영을 기다립니다. 제거 후에도 포지션 NFT는 남을 수 있지만 Uniswap에서는 Inactive(비활성)로 표시됩니다.
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>제거 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>제거 확인</p></figcaption></figure>
 
 ## 결과와 주의사항
 

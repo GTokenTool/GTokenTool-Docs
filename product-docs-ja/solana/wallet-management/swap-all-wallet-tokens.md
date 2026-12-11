@@ -23,17 +23,17 @@ GTokenTool の**ワンクリック清算**ツールは、ウォレットの保�
 
 デフォルトは「ウォレット」モードです。現在のウォレットを接続してから「リストを更新」をクリックします。
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="ワンクリック清算のウォレットモード"><figcaption><p>ソースウォレット：ウォレット / 秘密鍵の 2 モード</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="ワンクリック清算のウォレットモード"><figcaption><p>ソースウォレット：ウォレット / 秘密鍵の 2 モード</p></figcaption></figure>
 
 「秘密鍵」モードを使う場合は、案内に従って秘密鍵をインポートします（信頼できない環境で操作しないでください）。
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="ワンクリック清算の秘密鍵モード"><figcaption><p>秘密鍵モード：秘密鍵をインポートしてからリストを更新</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="ワンクリック清算の秘密鍵モード"><figcaption><p>秘密鍵モード：秘密鍵をインポートしてからリストを更新</p></figcaption></figure>
 
 ### 2. 売却するトークンを選択
 
 一覧にはトークンシンボル、アドレス、価値、残高が表示されます。手動でチェックするか、「$ 以上を自動選択」を設定して「選択」をクリックします（デモでは 1 がよく使われます。必要に応じて変更してください）。ページには選択トークン数、選択価値、ウォレット総価値などが集計されます。
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="トークン一覧と自動選択"><figcaption><p>トークン一覧、自動選択のしきい値、集計</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="トークン一覧と自動選択"><figcaption><p>トークン一覧、自動選択のしきい値、集計</p></figcaption></figure>
 
 {% hint style="warning" %}
 清算は売却そのもので、スリッページや約定失敗の可能性があります。一覧に誤りがないことを確認してから送信してください。大口の場合はまず少額で試すことをおすすめします。
@@ -43,7 +43,7 @@ GTokenTool の**ワンクリック清算**ツールは、ウォレットの保�
 
 費用行（**費用: 1%**）を確認して取引を開始し、ウォレットで確認します。交換に失敗した場合はプラットフォームのサービス料はかかりませんが、ネットワーク費は発生している場合があります。
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="確認と費用行"><figcaption><p>集計と費用行。Connect 後に署名して送信</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="確認と費用行"><figcaption><p>集計と費用行。Connect 後に署名して送信</p></figcaption></figure>
 
 ## 結果と注意点
 

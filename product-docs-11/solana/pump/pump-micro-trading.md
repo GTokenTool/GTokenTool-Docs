@@ -25,13 +25,13 @@ Apri: [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokent
 
 Il titolo della pagina è "Micro trading". Clicca **Connect** per collegare il portafoglio.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Pagina Micro trading non connessa, vista intera"><figcaption><p>Pagina non connessa: token, elenco portafogli, impostazioni del ciclo e log delle esecuzioni vuoto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Pagina Micro trading non connessa, vista intera"><figcaption><p>Pagina non connessa: token, elenco portafogli, impostazioni del ciclo e log delle esecuzioni vuoto</p></figcaption></figure>
 
 ### 2. Scegli token e piattaforma di scambio
 
 In "01 Token", seguendo il campo "Scegli o inserisci l'indirizzo del token", indica il token e conferma la piattaforma di scambio (nello screenshot **Pump**). Nel menu ci sono Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca e altri. Se il token ha già lasciato la curva, la pagina potrebbe non proseguire: in quel caso scegli la piattaforma su cui si trova davvero.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Campo token vuoto e scelta della piattaforma"><figcaption><p>Inserisci l'indirizzo del token e conferma la piattaforma (nell'esempio Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Campo token vuoto e scelta della piattaforma"><figcaption><p>Inserisci l'indirizzo del token e conferma la piattaforma (nell'esempio Pump)</p></figcaption></figure>
 
 ### 3. Importa i portafogli da usare
 
@@ -41,7 +41,7 @@ In "02 Elenco portafogli" clicca "Importa portafoglio". Se l'elenco è vuoto la 
 Non incollare chiavi private in chat. Dopo l'importazione puoi aggiornare i saldi per controllarli; se il saldo è inferiore all'importo del singolo ordine più le commissioni riservate, il portafoglio può essere saltato.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Elenco portafogli vuoto"><figcaption><p>Importa i portafogli da usare per gli acquisti; finché non importi, l'elenco resta vuoto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Elenco portafogli vuoto"><figcaption><p>Importa i portafogli da usare per gli acquisti; finché non importi, l'elenco resta vuoto</p></figcaption></figure>
 
 ### 4. Imposta i parametri del ciclo
 
@@ -55,13 +55,13 @@ In "03 Impostazioni" configura (con il ciclo non ancora avviato):
 
 Finché non sei connesso il pulsante è **Connect**; dopo la connessione e la selezione dei portafogli, avvia con il pulsante della pagina. La commissione indicata è **0.001 SOL per ordine**. Per cambiare i parametri devi prima fermare il ciclo e poi riavviarlo.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Impostazioni del ciclo e costi"><figcaption><p>Imposta importo, pausa, ordine dei portafogli, gas e numero di cicli; la commissione è 0.001 SOL per ordine</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Impostazioni del ciclo e costi"><figcaption><p>Imposta importo, pausa, ordine dei portafogli, gas e numero di cicli; la commissione è 0.001 SOL per ordine</p></figcaption></figure>
 
 ### 5. Controlla il log delle esecuzioni
 
 Il "Log delle esecuzioni" è a 0 finché il ciclo non parte. La tabella vuota spiega che ogni esecuzione compare lì con portafoglio, orario e hash della transazione. In questa guida il log è vuoto: nessun hash reale.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Log delle esecuzioni vuoto"><figcaption><p>Prima dell'avvio il log è vuoto; poi mostra orario, portafoglio e hash di ogni ordine</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Log delle esecuzioni vuoto"><figcaption><p>Prima dell'avvio il log è vuoto; poi mostra orario, portafoglio e hash di ogni ordine</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

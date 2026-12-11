@@ -28,13 +28,13 @@ Mở trang tạo token: [https://sol.gtokentool.com/zh-CN/Token/createToken](htt
 
 Nhấp "Kết nối ví", xác nhận kết nối trong ví, rồi chọn nút mạng **Main** (mainnet). Kết nối xong, góc phải trên trang sẽ hiện địa chỉ ví của bạn. Ảnh dưới minh họa bằng testnet; tạo token thật thì chọn Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn chế độ tạo token, điền thông tin và tải Logo
 
 Trước tiên chọn chế độ ở mục "Chế độ token" (bài này tạo token SPL chuẩn nên chọn "Token chuẩn"), rồi điền thông tin token theo hướng dẫn dưới đây:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
 
 **Tên đầy đủ**: tên của token (ví dụ GTokenTool), nhận tiếng Anh, tiếng Trung hoặc trộn cả hai, tối đa 32 ký tự.
 
@@ -54,7 +54,7 @@ Trước tiên chọn chế độ ở mục "Chế độ token" (bài này tạo
 
 Muốn hiển thị link mạng xã hội của dự án thì bật công tắc "`Thêm thông tin liên hệ`" và điền những mục cần dùng, mục nào không cần thì để trống.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Thêm thông tin liên hệ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Thêm thông tin liên hệ</p></figcaption></figure>
 
 **Website**: link trang chủ của dự án.
 
@@ -68,7 +68,7 @@ Muốn hiển thị link mạng xã hội của dự án thì bật công tắc 
 
 **Hợp đồng vanity**: muốn địa chỉ hợp đồng token có dạng dễ nhớ thì dùng tính năng hợp đồng vanity để tạo địa chỉ, rồi dùng địa chỉ đó tạo token.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Tạo hợp đồng vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Tạo hợp đồng vanity</p></figcaption></figure>
 
 **Thiết lập quyền**: tại đây quyết định có từ bỏ quyền cập nhật, đóng băng, mint thêm ngay khi tạo hay không, và có mint token sang địa chỉ khác hay không.
 
@@ -77,7 +77,7 @@ Muốn hiển thị link mạng xã hội của dự án thì bật công tắc 
 * **Từ bỏ quyền mint thêm**: từ bỏ rồi thì không mint thêm token mới được, tổng cung cố định từ đó. Từ bỏ quyền mint thêm thường khiến nhà đầu tư yên tâm hơn.
 * **Mint sang địa chỉ chỉ định**: token sẽ được mint vào địa chỉ bạn điền, không phải ví dùng để tạo token.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Thiết lập nâng cao</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Thiết lập nâng cao</p></figcaption></figure>
 
 {% hint style="warning" %}
 Từ bỏ quyền là không thể hoàn tác. Nếu sau này định thêm thanh khoản trên Raydium thì phải từ bỏ quyền đóng băng và quyền mint (mint thêm); quyền cập nhật thì tùy bạn, nhưng từ bỏ rồi là không sửa được metadata nữa.
@@ -87,7 +87,7 @@ Từ bỏ quyền là không thể hoàn tác. Nếu sau này định thêm than
 
 Kiểm tra lại toàn bộ thông tin rồi nhấp nút "`Confirm`". Ví sẽ bật cửa sổ xác nhận giao dịch, nhấp "`Confirm`" trong ví để trả phí là hoàn tất.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 
 ### 6. Xem thông tin token
 

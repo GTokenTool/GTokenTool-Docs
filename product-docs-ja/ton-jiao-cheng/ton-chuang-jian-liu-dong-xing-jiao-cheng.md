@@ -21,7 +21,7 @@ description: STON.fi で TON トークンの流動性プールを作成し、初
 
 開きます：[https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="流動性の作成"><figcaption><p>流動性作成ページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="流動性の作成"><figcaption><p>流動性作成ページ</p></figcaption></figure>
 
 ### 2. ウォレットを準備
 
@@ -30,13 +30,13 @@ description: STON.fi で TON トークンの流動性プールを作成し、初
 
 インポート後、ウォレットアドレスと TON 残高が表示されます。
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="ウォレットを準備"><figcaption><p>ウォレットを接続するか、下で秘密鍵 / ニーモニックをインポート</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="ウォレットを準備"><figcaption><p>ウォレットを接続するか、下で秘密鍵 / ニーモニックをインポート</p></figcaption></figure>
 
 ### 3. DEX を選択
 
 「DEX 選択」で **STON.fi** を確認します。現在は STON.fi のみ対応し、他の DEX は接続準備中です。
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="DEX を選択"><figcaption><p>赤枠：STON.fi を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="DEX を選択"><figcaption><p>赤枠：STON.fi を選択</p></figcaption></figure>
 
 ### 4. Token A と Token B を設定
 
@@ -46,7 +46,7 @@ description: STON.fi で TON トークンの流動性プールを作成し、初
 
 最初の入金比率がプールの初期価格です。たとえば 100 TON と 10,000 トークンを入れると、初期価格は 1 TON = 100 トークンです。
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B を設定"><figcaption><p>赤枠：Token B を選び、両側の数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B を設定"><figcaption><p>赤枠：Token B を選び、両側の数量を入力</p></figcaption></figure>
 
 ### 5. スリッページと費用を確認
 
@@ -54,13 +54,13 @@ description: STON.fi で TON トークンの流動性プールを作成し、初
 * **サービス料**：ウォレット操作 1 回あたり 2 TON、オンチェーン Gas は別途。
 * ウォレットの TON と Jetton 残高が十分か確認します。
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="スリッページと費用"><figcaption><p>赤枠：スリッページ。下にサービス料の説明</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="スリッページと費用"><figcaption><p>赤枠：スリッページ。下にサービス料の説明</p></figcaption></figure>
 
 ### 6. 流動性を作成
 
 「流動性を作成」をクリックし、ウォレットで取引を確認します。オンチェーン完了を待つと、プールが STON.fi に表示され、LP がウォレットへ入ります。
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="流動性を作成ボタン"><figcaption><p>赤枠：流動性を作成。ウォレット接続と情報入力後にボタンが有効になります</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="流動性を作成ボタン"><figcaption><p>赤枠：流動性を作成。ウォレット接続と情報入力後にボタンが有効になります</p></figcaption></figure>
 
 ## 結果と注意点
 

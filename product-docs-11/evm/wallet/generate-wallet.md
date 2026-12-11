@@ -19,13 +19,13 @@ La generazione in blocco ti dà in una volta una serie di indirizzi nuovi, ognun
 
 Apri la pagina e compila "Quantità da generare" nella scheda "Generare portafogli in blocco". Il campo accetta solo numeri interi, minimo 1; se lo lasci vuoto o metti 0 compare un avviso in rosso e anche "Genera" viene bloccato.
 
-<figure><img src="../../.gitbook/assets/en-wallet-gen-form.png" alt=""><figcaption><p>Inserisci la quantità: prima della generazione "Copia tutto" e "Scarica la tabella delle chiavi" sono in grigio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Inserisci la quantità: prima della generazione "Copia tutto" e "Scarica la tabella delle chiavi" sono in grigio</p></figcaption></figure>
 
 ### 2. Clicca genera e prendi indirizzi e chiavi private
 
 Clicca "Genera": il browser crea sul tuo computer il numero di portafogli richiesto, con indirizzo e chiave privata per ognuno e "Copia la chiave privata" a destra. Le chiavi private non passano da nessun server, quindi la velocità dipende solo dal tuo dispositivo.
 
-<figure><img src="../../.gitbook/assets/en-wallet-gen-result.png" alt=""><figcaption><p>Risultato: un portafoglio per riga, indirizzo sopra e chiave privata sotto (nell'immagine le chiavi sono oscurate)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Risultato: un portafoglio per riga, indirizzo sopra e chiave privata sotto (nell'immagine le chiavi sono oscurate)</p></figcaption></figure>
 
 ### 3. Esporta e salva
 
@@ -36,11 +36,11 @@ Esporta subito dopo la generazione, in due modi:
 
 Dopo il clic la pagina conferma con un avviso che la copia o il download sono avvenuti. I risultati esistono solo nella pagina attuale: aggiornando o chiudendo la pagina la lista si svuota, quindi esporta prima di fare altro.
 
-<figure><img src="../../.gitbook/assets/en-wallet-gen-copy-toast.png" alt=""><figcaption><p>L'avviso che compare dopo "Copia tutto"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>L'avviso che compare dopo "Copia tutto"</p></figcaption></figure>
 
 In fondo alla pagina c'è anche un avviso di sicurezza che dice proprio questo: le chiavi private nascono solo sul tuo dispositivo e non vengono caricate, ma se restano su questo dispositivo restano su questo dispositivo.
 
-<figure><img src="../../.gitbook/assets/en-wallet-gen-security.png" alt=""><figcaption><p>L'avviso di sicurezza in fondo alla pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>L'avviso di sicurezza in fondo alla pagina</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

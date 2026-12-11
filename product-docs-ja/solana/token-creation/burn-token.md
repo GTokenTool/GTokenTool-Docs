@@ -22,13 +22,13 @@ GTokenTool のトークンバーンツールは、ウォレット内のトーク
 
 右上の「ウォレットを接続」をクリックし、Phantom を選び、ネットワークノードで **Main**（メインネット）を選択します。下図はテストネットでの例です。実際の操作では Main を選んでください。
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
 
 ### 2. バーンするトークンを入力
 
 トークンアドレス欄にバーンするトークンのアドレスを入力します。読み込みが完了するとトークン情報が表示されるので、目的のトークンか確認してください。
 
-<figure><img src="../.gitbook/assets/image (523).png" alt=""><figcaption><p>トークンを入力して情報を読み込む</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>トークンを入力して情報を読み込む</p></figcaption></figure>
 
 ### 3. バーン数量を設定
 
@@ -44,9 +44,9 @@ GTokenTool のトークンバーンツールは、ウォレット内のトーク
 
 数量をもう一度確認し、「`バーンを確定`」をクリックして、表示されるウォレットウィンドウで取引を確認します。完了するとバーン成功の通知が表示されます。
 
-<figure><img src="../.gitbook/assets/image (526).png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (527).png" alt=""><figcaption><p>バーン成功の通知</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>バーン成功の通知</p></figcaption></figure>
 
 ## 結果と注意点
 

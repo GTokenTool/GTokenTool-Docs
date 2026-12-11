@@ -27,13 +27,13 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 
 「ウォレットを接続」をクリックし、ウォレットで接続を確認して、ネットワークノードで **Main**（メインネット）を選択します。下図はテストネットでの例です。実際の作成では Main を選んでください。
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>ウォレットを選択してメインネットに接続</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>ウォレットを選択してメインネットに接続</p></figcaption></figure>
 
 ### 2. トークンモードを選び、トークン情報と手数料を設定
 
 まず「トークンモード」で「手数料トークン」を選び、トークンの基本情報を入力します。
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-basic-info.png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
 
 **トークン名**：トークンの名称（例 GTOKENTOOL）。英語、中国語、または混在に対応し、最大 32 文字です。
 
@@ -51,7 +51,7 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 
 続いて手数料関連の設定を入力します。
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>送金手数料率の設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate.png" alt=""><figcaption><p>送金手数料率の設定</p></figcaption></figure>
 
 **送金手数料率**：取引または送金ごとに徴収する手数料の割合（%）。
 
@@ -65,7 +65,7 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 
 プロジェクトの SNS リンクを表示する場合は「`連絡先を追加`」をオンにし、必要な項目を入力します。
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>連絡先を追加</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate-off.png" alt=""><figcaption><p>連絡先を追加</p></figcaption></figure>
 
 **公式サイト**：プロジェクトの公式サイトリンク。
 
@@ -81,7 +81,7 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 以下の詳細機能を理解していない場合は、入力・変更せずデフォルトのままにしてください。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>詳細設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-advanced-settings.png" alt=""><figcaption><p>詳細設定</p></figcaption></figure>
 
 **権限委任**：トークン権限を別のアドレスへ委任します。委任されたアドレスは任意の数量のトークンをバーンまたは移転できます。
 
@@ -93,7 +93,7 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 
 **バニティコントラクト**：トークンのコントラクトアドレスの見た目をカスタマイズしたい場合、バニティコントラクト機能でアドレスを生成し、それを使ってトークンを作成できます。
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>バニティコントラクトの生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>バニティコントラクトの生成</p></figcaption></figure>
 
 **権限設定**：作成時に以下の権限を放棄するか決めます。
 
@@ -101,7 +101,7 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 * **凍結権限を放棄**：放棄後は保有者ウォレット内のトークンを凍結できなくなります。
 * **追加発行権限を放棄**：放棄後は新しいトークンをミントできず、総供給量が固定されます。追加発行権限の放棄は、投資家の安心につながることが多いです。
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>権限設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-authority.png" alt=""><figcaption><p>権限設定</p></figcaption></figure>
 
 ### 6. 「確定」をクリックしてトークンを作成
 

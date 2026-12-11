@@ -31,7 +31,7 @@ Four.meme のページは改版される場合があります。シークレッ�
 
 左側のプレビュー画像が正常に表示されることを確認し、トークン名、シンボル、説明を入力して、[FOUR でトークン作成とバンドル購入](four-create-and-buy.md) に従って作成を完了します。
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>static.four.meme の画像リンクを Four 専用エリアの Logo URL に貼り付け</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>static.four.meme の画像リンクを Four 専用エリアの Logo URL に貼り付け</p></figcaption></figure>
 
 ## 結果と注意点
 

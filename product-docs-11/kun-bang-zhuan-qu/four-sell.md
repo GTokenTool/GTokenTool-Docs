@@ -21,7 +21,7 @@ Vai su `https://www.gtokentool.com/FourSell?chainId=56` e verifica che in alto a
 
 Questa pagina **non richiede la connessione del portafoglio**: i portafogli si aggiungono importando la chiave privata o generandoli, e le chiavi private restano sul tuo computer.
 
-<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e scegli FOUR.MEME
 
@@ -31,7 +31,7 @@ Poi in "Scelta del DEX" clicca **FOUR.MEME**. La pagina verifica se quel token h
 
 Se compare "Questo token ha già completato la graduation su FOUR.MEME", il mercato interno è chiuso: scegli **SWAP(V2)** o **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Inserisci l'indirizzo, scegli FOUR.MEME e verifica che il pool sia disponibile</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Inserisci l'indirizzo, scegli FOUR.MEME e verifica che il pool sia disponibile</p></figcaption></figure>
 
 ### 3. Imposta lo slippage
 
@@ -48,7 +48,7 @@ Clicca "Genera portafogli" o "Importa portafogli" per aprire la gestione portafo
 
 Chiuso il popup, i portafogli compaiono nella tabella sotto. Lascia un po' di BNB per il gas in ognuno, almeno 0,001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Gestione portafogli: puoi importare chiavi private o generare portafogli nuovi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Gestione portafogli: puoi importare chiavi private o generare portafogli nuovi</p></figcaption></figure>
 
 ### 5. Compila le quantità da vendere, riga per riga
 
@@ -60,7 +60,7 @@ Nella colonna "Quantità da vendere (simbolo del token)" scrivi per ogni portafo
 
 Sopra la tabella "Totale vendite" somma le quantità di tutti i portafogli: controlla che il totale sia giusto.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Tre portafogli con quantità separate e commissione di servizio calcolata a scaglioni</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Tre portafogli con quantità separate e commissione di servizio calcolata a scaglioni</p></figcaption></figure>
 
 ### 6. Clicca "Vendi con un clic"
 
@@ -74,7 +74,7 @@ Dopo il clic la pagina esegue in ordine:
 
 A operazione riuscita lo stato diventa **on-chain** e sotto compare ogni transazione del bundle (autorizzazione e vendita di ogni portafoglio, più la commissione pagata dal primo portafoglio); con "Block explorer" apri ogni hash.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Vendita riuscita: autorizzazioni, vendite e commissione sono on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Vendita riuscita: autorizzazioni, vendite e commissione sono on-chain</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

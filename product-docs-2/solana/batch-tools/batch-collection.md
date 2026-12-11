@@ -28,7 +28,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtok
 
 Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」để kết nối ví nếu cần.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Phần trên trang thu gom hàng loạt"><figcaption><p>Thu gom hàng loạt: thiết lập nhận và danh sách ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Phần trên trang thu gom hàng loạt"><figcaption><p>Thu gom hàng loạt: thiết lập nhận và danh sách ví</p></figcaption></figure>
 
 ### 2. Điền địa chỉ nhận và token cần thu gom
 
@@ -42,15 +42,15 @@ Trong danh sách ví bấm 「Nhập ví」. Có thể chọn:
 * **Trợ lý ví cục bộ**: dùng ví đã lưu trên máy
 * **Nhập thủ công**: dán hoặc tải lên khóa riêng (mỗi dòng một khóa)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menu nhập ví"><figcaption><p>Lối vào nhập ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menu nhập ví"><figcaption><p>Lối vào nhập ví</p></figcaption></figure>
 
 Lần đầu nhập thủ công, trang sẽ bật thông báo an toàn: khóa riêng chỉ dùng cục bộ để ký, nền tảng không lưu; môi trường Web3 vẫn có rủi ro, nên dùng ví phụ ít tiền và xác nhận đang ở đúng trang chính thức.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Cảnh báo an toàn khi nhập"><figcaption><p>Cảnh báo an toàn trước khi nhập</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Cảnh báo an toàn khi nhập"><figcaption><p>Cảnh báo an toàn trước khi nhập</p></figcaption></figure>
 
 Trong hộp nhập, dán khóa riêng hoặc tải tệp lên, có thể chọn lưu đồng thời vào trợ lý ví cục bộ, rồi xác nhận nhập.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Hộp nhập ví thủ công"><figcaption><p>Nhập ví thủ công</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Hộp nhập ví thủ công"><figcaption><p>Nhập ví thủ công</p></figcaption></figure>
 
 Sau khi nhập, danh sách hiện địa chỉ, số dư SOL và các thông tin khác. Dùng 「Làm mới」để cập nhật số dư, xóa bớt những ví không cần.
 
@@ -62,9 +62,9 @@ Trong 「Chọn cách thu gom」chọn một mục (đừng đặt các mục xu
 * **Số lượng thu gom**: mỗi ví chuyển một lượng cố định
 * **Giữ lại số dư**: mỗi ví giữ lại một lượng, phần còn lại chuyển đi
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Cách thu gom gửi toàn bộ"><figcaption><p>Cách thu gom: gửi toàn bộ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Cách thu gom gửi toàn bộ"><figcaption><p>Cách thu gom: gửi toàn bộ</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Cách thu gom số lượng chỉ định hoặc giữ lại số dư"><figcaption><p>Cách thu gom: số lượng / giữ lại số dư (phí 0.0005 SOL / địa chỉ)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Cách thu gom số lượng chỉ định hoặc giữ lại số dư"><figcaption><p>Cách thu gom: số lượng / giữ lại số dư (phí 0.0005 SOL / địa chỉ)</p></figcaption></figure>
 
 ### 5. Chọn ví và thực hiện thu gom
 

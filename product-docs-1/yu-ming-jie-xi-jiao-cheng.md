@@ -20,19 +20,19 @@ description: GoDaddy에서 도메인을 구매하고 IDO 사이트로 연결하�
 
 ### 2. 페이지 맨 아래로 내려 결제 수단 선택
 
-<figure><img src=".gitbook/assets/image (384).png" alt=""><figcaption><p>결제 수단 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (384).png" alt=""><figcaption><p>결제 수단 선택</p></figcaption></figure>
 
 ### 3. 원하는 도메인을 선택해 장바구니에 담기
 
-<figure><img src=".gitbook/assets/image (383).png" alt=""><figcaption><p>도메인 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (383).png" alt=""><figcaption><p>도메인 선택</p></figcaption></figure>
 
 ### 4. 계속을 눌러 장바구니로 이동
 
-<figure><img src=".gitbook/assets/image (385).png" alt=""><figcaption><p>장바구니로 이동</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (385).png" alt=""><figcaption><p>장바구니로 이동</p></figcaption></figure>
 
 ### 5. '결제 준비 완료' 클릭
 
-<figure><img src=".gitbook/assets/image (388).png" alt=""><figcaption><p>결제 준비</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (388).png" alt=""><figcaption><p>결제 준비</p></figcaption></figure>
 
 ### 6. 결제 완료
 
@@ -44,15 +44,15 @@ description: GoDaddy에서 도메인을 구매하고 IDO 사이트로 연결하�
 
 [내 제품 페이지 바로가기](https://account.godaddy.com/products?go_redirect=disabled)
 
-<figure><img src=".gitbook/assets/image (389).png" alt=""><figcaption><p>내 제품</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (389).png" alt=""><figcaption><p>내 제품</p></figcaption></figure>
 
 ### 2. 방금 구매한 도메인을 선택하고 DNS 클릭
 
-<figure><img src=".gitbook/assets/image (390).png" alt=""><figcaption><p>DNS 설정으로 이동</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (390).png" alt=""><figcaption><p>DNS 설정으로 이동</p></figcaption></figure>
 
 ### 3. '새 레코드 추가' 클릭
 
-<figure><img src=".gitbook/assets/image (391).png" alt=""><figcaption><p>새 레코드 추가</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (391).png" alt=""><figcaption><p>새 레코드 추가</p></figcaption></figure>
 
 ### 4. 그림과 같이 레코드를 입력하고 저장
 
@@ -60,13 +60,13 @@ description: GoDaddy에서 도메인을 구매하고 IDO 사이트로 연결하�
 * 이름: `ido`
 * 값: `dns.gtokentool.com`
 
-<figure><img src=".gitbook/assets/image (393).png" alt=""><figcaption><p>CNAME 레코드 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (393).png" alt=""><figcaption><p>CNAME 레코드 입력</p></figcaption></figure>
 
 ### 5. IDO 콘솔에서 도메인 바인딩
 
 IDO 콘솔의 '도메인 설정'을 열고 `ido.내도메인`(예: `ido.example.com`)을 입력한 뒤 확인을 누릅니다.
 
-<figure><img src=".gitbook/assets/image (394).png" alt=""><figcaption><p>콘솔 도메인 바인딩</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (394).png" alt=""><figcaption><p>콘솔 도메인 바인딩</p></figcaption></figure>
 
 ### 6. DNS 적용 대기
 

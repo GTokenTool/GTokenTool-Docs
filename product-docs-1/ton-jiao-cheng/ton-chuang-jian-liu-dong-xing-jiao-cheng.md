@@ -21,7 +21,7 @@ description: 'STON.fi에서 TON 토큰 유동성 풀을 만들고 초기 가격 
 
 페이지 [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)을 엽니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="유동성 생성"><figcaption><p>유동성 생성 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="유동성 생성"><figcaption><p>유동성 생성 페이지</p></figcaption></figure>
 
 ### 2. 지갑 준비
 
@@ -30,13 +30,13 @@ description: 'STON.fi에서 TON 토큰 유동성 풀을 만들고 초기 가격 
 
 가져오면 페이지에 지갑 주소와 TON 잔액이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="지갑 준비"><figcaption><p>지갑 연결 또는 아래에서 개인키/니모닉 가져오기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="지갑 준비"><figcaption><p>지갑 연결 또는 아래에서 개인키/니모닉 가져오기</p></figcaption></figure>
 
 ### 3. DEX 선택
 
 'DEX 선택'에서 **STON.fi**를 확인합니다. 현재 STON.fi만 지원하며 다른 DEX는 연동 중입니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="DEX 선택"><figcaption><p>빨간 상자: STON.fi 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="DEX 선택"><figcaption><p>빨간 상자: STON.fi 선택</p></figcaption></figure>
 
 ### 4. Token A와 Token B 설정
 
@@ -46,7 +46,7 @@ description: 'STON.fi에서 TON 토큰 유동성 풀을 만들고 초기 가격 
 
 첫 예치 비율이 풀의 초기 가격입니다. 예를 들어 100 TON과 토큰 10,000개를 넣으면 초기 가격은 1 TON = 토큰 100개입니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B 설정"><figcaption><p>빨간 상자: Token B 선택 후 양쪽 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B 설정"><figcaption><p>빨간 상자: Token B 선택 후 양쪽 수량 입력</p></figcaption></figure>
 
 ### 5. 슬리피지와 요금 확인
 
@@ -54,13 +54,13 @@ description: 'STON.fi에서 TON 토큰 유동성 풀을 만들고 초기 가격 
 * **서비스 요금**: 지갑 작업당 2 TON에 온체인 Gas 별도;
 * 지갑의 TON과 Jetton 잔액이 충분한지 확인.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="슬리피지와 요금"><figcaption><p>빨간 상자: 슬리피지, 아래는 서비스 요금 설명</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="슬리피지와 요금"><figcaption><p>빨간 상자: 슬리피지, 아래는 서비스 요금 설명</p></figcaption></figure>
 
 ### 6. 유동성 생성
 
 '유동성 생성'을 누르고 지갑에서 거래를 확인합니다. 온체인 반영 후 풀이 STON.fi에 나타나고 LP가 지갑으로 들어옵니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="유동성 생성 버튼"><figcaption><p>빨간 상자: 유동성 생성, 지갑 연결·정보 입력 후 버튼 활성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="유동성 생성 버튼"><figcaption><p>빨간 상자: 유동성 생성, 지갑 연결·정보 입력 후 버튼 활성</p></figcaption></figure>
 
 ## 결과와 주의사항
 

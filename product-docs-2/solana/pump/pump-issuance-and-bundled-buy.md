@@ -26,7 +26,7 @@ Mở: [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/
 
 Tiêu đề trang là 「Pump mở bán và mua」. Nhấp **Connect** ở góc phải trên để kết nối ví và xác nhận mạng là **Solana Mainnet**. Nút đổi ngôn ngữ đang đặt là tiếng Trung.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Toàn trang Pump mở bán và mua khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: thấy được thông tin token, biểu tượng token, tùy chọn tính năng, tham số mua của ví khác, hợp đồng token và khu phát hành; nút phát hành là Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Toàn trang Pump mở bán và mua khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: thấy được thông tin token, biểu tượng token, tùy chọn tính năng, tham số mua của ví khác, hợp đồng token và khu phát hành; nút phát hành là Connect</p></figcaption></figure>
 
 ### 2. Điền thông tin token và chọn loại tiền huy động
 
@@ -38,13 +38,13 @@ Trong 「Thông tin token」, điền:
 * **Mô tả**
 * **Loại tiền huy động**: SOL hoặc USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Các ô thông tin token"><figcaption><p>Điền tên đầy đủ, ký hiệu, số lượng mua và chọn loại tiền huy động SOL hoặc USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Các ô thông tin token"><figcaption><p>Điền tên đầy đủ, ký hiệu, số lượng mua và chọn loại tiền huy động SOL hoặc USDC</p></figcaption></figure>
 
 ### 3. Tải biểu tượng token lên
 
 Trong 「Biểu tượng token」, kéo thả hoặc nhấp để tải Logo lên. Kích thước khuyến nghị 256×256 pixel; nhận png, jpg, jpeg, gif. Không tải được thì thử đổi mạng.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Khu tải biểu tượng token khi trống"><figcaption><p>Khu tải biểu tượng token: kéo thả hoặc nhấp để tải, khuyến nghị 256×256</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Khu tải biểu tượng token khi trống"><figcaption><p>Khu tải biểu tượng token: kéo thả hoặc nhấp để tải, khuyến nghị 256×256</p></figcaption></figure>
 
 ### 4. Bật các tùy chọn tính năng nếu cần
 
@@ -57,9 +57,9 @@ Trong 「Tùy chọn tính năng」 có các công tắc (mặc định tắt):
 
 Lần đầu dùng nên để ba mục sau ở trạng thái tắt, hiểu rõ phí và yêu cầu mua đầu tiên rồi mới bật. Bật 「Thêm thông tin liên hệ」 thì điền được các ô website, Telegram, Twitter.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Các công tắc tùy chọn đều tắt"><figcaption><p>Tùy chọn tính năng: thêm thông tin liên hệ, chế độ hỗn loạn, thưởng cho người nắm giữ, mở bán và di chuyển rồi mua</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Các công tắc tùy chọn đều tắt"><figcaption><p>Tùy chọn tính năng: thêm thông tin liên hệ, chế độ hỗn loạn, thưởng cho người nắm giữ, mở bán và di chuyển rồi mua</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Các ô trống sau khi mở thêm thông tin liên hệ"><figcaption><p>Bật 「Thêm thông tin liên hệ」 thì điền được website, Telegram, Twitter (không bắt buộc)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Các ô trống sau khi mở thêm thông tin liên hệ"><figcaption><p>Bật 「Thêm thông tin liên hệ」 thì điền được website, Telegram, Twitter (không bắt buộc)</p></figcaption></figure>
 
 ### 5. (Tùy chọn) Nhập ví phụ để mua trước token
 
@@ -69,7 +69,7 @@ Trong 「Thiết lập tham số mua của ví khác」, bật 「Nhập ví ph�
 Private key nhập vào chỉ dùng để ký ngay trên trình duyệt, tại máy bạn. Đừng gửi private key cho bất kỳ ai, cũng đừng để lộ trong ảnh chụp hay chat. Số tiền mua của mỗi ví nhập đừng dùng hết số dư, phải chừa lại phí mạng.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Công tắc nhập ví phụ để mua trước token đang tắt"><figcaption><p>Khu tham số khi 「Nhập ví phụ để mua trước token」 đang tắt; cần thì mở ra và nhập theo hướng dẫn trên trang</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Công tắc nhập ví phụ để mua trước token đang tắt"><figcaption><p>Khu tham số khi 「Nhập ví phụ để mua trước token」 đang tắt; cần thì mở ra và nhập theo hướng dẫn trên trang</p></figcaption></figure>
 
 ### 6. Kiểm tra phí, tùy chọn hợp đồng token rồi tạo sau khi kết nối
 
@@ -79,7 +79,7 @@ Khi chưa kết nối, nút phát hành là **Connect**. Kết nối ví xong, c
 
 Giới hạn địa chỉ trong hướng dẫn cùng trang có thể lệch với dòng 「hỗ trợ tối đa 12 địa chỉ」 trên biểu mẫu; hãy theo đúng nội dung hiển thị trên trang trước khi bạn gửi.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Phí ở khu phát hành và hướng dẫn trong trang"><figcaption><p>Giải thích phí ở khu phát hành, cùng phần giới hạn địa chỉ và phí dịch vụ trong hướng dẫn 「cách mua theo bó trên pump.fun」 cùng trang</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Phí ở khu phát hành và hướng dẫn trong trang"><figcaption><p>Giải thích phí ở khu phát hành, cùng phần giới hạn địa chỉ và phí dịch vụ trong hướng dẫn 「cách mua theo bó trên pump.fun」 cùng trang</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

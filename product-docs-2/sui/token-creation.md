@@ -27,7 +27,7 @@ Tạo token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gt
 
 Vào trang, kiểm tra ở góc phải trên xem mạng đang là **Mainnet**, nhấp 「Kết nối ví」rồi cấp quyền trong tiện ích ví hiện ra. Kết nối xong, góc phải trên sẽ hiển thị địa chỉ ví của bạn.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Điền thông tin cơ bản
 
@@ -38,7 +38,7 @@ Khu 「Thông tin cơ bản」có bốn mục cần điền:
 * **Độ chính xác:** khuyến nghị 9; với độ chính xác 9, tổng cung tối đa là 10,000,000,000.
 * **Tổng cung:** chỉ điền số nguyên, toàn bộ được mint vào ví đang kết nối.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Điền thông tin cơ bản"><figcaption><p>Thông tin cơ bản: tên, ký hiệu, độ chính xác, tổng cung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Điền thông tin cơ bản"><figcaption><p>Thông tin cơ bản: tên, ký hiệu, độ chính xác, tổng cung</p></figcaption></figure>
 
 ### 3. Tải Logo và mô tả (không bắt buộc)
 
@@ -52,13 +52,13 @@ Khu 「Thông tin cơ bản」có bốn mục cần điền:
 * **Bật danh sách đen:** sau khi phát hành có thể đưa địa chỉ chỉ định vào danh sách đen ở 「Quản lý token → Chặn」.
 * **Tự đặt đuôi địa chỉ:** phần đuôi được ghi vào tên module của hợp đồng, chỉ dùng chữ thường.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Tùy chọn tính năng"><figcaption><p>Tùy chọn tính năng: danh sách đen, tự đặt đuôi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Tùy chọn tính năng"><figcaption><p>Tùy chọn tính năng: danh sách đen, tự đặt đuôi</p></figcaption></figure>
 
 ### 5. Xác nhận phát hành và ký
 
 Kiểm tra 「Phí triển khai: **10 SUI**」(Gas on-chain trả riêng), nhấp 「Phát hành」rồi xác nhận cấp quyền và thanh toán trong ví:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Nút phát hành và phí"><figcaption><p>Khu phát hành: phí triển khai 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Nút phát hành và phí"><figcaption><p>Khu phát hành: phí triển khai 10 SUI</p></figcaption></figure>
 
 Triển khai thành công, bạn có thể xem giao dịch và thông tin token trên [trình duyệt Sui](https://suiscan.xyz/):
 

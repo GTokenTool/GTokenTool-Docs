@@ -26,13 +26,13 @@ description: 'STON.fi 풀에서 유동성 인출, LP 지분대로 두 자산 상
 * **지갑 작업**: 연결 지갑 사용, 단계마다 한 번 서명;
 * **개인키 작업**: 개인키/니모닉 가져오기, 로컬 서명, 여러 지갑 일괄 인출에 적합.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="유동성 제거"><figcaption><p>유동성 제거 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="유동성 제거"><figcaption><p>유동성 제거 페이지</p></figcaption></figure>
 
 ### 2. LP 포지션 찾기 및 선택
 
 지갑 연결 또는 가져온 뒤 '새로고침'을 누르면 '내 유동성'에 보유 풀, LP 잔액, LP 비율, 평가액이 나열됩니다. 풀을 확인하고 '선택'을 누릅니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP 포지션"><figcaption><p>빨간 상자: 인출할 LP 포지션 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP 포지션"><figcaption><p>빨간 상자: 인출할 LP 포지션 선택</p></figcaption></figure>
 
 ### 3. 인출 비율 설정
 

@@ -28,7 +28,7 @@ Abra a página de emissão: [https://sol.gtokentool.com/zh-CN/Token/createToken]
 
 Clique em “Conectar carteira”, confirme a conexão na carteira e escolha **Main** (mainnet) no seletor de rede. As imagens abaixo foram feitas na testnet; na criação real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
 
 ### 2. Escolha o modo de token, preencha os dados e a taxa
 
@@ -38,7 +38,7 @@ Primeiro escolha “Dividendos para holders” em “Modo de token” e depois p
 Ao escolher “Dividendos para holders”, a página avisa: este token só funciona na Raydium V3. Outros DApps não são compatíveis, então use com cuidado.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>Preencher os dados básicos do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>Preencher os dados básicos do token</p></figcaption></figure>
 
 **Nome do token**: o nome completo (por exemplo, GTOKEN). Aceita inglês, chinês ou a mistura dos dois, com até 32 caracteres.
 
@@ -54,7 +54,7 @@ Ao escolher “Dividendos para holders”, a página avisa: este token só funci
 
 Agora preencha as configurações da taxa:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Configuração da alíquota de transferência</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>Configuração da alíquota de transferência</p></figcaption></figure>
 
 **Alíquota de transferência**: o percentual de taxa cobrado em cada transação ou transferência.
 
@@ -66,7 +66,7 @@ Agora preencha as configurações da taxa:
 
 Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e preencha apenas o que quiser.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
 
 **Site**: link do site do projeto.
 
@@ -82,7 +82,7 @@ Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e pre
 Se você não conhece os recursos abaixo, não preencha nem altere nada: mantenha o padrão.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Configurações avançadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>Configurações avançadas</p></figcaption></figure>
 
 **Delegação de autoridade**: delega as autoridades do token a outro endereço, que passa a poder queimar ou transferir qualquer quantidade de tokens.
 
@@ -94,7 +94,7 @@ Se você não conhece os recursos abaixo, não preencha nem altere nada: mantenh
 
 **Contrato vanity**: se quiser um endereço de contrato com um padrão à sua escolha, gere um endereço vanity e use ele na criação.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Gerar contrato vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>Gerar contrato vanity</p></figcaption></figure>
 
 **Autoridades**: é aqui que você decide se abre mão destas autoridades na criação:
 
@@ -102,7 +102,7 @@ Se você não conhece os recursos abaixo, não preencha nem altere nada: mantenh
 * **Renunciar à autoridade de congelamento**: depois disso não dá mais para congelar os tokens que estão nas carteiras dos holders.
 * **Renunciar à autoridade de mintagem**: depois disso não dá mais para mintar tokens novos e a oferta total fica travada. Renunciar à mintagem costuma deixar os investidores mais tranquilos.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Configuração de autoridades</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>Configuração de autoridades</p></figcaption></figure>
 
 ### 6. Clique em “Confirm” para criar o token
 

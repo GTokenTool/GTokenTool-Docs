@@ -27,7 +27,7 @@ Criar token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gt
 
 Na página, confirme no canto superior direito que a rede é a **Mainnet** e clique em «Conectar carteira», autorizando na extensão que aparecer. Quando a conexão termina, o endereço da carteira aparece no canto superior direito.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Preencha as informações básicas
 
@@ -38,7 +38,7 @@ A seção «Informações básicas» tem quatro campos:
 * **Decimais:** recomendamos 9; com 9 decimais, o suprimento máximo é 10.000.000.000.
 * **Suprimento total:** apenas números inteiros; tudo é mintado para a carteira conectada.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Preenchimento das informações básicas"><figcaption><p>Informações básicas: nome, símbolo, decimais e suprimento total</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Preenchimento das informações básicas"><figcaption><p>Informações básicas: nome, símbolo, decimais e suprimento total</p></figcaption></figure>
 
 ### 3. Envie o logo e a descrição (opcional)
 
@@ -52,13 +52,13 @@ As «Opções de recurso» mudam o que o contrato on-chain é capaz de fazer e n
 * **Habilitar blacklist:** depois da emissão, você pode incluir endereços na blacklist em «Gerenciamento de token → Bloqueio».
 * **Sufixo personalizado:** o sufixo entra no nome do módulo do contrato e só aceita letras minúsculas.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Opções de recurso"><figcaption><p>Opções de recurso: blacklist e sufixo personalizado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Opções de recurso"><figcaption><p>Opções de recurso: blacklist e sufixo personalizado</p></figcaption></figure>
 
 ### 5. Confirme a emissão e assine
 
 Confira «Taxa de implantação: **10 SUI**» (o Gas é pago à parte) e clique em «Emitir»; confirme a autorização e o pagamento na carteira:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Botão de emissão e taxa"><figcaption><p>Área de emissão: taxa de implantação de 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Botão de emissão e taxa"><figcaption><p>Área de emissão: taxa de implantação de 10 SUI</p></figcaption></figure>
 
 Depois da implantação, dá para ver a transação e os dados do token no [explorador da Sui](https://suiscan.xyz/):
 

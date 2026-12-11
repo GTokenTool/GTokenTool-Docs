@@ -26,7 +26,7 @@ Gerenciar token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 No canto superior direito, confirme que a rede é a «Mainnet» e clique em «Conectar carteira». Recomendamos a Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Busque ou selecione o token
 
@@ -38,7 +38,7 @@ Em «Buscar token», cole o endereço do token e clique em «Buscar», ou clique
 
 Clique na aba «Queimar token» no topo da página e digite em «Valor» a quantidade de tokens a destruir.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
 
 ### 4. Clique em «Queimar» e confirme na carteira
 

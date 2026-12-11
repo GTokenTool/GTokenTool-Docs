@@ -25,7 +25,7 @@ Vào [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://www.g
 
 Trang không cần kết nối ví; ví tạo pool nhập khóa riêng ở bước 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Tạo pool và mua tranh: tạo pool cùng nhiều ví mua trong cùng khối</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Tạo pool và mua tranh: tạo pool cùng nhiều ví mua trong cùng khối</p></figcaption></figure>
 
 ### 2. Nhập khóa riêng ví tạo
 
@@ -37,7 +37,7 @@ Bên dưới hiển thị **địa chỉ ví** và **số dư BNB**. Tạo pool,
 Hãy dùng ví tạo pool hoàn toàn mới, không dùng ví giữ tài sản lâu dài; khóa riêng chỉ ký cục bộ, không tải lên, không ghi ra đĩa.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Nhập khóa riêng ví tạo, trang hiển thị địa chỉ và số dư BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Nhập khóa riêng ví tạo, trang hiển thị địa chỉ và số dư BNB</p></figcaption></figure>
 
 ### 3. Điền tham số thanh khoản
 
@@ -48,7 +48,7 @@ Hãy dùng ví tạo pool hoàn toàn mới, không dùng ví giữ tài sản l
 
 Hai số lượng quyết định giá mở bán: `Số lượng TokenA ÷ Số lượng TokenB` là giá khởi điểm. Điền xong, trang hiển thị ký hiệu, độ chính xác và số dư ví.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Điền địa chỉ và số lượng TokenA / TokenB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Điền địa chỉ và số lượng TokenA / TokenB</p></figcaption></figure>
 
 ### 4. Đặt công tắc giao dịch (tùy chọn)
 
@@ -56,7 +56,7 @@ Nếu hợp đồng TokenB có phương thức không tham số kiểu 「mở g
 
 Không chắc TokenB có phương thức này thì để trống.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Công tắc giao dịch: sau tạo pool gọi phương thức không tham số của TokenB để mở hoán đổi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Công tắc giao dịch: sau tạo pool gọi phương thức không tham số của TokenB để mở hoán đổi</p></figcaption></figure>
 
 ### 5. Nhập hoặc tạo ví mua
 
@@ -67,7 +67,7 @@ Trong 「Cài đặt tham số mua · Hộp công cụ」nhấp 「Tạo ví」h
 * Mỗi ví để dư khoảng 0.001 BNB làm Gas;
 * Phí dịch vụ nền tảng và phí tạo pool do ví tạo phía trên trả chung; ví trong bảng chỉ chịu lệnh mua và Gas của mình.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Tạo 3 ví mua, điền số tiền mua từng dòng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Tạo 3 ví mua, điền số tiền mua từng dòng</p></figcaption></figure>
 
 ### 6. Nhấp 「Xác nhận」
 
@@ -82,7 +82,7 @@ Trang sẽ mô phỏng toàn bó trước; lệnh nào không qua là dừng, kh
 
 Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên dưới liệt kê từng giao dịch trong bó (ví dụ 3 ví thì tổng 6 lệnh), mã có thể nhấp 「Trình duyệt khối」để xem.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Tạo pool và mua thành công: phí nền tảng, tạo pool và các lệnh mua cùng khối</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Tạo pool và mua thành công: phí nền tảng, tạo pool và các lệnh mua cùng khối</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

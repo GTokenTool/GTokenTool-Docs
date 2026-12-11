@@ -26,9 +26,9 @@ Abra a entrada Raydium: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0
 
 Confirme que a navegação lateral mostra Raydium, que a barra da direita traz “este módulo · área Raydium” e que “escolha de DEX” está em Raydium AMM. Clique em **Connect** no canto superior direito e confirme a rede **Solana Mainnet**. As capturas deste guia são do estado vazio, sem carteira conectada.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Entrada Raydium no valor de mercado, com Raydium AMM como DEX padrão"><figcaption><p>Na entrada Raydium o título continua “valor de mercado”, com Raydium AMM como DEX padrão</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Entrada Raydium no valor de mercado, com Raydium AMM como DEX padrão"><figcaption><p>Na entrada Raydium o título continua “valor de mercado”, com Raydium AMM como DEX padrão</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Par de tokens, com Raydium AMM como DEX padrão"><figcaption><p>A mesma área de par da entrada Jup, só que com Raydium AMM como DEX padrão</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Par de tokens, com Raydium AMM como DEX padrão"><figcaption><p>A mesma área de par da entrada Jup, só que com Raydium AMM como DEX padrão</p></figcaption></figure>
 
 A página não tem RaydiumV2, RaydiumV3 nem um controle separado de “tipo de pool”. Para trocar de pool dentro da família Raydium, mude em “escolha de DEX” para Raydium AMM, Raydium CPMM ou Raydium CLMM. A lista completa com 11 itens e a divergência entre “Raydium Auto” na descrição e o menu suspenso estão em [Bot de volume](jup-volume-bot.md).
 
@@ -40,7 +40,7 @@ Igual ao tutorial principal: em “par de tokens” escolha o token alvo e o tok
 
 No “log de execução” os botões também são “Iniciar”, “Parar”, “Limpar log” e “Consultar pool de liquidez”, com “taxa: 0.001 SOL” à direita. Depois de clicar em “Iniciar”, mantenha a página aberta e clique em “Parar” quando quiser encerrar. Este guia não tem captura de resultado, nem cliques em “Consultar pool de liquidez” ou “Vender tudo”.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>O log da entrada Raydium é igual ao da entrada Jup, com taxa de 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Log de execução: iniciar, parar, taxa de 0.001 SOL"><figcaption><p>O log da entrada Raydium é igual ao da entrada Jup, com taxa de 0.001 SOL</p></figcaption></figure>
 
 ## Resultado e cuidados
 

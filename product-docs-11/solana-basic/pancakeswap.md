@@ -20,47 +20,47 @@ PancakeSwap è il DEX più usato su BSC. Qui seguiamo il flusso standard V2: si 
 
 Apri PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc) e clicca "Connetti portafoglio" in alto a destra.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Apri PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Apri PancakeSwap</p></figcaption></figure>
 
 Scegli MetaMask e conferma nella finestra del portafoglio.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Scegli il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Scegli il portafoglio</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Connessione riuscita</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Connessione riuscita</p></figcaption></figure>
 
 ### 2. Apri la pagina di liquidità e scegli V2
 
 Nel menu vai su "Guadagna" → "Farm / Liquidità", oppure apri direttamente la [pagina delle posizioni di liquidità](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Entra in liquidità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Entra in liquidità</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Pagina delle posizioni di liquidità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Pagina delle posizioni di liquidità</p></figcaption></figure>
 
 Clicca "Aggiungi liquidità".
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Aggiungi liquidità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Aggiungi liquidità</p></figcaption></figure>
 
 ### 3. Scegli la coppia
 
 Seleziona le due valute: di solito a sinistra BNB o USDT, a destra il tuo token.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Scegli la coppia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Scegli la coppia</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Cerca il tuo token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Cerca il tuo token</p></figcaption></figure>
 
 Dopo aver scelto la coppia, assicurati di selezionare "Aggiungi liquidità V2". V3 va bene solo per i token standard: quelli con meccanismi particolari devono stare su V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Scegli V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Scegli V2</p></figcaption></figure>
 
 ### 4. Inserisci le quantità, autorizza e aggiungi
 
 Inserisci le quantità dei due lati secondo il tuo piano. Il rapporto tra le due è il prezzo iniziale: per esempio 1000 USDT + 1000 token significano un prezzo di lancio di 1 USDT.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Inserisci le quantità dei due lati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Inserisci le quantità dei due lati</p></figcaption></figure>
 
 Autorizza prima USDT e poi il tuo token.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Autorizza i token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Autorizza i token</p></figcaption></figure>
 
 Quando l'autorizzazione è andata a buon fine clicca "Aggiungi" e conferma nel portafoglio. Tornando alla pagina di liquidità vedrai le informazioni del pool.
 
@@ -70,25 +70,25 @@ Quando l'autorizzazione è andata a buon fine clicca "Aggiungi" e conferma nel p
 
 Nella pagina di liquidità trova la tua posizione e clicca "Gestisci questa coppia".
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Gestisci la posizione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Gestisci la posizione</p></figcaption></figure>
 
 Clicca "Rimuovi".
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Rimuovi liquidità</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Rimuovi liquidità</p></figcaption></figure>
 
 Scegli la percentuale da ritirare: 50% ne toglie metà, `Massimo` il 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Scegli la percentuale da ritirare</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Scegli la percentuale da ritirare</p></figcaption></figure>
 
 Clicca per autorizzare e approva nel portafoglio.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Autorizzazione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Autorizzazione</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Conferma nel portafoglio</p></figcaption></figure>
 
 Clicca di nuovo "Rimuovi" e conferma la transazione: la liquidità esce dal pool. Tornando alla pagina di liquidità la posizione non c'è più.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Conferma la rimozione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Conferma la rimozione</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Attesa della conferma on-chain</p></figcaption></figure>
 

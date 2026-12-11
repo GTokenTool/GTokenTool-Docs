@@ -38,9 +38,9 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 * **内盤のみバンドル**：作成 + 内盤購入のみで、外盤には移動しません。
 * **作成して外盤へ直行**：内盤を買い切った後、続けて PancakeSwap で初回購入します。最低 3 ウォレット（作成用 1、内盤用 1、外盤用 1）が必要です。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>蝴蝶内盤：先にネットワークを確認し、ローンチ方式を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>蝴蝶内盤：先にネットワークを確認し、ローンチ方式を選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>ローンチ方式：内盤のみバンドル / 作成して外盤へ直行</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>ローンチ方式：内盤のみバンドル / 作成して外盤へ直行</p></figcaption></figure>
 
 ### 2. ウォレットを準備
 
@@ -51,7 +51,7 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 
 1 つ目のウォレットが作成と全サービス料の支払いを担当します。各ウォレットに約 0.001 BNB のガス代を残し、準備ができたら「次へ」をクリックします。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 ウォレット準備：生成またはインポート。1 つ目が作成と支払いを担当</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 ウォレット準備：生成またはインポート。1 つ目が作成と支払いを担当</p></figcaption></figure>
 
 ### 3. トークン情報を入力
 
@@ -64,7 +64,7 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 
 入力が完了すると「次へ」がクリック可能になります。画像や名称が不足している場合は、ウィザード上部に不足内容が表示されます。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 トークン入力：ロゴ、名称、シンボル、説明、基軸トークン、ソーシャルリンク</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 トークン入力：ロゴ、名称、シンボル、説明、基軸トークン、ソーシャルリンク</p></figcaption></figure>
 
 ### 4. 税を設定（任意）
 
@@ -79,7 +79,7 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 
 画面には「現在の合計 x%」がリアルタイムで表示され、100% のときだけ続行できます。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>税配分の 4 項目の合計は必ず 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>税配分の 4 項目の合計は必ず 100%</p></figcaption></figure>
 
 ### 5. 金庫を有効化（任意）
 
@@ -87,7 +87,7 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 
 操作順：金庫ファクトリーを選択（またはアドレスを貼り付け）→「金庫パラメータを読み込む」→ 金庫が求める項目を入力 → 次へ進みます。金庫が不要ならオフのままにしてください。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>金庫（Vault）は任意機能。税を有効にし、BNB 基軸トークンを使う必要があります</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>金庫（Vault）は任意機能。税を有効にし、BNB 基軸トークンを使う必要があります</p></figcaption></figure>
 
 ### 6. 購入を設定
 
@@ -101,7 +101,7 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 
 1 つ目のウォレットが作成と全サービス料の支払いを担当し、同時に購入に参加することもできます。残りのウォレットは順に内盤と外盤の購入を割り当てられます。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 購入設定：行ごとに購入金額を入力し、手数料を集計</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 購入設定：行ごとに購入金額を入力し、手数料を集計</p></figcaption></figure>
 
 ### 7. 確認して作成
 
@@ -113,11 +113,11 @@ description: Flap でトークンを作成し、複数ウォレットで同一�
 
 **作成を確定** をクリックすると、ページはローカル署名して送信します。プラットフォームのサービス料、トークン作成、各ウォレットの購入が 1 つのバンドルに入ります。成功すると「x 件を送信済み」と今回作成したトークンのコントラクトアドレスが表示されます。
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 確認して作成：先に設定を確認し、その後作成を確定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 確認して作成：先に設定を確認し、その後作成を確定</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>確認通過：取引は送信されず、料金もかかりません</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>確認通過：取引は送信されず、料金もかかりません</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>作成成功：トークンアドレスと完了したステップを表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>作成成功：トークンアドレスと完了したステップを表示</p></figcaption></figure>
 
 ## 結果と注意点
 

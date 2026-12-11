@@ -27,7 +27,7 @@ GTokenTool 一括配布の「多対多送金」モードは、**複数の送信�
 
 右上でネットワークが「メインネット」であることを確認します。右側の「本モジュール」から切り替えて入ることもできます。ページは「準備 → 確定 → 一括送信」の 3 ステップです。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンと金額モードを選択
 
@@ -42,9 +42,9 @@ GTokenTool 一括配布の「多対多送金」モードは、**複数の送信�
 * **送信ウォレット（秘密鍵）**：1 行に 1 つの秘密鍵、またはファイルをアップロード。Ed25519 の Sui 秘密鍵のみ。
 * **受取アドレス**：1 行に 1 つのアドレス、またはファイルをアップロード。アドレスは自動で重複排除されます。
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="多対多の設定"><figcaption><p>金額モード、送信ウォレット、受取アドレス</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="多対多の設定"><figcaption><p>金額モード、送信ウォレット、受取アドレス</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="数量と送信"><figcaption><p>受取アドレスごとの数量、残高照会、送受信マッピング</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="数量と送信"><figcaption><p>受取アドレスごとの数量、残高照会、送受信マッピング</p></figcaption></figure>
 
 ### 4. 各受取アドレスの数量を設定
 

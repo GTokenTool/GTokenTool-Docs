@@ -24,7 +24,7 @@ GTokenTool の Sui トークン管理ページには「情報を変更」機能�
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンを検索または選択
 

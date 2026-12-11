@@ -20,7 +20,7 @@ description: 複数の旧ウォレットのネイティブトークンとトー�
 
 「移行元ウォレットの秘密鍵」に 1 行 1 つの秘密鍵を入力し、「移行先アドレス」に新しいウォレットアドレスを入力します。Binance の出金ページからコピーした `0x` なしのアドレスもそのまま貼り付けられます。
 
-<figure><img src="../../.gitbook/assets/en-wallet-migrate-form.png" alt=""><figcaption><p>移行元ウォレットの秘密鍵と移行先アドレスを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>移行元ウォレットの秘密鍵と移行先アドレスを入力</p></figcaption></figure>
 
 ### 2. 必要に応じてガス代の立て替えを有効化
 
@@ -35,7 +35,7 @@ description: 複数の旧ウォレットのネイティブトークンとトー�
 
 「資産をスキャン」をクリックすると、トークン、残高、精度、サービス料が一覧表示されます。
 
-<figure><img src="../../.gitbook/assets/en-wallet-migrate-scan.png" alt=""><figcaption><p>スキャン後に資産リストを確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>スキャン後に資産リストを確認</p></figcaption></figure>
 
 ### 4. リストを確認して移行
 

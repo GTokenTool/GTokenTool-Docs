@@ -30,7 +30,7 @@ Qui non c'è un campo "prezzo obiettivo", né controlli RaydiumV2, RaydiumV3 o u
 
 Intervallo di esecuzione (secondi) da 0 a 1, slippage (%) 10, GAS predefinito "Default" con valore 500000. Le impostazioni avanzate sono chiuse di default: multithread, più token insieme, numero di cicli. La descrizione recita: "Le funzioni facoltative sono tutte qui, chiuse per impostazione predefinita; se non ti servono, non toccarle."
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Parametri predefiniti del Dump, multithread spento"><figcaption><p>Scegli "Dump". L'importo fisso predefinito è 1000 e il multithread è spento</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Parametri predefiniti del Dump, multithread spento"><figcaption><p>Scegli "Dump". L'importo fisso predefinito è 1000 e il multithread è spento</p></figcaption></figure>
 
 ### 3. Se devi inviare più operazioni insieme, attiva il multithread
 
@@ -38,13 +38,13 @@ Attivando "Multithread" nelle impostazioni avanzate compare "1 voce attiva". App
 
 Se non ti servono più invii in parallelo, lascia il multithread spento.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Multithread attivo nel Dump, valore 4, intervallo 3-4 secondi"><figcaption><p>Attivato il multithread compare "1 voce attiva": 4 transazioni in parallelo, intervallo 3-4 secondi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Multithread attivo nel Dump, valore 4, intervallo 3-4 secondi"><figcaption><p>Attivato il multithread compare "1 voce attiva": 4 transazioni in parallelo, intervallo 3-4 secondi</p></figcaption></figure>
 
 ### 4. Clicca "Avvia" e lascia la pagina aperta
 
 In "Registro esecuzione" clicca "Avvia"; per fermare, "Ferma". Se non hai scelto il token, "Prezzo attuale" può mostrare $ NaN. A destra compare "Commissione: 0.001 SOL". Durante l'esecuzione la pagina deve restare aperta. Questa guida non include screenshot dei risultati.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

@@ -27,7 +27,7 @@ Solana에서는 토큰 계정마다 약 **0.00204 SOL**의 렌트가 잠깁니�
 
 **Solana Mainnet**을 선택하고 'Connect'를 누릅니다. 기본은 '현재 지갑' 탭입니다.
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="렌트 회수 현재 지갑"><figcaption><p>계정 닫기-렌트 회수(현재 지갑)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="렌트 회수 현재 지갑"><figcaption><p>계정 닫기-렌트 회수(현재 지갑)</p></figcaption></figure>
 
 ### 2. 안전 안내를 읽고 계정 필터링
 
@@ -38,7 +38,7 @@ Solana에서는 토큰 계정마다 약 **0.00204 SOL**의 렌트가 잠깁니�
 3. 회수액은 계정을 닫는 것에서 나오며 계정 내 토큰 수와 무관합니다(1개든 10만 개든 렌트는 같음).
 4. 예상 금액은 실제와 약간 다를 수 있으며 체결 기준입니다.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="안전 안내"><figcaption><p>안전 안내 팝업</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="안전 안내"><figcaption><p>안전 안내 팝업</p></figcaption></figure>
 
 '전체 / 비어 있는 계정' 필터로 걸러 '전체 선택' 또는 항목별 체크를 합니다. '빈 계정 회수'를 켜면 빈 계정도 함께 닫습니다.
 
@@ -46,7 +46,7 @@ Solana에서는 토큰 계정마다 약 **0.00204 SOL**의 렌트가 잠깁니�
 
 '예상 회수'와 닫을 계정 수를 확인하고 페이지 버튼으로 회수를 시작한 뒤 지갑에서 확인합니다. 요금 행에 이번 서비스 요금이 5%라고 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="토큰 목록과 빈 계정 회수"><figcaption><p>토큰 목록과 '빈 계정 회수' 스위치</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="토큰 목록과 빈 계정 회수"><figcaption><p>토큰 목록과 '빈 계정 회수' 스위치</p></figcaption></figure>
 
 {% hint style="danger" %}
 비어 있지 않은 계정은 소각 후 되돌릴 수 없습니다. 목록에 아직 가치 있는 토큰이나 NFT가 없는지 다시 확인하세요.
@@ -56,7 +56,7 @@ Solana에서는 토큰 계정마다 약 **0.00204 SOL**의 렌트가 잠깁니�
 
 '지갑 일괄 가져오기' 탭으로 전환하면(URL이 `rentRecovery?mode=batch`로 바뀜) 절차는 일괄 튜토리얼을 참고하세요. [일괄 입구](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)로 들어갈 수도 있습니다(같은 페이지의 일괄 모드로 이동).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="지갑 일괄 가져오기 탭"><figcaption><p>같은 페이지의 '지갑 일괄 가져오기' 모드</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="지갑 일괄 가져오기 탭"><figcaption><p>같은 페이지의 '지갑 일괄 가져오기' 모드</p></figcaption></figure>
 
 ## 결과와 주의사항
 

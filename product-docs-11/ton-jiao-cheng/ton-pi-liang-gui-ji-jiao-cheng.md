@@ -23,7 +23,7 @@ Apri la pagina: [https://ton.gtokentool.com/collection](https://ton.gtokentool.c
 
 La raccolta in blocco non richiede di collegare il portafoglio principale: gli asset arrivano dai portafogli che incolli e l'indirizzo di destinazione si compila a parte.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Impostazioni di raccolta"><figcaption><p>Voce delle impostazioni di raccolta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Impostazioni di raccolta"><figcaption><p>Voce delle impostazioni di raccolta</p></figcaption></figure>
 
 ### 2. Imposta l'obiettivo della raccolta
 
@@ -34,7 +34,7 @@ La raccolta in blocco non richiede di collegare il portafoglio principale: gli a
 
 Raccogliendo TON, commissione di servizio e gas di rete vengono detratti dal portafoglio di origine; con la raccolta totale l'ultima transazione porta via il saldo residuo, così il portafoglio di origine resta a zero.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Impostazione della raccolta"><figcaption><p>Riquadro rosso: inserisci l'indirizzo di raccolta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Impostazione della raccolta"><figcaption><p>Riquadro rosso: inserisci l'indirizzo di raccolta</p></figcaption></figure>
 
 ### 3. Importa i portafogli di origine
 
@@ -44,7 +44,7 @@ Dopo l'importazione la pagina mostra "N portafogli riconosciuti" e "N portafogli
 
 I portafogli nuovi possono risultare "non attivati": la prima raccolta li deploya e li attiva, quindi serve TON sufficiente per il primo deploy e per il gas, e la pagina indica il saldo minimo.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Importazione dei portafogli di origine"><figcaption><p>Riquadro rosso: portafogli riconosciuti ed eseguibili; sotto l'elenco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Importazione dei portafogli di origine"><figcaption><p>Riquadro rosso: portafogli riconosciuti ed eseguibili; sotto l'elenco</p></figcaption></figure>
 
 ### 4. Controlla i costi e avvia la raccolta
 
@@ -54,7 +54,7 @@ I portafogli nuovi possono risultare "non attivati": la prima raccolta li deploy
 
 Verificati indirizzo di destinazione, numero di portafogli eseguibili e totale commissioni, clicca "Avvia raccolta": lo strumento firma e invia portafoglio per portafoglio e alla fine mostra il risultato di ognuno.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Avvio della raccolta"><figcaption><p>Riquadro rosso: controlla i costi sopra e clicca "Avvia raccolta"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Avvio della raccolta"><figcaption><p>Riquadro rosso: controlla i costi sopra e clicca "Avvia raccolta"</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

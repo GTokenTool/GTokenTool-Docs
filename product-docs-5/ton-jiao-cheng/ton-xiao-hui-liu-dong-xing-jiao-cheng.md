@@ -26,13 +26,13 @@ No topo da página você escolhe o modo de operação:
 * **Operação por carteira:** usa a carteira conectada, com uma assinatura por passo;
 * **Operação por chave privada:** importe a chave privada ou a frase de recuperação e assine localmente.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Queima de liquidez"><figcaption><p>Página de queima de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Queima de liquidez"><figcaption><p>Página de queima de liquidez</p></figcaption></figure>
 
 ### 2. Encontre a posição de LP e selecione
 
 Depois de conectar ou importar a carteira, clique em «Atualizar» e a página lista em «Minha liquidez» as pools do endereço, o saldo de LP e a cota. Confira a pool e clique em «Selecionar».
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="Posições de LP"><figcaption><p>Em destaque: selecione a posição de LP a queimar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="Posições de LP"><figcaption><p>Em destaque: selecione a posição de LP a queimar</p></figcaption></figure>
 
 ### 3. Informe a quantidade e confirme o que é irreversível
 

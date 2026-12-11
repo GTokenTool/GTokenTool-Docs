@@ -20,7 +20,7 @@ Phí dịch vụ nền tảng là **0.001 SOL cho mỗi vị thế được ch�
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Rút thanh khoản hàng loạt khi chưa có dữ liệu"><figcaption><p>Rút thanh khoản hàng loạt (0 vị thế / phí 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Rút thanh khoản hàng loạt khi chưa có dữ liệu"><figcaption><p>Rút thanh khoản hàng loạt (0 vị thế / phí 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Xem tổng quan và danh sách vị thế
 

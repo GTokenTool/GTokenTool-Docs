@@ -23,7 +23,7 @@ Abra: [https://tron.gtokentool.com/createToken](https://tron.gtokentool.com/crea
 
 Confirme no canto superior direito que a rede é a «Mainnet» e clique em «Conectar carteira»; na janela, escolha a TronLink e autorize. O bloco «Plano de energia» no topo mostra a energia e a banda do endereço atual; sem energia, não é preciso fazer staking — ao clicar em «Começar a criar», a parte que falta é alugada automaticamente pelo preço de mercado.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Conectar carteira"><figcaption><p>Confirme a rede no canto superior direito e conecte a carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Conectar carteira"><figcaption><p>Confirme a rede no canto superior direito e conecte a carteira</p></figcaption></figure>
 
 ### 2. Escolha o tipo de token
 
@@ -34,7 +34,7 @@ A página oferece dois contratos TRC-20:
 
 Se você só quer um token comum, escolha o token padrão.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Escolha do tipo de token"><figcaption><p>Escolha entre token padrão e token com taxa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Escolha do tipo de token"><figcaption><p>Escolha entre token padrão e token com taxa</p></figcaption></figure>
 
 ### 3. Preencha as informações do token
 
@@ -44,7 +44,7 @@ Se você só quer um token comum, escolha o token padrão.
 * **Suprimento total:** tudo é mintado de uma vez para o endereço do administrador na implantação; o contrato não tem função de mintagem e o total não muda depois.
 * **Endereço do administrador:** a carteira que vai deter os tokens, normalmente a conectada. Ela fica registrada como owner do contrato, com apenas duas permissões — transferir a propriedade (transferOwnership) e renunciar a ela (renounceOwnership). Não existe pausar, blacklist nem mudar as taxas.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Preenchimento das informações do token"><figcaption><p>Informações do token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Preenchimento das informações do token"><figcaption><p>Informações do token</p></figcaption></figure>
 
 ### 4. Confira as taxas e crie
 
@@ -56,7 +56,7 @@ No rodapé do formulário aparecem, em tempo real, os custos da implantação:
 
 Confirme que o total «Estimado» cabe no saldo da carteira, clique em «Começar a criar» e revise a transação na janela da TronLink. Depois da confirmação on-chain, a página mostra o endereço do contrato do novo token e o código-fonte usado na implantação.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Conferência das taxas e criação"><figcaption><p>Confira as taxas e clique em «Começar a criar»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Conferência das taxas e criação"><figcaption><p>Confira as taxas e clique em «Começar a criar»</p></figcaption></figure>
 
 ### 5. Se precisar abrir o código (opcional)
 

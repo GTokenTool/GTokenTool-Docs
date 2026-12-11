@@ -30,9 +30,9 @@ Mở [trang tải MetaMask chính thức](https://metamask.io/download/), chọn
 
 Xác nhận biểu tượng ví Cáo và nhà phát hành `metamask.io`, nhấp 「Add to Chrome」→「Thêm tiện ích」; cài xong hãy ghim biểu tượng lên thanh công cụ để mở nhanh lần sau.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Tìm MetaMask trong Chrome Web Store, xác nhận nhà phát hành metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Tìm MetaMask trong Chrome Web Store, xác nhận nhà phát hành metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Nhấp 「Add to Chrome」để cài tiện ích</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Nhấp 「Add to Chrome」để cài tiện ích</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Nhấp 「Thêm tiện ích」trong hộp thoại của trình duyệt</p></figcaption></figure>
 

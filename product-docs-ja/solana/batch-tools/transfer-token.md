@@ -27,7 +27,7 @@ GTokenTool の一括送金ツールは、**1 つのウォレット**から複数
 
 右上で **Solana Mainnet** を選択し、「Connect」をクリックしてウォレットを接続します。接続に成功すると、確認エリアに残高などが表示されます。
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="一括送金フォーム"><figcaption><p>一括送金フォーム（送金資産 / 受取アドレス / 確認）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="一括送金フォーム"><figcaption><p>一括送金フォーム（送金資産 / 受取アドレス / 確認）</p></figcaption></figure>
 
 ### 2. 送金する資産を選択
 
@@ -58,9 +58,9 @@ GTokenTool の一括送金ツールは、**1 つのウォレット**から複数
 * **統一金額**：すべてのアドレスに同じ数量
 * **範囲でランダム**：最小 / 最大の間でアドレスごとにランダム入力
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="統一金額の自動入力"><figcaption><p>金額の自動入力：統一金額</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="統一金額の自動入力"><figcaption><p>金額の自動入力：統一金額</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="範囲ランダムの自動入力"><figcaption><p>金額の自動入力：範囲でランダム</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="範囲ランダムの自動入力"><figcaption><p>金額の自動入力：範囲でランダム</p></figcaption></figure>
 
 ### 5. 確認して取引を送信
 

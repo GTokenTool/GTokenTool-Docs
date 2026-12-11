@@ -26,7 +26,7 @@ Gestione token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.
 
 In alto a destra controlla che la rete sia "Mainnet" e clicca "Collega portafoglio"; meglio usare Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Cerca o seleziona il token
 
@@ -42,7 +42,7 @@ Clicca la scheda "Congela account" e inserisci in "Indirizzo" quello da bloccare
 * **Blocco globale**: blocca in una volta tutti i trasferimenti del token, utile per fermare subito una situazione critica
 * **Sblocca globale**: ripristina i trasferimenti globali
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
 
 Controlla l'indirizzo, clicca il pulsante corrispondente e conferma la transazione nel portafoglio (costo 1 SUI).
 
@@ -50,7 +50,7 @@ Controlla l'indirizzo, clicca il pulsante corrispondente e conferma la transazio
 
 Clicca la scheda "Sblocca account", inserisci l'indirizzo da sbloccare, clicca "Rimuovi blocco" e conferma nel portafoglio.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
 
 ### 5. Controlla il risultato
 

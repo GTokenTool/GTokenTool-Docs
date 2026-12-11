@@ -18,7 +18,7 @@ Ví vanity liên tục sinh khóa riêng, tính địa chỉ, so khớp đến k
 
 Mở trang, điền ký tự mong muốn vào 「Hậu tố」; cần tiền tố thì điền 「Tiền tố (tùy chọn)」, không kèm `0x`.
 
-<figure><img src="../../.gitbook/assets/en-wallet-vanity-form.png" alt=""><figcaption><p>Điền tiền tố / hậu tố rồi bắt đầu quét</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Điền tiền tố / hậu tố rồi bắt đầu quét</p></figcaption></figure>
 
 ### 2. Bắt đầu quét
 
@@ -28,7 +28,7 @@ Nhấp `Bắt đầu quét`, trình duyệt liên tục sinh khóa riêng và so
 
 Địa chỉ trúng tiền tố/hậu tố sẽ dừng lại, trang hiển thị địa chỉ và khóa riêng. Nhấp `Sao chép khóa riêng` hoặc `Tải sao lưu`, lưu ngoại tuyến ngay.
 
-<figure><img src="../../.gitbook/assets/en-wallet-vanity-result.png" alt=""><figcaption><p>Trúng điều kiện thì hiển thị địa chỉ và khóa riêng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Trúng điều kiện thì hiển thị địa chỉ và khóa riêng</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

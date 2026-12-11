@@ -28,7 +28,7 @@ GTokenTool の**流動性プール作成**ツールは、複数プラットフ�
 
 右上で言語が中国語、ネットワークが **Solana Mainnet** であることを確認し、「Connect」をクリックしてトークンを保有するウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 の空状態"><figcaption><p>流動性プール作成 · Raydium AMM V4（費用：プール作成ごとに 0.08 SOL）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 の空状態"><figcaption><p>流動性プール作成 · Raydium AMM V4（費用：プール作成ごとに 0.08 SOL）</p></figcaption></figure>
 
 ### 2. プール種別「AMM V4」を選択
 

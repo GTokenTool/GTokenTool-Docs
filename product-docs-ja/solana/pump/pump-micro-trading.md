@@ -25,13 +25,13 @@ description: インポートウォレットで pump.fun トークンに継続的
 
 ページタイトルは「微量出来高生成」です。**Connect** をクリックしてウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="微量出来高生成の未接続ページ全体"><figcaption><p>未接続時のページ全体：対象トークン、ウォレット一覧、設定、空の実行ログ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="微量出来高生成の未接続ページ全体"><figcaption><p>未接続時のページ全体：対象トークン、ウォレット一覧、設定、空の実行ログ</p></figcaption></figure>
 
 ### 2. 対象トークンと取引プラットフォームを選択
 
 「01 対象トークン」で「トークンアドレスを選択または入力」に従って入力し、取引プラットフォームを確認します（スクリーンショットでは **Pump**）。ドロップダウンには Raydium、Pump、PumpSwap、BonkFun、BoopFun、Moonit、Meteora、Orca などがあります。トークンがすでにボンディングカーブを離れている場合、ページが続行できないことがあるため、実際の取引プラットフォームに切り替えてください。
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="対象トークンの空入力とプラットフォーム"><figcaption><p>対象トークンアドレスを入力し、取引プラットフォームを確認（例は Pump）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="対象トークンの空入力とプラットフォーム"><figcaption><p>対象トークンアドレスを入力し、取引プラットフォームを確認（例は Pump）</p></figcaption></figure>
 
 ### 3. ウォレットをインポート
 
@@ -41,7 +41,7 @@ description: インポートウォレットで pump.fun トークンに継続的
 秘密鍵をチャットに貼り付けないでください。インポート後は更新で残高を確認できます。残高が 1 回の金額と予備費用を下回るウォレットはスキップされる場合があります。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="微量出来高生成のウォレット一覧の空状態"><figcaption><p>出来高生成に使うウォレットをインポート。未インポート時は一覧が空</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="微量出来高生成のウォレット一覧の空状態"><figcaption><p>出来高生成に使うウォレットをインポート。未インポート時は一覧が空</p></figcaption></figure>
 
 ### 4. パラメータを設定
 
@@ -55,13 +55,13 @@ description: インポートウォレットで pump.fun トークンに継続的
 
 未接続時はボタンが **Connect** です。接続してウォレットを選択したら、ページのボタンで開始します。費用は **0.001 SOL / 取引** と表示されます。パラメータを変える場合は先に停止し、再度開始してください。
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="設定と費用"><figcaption><p>1 回の購入金額、実行間隔、ウォレット順序、ガス、ラウンド数を設定。費用は 0.001 SOL / 取引</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="設定と費用"><figcaption><p>1 回の購入金額、実行間隔、ウォレット順序、ガス、ラウンド数を設定。費用は 0.001 SOL / 取引</p></figcaption></figure>
 
 ### 5. 実行ログを確認
 
 「実行ログ」は未実行時は 0 です。空の表には「実行のたびにウォレット、時刻、取引ハッシュがここに表示されます」とあります。このチュートリアルでは空のログのみを掲載し、実際のハッシュは掲載していません。
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="空の実行ログ"><figcaption><p>開始前の実行ログは空。開始後は取引ごとに時刻、ウォレット、ハッシュが表示されます</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="空の実行ログ"><figcaption><p>開始前の実行ログは空。開始後は取引ごとに時刻、ウォレット、ハッシュが表示されます</p></figcaption></figure>
 
 ## 結果と注意点
 

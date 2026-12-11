@@ -29,7 +29,7 @@ GTokenTool의 **락 생성** 도구는 지정 수량의 SPL 또는 Token-2022 �
 
 오른쪽 위 한국어와 **Solana Mainnet**을 확인하고 'Connect'를 누릅니다.
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="락 생성 빈 양식"><figcaption><p>락 생성(미연결 / 요금: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="락 생성 빈 양식"><figcaption><p>락 생성(미연결 / 요금: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. 토큰 또는 LP 선택
 
@@ -55,7 +55,7 @@ GTokenTool의 **락 생성** 도구는 지정 수량의 SPL 또는 Token-2022 �
 
 페이지 [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)을 엽니다.
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="락 관리 빈 목록"><figcaption><p>락 관리(지갑 연결 필요 / 요금: 무료)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="락 관리 빈 목록"><figcaption><p>락 관리(지갑 연결 필요 / 요금: 무료)</p></figcaption></figure>
 
 다른 지갑으로는 같은 기록을 볼 수 없습니다. 조회와 필터링은 **무료**이며 상태는 보통 잠금 중 / 수령 가능 / 수령 완료입니다.
 

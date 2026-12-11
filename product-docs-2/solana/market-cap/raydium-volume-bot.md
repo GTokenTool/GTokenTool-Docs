@@ -26,9 +26,9 @@ Mở lối Raydium: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](ht
 
 Xác nhận thanh điều hướng bên trái là Raydium, cột bên phải ghi 「Mô-đun này · Khu Raydium」, 「Chọn DEX」mặc định là Raydium AMM. Nhấp **Connect** ở góc phải trên, xác nhận mạng là **Solana Mainnet** và ngôn ngữ là tiếng Trung. Ảnh trong bài đều là trạng thái trống khi chưa kết nối ví.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Vào quản lý vốn hóa từ lối Raydium, DEX mặc định là Raydium AMM"><figcaption><p>Tiêu đề trang ở lối Raydium vẫn là quản lý vốn hóa, DEX mặc định là Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Vào quản lý vốn hóa từ lối Raydium, DEX mặc định là Raydium AMM"><figcaption><p>Tiêu đề trang ở lối Raydium vẫn là quản lý vốn hóa, DEX mặc định là Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Cặp token, Chọn DEX mặc định là Raydium AMM"><figcaption><p>Khu cặp token giống lối Jup, chỉ khác DEX mặc định là Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Cặp token, Chọn DEX mặc định là Raydium AMM"><figcaption><p>Khu cặp token giống lối Jup, chỉ khác DEX mặc định là Raydium AMM</p></figcaption></figure>
 
 Trên trang không có RaydiumV2, RaydiumV3 hay ô 「loại pool」riêng. Muốn đổi pool trong họ Raydium, hãy chọn Raydium AMM, Raydium CPMM hoặc Raydium CLMM ở 「Chọn DEX」. Danh sách đủ 11 mục, cùng chuyện mô tả trong trang nói 「Raydium Auto」nhưng menu thả xuống không có, xem tại [Bot vốn hóa](jup-volume-bot.md).
 
@@ -40,7 +40,7 @@ Giống bài chính: chọn token mục tiêu và token cơ sở trong 「Cặp 
 
 Các nút trong 「Nhật ký chạy」cũng là 「Bắt đầu」「Dừng」「Xóa nhật ký」「Tra pool thanh khoản」, bên phải hiển thị 「Phí: 0.001 SOL」. Sau khi nhấp 「Bắt đầu」, hãy giữ trang hiện tại luôn mở; cần kết thúc thì nhấp 「Dừng」. Bài này không có ảnh kết quả chạy, cũng không nhấp 「Tra pool thanh khoản」hay 「Bán tất cả」.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhật ký chạy ở lối Raydium giống lối Jup, phí là 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhật ký chạy ở lối Raydium giống lối Jup, phí là 0.001 SOL</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

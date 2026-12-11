@@ -31,7 +31,7 @@ A coleta em lote não exige conectar a carteira principal: os ativos vêm das ch
 
 Na coleta de TRX, a taxa de serviço e a de banda saem da carteira de origem.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Definição do destino da coleta"><figcaption><p>Informe o endereço de coleta e quanto transferir por carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Definição do destino da coleta"><figcaption><p>Informe o endereço de coleta e quanto transferir por carteira</p></figcaption></figure>
 
 ### 3. Importe as carteiras de origem
 
@@ -39,7 +39,7 @@ Cole as chaves privadas no campo, uma por linha; também aceita separação por 
 
 A chave é usada apenas na memória desta página, para assinar localmente: não é enviada, não fica salva no navegador e não vai para nenhum servidor. Use só carteiras temporárias de coleta e nunca cole a chave da carteira principal.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Importação das carteiras de origem"><figcaption><p>Uma chave por linha; a assinatura é local</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Importação das carteiras de origem"><figcaption><p>Uma chave por linha; a assinatura é local</p></figcaption></figure>
 
 ### 4. Confira as taxas e os endereços com problema
 
@@ -48,7 +48,7 @@ A chave é usada apenas na memória desta página, para assinar localmente: não
 
 Endereços sem saldo para a taxa são listados como exceção e não são assinados.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Conferência das taxas"><figcaption><p>Confira a taxa de 2 TRX por endereço e clique em «Iniciar coleta»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Conferência das taxas"><figcaption><p>Confira a taxa de 2 TRX por endereço e clique em «Iniciar coleta»</p></figcaption></figure>
 
 ### 5. Comece a coleta
 

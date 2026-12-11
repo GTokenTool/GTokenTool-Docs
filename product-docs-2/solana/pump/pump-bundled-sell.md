@@ -25,13 +25,13 @@ Mở: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.co
 
 Tiêu đề trang là 「Bán hàng loạt nhiều ví」. Nhấp **Connect** để kết nối ví và xác nhận **Solana Mainnet**. Trang này không có ô chọn DEX / loại pool; các nhãn PUMP / SEL trên thanh trên cùng chỉ là nhãn tĩnh.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Toàn trang bán hàng loạt nhiều ví khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: địa chỉ token, danh sách ví và tip tăng tốc; nút thao tác là Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Toàn trang bán hàng loạt nhiều ví khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: địa chỉ token, danh sách ví và tip tăng tốc; nút thao tác là Connect</p></figcaption></figure>
 
 ### 2. Nhập địa chỉ token
 
 Trong 「01 Địa chỉ token」, điền token cần bán theo gợi ý 「Chọn hoặc nhập địa chỉ token」.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Ô địa chỉ token đang trống"><figcaption><p>Chọn hoặc nhập token cần bán vào ô địa chỉ token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Ô địa chỉ token đang trống"><figcaption><p>Chọn hoặc nhập token cần bán vào ô địa chỉ token</p></figcaption></figure>
 
 ### 3. Nhập ví bán
 
@@ -41,7 +41,7 @@ Trong 「02 Danh sách ví」, nhấp 「Nhập ví」. Ngoài ra còn có 「L�
 Chỉ nhập ví ở đúng mục nhập trên trang chính thức, đừng gửi private key cho người khác hay dán vào chat. Nhập xong nên nhấp 「Làm mới ví」 để đối chiếu số dư rồi mới làm tiếp.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Danh sách ví đang trống"><figcaption><p>Khi danh sách ví trống, nhấp 「Nhập ví」 để thêm; có thể dùng làm mới ví, xóa tất cả, chuyển khoản, thu gom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Danh sách ví đang trống"><figcaption><p>Khi danh sách ví trống, nhấp 「Nhập ví」 để thêm; có thể dùng làm mới ví, xóa tất cả, chuyển khoản, thu gom</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và đặt tip ưu tiên
 
@@ -55,7 +55,7 @@ Trong 「03 Tip tăng tốc」, chọn **mặc định 0.0001** / **nhanh 0.0003
 
 Phần giới thiệu đầu trang và dòng 「bên chịu phí」 trong hướng dẫn lại ghi: địa chỉ đầu trả phí dịch vụ, **địa chỉ cuối trả tip Jito**. Điều này không khớp với câu 「tip ưu tiên cũng trừ từ ví đầu tiên」trong biểu mẫu. Hãy đọc cả hai chỗ và theo đúng nội dung hiển thị trên trang trước khi gửi.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Giải thích phí và tip tăng tốc"><figcaption><p>Đối chiếu phí dịch vụ, tip ưu tiên và phí mạng, rồi chọn mức tip tăng tốc</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Giải thích phí và tip tăng tốc"><figcaption><p>Đối chiếu phí dịch vụ, tip ưu tiên và phí mạng, rồi chọn mức tip tăng tốc</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

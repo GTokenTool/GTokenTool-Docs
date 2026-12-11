@@ -26,13 +26,13 @@ description: Sui Cetus で流動性を追加・削除：既存プールでポジ
 
 指定のトークンアドレスを入力し、「すべてのプール」をクリックします。
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 作成したプール情報が表示されるので、その項目をクリックしてプール詳細へ進みます。
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ description: Sui Cetus で流動性を追加・削除：既存プールでポジ
 
 通常はデフォルトのスリッページでかまいません。追加する流動性の数量を選び、流動性追加をクリックし、表示されるウォレットで取引を確認すると追加完了です。
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

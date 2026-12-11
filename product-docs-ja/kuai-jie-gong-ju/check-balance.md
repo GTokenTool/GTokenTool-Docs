@@ -17,13 +17,13 @@ description: 完全無料の便利なツール。複数のウォレット残高�
 
 [残高一括確認](https://gtokentool.com/batchCheckBalance?chainId=56) を開き、アドレスをリストに貼り付けます。改行、カンマ、セミコロン、スペースで区切れ、重複アドレスは自動で排除されます。トークンアドレスを空欄にするとネイティブトークンを照会します。
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>アドレスを貼り付けて有効件数を確認。トークンアドレスは空欄でも可</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>アドレスを貼り付けて有効件数を確認。トークンアドレスは空欄でも可</p></figcaption></figure>
 
 ### 2. 「残高を照会」をクリック
 
 1 バッチのアドレスを 1 回のバッチリクエストで処理し、各アドレスのネイティブトークンまたはトークン残高を一覧表示します。
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>照会結果：アドレス、残高、合計</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>照会結果：アドレス、残高、合計</p></figcaption></figure>
 
 ### 3. エクスポートまたは続けて操作
 

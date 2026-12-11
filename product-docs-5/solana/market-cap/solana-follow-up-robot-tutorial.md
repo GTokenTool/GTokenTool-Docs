@@ -23,7 +23,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://s
 
 Clique em **Connect** no canto superior direito e confirme a rede **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Página do bot de venda follow-up, com Connect e Solana Mainnet no canto superior direito"><figcaption><p>Entre na página do bot, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Página do bot de venda follow-up, com Connect e Solana Mainnet no canto superior direito"><figcaption><p>Entre na página do bot, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
 
 ### 2. Escolha o modo de monitoramento e adicione tokens
 
@@ -31,11 +31,11 @@ Em “Tokens monitorados”, escolha o modo. O padrão é “monitoramento muito
 
 Sem tokens ainda, a lista mostra “nenhum token. Adicione um endereço de token para criar a primeira tarefa de monitoramento.”
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Tokens monitorados: um-para-muitos e muitos-para-muitos, com a lista vazia"><figcaption><p>Escolha “um-para-muitos” ou “muitos-para-muitos” e adicione os tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Tokens monitorados: um-para-muitos e muitos-para-muitos, com a lista vazia"><figcaption><p>Escolha “um-para-muitos” ou “muitos-para-muitos” e adicione os tokens</p></figcaption></figure>
 
 Clique em “+ Adicionar token” e preencha em “Adicionar monitoramento de token”, seguindo “informe o endereço do token, um por linha”. O rodapé mostra quantos endereços sobraram depois de remover duplicados. Use “Limpar” para recomeçar ou “Confirmar” para adicionar.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Janela de adição de monitoramento de token"><figcaption><p>Informe um endereço de token por linha e confirme para adicionar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Janela de adição de monitoramento de token"><figcaption><p>Informe um endereço de token por linha e confirme para adicionar</p></figcaption></figure>
 
 ### 3. Ajuste as regras de venda
 
@@ -43,13 +43,13 @@ Em “Regras de venda”, a rota do pool aparece como RAYDIUM CLMM, marcada como
 
 “Filtrar pelo tamanho da ordem de compra” e “zerar e passar a seguir” são opcionais. Com o filtro ativo, você define “valor mínimo em USDC” e “quantidade mínima de tokens”; deixar em branco significa sem limite. Com “zerar e passar a seguir” ativo, você define o “limite em USDC”: ao atingir o valor, o bot vende a posição inteira uma vez e depois continua seguindo as próximas ordens. Sem filtro, toda ordem de compra detectada é monitorada.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Regras de venda: RAYDIUM CLMM, moeda base USDC"><figcaption><p>Regras de venda: rota do pool RAYDIUM CLMM, moeda base USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Regras de venda: RAYDIUM CLMM, moeda base USDC"><figcaption><p>Regras de venda: rota do pool RAYDIUM CLMM, moeda base USDC</p></figcaption></figure>
 
 ### 4. Configure a notificação do Telegram (opcional)
 
 “Notificações e infraestrutura” é opcional: sem preencher, o monitoramento continua funcionando. Na página de follow-up a “Notificação do Telegram” já vem ativada. Preencha em “ID do grupo” o ID do seu grupo do Telegram; o campo mostra a dica “informe o ID do seu grupo do Telegram”. Para descobrir o ID e convidar o bot, veja [Configurar alertas de venda follow-up](set-up-follow-up-selling-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notificação do Telegram e ID do grupo"><figcaption><p>A página de follow-up já vem com a notificação do Telegram ativada; preencha o “ID do grupo”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notificação do Telegram e ID do grupo"><figcaption><p>A página de follow-up já vem com a notificação do Telegram ativada; preencha o “ID do grupo”</p></figcaption></figure>
 
 ### 5. Importe as carteiras de execução
 
@@ -59,7 +59,7 @@ Antes de cada uso, clique em “Atualizar carteira” para ver os saldos mais re
 
 No modo um-para-muitos, uma carteira monitora todos os tokens selecionados. No muitos-para-muitos, a 1ª carteira corresponde ao 1º token; o FAQ da página exige que o número de carteiras marcadas seja igual ao de tokens selecionados, e o guia de uso diz que não pode ser maior.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Carteiras de execução vazias"><figcaption><p>Importe as carteiras de execução; sem importação, a lista fica vazia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Carteiras de execução vazias"><figcaption><p>Importe as carteiras de execução; sem importação, a lista fica vazia</p></figcaption></figure>
 
 ### 6. Confira a checagem inicial e clique em “Iniciar tokens não monitorados”
 
@@ -67,13 +67,13 @@ Em “Iniciar monitoramento”, veja a “Checagem antes de iniciar”. Se algo 
 
 Enquanto tokens e carteiras não estiverem prontos, “Iniciar tokens não monitorados” fica indisponível.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Checagem inicial, iniciar tokens não monitorados e parar selecionados"><figcaption><p>Depois de conferir a checagem inicial, clique em “Iniciar tokens não monitorados”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Checagem inicial, iniciar tokens não monitorados e parar selecionados"><figcaption><p>Depois de conferir a checagem inicial, clique em “Iniciar tokens não monitorados”</p></figcaption></figure>
 
 ### 7. Mantenha a página aberta e acompanhe o log
 
 Depois de iniciar, mantenha a página aberta. Sem eventos, o log mostra: “nenhum evento. Depois de iniciar o monitoramento, as ordens capturadas, os resultados das vendas e os links das transações aparecem aqui”. Use “Limpar log” para apagar o registro. No rodapé do log aparecem “taxa de venda · 5%” e “sessão local · chave privada não custodiada”.
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Log de execução vazio, com taxa de venda de 5% no rodapé"><figcaption><p>Log de execução; no rodapé, taxa de 5% e sessão local sem custódia da chave privada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Log de execução vazio, com taxa de venda de 5% no rodapé"><figcaption><p>Log de execução; no rodapé, taxa de 5% e sessão local sem custódia da chave privada</p></figcaption></figure>
 
 Se você configurou o Telegram, as mensagens de venda também chegam no grupo. A imagem abaixo serve só para comparar o formato — não é o resultado desta operação.
 

@@ -36,7 +36,7 @@ GTokenTool의 다대다 전송은 **여러 발신 지갑 → 여러 수취 주�
 
 행 수가 같고 주소가 맞는지 확인하고 '다음'을 누릅니다. 페이지 하단에 요금 약 **0.001 SOL**(쌍 기준)이 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="다대다 전송 준비 단계"><figcaption><p>다대다 전송 · 1단계 준비</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="다대다 전송 준비 단계"><figcaption><p>다대다 전송 · 1단계 준비</p></figcaption></figure>
 
 ### 2. '확정': 수량과 간격 설정
 

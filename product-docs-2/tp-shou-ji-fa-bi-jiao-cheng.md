@@ -18,17 +18,17 @@ Khi không có máy tính, bạn vẫn dùng được ví TP hoặc ví OKX Web3
 
 Mở ví TP (hoặc ví OKX Web3), chuyển sang chuỗi muốn phát hành token, nhấp 「Khám phá」ở thanh dưới cùng.
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Mở ví TP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Mở ví TP</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>Chuyển chuỗi và vào Khám phá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>Chuyển chuỗi và vào Khám phá</p></figcaption></figure>
 
 ### 2. Nhập website và kết nối ví
 
 Trong ô địa chỉ của 「Khám phá」nhập website nền tảng: [www.gtokentool.com](https://www.gtokentool.com/), mở ra rồi nhấp 「Kết nối ví」.
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Mở website GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Mở website GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
 
 ### 3. Nhấp vào mô-đun tạo token
 

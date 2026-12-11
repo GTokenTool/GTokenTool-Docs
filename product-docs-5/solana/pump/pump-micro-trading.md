@@ -25,13 +25,13 @@ Acesse: [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtoke
 
 O título da página é «Micro volume». Clique em **Connect** para conectar a carteira.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Página inteira de micro volume, sem carteira conectada"><figcaption><p>Tela completa sem conexão: token do volume, lista de carteiras, configurações do volume e log de execução vazio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Página inteira de micro volume, sem carteira conectada"><figcaption><p>Tela completa sem conexão: token do volume, lista de carteiras, configurações do volume e log de execução vazio</p></figcaption></figure>
 
 ### 2. Escolha o token e a plataforma
 
 Em «01 Token do volume», preencha o token conforme «selecione ou informe o endereço do token» e confirme a plataforma (a captura mostra **Pump**). A lista inclui Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca e outros. Se o token já saiu da curva de bonding, a página pode não continuar; nesse caso escolha a plataforma onde ele está de fato.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Campo do token do volume e plataforma"><figcaption><p>Preencha o endereço do token e confirme a plataforma (exemplo: Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Campo do token do volume e plataforma"><figcaption><p>Preencha o endereço do token e confirme a plataforma (exemplo: Pump)</p></figcaption></figure>
 
 ### 3. Importe as carteiras do volume
 
@@ -41,7 +41,7 @@ Em «02 Lista de carteiras», clique em «Importar carteiras». O estado vazio a
 Não cole chaves privadas em conversas. Depois de importar, use atualizar para conferir o saldo; carteiras com saldo abaixo do valor da ordem mais a reserva de custos podem ser puladas.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Lista de carteiras do micro volume vazia"><figcaption><p>Importe as carteiras que farão o volume; sem importação, a lista fica vazia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Lista de carteiras do micro volume vazia"><figcaption><p>Importe as carteiras que farão o volume; sem importação, a lista fica vazia</p></figcaption></figure>
 
 ### 4. Defina os parâmetros do volume
 
@@ -55,13 +55,13 @@ Em «03 Configurações do volume», ajuste (com a tarefa ainda parada):
 
 Sem conexão, o botão é **Connect**; conectado e com as carteiras marcadas, inicie pelo botão da página. A taxa aparece como **0.001 SOL por ordem**. Para mudar parâmetros, pare e comece de novo.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Configurações do volume e custos"><figcaption><p>Defina valor por compra, intervalo, ordem das carteiras, Gas e rodadas; a taxa é de 0.001 SOL por ordem</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Configurações do volume e custos"><figcaption><p>Defina valor por compra, intervalo, ordem das carteiras, Gas e rodadas; a taxa é de 0.001 SOL por ordem</p></figcaption></figure>
 
 ### 5. Acompanhe o log de execução
 
 O «Log de execução» fica em 0 enquanto não roda. A tabela vazia explica: cada execução aparece aqui com carteira, horário e hash da transação. Este tutorial mostra apenas o log vazio, sem capturar hashes reais.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Log de execução vazio"><figcaption><p>O log fica vazio antes de começar; depois mostra horário, carteira e hash de cada ordem</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Log de execução vazio"><figcaption><p>O log fica vazio antes de começar; depois mostra horário, carteira e hash de cada ordem</p></figcaption></figure>
 
 ## Resultado e cuidados
 

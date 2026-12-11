@@ -79,7 +79,7 @@ description: コミュニティでブロックチェーンに関するあらゆ�
 
 ## チャネル
 
-<figure><img src=".gitbook/assets/Snipaste_2025-10-24_13-58-46.png" alt="" width="438"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2025-10-24_13-58-46.png" alt="" width="438"><figcaption></figcaption></figure>
 
 ### GTokenTool へのリンク <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

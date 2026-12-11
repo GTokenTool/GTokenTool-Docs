@@ -23,13 +23,13 @@ Mở trang đóng băng tự động: [https://sol.gtokentool.com/zh-CN/market/a
 
 Nhấp **Connect** ở góc phải trên để kết nối ví và xác nhận mạng là **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Trang đóng băng tự động, góc phải trên là Connect và Solana Mainnet"><figcaption><p>Vào trang đóng băng tự động, kết nối ví và xác nhận mạng là Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Trang đóng băng tự động, góc phải trên là Connect và Solana Mainnet"><figcaption><p>Vào trang đóng băng tự động, kết nối ví và xác nhận mạng là Solana Mainnet</p></figcaption></figure>
 
 ### 2. Chọn chế độ theo dõi
 
 Trong 「Cài đặt theo dõi」, chọn chế độ. Trang mặc định chọn 「Theo dõi một-nhiều」và ghi rõ: chỉ cần chọn một ví là có thể theo dõi toàn bộ token đã chọn. 「Theo dõi nhiều-nhiều」thì ví và token ghép theo cặp, ví thứ 1 ứng với token thứ 1, cứ thế tiếp tục. Khi mọi token dùng chung một ví ký thì chọn 「một-nhiều」; khi mỗi token cần ví riêng thì chọn 「nhiều-nhiều」.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Cài đặt theo dõi: theo dõi một-nhiều, đóng băng tự động, tự gắn theo dõi, cài đặt nâng cao"><figcaption><p>Mặc định 「Theo dõi một-nhiều」. Đóng băng tự động và tự gắn theo dõi mặc định tắt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Cài đặt theo dõi: theo dõi một-nhiều, đóng băng tự động, tự gắn theo dõi, cài đặt nâng cao"><figcaption><p>Mặc định 「Theo dõi một-nhiều」. Đóng băng tự động và tự gắn theo dõi mặc định tắt</p></figcaption></figure>
 
 ### 3. Bật 「Đóng băng tự động」và 「Tự gắn theo dõi」khi cần
 
@@ -45,19 +45,19 @@ Trong 「Cài đặt theo dõi」, chọn chế độ. Trang mặc định chọ
 
 **Thông báo Telegram:** trang này mặc định tắt. Bật lên sẽ hiện 「ID nhóm」, gợi ý trong ô là 「Nhập ID nhóm Telegram của bạn」. Cách lấy ID nhóm và mời bot thông báo xem [Cài cảnh báo đóng băng tự động](set-up-auto-freeze-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Thông báo Telegram và ID nhóm sau khi bật"><figcaption><p>Thông báo Telegram ở trang này mặc định tắt, bật lên rồi điền 「ID nhóm」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Thông báo Telegram và ID nhóm sau khi bật"><figcaption><p>Thông báo Telegram ở trang này mặc định tắt, bật lên rồi điền 「ID nhóm」</p></figcaption></figure>
 
 **Điều kiện kích hoạt:** mặc định kích hoạt tất cả. 「Lọc theo quy mô lệnh mua」mặc định tắt. Bật lên sẽ hiện 「Số SOL mua ≥」và 「Số TOKEN mua ≥」, gợi ý là 「Không đặt điều kiện này thì để trống」. Ở đây không có trường USDC.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Lọc theo quy mô lệnh mua: số SOL mua và số TOKEN mua"><figcaption><p>Bật 「Lọc theo quy mô lệnh mua」rồi đặt điều kiện theo số SOL mua hoặc số TOKEN mua</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Lọc theo quy mô lệnh mua: số SOL mua và số TOKEN mua"><figcaption><p>Bật 「Lọc theo quy mô lệnh mua」rồi đặt điều kiện theo số SOL mua hoặc số TOKEN mua</p></figcaption></figure>
 
 **Danh sách trắng đóng băng:** địa chỉ đã có trong danh sách trắng sẽ không bị đóng băng. Bật lên rồi điền theo gợi ý 「Mỗi dòng một địa chỉ ví」.
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Danh sách trắng đóng băng, gợi ý mỗi dòng một địa chỉ ví"><figcaption><p>Danh sách trắng đóng băng: mỗi dòng một địa chỉ ví</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Danh sách trắng đóng băng, gợi ý mỗi dòng một địa chỉ ví"><figcaption><p>Danh sách trắng đóng băng: mỗi dòng một địa chỉ ví</p></figcaption></figure>
 
 **Chọn DEX / tuyến pool thanh khoản:** giá trị mặc định là PumpFun Swap, các lựa chọn trong menu hiện là Raydium CLMM và PumpFun Swap. Trong khi đó phần 「Mô tả」của trang lại ghi: 「Hiện hỗ trợ thêm và theo dõi pool thanh khoản USDC của Raydium CLMM, hãy chắc chắn ví theo dõi có đủ SOL và token, cùng một ít USDC.」và 「Muốn bổ sung token, hãy tắt theo dõi trước. Nếu tắt không được, hãy làm mới trang.」Menu có PumpFun Swap nhưng phần mô tả hiện chỉ nhắc Raydium CLMM. Hãy căn theo pool bạn thực sự muốn theo dõi, chọn DEX tương ứng trên trang và để ý nhắc nhở trong 「Mô tả」.
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="Menu chọn DEX: Raydium CLMM và PumpFun Swap"><figcaption><p>Chọn DEX hiện có Raydium CLMM và PumpFun Swap, mặc định là PumpFun Swap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="Menu chọn DEX: Raydium CLMM và PumpFun Swap"><figcaption><p>Chọn DEX hiện có Raydium CLMM và PumpFun Swap, mặc định là PumpFun Swap</p></figcaption></figure>
 
 ### 5. Thêm token vào hàng đợi token
 
@@ -65,7 +65,7 @@ Trong 「Cài đặt theo dõi」, chọn chế độ. Trang mặc định chọ
 
 Nhấp 「Thêm token」hoặc 「+ Thêm token」, cửa sổ 「Thêm theo dõi token」hiện ra giống trang bán theo dõi: nhập địa chỉ token mỗi dòng một địa chỉ, cuối cửa sổ hiển thị số địa chỉ sau khi loại trùng, có thể 「Xóa hết」hoặc 「Xác nhận」.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Cửa sổ thêm theo dõi token"><figcaption><p>Thêm token vào hàng đợi token, mỗi dòng một địa chỉ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Cửa sổ thêm theo dõi token"><figcaption><p>Thêm token vào hàng đợi token, mỗi dòng một địa chỉ</p></figcaption></figure>
 
 Muốn bổ sung token, hãy tắt theo dõi trước. Nếu tắt không được, hãy làm mới trang.
 
@@ -75,7 +75,7 @@ Trong 「Ví thực thi đóng băng」, nhấp 「Import ví」. Ngoài ra còn
 
 Ở chế độ một-nhiều, mọi token đã chọn dùng chung một ví ký. Ở chế độ nhiều-nhiều, ví thứ 1 ứng với token thứ 1, số ví được tick không được vượt quá số token đã chọn; khi bỏ bớt token, các ví vượt hạn mức sẽ tự bỏ tick.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Trạng thái trống của ví thực thi đóng băng"><figcaption><p>Import ví thực thi đóng băng. Chưa import thì danh sách trống</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Trạng thái trống của ví thực thi đóng băng"><figcaption><p>Import ví thực thi đóng băng. Chưa import thì danh sách trống</p></figcaption></figure>
 
 ### 7. Nhấp 「Chạy mục đã chọn」và giữ trang mở
 
@@ -83,7 +83,7 @@ Trước tiên tick token cần theo dõi và ví tương ứng, kiểm tra quy 
 
 Khi chưa có sự kiện, nhật ký thực thi sẽ nhắc rằng sau khi khởi động có thể xem các lệnh mua bắt được và kết quả. Có thể dùng 「Xóa nhật ký」để xóa bản ghi. Bên dưới nhật ký ghi 「Phí: 5%」.
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="Hàng đợi token và nhật ký thực thi, phí 5%"><figcaption><p>Nhấp 「Chạy mục đã chọn」trong hàng đợi token và xem kết quả ở nhật ký thực thi. Phía dưới ghi phí 5%</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="Hàng đợi token và nhật ký thực thi, phí 5%"><figcaption><p>Nhấp 「Chạy mục đã chọn」trong hàng đợi token và xem kết quả ở nhật ký thực thi. Phía dưới ghi phí 5%</p></figcaption></figure>
 
 Nếu đã bật thông báo Telegram, nhóm cũng sẽ nhận cảnh báo. Ảnh dưới chỉ để đối chiếu định dạng tin nhắn, không phải kết quả của lần thao tác này.
 

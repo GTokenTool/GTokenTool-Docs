@@ -23,19 +23,19 @@ Apri la pagina: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.c
 
 Non serve collegare il portafoglio: basta indicare la quantità.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Generatore di portafogli"><figcaption><p>Voce del generatore di portafogli</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Generatore di portafogli"><figcaption><p>Voce del generatore di portafogli</p></figcaption></figure>
 
 ### 2. Indica la quantità
 
 In "Inserisci quantità" scrivi quanti portafogli vuoi generare. Nessun tetto di 500; più è alto il numero, più tempo richiede.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Inserimento della quantità"><figcaption><p>Scrivi la quantità nel campo (riquadro rosso)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Inserimento della quantità"><figcaption><p>Scrivi la quantità nel campo (riquadro rosso)</p></figcaption></figure>
 
 ### 3. Clicca genera portafogli
 
 Dopo il clic la pagina mostra "Generazione x / totale" e la barra di avanzamento, con la tabella aggiornata ogni 25 portafogli. Puoi fermarti quando vuoi con "Stop": i portafogli già creati restano.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Avanzamento della generazione"><figcaption><p>Riquadro rosso: avanzamento e pulsante "Stop"; sotto i portafogli già creati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Avanzamento della generazione"><figcaption><p>Riquadro rosso: avanzamento e pulsante "Stop"; sotto i portafogli già creati</p></figcaption></figure>
 
 Al termine la tabella elenca indirizzo e chiave privata (frase di recupero) di ogni portafoglio: il passo successivo è l'esportazione in Excel.
 
@@ -45,7 +45,7 @@ Clicca "Esporta Excel" per esportare tutti i portafogli generati. Il file contie
 
 Se devi generare un altro gruppo, esporta prima quello attuale: il nuovo gruppo sostituisce la tabella e non si somma.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Esportazione in Excel"><figcaption><p>Riquadro rosso: al termine clicca "Esporta Excel"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Esportazione in Excel"><figcaption><p>Riquadro rosso: al termine clicca "Esporta Excel"</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

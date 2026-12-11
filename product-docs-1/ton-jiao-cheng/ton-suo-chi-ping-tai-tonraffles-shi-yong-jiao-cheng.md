@@ -10,13 +10,13 @@ description: 'Ton Raffles는 TON 블록체인의 Grow Community 생태계로 Jet
 
 Tonraffles 공식 웹사이트 [https://tonraffles.app/lock](https://tonraffles.app/lock)에 접속해 오른쪽 위 `Connect Wallet`을 눌러 지갑을 연결합니다.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 지갑 선택 페이지가 뜨면 Tonkeeper를 설치했다면 Tonkeeper를 선택하고 다른 확장 지갑이면 해당 지갑을 선택합니다.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 연결이 끝나면 오른쪽 위에 지갑 주소가 나타납니다.
 
@@ -26,11 +26,11 @@ Tonraffles 공식 웹사이트 [https://tonraffles.app/lock](https://tonraffles.
 
 페이지 중앙의 `Add lock`을 클릭합니다.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 잠금 정보 입력
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:**&#xC7A0;글 대상 컨트랙트 주소.
 

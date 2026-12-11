@@ -31,7 +31,7 @@ GTokenTool の一括回収ツールは、複数ウォレットの TRX または 
 
 TRX を回収する場合、サービス料と帯域幅手数料は移行元ウォレットから差し引かれます。
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="回収先を設定"><figcaption><p>回収アドレスと各ウォレットの送金額を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="回収先を設定"><figcaption><p>回収アドレスと各ウォレットの送金額を入力</p></figcaption></figure>
 
 ### 3. 移行元ウォレットをインポート
 
@@ -39,7 +39,7 @@ TRX を回収する場合、サービス料と帯域幅手数料は移行元ウ�
 
 秘密鍵は本ページのメモリ内でのローカル署名にのみ使われ、アップロード、ブラウザストレージへの書き込み、サーバー送信は行われません。回収専用の一時ウォレットだけを入力し、メインウォレットの秘密鍵は貼り付けないでください。
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="移行元ウォレットをインポート"><figcaption><p>1 行に 1 つの秘密鍵。秘密鍵はローカル署名のみ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="移行元ウォレットをインポート"><figcaption><p>1 行に 1 つの秘密鍵。秘密鍵はローカル署名のみ</p></figcaption></figure>
 
 ### 4. 費用と異常アドレスを確認
 
@@ -48,7 +48,7 @@ TRX を回収する場合、サービス料と帯域幅手数料は移行元ウ�
 
 サービス料を支払えない残高のアドレスは先に異常として表示され、そのまま署名されることはありません。
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="費用を確認"><figcaption><p>2 TRX / アドレスのサービス料を確認して「回収を開始」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="費用を確認"><figcaption><p>2 TRX / アドレスのサービス料を確認して「回収を開始」</p></figcaption></figure>
 
 ### 5. 回収を開始
 

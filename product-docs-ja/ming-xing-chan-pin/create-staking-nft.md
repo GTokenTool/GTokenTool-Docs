@@ -23,11 +23,11 @@ NFT ステーキングマイニングは、NFT をプールへ預け、時間に
 
 [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56) を開き、ウォレットを接続してネットワークを選択します。
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT ステーキングマイニングのパラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>NFT ステーキングマイニングのパラメータを入力</p></figcaption></figure>
 
 ### 2. マイニングパラメータを入力
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT コントラクト、報酬トークン、日次報酬を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>NFT コントラクト、報酬トークン、日次報酬を入力</p></figcaption></figure>
 
 * **開始時間**：この時刻から利息の計算を開始します。
 * **マイニング期間（日）**：プールを運用する日数。
@@ -38,7 +38,7 @@ NFT ステーキングマイニングは、NFT をプールへ預け、時間に
 
 ### 3. 任意の制限
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>ロック期間や 1 アドレス上限などの任意制限を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>ロック期間や 1 アドレス上限などの任意制限を設定</p></figcaption></figure>
 
 対応するスイッチをオンにすると、以下を設定できます。
 
@@ -52,7 +52,7 @@ NFT ステーキングマイニングは、NFT をプールへ預け、時間に
 
 パラメータを確認して `ステーキング NFT の作成を確定` をクリックし、ウォレットで報酬トークンの承認とデプロイ費・ガス代の支払いを完了します。デプロイに成功すると、プールはすぐに [ステーキング NFT 一覧](https://www.gtokentool.com/miningListnft) に表示されます。
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>費用を確認してステーキング NFT の作成を確定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>費用を確認してステーキング NFT の作成を確定</p></figcaption></figure>
 
 ## 結果と注意点
 

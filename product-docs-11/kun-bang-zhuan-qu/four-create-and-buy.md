@@ -106,7 +106,7 @@ A operazione riuscita sotto compare **l'indirizzo del contratto del token** crea
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Controlla commissioni e totale acquisti, poi clicca crea e compra subito</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Creazione riuscita: indirizzo del token e passaggi completati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Creazione riuscita: indirizzo del token e passaggi completati</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

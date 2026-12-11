@@ -23,17 +23,17 @@ Mở [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Có Market ID rồi thì mở trang thanh khoản của Raydium (tên miền và lối vào chính thức có thể thay đổi, hãy theo điều hướng hiện tại của [raydium.io](https://raydium.io); tài liệu cũ thường ghi `v2.raydium.io/pools`). Nếu chưa kịp lưu Market ID, có thể tìm mã giao dịch tạo thị trường trên trình duyệt khối Solana rồi xem trong chi tiết giao dịch:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Kết nối ví → tạo pool → điền OpenBook market ID.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Đặt số lượng hai bên và thời điểm mở bán → xác nhận khởi tạo. Thường phải phê duyệt **nhiều** giao dịch trong ví; bỏ sót một lệnh là thất bại.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. Lưu lại AMM / pool ID. Trước giờ mở bán, giao diện có thể chưa hiển thị vị thế.
 
@@ -41,13 +41,13 @@ Mở [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Vào 「Thanh khoản / Portfolio」của Raydium, tìm vị thế của bạn.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Chọn rút, nhập số lượng hoặc tỷ lệ LP (MAX là toàn bộ) → xác nhận trong ví.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 Cũng có thể dùng [Rút thanh khoản](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) của GTokenTool (phí dịch vụ **0.005 SOL**).
 

@@ -23,14 +23,14 @@ GTokenTool의 일괄 전송 도구는 **하나의 지갑**에서 여러 주소�
 
 오른쪽 위의 「지갑 연결」을 누르고 TronLink를 승인하며, 네트워크는 「메인넷」으로 유지합니다.
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="지갑 연결"><figcaption><p>오른쪽 위에서 네트워크를 확인하고 지갑 연결</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="지갑 연결"><figcaption><p>오른쪽 위에서 네트워크를 확인하고 지갑 연결</p></figcaption></figure>
 
 ### 2. 에어드롭할 자산 선택
 
 * **토큰 주소를 비워 두기**: TRX 네이티브 코인을 보냅니다.
 * **TRC-20 컨트랙트 주소 입력**: 해당 토큰을 보냅니다. 처음 보낼 때는 이번 배치 총액을 일괄 컨트랙트에 먼저 승인해야 하며, 이후 한 번의 호출로 승인된 한도 안에서 주소별로 전송됩니다. 주소마다 따로 서명할 필요가 없습니다.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="에어드롭 자산 선택"><figcaption><p>비워 두면 TRX, 컨트랙트 주소를 넣으면 TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="에어드롭 자산 선택"><figcaption><p>비워 두면 TRX, 컨트랙트 주소를 넣으면 TRC-20</p></figcaption></figure>
 
 ### 3. 수신자 명단 준비
 
@@ -41,7 +41,7 @@ GTokenTool의 일괄 전송 도구는 **하나의 지갑**에서 여러 주소�
 
 페이지에서 명단 템플릿을 내려받을 수 있습니다. 총액을 계산하기 전에 중복 주소는 한 건으로 자동 병합되고 페이지에 표시됩니다.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="수신자 명단 준비"><figcaption><p>명단을 붙여넣거나 CSV / TXT / XLSX 업로드</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="수신자 명단 준비"><figcaption><p>명단을 붙여넣거나 CSV / TXT / XLSX 업로드</p></figcaption></figure>
 
 ### 4. 수량 설정
 
@@ -52,7 +52,7 @@ GTokenTool의 일괄 전송 도구는 **하나의 지갑**에서 여러 주소�
 
 수량은 토큰의 소수점 자릿수에 맞아야 합니다.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="수량 설정"><figcaption><p>일괄 수량 또는 범위 내 랜덤</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="수량 설정"><figcaption><p>일괄 수량 또는 범위 내 랜덤</p></figcaption></figure>
 
 ### 5. 미리보기와 요금 확인
 
@@ -65,7 +65,7 @@ GTokenTool의 일괄 전송 도구는 **하나의 지갑**에서 여러 주소�
 
 명단이 200개 주소를 넘으면 연속 배치로 자동 분할되며 배치마다 30 TRX가 각각 부과됩니다.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="미리보기와 요금 확인"><figcaption><p>매칭 미리보기와 요금을 확인한 뒤 「에어드롭 시작」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="미리보기와 요금 확인"><figcaption><p>매칭 미리보기와 요금을 확인한 뒤 「에어드롭 시작」</p></figcaption></figure>
 
 ### 6. 서명 및 전송
 

@@ -26,7 +26,7 @@ O passo a passo completo (escolher o par, importar carteiras, os quatro modos, t
 
 Abra [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). A navegação à esquerda mostra “valor de mercado” e a DEX padrão é PumpFun AMM. Também dá para entrar pela [entrada Raydium](raydium-volume-bot.md). Clique em **Connect** no canto superior direito e confirme a rede **Solana Mainnet**. As capturas deste guia são do estado vazio, sem carteira conectada.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Página de valor de mercado, com PumpFun AMM como DEX padrão"><figcaption><p>Entre na página de valor de mercado. Ela não é uma tela separada de Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Página de valor de mercado, com PumpFun AMM como DEX padrão"><figcaption><p>Entre na página de valor de mercado. Ela não é uma tela separada de Letsbonk</p></figcaption></figure>
 
 ### 2. Escolha “Bonk” em “escolha de DEX”
 
@@ -34,7 +34,7 @@ Em “par de tokens”, abra “escolha de DEX”. O menu tem 11 itens, entre el
 
 Depois de marcar “Bonk”, escolha o token alvo e a moeda base, clique em “Importar carteira” em “lista de carteiras” e configure subida, queda, girar volume ou volume anti-sanduíche. Esses passos são iguais aos do tutorial principal e não se repetem aqui.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Bonk visível no menu de escolha de DEX"><figcaption><p>Escolha “Bonk” na escolha de DEX. O menu não tem o nome Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Bonk visível no menu de escolha de DEX"><figcaption><p>Escolha “Bonk” na escolha de DEX. O menu não tem o nome Letsbonk</p></figcaption></figure>
 
 ### 3. Siga o fluxo normal do valor de mercado
 

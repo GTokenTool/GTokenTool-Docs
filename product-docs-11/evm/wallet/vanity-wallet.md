@@ -18,7 +18,7 @@ Il portafoglio vanity genera chiavi private di continuo, ricava l'indirizzo e lo
 
 Apri la pagina e compila il campo "Suffisso" con i caratteri desiderati; se ti serve un prefisso usa "Prefisso (facoltativo)", senza `0x`.
 
-<figure><img src="../../.gitbook/assets/en-wallet-vanity-form.png" alt=""><figcaption><p>Compilati prefisso / suffisso, avvia la scansione</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Compilati prefisso / suffisso, avvia la scansione</p></figcaption></figure>
 
 ### 2. Avvia la scansione
 
@@ -28,7 +28,7 @@ Clicca `Avvia la scansione`: il browser genera chiavi private sul tuo computer e
 
 Quando un indirizzo corrisponde si ferma e la pagina mostra indirizzo e chiave privata. Clicca `Copia la chiave privata` o `Scarica il backup` e salvala subito offline.
 
-<figure><img src="../../.gitbook/assets/en-wallet-vanity-result.png" alt=""><figcaption><p>Trovata la corrispondenza, compaiono indirizzo e chiave privata</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Trovata la corrispondenza, compaiono indirizzo e chiave privata</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

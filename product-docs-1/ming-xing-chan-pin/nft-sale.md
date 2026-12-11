@@ -22,11 +22,11 @@ NFT 판매는 유료 민팅이 있는 컨트랙트를 온체인에 배포합니�
 
 [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56)을 열고 지갑을 연결합니다. 페이지가 현재 네트워크에 NFT 판매 팩토리가 배포되어 있는지 확인합니다.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>NFT 판매 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>NFT 판매 파라미터 입력</p></figcaption></figure>
 
 ### 2. 기본 정보 입력
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>판매 이름, NFT 컨트랙트, 지불 코인 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>판매 이름, NFT 컨트랙트, 지불 코인 입력</p></figcaption></figure>
 
 * **판매 이름**: 예: `G Token Pass`.
 * **판매 심볼**: 예: `GTP`.
@@ -34,14 +34,14 @@ NFT 판매는 유료 민팅이 있는 컨트랙트를 온체인에 배포합니�
 
 ### 3. 전시 자료 입력
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>커버와 전시 자료 업로드</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>커버와 전시 자료 업로드</p></figcaption></figure>
 
 * **NFT 이미지**: 민팅 페이지에 표시되는 이미지. 업로드하거나 링크를 붙여 넣습니다.
 * **그룹 링크**: Telegram 그룹 링크. 예: `https://t.me/gtoken`. 참여자에게 표시됩니다.
 
 ### 4. 판매 규칙 설정
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>가격, 구매 제한, 시간 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>가격, 구매 제한, 시간 설정</p></figcaption></figure>
 
 * **민팅 가격**: 사용자가 NFT 1개를 민팅할 때 지불할 금액.
 * **지불 코인**: 해당 체인의 주요 지불 코인을 고르거나 ERC-20 주소를 직접 입력합니다.
@@ -62,7 +62,7 @@ NFT 판매는 유료 민팅이 있는 컨트랙트를 온체인에 배포합니�
 
 확인 후 `NFT 판매 생성`을 누르고 지갑에서 요금과 Gas를 지불합니다. 성공하면 페이지에 판매 컨트랙트 주소가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>요금 확인 후 판매 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>요금 확인 후 판매 생성</p></figcaption></figure>
 
 ## 결과와 주의사항
 

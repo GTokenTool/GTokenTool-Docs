@@ -26,7 +26,7 @@ hidden: true
 
 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)을 엽니다. 왼쪽 내비게이션은 '시가총액', 기본 DEX는 PumpFun AMM입니다. [Raydium 입구](raydium-volume-bot.md)로 들어갈 수도 있습니다. 오른쪽 위 **Connect**를 누르고 **Solana Mainnet**인지 확인합니다. 이 글의 스크린샷은 모두 지갑 미연결 빈 상태입니다.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="시가총액 관리 페이지, 기본 DEX PumpFun AMM"><figcaption><p>시가총액 관리 페이지 진입. 별도 Letsbonk 화면이 아님</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="시가총액 관리 페이지, 기본 DEX PumpFun AMM"><figcaption><p>시가총액 관리 페이지 진입. 별도 Letsbonk 화면이 아님</p></figcaption></figure>
 
 ### 2. 'DEX 선택'에서 'Bonk' 선택
 
@@ -34,7 +34,7 @@ hidden: true
 
 'Bonk'를 선택한 뒤 대상·기초 토큰을 고르고 '지갑 목록'에서 '지갑 가져오기'를 누른 다음 가격 부양, 가격 하락, 거래량 생성 또는 샌드위치 방지 거래량을 설정합니다. 이 단계는 메인 튜토리얼과 같으므로 여기서 반복하지 않습니다.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX 선택 드롭다운에 Bonk 표시"><figcaption><p>DEX 선택에서 'Bonk' 선택. 메뉴에 Letsbonk라는 이름은 없음</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX 선택 드롭다운에 Bonk 표시"><figcaption><p>DEX 선택에서 'Bonk' 선택. 메뉴에 Letsbonk라는 이름은 없음</p></figcaption></figure>
 
 ### 3. 시가총액 관리의 일반 단계로 시작
 

@@ -19,13 +19,13 @@ Tính năng dùng miễn phí, không cần kết nối ví. Kết quả chỉ m
 
 Trong bộ công cụ Solana của GTokenTool, mở 「Phân tích bảo mật hợp đồng」(mục "Rủi ro bảo mật hợp đồng" trong menu quản lý token bên phải). Kiểm tra mạng ở góc phải trên trang là **Solana Mainnet** (mainnet). Tính năng này dùng được cả khi không kết nối ví.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Chọn đúng mạng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Chọn đúng mạng</p></figcaption></figure>
 
 ### 2. Nhập địa chỉ token và nhấp "Phân tích"
 
 Dán địa chỉ hợp đồng token cần kiểm tra vào ô "Địa chỉ token", rồi nhấp "Phân tích".
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Nhập token và nhấp phân tích</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Nhập token và nhấp phân tích</p></figcaption></figure>
 
 ### 3. Xem thông tin cơ bản và phân tích rủi ro
 
@@ -41,7 +41,7 @@ Phân tích xong, trang sẽ hiển thị lần lượt:
 * **Metadata còn sửa được**: khi metadata còn sửa được, tên, ký hiệu hoặc biểu tượng có thể bị đổi về sau.
 * **Tỷ lệ nắm giữ Top 10**: tổng tỷ lệ của 10 địa chỉ nắm giữ nhiều nhất. Tỷ lệ cao nghĩa là độ tập trung lớn, một lệnh bán lớn dễ đè giá.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Thông tin cơ bản và phân tích rủi ro</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Thông tin cơ bản và phân tích rủi ro</p></figcaption></figure>
 
 ### 4. Xem bể thanh khoản và phân bố nắm giữ
 
@@ -51,7 +51,7 @@ Kéo xuống xem tiếp:
 
 **Phân bố nắm giữ**: hiển thị số địa chỉ nắm giữ, tỷ lệ nắm giữ Top 10, cùng thứ hạng, địa chỉ, tỷ lệ và số lượng của 10 địa chỉ nắm giữ nhiều nhất.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Bể thanh khoản và phân bố nắm giữ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Bể thanh khoản và phân bố nắm giữ</p></figcaption></figure>
 
 ## Đọc kết quả thế nào
 

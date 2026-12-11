@@ -23,7 +23,7 @@ description: 指定トークンの買い注文を監視し、あらかじめ設�
 
 右上の **Connect** をクリックしてウォレットを接続し、ネットワークが **Solana Mainnet** であることを確認します。
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="フォローセールボットページ。右上は Connect と Solana Mainnet"><figcaption><p>フォローセールボットページに入り、ウォレットを接続して Solana Mainnet を確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="フォローセールボットページ。右上は Connect と Solana Mainnet"><figcaption><p>フォローセールボットページに入り、ウォレットを接続して Solana Mainnet を確認</p></figcaption></figure>
 
 ### 2. 監視モードを選んでトークンを追加
 
@@ -31,11 +31,11 @@ description: 指定トークンの買い注文を監視し、あらかじめ設�
 
 トークンがない場合、リストには「まだトークンがありません。トークンアドレスを追加して、最初の監視タスクを作成してください」と表示されます。
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="監視トークン：1 対多監視と多対多監視、リストは空"><figcaption><p>「1 対多監視」または「多対多監視」を選び、トークンを追加</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="監視トークン：1 対多監視と多対多監視、リストは空"><figcaption><p>「1 対多監視」または「多対多監視」を選び、トークンを追加</p></figcaption></figure>
 
 「+ トークンを追加」をクリックし、「トークン監視を追加」ウィンドウで「トークンアドレスを入力（1 行に 1 つ）」に従って入力します。ウィンドウ下部に重複排除後のアドレス数が表示されます。「クリア」で入力し直すか、「確定」で追加します。
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="トークン監視を追加するウィンドウ"><figcaption><p>トークンアドレスを 1 行に 1 つ入力し、確定して追加</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="トークン監視を追加するウィンドウ"><figcaption><p>トークンアドレスを 1 行に 1 つ入力し、確定して追加</p></figcaption></figure>
 
 ### 3. 売却ルールを設定
 
@@ -43,13 +43,13 @@ description: 指定トークンの買い注文を監視し、あらかじめ設�
 
 「買い注文のサイズでフィルター」と「全量売却してフォローへ」は必要に応じてオンにします。「買い注文のサイズでフィルター」をオンにすると、「USDC 金額以上」と「トークン数量以上」を入力でき、空欄は無制限です。「全量売却してフォローへ」をオンにすると「USDC しきい値」を入力でき、設定したしきい値に達したらまず全量を一度売却し、その後の買い注文を追い続けます。フィルターをオフにすると、捕捉したすべての買い注文を監視できます。
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="売却ルール：RAYDIUM CLMM、基軸トークン USDC"><figcaption><p>売却ルール：流動性プールのルート RAYDIUM CLMM、基軸トークン USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="売却ルール：RAYDIUM CLMM、基軸トークン USDC"><figcaption><p>売却ルール：流動性プールのルート RAYDIUM CLMM、基軸トークン USDC</p></figcaption></figure>
 
 ### 4. Telegram 通知を設定（任意）
 
 「通知とインフラ」は任意で、入力しなくても監視は正常に動作します。フォローセールページでは「Telegram 通知」がデフォルトでオンです。「グループ ID」に Telegram グループ ID を入力します。プレースホルダーは「Telegram グループ ID を入力」です。グループ ID の取得と通知ボットの招待方法は [フォローセール通知の設定](set-up-follow-up-selling-broadcasts-tutorial.md) を参照してください。
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram 通知とグループ ID"><figcaption><p>フォローセールページは Telegram 通知がデフォルトでオン。「グループ ID」に入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram 通知とグループ ID"><figcaption><p>フォローセールページは Telegram 通知がデフォルトでオン。「グループ ID」に入力</p></figcaption></figure>
 
 ### 5. 実行ウォレットをインポート
 
@@ -59,7 +59,7 @@ description: 指定トークンの買い注文を監視し、あらかじめ設�
 
 1 対多モードでは 1 つのウォレットが選択した全トークンを監視します。多対多モードでは 1 つ目のウォレットが 1 つ目のトークンに対応し、ページのよくある質問では、チェックしたウォレット数は選択したトークン数と一致する必要があり、チェック数は選択トークン数を超えられないと説明されています。
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="実行ウォレットの空状態"><figcaption><p>実行ウォレットをインポート。未インポート時はリストが空</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="実行ウォレットの空状態"><figcaption><p>実行ウォレットをインポート。未インポート時はリストが空</p></figcaption></figure>
 
 ### 6. 開始前チェックを確認し、「未監視トークンを開始」をクリック
 
@@ -67,13 +67,13 @@ description: 指定トークンの買い注文を監視し、あらかじめ設�
 
 トークンとウォレットの準備が完了していない場合、「未監視トークンを開始」は使用できません。
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="開始前チェック、未監視トークンを開始、選択を停止"><figcaption><p>開始前チェックを確認し、「未監視トークンを開始」をクリック</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="開始前チェック、未監視トークンを開始、選択を停止"><figcaption><p>開始前チェックを確認し、「未監視トークンを開始」をクリック</p></figcaption></figure>
 
 ### 7. ページを開いたまま実行ログを確認
 
 開始後は現在のページを開いたままにしてください。イベントがない場合、実行ログには「まだイベントがありません。監視を開始すると、捕捉した買い注文、売却結果、取引リンクがここに表示されます」と出ます。「ログをクリア」で記録を消せます。ログの下には「売却手数料・5%」と「ローカルセッション・秘密鍵は預かりません」が表示されます。
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="空の実行ログ。下部に売却手数料 5%"><figcaption><p>実行ログ。下部に売却手数料 5%、ローカルセッション、秘密鍵を預からない旨</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="空の実行ログ。下部に売却手数料 5%"><figcaption><p>実行ログ。下部に売却手数料 5%、ローカルセッション、秘密鍵を預からない旨</p></figcaption></figure>
 
 Telegram 通知を設定済みなら、グループにも売却関連のメッセージが届きます。下図はメッセージ形式の参考用で、今回の操作結果ではありません。
 

@@ -24,11 +24,11 @@ Nếu chỉ cần một bộ sưu tập NFT mint tiếp được, không cần g
 
 Mở [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56), kết nối ví. Trang sẽ kiểm tra mạng hiện tại đã triển khai factory bán NFT hay chưa.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Điền tham số bán NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Điền tham số bán NFT</p></figcaption></figure>
 
 ### 2. Điền thông tin cơ bản
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Điền tên đợt bán, hợp đồng NFT và coin thanh toán</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Điền tên đợt bán, hợp đồng NFT và coin thanh toán</p></figcaption></figure>
 
 * **Tên đợt bán**: ví dụ `G Token Pass`.
 * **Ký hiệu đợt bán**: ví dụ `GTP`.
@@ -36,14 +36,14 @@ Mở [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Điền ảnh và tư liệu hiển thị
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Tải ảnh bìa và tư liệu hiển thị</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Tải ảnh bìa và tư liệu hiển thị</p></figcaption></figure>
 
 * **Ảnh NFT**: ảnh hiển thị trên trang mint, có thể tải lên hoặc dán liên kết.
 * **Liên kết nhóm**: liên kết nhóm Telegram, ví dụ `https://t.me/gtoken`, hiển thị cho người tham gia.
 
 ### 4. Đặt quy tắc bán
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Đặt giá, hạn mức mua và thời gian</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Đặt giá, hạn mức mua và thời gian</p></figcaption></figure>
 
 * **Giá mint**: người dùng trả bao nhiêu để mint một NFT.
 * **Coin thanh toán**: chọn coin thanh toán thông dụng của chuỗi, hoặc tự điền địa chỉ ERC-20.
@@ -64,7 +64,7 @@ Cuối trang hiển thị:
 
 Xác nhận rồi nhấp `Tạo đợt bán NFT`, trả phí và Gas trong ví. Tạo xong trang hiển thị địa chỉ hợp đồng bán.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Kiểm tra phí rồi tạo đợt bán</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Kiểm tra phí rồi tạo đợt bán</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

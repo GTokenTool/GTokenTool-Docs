@@ -22,7 +22,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/Token/management/actions/freez
 
 Conecte a carteira e escolha **Main** (mainnet) no seletor de rede.
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
 
 ### 2. Escolha entre congelamento individual e em lote
 
@@ -30,13 +30,13 @@ No topo há dois caminhos: “Congelar / descongelar” trata um endereço por v
 
 Na operação individual, clique em “Congelar / descongelar”. Serve para congelar ou liberar uma carteira de holder ou uma conta de token. Enquanto estiver congelada, a conta não recebe nem envia esse token.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Congelamento individual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Congelamento individual</p></figcaption></figure>
 
 ### 3. Informe o endereço e execute “Congelar” ou “Descongelar”
 
 Primeiro preencha o endereço do token em “Endereço do token”. Depois de carregar, o “Resumo da operação” à direita mostra o endereço da autoridade de congelamento e se a carteira conectada tem a autoridade (só dá para seguir quando aparece “a carteira atual tem autoridade”).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Informar o endereço do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Informar o endereço do token</p></figcaption></figure>
 
 Em “Endereço da operação”, preencha na ordem:
 
@@ -46,33 +46,33 @@ Em “Endereço da operação”, preencha na ordem:
 
 Com tudo preenchido, o resumo à direita mostra o símbolo do token, o saldo do endereço de destino e o status de congelamento. Confira e clique no botão à direita, confirmando a transação na carteira.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Escolher o tipo de endereço, informar o endereço e a ação</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Escolher o tipo de endereço, informar o endereço e a ação</p></figcaption></figure>
 
 ### 4. Congelar / descongelar em lote
 
 Para tratar vários endereços de uma vez, clique em “Congelar / descongelar em lote”. Ele filtra os endereços de holders e então congela ou descongela as contas selecionadas de uma vez só.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Congelamento em lote</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Congelamento em lote</p></figcaption></figure>
 
 **① Informe o endereço do token**: igual à operação individual, comece pelo endereço do token.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Informar o endereço do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Informar o endereço do token</p></figcaption></figure>
 
 **② Escolha o tipo de endereço e a ação**: o tipo pode ser “Endereço da carteira do holder” ou “Endereço da conta do holder”; a ação pode ser “Congelar” ou “Descongelar”.
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Escolher o tipo de endereço e a ação</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Escolher o tipo de endereço e a ação</p></figcaption></figure>
 
 **③ Defina os filtros (opcional)**: dá para preencher “Valor da posição” (≥ quanto em SOL) e “Saldo de tokens” (≥ quanto). O valor da posição é convertido em quantidade de tokens pelo preço atual; se você preencher os dois, os endereços que atenderem a qualquer um dos critérios ficam na lista.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Valor da posição e saldo de tokens são opcionais</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Valor da posição e saldo de tokens são opcionais</p></figcaption></figure>
 
 **④ Preencha a whitelist (opcional)**: um endereço de carteira por linha. Os endereços da whitelist não são congelados.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Whitelist (itens excluídos)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Whitelist (itens excluídos)</p></figcaption></figure>
 
 **⑤ Gere a lista de congelamento**: clique em “Consultar endereços de carteiras com saldo”; os endereços que atendem aos critérios entram na “lista de bloqueio”, com o total de endereços. Revise a lista item por item, envie a operação em lote e confirme a transação na carteira.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Consultar os endereços e gerar a lista de congelamento</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Consultar os endereços e gerar a lista de congelamento</p></figcaption></figure>
 
 ## Resultado e cuidados
 

@@ -22,7 +22,7 @@ Mở trang mua chỉ định: [https://sol.gtokentool.com/zh-CN/market/buyToDesi
 
 Nhấp **Connect** ở góc phải trên để kết nối ví, xác nhận mạng là **Solana Mainnet** và ngôn ngữ là tiếng Trung. Ảnh trong bài đều là trạng thái trống khi chưa kết nối ví.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Trang mua chỉ định, góc phải trên là Connect và Solana Mainnet"><figcaption><p>Vào trang mua chỉ định, kết nối ví và xác nhận mạng là Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Trang mua chỉ định, góc phải trên là Connect và Solana Mainnet"><figcaption><p>Vào trang mua chỉ định, kết nối ví và xác nhận mạng là Solana Mainnet</p></figcaption></figure>
 
 ### 2. Điền 「Token cần mua」, chọn token thanh toán và DEX
 
@@ -34,9 +34,9 @@ Token thanh toán có ba lựa chọn: SOL (native, mặc định khi mở trang
 
 Phần mô tả trong trang ghi rõ: trượt giá cố định 10% (1000 bps). Trang này không có ô nhập để đổi trượt giá.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Token thanh toán và Chọn DEX, nửa đầu menu"><figcaption><p>Token thanh toán mặc định SOL; Chọn DEX mặc định Raydium CLMM. Nửa đầu menu gồm Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump (trang chính thức)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Token thanh toán và Chọn DEX, nửa đầu menu"><figcaption><p>Token thanh toán mặc định SOL; Chọn DEX mặc định Raydium CLMM. Nửa đầu menu gồm Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump (trang chính thức)</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Nửa sau menu Chọn DEX"><figcaption><p>Nửa sau menu còn có PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Nửa sau menu Chọn DEX"><figcaption><p>Nửa sau menu còn có PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
 
 ### 3. Import ví nguồn
 
@@ -46,23 +46,23 @@ Chỉ điền private key trên trang chính thức, không gửi private key ch
 
 Toàn bộ chi phí do ví nguồn trả: phí dịch vụ 0.001 SOL mỗi lệnh mua, phí mạng, và rent khi địa chỉ nhận chưa có tài khoản token.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Ví nguồn: private key, chưa import, đọc ví"><figcaption><p>Ví nguồn import bằng 「Private key」. Chưa import thì hiện 「Chưa import」, nút 「Đọc ví」chưa dùng được</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Ví nguồn: private key, chưa import, đọc ví"><figcaption><p>Ví nguồn import bằng 「Private key」. Chưa import thì hiện 「Chưa import」, nút 「Đọc ví」chưa dùng được</p></figcaption></figure>
 
 ### 4. Điền địa chỉ ví sẽ nhận token
 
 Trong 「03 Tham số mua」, điền địa chỉ nhận vào ô 「Địa chỉ ví cần mua token」, gợi ý trong ô là 「Mỗi dòng một địa chỉ ví」. Bên dưới hiển thị 「Mỗi dòng một địa chỉ ví · số địa chỉ sau khi loại trùng」, khi trống là 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Địa chỉ ví cần mua token, trạng thái trống"><figcaption><p>Mỗi dòng một địa chỉ nhận, số địa chỉ sau khi loại trùng hiển thị bên dưới</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Địa chỉ ví cần mua token, trạng thái trống"><figcaption><p>Mỗi dòng một địa chỉ nhận, số địa chỉ sau khi loại trùng hiển thị bên dưới</p></figcaption></figure>
 
 ### 5. Đặt số tiền mua
 
 Mặc định 「Số tiền mua · Ngẫu nhiên」đang tắt, ô 「Số tiền mua」là 0.00001 SOL (giá trị cố định). Hãy sửa theo nhu cầu thực tế, đừng dùng nguyên giá trị mặc định trừ khi bạn thật sự muốn mua ít như vậy.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Số tiền mua cố định mặc định 0.00001 SOL"><figcaption><p>Mặc định tắt 「Số tiền mua · Ngẫu nhiên」, 「Số tiền mua」là 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Số tiền mua cố định mặc định 0.00001 SOL"><figcaption><p>Mặc định tắt 「Số tiền mua · Ngẫu nhiên」, 「Số tiền mua」là 0.00001 SOL</p></figcaption></figure>
 
 Nếu cần số tiền ngẫu nhiên, bật 「Số tiền mua · Ngẫu nhiên」rồi điền 「Nhỏ nhất」và 「Lớn nhất」. Phần mô tả trong trang ghi rõ: số tiền ngẫu nhiên chỉ bốc một lần, cả vòng này mọi địa chỉ dùng chung một con số; muốn số lượng chính xác thì dùng số tiền cố định.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Nhỏ nhất và lớn nhất sau khi bật Số tiền mua · Ngẫu nhiên"><figcaption><p>Bật 「Số tiền mua · Ngẫu nhiên」rồi điền nhỏ nhất và lớn nhất</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Nhỏ nhất và lớn nhất sau khi bật Số tiền mua · Ngẫu nhiên"><figcaption><p>Bật 「Số tiền mua · Ngẫu nhiên」rồi điền nhỏ nhất và lớn nhất</p></figcaption></figure>
 
 ### 6. Nhấp 「Bắt đầu」và xem nhật ký thực thi
 
@@ -70,7 +70,7 @@ Trong 「04 Tham số thực hiện」, khi rảnh nút là 「Bắt đầu」, 
 
 Sau khi nhấp 「Bắt đầu」, các địa chỉ sẽ được mua lần lượt theo thứ tự. Mua xong địa chỉ cuối cùng là tự dừng; phần mô tả trong trang ghi rõ có thể dừng giữa chừng. Dòng nào thất bại sẽ được ghi vào nhật ký rồi chuyển sang địa chỉ tiếp theo. Hãy giữ trang hiện tại luôn mở cho đến khi nhiệm vụ kết thúc. Bài này không có ảnh kết quả chạy.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Tham số thực hiện: bắt đầu, phí 0.001 SOL, nhật ký thực thi trống"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL, nhật ký thực thi hiển thị dòng mô tả khi trống</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Tham số thực hiện: bắt đầu, phí 0.001 SOL, nhật ký thực thi trống"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL, nhật ký thực thi hiển thị dòng mô tả khi trống</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

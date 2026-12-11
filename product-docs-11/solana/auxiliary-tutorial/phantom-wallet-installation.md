@@ -16,11 +16,11 @@ Oggi è la scelta più comune per chi partecipa a Solana. Se vuoi usare gli stru
 
 1. Apri il sito ufficiale [https://phantom.app/download](https://phantom.app/download) e clicca su `Chrome`.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Clicca `Aggiungi a Chrome`.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Compare la richiesta `Aggiungi estensione`: conferma.
 

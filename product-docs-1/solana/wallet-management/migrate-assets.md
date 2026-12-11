@@ -23,7 +23,7 @@ GTokenTool의 **지갑 자산 이전** 도구는 원본 지갑의 토큰을 대�
 
 오른쪽 위에서 **Solana Mainnet**을 선택하고 'Connect'로 지갑을 연결합니다.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="단일 지갑 자산 이전"><figcaption><p>원본 지갑: 단일 지갑 / 다중 지갑</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="단일 지갑 자산 이전"><figcaption><p>원본 지갑: 단일 지갑 / 다중 지갑</p></figcaption></figure>
 
 ### 2. 단일 지갑: 자산 체크 후 수취 주소 입력
 
@@ -31,7 +31,7 @@ GTokenTool의 **지갑 자산 이전** 도구는 원본 지갑의 토큰을 대�
 
 '수취 주소를 입력하세요'에 대상 주소를 입력합니다. 하단에 선택 지갑 수, Token 수, 예상 요금이 집계됩니다.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="토큰 목록"><figcaption><p>목록 새로고침, 자산 체크, 'SOL 이전 포함'</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="토큰 목록"><figcaption><p>목록 새로고침, 자산 체크, 'SOL 이전 포함'</p></figcaption></figure>
 
 ### 3. 다중 지갑: 가져온 뒤 이전(선택)
 
@@ -42,11 +42,11 @@ GTokenTool의 **지갑 자산 이전** 도구는 원본 지갑의 토큰을 대�
 
 수동 가져오기 시 행별로 개인키를 붙여 넣거나 파일을 업로드하며 시스템이 중복을 제거합니다. '로컬 지갑 도우미에 함께 저장'을 체크할 수도 있습니다.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="다중 지갑 모드"><figcaption><p>다중 지갑 모드: 가져온 뒤 일괄 이전</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="다중 지갑 모드"><figcaption><p>다중 지갑 모드: 가져온 뒤 일괄 이전</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="지갑 가져오기 메뉴"><figcaption><p>가져오기 메뉴: 로컬 지갑 도우미 / 수동 가져오기</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="지갑 가져오기 메뉴"><figcaption><p>가져오기 메뉴: 로컬 지갑 도우미 / 수동 가져오기</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="지갑 가져오기 팝업"><figcaption><p>수동 가져오기: 한 줄에 개인키 하나, 파일 업로드 가능</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="지갑 가져오기 팝업"><figcaption><p>수동 가져오기: 한 줄에 개인키 하나, 파일 업로드 가능</p></figcaption></figure>
 
 {% hint style="warning" %}
 개인키는 로컬 서명에만 사용됩니다. 개인키가 관련된 작업을 마친 뒤 지갑 교체를 권장하며 신뢰할 수 없는 환경에서 개인키를 붙여 넣지 마세요.
@@ -56,7 +56,7 @@ GTokenTool의 **지갑 자산 이전** 도구는 원본 지갑의 토큰을 대�
 
 수취 주소와 체크한 자산이 맞는지 확인하고 이전 버튼을 눌러 지갑에서 서명을 확인합니다. 실제 네트워크 수수료는 약간 변동될 수 있으므로 온체인 결과를 기준으로 합니다.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="수취 주소와 요금"><figcaption><p>수취 주소, 집계, 요금. Connect 후 서명</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="수취 주소와 요금"><figcaption><p>수취 주소, 집계, 요금. Connect 후 서명</p></figcaption></figure>
 
 ## 결과와 주의사항
 

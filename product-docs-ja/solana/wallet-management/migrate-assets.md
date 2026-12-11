@@ -23,7 +23,7 @@ GTokenTool の**ウォレット資産移行**ツールは、移行元ウォレ�
 
 右上で **Solana Mainnet** を選択し、「Connect」をクリックしてウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="単一ウォレットの資産移行"><figcaption><p>移行元ウォレット：単一 / 複数</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="単一ウォレットの資産移行"><figcaption><p>移行元ウォレット：単一 / 複数</p></figcaption></figure>
 
 ### 2. 単一ウォレット：資産を選択して受取アドレスを入力
 
@@ -31,7 +31,7 @@ GTokenTool の**ウォレット資産移行**ツールは、移行元ウォレ�
 
 「受取アドレスを入力」に移行先アドレスを入力します。下部に選択したウォレット数、Token 数、推定費用が集計されます。
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="トークン一覧"><figcaption><p>リスト更新、資産の選択、「SOL の移行を含める」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="トークン一覧"><figcaption><p>リスト更新、資産の選択、「SOL の移行を含める」</p></figcaption></figure>
 
 ### 3. 複数ウォレット：インポートしてから移行（任意）
 
@@ -42,11 +42,11 @@ GTokenTool の**ウォレット資産移行**ツールは、移行元ウォレ�
 
 手動インポートでは、秘密鍵を 1 行ずつ貼り付けるかファイルをアップロードします。システムは重複を排除します。「ローカルウォレットアシスタントへ同時保存」も選べます。
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="複数ウォレットモード"><figcaption><p>複数ウォレットモード：インポート後に一括移行</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="複数ウォレットモード"><figcaption><p>複数ウォレットモード：インポート後に一括移行</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="ウォレットインポートメニュー"><figcaption><p>インポートメニュー：ローカルウォレットアシスタント / 手動インポート</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="ウォレットインポートメニュー"><figcaption><p>インポートメニュー：ローカルウォレットアシスタント / 手動インポート</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="ウォレットインポートのダイアログ"><figcaption><p>手動インポート：1 行に 1 つの秘密鍵、ファイルアップロード可</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="ウォレットインポートのダイアログ"><figcaption><p>手動インポート：1 行に 1 つの秘密鍵、ファイルアップロード可</p></figcaption></figure>
 
 {% hint style="warning" %}
 秘密鍵はローカル署名にのみ使われます。秘密鍵を扱う操作が完了したら、ウォレットの切り替えをおすすめします。信頼できない環境で秘密鍵を貼り付けないでください。
@@ -56,7 +56,7 @@ GTokenTool の**ウォレット資産移行**ツールは、移行元ウォレ�
 
 受取アドレスと選択した資産に間違いがないことを確認し、移行関連のボタンをクリックしてウォレットで署名を確認します。実際のネットワーク費は多少変動するため、オンチェーン結果を基準にしてください。
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="受取アドレスと費用"><figcaption><p>受取アドレス、集計、費用。Connect 後に署名</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="受取アドレスと費用"><figcaption><p>受取アドレス、集計、費用。Connect 後に署名</p></figcaption></figure>
 
 ## 結果と注意点
 

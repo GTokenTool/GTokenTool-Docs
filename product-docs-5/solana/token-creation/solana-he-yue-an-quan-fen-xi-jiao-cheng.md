@@ -19,13 +19,13 @@ O recurso é gratuito e não exige conectar carteira. O resultado é apenas info
 
 Nas ferramentas Solana do GTokenTool, abra «Análise de segurança do contrato» (“Risco de segurança do contrato”, no menu de gestão de tokens à direita). Confirme que a rede no canto superior direito é **Solana Mainnet**. O recurso funciona sem carteira conectada.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Confirmar a rede</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Confirmar a rede</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e clique em “Analisar”
 
 Cole o endereço do contrato em “Endereço do token” e clique em “Analisar”.
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Informar o token e clicar em analisar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Informar o token e clicar em analisar</p></figcaption></figure>
 
 ### 3. Veja as informações básicas e a análise de risco
 
@@ -41,7 +41,7 @@ Quando a análise termina, a página mostra, nesta ordem:
 * **Metadados alteráveis**: enquanto os metadados puderem ser alterados, nome, símbolo ou ícone podem mudar depois.
 * **Concentração do Top 10**: a fatia somada dos 10 maiores holders. Quanto maior, mais concentrado o token, e mais fácil uma venda grande derrubar o preço.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Informações básicas e análise de risco</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Informações básicas e análise de risco</p></figcaption></figure>
 
 ### 4. Veja os pools de liquidez e a distribuição de holders
 
@@ -51,7 +51,7 @@ Continue descendo:
 
 **Distribuição de holders**: mostra o número de endereços, a fatia do Top 10 e, para os 10 maiores, posição, endereço, percentual e quantidade.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Pools de liquidez e distribuição de holders</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Pools de liquidez e distribuição de holders</p></figcaption></figure>
 
 ## Como ler o resultado
 

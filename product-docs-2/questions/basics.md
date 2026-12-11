@@ -72,9 +72,9 @@ Hiện GTokenTool ngoài [phát hành một cú nhấp](https://sol.gtokentool.c
 * Một số token có quyền, một số không (ví dụ token chuẩn). Giả sử token bạn tạo có quyền, quyền này mặc định thuộc địa chỉ ví đã trả phí phát hành. Qua bảng điều khiển hoặc công cụ quản lý quyền của chúng tôi, bạn có thể dùng các quyền này hoặc từ bỏ quyền.
 * [Quản lý token Solana](https://sol.gtokentool.com/), [bảng điều khiển token đa chuỗi BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Phát hành token cần chuẩn bị ví gì?
 

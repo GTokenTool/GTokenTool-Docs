@@ -33,15 +33,15 @@ Nhấp **Connect** ở góc phải trên để kết nối ví, xác nhận mạ
 
 Phía trên trang có hai tab 「Quản lý vốn hóa」「Lịch sử chạy」, cùng nút 「Toàn màn hình」. Bên dưới là 「Báo cáo số liệu」 (có ghi 「Dữ liệu tự làm mới mỗi 40 giây」) và 「Kiểm tra số dư」.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Trang quản lý vốn hóa, bên trái là vốn hóa, DEX mặc định là PumpFun AMM"><figcaption><p>Vào quản lý vốn hóa từ lối 「Vốn hóa」, kết nối ví và xác nhận mạng là Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Trang quản lý vốn hóa, bên trái là vốn hóa, DEX mặc định là PumpFun AMM"><figcaption><p>Vào quản lý vốn hóa từ lối 「Vốn hóa」, kết nối ví và xác nhận mạng là Solana Mainnet</p></figcaption></figure>
 
 ### 2. Chọn cặp token và DEX
 
 Trong 「Cặp token」 (01), nhấp 「Chọn token mục tiêu」để điền token mục tiêu. 「Token cơ sở (token giá trị)」mặc định là SOL (ảnh hiển thị địa chỉ So11...1112). Nhấp vào sẽ mở cửa sổ 「Chọn token cơ sở」với danh sách: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Cặp token: chọn token mục tiêu, token cơ sở là SOL, DEX là PumpFun AMM"><figcaption><p>Chọn token mục tiêu và token cơ sở. Lối 「Vốn hóa」mặc định DEX là PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Cặp token: chọn token mục tiêu, token cơ sở là SOL, DEX là PumpFun AMM"><figcaption><p>Chọn token mục tiêu và token cơ sở. Lối 「Vốn hóa」mặc định DEX là PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Cửa sổ chọn token cơ sở"><figcaption><p>Chọn token cơ sở: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Cửa sổ chọn token cơ sở"><figcaption><p>Chọn token cơ sở: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 「Chọn DEX」ở lối 「Vốn hóa」mặc định là PumpFun AMM. Menu thả xuống có 11 mục, nhãn lần lượt là: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Menu không có tên Letsbonk hay LetsBonk, cũng không có mục nào tên Raydium Auto, RaydiumV2, RaydiumV3, và trên trang không có ô 「loại pool」riêng.
 
@@ -49,9 +49,9 @@ Phần mô tả trong trang có nhắc Raydium Auto sẽ tự chọn pool trong 
 
 Dưới cặp token có nhắc nhở 「Những điều cần biết khi dùng」: trượt giá khi mua không nên để quá cao, mua không nên quá nhanh, nếu không có nguy cơ bị bot sandwich tấn công; nếu có nhiều pool thanh khoản, hãy chọn đúng DEX tương ứng. Nền tảng không chịu trách nhiệm cho thiệt hại do cài đặt hay chọn pool sai. Hãy làm theo nhắc nhở trên trang.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Nửa đầu menu Chọn DEX"><figcaption><p>Nửa đầu Chọn DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Nửa đầu menu Chọn DEX"><figcaption><p>Nửa đầu Chọn DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Nửa sau menu Chọn DEX"><figcaption><p>Nửa sau Chọn DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Nửa sau menu Chọn DEX"><figcaption><p>Nửa sau Chọn DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Import ví
 
@@ -59,7 +59,7 @@ Trong 「Danh sách ví」 (06), các nút gồm 「Import ví」「Làm mới v
 
 「Bán tất cả」dùng để bán token mục tiêu trong các ví đã chọn. Bài này chỉ nói công dụng của nút, không thực hiện 「Bán tất cả」. Nên nhấp 「Làm mới ví」trước mỗi lần dùng để xem số dư mới nhất. Đừng dán private key vào hướng dẫn hay chat.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Trạng thái trống của danh sách ví"><figcaption><p>Nhấp 「Import ví」để thêm. Chưa import thì danh sách trống</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Trạng thái trống của danh sách ví"><figcaption><p>Nhấp 「Import ví」để thêm. Chưa import thì danh sách trống</p></figcaption></figure>
 
 ### 4. Xem bốn chế độ trước, rồi cài tham số theo ví dụ 「Đẩy giá」
 
@@ -74,13 +74,13 @@ Phần mô tả cài đặt nâng cao là: 「Các tính năng tùy chọn đề
 
 Bài này lấy 「Đẩy giá」làm ví dụ: xác nhận chế độ là 「Đẩy giá」, kiểm tra số tiền, khoảng cách thực hiện, trượt giá và GAS, rồi mở cài đặt nâng cao nếu cần.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Số tiền mặc định, tham số thực hiện và cài đặt nâng cao của chế độ đẩy giá"><figcaption><p>Ví dụ 「Đẩy giá」: mặc định cố định 0.01 SOL, khoảng cách 0 đến 1 giây, trượt giá 10%, GAS mặc định 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Số tiền mặc định, tham số thực hiện và cài đặt nâng cao của chế độ đẩy giá"><figcaption><p>Ví dụ 「Đẩy giá」: mặc định cố định 0.01 SOL, khoảng cách 0 đến 1 giây, trượt giá 10%, GAS mặc định 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Tham số mặc định của chế độ xả hàng"><figcaption><p>Toàn cảnh chế độ xả hàng. Các bước đầy đủ xem bài bán nhanh đa luồng vốn hóa</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Tham số mặc định của chế độ xả hàng"><figcaption><p>Toàn cảnh chế độ xả hàng. Các bước đầy đủ xem bài bán nhanh đa luồng vốn hóa</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Tham số mặc định của chế độ bơm khối lượng giao dịch"><figcaption><p>Toàn cảnh chế độ bơm khối lượng giao dịch: xác suất mua bán, khoảng tiền mua, phần trăm tiền bán</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Tham số mặc định của chế độ bơm khối lượng giao dịch"><figcaption><p>Toàn cảnh chế độ bơm khối lượng giao dịch: xác suất mua bán, khoảng tiền mua, phần trăm tiền bán</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Tham số mặc định của chế độ volume chống kẹp"><figcaption><p>Toàn cảnh chế độ volume chống kẹp. Các bước đầy đủ xem bài vốn hóa chống kẹp</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Tham số mặc định của chế độ volume chống kẹp"><figcaption><p>Toàn cảnh chế độ volume chống kẹp. Các bước đầy đủ xem bài vốn hóa chống kẹp</p></figcaption></figure>
 
 ### 5. Nhấp 「Bắt đầu」và xem nhật ký chạy
 
@@ -88,7 +88,7 @@ Trong 「Nhật ký chạy」 (07), các nút là 「Bắt đầu」và 「Dừn
 
 Sau khi nhấp 「Bắt đầu」, hãy giữ trang hiện tại luôn mở; cần kết thúc thì nhấp 「Dừng」. Kết quả chạy sẽ hiện trong nhật ký. Bài này không có ảnh kết quả chạy.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL. Khi chưa chọn token, giá hiện tại có thể hiển thị $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL. Khi chưa chọn token, giá hiện tại có thể hiển thị $ NaN</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

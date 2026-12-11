@@ -28,7 +28,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](ht
 
 Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium AMM V4 (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium AMM V4 (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
 ### 2. Chọn loại pool 「AMM V4」
 

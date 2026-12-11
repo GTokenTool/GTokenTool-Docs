@@ -22,13 +22,13 @@ Hướng dẫn này đi theo thứ tự 「kết nối ví → chọn token → 
 
 Mở trang chính thức của STON.fi: [https://app.ston.fi/pools](https://app.ston.fi/pools), nhấp `Connect Wallet` ở góc phải trên để kết nối ví.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Danh sách ví hiện ra để bạn chọn, chọn ví Tonkeeper, sau đó tiện ích ví hiện lên, nhấp kết nối ví.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ Danh sách ví hiện ra để bạn chọn, chọn ví Tonkeeper, sau đó ti�
 
 Nhấp `Add liquidity` trên trang và chọn token bạn muốn thêm vào pool.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Nhập địa chỉ hợp đồng token và xác định số lượng token muốn thêm.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Xác nhận giao dịch
 

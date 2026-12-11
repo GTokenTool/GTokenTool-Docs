@@ -23,11 +23,11 @@ A ferramenta de staking de mineração da GTokenTool implanta o pool com um cliq
 
 Abra [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), conecte a carteira e escolha a rede. A taxa de implantação aparece conforme a rede atual.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Preencha os parâmetros do pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Preencha os parâmetros do pool</p></figcaption></figure>
 
 ### 2. Preencha os parâmetros
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Informe o token de staking, o de recompensa e a recompensa diária</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Informe o token de staking, o de recompensa e a recompensa diária</p></figcaption></figure>
 
 * **Início**: a contagem começa nesse horário; pode ser uma data futura.
 * **Duração (dias)**: por quantos dias o pool funciona.
@@ -38,7 +38,7 @@ Abra [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 
 ### 3. Limites opcionais
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Defina período de bloqueio, limite por endereço e outros limites opcionais</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Defina período de bloqueio, limite por endereço e outros limites opcionais</p></figcaption></figure>
 
 * **Staking máximo**: o máximo que cada endereço pode depositar.
 * **Staking mínimo**: o mínimo que cada endereço precisa depositar.
@@ -51,16 +51,16 @@ A página calcula o “total de recompensas” em tempo real: confira se ele bat
 
 Na parte de baixo aparece a taxa de implantação. Depois de conferir os parâmetros, clique em `confirmar criação do staking` e, na carteira, autorize o token de recompensa e pague a taxa de implantação e o Gas. Se a autorização já cobrir o valor, ela é pulada e a implantação vai direto.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Confira a taxa de implantação e crie o pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Confira a taxa de implantação e crie o pool</p></figcaption></figure>
 
 ## Resultado e cuidados
 
 * O pool aparece na [lista de staking de mineração](https://www.gtokentool.com/miningList), onde o usuário busca pelo endereço do token de staking e entra na página do pool.
 * A página do pool mostra número de participantes, total depositado, início e fim, total distribuído, duração do bloqueio e os tokens de staking e de recompensa. É ali que o usuário deposita, retira e resgata os rendimentos.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Dados on-chain exibidos na página do pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Dados on-chain exibidos na página do pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>O usuário deposita e resgata rendimentos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>O usuário deposita e resgata rendimentos</p></figcaption></figure>
 
 * O proprietário, em [Gestão do pool](https://www.gtokentool.com/mining/info?chainId=56), pode:
   * alterar nome do projeto, descrição, site, Telegram, Twitter e YouTube, que aparecem na página de staking;
@@ -68,7 +68,7 @@ Na parte de baixo aparece a taxa de implantação. Depois de conferir os parâme
   * consultar dados on-chain, como total depositado e saldo de recompensas.
 * Fora os dados do projeto e o período de bloqueio, recompensa, duração e limites não podem ser alterados depois da criação.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Página de gestão do pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Página de gestão do pool</p></figcaption></figure>
 
 ## Perguntas frequentes
 

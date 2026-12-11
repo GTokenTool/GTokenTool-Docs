@@ -30,7 +30,7 @@ description: '시가총액 관리 페이지의 가격 하락 모드와 고급 �
 
 실행 간격(초) 기본 0~1, 슬리피지(%) 기본 10, GAS 기본 '기본' 값 500000. 고급 설정은 기본 꺼짐입니다. 멀티스레드, 다중 코인 동시, 거래량 생성 라운드. 고급 설정 설명: '선택 기능은 모두 여기에 모여 있고 기본 접힘이며 필요 없으면 건드리지 마세요.'
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="가격 하락 모드 기본 파라미터, 멀티스레드 꺼짐"><figcaption><p>'가격 하락' 선택. 기본 고정 금액 1000, 멀티스레드 기본 꺼짐</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="가격 하락 모드 기본 파라미터, 멀티스레드 꺼짐"><figcaption><p>'가격 하락' 선택. 기본 고정 금액 1000, 멀티스레드 기본 꺼짐</p></figcaption></figure>
 
 ### 3. 여러 건을 동시에 보낼 때 '멀티스레드' 켜기
 
@@ -38,13 +38,13 @@ description: '시가총액 관리 페이지의 가격 하락 모드와 고급 �
 
 여러 건을 동시에 보낼 필요가 없으면 '멀티스레드'를 꺼 둡니다.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="가격 하락 모드에서 멀티스레드 켜기, 기본 4, 간격 3~4초"><figcaption><p>'멀티스레드'를 켜면 1개 항목 켜짐, 기본 4건 동시 진행, 작업 실행 간격 3~4초</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="가격 하락 모드에서 멀티스레드 켜기, 기본 4, 간격 3~4초"><figcaption><p>'멀티스레드'를 켜면 1개 항목 켜짐, 기본 4건 동시 진행, 작업 실행 간격 3~4초</p></figcaption></figure>
 
 ### 4. '시작'을 누르고 페이지 열어 두기
 
 '실행 로그'에서 '시작'을 누르고 끝낼 때 '중지'를 누릅니다. 토큰을 선택하지 않으면 '현재 가격'이 $ NaN으로 표시될 수 있습니다. 오른쪽에 '요금: 0.001 SOL'이 표시됩니다. 실행 중에는 페이지를 열어 두세요. 이 글에는 실행 결과 스크린샷이 없습니다.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="실행 로그: 시작, 중지, 요금 0.001 SOL"><figcaption><p>'시작' 클릭. 요금 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="실행 로그: 시작, 중지, 요금 0.001 SOL"><figcaption><p>'시작' 클릭. 요금 0.001 SOL</p></figcaption></figure>
 
 ## 결과와 주의사항
 

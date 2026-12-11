@@ -72,9 +72,9 @@ description: 토큰 발행이란 무엇인지, 어떤 체인을 고를지, 코�
 * 권한이 있는 토큰도 있고 없는 토큰(예: 표준 토큰)도 있습니다. 만든 토큰에 권한이 있다면 기본적으로 발행 요금을 지불한 지갑 주소가 권한을 갖습니다. 콘솔이나 권한 관리 도구에서 이 권한을 사용하거나 포기할 수 있습니다.
 * [Solana 토큰 관리](https://sol.gtokentool.com/), [BSC 멀티체인 토큰 콘솔](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. 토큰 발행에는 어떤 지갑이 필요한가요?
 

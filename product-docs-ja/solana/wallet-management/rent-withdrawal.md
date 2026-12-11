@@ -27,7 +27,7 @@ Solana では、各トークンアカウントが約 **0.00204 SOL** のレン�
 
 **Solana Mainnet** を選択し、「Connect」をクリックします。デフォルトは「現在のウォレット」タブです。
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="レント回収：現在のウォレット"><figcaption><p>アカウントを閉じて Solana を回収（現在のウォレット）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="レント回収：現在のウォレット"><figcaption><p>アカウントを閉じて Solana を回収（現在のウォレット）</p></figcaption></figure>
 
 ### 2. 安全上の注意を読み、アカウントを絞り込む
 
@@ -38,7 +38,7 @@ Solana では、各トークンアカウントが約 **0.00204 SOL** のレン�
 3. 回収額はアカウントを閉じること自体から生まれ、アカウント内のトークン数とは無関係です（1 個でも 10 万個でもレントは同じ）。
 4. 推定額と実際は多少異なる場合があり、約定結果を基準にしてください。
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="安全上の注意"><figcaption><p>安全上の注意のダイアログ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="安全上の注意"><figcaption><p>安全上の注意のダイアログ</p></figcaption></figure>
 
 「すべて / 空のアカウント」で絞り込み、「すべて選択」または個別にチェックできます。「空アカウントを回収」をオンにすると、空のアカウントも同時に閉じます。
 
@@ -46,7 +46,7 @@ Solana では、各トークンアカウントが約 **0.00204 SOL** のレン�
 
 「推定回収額」と閉じるアカウント数を確認し、ページのボタンで回収を開始してウォレットで確認します。費用行に今回のサービス料が 5% と表示されます。
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="トークン一覧と空アカウントの回収"><figcaption><p>トークン一覧と「空アカウントを回収」スイッチ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="トークン一覧と空アカウントの回収"><figcaption><p>トークン一覧と「空アカウントを回収」スイッチ</p></figcaption></figure>
 
 {% hint style="danger" %}
 空でないアカウントは、バーンすると取り消せません。一覧にまだ価値のあるトークンや NFT がないか再確認してください。
@@ -56,7 +56,7 @@ Solana では、各トークンアカウントが約 **0.00204 SOL** のレン�
 
 「ウォレットの一括インポート」タブに切り替えます（URL は `rentRecovery?mode=batch` になります）。流れは一括のチュートリアルを参照してください。[一括入口](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) から入ることもできます（同じページの一括モードへ遷移します）。
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="ウォレットの一括インポートタブ"><figcaption><p>同じページの「ウォレットの一括インポート」モード</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="ウォレットの一括インポートタブ"><figcaption><p>同じページの「ウォレットの一括インポート」モード</p></figcaption></figure>
 
 ## 結果と注意点
 

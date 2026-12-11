@@ -24,14 +24,14 @@ Dùng công cụ gửi hàng loạt để gửi TON gốc hoặc token Jetton ch
 
 Mở trang gửi hàng loạt [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), nhấp 「Kết nối ví」ở góc phải trên, chọn Tonkeeper và xác nhận kết nối.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Nhấp 「Kết nối ví」ở góc phải trên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Nhấp 「Kết nối ví」ở góc phải trên</p></figcaption></figure>
 
 ### 2. Chọn đối tượng gửi
 
 * Gửi **TON gốc**: để trống địa chỉ token.
 * Gửi **token khác (Jetton)**: điền địa chỉ hợp đồng chính của token, trang sẽ tự đọc tên, ký hiệu và độ chính xác.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Để trống địa chỉ token là gửi TON gốc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Để trống địa chỉ token là gửi TON gốc</p></figcaption></figure>
 
 ### 3. Điền địa chỉ nhận
 
@@ -52,7 +52,7 @@ Mỗi lô tối đa 100 địa chỉ, vượt quá sẽ tự chia lô.
 
 Đầu hai cột hiển thị số dòng hợp lệ; địa chỉ sai định dạng, dòng chưa điền số lượng sẽ bị tô đỏ, sửa xong mới tiếp tục.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Địa chỉ và số lượng tương ứng từng dòng, bên dưới xem trước kết quả ghép cặp</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Địa chỉ và số lượng tương ứng từng dòng, bên dưới xem trước kết quả ghép cặp</p></figcaption></figure>
 
 ### 5. Kiểm tra bản xem trước và gửi
 

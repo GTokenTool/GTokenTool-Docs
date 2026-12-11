@@ -23,14 +23,14 @@ Abra: [https://tron.gtokentool.com/batchSender](https://tron.gtokentool.com/batc
 
 Clique em «Conectar carteira» no canto superior direito e autorize a TronLink, mantendo a rede em «Mainnet».
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Conectar carteira"><figcaption><p>Confirme a rede no canto superior direito e conecte a carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Conectar carteira"><figcaption><p>Confirme a rede no canto superior direito e conecte a carteira</p></figcaption></figure>
 
 ### 2. Escolha o ativo do airdrop
 
 * **Endereço do token em branco:** envia TRX nativo.
 * **Endereço do contrato TRC-20:** envia esse token. No primeiro envio, é preciso autorizar o total do lote para o contrato de envio em lote; depois, uma única chamada distribui seu saldo transferência por transferência, sem assinar um endereço por vez.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Escolha do ativo do airdrop"><figcaption><p>Em branco envia TRX; com o endereço do contrato, TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Escolha do ativo do airdrop"><figcaption><p>Em branco envia TRX; com o endereço do contrato, TRC-20</p></figcaption></figure>
 
 ### 3. Prepare a lista de destinatários
 
@@ -41,7 +41,7 @@ Há dois caminhos:
 
 A página oferece um modelo de lista para download. Antes de calcular o total, endereços repetidos são unificados em uma única transferência e listados na tela.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Preparação da lista de destinatários"><figcaption><p>Cole a lista ou envie um CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Preparação da lista de destinatários"><figcaption><p>Cole a lista ou envie um CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Defina os valores
 
@@ -52,7 +52,7 @@ Com a lista pronta, escolha como definir o valor:
 
 O valor precisa respeitar as casas decimais do token.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Definição dos valores"><figcaption><p>Valor uniforme ou aleatório no intervalo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Definição dos valores"><figcaption><p>Valor uniforme ou aleatório no intervalo</p></figcaption></figure>
 
 ### 5. Confira a prévia e as taxas
 
@@ -65,7 +65,7 @@ As taxas têm duas partes:
 
 Listas com mais de 200 endereços são cortadas em lotes consecutivos, cada um cobrado a 30 TRX.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Prévia e taxas"><figcaption><p>Confira a prévia e as taxas e clique em «Iniciar airdrop»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Prévia e taxas"><figcaption><p>Confira a prévia e as taxas e clique em «Iniciar airdrop»</p></figcaption></figure>
 
 ### 6. Assine e envie
 

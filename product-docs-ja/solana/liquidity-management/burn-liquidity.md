@@ -25,7 +25,7 @@ GTokenTool の**流動性バーン**ツールは、対応プールの LP トー�
 
 中国語と **Solana Mainnet** を確認し、「Connect」をクリックします。
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="流動性バーンの空フォーム"><figcaption><p>流動性バーン（未接続 / 費用 0.01 SOL）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="流動性バーンの空フォーム"><figcaption><p>流動性バーン（未接続 / 費用 0.01 SOL）</p></figcaption></figure>
 
 ### 2. トークンを入力し、基軸トークンとプール種別を選択
 

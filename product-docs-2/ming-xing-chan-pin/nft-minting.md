@@ -23,11 +23,11 @@ Trang này chỉ tạo bộ sưu tập, không có bán trả phí và hoa hồn
 
 Mở [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56), kết nối ví. Mạng hiện tại phải đã triển khai factory bộ sưu tập NFT; trang sẽ báo ngay có hỗ trợ hay không.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Điền thông tin bộ sưu tập NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Điền thông tin bộ sưu tập NFT</p></figcaption></figure>
 
 ### 2. Điền thông tin bộ sưu tập
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Điền tên, ký hiệu, số lượng, địa chỉ sở hữu và ảnh bìa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Điền tên, ký hiệu, số lượng, địa chỉ sở hữu và ảnh bìa</p></figcaption></figure>
 
 * **Tên NFT**: tên bộ sưu tập, ví dụ `G Token Pass`.
 * **Ký hiệu NFT**: ký hiệu của bộ sưu tập, ví dụ `GTP`.
@@ -42,7 +42,7 @@ Trang tính trước địa chỉ hợp đồng sau khi triển khai để bạn
 
 Kiểm tra phí triển khai rồi nhấp `Tạo NFT`, trả phí và Gas trong ví. Tạo xong trang hiển thị địa chỉ hợp đồng NFT.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi nhấp 「Tạo NFT」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi nhấp 「Tạo NFT」</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

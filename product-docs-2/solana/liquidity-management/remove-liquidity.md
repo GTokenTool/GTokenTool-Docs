@@ -22,7 +22,7 @@ Hỗ trợ: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Biểu mẫu rút thanh khoản khi chưa có dữ liệu"><figcaption><p>Rút thanh khoản Solana (chưa kết nối / phí 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Biểu mẫu rút thanh khoản khi chưa có dữ liệu"><figcaption><p>Rút thanh khoản Solana (chưa kết nối / phí 0.005 SOL)</p></figcaption></figure>
 
 ### 2. Điền token, token định giá và loại pool
 

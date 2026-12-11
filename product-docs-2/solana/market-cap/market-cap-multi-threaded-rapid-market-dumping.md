@@ -30,7 +30,7 @@ Trong 「Chế độ」, chọn 「Xả hàng」. Số tiền mặc định là 
 
 Khoảng cách thực hiện (giây) mặc định 0 đến 1, trượt giá (%) mặc định 10, GAS mặc định chọn 「Mặc định」với giá trị 500000. Cài đặt nâng cao mặc định tắt: đa luồng, nhiều token cùng lúc, số vòng đặt lệnh. Phần mô tả cài đặt nâng cao là: 「Các tính năng tùy chọn đều gom ở đây, mặc định thu gọn; không cần thì đừng động vào.」
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Tham số mặc định của chế độ xả hàng, đa luồng đang tắt"><figcaption><p>Chọn 「Xả hàng」. Số tiền cố định mặc định là 1000, đa luồng mặc định tắt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Tham số mặc định của chế độ xả hàng, đa luồng đang tắt"><figcaption><p>Chọn 「Xả hàng」. Số tiền cố định mặc định là 1000, đa luồng mặc định tắt</p></figcaption></figure>
 
 ### 3. Khi cần gửi nhiều lệnh cùng lúc, bật 「Đa luồng」
 
@@ -38,13 +38,13 @@ Bật 「Đa luồng」xong, cài đặt nâng cao sẽ hiển thị 「Đã b�
 
 Không cần gửi nhiều lệnh cùng lúc thì để 「Đa luồng」tắt.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Bật đa luồng trong chế độ xả hàng, mặc định 4, khoảng cách 3 đến 4 giây"><figcaption><p>Bật 「Đa luồng」xong hiển thị đã bật 1 mục, mặc định 4 lệnh cùng lúc, khoảng cách thực hiện 3 đến 4 giây</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Bật đa luồng trong chế độ xả hàng, mặc định 4, khoảng cách 3 đến 4 giây"><figcaption><p>Bật 「Đa luồng」xong hiển thị đã bật 1 mục, mặc định 4 lệnh cùng lúc, khoảng cách thực hiện 3 đến 4 giây</p></figcaption></figure>
 
 ### 4. Nhấp 「Bắt đầu」và giữ trang mở
 
 Trong 「Nhật ký chạy」, nhấp 「Bắt đầu」, cần kết thúc thì nhấp 「Dừng」. Khi chưa chọn token, 「Giá hiện tại」có thể hiển thị $ NaN. Bên phải hiển thị 「Phí: 0.001 SOL」. Trong lúc chạy hãy giữ trang hiện tại luôn mở. Bài này không có ảnh kết quả chạy.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Nhật ký chạy: bắt đầu, dừng, phí 0.001 SOL"><figcaption><p>Nhấp 「Bắt đầu」. Phí là 0.001 SOL</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

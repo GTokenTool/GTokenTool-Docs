@@ -18,7 +18,7 @@ Cetus は Sui エコシステムの主要な分散型取引所（DEX）で、Uni
 2. Gas を支払う十分な SUI。
 3. トークンペアにする 2 種類のトークンを用意し、初期流動性を注入できる残高であることを確認。
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## 操作手順
 
@@ -26,49 +26,49 @@ Cetus は Sui エコシステムの主要な分散型取引所（DEX）で、Uni
 
 Cetus 公式サイトを開きます：[https://app.cetus.zone/](https://app.cetus.zone/)。右上の「ウォレットを接続」ボタンをクリックします。
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 使用するウォレットアプリを選択します。
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 接続に成功すると右上にウォレットアドレスが表示されます。左上の **Earn** → **Pools** をクリックするか、[https://app.cetus.zone/pools](https://app.cetus.zone/pools) を直接開きます。
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. プール作成ページへ
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. トークンペアを選択
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 トークンペアを編集します。変更したいトークンをクリックして別のトークンを選び、トークンアドレスを入力して検索できます。例では SUI と GToken（自作トークン）を選択しています。
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 選択後、continue をクリックして次へ進みます。
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. 入金数量を選択してプールへ入れる
 
 入金数量を指定します。このトークンは作成完了時にプールへ入れられます。
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 作成をクリックします。
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 設定したプール情報を確認し、問題がなければボタンをクリックします。
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 クリックするとウォレットの取引確認が表示されます。
 
@@ -82,11 +82,11 @@ Cetus 公式サイトを開きます：[https://app.cetus.zone/](https://app.cet
 
 最初のページに戻り、トークンアドレスを入力して「すべてのプール」をクリックします。Cetus のフロントエンドは通常、新しいプールの表示に約 3 分かかります。
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 作成したプールの情報を確認できます。
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## 結果と注意点
 

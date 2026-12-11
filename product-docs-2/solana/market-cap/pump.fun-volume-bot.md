@@ -35,29 +35,29 @@ Dùng công cụ giao dịch hàng loạt của bot vốn hóa Pump fun để qu
 
 Vào trang bot vốn hóa Pump.fun: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket), nhấp kết nối ví ở góc phải trên và chọn mạng Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Nhập token cần giao dịch hàng loạt
 
 Nhập hợp đồng token để tìm token và chọn token mục tiêu.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Xem giá hiện tại của token trong pool
 
 Chọn token xong, cuộn xuống nhật ký ở cuối màn hình để xem giá hiện tại của token trong pool. Nhấp `Xóa nhật ký`để xóa thông tin nhật ký; xóa xong mà muốn xác nhận lại giá hiện tại của token trong pool thì nhấp nút `Tra pool`.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Import ví hàng loạt
 
 Import ví hàng loạt, tra số dư ví; nhấp `Làm mới ví`để cập nhật số dư. Nhấp `Xóa tất cả`để xóa toàn bộ ví. Tick ví rồi nhấp `Bán tất cả`để bán ngay toàn bộ token mục tiêu trong các ví đã chọn. Nhấp nút `Xóa`để xóa riêng từng ví. Nhấp `Bán`để bán toàn bộ token mục tiêu trong ví tương ứng. Nhấp biểu tượng làm mới cạnh token mục tiêu để cập nhật số dư token mục tiêu trong ví.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Cài các tham số liên quan
 
@@ -103,15 +103,15 @@ Nếu nhấp dừng mà luồng chưa dừng, hãy nhấp dừng vài lần; ch�
 
 **Tham số chế độ đẩy giá:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **Tham số chế độ xả hàng:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **Tham số chế độ bơm khối lượng giao dịch:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Bắt đầu giao dịch hàng loạt
 

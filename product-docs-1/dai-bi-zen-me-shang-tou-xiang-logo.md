@@ -20,7 +20,7 @@ Solana의 토큰 컨트랙트(Mint Address)는 코드 로직만 저장하고 이
 
 Ave는 토큰 로고, 종목 정보, SNS 링크를 함께 신청하며 현재는 비용을 지불하면 등록할 수 있습니다.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Ave 아이콘 표시</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Ave 아이콘 표시</p></figcaption></figure>
 
 | 항목 | 설명 |
 | --- | --- |
@@ -36,7 +36,7 @@ Ave는 토큰 로고, 종목 정보, SNS 링크를 함께 신청하며 현재는
 
 TP 지갑의 토큰 로고는 공식 GitHub 페이지에서 정해진 절차에 따라 신청해야 하며 비용만으로 해결되지는 않습니다. 자세한 방법은 이 문서를 참고하세요: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>TP 지갑 로고</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>TP 지갑 로고</p></figcaption></figure>
 
 | 항목 | 설명 |
 | --- | --- |
@@ -54,7 +54,7 @@ Bitget 지갑(구 BK 지갑)의 토큰 로고는 보통 PC 공식 웹사이트�
 
 신청 링크: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>BK 로고</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>BK 로고</p></figcaption></figure>
 
 | 항목 | 설명 |
 | --- | --- |
@@ -83,7 +83,7 @@ OKX Web3 지갑의 토큰 로고는 주로 OKLink 탐색기에서 신청합니�
 
 탐색기 아이콘은 각 토큰이 속한 체인의 탐색기에서 신청하는 아이콘을 말합니다. 예를 들어 BNB Chain에서 토큰을 발행했다면 BNB Chain 탐색기에서 아이콘, 공식 웹사이트 등의 정보를 신청할 수 있습니다.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>탐색기 토큰 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>탐색기 토큰 페이지</p></figcaption></figure>
 
 | 항목 | 설명 |
 | --- | --- |
@@ -98,7 +98,7 @@ OKX Web3 지갑의 토큰 로고는 주로 OKLink 탐색기에서 신청합니�
 
 CoinMarketCap(CMC)과 CoinGecko(CG)는 글로벌 암호화폐 업계에서 잘 알려진 데이터 집계 플랫폼입니다. 토큰이 CMC와 CG에 등재되면 보통 프로젝트가 어느 정도 인정받았다는 뜻이며 마케팅에도 도움이 됩니다.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>CoinMarketCap 토큰 페이지</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>CoinMarketCap 토큰 페이지</p></figcaption></figure>
 
 | 항목 | 설명 |
 | --- | --- |

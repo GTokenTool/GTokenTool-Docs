@@ -32,13 +32,13 @@ Apri la pagina di gestione delle autorità: [https://sol.gtokentool.com/zh-CN/To
 
 Collega il portafoglio e scegli il nodo **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Connessione del portafoglio e scelta della mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della mainnet</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e caricalo
 
 Inserisci l'indirizzo del token in "Indirizzo del token" e caricalo. La pagina mostra i dati del token (nome, standard, supply totale) e la sezione "Controllo autorità" elenca le tre voci: rinuncia all'autorità di congelamento, di mint e di aggiornamento.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Inserimento e caricamento dei dati del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>Inserimento e caricamento dei dati del token</p></figcaption></figure>
 
 ### 3. Verifica quali autorità possiedi
 
@@ -48,7 +48,7 @@ Se una voce appare come un interruttore attivo, il portafoglio collegato possied
 
 Se una voce riporta "Già rinunciata", il portafoglio non ha quell'autorità e non può operare. Puoi agire solo sulle autorità che possiedi.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Autorità già rinunciata</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>Autorità già rinunciata</p></figcaption></figure>
 
 ### 4. Scegli le autorità da rinunciare e conferma
 

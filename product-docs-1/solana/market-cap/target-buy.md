@@ -22,7 +22,7 @@ description: '토큰을 지정한 지갑 주소로 직접 매수. 토큰이 자�
 
 오른쪽 위 **Connect**를 눌러 지갑을 연결하고 네트워크가 **Solana Mainnet**, 언어가 한국어인지 확인합니다. 이 글의 스크린샷은 모두 지갑 미연결 빈 상태입니다.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="지정 매수 페이지, 오른쪽 위 Connect와 Solana Mainnet"><figcaption><p>지정 매수 페이지 진입, 지갑 연결 및 Solana Mainnet 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="지정 매수 페이지, 오른쪽 위 Connect와 Solana Mainnet"><figcaption><p>지정 매수 페이지 진입, 지갑 연결 및 Solana Mainnet 확인</p></figcaption></figure>
 
 ### 2. '매수 토큰' 입력, 결제 토큰과 DEX 선택
 
@@ -34,9 +34,9 @@ description: '토큰을 지정한 지갑 주소로 직접 매수. 토큰이 자�
 
 페이지 설명: 슬리피지는 10%(1000bps)로 고정입니다. 이 페이지에는 변경 가능한 슬리피지 입력란이 없습니다.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="결제 토큰과 DEX 선택, 드롭다운 전반부"><figcaption><p>결제 토큰 기본 SOL, DEX 기본 Raydium CLMM. 전반부: Raydium AMM/CPMM/CLMM, Bonk, Pump 공식</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="결제 토큰과 DEX 선택, 드롭다운 전반부"><figcaption><p>결제 토큰 기본 SOL, DEX 기본 Raydium CLMM. 전반부: Raydium AMM/CPMM/CLMM, Bonk, Pump 공식</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="DEX 선택 드롭다운 후반부"><figcaption><p>후반부: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="DEX 선택 드롭다운 후반부"><figcaption><p>후반부: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
 
 ### 3. 자금 지갑 가져오기
 
@@ -46,23 +46,23 @@ description: '토큰을 지정한 지갑 주소로 직접 매수. 토큰이 자�
 
 모든 비용은 자금 지갑이 지불합니다. 매수당 0.001 SOL 서비스 요금, 네트워크 수수료, 수취 주소에 토큰 계정이 없을 때의 렌트.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="자금 지갑: 개인키, 아직 가져오지 않음, 지갑 읽기"><figcaption><p>자금 지갑은 '개인키'로 가져오기. 미가져오기 시 '아직 가져오지 않음', '지갑 읽기' 비활성</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="자금 지갑: 개인키, 아직 가져오지 않음, 지갑 읽기"><figcaption><p>자금 지갑은 '개인키'로 가져오기. 미가져오기 시 '아직 가져오지 않음', '지갑 읽기' 비활성</p></figcaption></figure>
 
 ### 4. 토큰을 받을 지갑 주소 입력
 
 '03 매수 파라미터'의 '토큰을 매수할 지갑 주소'에 수취 주소를 입력합니다. 자리 표시자는 '한 줄에 지갑 주소 하나'입니다. 아래에 '한 줄에 지갑 주소 하나 · 중복 제거 후 주소 수'가 표시되며 빈 상태는 0입니다.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="토큰을 매수할 지갑 주소, 빈 상태"><figcaption><p>한 줄에 수취 주소 하나 입력, 중복 제거 후 주소 수 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="토큰을 매수할 지갑 주소, 빈 상태"><figcaption><p>한 줄에 수취 주소 하나 입력, 중복 제거 후 주소 수 표시</p></figcaption></figure>
 
 ### 5. 매수 금액 설정
 
 기본적으로 '매수 금액 · 무작위'는 꺼져 있고 단일 '매수 금액'은 0.00001 SOL(고정)입니다. 실제 필요에 맞게 수정하고 정말 이 정도만 살 것이 아니라면 페이지 기본값을 그대로 쓰지 마세요.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="기본 고정 매수 금액 0.00001 SOL"><figcaption><p>기본 '매수 금액 · 무작위' 꺼짐, '매수 금액' 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="기본 고정 매수 금액 0.00001 SOL"><figcaption><p>기본 '매수 금액 · 무작위' 꺼짐, '매수 금액' 0.00001 SOL</p></figcaption></figure>
 
 무작위 금액이 필요하면 '매수 금액 · 무작위'를 켜고 '최소'와 '최대'를 입력합니다. 페이지 설명: 무작위 금액은 한 번만 추출해 이번 라운드 모든 주소가 같은 값을 사용하며 정확한 수량이 필요하면 고정 금액을 쓰세요.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="매수 금액 · 무작위를 켠 뒤 최소·최대"><figcaption><p>'매수 금액 · 무작위'를 켜면 최소·최대 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="매수 금액 · 무작위를 켠 뒤 최소·최대"><figcaption><p>'매수 금액 · 무작위'를 켜면 최소·최대 입력</p></figcaption></figure>
 
 ### 6. '시작'을 누르고 실행 로그 확인
 
@@ -70,7 +70,7 @@ description: '토큰을 지정한 지갑 주소로 직접 매수. 토큰이 자�
 
 '시작' 후 주소를 순서대로 하나씩 매수하며 마지막 주소까지 가면 자동으로 멈춥니다. 페이지 설명대로 중간에 중지할 수도 있습니다. 한 행이 실패하면 로그에 기록되고 다음 주소로 넘어갑니다. 작업이 끝날 때까지 페이지를 열어 두세요. 이 글에는 실행 결과 스크린샷이 없습니다.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="실행 파라미터: 시작, 요금 0.001 SOL, 빈 실행 로그"><figcaption><p>'시작' 클릭. 요금 0.001 SOL, 실행 로그는 빈 상태 안내 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="실행 파라미터: 시작, 요금 0.001 SOL, 빈 실행 로그"><figcaption><p>'시작' 클릭. 요금 0.001 SOL, 실행 로그는 빈 상태 안내 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

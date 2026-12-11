@@ -18,7 +18,7 @@ description: 'TON 테스트 코인 수령 전체 절차.'
 
 [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot)에 들어가 '`메시지 보내기`'를 클릭합니다.
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Telegram에서 시작 클릭
 

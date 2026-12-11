@@ -16,11 +16,11 @@ Phantom(한국어로 '환영 지갑'이라고도 함)은 Solana 생태계에서 
 
 1. 먼저 Phantom 공식 웹사이트 [https://phantom.app/download](https://phantom.app/download)를 열고 '`Chrome`' 브라우저를 클릭합니다.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. 아래 그림처럼 '`Chrome에 추가`'를 클릭합니다.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. '`확장 프로그램 추가`' 알림이 뜨면 추가를 클릭합니다.
 

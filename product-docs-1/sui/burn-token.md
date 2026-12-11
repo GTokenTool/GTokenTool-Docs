@@ -26,7 +26,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 소각 기능이 내장되어 �
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. Sui Wallet(Slush) 사용을 권장합니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 검색 또는 선택
 
@@ -38,7 +38,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 소각 기능이 내장되어 �
 
 페이지 위 '토큰 소각' 탭을 클릭하고 '금액'에 소각할 토큰 수량을 입력합니다.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
 
 ### 4. '소각'을 누르고 지갑에서 확인
 

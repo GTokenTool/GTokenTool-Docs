@@ -37,7 +37,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokent
 
 Sotto le regole di vendita trovi "Notifiche e infrastruttura". È una sezione facoltativa: il monitoraggio funziona anche senza compilarla. Nella pagina della vendita follow-up "Notifica Telegram" è attiva per impostazione predefinita. Nel campo "ID del gruppo" incolla l'ID copiato al passaggio precedente; il segnaposto dice "Inserisci l'ID del tuo gruppo Telegram".
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notifica Telegram e ID del gruppo nella sezione Notifiche e infrastruttura"><figcaption><p>Inserisci l'ID del tuo gruppo Telegram nel campo apposito</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notifica Telegram e ID del gruppo nella sezione Notifiche e infrastruttura"><figcaption><p>Inserisci l'ID del tuo gruppo Telegram nel campo apposito</p></figcaption></figure>
 
 Dopo averlo inserito, avvia il monitoraggio e lascia la pagina aperta. Se la configurazione è corretta, nel gruppo arrivano i messaggi sulle vendite. L'immagine sotto è un vecchio esempio di formato degli avvisi: serve solo a mostrare la struttura del messaggio, non è il risultato di questa operazione.
 

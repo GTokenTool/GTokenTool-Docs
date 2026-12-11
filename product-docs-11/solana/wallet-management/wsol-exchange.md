@@ -22,19 +22,19 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https://sol.gtoke
 
 La direzione predefinita è **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Modulo di incarto WSOL"><figcaption><p>Direzione di incarto: SOL sopra, WSOL sotto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Modulo di incarto WSOL"><figcaption><p>Direzione di incarto: SOL sopra, WSOL sotto</p></figcaption></figure>
 
 ### 2. Inserisci l'importo e conferma l'incarto
 
 Scrivi l'importo o usa **25% / 50% / 75% / MAX**. Verificato che il cambio è 1:1, clicca per collegare/confermare e firma nel portafoglio.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Conferma dell'incarto"><figcaption><p>1 SOL = 1 WSOL; dopo la conferma si firma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Conferma dell'incarto"><figcaption><p>1 SOL = 1 WSOL; dopo la conferma si firma</p></figcaption></figure>
 
 ### 3. Passa allo sblocco (WSOL → SOL)
 
 Clicca la freccia di scambio al centro per passare a WSOL → SOL. I pulsanti percentuali spariscono e la pagina ricorda che da WSOL a SOL si converte solo l'intero importo.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Direzione di sblocco WSOL"><figcaption><p>Passaggio a WSOL → SOL (solo importo totale)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Direzione di sblocco WSOL"><figcaption><p>Passaggio a WSOL → SOL (solo importo totale)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Lo sblocco funziona solo sull'intero importo. Se ti serve spostare solo una parte dei WSOL, gestiscila prima con un altro strumento oppure incarta soltanto la quantità necessaria.

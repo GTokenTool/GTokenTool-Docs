@@ -26,7 +26,7 @@ Gerenciar token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 No canto superior direito, confirme que a rede é a «Mainnet» e clique em «Conectar carteira». Recomendamos a Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Busque ou selecione o token
 
@@ -42,7 +42,7 @@ Clique na aba «Bloquear conta» e informe em «Endereço» o que você quer blo
 * **Bloqueio global**: suspende de uma vez todas as transferências do token, útil para cortar perdas em emergências
 * **Desbloquear global**: libera as transferências de novo
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
 
 Confira o endereço, clique no botão correspondente e confirme a transação na janela da carteira (taxa de 1 SUI).
 
@@ -50,7 +50,7 @@ Confira o endereço, clique no botão correspondente e confirme a transação na
 
 Clique na aba «Desbloquear conta», informe o endereço que quer liberar, clique em «Desbloquear» e confirme na carteira.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
 
 ### 5. Veja o resultado
 

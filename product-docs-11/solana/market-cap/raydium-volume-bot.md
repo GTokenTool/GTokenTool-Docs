@@ -26,9 +26,9 @@ Apri l'ingresso Raydium: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=
 
 Verifica che la navigazione a sinistra sia Raydium, che il pannello a destra dica "Questo modulo · Area Raydium" e che il "DEX" sia Raydium AMM. Clicca **Connect** in alto a destra e verifica che la rete sia **Solana Mainnet** e la lingua quella corretta. Gli screenshot di questa guida mostrano lo stato vuoto senza portafoglio collegato.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Ingresso Raydium della capitalizzazione, DEX predefinito Raydium AMM"><figcaption><p>Dall'ingresso Raydium il titolo resta "Capitalizzazione" e il DEX predefinito è Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Ingresso Raydium della capitalizzazione, DEX predefinito Raydium AMM"><figcaption><p>Dall'ingresso Raydium il titolo resta "Capitalizzazione" e il DEX predefinito è Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Coppia con DEX predefinito Raydium AMM"><figcaption><p>La sezione coppia è la stessa dell'ingresso Jup: cambia solo il DEX predefinito, Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Coppia con DEX predefinito Raydium AMM"><figcaption><p>La sezione coppia è la stessa dell'ingresso Jup: cambia solo il DEX predefinito, Raydium AMM</p></figcaption></figure>
 
 In pagina non esistono RaydiumV2, RaydiumV3 né un controllo separato "tipo di pool". Se vuoi cambiare pool nella famiglia Raydium, scegli Raydium AMM, Raydium CPMM o Raydium CLMM nel "DEX". L'elenco completo delle 11 voci e la discrepanza tra la nota in pagina su "Raydium Auto" e il menu a tendina sono descritti nella [guida al bot volume](jup-volume-bot.md).
 
@@ -40,7 +40,7 @@ Come nella guida principale: in "Coppia" scegli token di destinazione e token di
 
 Anche nel "Registro esecuzione" i pulsanti sono "Avvia", "Ferma", "Svuota il registro" e "Controlla il pool di liquidità", con "Commissione: 0.001 SOL" a destra. Dopo "Avvia" lascia la pagina aperta e clicca "Ferma" quando devi finire. Questa guida non ha screenshot dei risultati e non usa "Controlla il pool di liquidità" né "Vendi tutto".
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Il registro dell'ingresso Raydium è identico a quello Jup: commissione 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Il registro dell'ingresso Raydium è identico a quello Jup: commissione 0.001 SOL</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

@@ -26,7 +26,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 동결과 해제 기능이 내�
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. Sui Wallet(Slush) 사용을 권장합니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 검색 또는 선택
 
@@ -42,7 +42,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 동결과 해제 기능이 내�
 * **전체 차단**: 해당 토큰의 모든 이체를 한 번에 제한, 긴급 손절에 적합
 * **전체 차단 해제**: 전체 이체 복구
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
 
 주소를 확인하고 해당 버튼을 눌러 지갑 팝업에서 거래를 확인합니다(요금 1 SUI).
 
@@ -50,7 +50,7 @@ GTokenTool의 Sui 토큰 관리 페이지에는 동결과 해제 기능이 내�
 
 '계정 해제' 탭을 클릭하고 차단을 해제할 주소를 입력한 뒤 '차단 해제'를 누르고 지갑에서 확인합니다.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="토큰 관리 조작"><figcaption><p>토큰 관리: 해당 탭 조작 영역</p></figcaption></figure>
 
 ### 5. 결과 확인
 

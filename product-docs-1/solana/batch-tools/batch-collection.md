@@ -28,7 +28,7 @@ GTokenTool의 일괄 수거 도구는 **여러 지갑**의 SOL 또는 SPL 토큰
 
 오른쪽 위에서 **Solana Mainnet**을 선택하고 필요하면 'Connect'로 지갑을 연결합니다.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="일괄 수거 페이지 상단"><figcaption><p>일괄 수거: 수취 설정과 지갑 목록</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="일괄 수거 페이지 상단"><figcaption><p>일괄 수거: 수취 설정과 지갑 목록</p></figcaption></figure>
 
 ### 2. 수취 주소와 수거 토큰 입력
 
@@ -42,15 +42,15 @@ GTokenTool의 일괄 수거 도구는 **여러 지갑**의 SOL 또는 SPL 토큰
 * **로컬 지갑 도우미**: 본 기기에 저장된 지갑 사용
 * **수동 가져오기**: 개인키 붙여 넣기 또는 업로드(한 줄에 하나)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="지갑 가져오기 메뉴"><figcaption><p>지갑 가져오기 입구</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="지갑 가져오기 메뉴"><figcaption><p>지갑 가져오기 입구</p></figcaption></figure>
 
 처음 수동 가져오기 시 페이지가 보안 설명을 띄웁니다. 개인키는 로컬 서명에만 쓰이고 플랫폼에 저장되지 않으며, Web3 환경에는 여전히 위험이 있으니 전용 소액 지갑을 쓰고 공식 사이트인지 확인하라고 안내합니다.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="가져오기 보안 안내"><figcaption><p>가져오기 전 보안 안내</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="가져오기 보안 안내"><figcaption><p>가져오기 전 보안 안내</p></figcaption></figure>
 
 가져오기 팝업에서 개인키를 붙여 넣거나 파일을 업로드하고, 로컬 지갑 도우미에 함께 저장할지 선택한 뒤 확인합니다.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="지갑 수동 가져오기 팝업"><figcaption><p>지갑 수동 가져오기</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="지갑 수동 가져오기 팝업"><figcaption><p>지갑 수동 가져오기</p></figcaption></figure>
 
 가져오면 목록에 주소, SOL 잔액 등이 표시됩니다. '새로고침'으로 잔액을 갱신하고 삭제로 필요 없는 지갑을 제거할 수 있습니다.
 
@@ -62,9 +62,9 @@ GTokenTool의 일괄 수거 도구는 **여러 지갑**의 SOL 또는 SPL 토큰
 * **수거 수량**: 지갑마다 고정 수량 전송
 * **잔액 유지**: 지갑마다 지정 수량을 남기고 나머지 전송
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="수거 방식 전액 전송"><figcaption><p>수거 방식: 전액 전송</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="수거 방식 전액 전송"><figcaption><p>수거 방식: 전액 전송</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="수거 방식 지정 수량 또는 잔액 유지"><figcaption><p>수거 방식: 수거 수량 / 잔액 유지(요금 0.0005 SOL/주소)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="수거 방식 지정 수량 또는 잔액 유지"><figcaption><p>수거 방식: 수거 수량 / 잔액 유지(요금 0.0005 SOL/주소)</p></figcaption></figure>
 
 ### 5. 지갑 체크 후 수거 실행
 

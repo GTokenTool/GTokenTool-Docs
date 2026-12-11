@@ -18,17 +18,17 @@ Se non hai un computer, puoi aprire GTokenTool dal portafoglio TokenPocket o OKX
 
 Apri TokenPocket (o OKX Web3 Wallet), passa alla chain su cui vuoi emettere e tocca «Scopri» in basso.
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Apri TokenPocket</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Apri TokenPocket</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>Cambia chain ed entra in Scopri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>Cambia chain ed entra in Scopri</p></figcaption></figure>
 
 ### 2. Inserisci il sito ufficiale e connetti il portafoglio
 
 Nella barra degli indirizzi di «Scopri» digita il sito della piattaforma: [www.gtokentool.com](https://www.gtokentool.com/) e, una volta aperto, tocca «Connetti portafoglio».
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Apri il sito GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Apri il sito GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Connetti il portafoglio</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Connetti il portafoglio</p></figcaption></figure>
 
 ### 3. Tocca il modulo di creazione del token
 

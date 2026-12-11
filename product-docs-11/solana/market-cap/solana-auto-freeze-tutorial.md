@@ -23,13 +23,13 @@ Apri: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentoo
 
 Clicca **Connect** in alto a destra e verifica che la rete sia **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Pagina Congelamento automatico con Connect e Solana Mainnet in alto a destra"><figcaption><p>Entra nella pagina, collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Pagina Congelamento automatico con Connect e Solana Mainnet in alto a destra"><figcaption><p>Entra nella pagina, collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
 
 ### 2. Scegli la modalità di monitoraggio
 
 In "Monitoraggio" scegli la modalità. La pagina seleziona di default "Monitoraggio uno-a-molti" e spiega che basta un portafoglio per seguire tutti i token scelti. Con "Monitoraggio molti-a-molti" i portafogli seguono i token nello stesso ordine, il primo portafoglio il primo token e così via. Usa "uno-a-molti" se tutti i token condividono un solo portafoglio di firma; usa "molti-a-molti" se ogni token richiede un portafoglio dedicato.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Monitoraggio: uno-a-molti, congelamento automatico, aggancio automatico, impostazioni avanzate"><figcaption><p>"Monitoraggio uno-a-molti" predefinito. Congelamento automatico e aggancio automatico sono spenti</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Monitoraggio: uno-a-molti, congelamento automatico, aggancio automatico, impostazioni avanzate"><figcaption><p>"Monitoraggio uno-a-molti" predefinito. Congelamento automatico e aggancio automatico sono spenti</p></figcaption></figure>
 
 ### 3. Attiva, se serve, "Congelamento automatico" e "Aggancio automatico"
 
@@ -45,19 +45,19 @@ Le "Impostazioni avanzate" sono contrassegnate come facoltative e chiuse di defa
 
 **Notifica Telegram:** spenta di default in questa pagina. Attivandola compare "ID del gruppo", con il segnaposto "Inserisci l'ID del tuo gruppo Telegram". Per recuperare l'ID e invitare il bot degli avvisi vedi [Impostare avvisi di congelamento automatico](set-up-auto-freeze-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Notifica Telegram e ID del gruppo dopo l'attivazione"><figcaption><p>Qui la notifica Telegram è spenta di default: attivala e inserisci l'ID del gruppo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Notifica Telegram e ID del gruppo dopo l'attivazione"><figcaption><p>Qui la notifica Telegram è spenta di default: attivala e inserisci l'ID del gruppo</p></figcaption></figure>
 
 **Condizioni di attivazione:** per default si attivano tutte. "Filtra per dimensione dell'acquisto" è spento di default; attivandolo compaiono "Quantità di SOL acquistati ≥" e "Quantità di TOKEN acquistati ≥", con il segnaposto "lascia vuoto per non impostare questa condizione". Qui non c'è un campo USDC.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Filtro per dimensione: quantità di SOL e di TOKEN acquistati"><figcaption><p>Attivato il filtro, imposta la condizione sulla quantità di SOL o di TOKEN acquistati</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Filtro per dimensione: quantità di SOL e di TOKEN acquistati"><figcaption><p>Attivato il filtro, imposta la condizione sulla quantità di SOL o di TOKEN acquistati</p></figcaption></figure>
 
 **Whitelist di congelamento:** gli indirizzi in whitelist non vengono congelati. Attivala e compila con "un indirizzo di portafoglio per riga".
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Whitelist di congelamento, un indirizzo per riga"><figcaption><p>Whitelist di congelamento: un indirizzo di portafoglio per riga</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Whitelist di congelamento, un indirizzo per riga"><figcaption><p>Whitelist di congelamento: un indirizzo di portafoglio per riga</p></figcaption></figure>
 
 **DEX / routing del pool di liquidità:** il valore predefinito è PumpFun Swap e le opzioni attuali sono Raydium CLMM e PumpFun Swap. Nello stesso tempo la sezione "Note" dice: "Al momento è supportata l'aggiunta e il tracciamento dei pool di liquidità USDC su Raydium CLMM; assicurati che il portafoglio di tracciamento abbia SOL e token sufficienti, più una piccola quantità di USDC" e anche "Per aggiungere token, disattiva prima il tracciamento. Se la disattivazione non riesce, aggiorna la pagina." Nel menu c'è PumpFun Swap, mentre la nota cita solo Raydium CLMM. Regolati sul pool che vuoi davvero monitorare, scegli il DEX corrispondente in pagina e tieni presente quanto scritto nella sezione "Note".
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="Menu DEX: Raydium CLMM e PumpFun Swap"><figcaption><p>Nel DEX ci sono Raydium CLMM e PumpFun Swap, con PumpFun Swap predefinito</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="Menu DEX: Raydium CLMM e PumpFun Swap"><figcaption><p>Nel DEX ci sono Raydium CLMM e PumpFun Swap, con PumpFun Swap predefinito</p></figcaption></figure>
 
 ### 5. Aggiungi i token alla coda
 
@@ -65,7 +65,7 @@ La "Coda di token" offre "Aggiungi token", "Elimina selezionati", "Avvia selezio
 
 Cliccando "Aggiungi token" o "+ Aggiungi token" si apre la finestra "Aggiungi token al monitoraggio", identica a quella della pagina della vendita follow-up: un indirizzo per riga, in fondo il numero di indirizzi dopo la rimozione dei duplicati e i pulsanti "Svuota" e "Conferma".
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Finestra Aggiungi token al monitoraggio"><figcaption><p>Aggiungi un token alla coda, un indirizzo per riga</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Finestra Aggiungi token al monitoraggio"><figcaption><p>Aggiungi un token alla coda, un indirizzo per riga</p></figcaption></figure>
 
 Per aggiungere token, disattiva prima il tracciamento. Se la disattivazione non riesce, aggiorna la pagina.
 
@@ -75,7 +75,7 @@ In "Portafoglio di esecuzione del congelamento" clicca "Importa portafoglio". Pu
 
 Con "uno-a-molti" tutti i token selezionati usano lo stesso portafoglio di firma. Con "molti-a-molti" il primo portafoglio segue il primo token e il numero di portafogli spuntati non può superare quello dei token: togliendo un token, i portafogli in eccesso vengono deselezionati da soli.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Portafoglio di esecuzione del congelamento vuoto"><figcaption><p>Importa il portafoglio di esecuzione; finché non lo fai l'elenco resta vuoto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Portafoglio di esecuzione del congelamento vuoto"><figcaption><p>Importa il portafoglio di esecuzione; finché non lo fai l'elenco resta vuoto</p></figcaption></figure>
 
 ### 7. Clicca "Avvia selezionati" e lascia la pagina aperta
 
@@ -83,7 +83,7 @@ Spunta i token da monitorare e i portafogli corrispondenti, controlla le regole 
 
 A registro vuoto la pagina indica che, dopo l'avvio, acquisti intercettati ed esiti sono visibili lì. Puoi cancellare la cronologia con "Svuota il registro". Sotto il registro compare "Commissione: 5%".
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="Coda di token e registro di esecuzione, commissione 5%"><figcaption><p>Nella coda clicca "Avvia selezionati" e guarda il registro. In fondo la commissione del 5%</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="Coda di token e registro di esecuzione, commissione 5%"><figcaption><p>Nella coda clicca "Avvia selezionati" e guarda il registro. In fondo la commissione del 5%</p></figcaption></figure>
 
 Se hai attivato la notifica Telegram, nel gruppo arrivano anche gli avvisi. L'immagine sotto serve solo a mostrare il formato, non è il risultato di questa operazione.
 

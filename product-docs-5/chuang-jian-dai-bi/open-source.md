@@ -21,21 +21,21 @@ description: "Site oficial da G TOKEN: https://www.gtokentool.com"
 
 #### Preencha o seu contrato e selecione os parâmetros como na imagem abaixo.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Copie o código-fonte do painel de parâmetros de código aberto e os argumentos do construtor para os campos correspondentes. Se não quiser o anúncio, basta apagar o endereço do site da plataforma que fica no topo do código.
 
 #### Atenção: nesta plataforma não é preciso argumento de construtor para abrir o código. Se o explorador de blocos preencher isso sozinho, apague.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Em Optimization, escolha ‘yes’ e marque a otimização.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Terminada a configuração, clique em `Verify and Publish` embaixo e o código estará aberto.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

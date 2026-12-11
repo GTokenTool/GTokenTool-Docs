@@ -24,14 +24,14 @@ Com a ferramenta de envio em lote, você manda TON nativo ou Jettons para vário
 
 Abra a página de envio em lote [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), clique em «Conectar carteira» no canto superior direito, escolha a Tonkeeper e confirme.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Clique em «Conectar carteira» no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Clique em «Conectar carteira» no canto superior direito</p></figcaption></figure>
 
 ### 2. Escolha o que enviar
 
 * **TON nativo:** deixe o endereço do token em branco.
 * **Outro token (Jetton):** informe o endereço do contrato principal; a página lê nome, símbolo e decimais automaticamente.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Endereço do token em branco envia TON nativo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Endereço do token em branco envia TON nativo</p></figcaption></figure>
 
 ### 3. Preencha os endereços de destino
 
@@ -52,7 +52,7 @@ Endereços e valores se correspondem linha a linha, e a quantidade precisa ser a
 
 No topo das duas colunas aparece a contagem de linhas válidas; endereços em formato errado e linhas sem valor ficam em vermelho, então corrija antes de seguir.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Endereço e valor linha a linha; abaixo, a prévia do pareamento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Endereço e valor linha a linha; abaixo, a prévia do pareamento</p></figcaption></figure>
 
 ### 5. Confira a prévia e envie
 

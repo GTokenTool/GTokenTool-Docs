@@ -26,7 +26,7 @@ Gestione token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.
 
 In alto a destra controlla che la rete sia "Mainnet" e clicca "Collega portafoglio"; meglio usare Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Cerca o seleziona il token
 
@@ -38,7 +38,7 @@ In "Cerca token" incolla l'indirizzo del token e clicca "Cerca"; in alternativa 
 
 Con il token selezionato, clicca la scheda "Mint" in alto. Nell'area di lavoro scrivi "indirizzo,quantità" una riga per volta, oppure importa un file con "Carica file"; con "Aggiungi quantità automaticamente" puoi riempire in un colpo tutte le righe.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Operazioni di gestione token"><figcaption><p>Gestione token: area operativa della scheda selezionata</p></figcaption></figure>
 
 ### 4. Clicca "Mint" e conferma nel portafoglio
 

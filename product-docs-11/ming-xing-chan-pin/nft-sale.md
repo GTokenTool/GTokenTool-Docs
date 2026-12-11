@@ -24,11 +24,11 @@ Se ti serve solo una collezione NFT su cui continuare a coniare, senza prezzo n�
 
 Apri [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) e connetti il portafoglio. La pagina verifica se sulla rete corrente è già stata deployata la factory delle vendite NFT.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Compila i parametri della vendita NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Compila i parametri della vendita NFT</p></figcaption></figure>
 
 ### 2. Compila i dati di base
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Inserisci nome della vendita, contratto NFT e moneta di pagamento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Inserisci nome della vendita, contratto NFT e moneta di pagamento</p></figcaption></figure>
 
 * **Nome della vendita**: per esempio `G Token Pass`.
 * **Simbolo della vendita**: per esempio `GTP`.
@@ -36,14 +36,14 @@ Apri [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Aggiungi i materiali visivi
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Carica copertina e materiali visivi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Carica copertina e materiali visivi</p></figcaption></figure>
 
 * **Immagine NFT**: quella mostrata nella pagina di coniazione; puoi caricarla o incollare un link.
 * **Link del gruppo**: link del gruppo Telegram, per esempio `https://t.me/gtoken`, mostrato ai partecipanti.
 
 ### 4. Imposta le regole di vendita
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Imposta prezzo, limiti e tempi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Imposta prezzo, limiti e tempi</p></figcaption></figure>
 
 * **Prezzo di coniazione**: quanto paga l'utente per un NFT.
 * **Moneta di pagamento**: puoi scegliere la moneta più usata su quella chain oppure inserire a mano un indirizzo ERC-20.
@@ -64,7 +64,7 @@ In fondo alla pagina vedi:
 
 Se tutto torna, tocca `Crea vendita NFT` e paga commissione e gas dal portafoglio. A creazione completata la pagina mostra l'indirizzo del contratto di vendita.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Controlla i costi e crea la vendita</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Controlla i costi e crea la vendita</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

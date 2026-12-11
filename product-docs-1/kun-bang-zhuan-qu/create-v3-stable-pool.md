@@ -24,9 +24,9 @@ GTokenTool의 V3 스테이블 풀은 프로젝트 토큰만 예치하고 입력�
 
 연결에 성공하면 오른쪽 위에 지갑 주소가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>V3 스테이블 풀 생성 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>V3 스테이블 풀 생성 페이지</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>지갑 연결: 브라우저 지갑 선택 후 BNB Chain으로 전환</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>지갑 연결: 브라우저 지갑 선택 후 BNB Chain으로 전환</p></figcaption></figure>
 
 ### 2. 기본 풀 코인 선택
 
@@ -34,7 +34,7 @@ GTokenTool의 V3 스테이블 풀은 프로젝트 토큰만 예치하고 입력�
 
 기본 풀 코인은 풀 반대편의 스테이블코인이며 이후 입력하는 가격은 이 코인 기준입니다.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>거래소와 기본 풀 코인 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>거래소와 기본 풀 코인 선택</p></figcaption></figure>
 
 ### 3. 프로젝트 토큰 주소 입력
 
@@ -44,7 +44,7 @@ GTokenTool의 V3 스테이블 풀은 프로젝트 토큰만 예치하고 입력�
 스테이블 풀은 표준 토큰만 지원합니다. 세금, 이체 수수료, 기타 메커니즘이 있는 토큰은 V2 유동성 풀을 만들고 스테이블 풀은 사용하지 마세요.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>프로젝트 토큰 주소 입력, 심볼·소수점·잔액 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>프로젝트 토큰 주소 입력, 심볼·소수점·잔액 확인</p></figcaption></figure>
 
 ### 4. 거래 가격과 풀 추가 수량 입력
 
@@ -53,7 +53,7 @@ GTokenTool의 V3 스테이블 풀은 프로젝트 토큰만 예치하고 입력�
 
 페이지는 0.01% 수수료율로 유동성을 프로젝트 토큰 쪽에만 배치합니다. 프로젝트 토큰이 token0이면 구간이 현재가 위에, token1이면 아래에 열립니다. 가격을 입력하기 전에 두 토큰의 정렬 순서를 확인해 구간이 반대로 열리지 않게 하세요.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>기본 풀 코인 선택, 토큰 주소·가격·풀 추가 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>기본 풀 코인 선택, 토큰 주소·가격·풀 추가 수량 입력</p></figcaption></figure>
 
 ### 5. '즉시 풀 추가' 클릭
 
@@ -61,7 +61,7 @@ GTokenTool의 V3 스테이블 풀은 프로젝트 토큰만 예치하고 입력�
 
 해당 토큰을 처음 사용할 때는 풀 생성 라우트에 먼저 승인이 필요하며 지갑이 **승인**과 **풀 생성** 두 번 확인을 요청합니다. 성공하면 페이지에 '풀 생성 성공'과 거래 해시가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>풀 생성 성공: 거래 해시 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>풀 생성 성공: 거래 해시 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

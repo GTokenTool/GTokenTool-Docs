@@ -25,7 +25,7 @@ Vai su [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](https://www
 
 La pagina non richiede la connessione del portafoglio: il portafoglio che crea il pool si importa con la chiave privata al punto 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Creare il pool e comprare subito: creazione e primi acquisti nello stesso blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Creare il pool e comprare subito: creazione e primi acquisti nello stesso blocco</p></figcaption></figure>
 
 ### 2. Inserisci la chiave privata del portafoglio di creazione
 
@@ -37,7 +37,7 @@ Sotto compaiono **l'indirizzo del portafoglio** e **il saldo BNB** corrispondent
 Usa un portafoglio di creazione nuovo di zecca, non uno in cui tieni asset a lungo termine; la chiave privata firma solo in locale, non viene caricata né salvata su disco.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Inserisci la chiave privata: la pagina mostra indirizzo e saldo BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Inserisci la chiave privata: la pagina mostra indirizzo e saldo BNB</p></figcaption></figure>
 
 ### 3. Compila i parametri di liquidità
 
@@ -48,7 +48,7 @@ Usa un portafoglio di creazione nuovo di zecca, non uno in cui tieni asset a lun
 
 Le due quantità fissano il prezzo di apertura: `quantità TokenA ÷ quantità TokenB` è il prezzo iniziale. Dopo la compilazione la pagina mostra simbolo, decimali e saldo del portafoglio.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Inserisci indirizzi e quantità da depositare di TokenA / TokenB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Inserisci indirizzi e quantità da depositare di TokenA / TokenB</p></figcaption></figure>
 
 ### 4. Imposta l'interruttore di trading (facoltativo)
 
@@ -56,7 +56,7 @@ Se il contratto di TokenB ha un metodo senza argomenti per attivare gli scambi (
 
 Se non sei sicuro che TokenB abbia quel metodo, lascia la casella non spuntata.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Interruttore di trading: dopo la creazione richiama il metodo senza argomenti di TokenB per aprire gli scambi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Interruttore di trading: dopo la creazione richiama il metodo senza argomenti di TokenB per aprire gli scambi</p></figcaption></figure>
 
 ### 5. Importa o genera i portafogli che comprano
 
@@ -67,7 +67,7 @@ In "Parametri di acquisto · toolbox" clicca "Genera portafogli" o "Importa port
 * lascia circa 0,001 BNB di gas in ogni portafoglio;
 * commissione di piattaforma e costo di creazione del pool li paga il portafoglio di creazione indicato sopra, mentre i portafogli in tabella coprono solo il proprio acquisto e il proprio gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Genera 3 portafogli di acquisto e compila gli importi riga per riga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Genera 3 portafogli di acquisto e compila gli importi riga per riga</p></figcaption></figure>
 
 ### 6. Clicca "Conferma"
 
@@ -82,7 +82,7 @@ Prima la pagina simula l'intero bundle e si ferma se una sola operazione non pas
 
 A operazione riuscita lo stato diventa **on-chain** e sotto compare ogni transazione del bundle (con 3 portafogli sono 6 in tutto); con "Block explorer" apri l'hash.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool e acquisti riusciti: commissione, creazione e acquisti impacchettati nello stesso blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pool e acquisti riusciti: commissione, creazione e acquisti impacchettati nello stesso blocco</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

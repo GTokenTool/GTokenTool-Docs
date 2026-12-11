@@ -28,13 +28,13 @@ Abra a página de emissão: [https://sol.gtokentool.com/zh-CN/Token/createToken]
 
 Clique em “Conectar carteira”, confirme a conexão na carteira e escolha **Main** (mainnet) no seletor de rede. Quando a conexão dá certo, o endereço da carteira aparece no canto superior direito. As imagens abaixo foram feitas na testnet; na emissão real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Conectar a carteira</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Conectar a carteira</p></figcaption></figure>
 
 ### 2. Escolha o modo de emissão, preencha os dados e envie o logo
 
 Primeiro escolha o modo em “Modo de token” (aqui vamos criar um token SPL padrão, então selecione “Token padrão”) e depois preencha os dados:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Preencher as informações do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Preencher as informações do token</p></figcaption></figure>
 
 **Nome do token**: o nome completo (por exemplo, GTokenTool). Aceita inglês, chinês ou a mistura dos dois, com até 32 caracteres.
 
@@ -54,7 +54,7 @@ Primeiro escolha o modo em “Modo de token” (aqui vamos criar um token SPL pa
 
 Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e preencha apenas o que quiser — o resto pode ficar em branco.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
 
 **Site**: link do site do projeto.
 
@@ -68,7 +68,7 @@ Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e pre
 
 **Contrato vanity**: se quiser um endereço de contrato com um padrão à sua escolha, gere um endereço vanity e use ele na criação.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Gerar contrato vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Gerar contrato vanity</p></figcaption></figure>
 
 **Autoridades**: é aqui que você decide se abre mão das autoridades de atualização, congelamento e mintagem, e se o token será mintado para outro endereço.
 
@@ -77,7 +77,7 @@ Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e pre
 * **Renunciar à autoridade de mintagem**: depois disso não dá mais para mintar tokens novos e a oferta total fica travada. Renunciar à mintagem costuma deixar os investidores mais tranquilos.
 * **Mintar para um endereço específico**: o token é mintado para o endereço que você informar, em vez da carteira que fez a emissão.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Configurações avançadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Configurações avançadas</p></figcaption></figure>
 
 {% hint style="warning" %}
 Renunciar a uma autoridade não tem volta. Se depois você pretende adicionar liquidez na Raydium, é preciso renunciar às autoridades de congelamento e de mintagem; a de atualização fica a seu critério, mas, uma vez renunciada, os metadados não mudam mais.
@@ -87,7 +87,7 @@ Renunciar a uma autoridade não tem volta. Se depois você pretende adicionar li
 
 Confira tudo e clique em “`Confirm`”. A carteira vai pedir a confirmação da transação: clique em “`Confirm`” nela para pagar a taxa e concluir a criação.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Confirmação na carteira</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Confirmação na carteira</p></figcaption></figure>
 
 ### 6. Veja as informações do token
 

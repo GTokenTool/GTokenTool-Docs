@@ -38,9 +38,9 @@ In "Modalità di lancio" scegli:
 * **Solo mercato interno**: solo creazione + acquisti nel mercato interno, senza passare al mercato esterno;
 * **Crea e lancia subito sul mercato esterno**: dopo aver riempito il mercato interno si continua con il primo acquisto su PancakeSwap, servono almeno 3 portafogli (1 crea, 1 per il mercato interno, 1 per il mercato esterno).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Mercato interno Flap: prima controlla la rete, poi scegli la modalità di lancio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Mercato interno Flap: prima controlla la rete, poi scegli la modalità di lancio</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Modalità di lancio: solo mercato interno / crea e lancia subito sul mercato esterno</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Modalità di lancio: solo mercato interno / crea e lancia subito sul mercato esterno</p></figcaption></figure>
 
 ### 2. Prepara i portafogli
 
@@ -51,7 +51,7 @@ In "Portafogli in blocco" clicca "Genera portafogli" o "Importa portafogli":
 
 Il primo portafoglio crea il token e paga tutte le commissioni di servizio; lascia circa 0,001 BNB di gas per portafoglio. Fatto, clicca "Avanti".
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Preparazione portafogli: genera o importa, il primo crea e paga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Preparazione portafogli: genera o importa, il primo crea e paga</p></figcaption></figure>
 
 ### 3. Compila i dati del token
 
@@ -64,7 +64,7 @@ In "Dati del token" compila:
 
 Compilati i campi, "Avanti" diventa cliccabile; se manca l'immagine o il nome, la procedura guidata lo segnala in cima.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Dati del token: logo, nome, simbolo, descrizione, moneta di base e link social</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Dati del token: logo, nome, simbolo, descrizione, moneta di base e link social</p></figcaption></figure>
 
 ### 4. Imposta le imposte (facoltativo)
 
@@ -79,7 +79,7 @@ Se non ti servono imposte di transazione puoi saltare. Per un token con imposte 
 
 La pagina mostra in tempo reale "Totale attuale x%": si prosegue solo a 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Le quattro voci della ripartizione devono sommare 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Le quattro voci della ripartizione devono sommare 100%</p></figcaption></figure>
 
 ### 5. Attiva il Vault (facoltativo)
 
@@ -87,7 +87,7 @@ Se devi configurare le imposte secondo le regole di un Vault, spunta "Vault" sot
 
 Ordine delle operazioni: scegli la factory del Vault (o incolla l'indirizzo) → clicca "Leggi i parametri del Vault" → compila i campi richiesti → prosegui. Se non ti serve il Vault, lascia la casella non spuntata.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Il Vault è una funzione facoltativa: richiede imposte attive e moneta di base BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Il Vault è una funzione facoltativa: richiede imposte attive e moneta di base BNB</p></figcaption></figure>
 
 ### 6. Imposta gli acquisti
 
@@ -101,7 +101,7 @@ In "Imposta gli acquisti" la pagina divide i portafogli in due gruppi, mercato i
 
 Il primo portafoglio crea e paga tutte le commissioni di servizio e può partecipare anche agli acquisti; gli altri si distribuiscono in ordine tra mercato interno ed esterno.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Imposta gli acquisti: importi riga per riga, la pagina somma le commissioni</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Imposta gli acquisti: importi riga per riga, la pagina somma le commissioni</p></figcaption></figure>
 
 ### 7. Controlla e crea
 
@@ -113,11 +113,11 @@ In "Controlla e crea" clicca prima **Controlla la configurazione**:
 
 Dopo **Conferma la creazione** la pagina firma in locale e invia: commissione di servizio, creazione del token e acquisti dei portafogli entrano nello stesso bundle. A operazione riuscita compaiono "x transazioni inviate" e l'indirizzo del contratto del token creato.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Controlla e crea: prima il controllo della configurazione, poi la conferma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Controlla e crea: prima il controllo della configurazione, poi la conferma</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Controllo superato: nessuna transazione inviata e nessun addebito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Controllo superato: nessuna transazione inviata e nessun addebito</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Creazione riuscita: indirizzo del token e passaggi completati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Creazione riuscita: indirizzo del token e passaggi completati</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

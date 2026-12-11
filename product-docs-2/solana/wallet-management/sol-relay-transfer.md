@@ -23,7 +23,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](ht
 
 Ví thanh toán có thể chọn 「Ví」hoặc 「Khóa riêng」. Kết nối hoặc nhập xong có thể bấm 「Làm mới」.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Nguồn thanh toán"><figcaption><p>Nguồn thanh toán: ví hoặc khóa riêng; bên phải là đường chuyển</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Nguồn thanh toán"><figcaption><p>Nguồn thanh toán: ví hoặc khóa riêng; bên phải là đường chuyển</p></figcaption></figure>
 
 ### 2. Điền số lượng, số lần chuyển và địa chỉ nhận cuối
 
@@ -33,13 +33,13 @@ Ví thanh toán có thể chọn 「Ví」hoặc 「Khóa riêng」. Kết nối
 
 Bên dưới hiển thị GAS hao hụt dự kiến, phí dịch vụ dự kiến và số tiền nhận dự kiến. Hãy chắc chắn số nhận đủ lớn (quá nhỏ có thể thất bại).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Tham số chuyển"><figcaption><p>Số lượng chuyển, ví nhận cuối và số lần chuyển</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Tham số chuyển"><figcaption><p>Số lượng chuyển, ví nhận cuối và số lần chuyển</p></figcaption></figure>
 
 ### 3. Đặt tip Jito và hoàn tác giao dịch (tùy chọn)
 
 Tip có thể chọn mặc định 0.0001, nhanh 0.0003, siêu nhanh 0.0008 hoặc tự đặt. 「Hoàn tác giao dịch」mặc định tắt; bật lên thì giao dịch thất bại không mất Gas nhưng phải trả tip bundle Jito cao hơn (trang ghi thực tế khoảng 0.0008 SOL trở lên), thường nên để tắt.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Cài đặt nâng cao"><figcaption><p>Hoàn tác giao dịch và tip</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Cài đặt nâng cao"><figcaption><p>Hoàn tác giao dịch và tip</p></figcaption></figure>
 
 ### 4. Tạo ví chuyển tiếp và nhớ lưu seed phrase
 
@@ -49,15 +49,15 @@ Bấm 「Tạo ví chuyển tiếp」. Công cụ dựng đường chuyển **ng
 Tạo xong hãy tải về hoặc lưu ngoại tuyến seed phrase của ví chuyển tiếp ngay. Seed phrase tương đương khóa riêng. Chưa lưu mà đã tiếp tục chuyển, nếu bị ngắt giữa chừng thì tiền có thể kẹt ở địa chỉ chuyển tiếp và rất khó lấy lại. Cũng có thể dùng 「Đã có seed phrase? Khôi phục tác vụ」để tiếp tục sau khi bị ngắt.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Tạo ví chuyển tiếp"><figcaption><p>Tạo ví chuyển tiếp; cũng có thể dùng 「Khôi phục tác vụ」để tiếp tục lệnh bị ngắt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Tạo ví chuyển tiếp"><figcaption><p>Tạo ví chuyển tiếp; cũng có thể dùng 「Khôi phục tác vụ」để tiếp tục lệnh bị ngắt</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Khôi phục tác vụ bị ngắt"><figcaption><p>Khôi phục tác vụ bị ngắt: dán 12/24 từ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Khôi phục tác vụ bị ngắt"><figcaption><p>Khôi phục tác vụ bị ngắt: dán 12/24 từ</p></figcaption></figure>
 
 ### 5. Kiểm tra đường đi và bắt đầu chuyển
 
 Đường đi hiển thị: điểm đầu → N địa chỉ chuyển tiếp → điểm cuối. Xác nhận lần nữa seed phrase đã lưu, địa chỉ nhận đúng rồi bắt đầu chuyển và ký trong ví. Dòng phí: **0.0001 SOL / địa chỉ**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Đường chuyển và phí dự kiến"><figcaption><p>Đường chuyển và phí dự kiến</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Đường chuyển và phí dự kiến"><figcaption><p>Đường chuyển và phí dự kiến</p></figcaption></figure>
 
 {% hint style="info" %}
 Công cụ chạy cục bộ. Hãy lưu seed phrase của ví chuyển tiếp ngoại tuyến; nền tảng không giữ hộ.

@@ -25,19 +25,19 @@ Apri: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com
 
 Il titolo della pagina è "Acquisto in blocco da portafogli importati". Clicca **Connect** per collegare il portafoglio.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Pagina Acquisto in blocco da portafogli importati non connessa, vista intera"><figcaption><p>Pagina non connessa: token da comprare, elenco portafogli e mancia di accelerazione</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Pagina Acquisto in blocco da portafogli importati non connessa, vista intera"><figcaption><p>Pagina non connessa: token da comprare, elenco portafogli e mancia di accelerazione</p></figcaption></figure>
 
 ### 2. Indica il token da comprare
 
 In "01 Token da comprare", seguendo il campo "Scegli o inserisci l'indirizzo del token", inserisci o seleziona il token.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Campo token da comprare vuoto"><figcaption><p>Scegli o inserisci l'indirizzo del token da comprare</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Campo token da comprare vuoto"><figcaption><p>Scegli o inserisci l'indirizzo del token da comprare</p></figcaption></figure>
 
 ### 3. (Facoltativo) Compra su un indirizzo specifico
 
 Il campo "Compra il token su un indirizzo specifico (facoltativo)" spiega che il TOKEN acquistato viene inviato all'indirizzo indicato, altrimenti resta sull'account di riferimento. Puoi usare il pulsante "Portafoglio attuale" (segui le indicazioni in pagina).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Campo facoltativo dell'indirizzo di ricezione"><figcaption><p>Puoi indicare un indirizzo di ricezione facoltativo; se lo lasci vuoto, il token arriva sull'account importato corrispondente</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Campo facoltativo dell'indirizzo di ricezione"><figcaption><p>Puoi indicare un indirizzo di ricezione facoltativo; se lo lasci vuoto, il token arriva sull'account importato corrispondente</p></figcaption></figure>
 
 ### 4. Importa i portafogli e inserisci le quantità
 
@@ -47,13 +47,13 @@ In "02 Elenco portafogli" clicca "Importa portafoglio". Se l'elenco è vuoto la 
 La chiave privata viene usata solo in locale per firmare. Non inviarla a nessuno. Dopo l'importazione puoi cliccare "Aggiorna portafogli" per controllare i saldi e poi inserire la quantità di ogni riga.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Elenco portafogli vuoto per l'acquisto in blocco"><figcaption><p>Dopo l'importazione compila la quantità di ogni riga; finché non importi, l'elenco resta vuoto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Elenco portafogli vuoto per l'acquisto in blocco"><figcaption><p>Dopo l'importazione compila la quantità di ogni riga; finché non importi, l'elenco resta vuoto</p></figcaption></figure>
 
 ### 5. Imposta la mancia e invia
 
 In "03 Mancia di accelerazione" scegli standard / veloce / ultra oppure un valore personalizzato. Finché non sei connesso il pulsante è **Connect**; dopo la connessione, controllata la quantità totale, invia con il pulsante della pagina e conferma nel portafoglio. Se il bundle non arriva on-chain, secondo la guida non vengono addebitati né commissione di servizio né mancia (in questa guida non ci sono screenshot di hash riusciti).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Mancia di accelerazione e commissione di 0.005 SOL"><figcaption><p>Scegli la fascia di mancia; la commissione indicata è 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Mancia di accelerazione e commissione di 0.005 SOL"><figcaption><p>Scegli la fascia di mancia; la commissione indicata è 0.005 SOL</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

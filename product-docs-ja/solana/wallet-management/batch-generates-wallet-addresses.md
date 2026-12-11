@@ -26,7 +26,7 @@ GTokenTool の**ウォレット一括生成**ツールは、ブラウザ内で�
 
 右上で言語が中国語、ネットワークが **Solana Mainnet** であることを確認します。ページには、ウォレット生成はすべてローカル PC で行われると表示されます。
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="ウォレット一括生成フォーム"><figcaption><p>SOL ウォレットアドレスの一括生成（数量入力 / 生成 / Excel エクスポート）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="ウォレット一括生成フォーム"><figcaption><p>SOL ウォレットアドレスの一括生成（数量入力 / 生成 / Excel エクスポート）</p></figcaption></figure>
 
 ### 2. 数量を入力して生成
 

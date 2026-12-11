@@ -23,11 +23,11 @@ Orca는 Solana의 주요 DEX 중 하나입니다. Orca 공식 UI에서 풀을 �
 
 1. [https://www.orca.so](https://www.orca.so)의 유동성/풀 입구(구 문서에는 `orca.so/create-pool`이 흔함)를 열고 지갑을 연결합니다. 토큰 정보를 입력합니다.
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. 토큰 쌍과 풀 유형을 선택하고 수량이나 가격 구간을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. 거래를 확인하고 포지션 정보를 저장합니다. 유동성 / Portfolio에서 볼 수 있습니다.
 
