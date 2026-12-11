@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: Pertanyaan umum pemula soal penerbitan token, dikelompokkan menjadi konsep dasar, praktik, peluncuran dan peredaran, serta alat umum
 ---
 
-# 100 pertanyaan untuk pembuat token baru
+# FAQ pemula
 
-{% hint style="info" %}
-Screenshot lokal akan ditambahkan. UI pihak ketiga mungkin tetap berbahasa Inggris — sebutkan di keterangan.
-{% endhint %}
+Baru pertama kali menerbitkan token? Sebaiknya mulai dari [Ringkasan fitur](functions.md) dan [Token standar](chuang-jian-dai-bi/standard-token.md). Berikut pertanyaan umum yang disusun berdasarkan tahapan; setiap artikel menyertakan tutorial operasional terkait di bagian atas.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [Konsep dasar](questions/basics.md)：apa itu penerbitan token, chain mana yang dipilih, perlukah coding
+- [Praktik penerbitan](questions/practice.md)：alur lengkap menghubungkan dompet, mengisi parameter, dan memastikan biaya
+- [Peluncuran dan peredaran](questions/launch.md)：pasang logo, tambah pool, kunci, dan operasional kapitalisasi pasar
+- [Alat umum](questions/tools.md)：transfer massal, manajemen dompet, dan alat operasional harian
