@@ -1,0 +1,5 @@
+# 보조 튜토리얼
+
+지갑 설치와 Sui 기초 지식.
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-download">:download:</i></h3></td><td><strong>Sui Wallet 설치 사용 튜토리얼</strong></td><td></td><td><a href="../sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md">sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-book">:book:</i></h3></td><td><strong>Sui 체인의 구성 요소</strong></td><td></td><td><a href="../sui-lian-de-zu-cheng-bu-fen-you-na-xie.md">sui-lian-de-zu-cheng-bu-fen-you-na-xie.md</a></td></tr></tbody></table>
