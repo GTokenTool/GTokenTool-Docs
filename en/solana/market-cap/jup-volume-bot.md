@@ -88,7 +88,7 @@ In **Run log** (07) the buttons are **Start** and **Stop**. Before a token is se
 
 After you click **Start**, keep the page open, and click **Stop** when you are done. Results appear in the log. This guide has no screenshots of run results.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Run log: Start, Stop, fee 0.001 SOL"><figcaption><p>Click Start. The fee is 0.001 SOL. Before a token is selected, current price may show $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Run Log with Start, Stop, Clear Log and Check Pool"><figcaption><p><strong>Run Log</strong> (07): <strong>Current Price</strong>, <strong>Start</strong>, <strong>Stop</strong>, <strong>Clear Log</strong> and <strong>Check Pool</strong>, with the pool check result and <strong>Fee: 0.001 SOL</strong> on the right</p></figcaption></figure>
 
 ## Results and notes
 

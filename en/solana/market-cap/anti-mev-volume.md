@@ -42,7 +42,7 @@ Advanced settings are off by default: multi-threaded, multiple tokens in one run
 
 In **Run log**, click **Start**, and click **Stop** when you are done. Before a token is selected, **Current price** may show $ NaN. The right side shows "Fee: 0.001 SOL". Keep the page open while it runs. This guide has no screenshots of run results.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Run log: Start, Stop, fee 0.001 SOL"><figcaption><p>Click Start. The fee is 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Run Log with the pool check result and fee 0.001 SOL"><figcaption><p><strong>Run Log</strong> after <strong>Check Pool</strong>: the check result with <strong>Current Price</strong>, and <strong>Fee: 0.001 SOL</strong> on the right</p></figcaption></figure>
 
 ## Results and notes
 
