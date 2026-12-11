@@ -173,8 +173,6 @@
   * [Solana 렌트](solana/solana-basic-knowledge/solana-rent.md)
   * [Solana 우선 수수료](solana/solana-basic-knowledge/solana-priority-cost.md)
   * [Jito 번들](solana/solana-basic-knowledge/jito-bundle.md)
-* [룬](solana/rune/pre-sale-creation.md)
-  * [Solana 프리세일 생성](solana/rune/pre-sale-creation.md)
 
 ## Sui
 
