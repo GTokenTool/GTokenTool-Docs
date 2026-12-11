@@ -21,7 +21,7 @@ Khác V2 ở chỗ **cùng một cặp token có nhiều mức phí** (0.01%, 0.
 
 Vào `https://www.gtokentool.com/FourSell?chainId=56`, xác nhận mạng ở góc phải trên là **BNB Chain**. Trang không cần kết nối ví.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
 
 ### 2. Điền địa chỉ token, chọn SWAP(V3)
 

@@ -19,13 +19,13 @@ description: ブラウザ内で新しい EVM ウォレット（アドレス + �
 
 ページを開き、「ウォレットの一括生成」カードで「生成数」を入力します。整数のみ受け付け、最低 1 です。未入力または 0 の場合は赤字で案内され、「生成」をクリックしても止められます。
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>生成数を入力。未生成のとき「すべてコピー」と「秘密鍵テーブルをダウンロード」はグレー表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-form.png" alt=""><figcaption><p>生成数を入力。未生成のとき「すべてコピー」と「秘密鍵テーブルをダウンロード」はグレー表示</p></figcaption></figure>
 
 ### 2. 生成をクリックしてアドレスと秘密鍵を取得
 
 「生成」をクリックすると、ブラウザが本機で指定数のウォレットを生成し、各行にアドレスと秘密鍵、右側に「秘密鍵をコピー」が表示されます。秘密鍵はサーバーを経由しないため、生成速度はこの端末の性能だけで決まります。
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>生成結果：1 行 1 ウォレット、上にアドレス、下に秘密鍵（図の秘密鍵はマスク済み）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-result.png" alt=""><figcaption><p>生成結果：1 行 1 ウォレット、上にアドレス、下に秘密鍵（図の秘密鍵はマスク済み）</p></figcaption></figure>
 
 ### 3. バックアップをエクスポート
 
@@ -36,11 +36,11 @@ description: ブラウザ内で新しい EVM ウォレット（アドレス + �
 
 クリック後にコピーまたはダウンロードが完了した旨の通知が出ます。生成結果は現在のページにのみ存在し、更新またはページを閉じるとリストは消えます。先にエクスポートしてから他の作業をしてください。
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>「すべてコピー」後の通知</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-copy-toast.png" alt=""><figcaption><p>「すべてコピー」後の通知</p></figcaption></figure>
 
 ページ下部にもセキュリティ上の注意があります。秘密鍵は本機で生成されアップロードされませんが、この端末に存在するということは、この端末に存在するということです。
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>ページ下部のセキュリティ注意</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-security.png" alt=""><figcaption><p>ページ下部のセキュリティ注意</p></figcaption></figure>
 
 ## 結果と注意点
 

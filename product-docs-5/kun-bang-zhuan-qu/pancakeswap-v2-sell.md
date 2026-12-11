@@ -23,7 +23,7 @@ Abra `https://www.gtokentool.com/FourSell?chainId=56` e confirme se a rede no ca
 
 Esta página não precisa de carteira conectada: as carteiras entram por chave privada importada ou gerada na própria página.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e escolha SWAP (V2)
 

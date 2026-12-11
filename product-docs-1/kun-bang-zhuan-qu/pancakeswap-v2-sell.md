@@ -23,7 +23,7 @@ PancakeSwap V2로 졸업했거나 원래 V2 풀에서 거래되는 토큰에 적
 
 이 페이지는 지갑 연결이 필요 없으며 이후 지갑은 개인키 가져오기나 직접 생성으로 추가합니다.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 SWAP(V2) 선택
 

@@ -23,7 +23,7 @@ PancakeSwap V2 に卒業済み、またはもともと V2 プールで取引さ�
 
 このページはウォレット接続が不要です。以降のウォレットは秘密鍵のインポートまたは生成で追加します。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して SWAP(V2) を選択
 

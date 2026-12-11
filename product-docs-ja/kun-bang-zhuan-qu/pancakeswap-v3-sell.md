@@ -21,7 +21,7 @@ V3 と V2 の違いは、**同じトークンペアに複数の手数料ティ�
 
 `https://www.gtokentool.com/FourSell?chainId=56` を開き、右上のネットワークが **BNB Chain** であることを確認します。このページはウォレット接続が不要です。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して SWAP(V3) を選択
 

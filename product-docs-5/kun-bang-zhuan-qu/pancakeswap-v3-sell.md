@@ -21,7 +21,7 @@ A diferença em relação ao V2 é que **o mesmo par pode ter várias faixas de 
 
 Abra `https://www.gtokentool.com/FourSell?chainId=56` e confirme se a rede no canto superior direito é a **BNB Chain**. Esta página não precisa de carteira conectada.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e escolha SWAP (V3)
 

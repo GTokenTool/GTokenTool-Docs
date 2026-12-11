@@ -19,13 +19,13 @@ Tạo ví hàng loạt cho bạn một loạt địa chỉ hoàn toàn mới, m�
 
 Mở trang, điền 「Số lượng tạo」trong thẻ 「Tạo ví hàng loạt」. Ô nhập chỉ nhận số nguyên, tối thiểu 1; không điền hoặc điền 0 sẽ báo đỏ và nút 「Tạo」cũng bị chặn.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Điền số lượng; khi chưa tạo, 「Sao chép tất cả」và 「Tải bảng khóa riêng」bị xám</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-form.png" alt=""><figcaption><p>Điền số lượng; khi chưa tạo, 「Sao chép tất cả」và 「Tải bảng khóa riêng」bị xám</p></figcaption></figure>
 
 ### 2. Nhấp tạo, nhận địa chỉ và khóa riêng
 
 Nhấp 「Tạo」, trình duyệt sinh số ví tương ứng ngay trên máy; mỗi dòng hiển thị địa chỉ và khóa riêng, bên phải có 「Sao chép khóa riêng」. Khóa riêng không qua máy chủ nên tốc độ chỉ phụ thuộc thiết bị.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Kết quả: mỗi dòng một ví, địa chỉ trên, khóa riêng dưới (khóa trong ảnh đã che)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-result.png" alt=""><figcaption><p>Kết quả: mỗi dòng một ví, địa chỉ trên, khóa riêng dưới (khóa trong ảnh đã che)</p></figcaption></figure>
 
 ### 3. Xuất sao lưu
 
@@ -36,11 +36,11 @@ Xuất ngay sau khi tạo, hai cách:
 
 Nhấp xong trang hiện thông báo xác nhận đã sao chép hoặc đã tải. Kết quả chỉ tồn tại trong trang hiện tại; làm mới hoặc đóng trang là danh sách trống, hãy xuất trước rồi làm việc khác.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Thông báo sau khi nhấp 「Sao chép tất cả」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-copy-toast.png" alt=""><figcaption><p>Thông báo sau khi nhấp 「Sao chép tất cả」</p></figcaption></figure>
 
 Cuối trang còn khối nhắc an toàn: khóa riêng chỉ sinh trên máy, không tải lên, nhưng nằm trên thiết bị này tức là nằm trên thiết bị này.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Nhắc an toàn cuối trang</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-security.png" alt=""><figcaption><p>Nhắc an toàn cuối trang</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

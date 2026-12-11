@@ -21,7 +21,7 @@ V3는 V2와 달리 **같은 토큰 쌍에 여러 수수료 등급**(0.01%, 0.05%
 
 `https://www.gtokentool.com/FourSell?chainId=56`에 들어가 오른쪽 위 네트워크가 **BNB Chain**인지 확인합니다. 이 페이지는 지갑 연결이 필요 없습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 SWAP(V3) 선택
 
