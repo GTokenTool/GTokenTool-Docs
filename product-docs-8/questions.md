@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: "Questions fréquentes des nouveaux venus, classées par étape : notions de base, émission en pratique, lancement et circulation, outils du quotidien"
 ---
 
-# 100 questions pour les nouveaux créateurs de tokens
+# Questions fréquentes des débutants
 
-{% hint style="info" %}
-Des captures localisées suivront. Les UI tierces peuvent rester en anglais — le préciser en légende.
-{% endhint %}
+Pour votre première émission, commencez par [Aperçu des fonctionnalités](functions.md) et [Token standard](chuang-jian-dai-bi/standard-token.md). Voici les questions les plus courantes, classées par étape ; chaque page renvoie au tutoriel correspondant.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [Notions de base](questions/basics.md) : ce qu’est une émission de token, quelle chaîne choisir, faut-il savoir coder
+- [Émission en pratique](questions/practice.md) : connecter le portefeuille, renseigner les paramètres, confirmer les frais
+- [Lancement et circulation](questions/launch.md) : logo, création de pool, verrouillage et animation de la capitalisation
+- [Outils du quotidien](questions/tools.md) : transferts par lots, gestion de portefeuilles et outils d’exploitation
