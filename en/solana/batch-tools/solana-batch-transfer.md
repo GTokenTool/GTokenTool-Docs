@@ -27,7 +27,7 @@ Open [https://sol.gtokentool.com/en/batchTool/batchTransfer](https://sol.gtokent
 
 Pick **Solana Mainnet** in the top right, then click **Connect**. Once connected, the confirmation panel shows your balance and other details.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Batch transfer form"><figcaption><p>Batch transfer form (asset / recipients / confirm)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Batch Send page: transfer asset, wallet list and summary"><figcaption><p>Batch Send: transfer asset, wallet list and summary</p></figcaption></figure>
 
 ### 2. Choose the asset
 
