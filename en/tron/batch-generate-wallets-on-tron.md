@@ -19,7 +19,7 @@ Open [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com/wallet).
 
 No wallet connection is needed; just enter a count and generate.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Batch-generate wallets"><figcaption><p>Batch-generate wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Batch-generate wallets"><figcaption><p>How many wallets to generate, then Generate</p></figcaption></figure>
 
 ### 2. Enter how many to generate
 
@@ -29,7 +29,7 @@ Fill in the number of wallets under **Number of wallets**; there is no cap for a
 
 Click **Generate**. Key pairs are created in the page with local randomness along the same secp256k1 path TronWeb uses, and nothing is uploaded to a server. While it runs, the page shows "Generating... x / total" with a progress bar; on a large run you can click **Stop** at any point and the wallets already generated are kept. When it finishes, the table lists the address and private key of every wallet.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Generated wallets"><figcaption><p>Generated wallets (private keys in the screenshot are masked)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Generated wallets"><figcaption><p>Generated wallets; the private keys are masked in this screenshot</p></figcaption></figure>
 
 ### 4. Export or copy
 

@@ -19,7 +19,7 @@ Open [https://tron.gtokentool.com/energy](https://tron.gtokentool.com/energy).
 
 The page shows the current market price of energy, the minimum and maximum order size, and the durations on offer.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Energy rental order"><figcaption><p>Enter the amount and the duration</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Energy rental order"><figcaption><p>Payment goes to, rental period and energy amount</p></figcaption></figure>
 
 ### 2. Connect your wallet
 
@@ -39,7 +39,7 @@ Once the form is filled in, the right side shows the order details, the amount d
 
 For example, 100,000 energy for 1 hour is quoted at about **8.75 TRX**, enough for an estimated 3 ordinary TRC-20 transfers.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Energy quote"><figcaption><p>Order details, amount due, and estimated transfers</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Energy quote"><figcaption><p>Order details, amount due and estimated transfers</p></figcaption></figure>
 
 ### 6. Pay and wait for delivery
 

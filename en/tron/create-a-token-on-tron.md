@@ -23,7 +23,7 @@ Open [https://tron.gtokentool.com/createToken](https://tron.gtokentool.com/creat
 
 Check that the network in the top right says Mainnet, then click **Connect wallet**, pick TronLink in the wallet popup, and approve. The **Energy** panel at the top of the page shows the energy and bandwidth of the connected address. You don't need to stake for energy in advance: when you click **Start creating**, the shortfall is rented at market price automatically.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Connect wallet"><figcaption><p>Confirm the network and connect your wallet in the top right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Connect wallet"><figcaption><p>Mainnet, and the connected wallet in the top right</p></figcaption></figure>
 
 ### 2. Choose the token type
 
@@ -34,7 +34,7 @@ The page offers two TRC-20 contracts:
 
 If all you want is a plain token, pick the standard token.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Choose the token type"><figcaption><p>Choose a standard token or a tax token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Choose the token type"><figcaption><p>Choose Standard token or Fee-on-transfer token</p></figcaption></figure>
 
 ### 3. Enter the token details
 
@@ -44,7 +44,7 @@ If all you want is a plain token, pick the standard token.
 * **Total supply**: minted in full to the admin address at deployment. The contract has no mint function, so the supply never changes afterwards.
 * **Admin address**: the wallet that will hold the tokens, usually the wallet you have connected. It becomes the contract owner, and the owner has only two powers, transferOwnership and renounceOwnership. There is no pause, no blocklist, and no way to change the tax rate.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Enter the token details"><figcaption><p>Enter the token details</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Enter the token details"><figcaption><p>Token name, symbol, decimals, total supply and owner address</p></figcaption></figure>
 
 ### 4. Check the cost and create
 
@@ -56,7 +56,7 @@ The bottom of the form shows the cost of this deployment as you go:
 
 Make sure the **Estimated total** fits your wallet balance, click **Start creating**, then check the transaction in the TronLink popup and confirm. Once the transaction confirms, the page gives you the contract address of the new token and the contract source used for this deployment.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Check the cost and create"><figcaption><p>Check the cost, then click Start creating</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Check the cost and create"><figcaption><p>Wallet balance, deployment fee, energy rental and the total needed, then Create token</p></figcaption></figure>
 
 ### 5. Verify the source (optional)
 
