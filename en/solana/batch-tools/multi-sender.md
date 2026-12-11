@@ -1,10 +1,10 @@
 ---
-description: "Solana many-to-many transfer: several sending wallets matched row by row to several recipients."
+description: "Solana multi-sender: several sending wallets matched row by row to several recipients."
 ---
 
-# Many-to-many transfer
+# Multi-sender
 
-GTokenTool's many-to-many transfer moves assets from **many sending wallets to many recipients**: the private key on row N sends to the address on row N. Each pair signs and pays for itself, which suits moving funds between a set of accounts. You can pair it with [batch transfer](solana-batch-transfer.md) (one to many) and then run [batch collect](solana-batch-collect.md) when you want the funds back in one place.
+GTokenTool's multi-sender moves assets from **many sending wallets to many recipients**: the private key on row N sends to the address on row N. Each pair signs and pays for itself, which suits moving funds between a set of accounts. You can pair it with [batch transfer](solana-batch-transfer.md) (one to many) and then run [batch sweep](batch-sweep.md) when you want the funds back in one place.
 
 The service fee is **0.001 SOL per pair**, paid by **the sending wallet in that pair** (the network fee is on top).
 
@@ -36,7 +36,7 @@ Pick **Solana Mainnet** in the top right. In **Prepare**, fill in:
 
 Check that both sides have the same number of rows and that no address is wrong, then click **Next**. The bottom of the page shows a fee of about **0.001 SOL**, counted per pair.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Many-to-many transfer, prepare step"><figcaption><p>Many-to-many transfer: step 1, prepare</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Multi-sender, prepare step"><figcaption><p>Multi-sender: step 1, prepare</p></figcaption></figure>
 
 ### 2. "Confirm": set amounts and interval
 

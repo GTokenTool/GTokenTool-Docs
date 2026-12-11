@@ -4,7 +4,7 @@ description: "Batch transfer on Sui: send SUI or tokens from one wallet to many 
 
 # Batch transfer on Sui
 
-GTokenTool's batch distribution tool has four modes: **one-to-many, many-to-one, many-to-many, and relay transfer**. This guide covers the most common one, one-to-many: sending SUI or a token from a single wallet to many addresses at once. You can paste addresses or upload an Excel / CSV / TXT list, and send the same amount to every address or a random amount within a range.
+GTokenTool's batch distribution tool has four modes: **one-to-many, many-to-one, multi-sender, and relay transfer**. This guide covers the most common one, one-to-many: sending SUI or a token from a single wallet to many addresses at once. You can paste addresses or upload an Excel / CSV / TXT list, and send the same amount to every address or a random amount within a range.
 
 The platform fee is **2 SUI per transfer** (check the page for the current rate). Network gas is extra.
 
@@ -79,7 +79,7 @@ Check the addresses and amounts (the amount list has to line up with the address
 
 ### Q: Where are the other three modes?
 
-**A:** Use the **This module** panel on the right to switch to many-to-one, many-to-many, or relay transfer.
+**A:** Use the **This module** panel on the right to switch to many-to-one, multi-sender, or relay transfer.
 
 ## Connect with GTokenTool
 

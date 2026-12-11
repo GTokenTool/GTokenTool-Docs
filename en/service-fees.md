@@ -168,7 +168,7 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 
 * **Batch send tokens / increase holder addresses**: 0.01 native coin per 200 addresses, charged per batch rather than per address. Available on BSC, Ethereum, Arbitrum, Polygon, Base, opBNB, Core, X Layer, Robinhood, ARC; Conflux, ApeChain, and Morph don't support the batch tools yet.
 * **Batch send NFTs**: free, on the same chains as batch token sends.
-* **Check balances, batch collect, batch upload images, batch-generate wallets**: free.
+* **Check balances, batch sweep, batch upload images, batch-generate wallets**: free.
 * **V2 add liquidity**: 0.01 BNB on BSC; 0.002 ETH on Ethereum, Arbitrum, Base, and Robinhood; 0.05 OKB on X Layer; free on Polygon; other chains without their own pricing carry no platform fee.
 * **Token lock / LP lock / unlock**: free, gas only.
 * **Swap / remove liquidity**: no platform fee; DEX fees and gas are separate.
@@ -177,7 +177,7 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 
 * [Create a token](https://ton.gtokentool.com/create): 5 TON
 * [Batch send](https://ton.gtokentool.com/send): 0.02 TON per address
-* [Batch collect](https://ton.gtokentool.com/collection): 0.02 TON per wallet
+* [Batch sweep](https://ton.gtokentool.com/collection): 0.02 TON per wallet
 * [Create liquidity](https://ton.gtokentool.com/fluidity/create): 2 TON per wallet operation
 * Batch-generate wallets: free
 
@@ -185,7 +185,7 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 
 * [Create a token (standard / with tax)](https://tron.gtokentool.com/createToken): 500 TRX, with energy rented at the live rate
 * [Batch send](https://tron.gtokentool.com/batchSender): 30 TRX / 200 addresses
-* [Batch collect](https://tron.gtokentool.com/collect): 2 TRX per address
+* [Batch sweep](https://tron.gtokentool.com/collect): 2 TRX per address
 * [Energy rental](https://tron.gtokentool.com/energy): at the live market rate, for example about 2.8 TRX / 32,000 energy / hour
 
 ## SUI
@@ -202,7 +202,7 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 * [Market cap](https://sui.gtokentool.com/zh-CN/market): 0.02 SUI
 * [Batch transfer](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token): 2 SUI per transaction
 * [Collect](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne): 0.1 SUI per source wallet
-* [Many-to-many transfer](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany): 0.1 SUI per sending wallet
+* [Multi-sender](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany): 0.1 SUI per sending wallet
 * [Relay transfer](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay): 10 SUI / 100 relay addresses
 * [Batch-create wallets](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet): free
 
@@ -235,8 +235,8 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 * [Pump creator rewards](https://sol.gtokentool.com/zh-CN/pump/creatorFees): 5%
 * [Batch send SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL): 0.004 SOL per transaction (up to 19 addresses per transaction)
 * [Batch send tokens](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token): 0.004 SOL per transaction (up to 8 addresses per transaction)
-* [Many-to-many transfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer): 0.001 SOL
-* [Batch collect](https://sol.gtokentool.com/zh-CN/batchTool/gather): 0.0005 SOL per address
+* [Multi-sender](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer): 0.001 SOL
+* [Batch sweep](https://sol.gtokentool.com/zh-CN/batchTool/gather): 0.0005 SOL per address
 * [Batch-generate wallets](https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet): free
 * [Vanity addresses](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao): free
 * [Migrate assets](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets): 0.001 SOL

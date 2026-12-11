@@ -189,7 +189,7 @@ Click "`Sell everything`" to sell the tokens in all wallets. <mark style="color:
 
 Click the collect button next to a token to sweep that token from every wallet into the address you choose. <mark style="color:purple;background-color:purple;">Free to use.</mark>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-23-01.png" alt=""><figcaption><p>Batch collect</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_19-23-01.png" alt=""><figcaption><p>Batch sweep</p></figcaption></figure>
 
 ## FAQ
 

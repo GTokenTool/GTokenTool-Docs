@@ -27,11 +27,11 @@ Click **Connect** in the top right to connect a wallet, and confirm the network 
 
 ### 2. Pick a monitoring mode and add tokens
 
-Choose a mode in **Monitored tokens**. The page defaults to **Many-to-many**: wallet 1 maps to token 1, and so on in order. **One-to-many** works differently: pick a single wallet and it watches every selected token.
+Choose a mode in **Monitored tokens**. The page defaults to **Multi-sender**: wallet 1 maps to token 1, and so on in order. **One-to-many** works differently: pick a single wallet and it watches every selected token.
 
 When the list is empty it reads "No tokens yet. Add a token address to create your first monitoring task."
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Monitored tokens: one-to-many and many-to-many, with an empty list"><figcaption><p>Choose one-to-many or many-to-many, then add tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Monitored tokens: one-to-many and multi-sender, with an empty list"><figcaption><p>Choose one-to-many or multi-sender, then add tokens</p></figcaption></figure>
 
 Click **+ Add token** and fill in the **Add token monitor** window, one address per line as the placeholder asks. The bottom of the window shows the deduplicated address count. Click **Clear** to start over, or **Confirm** to add them.
 
@@ -57,7 +57,7 @@ In **Execution wallets**, click **Import wallet**. You can also use **Refresh wa
 
 Click **Refresh wallets** before each run to see the latest balances. Do not paste private keys into tutorials or chats.
 
-In one-to-many mode a single wallet watches every selected token. In many-to-many mode wallet 1 maps to token 1; the page FAQ requires the number of wallets you select to match the number of tokens, and the usage notes add that it cannot exceed it.
+In one-to-many mode a single wallet watches every selected token. In multi-sender mode wallet 1 maps to token 1; the page FAQ requires the number of wallets you select to match the number of tokens, and the usage notes add that it cannot exceed it.
 
 <figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Execution wallets, empty state"><figcaption><p>Import execution wallets. The list is empty until you do</p></figcaption></figure>
 
@@ -84,7 +84,7 @@ If you set up Telegram alerts, sell messages also arrive in the group. The scree
 * Every sell is a real on-chain transaction. Check the monitoring mode, sell rules, thresholds, and wallet mapping before you start.
 * The page must stay open while it runs, otherwise monitoring may stop.
 * The sell fee is 5%.
-* One-to-many and many-to-many map wallets differently, so confirm the current mode before importing or selecting wallets.
+* One-to-many and multi-sender map wallets differently, so confirm the current mode before importing or selecting wallets.
 
 ## FAQ
 
@@ -94,7 +94,7 @@ If you set up Telegram alerts, sell messages also arrive in the group. The scree
 
 ### Q: Which wallets does the bot use?
 
-**A:** In one-to-many mode one wallet watches every selected token. In many-to-many mode wallet 1 maps to token 1, and the number of wallets you select must match the number of tokens.
+**A:** In one-to-many mode one wallet watches every selected token. In multi-sender mode wallet 1 maps to token 1, and the number of wallets you select must match the number of tokens.
 
 ### Q: Does the bot sell on its own?
 

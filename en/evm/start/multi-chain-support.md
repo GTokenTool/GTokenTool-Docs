@@ -37,7 +37,7 @@ These follow the network selector and work as soon as you switch:
 
 * Token creation and management (7 token types)
 * Pools and liquidity: V2 add/remove liquidity, create liquidity and buy
-* Batch tools: batch send, many-to-many, batch NFT, increase holder addresses, batch check balances, batch collect
+* Batch tools: batch send, multi-sender, batch NFT, increase holder addresses, batch check balances, batch sweep
 * Locks: token lock, LP lock, lock records
 * Wallet tools: batch generate, vanity address, check balances, private transfer, migrate wallet assets
 * On-chain tools: ownership management, vanity contract address, batch calls, inscribe, token snapshot, image upload

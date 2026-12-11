@@ -2,9 +2,9 @@
 description: Sweep BNB or BEP20 tokens from many wallets into one main address in a single run, so your assets are easy to manage in one place.
 ---
 
-# Batch collect
+# Batch sweep
 
-**GTokenTool**'s **batch collection tool** pulls assets from many wallets into one. It targets a specific asset, accepts private keys for as many addresses as you have, and runs the whole sweep automatically, so scattered funds land in a single place. The point is simpler fund management: less admin, much faster consolidation, and almost no learning curve. It suits **Web3 investors, airdrop farmers, and asset managers** running a large set of wallets who want a tidier wallet fleet and an easy way to pull funds back in.
+**GTokenTool**'s **batch sweep tool** pulls assets from many wallets into one. It targets a specific asset, accepts private keys for as many addresses as you have, and runs the whole sweep automatically, so scattered funds land in a single place. The point is simpler fund management: less admin, much faster consolidation, and almost no learning curve. It suits **Web3 investors, airdrop farmers, and asset managers** running a large set of wallets who want a tidier wallet fleet and an easy way to pull funds back in.
 
 ## Before you start
 
@@ -16,7 +16,7 @@ description: Sweep BNB or BEP20 tokens from many wallets into one main address i
 
 ### 1. Set up the collection
 
-Open [Batch collect](https://gtokentool.com/collection?chainId=56). Leave the token address empty to collect the native coin. Enter the destination in **Collect to**, and leave **Amount per wallet** empty to send everything after keeping enough for gas.
+Open [Batch sweep](https://gtokentool.com/collection?chainId=56). Leave the token address empty to collect the native coin. Enter the destination in **Collect to**, and leave **Amount per wallet** empty to send everything after keeping enough for gas.
 
 <figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Token address, collection target, and amount per wallet</p></figcaption></figure>
 
@@ -50,7 +50,7 @@ Check the destination address and the number of wallets, then click **Start coll
 
 ### Q: What are the fees?
 
-**A:** Batch collection on the EVM sites (BNB Chain, Ethereum, Base, and others) currently carries no platform service fee; you only pay each wallet's on-chain gas, so leave a little native coin in every wallet or the transaction fails. Collection on the Solana, TON, Sui, and Tron sites follows their own pricing, see [Service fees](../service-fees.md).
+**A:** Batch sweep on the EVM sites (BNB Chain, Ethereum, Base, and others) currently carries no platform service fee; you only pay each wallet's on-chain gas, so leave a little native coin in every wallet or the transaction fails. Collection on the Solana, TON, Sui, and Tron sites follows their own pricing, see [Service fees](../service-fees.md).
 
 ### Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

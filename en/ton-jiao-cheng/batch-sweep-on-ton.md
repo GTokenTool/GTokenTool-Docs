@@ -2,9 +2,9 @@
 description: Sweep TON or Jettons from multiple TON wallets into one address.
 ---
 
-# Batch collect on TON
+# Batch sweep on TON
 
-The batch collect tool moves TON or Jettons from multiple wallets into a single receiving address: paste the source wallets' mnemonics or private keys, set the destination and amount, and the tool signs and sends from each wallet locally. It is meant for pulling balances out of burner wallets back into your main wallet.
+The batch sweep tool moves TON or Jettons from multiple wallets into a single receiving address: paste the source wallets' mnemonics or private keys, set the destination and amount, and the tool signs and sends from each wallet locally. It is meant for pulling balances out of burner wallets back into your main wallet.
 
 One page handles up to **200** wallets. Each wallet that collects successfully costs a **0.02 TON** platform service fee, and the network fee budget is about **0.001 TON per wallet**. Private keys live only in page memory for local signing and are never uploaded.
 
@@ -17,11 +17,11 @@ One page handles up to **200** wallets. Each wallet that collects successfully c
 
 ## Steps
 
-### 1. Open the batch collect page
+### 1. Open the batch sweep page
 
 Open the page: [https://ton.gtokentool.com/collection](https://ton.gtokentool.com/collection)
 
-Batch collect doesn't need your main wallet connected: the assets come from the wallets you paste below, and you enter the receiving address separately.
+Batch sweep doesn't need your main wallet connected: the assets come from the wallets you paste below, and you enter the receiving address separately.
 
 <figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Collection settings"><figcaption><p>Where the collection settings start</p></figcaption></figure>
 

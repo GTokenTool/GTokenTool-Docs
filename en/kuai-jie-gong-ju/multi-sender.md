@@ -2,13 +2,13 @@
 description: An EVM batch transfer tool where each sending wallet has its own receiving address, signed locally and sent pair by pair.
 ---
 
-# Many-to-many transfer
+# Multi-sender
 
-Many-to-many transfer doesn't send from one wallet to a whole list. Sending wallet 1 goes to address 1, sending wallet 2 to address 2, and so on, paired by row. Each pair is signed and sent by its own source wallet, and you can use one amount for every pair or set the amount and pacing pair by pair. It's built for spreading the balances in a set of wallets out across a list.
+Multi-sender doesn't send from one wallet to a whole list. Sending wallet 1 goes to address 1, sending wallet 2 to address 2, and so on, paired by row. Each pair is signed and sent by its own source wallet, and you can use one amount for every pair or set the amount and pacing pair by pair. It's built for spreading the balances in a set of wallets out across a list.
 
 ## Before you start
 
-1. The many-to-many transfer page: [https://www.gtokentool.com/sendertoken/many-to?chainId=56-many?chainId=56](https://www.gtokentool.com/sendertoken/many-to?chainId=56-many?chainId=56).
+1. The multi-sender page: [https://www.gtokentool.com/sendertoken/many-to?chainId=56-many?chainId=56](https://www.gtokentool.com/sendertoken/many-to?chainId=56-many?chainId=56).
 2. The private keys of the sending wallets, one per line. Leave enough in each wallet for "transfer amount + service fee + gas".
 3. Receiving addresses, one per line. The number of lines must match the number of private keys: private key line 1 goes with address line 1.
 4. To send a token, have the ERC-20 / BEP-20 contract address ready. Leave the token address empty to send the chain's native coin.
@@ -59,7 +59,7 @@ Each source wallet signs locally with its private key and broadcasts directly, s
 
 ### Q: How is this different from a regular batch send?
 
-**A:** A regular batch send is one wallet to many addresses. Many-to-many transfer pairs each sending wallet with its own single receiving address, so every transfer comes from a different source address.
+**A:** A regular batch send is one wallet to many addresses. Multi-sender pairs each sending wallet with its own single receiving address, so every transfer comes from a different source address.
 
 ### Q: Are private keys uploaded or saved?
 

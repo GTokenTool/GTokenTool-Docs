@@ -1,8 +1,8 @@
 ---
-description: "Batch collect on Sui: sweep assets from many wallets into a single address."
+description: "Batch sweep on Sui: sweep assets from many wallets into a single address."
 ---
 
-# Batch collect on Sui
+# Batch sweep on Sui
 
 The many-to-one mode in GTokenTool's batch tools sweeps assets from **many wallets** into **one destination address**. Import the source wallet private keys, enter the destination, and run it: the quick way to pull back SUI or tokens that are spread across wallets.
 
@@ -23,7 +23,7 @@ The platform fee is **0.1 SUI per source wallet**, and network gas is extra. Eve
 
 ### 1. Open the many-to-one page
 
-Batch collect: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne)
+Batch sweep: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne)
 
 Check that the network in the top right is **Mainnet**; you can also switch over from another mode in the **This module** panel on the right.
 

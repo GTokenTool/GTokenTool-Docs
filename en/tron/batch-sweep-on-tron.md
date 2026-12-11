@@ -1,6 +1,6 @@
-# Batch collect on TRON
+# Batch sweep on TRON
 
-GTokenTool's batch collect tool sweeps TRX or TRC-20 assets from many wallets into one address: paste the private keys of the source wallets, set the target and the amount, and the tool signs and sends each transfer.
+GTokenTool's batch sweep tool sweeps TRX or TRC-20 assets from many wallets into one address: paste the private keys of the source wallets, set the target and the amount, and the tool signs and sends each transfer.
 
 The platform fee is **2 TRX per collected address**, with network energy on top. When a source address has no energy, the tool rents **65,000** energy before sending. Private keys stay in page memory and are used for local signing only.
 
@@ -21,7 +21,7 @@ The platform fee is **2 TRX per collected address**, with network energy on top.
 
 Open [https://tron.gtokentool.com/collect](https://tron.gtokentool.com/collect).
 
-Batch collect does not need your main wallet connected: the assets come from the private keys you paste below, and the destination is a separate field.
+Batch sweep does not need your main wallet connected: the assets come from the private keys you paste below, and the destination is a separate field.
 
 ### 2. Set the target
 

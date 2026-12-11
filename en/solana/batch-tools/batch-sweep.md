@@ -1,10 +1,10 @@
 ---
-description: "Solana batch collect: pull SOL or tokens out of many wallets into a single receiving address."
+description: "Solana batch sweep: pull SOL or tokens out of many wallets into a single receiving address."
 ---
 
-# Batch collection
+# Batch sweep
 
-GTokenTool's batch collect tool moves SOL or SPL tokens from **many wallets** into **one receiving address**. Import the wallets you want to sweep, choose **Send all / Collect amount / Keep balance**, and run the batch instead of transferring wallet by wallet.
+GTokenTool's batch sweep tool moves SOL or SPL tokens from **many wallets** into **one receiving address**. Import the wallets you want to sweep, choose **Send all / Collect amount / Keep balance**, and run the batch instead of transferring wallet by wallet.
 
 The service fee is **0.0005 SOL per address**, counted on the addresses actually collected. Per the page notes, one transaction packs roughly **8** SOL wallets or **5** token wallets; the prompts you see before submitting are the final word.
 
@@ -22,13 +22,13 @@ The service fee is **0.0005 SOL per address**, counted on the addresses actually
 
 ## Steps
 
-### 1. Open the batch collect page
+### 1. Open the batch sweep page
 
 Open [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtokentool.com/zh-CN/batchTool/gather)
 
 Pick **Solana Mainnet** in the top right and click **Connect** if you want to connect a wallet.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Top of the batch collect page"><figcaption><p>Batch collect: destination settings and wallet list</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Top of the batch sweep page"><figcaption><p>Batch sweep: destination settings and wallet list</p></figcaption></figure>
 
 ### 2. Set the destination and the token
 

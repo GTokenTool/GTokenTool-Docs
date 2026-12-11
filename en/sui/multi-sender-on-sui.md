@@ -1,10 +1,10 @@
 ---
-description: "Many-to-many transfer on Sui: pair sending wallets and recipient addresses freely."
+description: "Multi-sender on Sui: pair sending wallets and recipient addresses freely."
 ---
 
-# Many-to-many transfer on Sui
+# Multi-sender on Sui
 
-The many-to-many mode in GTokenTool's batch tools pairs **any number of sending wallets with any number of recipient addresses**. Send the same amount to everyone, set a custom amount per recipient, or have each sending wallet send its full available balance. It fits a project team running several batches of wallets and addresses at once.
+The multi-sender mode in GTokenTool's batch tools pairs **any number of sending wallets with any number of recipient addresses**. Send the same amount to everyone, set a custom amount per recipient, or have each sending wallet send its full available balance. It fits a project team running several batches of wallets and addresses at once.
 
 The platform fee is shown on the page, and network gas is extra.
 
@@ -21,9 +21,9 @@ The platform fee is shown on the page, and network gas is extra.
 
 ## Steps
 
-### 1. Open the many-to-many page
+### 1. Open the multi-sender page
 
-Many-to-many transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany)
+Multi-sender: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany)
 
 Check that the network in the top right is **Mainnet**; you can also switch over from the **This module** panel on the right. The page runs in three stages: prepare, confirm, send.
 
@@ -42,7 +42,7 @@ Check that the network in the top right is **Mainnet**; you can also switch over
 * **Sending wallets (private keys)**: one key per line, or upload a file; Ed25519 Sui keys only.
 * **Recipient addresses**: one address per line, or upload a file; duplicates are removed automatically.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Many-to-many settings"><figcaption><p>Amount mode, sending wallets, and recipient addresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Multi-sender settings"><figcaption><p>Amount mode, sending wallets, and recipient addresses</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Amounts and send"><figcaption><p>Amount per recipient, balance check, and send/receive mapping</p></figcaption></figure>
 

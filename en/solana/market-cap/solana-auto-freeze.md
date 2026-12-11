@@ -27,7 +27,7 @@ Click **Connect** in the top right to connect a wallet, and confirm the network 
 
 ### 2. Pick a monitoring mode
 
-Choose a mode in **Monitor settings**. The page defaults to **One-to-many**, described as picking a single wallet that then watches every selected token. **Many-to-many** maps wallets to tokens, wallet 1 to token 1 and so on. Choose one-to-many when every token shares one signing wallet, and many-to-many when each token needs its own wallet.
+Choose a mode in **Monitor settings**. The page defaults to **One-to-many**, described as picking a single wallet that then watches every selected token. **Multi-sender** maps wallets to tokens, wallet 1 to token 1 and so on. Choose one-to-many when every token shares one signing wallet, and multi-sender when each token needs its own wallet.
 
 <figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Monitor settings: one-to-many, auto-freeze, auto-attach monitoring, advanced settings"><figcaption><p>One-to-many is the default. Auto-freeze and auto-attach monitoring are off by default</p></figcaption></figure>
 
@@ -73,7 +73,7 @@ To top up the tokens, stop tracking first. If it won't stop, refresh the page.
 
 In **Freeze wallets**, click **Import wallet**. You can also use **Refresh wallets**, **Delete all**, **Transfer**, and **Collect**. The columns are #, address, SOL balance, base token, and actions. The empty state reads: no wallets imported yet, click **Import wallet** to add one. The page notes: "Import as many as you need; duplicate wallets are allowed."
 
-In one-to-many mode every selected token shares one signing wallet. In many-to-many mode wallet 1 maps to token 1, the number of wallets you select cannot exceed the number of tokens, and removing a token automatically deselects any wallet over the limit.
+In one-to-many mode every selected token shares one signing wallet. In multi-sender mode wallet 1 maps to token 1, the number of wallets you select cannot exceed the number of tokens, and removing a token automatically deselects any wallet over the limit.
 
 <figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Freeze wallets, empty state"><figcaption><p>Import freeze wallets. The list is empty until you do</p></figcaption></figure>
 
@@ -111,11 +111,11 @@ If Telegram notifications are on, alerts also arrive in the group. The screensho
 
 **A:** See [Set up auto-freeze alerts](set-up-auto-freeze-alerts.md). On this page, open **Advanced settings**, turn on **Telegram notifications**, and enter the group ID. Auto-freeze and Telegram alerts are two separate switches.
 
-### Q: What is the difference between one-to-many and many-to-many?
+### Q: What is the difference between one-to-many and multi-sender?
 
-**A:** In one-to-many mode one signing wallet watches every selected token. In many-to-many mode wallet 1 maps to token 1, and the number of wallets you select cannot exceed the number of tokens.
+**A:** In one-to-many mode one signing wallet watches every selected token. In multi-sender mode wallet 1 maps to token 1, and the number of wallets you select cannot exceed the number of tokens.
 
-### Q: In many-to-many mode, can I select more wallets than tokens?
+### Q: In multi-sender mode, can I select more wallets than tokens?
 
 **A:** No. The wallet selection follows the number of selected tokens; removing a token automatically deselects any wallet over the limit.
 

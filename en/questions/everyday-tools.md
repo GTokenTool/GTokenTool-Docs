@@ -13,8 +13,8 @@ Batch transfers, wallet management, and the other tools you use every day. For s
 
 ### 1. Batch tools
 
-* Solana: [Batch send SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL), [batch send tokens](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token), [many-to-many transfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer), [batch collect](https://sol.gtokentool.com/zh-CN/batchTool/gather)
-* BSC: [batch send tokens](https://www.gtokentool.com/sendertoken), [batch send NFTs](https://www.gtokentool.com/sendernft), [batch check wallet balances](https://www.gtokentool.com/batchCheckBalance), [batch collect](https://robotv2.gtokentool.com/#/collect), [batch-generate wallets](https://robotv2.gtokentool.com/#/createwallet), [batch upload images](https://www.gtokentool.com/uploadImage), [increase holder addresses](https://www.gtokentool.com/increaseAddr)
+* Solana: [Batch send SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL), [batch send tokens](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token), [multi-sender](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer), [batch sweep](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+* BSC: [batch send tokens](https://www.gtokentool.com/sendertoken), [batch send NFTs](https://www.gtokentool.com/sendernft), [batch check wallet balances](https://www.gtokentool.com/batchCheckBalance), [batch sweep](https://robotv2.gtokentool.com/#/collect), [batch-generate wallets](https://robotv2.gtokentool.com/#/createwallet), [batch upload images](https://www.gtokentool.com/uploadImage), [increase holder addresses](https://www.gtokentool.com/increaseAddr)
 
 ### 2. Volume bot
 
