@@ -195,6 +195,16 @@
   * [Sui 중계 전송](sui/relay-transfer.md)
 * [지갑 관리](sui/wallet-management/README.md)
   * [Sui 지갑 일괄 생성](sui/batch-generates-wallet-addresses.md)
+* [유동성 관리](sui/liquidity-management/README.md)
+  * [Sui Cetus 스테이블 풀 생성](sui/create-cetus-stable-pool.md)
+  * [Sui Cetus 풀 생성 및 유동성 추가](sui/sui-lian-cetus-chuang-jian-liu-dong-chi-bing-tian-jia-liu-dong-xing-jiao-cheng.md)
+  * [Sui Cetus 유동성 추가·제거](sui/sui-lian-cetus-tian-jia-he-yi-chu-liu-dong-xing-jiao-cheng.md)
+  * [Sui 유동성 잠금](sui/sui-lian-suo-ding-liu-dong-xing-jiao-cheng.md)
+* [보조 튜토리얼](sui/auxiliary-tutorial/README.md)
+  * [Sui Wallet 설치 사용](sui/sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)
+  * [Sui 체인의 구성 요소](sui/sui-lian-de-zu-cheng-bu-fen-you-na-xie.md)
+  * [Suiet 지갑 설치(서비스 종료)](sui/suiet-qian-bao-an-zhuang-jiao-cheng.md)
+  * [Sui NFT 생성(Move)](sui/sui-chuang-jian-yi-ge-fei-tong-zhi-hua-dai-bi.md)
 
 ## Legacy docs
 
