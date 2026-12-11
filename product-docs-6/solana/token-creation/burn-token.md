@@ -45,6 +45,7 @@ description: Сжигайте указанное количество токен
 Ещё раз проверьте количество, нажмите «`Подтвердить сжигание`» и подтвердите транзакцию в появившемся окне кошелька. После завершения страница сообщит об успешном сжигании.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Подтверждение в кошельке</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Уведомление об успешном сжигании</p></figcaption></figure>
 
 ## Результат и важные замечания

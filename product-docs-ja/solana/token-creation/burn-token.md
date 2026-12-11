@@ -45,6 +45,7 @@ GTokenTool のトークンバーンツールは、ウォレット内のトーク
 数量をもう一度確認し、「`バーンを確定`」をクリックして、表示されるウォレットウィンドウで取引を確認します。完了するとバーン成功の通知が表示されます。
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>バーン成功の通知</p></figcaption></figure>
 
 ## 結果と注意点

@@ -45,6 +45,7 @@ Le burn est irréversible : les tokens détruits quittent définitivement la cir
 Après une dernière vérification de la quantité, cliquez sur « `Confirmer le burn` » et confirmez la transaction dans la fenêtre du portefeuille. Une fois la transaction terminée, la page confirme le burn.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Message de réussite du burn</p></figcaption></figure>
 
 ## Résultat et points importants

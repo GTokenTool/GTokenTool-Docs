@@ -45,6 +45,7 @@ Thao tác đốt không thể hoàn tác; token bị hủy sẽ vĩnh viễn r�
 Kiểm tra lại số lượng rồi nhấp "`Xác nhận đốt`", sau đó xác nhận giao dịch trong cửa sổ ví bật lên. Giao dịch xong, trang sẽ báo đốt thành công.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Thông báo đốt thành công</p></figcaption></figure>
 
 ## Kết quả và lưu ý
