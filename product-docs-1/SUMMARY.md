@@ -89,6 +89,15 @@
   * [도메인 연결 가이드](yu-ming-jie-xi-jiao-cheng.md)
   * [TokenPocket(모바일)에서 토큰 만들기](tp-shou-ji-fa-bi-jiao-cheng.md)
 
+## Solana
+
+* [토큰 생성](solana/token-creation/README.md)
+  * [Solana 원클릭 발행(배니티 주소 가능)](solana/token-creation/token-creation.md)
+  * [Solana SPL Token-2022 수수료 토큰 생성](solana/token-creation/token-2022-creation.md)
+  * [Solana 보유자 배당 토큰 생성](solana/token-creation/dividend-token-creation.md)
+  * [Solana NFT 생성](solana/token-creation/mint-nft.md)
+  * [Solana에서 NFT 만드는 방법](solana/token-creation/solana-mint-nft.md)
+
 ## Legacy docs
 
 * [Solana (기존)](solana/undefined/README.md)
