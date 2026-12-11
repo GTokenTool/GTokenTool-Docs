@@ -31,11 +31,11 @@ Orca is one of the main DEXs on Solana. You can add liquidity in Orca's own inte
 
 3. Confirm the transaction and save the position details. You can check them under Liquidity / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption><p>Liquidity Pools on Orca, with Create Pool in the top right</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption><p>Portfolio, where open positions are listed</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption><p>Create Position, with the range, the presets and the deposit amount</p></figcaption></figure>
 
 4. To exit, reduce the liquidity or close the position on the position page, and confirm in your wallet.
 

@@ -46,17 +46,17 @@ For the start time, Raydium usually shows UTC alongside your local time zone:
 
 <figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time-calendar.png" alt=""><figcaption><p>The calendar sets the date and the time field is in UTC</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-clmm-price-range.png" alt=""><figcaption><p>Set Price Range, with the ± 10% preset selected</p></figcaption></figure>
 
 4. Save the pool details from the success message.
 
-<figure><img src="../../.gitbook/assets/image (323).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-clmm-deposit-amount.png" alt=""><figcaption><p>Add Deposit Amount, with the total and the deposit ratio</p></figcaption></figure>
 
 ### Remove liquidity
 
 * Official: find the standard pool under Portfolio / your positions and remove by percentage.
 
-<figure><img src="../../.gitbook/assets/image (324).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-portfolio-positions.png" alt=""><figcaption><p>My Portfolio, with the positions under Liquidity</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 
