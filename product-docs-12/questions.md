@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: "Veelgestelde vragen van beginnende tokenmakers, gegroepeerd per basiskennis, uitgifte in de praktijk, listing en omloop, en dagelijkse tools"
 ---
 
-# 100 vragen voor nieuwe tokenmakers
+# Veelgestelde vragen van beginners
 
-{% hint style="info" %}
-Gelokaliseerde screenshots volgen. Third-party UI kan Engels blijven — vermeld dat in het bijschrift.
-{% endhint %}
+Maak je voor het eerst een token, lees dan eerst het [Functie-overzicht](functions.md) en [Standaardtoken](chuang-jian-dai-bi/standard-token.md). Hieronder staan de vragen per fase; boven elke pagina staat de bijbehorende tutorial.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [Basiskennis](questions/basics.md): wat een token maken precies is, welke keten je kiest, of je code nodig hebt
+- [Uitgifte in de praktijk](questions/practice.md): wallet verbinden, parameters invullen en kosten bevestigen van begin tot eind
+- [Listing en omloop](questions/launch.md): logo toevoegen, pool toevoegen, vergrendelen en marktkapitalisatie beheren
+- [Dagelijkse tools](questions/tools.md): bulkverzending, walletbeheer en tools voor dagelijks gebruik
