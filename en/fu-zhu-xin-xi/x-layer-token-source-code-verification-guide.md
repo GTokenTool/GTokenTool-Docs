@@ -16,7 +16,7 @@ Open-source means publishing the full contract code so anyone can read it in a b
 
 Once it loads, select X Layer and connect your wallet.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Connect your wallet and select X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Connect your wallet and select X Layer</p></figcaption></figure>
 
 ### **2. Select your token to open its console**
 
@@ -36,7 +36,7 @@ Once it loads, select X Layer and connect your wallet.
 
 When everything is filled in, click `Next`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Fill in the parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Fill in the contract address and choose the compiler type</p></figcaption></figure>
 
 ### 7. Choose the matching options
 
@@ -50,7 +50,7 @@ When everything is filled in, click `Next`.
 
 **EVM version:** Default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Choose the matching options</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Set optimization to Yes with 200 runs and via IR to No</p></figcaption></figure>
 
 ### 8. Copy the source code
 
@@ -60,11 +60,11 @@ Back in the console, click `Copy source code`.
 
 With the code copied, paste it into the verification page.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Paste the contract source</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Paste the contract source code into the box</p></figcaption></figure>
 
 ### 9. Click "Submit"
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Click Submit</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Choose MIT License (MIT) and click Submit</p></figcaption></figure>
 
 Give it a moment and verification goes through.
 
@@ -72,7 +72,7 @@ Give it a moment and verification goes through.
 
 Click the contract address, then open the `Contract` tab, and you can see the contract is now open-source.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Contract source verified</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Contract source code verified</p></figcaption></figure>
 
 ### Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
