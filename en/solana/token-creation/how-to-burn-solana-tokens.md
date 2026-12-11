@@ -22,7 +22,7 @@ Open the [GTokenTool](https://www.gtokentool.com) token burn page: [https://sol.
 
 Click connect in the top right, choose Phantom and select **Main** (mainnet) as the network node. The screenshot below uses testnet; select Main for real use.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Connect a wallet and select the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Connected wallet with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Enter the token to burn
 
