@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: Le domande più frequenti di chi crea un token per la prima volta, divise in concetti di base, pratica di emissione, lancio e circolazione, strumenti comuni.
 ---
 
-# 100 domande per chi crea token
+# Domande frequenti per principianti
 
-{% hint style="info" %}
-Screenshot localizzati in arrivo. Le UI di terze parti possono restare in inglese — indicare in didascalia.
-{% endhint %}
+Se è la tua prima volta con un token, conviene partire da [Panoramica delle funzioni](functions.md) e da [Token standard](chuang-jian-dai-bi/standard-token.md). Qui sotto trovi le domande più comuni organizzate per fase; in cima a ogni pagina c'è il tutorial operativo corrispondente.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [Concetti di base](questions/basics.md): cosa significa creare un token, quale chain scegliere, se serve scrivere codice
+- [Pratica di emissione](questions/practice.md): il flusso completo, dal collegamento del portafoglio ai parametri e alle commissioni
+- [Lancio e circolazione](questions/launch.md): logo, aggiunta di liquidità, blocco e gestione della capitalizzazione
+- [Strumenti comuni](questions/tools.md): invii in blocco, gestione dei portafogli e strumenti per l'operatività quotidiana
