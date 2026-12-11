@@ -23,7 +23,7 @@ Open [https://sol.gtokentool.com/en/walletManagement/migrateAssets](https://sol.
 
 Pick **Solana Mainnet** in the top right and click **Connect**.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Single wallet asset migration"><figcaption><p>Source wallet: single or multiple</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Single wallet asset migration"><figcaption><p>Source wallets: Single Wallet or Multiple Wallets</p></figcaption></figure>
 
 ### 2. Single wallet: select assets and enter the destination
 
@@ -31,7 +31,7 @@ The default **Single wallet** mode scans the connected wallet. Click **Refresh l
 
 Enter the destination under **Enter destination address**. The footer totals the selected wallets, the number of tokens, and the estimated fee.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Token list"><figcaption><p>Refresh list, select assets, and the Include SOL transfer toggle</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Token list"><figcaption><p>Token List: Refresh List, the Contains Transfer SOL toggle, and the empty state</p></figcaption></figure>
 
 ### 3. Multiple wallets: import first, then migrate (optional)
 
@@ -42,11 +42,11 @@ Switch to **Multiple wallets** and click **Import wallet**. You can choose:
 
 For a manual import, paste private keys one per line or upload a file; duplicates are removed. You can also tick **Also save to local wallet helper**.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Multiple wallet mode"><figcaption><p>Multiple wallet mode: import wallets, then migrate in one run</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Multiple wallet mode"><figcaption><p>Multiple Wallets mode: Import Wallet, then migrate in one run</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Import wallet menu"><figcaption><p>Import menu: local wallet helper / manual wallet import</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Import wallet menu"><figcaption><p>Import Wallet menu: Local Wallet Assistant or Manually Import Wallet</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Import wallet dialog"><figcaption><p>Manual import: one private key per line, file upload supported</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Import wallet dialog"><figcaption><p>Import Wallet dialog: one private key per line, or upload a file</p></figcaption></figure>
 
 {% hint style="warning" %}
 Private keys are used locally for signing only. Once an operation that took your keys is done, switch to a new wallet; never paste keys into an environment you don't trust.
@@ -56,7 +56,7 @@ Private keys are used locally for signing only. Once an operation that took your
 
 When the destination and the selected assets look right, click the migrate button and approve the signature in your wallet. Actual network fees drift a little, so the on-chain result is what counts.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Destination address and fees"><figcaption><p>Destination address, summary, and fees; sign after connecting</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Destination address and fees"><figcaption><p>Destination Wallet, the selected summary, and the fee line</p></figcaption></figure>
 
 ## Results and notes
 
