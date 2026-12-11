@@ -95,6 +95,8 @@
   * [Solana 원클릭 발행(배니티 주소 가능)](solana/token-creation/token-creation.md)
   * [Solana SPL Token-2022 수수료 토큰 생성](solana/token-creation/token-2022-creation.md)
   * [Solana 보유자 배당 토큰 생성](solana/token-creation/dividend-token-creation.md)
+  * [Solana 토큰 정보 변경](solana/token-creation/update-token.md)
+  * [Solana 권한 관리(추가 발행·동결·포기)](solana/token-creation/authority-management.md)
   * [Solana NFT 생성](solana/token-creation/mint-nft.md)
   * [Solana에서 NFT 만드는 방법](solana/token-creation/solana-mint-nft.md)
 
