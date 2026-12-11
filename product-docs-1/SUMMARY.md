@@ -113,6 +113,10 @@
   * [Pump 원클릭 매수](solana/pump/pump-bundled-buy.md)
   * [Letsbonk 원클릭 매도](solana/pump/letsbonk-bundled-sell.md)
   * [Pump 소량 거래량 생성](solana/pump/pump-micro-trading.md)
+  * [Pump 신규 주소 매수(↑Makers)](solana/pump/pump-new-address-buy-makers.md)
+  * [Pump 신규 주소 매수(↑Holders)](solana/pump/pump-new-address-buy-holders.md)
+  * [Pump 매도 및 번들 매수](solana/pump/pump-sell-and-bundled-buy.md)
+  * [Pump 마이그레이션 및 매수](solana/pump/pump-migrate-and-buy.md)
 
 ## Legacy docs
 
