@@ -28,13 +28,13 @@ Open the token clone page: [https://sol.gtokentool.com/en/Token/cloneToken](http
 
 You can switch language in the top right corner. Select the **Main** network node, then click to connect a wallet and confirm in your wallet. The screenshot below uses testnet; select Main for real use.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Connect a wallet and select the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Connected wallet with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Enter the contract address of the token to clone
 
 Paste the contract address of the token to clone into the input box.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Enter the token address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Paste the token address and click Preview</p></figcaption></figure>
 
 If you don't know the address yet, look it up on a third-party price platform or a block explorer. Here's where the contract address sits on a few common platforms:
 
