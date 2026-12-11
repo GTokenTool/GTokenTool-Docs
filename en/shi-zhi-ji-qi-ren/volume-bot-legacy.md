@@ -32,7 +32,7 @@ Go to the volume bot page, click connect wallet in the top right (choose MetaMas
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Connect wallet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Select the chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Select the chain</p></figcaption></figure>
 
 ### 2. Basic configuration
 
@@ -60,7 +60,7 @@ There are four modes: pump, dump, volume boost, and buy low/sell high.
 
 To trade from several wallets at once, click "`Approve`" first, then "`Buy all`".
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Pump mode settings</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Pump mode settings</p></figcaption></figure>
 
 #### Dump mode
 
@@ -74,7 +74,7 @@ To trade from several wallets at once, click "`Approve`" first, then "`Buy all`"
 
 To trade from several wallets at once, click "`Approve`" first, then "`Sell all`".
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Dump mode settings</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Dump mode settings</p></figcaption></figure>
 
 #### Volume boost mode
 
@@ -89,7 +89,7 @@ To trade from several wallets at once, click "`Approve`" first, then "`Sell all`
 * **Wallet rotation:** sequential or random
 * **gasLimit**_**gasPrice**_**Wallets trade at once:** several wallets buy and sell together (<mark style="color:purple;">not supported in volume boost mode</mark>), and you can set the number of runs (default one)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Volume boost mode settings</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Volume boost mode settings</p></figcaption></figure>
 
 #### Buy low/sell high mode
 
@@ -103,7 +103,7 @@ To trade from several wallets at once, click "`Approve`" first, then "`Sell all`
 * **Wallet rotation:** sequential or random
 * **gasLimit**_**gasPrice**_**Wallets trade at once:** several wallets buy and sell together (<mark style="color:purple;">not supported in buy low/sell high mode</mark>), and you can set the number of runs (default one)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Buy low/sell high mode settings</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Buy low/sell high mode settings</p></figcaption></figure>
 
 ### 4. Import wallets
 
