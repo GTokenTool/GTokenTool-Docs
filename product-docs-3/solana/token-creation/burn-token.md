@@ -45,6 +45,7 @@ Pembakaran tidak dapat dibatalkan; token yang dibakar keluar dari peredaran perm
 Setelah memeriksa jumlah lagi, klik "`Konfirmasi bakar`", lalu konfirmasi transaksi di jendela dompet. Setelah selesai, halaman menampilkan pembakaran berhasil.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Pemberitahuan pembakaran berhasil</p></figcaption></figure>
 
 ## Hasil dan catatan

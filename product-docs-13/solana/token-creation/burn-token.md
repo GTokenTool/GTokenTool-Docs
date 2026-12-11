@@ -45,6 +45,7 @@ GTokenTool का टोकन बर्न टूल आपके वॉले�
 मात्रा एक बार फिर जाँचें, फिर «`बर्न की पुष्टि करें`» पर क्लिक करें और खुलने वाली वॉलेट विंडो में ट्रांज़ैक्शन की पुष्टि करें। ट्रांज़ैक्शन पूरा होने पर पेज बर्न सफल होने का संदेश दिखाएगा।
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>बर्न सफल होने का संदेश</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें

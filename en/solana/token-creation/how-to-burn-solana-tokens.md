@@ -45,6 +45,7 @@ A burn can't be undone. Burned tokens leave circulation permanently and can't be
 Check the amount once more, click `Confirm burn` and confirm the transaction in the wallet window. When it goes through, the page reports the burn succeeded.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Confirm in your wallet</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Burn confirmed</p></figcaption></figure>
 
 ## Results and notes

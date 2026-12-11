@@ -45,6 +45,7 @@ Yakma işlemi geri alınamaz; yakılan tokenlar dolaşımdan kalıcı olarak ç�
 Miktarı bir kez daha kontrol edip “`Yakmayı onayla`”ya tıklayın ve açılan cüzdan penceresinde işlemi onaylayın. İşlem tamamlandığında sayfa yakmanın başarılı olduğunu bildirir.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Cüzdanda onaylama</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Yakma başarılı bildirimi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar

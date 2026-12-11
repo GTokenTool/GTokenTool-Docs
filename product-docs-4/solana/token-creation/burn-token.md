@@ -45,6 +45,7 @@ La quema es irreversible: los tokens destruidos salen para siempre de la circula
 Revisa la cantidad y pulsa «`Confirmar quema`»; confirma en el monedero. Al terminar, la página avisa de que la quema salió bien.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Confirmar en el monedero</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Aviso de éxito</p></figcaption></figure>
 
 ## Resultado y avisos

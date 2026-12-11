@@ -45,6 +45,7 @@ Verbrennen lässt sich nicht rückgängig machen: Die Token verschwinden dauerha
 Prüfe die Menge noch einmal, klicke auf „`Verbrennen bestätigen`“ und bestätige die Transaktion im Wallet-Fenster. Danach meldet die Seite den Erfolg.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Bestätigung im Wallet</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Meldung: erfolgreich verbrannt</p></figcaption></figure>
 
 ## Ergebnis und Hinweise

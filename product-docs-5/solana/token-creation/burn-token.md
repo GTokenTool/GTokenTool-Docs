@@ -45,6 +45,7 @@ A queima não tem volta: os tokens destruídos saem de circulação em definitiv
 Confira a quantidade mais uma vez, clique em “`Confirmar queima`” e confirme a transação na janela da carteira. Quando a transação termina, a página avisa que a queima deu certo.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Confirmação na carteira</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Aviso de queima concluída</p></figcaption></figure>
 
 ## Resultado e cuidados

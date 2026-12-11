@@ -45,6 +45,7 @@ GTokenTool의 토큰 소각 도구는 본인 지갑의 토큰을 소각합니다
 수량을 다시 확인하고 '`소각 확인`'을 누른 뒤 지갑 창에서 거래를 승인합니다. 거래가 끝나면 페이지에 소각 성공이 표시됩니다.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>소각 성공 안내</p></figcaption></figure>
 
 ## 결과와 주의사항

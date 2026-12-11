@@ -45,6 +45,7 @@ Burnen kun je niet terugdraaien: verbrande tokens verlaten definitief de omloop 
 Controleer het aantal nog een keer en klik op “`Burnen bevestigen`”. Bevestig de transactie in het walletvenster dat verschijnt. Daarna meldt de pagina dat het burnen is gelukt.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Melding dat het burnen is gelukt</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten

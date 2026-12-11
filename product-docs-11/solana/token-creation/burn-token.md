@@ -45,6 +45,7 @@ Il burn non si annulla: i token bruciati escono definitivamente dalla circolazio
 Ricontrollata la quantità, clicca "`Conferma burn`" e conferma la transazione nella finestra del portafoglio. A transazione completata la pagina segnala che il burn è riuscito.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>Conferma nel portafoglio</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Messaggio di burn riuscito</p></figcaption></figure>
 
 ## Risultato e cose da sapere

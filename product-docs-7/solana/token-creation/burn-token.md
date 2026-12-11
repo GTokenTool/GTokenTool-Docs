@@ -45,6 +45,7 @@ description: "أحرق كمية محددة من العملات من محفظتك
 بعد التحقق من الكمية مرة أخرى اضغط «`تأكيد الحرق`»، وأكّد المعاملة في نافذة المحفظة التي تظهر. وبعد إتمام المعاملة تعرض الصفحة إشعار نجاح الحرق.
 
 
+<figure><img src="../../.gitbook/assets/en-solburn-confirm.png" alt=""><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
 <figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>إشعار نجاح الحرق</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
