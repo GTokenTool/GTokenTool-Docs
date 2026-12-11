@@ -23,14 +23,14 @@ Open [https://tron.gtokentool.com/batchSender](https://tron.gtokentool.com/batch
 
 Click **Connect wallet** in the top right and approve TronLink, leaving the network on Mainnet.
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Connect wallet"><figcaption><p>Confirm the network and connect your wallet in the top right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Connect wallet"><figcaption><p>Mainnet, and the connected wallet in the top right</p></figcaption></figure>
 
 ### 2. Choose the asset to airdrop
 
 * **Leave the token address empty**: you are sending TRX.
 * **Enter a TRC-20 contract address**: you are sending that token. The first time, you approve the batch total to the batch contract; after that a single call moves your allowance out row by row, with no signature per address.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Choose the airdrop asset"><figcaption><p>Leave it empty for TRX, enter a contract address for a TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Choose the airdrop asset"><figcaption><p>Leave the token address blank to airdrop TRX</p></figcaption></figure>
 
 ### 3. Prepare the recipient list
 
@@ -41,7 +41,7 @@ Two ways to load it:
 
 A template is available for download. Before the total is calculated, duplicate addresses are merged into one payment and listed on the page.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Prepare the recipient list"><figcaption><p>Paste the list or upload CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Prepare the recipient list"><figcaption><p>Paste one address per line, or choose a CSV, TXT or XLSX file</p></figcaption></figure>
 
 ### 4. Set the amounts
 
@@ -52,7 +52,7 @@ Once the list is loaded, set the amounts in one of two ways:
 
 Amounts must match the token's decimals.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Set the amounts"><figcaption><p>One amount for all, or random amounts within a range</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Set the amounts"><figcaption><p>Uniform amount for every address, or a random range</p></figcaption></figure>
 
 ### 5. Check the preview and the cost
 
@@ -65,7 +65,7 @@ The cost comes in two parts:
 
 A list longer than 200 addresses is cut into consecutive batches, each charged 30 TRX.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Check the preview and the cost"><figcaption><p>Check the pairing preview and the cost, then click Start airdrop</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Check the preview and the cost"><figcaption><p>Pair preview and fees, then Start airdrop</p></figcaption></figure>
 
 ### 6. Sign and send
 
