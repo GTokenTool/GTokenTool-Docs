@@ -26,7 +26,7 @@ Open [https://sol.gtokentool.com/en/walletManagement/batchCreateWallet](https://
 
 In the top right, check the language is Chinese and the network is **Solana Mainnet**. The page notes that wallets are generated on your own computer.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Batch generate wallets form"><figcaption><p>Batch-generate SOL wallet addresses (count / generate wallets / export to Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Batch generate wallets form"><figcaption><p>The Generate panel: Enter Quantity, Generate Wallet, Export Excel</p></figcaption></figure>
 
 ### 2. Enter a count and generate
 
