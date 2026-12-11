@@ -64,7 +64,7 @@ Under **Collection mode**, pick one option (the modes conflict, so don't set two
 
 <figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Select Collection Method, Send All switched on"><figcaption><p>Select Collection Method: Send All switched on</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Collection mode, fixed amount or keep balance"><figcaption><p>Collection mode: collect amount / keep balance (fee 0.0005 SOL per address)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Select Collection Method, Collection Amount switched on"><figcaption><p>Select Collection Method: Collection Amount switched on, with the amount each wallet sends (fee 0.0005 SOL per address)</p></figcaption></figure>
 
 ### 5. Select wallets and run the collection
 
