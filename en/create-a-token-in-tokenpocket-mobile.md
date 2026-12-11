@@ -26,9 +26,9 @@ Open TokenPocket (or OKX Web3 Wallet), switch to the chain you want to deploy on
 
 In the Discover address bar, enter the platform website: [www.gtokentool.com](https://www.gtokentool.com/). Once it loads, tap **Connect wallet**.
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Open the GTokenTool website</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt="" width="301"><figcaption><p>The site loads; Connect sits at the top right</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Connect wallet</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt="" width="297"><figcaption><p>Tap Injected to connect the wallet you opened the site in</p></figcaption></figure>
 
 ### 3. Tap the token creation module
 

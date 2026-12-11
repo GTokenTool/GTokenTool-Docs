@@ -20,21 +20,21 @@ description: "G TOKEN website: https://www.gtokentool.com"
 
 #### Fill in your own contract and pick the options shown below.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption><p>Enter the contract address and pick Solidity (Single file), v0.8.6 and the MIT license</p></figcaption></figure>
 
 #### Copy the source from the open-source parameter panel and enter the constructor arguments in the matching fields. If you don't want the ad, delete the platform URL at the top of the contract code.
 
 #### Note: tokens from this platform verify without constructor arguments. If the block explorer fills them in automatically, clear them.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption><p>Paste the contract code, then open Constructor Arguments for the ABI-encoded values</p></figcaption></figure>
 
 #### `Set Optimization to 'yes' and turn on the optimizer.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption><p>Runs set to 200 under Misc Settings, with the MIT license kept</p></figcaption></figure>
 
 #### When the settings are done, click `Verify and Publish` below and the contract is open-sourced.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption><p>Click Verify and Publish to send the code for verification</p></figcaption></figure>
 
 ### Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
