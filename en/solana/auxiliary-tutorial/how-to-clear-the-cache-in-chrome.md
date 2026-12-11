@@ -24,25 +24,25 @@ Chrome menu, then **Settings**, then **Privacy and security**.
 
 Open **Site settings** (or "Cookies and site data").
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption><p>Privacy and security in the Settings sidebar</p></figcaption></figure>
 
 ### 3. Review permissions and data per site
 
 Open the "View permissions and data stored across sites" list.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption><p>Site settings in the Privacy and security panel</p></figcaption></figure>
 
 ### 4. Search for the site and delete it
 
 Search for `gtokentool` or the exact domain, open that site, then choose **Delete data** to clear it.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption><p>View permissions and data stored across sites</p></figcaption></figure>
 
 ### 5. Go back to the site and hard refresh
 
 Reopen GTokenTool, hard refresh with `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`), and try connecting your wallet again.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption><p>Search for gtokentool, then delete its data</p></figcaption></figure>
 
 ## Results and notes
 
