@@ -53,7 +53,7 @@ Klick auf `Sperre bestätigen` und bestätige Freigabe und Sperrtransaktion in d
 
 * In [Meine Sperren](https://www.gtokentool.com/lockrecords?chainId=56) siehst du, wie viel gerade gesperrt ist, wie viel freigebbar und wie viel freigegeben ist – inklusive Freigabezeitpunkt.
 * Nach Ablauf holst du die Token mit `Entsperren` zurück.
-* Vor Ablauf geht noch:
+* Vor Ablauf geht außerdem noch:
   * `Sperrdauer verlängern`: den Freigabezeitpunkt nach hinten schieben;
   * `Sperrmenge erhöhen`: Token nachlegen. Der Vertrag kennt nur Erhöhen, kein Verringern.
 

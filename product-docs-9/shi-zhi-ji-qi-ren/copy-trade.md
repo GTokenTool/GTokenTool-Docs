@@ -25,7 +25,7 @@ Die Ausführungs-Wallets sind dieselben, die du im [Market-Cap-Bot](market-cap-r
 
 <figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
-### 2. DEX wählen, Token-Adresse eintragen, Fee-Tier picken
+### 2. DEX wählen, Token-Adresse eintragen, Fee-Tier wählen
 
 Unter „Copy-Einstellungen“ zuerst die DEX wählen (auf der BNB Chain PancakeSwap V2/V3 und Uniswap V2/V3), dann die Vertragsadresse des Tokens einfügen. Danach sucht das Panel die Pools und zeigt in der Zusammenfassung Paar, Referenzpreis und die überwachten Pools.
 
