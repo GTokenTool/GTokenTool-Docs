@@ -27,7 +27,7 @@ Multi-sender: [https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany]
 
 Check that the network in the top right is **Mainnet**; you can also switch over from the **This module** panel on the right. The page runs in three stages: prepare, confirm, send.
 
-<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connect wallet in the top right"><figcaption><p>Main network and Connect in the top right</p></figcaption></figure>
 
 ### 2. Choose the token and amount mode
 

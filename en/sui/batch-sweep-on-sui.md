@@ -27,7 +27,7 @@ Batch sweep: [https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToOne](h
 
 Check that the network in the top right is **Mainnet**; you can also switch over from another mode in the **This module** panel on the right.
 
-<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connect wallet in the top right"><figcaption><p>Main network and Connect in the top right</p></figcaption></figure>
 
 ### 2. Choose the token and enter the destination address
 
