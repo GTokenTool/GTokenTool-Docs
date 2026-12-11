@@ -32,15 +32,15 @@ Check that the network in the top right is **Mainnet**, click **Connect wallet**
 
 ### 2. Pick the token pair
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Token pair"><figcaption><p>Token pair: base token and target token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Token pair"><figcaption><p>Token pair: base token and target token</p></figcaption></figure>
 
 **Base token (quote token):** Click the base token field and choose SUI, USDC, or USDT in the popup:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Select the base token"><figcaption><p>Base token: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Select the base token"><figcaption><p>Base token: SUI / USDC / USDT</p></figcaption></figure>
 
 **Target token:** Click the target token field and enter the full Sui coin type in the popup (format `0x…::module::SYMBOL`, for example `0x0eab…369c::echo::ECHO`), then search and pick it. You need a wallet connected before you can search on-chain coins.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Select the target token"><figcaption><p>Target token: enter the full coin type, then search</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Select the target token"><figcaption><p>Target token: enter the full coin type, then search</p></figcaption></figure>
 
 ### 3. Choose a mode and set the parameters
 
@@ -48,9 +48,9 @@ Check that the network in the top right is **Mainnet**, click **Connect wallet**
 * **Sell (dump):** The target price must be below the current price; the amount is how many tokens to sell.
 * **Volume:** Random buys and sells, with buy/sell probability, amount, and a minimum threshold.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Sell mode parameters"><figcaption><p>Sell (dump) mode parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Sell mode parameters"><figcaption><p>Sell: target price and the fixed amount to sell</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Volume mode parameters"><figcaption><p>Volume mode parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Wash Trading mode parameters"><figcaption><p>Wash Trading: buy and sell probability, amounts, and the minimum sell threshold</p></figcaption></figure>
 
 Execution parameters:
 
@@ -68,13 +68,13 @@ Click the **Bot wallets** tab on the right (or **Manage wallets**), then **Impor
 * After importing, **Refresh wallets** updates balances and **Delete all** clears them.
 * Only the wallets you check take part in trading.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Bot wallets"><figcaption><p>Bot wallets: import wallets and check the ones to trade</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Bot wallets"><figcaption><p>Bot Wallets: import wallets, then check the ones the bot should trade with</p></figcaption></figure>
 
 ### 5. Start it
 
 Back on the **Volume bot** tab, check the wallets you want and click **Start**. The log streams in real time; click **Stop** when you're done. Each run saves a run record.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Run log"><figcaption><p>Run log: start / stop, log, and current price</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Run log"><figcaption><p>Run Log: Start and Stop, the live log, and the current price</p></figcaption></figure>
 
 ## Results and notes
 
