@@ -48,3 +48,4 @@ A lista completa de ferramentas, da emissão à operação, está em [Visão ger
 ### Aviso de risco
 
 O preço de criptomoedas oscila muito, e emitir ou negociar tokens envolve riscos. Entenda bem o que está fazendo antes de operar e invista com cautela. A taxa de serviço da plataforma é a que aparece em tempo real na página de cada função.
+
