@@ -70,7 +70,7 @@ The bottom of the page shows the deployment service fee. When the parameters are
   * review on-chain data such as total staked and the reward balance.
 * Apart from project details and the lock-up, parameters such as rewards, duration, and limits cannot be changed after creation.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Pool management page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Staking Console: pick a pool to edit its project info and lock-up</p></figcaption></figure>
 
 ## FAQ
 
