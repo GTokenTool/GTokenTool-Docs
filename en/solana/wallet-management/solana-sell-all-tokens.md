@@ -23,17 +23,17 @@ Open [https://sol.gtokentool.com/en/walletManagement/swapWalletAllToken](https:/
 
 The default **Wallet** mode: connect your wallet, then click **Refresh list**.
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Sell all tokens in wallet mode"><figcaption><p>Source wallet: wallet or private key</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Sell all tokens in wallet mode"><figcaption><p>Source wallets on the Wallet tab, with the connected wallet</p></figcaption></figure>
 
 If you use **Private key** mode, import the key as prompted (don't do it on a device you don't trust).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Sell all tokens in private key mode"><figcaption><p>Private key mode: import the key, then refresh the list</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Sell all tokens in private key mode"><figcaption><p>Source wallets on the Private Key tab, waiting for the key</p></figcaption></figure>
 
 ### 2. Select the tokens to sell
 
 The list shows each token's ticker, address, value, and balance. Tick them by hand, or set **Auto-select ≥ $** and click **Select** (the demo value is usually 1; change it to suit). The page totals the selected tokens, their value, and the wallet's total value.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Token list and auto-select"><figcaption><p>Token list, auto-select threshold, and totals</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Token list and auto-select"><figcaption><p>Token List: Refresh List, Auto-select ≥ $ and Select, above the token table</p></figcaption></figure>
 
 {% hint style="warning" %}
 Selling here is final, and slippage or a failed fill is possible. Check the list before you submit; for large amounts, run a small trade first.
@@ -43,7 +43,7 @@ Selling here is final, and slippage or a failed fill is possible. Check the list
 
 Check the fee line (**Fee: 1%**) and submit, then approve in your wallet. A failed swap costs no service fee, though the network fee may still apply.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Confirmation and fee line"><figcaption><p>Summary and fee line: sign and submit after connecting</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Confirmation and fee line"><figcaption><p>Totals, the Swap button, and the Fee: 1% line</p></figcaption></figure>
 
 ## Results and notes
 
