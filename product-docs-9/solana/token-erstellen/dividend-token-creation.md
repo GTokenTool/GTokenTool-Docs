@@ -125,31 +125,31 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>填写代币基础信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-1PuN9k66KOpNz7hFdD3s-snip.png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/04-vanity.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-Abm4aBAehIk3z40t747Q-snip.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-IUXYIt5FwHuGwHhRYXJg-snip.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-04-20_11-32-57.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-VGDzwxsc0UN4A2RCyzEz-snip.png" alt=""><figcaption><p>提现钱包私钥显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-23-58.png" alt=""><figcaption><p>提现钱包私钥显示</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-CaR9e0yHmJXVt427cDFS-snip.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-24-18.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-BWEXN5iVK0KnieoRvfQ5-snip.png" alt=""><figcaption><p>代币列表</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-25-59.png" alt=""><figcaption><p>代币列表</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-C0lwd9ah9Ge2my5BdNQa-snip.png" alt=""><figcaption><p>代币查询结果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-26-27.png" alt=""><figcaption><p>代币查询结果</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-Vi3bfbTaAHZuNguH5mE3-snip.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-32-03.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
 
 ### GTokenTool kontaktieren
 

@@ -85,15 +85,15 @@ Before performing a token burn, please make sure you fully understand the purpos
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/ru-zkewZOAnFIcllKx4elyw-image.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-burn-token-02-form.png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>输入代币并加载信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-WRz4R6Lb8MU8SOtRSxrd-image.png" alt=""><figcaption><p>输入或选择燃烧数量</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>输入或选择燃烧数量</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-y04QW0qZVWiYjpkGTal0-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-7klid6eQ8f3ditGsaRXr-image.png" alt=""><figcaption><p>燃烧成功提示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>燃烧成功提示</p></figcaption></figure>
 
 ## Связаться с GTokenTool
 

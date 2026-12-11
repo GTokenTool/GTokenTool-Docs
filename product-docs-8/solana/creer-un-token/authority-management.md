@@ -111,17 +111,17 @@ Click the corresponding button, and then click "`Confirm`". The wallet page will
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/fr-M0kPbE1KuEacJkqN6xj4-image.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-permission-02-form.png" alt=""><figcaption><p>输入代币信息并加载</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>输入代币信息并加载</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-aoPWbyv4IGKvXzeugBpA-image.png" alt=""><figcaption><p>权限未放弃效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (506).png" alt=""><figcaption><p>权限未放弃效果</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-qjcEAfluNV9LS9esOWpr-image.png" alt=""><figcaption><p>已放弃效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>已放弃效果</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-nCSb720Fw5Yvse9AILJZ-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (507).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/fr-U4USZ0Hns7RtALrYUgF6-image.png" alt=""><figcaption><p>操作提示成功</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (508).png" alt=""><figcaption><p>操作提示成功</p></figcaption></figure>
 
 ### Rejoindre GTokenTool
 

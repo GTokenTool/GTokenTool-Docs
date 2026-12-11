@@ -102,25 +102,25 @@ The token creation process is greatly affected by the local network environment.
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/hi-4Ep3RKSkqbwS9VIxRqlu-snip.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-cloneToken-02-form.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-9xPf0vpWiO9gIrwDNmy4-image.png" alt=""><figcaption><p>AVE页面</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/1 (49).png" alt=""><figcaption><p>AVE页面</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-0zlHvUfvETub9Q7V7oUO-image.png" alt=""><figcaption><p>Dexscreener页面</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/2 (42).png" alt=""><figcaption><p>Dexscreener页面</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-s6KH974xPP4p86qcP8P4-image.png" alt=""><figcaption><p>GMGN页面</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/3 (38).png" alt=""><figcaption><p>GMGN页面</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-Ltf5JuGU4tXfknGpUxNP-image.png" alt=""><figcaption><p>PUMP页面</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/4 (32).png" alt=""><figcaption><p>PUMP页面</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-kDOyNSzg9KCRZFNuSXAm-snip.png" alt=""><figcaption><p>查看代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>查看代币信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-kDOyNSzg9KCRZFNuSXAm-snip.png" alt=""><figcaption><p>修改代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>修改代币信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-0pqYmGh9uW37AHJjEthz-snip.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-30-59.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/hi-95Mc38pzz2wyZiSbz6Zx-snip.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-31-57.png" alt=""><figcaption><p>代币合约地址显示</p></figcaption></figure>
 
 ## GTokenTool से जुड़ें
 

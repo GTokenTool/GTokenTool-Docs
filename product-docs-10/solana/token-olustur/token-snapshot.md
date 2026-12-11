@@ -80,11 +80,11 @@ After the snapshot is completed, the user can view the snapshot results on the p
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/tr-9jJLg5B3oj2tKZ25KooH-image.png" alt=""><figcaption><p>打开代币快照页面并选择主网</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>打开代币快照页面并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-Snapshot-02-form.png" alt=""><figcaption><p>输入代币地址并显示代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>输入代币地址并显示代币信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-xtwyz9rtZzfqcOYkNUWm-image.png" alt=""><figcaption><p>下载快照信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (531).png" alt=""><figcaption><p>下载快照信息</p></figcaption></figure>
 
 ## GTokenTool ile bağlantı
 

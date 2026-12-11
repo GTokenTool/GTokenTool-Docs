@@ -101,19 +101,19 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-ElTi4356IxvzUovvS249-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-ubjkiOSBlGPAuuEFItQe-image.png" alt=""><figcaption><p>合约地址显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (438).png" alt=""><figcaption><p>合约地址显示</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ru-rYQnv3JExFf8ZmYqF7qk-snip.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_13-07-10.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
 
 ## Связаться с GTokenTool
 
