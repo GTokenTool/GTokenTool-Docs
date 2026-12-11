@@ -18,13 +18,13 @@ Nota: installa prima l'estensione del portafoglio MetaMask, guida: [https://docs
 
 Apri lo [strumento di indirizzi vanity per contratti](https://gtokentool.com/tool/vanity?chainId=56), connetti il portafoglio e controlla la rete.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Dopo la connessione entri nello strumento di indirizzi vanity per contratti</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Dopo la connessione entri nello strumento di indirizzi vanity per contratti</p></figcaption></figure>
 
 ### 2. Imposta prefisso e suffisso e avvia la scansione
 
 Inserisci il prefisso o il suffisso desiderato e clicca per avviare la scansione: il calcolo avviene in locale ed è gratuito.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Copia il bytecode e fai il deploy
 

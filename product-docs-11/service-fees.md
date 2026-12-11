@@ -1,6 +1,5 @@
 ---
 description: Le commissioni compaiono in tempo reale su ogni pagina prodotto.
-icon: coins
 ---
 
 # Commissioni di servizio

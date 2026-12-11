@@ -28,9 +28,9 @@ description: 標準トークンの作成手順：ネットワーク選択、ウ�
 
 右上の「ウォレットを接続」をクリックし、**Injected**（MetaMask などのブラウザ拡張ウォレット）を選択して、ウォレット側で接続を承認します。
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>画面上部のネットワークメニューで選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>画面上部のネットワークメニューで選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. 標準トークンを選んで情報を入力
 
@@ -42,7 +42,7 @@ description: 標準トークンの作成手順：ネットワーク選択、ウ�
 * **発行総量**：デプロイ時に所有者アドレスへ一括で発行される数量。
 * **所有者アドレス**：既定では接続中のウォレットです。別のアドレスも指定できます。
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
 
 ### 3. 料金を確認してデプロイ
 
@@ -53,7 +53,7 @@ description: 標準トークンの作成手順：ネットワーク選択、ウ�
 
 「トークンを作成」をクリックし、ウォレットでネットワーク、プラットフォーム料金、ガス代を確認して承認します。ウォレット未接続の場合は、ボタン付近に接続を促す表示が出ます。
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>料金を確認して「トークンを作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>料金を確認して「トークンを作成」</p></figcaption></figure>
 
 ### 4. デプロイ完了後
 

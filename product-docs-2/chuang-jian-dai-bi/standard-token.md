@@ -28,9 +28,9 @@ Mở [trang tạo token](https://www.gtokentool.com/tokenfactory?chainId=56), ch
 
 Nhấp 「Kết nối ví」ở góc phải trên, chọn **Injected** (ví tiện ích trình duyệt như MetaMask) trong hộp thoại, và xác nhận mạng hiện tại của ví khớp với trang.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn token chuẩn và điền thông tin
 
@@ -42,7 +42,7 @@ Trong 「Chọn loại token」nhấp **Token chuẩn**, rồi điền thông ti
 * **Tổng cung**: số lượng mint một lần cho địa chỉ chủ sở hữu khi triển khai.
 * **Địa chỉ chủ sở hữu**: mặc định là ví đang kết nối, có thể điền địa chỉ khác.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Điền thông tin token</p></figcaption></figure>
 
 ### 3. Kiểm tra phí và triển khai
 
@@ -53,7 +53,7 @@ Cuộn xuống khu vực 「Triển khai」:
 
 Nhấp 「Tạo token」, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi. Khi chưa kết nối ví, nút sẽ nhắc kết nối trước.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
 
 ### 4. Sau khi triển khai
 

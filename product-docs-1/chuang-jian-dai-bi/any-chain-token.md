@@ -26,14 +26,14 @@ description: "임의의 EVM 체인에서 토큰 생성: 바이트코드를 지�
 ### 1. 페이지를 열고 지갑 연결
 
 [token.gtokentool.com](https://token.gtokentool.com/)을 열고 오른쪽 위의 '지갑 연결'을 누른 뒤 지갑에서 배포할 네트워크로 전환합니다. 페이지 상단의 '현재 네트워크'에 지갑의 네트워크가 표시됩니다.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 후 상단에 주소가 표시되고 FEE와 현재 네트워크는 생성 영역 위에 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 후 상단에 주소가 표시되고 FEE와 현재 네트워크는 생성 영역 위에 표시</p></figcaption></figure>
 
 
 ### 2. 토큰 모드 선택
 
 - **표준 토큰**: 이름, 심볼, 소수점, 총량, 소유자만 있으며 컨트랙트가 깔끔합니다.
 - **순수 수수료 토큰**: 표준 토큰에 마케팅세, 소각세, 마케팅 지갑이 추가됩니다.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>'순수 수수료 토큰'을 선택하면 마케팅세, 소각세, 마케팅 지갑이 추가됨</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>'순수 수수료 토큰'을 선택하면 마케팅세, 소각세, 마케팅 지갑이 추가됨</p></figcaption></figure>
 
 
 ### 3. 토큰 정보 입력
@@ -41,13 +41,13 @@ description: "임의의 EVM 체인에서 토큰 생성: 바이트코드를 지�
 토큰 이름, 심볼, 소수점, 총 공급량, 관리자 주소를 차례로 입력합니다. 순수 수수료 토큰을 선택했다면 마케팅세, 소각세, 세금을 받을 마케팅 지갑도 입력합니다.
 
 '소스 공개 파라미터'는 기본적으로 접혀 있으며 함께 설정할 때 펼쳐서 입력합니다.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>토큰 이름, 심볼, 소수점, 총량, 관리자 주소 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>토큰 이름, 심볼, 소수점, 총량, 관리자 주소 입력</p></figcaption></figure>
 
 
 ### 4. 요금 확인 후 배포
 
 페이지의 FEE 영역에 이번 배포 요금이 표시되며 온체인 Gas는 별도입니다. 정보를 확인한 뒤 '토큰 생성'을 누르고 지갑 팝업에서 네트워크와 금액을 확인해 거래를 승인합니다.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>배포 후 '토큰 도구'에서 컨트랙트 소유권을 포기할 수 있음</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>배포 후 '토큰 도구'에서 컨트랙트 소유권을 포기할 수 있음</p></figcaption></figure>
 
 
 ## 배포 완료 후

@@ -1,6 +1,5 @@
 ---
 description: Acquista un dominio su GoDaddy e punta un CNAME a GTokenTool.
-icon: globe
 ---
 
 # Tutorial di risoluzione del dominio

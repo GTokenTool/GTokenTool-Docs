@@ -1,5 +1,4 @@
 ---
-icon: robot
 ---
 
 # Usare il bot volume Jup con token Letsbonk

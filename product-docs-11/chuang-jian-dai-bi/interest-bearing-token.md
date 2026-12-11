@@ -22,15 +22,15 @@ Per il periodo impostato, il token con interessi composti fa crescere il saldo t
 
 Apri la pagina di creazione [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), scegli la rete dal menu in alto, clicca "Connetti portafoglio" in alto a destra e scegli **Injected** (portafoglio come estensione del browser, MetaMask per esempio).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli gli interessi composti e compila i dati di base
 
 In "Scegli il tipo di token" clicca **Interessi composti**, poi compila nome, simbolo, decimali, offerta totale e indirizzo del portafoglio marketing.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Scegli gli interessi composti e compila i dati di base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Scegli gli interessi composti e compila i dati di base</p></figcaption></figure>
 
 ### 3. Imposta capitalizzazione e commissioni
 
@@ -38,13 +38,13 @@ Nelle "Opzioni funzioni" apri "Impostazioni della capitalizzazione": compila tas
 
 Poi imposta, se ti servono, imposte di acquisto e di vendita e ritorno marketing. La logica di scambio dei token con interessi è più complessa e il gas è più alto rispetto a un token standard.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Imposta i parametri della capitalizzazione e le commissioni</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Imposta i parametri della capitalizzazione e le commissioni</p></figcaption></figure>
 
 ### 4. Controlla i costi e fai il deploy
 
 Verifica che la commissione di servizio per questo deploy sia **0.05 BNB**: le commissioni di rete del portafoglio sono a parte. Clicca "Crea token", controlla nel portafoglio rete, commissione della piattaforma e gas, poi conferma e aspetta che la transazione vada on-chain.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
 
 ### 5. Dopo il deploy
 

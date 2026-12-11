@@ -19,19 +19,19 @@ description: "Gửi token từ một địa chỉ đến nhiều người nhận
 
 Mở [Gửi NFT hàng loạt](https://gtokentool.com/sendernft?chainId=56), kết nối ví và điền địa chỉ hợp đồng ERC-721 cần gửi.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Điền địa chỉ hợp đồng NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Điền địa chỉ hợp đồng NFT</p></figcaption></figure>
 
 ### 2. Approve và điền địa chỉ nhận
 
 Trước hết approve quyền chuyển NFT của hợp đồng cho hợp đồng công cụ hàng loạt (chỉ một lần), rồi điền từng dòng theo 「địa chỉ nhận, TokenID」, mỗi lô tối đa 200 dòng.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Điền địa chỉ nhận và TokenID</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Điền địa chỉ nhận và TokenID</p></figcaption></figure>
 
 ### 3. Kiểm tra và gửi
 
 Kiểm tra phí dịch vụ rồi nhấp gửi, xác nhận giao dịch trong ví.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Kiểm tra rồi gửi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Kiểm tra rồi gửi</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

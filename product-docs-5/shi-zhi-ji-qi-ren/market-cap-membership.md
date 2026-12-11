@@ -21,19 +21,19 @@ Esta página trata só da contratação e da consulta; o bot em si está na pág
 
 Abra a [Assinatura de valor de mercado](https://www.gtokentool.com/bot?chainId=56) e conecte a carteira na BNB Chain. A página mostra o “vencimento” e o “status da transação”, e o campo de endereço já vem preenchido com a carteira conectada.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Depois de conectar, informe o endereço que vai receber a assinatura</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Depois de conectar, informe o endereço que vai receber a assinatura</p></figcaption></figure>
 
 ### 2. Escolha o tipo de assinatura
 
 Em “tipo de assinatura”, selecione o plano mensal; o “valor cobrado” ao lado é lido do contrato na hora.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Escolha o tipo de assinatura; o preço é lido em tempo real</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Escolha o tipo de assinatura; o preço é lido em tempo real</p></figcaption></figure>
 
 ### 3. Opcional: informe um indicante ou use o link de convite
 
 Com um endereço de indicante válido, você e quem indicou ganham 20% de tempo extra cada um. O “meu link de convite” na parte de baixo da página é gerado assim que você conecta a carteira: mande o link para alguém e, quando a pessoa abrir, o campo de indicante já vem preenchido com o seu endereço.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Depois de conectar a carteira, o seu link de convite é gerado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Depois de conectar a carteira, o seu link de convite é gerado</p></figcaption></figure>
 
 ### 4. Confira o preço e contrate
 

@@ -19,19 +19,19 @@ description: '프로젝트 생태계가 지속적으로 성장하고 보유 주�
 
 [보유 주소 증가](https://gtokentool.com/increaseAddr?chainId=56)를 열고 지갑을 연결해 네트워크를 확인합니다.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. 토큰과 수량 입력
 
 토큰 주소, 주소당 지급 수량, 생성할 주소 수를 입력합니다. 한 번에 최대 200개 주소이며 초과하면 자동으로 배치가 나뉩니다.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>토큰, 주소당 수량, 총 주소 수 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>토큰, 주소당 수량, 총 주소 수 입력</p></figcaption></figure>
 
 ### 3. 서비스 요금 확인 후 전송
 
 서비스 요금은 배치 단위로 받습니다. 확인 후 전송을 누르고 지갑에서 승인합니다.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>서비스 요금 확인 후 전송</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>서비스 요금 확인 후 전송</p></figcaption></figure>
 
 ## 결과와 주의사항
 

@@ -21,19 +21,19 @@ Bot chạy trong tab trình duyệt của bạn, không tải lên máy chủ; m
 
 Mở [Bot vốn hóa](https://www.gtokentool.com/bot/robot?chainId=56), chọn chuỗi trong menu đầu trang, nhấp 「Kết nối ví」góc phải trên, chọn **Injected** (ví tiện ích như MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
 ### 2. Điền địa chỉ token và chọn pool
 
 Trong 「1 · Tài sản giao dịch」dán địa chỉ hợp đồng token, bảng tự đọc pool giao dịch được. Node mặc định là node nền tảng (hội viên dùng node công cộng không phí); pool chọn được 「tự động theo thanh khoản」hoặc 「chỉ định thủ công」.
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Điền địa chỉ token, chọn node và pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Điền địa chỉ token, chọn node và pool</p></figcaption></figure>
 
 ### 3. Chọn chiến lược và đặt tham số
 
 Trong 「2 · Chiến lược chạy」chọn một chiến lược: mua, bán, tạo khối lượng, mua thấp bán cao hoặc chống kẹp. Sau đó đặt khoảng tiền mỗi lệnh, khoảng cách giữa các lô và trượt giá; 「Cài đặt nâng cao」cấu hình giá mục tiêu và phân bổ ví.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Chọn chiến lược, đặt tiền, khoảng cách và trượt giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Chọn chiến lược, đặt tiền, khoảng cách và trượt giá</p></figcaption></figure>
 
 ### 4. Chuẩn bị ví và bắt đầu chạy
 
@@ -41,9 +41,9 @@ Trong 「3 · Chạy」nhấp 「Quản lý ví」, tạo hoặc nhập ví ch�
 
 Cách thực thi chọn 「An toàn」hoặc 「Nhanh」, đặt số ví mỗi vòng. Lần đầu nên 1 ví mỗi vòng, chạy lượng nhỏ, xác nhận nhật ký khớp lệnh và lý do thất bại bình thường rồi mới tăng.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Ví bot: tạo hoặc nhập ví hàng loạt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Ví bot: tạo hoặc nhập ví hàng loạt</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Đặt cách thực thi, số ví mỗi vòng và bắt đầu chạy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Đặt cách thực thi, số ví mỗi vòng và bắt đầu chạy</p></figcaption></figure>
 
 ### 5. Xem nhật ký và dừng
 

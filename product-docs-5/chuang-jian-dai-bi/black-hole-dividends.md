@@ -26,15 +26,15 @@ Os dividendos dependem de volume real de negociação e de gente queimando de ve
 
 Abra a [página de criação](https://www.gtokentool.com/tokenfactory?chainId=56), escolha a rede no menu do topo, clique em “Conectar carteira” no canto superior direito e selecione **Injected** (carteira de extensão do navegador, como a MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha dividendos do buraco negro e preencha os dados básicos
 
 Em “Escolher o tipo de token”, clique em **Dividendos do buraco negro** e preencha nome, símbolo, decimais, oferta total e o endereço da carteira de marketing.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Escolha dividendos do buraco negro e preencha os dados básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Escolha dividendos do buraco negro e preencha os dados básicos</p></figcaption></figure>
 
 ### 3. Defina o par e os dividendos
 
@@ -50,13 +50,13 @@ Em “Opções de função”, ligue o que o projeto precisar. Cada chave abre a
 * **Imposto de transferência**: transfere entre carteiras também passa a ter imposto (por padrão, só compras e vendas no DEX).
 * **Comissão de indicação**: o usuário envia 1 unidade do token para registrar um superior e recebe comissão por nível.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Escolha o par e a moeda de dividendos e ligue as opções de função que precisar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Escolha o par e a moeda de dividendos e ligue as opções de função que precisar</p></figcaption></figure>
 
 ### 4. Confira a taxa e implante
 
 Role até a área “Implantar” e confirme se a taxa de serviço de implantação é de **0.01 BNB**; a taxa de rede da carteira é cobrada à parte. Clique em “Criar token”, confira rede, taxa da plataforma e Gas na carteira e aguarde a confirmação.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
 
 ### 5. Depois da implantação
 

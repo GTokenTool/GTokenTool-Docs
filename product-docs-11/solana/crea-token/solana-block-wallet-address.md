@@ -1,5 +1,4 @@
 ---
-icon: lock
 ---
 
 # Congelare un account Solana

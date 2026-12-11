@@ -1,5 +1,4 @@
 ---
-icon: wallet
 ---
 
 # Installare il wallet Phantom

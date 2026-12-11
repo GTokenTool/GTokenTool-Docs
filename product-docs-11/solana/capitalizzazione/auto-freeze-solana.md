@@ -1,5 +1,4 @@
 ---
-icon: user-lock
 ---
 
 # Auto-freeze Solana

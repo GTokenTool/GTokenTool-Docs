@@ -23,7 +23,7 @@ description: '카피 트레이딩. 한 토큰의 V2/V3 풀을 감시하고 화�
 
 [카피 트레이딩](https://www.gtokentool.com/bot/follow?chainId=56)을 열고 상단 네트워크 메뉴에서 BNB Chain인지 확인한 뒤 오른쪽 위 '지갑 연결'에서 **Injected**(MetaMask 같은 브라우저 확장 지갑)를 선택합니다. 연결해야 실행 지갑을 보고 거래를 보낼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. DEX 선택, 토큰 주소 입력, 수수료 등급 선택
 
@@ -31,7 +31,7 @@ description: '카피 트레이딩. 한 토큰의 V2/V3 풀을 감시하고 화�
 
 V3 DEX를 선택하면 수수료 등급도 골라야 합니다. PancakeSwap V3는 0.01% / 0.05% / 0.25% / 1%, Uniswap V3는 0.01% / 0.05% / 0.3% / 1%이며 해당 DEX에 풀이 없는 등급은 회색 처리됩니다. 등급마다 가격이 다르며 어느 등급을 따라갈지는 본인이 정합니다. '기준 코인(기본 풀)'을 비우면 네이티브(BNB) 풀이고 USDT 등 기준 코인을 선택할 수도 있습니다.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX 선택, 토큰 주소 입력, 패널이 거래 쌍과 모니터링 풀을 자동 조회</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX 선택, 토큰 주소 입력, 패널이 거래 쌍과 모니터링 풀을 자동 조회</p></figcaption></figure>
 
 ### 3. 화이트리스트, 금액 구간, 카피 방향 설정
 
@@ -41,7 +41,7 @@ V3 DEX를 선택하면 수수료 등급도 골라야 합니다. PancakeSwap V3�
 
 마지막으로 방향을 체크합니다. 매수 주문은 '따라 매수' 또는 '반대로 매도', 매도 주문은 '따라 매도' 또는 '반대로 매수'이며 두 스위치 중 하나만 켤 수 있습니다. 이 영역 아래의 핵심 사실을 주의하세요. 규칙에 맞으면 바로 거래를 보내고 2차 확인이 없으며 건당 체결액의 5% 서비스 요금을 받습니다.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>화이트리스트, 금액 구간, 비율, 슬리피지, 매매 방향</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>화이트리스트, 금액 구간, 비율, 슬리피지, 매매 방향</p></figcaption></figure>
 
 ### 4. 실행 지갑 준비
 
@@ -49,19 +49,19 @@ V3 DEX를 선택하면 수수료 등급도 골라야 합니다. PancakeSwap V3�
 
 지갑이 부족하거나 교체하려면 카드 오른쪽 '지갑 관리'를 눌러 '봇 지갑'을 열고 개인키를 가져오거나 새 지갑을 생성합니다. 카피 트레이딩 실행 중에는 지갑 풀을 바꿀 수 없으며 먼저 중지해야 합니다.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>실행 지갑: 주소, 잔액, 카피 순서</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>실행 지갑: 주소, 잔액, 카피 순서</p></figcaption></figure>
 
 ### 5. 카피 트레이딩 시작
 
 '카피 트레이딩 시작'을 눌러 모니터링을 시작합니다. 실행 중에는 패널 상단에 빨간 '카피 트레이딩 실행 중' 바가 나타나고 뒤에 스캔 / 매칭 / 실행 / 건너뜀 네 카운트가 표시됩니다. 이때 설정이 잠기며 구성 변경은 '카피 트레이딩 중지'를 먼저 눌러야 합니다. 사이트 내 다른 페이지로 이동해도 멈추지 않지만 페이지를 닫거나 새로고침하거나 체인을 바꾸면 멈춥니다.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>'카피 트레이딩 시작'으로 풀 체결 모니터링 시작</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>'카피 트레이딩 시작'으로 풀 체결 모니터링 시작</p></figcaption></figure>
 
 ## 결과와 주의사항
 
 시작 후 로그가 줄 단위로 기록됩니다. 모니터링하기 시작한 거래 쌍과 풀 수, 실제 적용된 설정, 각 카피 또는 건너뜀 사유입니다.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>실행 로그: 모니터링 풀, 적용 설정, 필터링된 체결</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>실행 로그: 모니터링 풀, 적용 설정, 필터링된 체결</p></figcaption></figure>
 
 * 로그에서 '원본 주문' 해시는 카피를 유발한 다른 사람의 거래이고 '거래'는 본인이 보낸 거래입니다. 해시를 눌러 블록 탐색기에서 볼 수 있습니다.
 * 건너뜀 표기는 두 가지입니다. 화이트리스트 밖, 제외 주소, 방향 미사용 같은 필터는 '최근 1분 필터링' 한 줄로 합산해 건수를 보여 주고, 금액 구간 초과, 지갑 잔액 부족, Gas 여유 부족 같은 경우는 즉시 한 줄로 기록됩니다. '건너뜀 숨기기'로 숨길 수 있습니다.

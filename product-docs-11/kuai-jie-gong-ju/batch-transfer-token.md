@@ -19,19 +19,19 @@ Lo strumento di invio in blocco è pensato per sviluppatori e team di progetto c
 
 Apri [Invio in blocco](https://gtokentool.com/sendertoken?chainId=56), connetti il portafoglio e controlla la rete.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Connetti il portafoglio e controlla la rete</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Connetti il portafoglio e controlla la rete</p></figcaption></figure>
 
 ### 2. Compila destinatari e lista
 
 Se lasci vuoto l'indirizzo del token invii la moneta nativa; con un indirizzo ERC-20 viene prima fatta un'autorizzazione sull'importo totale. Indirizzi e importi si possono caricare da CSV/TXT o incollare direttamente, una riga per voce.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Compilati indirizzi e importi, a destra compare quante voci sono valide</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Compilati indirizzi e importi, a destra compare quante voci sono valide</p></figcaption></figure>
 
 ### 3. Controlla la commissione e invia
 
 Oltre 200 indirizzi la lista viene divisa in batch automaticamente e la commissione si paga per batch; controllato l'importo, clicca invia e conferma nel portafoglio batch per batch.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Controlla la commissione e invia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Controlla la commissione e invia</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

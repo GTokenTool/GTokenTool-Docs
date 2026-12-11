@@ -21,19 +21,19 @@ Trang này chỉ xử lý mở và tra cứu; bot nằm ở trang 「Bot vốn h
 
 Mở [Hội viên vốn hóa](https://www.gtokentool.com/bot?chainId=56), kết nối ví trên BNB Chain. Trang hiển thị 「Thời gian hết hạn」và 「Trạng thái giao dịch」, địa chỉ ví mặc định là ví hiện tại.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Kết nối ví rồi điền địa chỉ cần mở</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Kết nối ví rồi điền địa chỉ cần mở</p></figcaption></figure>
 
 ### 2. Chọn loại mở
 
 Trong 「Loại mở」chọn hội viên tháng; 「Giá phí」bên phải đọc thời gian thực từ hợp đồng.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Chọn loại mở, giá đọc thời gian thực</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Chọn loại mở, giá đọc thời gian thực</p></figcaption></figure>
 
 ### 3. Tùy chọn: điền người giới thiệu hoặc dùng link mời
 
 Điền địa chỉ người giới thiệu hợp lệ, sau khi mở bạn và người giới thiệu mỗi bên nhận 20% thời gian. 「Link mời của tôi」cuối trang tự sinh sau khi kết nối ví; gửi link đi, người mở sẽ tự điền bạn làm người giới thiệu.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Kết nối ví xong sinh link mời của mình</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Kết nối ví xong sinh link mời của mình</p></figcaption></figure>
 
 ### 4. Kiểm tra giá và mở
 

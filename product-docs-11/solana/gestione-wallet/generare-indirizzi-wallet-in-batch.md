@@ -1,5 +1,4 @@
 ---
-icon: wallet
 ---
 
 # Generare indirizzi wallet in batch

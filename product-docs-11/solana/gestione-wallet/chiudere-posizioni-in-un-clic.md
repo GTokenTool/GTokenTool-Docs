@@ -1,5 +1,4 @@
 ---
-icon: coins
 ---
 
 # Chiudere posizioni in un clic

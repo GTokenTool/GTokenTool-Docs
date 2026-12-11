@@ -1,5 +1,4 @@
 ---
-icon: inbox
 ---
 
 # Trading micro-volume Pump

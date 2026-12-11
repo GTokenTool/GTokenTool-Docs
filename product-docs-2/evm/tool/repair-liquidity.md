@@ -20,19 +20,19 @@ Chọn `Factory V2` và `Coin (phía còn lại của pool)`, rồi trong 「Đ�
 
 Hai ô `Dự trữ mục tiêu` là **tổng cuối cùng** của pool, không phải số thêm lần này; dòng 「Hiện tại …」bên dưới là dự trữ on-chain. Điền xong nhấp `Đọc pool và tính chênh lệch` — phải bấm lại lần nữa thì 「Chi tiết tính toán」mới cập nhật theo mục tiêu mới.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Chọn factory, coin, điền tổng dự trữ mục tiêu</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Chọn factory, coin, điền tổng dự trữ mục tiêu</p></figcaption></figure>
 
 ### 2. Kiểm tra chi tiết tính toán
 
 「Chi tiết tính toán」chốt phần chênh: địa chỉ cặp, dự trữ hiện tại, dự trữ mục tiêu, cần bổ sung lần này, LP dự kiến và giá (giá không đổi khi tỷ lệ mục tiêu gần tỷ lệ hiện tại). Chênh lệch lấy từ `calculateTokenAmount` on-chain, trang cũng tính cục bộ để đối chiếu; hai bên lệch nhau trang sẽ nhắc kiểm tra trước, không tiếp tục.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Dự trữ hiện tại, mục tiêu và phần cần bổ sung</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Dự trữ hiện tại, mục tiêu và phần cần bổ sung</p></figcaption></figure>
 
 ### 3. Thực hiện sửa thanh khoản
 
 Thẻ 「Thực hiện」liệt kê số dư hai bên; dòng thiếu sẽ đánh đỏ. Nhấp `Thực hiện sửa thanh khoản`, tiến trình lần lượt: bước 1 approve token cho hợp đồng sửa, nếu bên kia cũng là token thì bước 2 approve coin, cuối cùng gửi giao dịch sửa thanh khoản. Bên coin gốc trả bằng `msg.value`, không cần approve.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Thiếu số dư sẽ đánh đỏ để tránh bấm xong mới thất bại</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Thiếu số dư sẽ đánh đỏ để tránh bấm xong mới thất bại</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

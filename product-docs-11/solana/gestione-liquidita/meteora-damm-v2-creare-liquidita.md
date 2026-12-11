@@ -1,5 +1,4 @@
 ---
-icon: diagram-project
 ---
 
 # Meteora DAMM V2 — creare liquidità

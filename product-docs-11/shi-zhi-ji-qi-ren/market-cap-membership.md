@@ -21,19 +21,19 @@ Questa pagina riguarda solo attivazione e verifica; il bot in sé è nella pagin
 
 Apri [Abbonamento capitalizzazione](https://www.gtokentool.com/bot?chainId=56) e connetti il portafoglio su BNB Chain. La pagina mostra «scadenza» e «stato della transazione»; il campo indirizzo viene compilato in automatico con quello del portafoglio collegato.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Dopo aver collegato il portafoglio, inserisci l'indirizzo da attivare</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Dopo aver collegato il portafoglio, inserisci l'indirizzo da attivare</p></figcaption></figure>
 
 ### 2. Scegli il tipo di attivazione
 
 In «Tipo di attivazione» scegli l'abbonamento mensile: il «prezzo» a destra viene letto dal contratto in tempo reale e si riferisce a questa attivazione.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Scegli il tipo di attivazione: il prezzo è letto in tempo reale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Scegli il tipo di attivazione: il prezzo è letto in tempo reale</p></figcaption></figure>
 
 ### 3. Facoltativo: inserisci un referrer o usa il link di invito
 
 Con un indirizzo referrer valido, dopo l'attivazione tu e il referrer ricevete ciascuno un bonus del 20% sul tempo. Il tuo «link di invito» viene generato in automatico sotto, appena colleghi il portafoglio: se lo condividi, chi lo apre si ritrova il tuo indirizzo già compilato come referrer.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Dopo il collegamento viene generato il tuo link di invito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Dopo il collegamento viene generato il tuo link di invito</p></figcaption></figure>
 
 ### 4. Controlla il prezzo e attiva
 

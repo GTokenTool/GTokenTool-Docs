@@ -15,13 +15,13 @@ description: "Upload de imagens em lote: envie várias imagens de uma vez e rece
 
 Abra o [upload de imagens em lote](https://gtokentool.com/tool/upload?chainId=56), clique em enviar e escolha as imagens locais; os formatos mais comuns são aceitos.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Ferramenta de upload de imagens em lote</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Ferramenta de upload de imagens em lote</p></figcaption></figure>
 
 ### 2. Envie e copie os links
 
 Terminado o upload, a ferramenta devolve links prontos para usar no contrato; copie um por um.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Depois do upload, copie os links das imagens</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Depois do upload, copie os links das imagens</p></figcaption></figure>
 
 ## Resultado e cuidados
 

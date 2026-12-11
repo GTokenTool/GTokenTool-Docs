@@ -19,19 +19,19 @@ description: Invia NFT da un solo indirizzo a più destinatari in una volta. Imp
 
 Apri [Invio NFT in blocco](https://gtokentool.com/sendernft?chainId=56), connetti il portafoglio e inserisci l'indirizzo del contratto ERC-721 da inviare.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Inserisci l'indirizzo del contratto NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Inserisci l'indirizzo del contratto NFT</p></figcaption></figure>
 
 ### 2. Autorizza e inserisci gli indirizzi dei destinatari
 
 Prima autorizza il contratto dello strumento in blocco a trasferire quel contratto NFT (una volta sola), poi compila riga per riga "indirizzo di destinazione,TokenID", fino a 200 voci per batch.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Inserisci indirizzi di destinazione e TokenID</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Inserisci indirizzi di destinazione e TokenID</p></figcaption></figure>
 
 ### 3. Controlla e invia
 
 Controllata la commissione di servizio, clicca invia e conferma la transazione nel portafoglio.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Controlla e invia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Controlla e invia</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

@@ -18,13 +18,13 @@ description: コントラクトバニティツール：CREATE2 の salt を走�
 
 [コントラクトバニティツール](https://gtokentool.com/tool/vanity?chainId=56) を開き、ウォレットを接続してネットワークを確認します。
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>ウォレットを接続してコントラクトバニティツールへ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>ウォレットを接続してコントラクトバニティツールへ</p></figcaption></figure>
 
 ### 2. 接頭辞・接尾辞を設定して走査
 
 希望するアドレスの接頭辞または接尾辞を入力し、走査を開始します。走査はローカルで計算され、料金はかかりません。
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>走査条件を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>走査条件を入力</p></figcaption></figure>
 
 ### 3. Bytecode をコピーしてデプロイ
 

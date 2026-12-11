@@ -23,7 +23,7 @@ I portafogli di esecuzione sono gli stessi importati nel [bot capitalizzazione](
 
 Apri [Copy trade](https://www.gtokentool.com/bot/follow?chainId=56), verifica dal menu in alto di essere su BNB Chain e tocca «Connetti portafoglio» in alto a destra scegliendo **Injected** (portafoglio come estensione del browser, per esempio MetaMask). Solo dopo il collegamento vedi i portafogli di esecuzione e puoi inviare transazioni.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli il DEX, inserisci il token e il livello di commissione
 
@@ -31,7 +31,7 @@ In «Impostazioni copy trade» scegli prima il DEX (su BNB Chain: PancakeSwap V2
 
 Se scegli un DEX V3 devi indicare anche il livello di commissione: PancakeSwap V3 ha 0.01% / 0.05% / 0.25% / 1%, Uniswap V3 ha 0.01% / 0.05% / 0.3% / 1%; i livelli senza pool su quel DEX sono in grigio. Ogni livello ha prezzi diversi: decidi tu quale seguire. Se lasci vuoto «Moneta di quotazione (pool)» usi la pool in moneta nativa (BNB); altrimenti puoi scegliere USDT o un'altra quotazione.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Scegli il DEX e inserisci il token: il pannello trova coppia e pool da monitorare</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Scegli il DEX e inserisci il token: il pannello trova coppia e pool da monitorare</p></figcaption></figure>
 
 ### 3. Imposta whitelist, intervallo di importo e direzione
 
@@ -41,7 +41,7 @@ L'**intervallo di importo monitorato** si compila nella moneta di quotazione (pe
 
 Alla fine spunta la direzione: sugli ordini di acquisto puoi «comprare anche tu» o «vendere al contrario», sugli ordini di vendita «vendere anche tu» o «comprare al contrario»; puoi attivare anche un solo interruttore. Sotto questo blocco c'è il punto che conta: quando una regola scatta la transazione parte subito, senza seconda conferma, e su ogni operazione si paga il 5% dell'importo eseguito.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, intervallo di importo, proporzione, slippage e direzione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, intervallo di importo, proporzione, slippage e direzione</p></figcaption></figure>
 
 ### 4. Prepara i portafogli di esecuzione
 
@@ -49,19 +49,19 @@ Apri la scheda «Portafogli di esecuzione»: è la stessa lista condivisa con il
 
 Se non bastano o vuoi cambiarli, tocca «Gestisci portafogli» a destra della scheda per aprire «Portafogli del bot» e importare chiavi private o generare nuovi portafogli; mentre il copy trade gira non puoi modificare la lista, prima fermalo.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Portafogli di esecuzione: indirizzo, saldi e ordine di rotazione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Portafogli di esecuzione: indirizzo, saldi e ordine di rotazione</p></figcaption></figure>
 
 ### 5. Avvia il copy trade
 
 Tocca «Avvia copy trade». Durante l'esecuzione in cima al pannello compare una barra rossa «copy trade in corso» con quattro contatori: scansione / corrispondenza / esecuzione / saltati. In quel momento le impostazioni sono bloccate: per cambiarle tocca prima «Ferma copy trade». Passare ad altre pagine del sito non lo ferma; chiudere o ricaricare la pagina, o cambiare chain, sì.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Tocca «Avvia copy trade» per iniziare a monitorare le operazioni della pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Tocca «Avvia copy trade» per iniziare a monitorare le operazioni della pool</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 
 Dopo l'avvio il log scrive riga per riga: coppia e numero di pool monitorate, impostazioni effettive, ogni copy trade eseguito o il motivo di ogni salto.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Log di esecuzione: pool monitorate, impostazioni attive e operazioni filtrate</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Log di esecuzione: pool monitorate, impostazioni attive e operazioni filtrate</p></figcaption></figure>
 
 * L'hash marcato «ordine sorgente» è la transazione di qualcun altro che ha fatto scattare il copy trade; quello marcato «operazione» è la tua. Entrambi si aprono nell'explorer.
 * I salti sono di due tipi: i filtri (fuori whitelist, indirizzo escluso, direzione non attiva) vengono raggruppati in una riga «filtrati nell'ultimo minuto» con il conteggio; importo fuori intervallo, saldo insufficiente, gas insufficiente vengono scritti subito come riga singola. Con «Nascondi i saltati» puoi nasconderli.

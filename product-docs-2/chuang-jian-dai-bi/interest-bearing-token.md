@@ -22,15 +22,15 @@ Phù hợp dự án có ưu đãi nắm giữ dài hạn rõ ràng. Tham số l�
 
 Mở trang phát hành [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), chọn mạng trong menu ở đầu trang, nhấp 「Kết nối ví」ở góc phải trên và chọn **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn lãi theo số dư và điền thông tin cơ bản
 
 Trong 「Chọn loại token」nhấp **Token lãi theo số dư (lãi kép)**, điền tên token, ký hiệu, độ chính xác, tổng cung và địa chỉ ví marketing.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Chọn lãi theo số dư và điền thông tin cơ bản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Chọn lãi theo số dư và điền thông tin cơ bản</p></figcaption></figure>
 
 ### 3. Đặt lãi kép và phí
 
@@ -38,13 +38,13 @@ Trong 「Tùy chọn tính năng」bật 「Cài đặt lãi kép」: điền l�
 
 Sau đó đặt thuế mua/bán và hoàn lưu marketing khi cần. Token lãi kép có logic giao dịch phức tạp hơn, Gas cũng cao hơn token chuẩn.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Đặt tham số lãi kép và phí</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Đặt tham số lãi kép và phí</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và triển khai
 
 Xác nhận 「Phí dịch vụ triển khai nền tảng lần này」là **0.05 BNB**, phí mạng của ví tính riêng. Nhấp 「Tạo token」, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
 
 ### 5. Sau khi triển khai
 

@@ -26,9 +26,9 @@ Trang hiển thị địa chỉ hợp đồng khóa của mạng hiện tại; �
 
 Mở [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), kết nối ví và chọn mạng.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Điền tham số khóa token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Điền tham số khóa token</p></figcaption></figure>
 
 ### 2. Điền thông tin khóa
 
@@ -37,13 +37,13 @@ Mở [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Thời điểm mở khóa**: phải là thời gian tương lai, đến hạn mới mở được.
 * **Tên khóa**: ghi vào hợp đồng, có thể để trống, ví dụ 「Khóa đội ngũ」, tối đa 200 ký tự.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Điền địa chỉ token, lượng khóa, thời điểm mở và tên khóa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Điền địa chỉ token, lượng khóa, thời điểm mở và tên khóa</p></figcaption></figure>
 
 ### 3. Gửi
 
 Lần đầu khóa cần approve token cho hợp đồng khóa; hạn mức approve đủ thì bỏ qua approve và khóa luôn.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Nhấp 「Xác nhận khóa」, hoàn tất approve và khóa trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Nhấp 「Xác nhận khóa」, hoàn tất approve và khóa trong ví</p></figcaption></figure>
 
 Nhấp `Xác nhận khóa`, hoàn tất approve và giao dịch khóa trong ví. Thành công thì thấy bản ghi khóa trong [Lịch sử khóa của tôi](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ Nhấp `Xác nhận khóa`, hoàn tất approve và giao dịch khóa trong ví.
 
 Chi tiết thao tác xem [Lịch sử khóa: mở, gia hạn và khóa thêm](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong 「Lịch sử khóa của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong 「Lịch sử khóa của tôi」</p></figcaption></figure>
 
 ## Câu hỏi thường gặp
 

@@ -24,11 +24,11 @@ Alla creazione si impostano tempi, importi, cambio e bonus referral; nome del pr
 
 Apri [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), connetti il portafoglio e scegli la rete. Commissione di deploy e commissione di piattaforma sono mostrate in base alla rete corrente.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Compila i parametri dell'IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Compila i parametri dell'IDO</p></figcaption></figure>
 
 ### 2. Imposta inizio e fine
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Imposta inizio e fine della sottoscrizione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Imposta inizio e fine della sottoscrizione</p></figcaption></figure>
 
 * **Inizio**: gli utenti possono sottoscrivere solo da quel momento.
 * **Fine**: deve essere successivo all'inizio.
@@ -37,7 +37,7 @@ Dopo la creazione entrambi si possono modificare dalla console.
 
 ### 3. Scegli con cosa pagano gli utenti e a che cambio
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Scegli la moneta di pagamento e il cambio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Scegli la moneta di pagamento e il cambio</p></figcaption></figure>
 
 * **Moneta di pagamento (raccolta)**: decide cosa usano gli utenti per comprare; puoi scegliere BNB oppure inserire qualsiasi indirizzo ERC-20. Non è il token del progetto che poi ricevono.
 * **Acquisto minimo / massimo**: il minimo e il massimo per singolo indirizzo. Vuoto significa nessun limite.
@@ -53,7 +53,7 @@ Il pagamento è una delle due opzioni:
 * **Nella moneta di pagamento, subito**: il bonus va all'invitante nella moneta di partecipazione al momento della sottoscrizione, con accredito immediato.
 * **In token del progetto**: il bonus viene convertito in token del progetto e ritirato insieme alla quota dell'utente. Per questa opzione devi prima collegare il token del progetto nella console e pre-caricarlo.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Imposta i livelli dei bonus referral</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Imposta i livelli dei bonus referral</p></figcaption></figure>
 
 ### 5. Indirizzo vanity (facoltativo)
 
@@ -61,7 +61,7 @@ In «Indirizzo vanity» inserisci un suffisso esadecimale e tocca `Avvia scansio
 
 ### 6. Scegli il template del sito del progetto
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Scegli il template del sito del progetto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Scegli il template del sito del progetto</p></figcaption></figure>
 
 Alla creazione puoi scegliere un template per questa tornata IDO; la console poi usa lo stesso:
 
@@ -71,7 +71,7 @@ Alla creazione puoi scegliere un template per questa tornata IDO; la console poi
 * **#4 Ordine silenzioso**: carta di riso, atmosfera zen, poster a tutta pagina e scheda di sottoscrizione a destra.
 * **#5 Orizzonte**: carta color crema, schermata che si apre allo scroll e pannello di sottoscrizione a destra.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Scegli il template del sito del progetto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Scegli il template del sito del progetto</p></figcaption></figure>
 
 ### 7. Controlla i costi e crea
 
@@ -79,7 +79,7 @@ In fondo alla pagina vedi la commissione di deploy e «2% di commissione di piat
 
 A creazione completata la pagina assegna a questa tornata IDO un dominio temporaneo: puoi aprirlo subito per vedere il sito del progetto.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Controlla i costi e crea l'IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Controlla i costi e crea l'IDO</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

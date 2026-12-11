@@ -35,7 +35,7 @@ Chọn nhầm DEX sẽ không đọc được báo giá.
 
 Mở [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56), xác nhận mạng ở góc phải trên là **BNB Chain**. Trang không cần kết nối ví.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
 
 Trong 「Chọn DEX」nhấp mức tương ứng: FOUR.MEME, SWAP(V2) hoặc SWAP(V3).
 

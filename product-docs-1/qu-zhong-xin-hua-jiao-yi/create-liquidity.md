@@ -38,7 +38,7 @@ GTokenTool의 V2 풀 도구는 '풀 생성'과 '풀 제거'를 한 페이지에 
 * 기본 풀 코인이 기록되지 않았으면 페이지가 직접 선택하라고 안내합니다.
 * 거래 쌍이 이미 있으면 주소가 바로 표시되고, 없으면 풀 추가 시 비율대로 생성됩니다.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>V2 유동성 추가: 토큰 주소, 라우트, 양쪽 수량, 플랫폼 요금</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>V2 유동성 추가: 토큰 주소, 라우트, 양쪽 수량, 플랫폼 요금</p></figcaption></figure>
 
 ### 3. 기본 풀 코인 선택, 수량과 슬리피지 입력
 
@@ -62,7 +62,7 @@ GTokenTool의 V2 풀 도구는 '풀 생성'과 '풀 제거'를 한 페이지에 
 
 네이티브 코인 쪽은 라우트가 BNB로 풀어 돌려줍니다.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>V2 유동성 제거: LP를 읽고 비율대로 양쪽 자산 인출</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>V2 유동성 제거: LP를 읽고 비율대로 양쪽 자산 인출</p></figcaption></figure>
 
 ## 결과와 주의사항
 

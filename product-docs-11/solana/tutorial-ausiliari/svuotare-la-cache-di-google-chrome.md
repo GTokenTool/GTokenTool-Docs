@@ -1,5 +1,4 @@
 ---
-icon: broom
 ---
 
 # Svuotare la cache di Google Chrome

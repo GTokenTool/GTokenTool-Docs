@@ -22,15 +22,15 @@ Os dividendos saem de negociações reais, então o volume define quanto há par
 
 Abra a [página de criação](https://www.gtokentool.com/tokenfactory?chainId=56), escolha a rede no menu do topo, clique em “Conectar carteira” no canto superior direito e selecione **Injected** (carteira de extensão do navegador, como a MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha dividendos para holders e preencha os dados básicos
 
 Em “Escolher o tipo de token”, clique em **Dividendos para holders** e preencha nome, símbolo, decimais, oferta total e o endereço da carteira de marketing.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Escolha dividendos para holders e preencha os dados básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Escolha dividendos para holders e preencha os dados básicos</p></figcaption></figure>
 
 ### 3. Defina o par e a configuração dos dividendos
 
@@ -38,13 +38,13 @@ Em “Par e dividendos”, escolha a exchange / rota, a moeda do pool e a moeda 
 
 Em “Opções de função”, ligue “Imposto de compra e venda” e defina as alíquotas de compra e de venda e a proporção destinada aos dividendos; os detalhes, como o valor mínimo por pagamento, ficam nas configurações que se abrem aí. Em tokens com dividendos, com o imposto ligado, o imposto de dividendos de compra e o de venda não podem ser zero ao mesmo tempo — se forem, não há dividendos.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Escolha a moeda de dividendos e configure o imposto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Escolha a moeda de dividendos e configure o imposto</p></figcaption></figure>
 
 ### 4. Confira a taxa e implante
 
 Confirme se a taxa de serviço de implantação é de **0.05 BNB**; a taxa de rede da carteira é cobrada à parte. Clique em “Criar token”, confira rede, taxa da plataforma e Gas na carteira e aguarde a confirmação.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
 
 ### 5. Depois da implantação
 

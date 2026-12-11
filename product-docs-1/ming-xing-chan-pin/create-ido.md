@@ -22,11 +22,11 @@ IDO를 만들 때 시간, 한도, 환율, 추천 보상 등 기본 설정을 완
 
 [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56)을 열고 지갑을 연결해 네트워크를 선택합니다. 배포 요금과 플랫폼 수수료는 현재 네트워크 기준으로 표시됩니다.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>IDO 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>IDO 파라미터 입력</p></figcaption></figure>
 
 ### 2. 시작·종료 시간 설정
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>청약 시작과 종료 시간 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>청약 시작과 종료 시간 설정</p></figcaption></figure>
 
 * **시작 시간**: 이 시각 이후에만 청약할 수 있습니다.
 * **종료 시간**: 시작 시간보다 늦어야 합니다.
@@ -35,7 +35,7 @@ IDO를 만들 때 시간, 한도, 환율, 추천 보상 등 기본 설정을 완
 
 ### 3. 사용자가 무엇으로 지불하고 어떤 환율로 교환할지 선택
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>지불 코인과 환율 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>지불 코인과 환율 선택</p></figcaption></figure>
 
 * **사용자 지불 코인(모금 코인)**: 사용자가 무엇으로 살지 결정합니다. BNB를 선택하거나 임의의 ERC-20 주소를 입력할 수 있습니다. 여기서 고르는 것은 사용자가 최종적으로 받는 프로젝트 토큰이 아닙니다.
 * **최소 구매 / 최대 구매**: 주소당 최저·최고 투입액. 비우면 제한 없음.
@@ -51,7 +51,7 @@ IDO를 만들 때 시간, 한도, 환율, 추천 보상 등 기본 설정을 완
 * **지불 코인으로 즉시 지급**: 청약 시 참여 코인으로 초대자에게 바로 지급됩니다.
 * **프로젝트 토큰으로 지급**: 보상을 프로젝트 토큰으로 환산해 사용자 본인의 청약분과 함께 수령합니다. 이 항목을 선택하려면 먼저 콘솔에서 프로젝트 토큰을 바인딩하고 예치해야 합니다.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>추천 보상 계단 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>추천 보상 계단 설정</p></figcaption></figure>
 
 ### 5. 배니티 주소(선택)
 
@@ -59,7 +59,7 @@ IDO를 만들 때 시간, 한도, 환율, 추천 보상 등 기본 설정을 완
 
 ### 6. 프로젝트 웹사이트 템플릿 선택
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>프로젝트 웹사이트 템플릿 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>프로젝트 웹사이트 템플릿 선택</p></figcaption></figure>
 
 생성 시 이번 IDO에 프로젝트 웹사이트 템플릿을 선택할 수 있으며 생성 후 콘솔도 기본적으로 같은 템플릿을 사용합니다.
 
@@ -69,7 +69,7 @@ IDO를 만들 때 시간, 한도, 환율, 추천 보상 등 기본 설정을 완
 * **#4 정서**: 한지 같은 젠(Zen) 스타일, 전폭 포스터와 오른쪽 청약 카드.
 * **#5 비스타**: 크림 종이 질감, 스크롤로 펼쳐지는 화면과 오른쪽 청약 패널.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>프로젝트 웹사이트 템플릿 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>프로젝트 웹사이트 템플릿 선택</p></figcaption></figure>
 
 ### 7. 요금 확인 후 생성
 
@@ -77,7 +77,7 @@ IDO를 만들 때 시간, 한도, 환율, 추천 보상 등 기본 설정을 완
 
 성공하면 페이지가 이번 IDO에 임시 도메인을 부여하며 바로 열어 프로젝트 웹사이트를 볼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>요금 확인 후 IDO 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>요금 확인 후 IDO 생성</p></figcaption></figure>
 
 ## 결과와 주의사항
 

@@ -22,15 +22,15 @@ Chia thưởng đến từ giao dịch thật, khối lượng giao dịch quy�
 
 Mở trang phát hành [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), chọn mạng trong menu ở đầu trang, nhấp 「Kết nối ví」ở góc phải trên và chọn **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn chia thưởng người giữ và điền thông tin cơ bản
 
 Trong 「Chọn loại token」nhấp **Chia thưởng người giữ**, điền tên token, ký hiệu, độ chính xác, tổng cung và địa chỉ ví marketing.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Chọn chia thưởng người giữ và điền thông tin cơ bản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Chọn chia thưởng người giữ và điền thông tin cơ bản</p></figcaption></figure>
 
 ### 3. Điền cặp giao dịch và cài đặt chia thưởng
 
@@ -38,13 +38,13 @@ Trong 「Cặp giao dịch và chia thưởng」chọn sàn/route, coin bể g�
 
 Trong 「Tùy chọn tính năng」bật 「Cài đặt phí mua bán」, đặt thuế mua/bán và tỷ lệ chia thưởng; các chi tiết như ngưỡng chia thưởng điền trong cài đặt mở ra. Với token chia thưởng, sau khi bật phí, phí chia thưởng mua và bán không được đồng thời bằng 0, nếu không sẽ không có chia thưởng.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Chọn coin chia thưởng và đặt phí</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Chọn coin chia thưởng và đặt phí</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và triển khai
 
 Xác nhận 「Phí dịch vụ triển khai nền tảng lần này」là **0.05 BNB**, phí mạng của ví tính riêng. Nhấp 「Tạo token」, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
 
 ### 5. Sau khi triển khai
 

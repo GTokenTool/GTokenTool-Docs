@@ -21,19 +21,19 @@ description: 時価総額ボット：自分の一括ウォレットで出来高�
 
 [時価総額ボット](https://www.gtokentool.com/bot/robot?chainId=56) を開き、上部のネットワークメニューでチェーンを選び、右上の「ウォレットを接続」をクリックして **Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力してプールを選択
 
 「1 · 取引対象」にトークンのコントラクトアドレスを貼り付けると、取引可能なプールが自動で読み込まれます。ノードはデフォルトでプラットフォームノードです（メンバーは公用ノードを無料で利用）。プールは「流動性に応じて自動」または「手動指定」を選べます。
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>トークンアドレスを入力し、ノードとプールを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>トークンアドレスを入力し、ノードとプールを選択</p></figcaption></figure>
 
 ### 3. 戦略を選んでパラメータを設定
 
 「2 · 実行戦略」で戦略を選びます。買い、売り、出来高生成、高値売り・安値買い、サンドイッチ対策付き出来高生成のいずれかです。その後、1 回あたりの金額範囲、バッチ間の間隔、スリッページを設定します。「詳細設定」では目標価格とウォレット配分を設定できます。
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>戦略を選択し、金額、間隔、スリッページを設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>戦略を選択し、金額、間隔、スリッページを設定</p></figcaption></figure>
 
 ### 4. ウォレットを準備して実行開始
 
@@ -41,9 +41,9 @@ description: 時価総額ボット：自分の一括ウォレットで出来高�
 
 実行方式は「穩妥（安全重視）」または「快速（速度重視）」を選び、1 ラウンドあたりのウォレット数を設定します。初回は 1 ラウンド 1 ウォレットで少額試行し、ログの約定と失敗理由が正常であることを確認してから規模を広げてください。
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>ボットウォレット：一括ウォレットを生成またはインポート</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>ボットウォレット：一括ウォレットを生成またはインポート</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>実行方式と1ラウンドあたりのウォレット数を設定して実行開始</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>実行方式と1ラウンドあたりのウォレット数を設定して実行開始</p></figcaption></figure>
 
 ### 5. 実行記録を確認して停止
 

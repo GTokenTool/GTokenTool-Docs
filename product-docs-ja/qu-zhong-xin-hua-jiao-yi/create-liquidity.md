@@ -38,7 +38,7 @@ GTokenTool の V2 プールツールは「プール作成」と「撤去」を�
 * 基軸トークンの記録がない場合、画面から自分で基軸トークンとルートを選ぶよう案内されます。
 * 既存のペアがあればペアアドレスが表示されます。ない場合は追加時に比率どおり作成されます。
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>V2 流動性の追加：トークンアドレス、ルート、両側の数量、プラットフォーム手数料</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>V2 流動性の追加：トークンアドレス、ルート、両側の数量、プラットフォーム手数料</p></figcaption></figure>
 
 ### 3. 基軸トークンを選び、数量とスリッページを入力
 
@@ -62,7 +62,7 @@ GTokenTool の V2 プールツールは「プール作成」と「撤去」を�
 
 ネイティブトークン側はルートを通じて BNB に戻り、あなたへ返金されます。
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>V2 流動性の撤去：LP を読み込むと比率どおりに両側の資産を受け取れます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>V2 流動性の撤去：LP を読み込むと比率どおりに両側の資産を受け取れます</p></figcaption></figure>
 
 ## 結果と注意点
 

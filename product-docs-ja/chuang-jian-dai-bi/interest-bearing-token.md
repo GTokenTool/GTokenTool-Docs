@@ -22,15 +22,15 @@ description: 保有利息（複利）トークン：保有残高が日次利率�
 
 発行ページ [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) を開き、上部のネットワークメニューでネットワークを選択。右上の「ウォレットを接続」をクリックし、**Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. 保有利息を選んで基本情報を入力
 
 「トークンタイプを選択」で **保有利息（複利）トークン** をクリックし、トークン名、シンボル、精度、発行総量、マーケティングウォレットアドレスを入力します。
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>保有利息を選んで基本情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>保有利息を選んで基本情報を入力</p></figcaption></figure>
 
 ### 3. 複利と手数料を設定
 
@@ -38,13 +38,13 @@ description: 保有利息（複利）トークン：保有残高が日次利率�
 
 続いて買い／売りの税やマーケティング還流などのパラメータを必要に応じて設定します。複利系トークンは取引ロジックが複雑なため、ガス代も標準トークンより高くなります。
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>複利パラメータと手数料を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>複利パラメータと手数料を設定</p></figcaption></figure>
 
 ### 4. 料金を確認してデプロイ
 
 「今回のプラットフォームデプロイサービス料金」が **0.05 BNB** であること、ネットワークの手数料が別途かかることを確認します。「トークンを作成」をクリックし、ウォレットでネットワーク、プラットフォーム料金、ガス代を確認して承認し、オンチェーン完了を待ちます。
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
 
 ### 5. デプロイ完了後
 

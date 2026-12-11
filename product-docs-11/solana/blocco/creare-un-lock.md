@@ -1,5 +1,4 @@
 ---
-icon: lock
 ---
 
 # Creare un lock

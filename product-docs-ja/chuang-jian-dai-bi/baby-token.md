@@ -22,15 +22,15 @@ description: 保有者配当トークン：取引税を配当トークンに交�
 
 発行ページ [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) を開き、上部のネットワークメニューでネットワークを選択。右上の「ウォレットを接続」をクリックし、**Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. 保有者配当を選んで基本情報を入力
 
 「トークンタイプを選択」で **保有者配当** をクリックし、トークン名、シンボル、精度、発行総量、マーケティングウォレットアドレスを入力します。
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>保有者配当を選んで基本情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>保有者配当を選んで基本情報を入力</p></figcaption></figure>
 
 ### 3. 取引ペアと配当設定を入力
 
@@ -38,13 +38,13 @@ description: 保有者配当トークン：取引税を配当トークンに交�
 
 「機能オプション」で「売買手数料設定」を開き、買い／売りの税と配当比率を設定します。配当の開始しきい値などの詳細は、展開後の設定で入力します。配当系トークンで手数料をオンにする場合、買いと売りの配当手数料を両方 0 にすると配当が発生しません。
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>配当トークンを選んで手数料を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>配当トークンを選んで手数料を設定</p></figcaption></figure>
 
 ### 4. 料金を確認してデプロイ
 
 「今回のプラットフォームデプロイサービス料金」が **0.05 BNB** であること、ネットワークの手数料が別途かかることを確認します。「トークンを作成」をクリックし、ウォレットでネットワーク、プラットフォーム料金、ガス代を確認して承認し、オンチェーン完了を待ちます。
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
 
 ### 5. デプロイ完了後
 

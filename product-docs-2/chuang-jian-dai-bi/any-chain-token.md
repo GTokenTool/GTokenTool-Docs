@@ -26,14 +26,14 @@ Trang tạo của trang chính chỉ kết nối các mạng thường dùng. N�
 ### 1. Mở trang và kết nối ví
 
 Mở [token.gtokentool.com](https://token.gtokentool.com/), nhấp 「Kết nối ví」ở góc phải trên, chuyển ví sang mạng muốn triển khai. 「Mạng hiện tại」ở đầu trang hiển thị mạng của ví.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Kết nối ví xong, đầu trang hiển thị địa chỉ; FEE và mạng hiện tại nằm trên khu vực tạo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Kết nối ví xong, đầu trang hiển thị địa chỉ; FEE và mạng hiện tại nằm trên khu vực tạo</p></figcaption></figure>
 
 
 ### 2. Chọn chế độ token
 
 - **Token chuẩn**: chỉ có tên, ký hiệu, độ chính xác, tổng cung và chủ sở hữu, hợp đồng sạch.
 - **Token thuần phí**: thêm thuế marketing, thuế đốt và ví marketing trên nền token chuẩn.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Chọn 「Token thuần phí」sẽ hiện thêm thuế marketing, thuế đốt và ví marketing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Chọn 「Token thuần phí」sẽ hiện thêm thuế marketing, thuế đốt và ví marketing</p></figcaption></figure>
 
 
 ### 3. Điền thông tin token
@@ -41,13 +41,13 @@ Mở [token.gtokentool.com](https://token.gtokentool.com/), nhấp 「Kết nố
 Lần lượt điền tên, ký hiệu, độ chính xác, tổng cung và địa chỉ quản trị. Nếu chọn token thuần phí thì điền thêm thuế marketing, thuế đốt và ví marketing nhận thuế.
 
 「Tham số công khai」mặc định thu gọn; cần thiết lập kèm thì mở ra điền.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Điền tên, ký hiệu, độ chính xác, tổng cung và địa chỉ quản trị</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Điền tên, ký hiệu, độ chính xác, tổng cung và địa chỉ quản trị</p></figcaption></figure>
 
 
 ### 4. Kiểm tra phí và triển khai
 
 Trang hiển thị phí triển khai lần này ở khu vực FEE; Gas on-chain trả riêng. Xác nhận thông tin rồi nhấp 「Tạo token」, kiểm tra mạng và số tiền trong hộp thoại ví, sau đó xác nhận giao dịch.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Sau triển khai có thể từ bỏ quyền sở hữu hợp đồng trong 「Công cụ token」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Sau triển khai có thể từ bỏ quyền sở hữu hợp đồng trong 「Công cụ token」</p></figcaption></figure>
 
 
 ## Sau khi triển khai

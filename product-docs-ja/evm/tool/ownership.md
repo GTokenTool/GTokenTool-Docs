@@ -18,7 +18,7 @@ description: オンチェーンの owner() を読み取り、コントラクト�
 
 「トークンコントラクト」カードにトークンアドレスを入力し、`所有者を読み取る` をクリックします。入力欄の下にチェーン上の名称・シンボル・精度が表示されるので、アドレスのコピーミスがないか確認できます。その下の行に `現在の所有者：0x…` が表示されます。このコントラクトに `owner()` メソッドがない場合、ページには読み取り失敗のメッセージが出ます。
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>owner() を読み取り、欄の下にトークン情報と現在の所有者を表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>owner() を読み取り、欄の下にトークン情報と現在の所有者を表示</p></figcaption></figure>
 
 接続中のウォレットが所有者でない場合、カードの下に「現在のウォレット 0x… はこのコントラクトの所有者（0x…）ではありません。所有権ウォレットに切り替えてから操作してください」と表示され、2 つの実行ボタンはグレーのままです。
 
@@ -26,13 +26,13 @@ description: オンチェーンの owner() を読み取り、コントラクト�
 
 「所有権を移転」カードに新しい所有者のアドレスを入力し、`所有権を移転` をクリックしてウォレットで確認します。トランザクションの状態は「シミュレーション中」→「署名待ち」→「確認済み」と進みます。サンプル画像ではコントラクトの所有者でないウォレットを接続しているため、ボタンがグレーになっています。所有者のウォレットに切り替えると押せるようになります。
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>新しい所有者のアドレスを入力して移転を送信</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>新しい所有者のアドレスを入力して移転を送信</p></figcaption></figure>
 
 ### 3. 所有権を放棄する
 
 「所有権を放棄」カードには、まず影響の説明が表示されます。放棄前にマーケティングウォレットと配当への入金を確認してください。手数料は「しきい値設定」まで累積しないと自動両替されず、取引量が少ない、流動性が小さい、バーンが多いといった場合は長期間たまらないことがあります。放棄後はしきい値を下げることもできません。`所有権の放棄は取り消せず、元に戻せないことを理解しました` にチェックを入れ、赤い `所有権を放棄` ボタンを押します（こちらも所有者ウォレットのみ押せます）。
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>チェックを入れて初めて放棄を送信できる</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>チェックを入れて初めて放棄を送信できる</p></figcaption></figure>
 
 ## 結果と注意点
 

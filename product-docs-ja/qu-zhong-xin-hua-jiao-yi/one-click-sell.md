@@ -35,7 +35,7 @@ DEX を間違えると見積もりを取得できません。
 
 [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) を開き、右上のネットワークが **BNB Chain** であることを確認します。ページでウォレットを接続する必要はありません。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 「DEX 選択」で該当する区分（FOUR.MEME、SWAP(V2)、SWAP(V3)）をクリックします。
 

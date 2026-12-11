@@ -18,7 +18,7 @@ L'iscrizione non chiama un contratto di mint: mette una stringa UTF-8 o dati esa
 
 In alto a destra della scheda "Dati dell'iscrizione" passa da `Modalità testo` a `Esadecimale`; nel menu `Modello di iscrizione` puoi scegliere "Testo generico · Raw", "Modello BSC-20 Mint" o "JSON personalizzato", e con `Inserisci il modello` il contenuto viene scritto nel campo, poi lo modifichi se serve. Sotto il campo compare in tempo reale il numero di byte, per esempio `59 byte · limite 64 KB per iscrizione`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Inserisci un modello o scrivi a mano il contenuto: sotto vedi i byte</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Inserisci un modello o scrivi a mano il contenuto: sotto vedi i byte</p></figcaption></figure>
 
 La pagina codifica in UTF-8 senza modifiche: non riordina il JSON e non aggiunge caratteri. Il contenuto va on-chain esattamente come lo scrivi.
 
@@ -26,7 +26,7 @@ La pagina codifica in UTF-8 senza modifiche: non riordina il JSON e non aggiunge
 
 A destra "Anteprima della transazione" elenca tutto quello che conta prima della firma: portafoglio di invio, indirizzo di destinazione (il portafoglio stesso), importo allegato `0 BNB`, saldo del portafoglio, gas stimato e gas usato, più il calldata finale e l'hash del contenuto.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Prima della firma controlla calldata finale e gas stimato</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Prima della firma controlla calldata finale e gas stimato</p></figcaption></figure>
 
 Con `Copia` in alto a destra del Calldata puoi tenere una copia di archivio; l'hash del contenuto deve coincidere con quello che hai verificato altrove.
 
@@ -34,13 +34,13 @@ Con `Copia` in alto a destra del Calldata puoi tenere una copia di archivio; l'h
 
 In "Impostazioni avanzate" puoi compilare `Gas price (Gwei)` (vuoto = automatico), `Gas limit` (vuoto = stima automatica), `Numero di esecuzioni` (1–50 per portafoglio) e il ritardo minimo / massimo (secondi); in modalità blocco c'è anche `Portafogli in parallelo` (da 1 a 5, con 1 come valore predefinito per l'esecuzione sequenziale).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Impostazioni avanzate: gas, numero di esecuzioni, ritardo e concorrenza</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Impostazioni avanzate: gas, numero di esecuzioni, ritardo e concorrenza</p></figcaption></figure>
 
 ### 4. Controlla e iscrivi
 
 Clicca `Controlla e iscrivi`: si apre la finestra "Conferma la transazione di iscrizione" con portafoglio, chain, indirizzo di destinazione, importo allegato, dimensione dei dati e tutto il contenuto che verrà scritto. Se è tutto corretto clicca `Firma e invia` e conferma nel portafoglio.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>La finestra di conferma elenca portafoglio, chain, dimensione dei dati e contenuto completo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>La finestra di conferma elenca portafoglio, chain, dimensione dei dati e contenuto completo</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

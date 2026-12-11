@@ -25,7 +25,7 @@ A sinistra, in "Indirizzi di invio (chiavi private)", una chiave privata per rig
 
 Uscendo dai campi i duplicati vengono rimossi automaticamente e in basso compare "Portafogli di invio: N / Indirizzi di destinazione: N": si prosegue solo se i due numeri coincidono.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Compilate chiavi private e indirizzi riga per riga, clicca "Avanti" (nell'immagine le chiavi sono oscurate)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Compilate chiavi private e indirizzi riga per riga, clicca "Avanti" (nell'immagine le chiavi sono oscurate)</p></figcaption></figure>
 
 ### 2. Scegli la modalità di importo e l'intervallo tra invii
 
@@ -36,7 +36,7 @@ Clicca "Avanti" per passare alla pagina di conferma. I quattro numeri in alto da
 
 La tabella elenca per ogni coppia "portafoglio di invio / saldo / indirizzo di destinazione / quantità": le coppie in cui il saldo non copre trasferimento, commissione e gas hanno la quantità in rosso, con il motivo sotto; l'icona di aggiornamento accanto a "Saldo" rilegge i dati.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Pagina di conferma: modalità di importo, intervallo tra invii e tabella di controllo coppia per coppia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Pagina di conferma: modalità di importo, intervallo tra invii e tabella di controllo coppia per coppia</p></figcaption></figure>
 
 ### 3. Controlla la commissione e invia
 
@@ -44,7 +44,7 @@ In fondo alla pagina c'è la commissione della chain attuale: su BNB Chain, per 
 
 All'invio la chiave privata del portafoglio di origine firma in locale e trasmette subito, senza dover confermare una per una nel portafoglio browser. Durante l'operazione puoi cliccare "Stop": ferma solo le coppie successive; le coppie fallite si possono riprovare singolarmente e il risultato si esporta in CSV per la riconciliazione.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>La commissione per coppia di portafogli è in fondo alla pagina: ricontrollala prima di inviare</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>La commissione per coppia di portafogli è in fondo alla pagina: ricontrollala prima di inviare</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

@@ -28,9 +28,9 @@ description: 'ERC-20 토큰을 지정한 시점까지 잠그고 만기 후 해�
 
 [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56)을 열고 지갑을 연결해 네트워크를 선택합니다.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>토큰 락 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>토큰 락 파라미터 입력</p></figcaption></figure>
 
 ### 2. 잠금 정보 입력
 
@@ -39,13 +39,13 @@ description: 'ERC-20 토큰을 지정한 시점까지 잠그고 만기 후 해�
 * **해제 시간**: 반드시 미래 시점이어야 하며 만기 후에만 해제할 수 있습니다.
 * **락 이름**: 컨트랙트에 기록되며 비워 둘 수 있습니다. 예: '팀 락업'. 최대 200자.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>토큰 주소, 잠금 수량, 해제 시간, 락 이름 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>토큰 주소, 잠금 수량, 해제 시간, 락 이름 입력</p></figcaption></figure>
 
 ### 3. 제출
 
 처음 잠글 때는 토큰을 락업 컨트랙트에 먼저 승인해야 하며, 승인 한도가 충분하면 승인을 건너뛰고 바로 잠급니다.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>'잠금 확인'을 누르고 지갑에서 승인과 잠금 완료</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>'잠금 확인'을 누르고 지갑에서 승인과 잠금 완료</p></figcaption></figure>
 
 `잠금 확인`을 누르고 지갑에서 승인과 잠금 거래를 완료합니다. 성공하면 [내 락 기록](https://www.gtokentool.com/lockrecords?chainId=56)에서 이 락을 볼 수 있습니다.
 
@@ -59,7 +59,7 @@ description: 'ERC-20 토큰을 지정한 시점까지 잠그고 만기 후 해�
 
 더 자세한 설명은 [내 락 기록: 해제, 연장, 추가 잠금](lock-records.md)을 참고하세요.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>생성 후 '내 락 기록'에서 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>생성 후 '내 락 기록'에서 확인</p></figcaption></figure>
 
 ## 자주 묻는 질문
 

@@ -1,5 +1,4 @@
 ---
-icon: right-left
 ---
 
 # Swap WSOL

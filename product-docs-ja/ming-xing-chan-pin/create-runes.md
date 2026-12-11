@@ -29,15 +29,15 @@ GTokenTool の新規販売ツールはこの流れを 1 枚のフォームにし
 
 [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) を開き、右上でウォレットを接続します。ページ上部のネットワークが今回のデプロイに使うチェーンで、切り替えるとサービス料と利用可能な機能も変わります。
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>新規販売パラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>新規販売パラメータを入力</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Binance AI 専用を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Binance AI 専用を選択</p></figcaption></figure>
 
 ### 2. 新規販売パラメータを入力
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>トークンアドレス、単価、1 口の数量、受取アドレスを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>トークンアドレス、単価、1 口の数量、受取アドレスを入力</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>通常の新規販売または Binance AI 専用</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>通常の新規販売または Binance AI 専用</p></figcaption></figure>
 
 BNB Chain を例に入力します。
 
@@ -53,7 +53,7 @@ BNB Chain を例に入力します。
 * **総ミント数（口）**：合計で何口までミントできるか。
 * **1 アドレスあたりのミント上限（口）**：各アドレスがミントできる最大口数。1 つのアドレスが買い占めるのを防ぎます。
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>総量と 1 アドレス上限を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>総量と 1 アドレス上限を設定</p></figcaption></figure>
 
 ### 4. 費用を確認して作成
 
@@ -65,7 +65,7 @@ BNB Chain を例に入力します。
 
 間違いがなければ `作成を確定` をクリックし、ウォレットでデプロイ費とガス代を支払います。デプロイに成功すると新規販売はすぐにミントを開始します。
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>デプロイ費を確認して送信し、ウォレットで確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>デプロイ費を確認して送信し、ウォレットで確認</p></figcaption></figure>
 
 ## 結果と注意点
 
@@ -73,11 +73,11 @@ BNB Chain を例に入力します。
 * [マイ新規販売](https://www.gtokentool.com/createInscription/list?chainId=56) で販売進捗を確認し、いつでも `ミントを停止` または `ミントを開始` できます。停止後は新しいミントを受け付けませんが、すでに発行されたトークンには影響しません。
 * すべてのプロジェクトは [新規販売一覧](https://www.gtokentool.com/fwlist) に表示され、ユーザーはトークンアドレスで検索できます。
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>「マイ新規販売」でミント状態を管理</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>「マイ新規販売」でミント状態を管理</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>新規販売一覧</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>新規販売一覧</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>ユーザーに表示される新規販売詳細ページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>ユーザーに表示される新規販売詳細ページ</p></figcaption></figure>
 
 ## よくある質問
 

@@ -1,6 +1,5 @@
 ---
 description: Creazione token SPL Token-2022 con fee
-icon: coins
 ---
 
 # Creazione token SPL Token-2022 con fee

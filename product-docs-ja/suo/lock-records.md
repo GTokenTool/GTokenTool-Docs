@@ -18,7 +18,7 @@ description: ウォレットで作成したトークンロックと LP ロック
 
 [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56) を開き、ロック作成時に使ったウォレットを接続して、該当するネットワークを選択します。
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>マイロック記録：トークンロックと LP ロックをまとめて一覧表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>マイロック記録：トークンロックと LP ロックをまとめて一覧表示</p></figcaption></figure>
 
 リストにはトークンロックと LP ロックが同時に表示され、記録番号、種類、トークンまたは LP のアドレス、ロック名、ロック量、解除済み数量、ロック解除日時、ステータスが含まれます。
 
@@ -36,7 +36,7 @@ description: ウォレットで作成したトークンロックと LP ロック
 
 ### 4. ロック期間の延長
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>「ロック期間の延長」を押して、より後のロック解除日時を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>「ロック期間の延長」を押して、より後のロック解除日時を入力</p></figcaption></figure>
 
 
 記録の右側で `ロック期間の延長` を押し、現在のロック解除日時より後の日時を選びます。確定するとロック量はそのままに、ロック解除日時だけが後ろにずれます。

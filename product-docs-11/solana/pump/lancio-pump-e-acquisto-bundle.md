@@ -1,5 +1,4 @@
 ---
-icon: coins
 ---
 
 # Lancio PUMP e acquisto bundle

@@ -22,15 +22,15 @@ NFT コントラクトはプラットフォームが発行したバーン不可�
 
 発行ページ [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) を開き、上部のネットワークメニューでネットワークを選択。右上の「ウォレットを接続」をクリックし、**Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. NFT 配当 + LP 配当を選んで基本情報を入力
 
 「トークンタイプを選択」で **NFT 配当 + LP 配当** をクリックし、トークン名、シンボル、精度、発行総量、マーケティングウォレットアドレスを入力します。
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>NFT 配当 + LP 配当を選んで基本情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>NFT 配当 + LP 配当を選んで基本情報を入力</p></figcaption></figure>
 
 ### 3. NFT、取引ペア、配当設定を入力
 
@@ -41,13 +41,13 @@ NFT コントラクトはプラットフォームが発行したバーン不可�
 * **最低流動性追加額**：取引ペアのトークンが実際に Pair へ入る数量で入力します。この金額を下回る流動性追加はリバートされます。
 * **取引所／ルーター、基軸トークン、配当トークン**。
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>NFT コントラクト、配当額、取引ペアを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>NFT コントラクト、配当額、取引ペアを入力</p></figcaption></figure>
 
 ### 4. 料金を確認してデプロイ
 
 「今回のプラットフォームデプロイサービス料金」が **0.05 BNB** であること、ネットワークの手数料が別途かかることを確認します。「トークンを作成」をクリックし、ウォレットでネットワーク、プラットフォーム料金、ガス代を確認して承認し、オンチェーン完了を待ちます。
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
 
 ### 5. デプロイ完了後
 

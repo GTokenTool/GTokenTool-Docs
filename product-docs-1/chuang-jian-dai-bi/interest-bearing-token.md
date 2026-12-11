@@ -22,15 +22,15 @@ description: "보유자 이자(복리) 토큰: 보유 잔액이 일일 이율로
 
 발행 페이지 [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56)을 열고 상단 네트워크 메뉴에서 네트워크를 선택합니다. 오른쪽 위의 '지갑 연결'을 누르고 **Injected**(MetaMask 같은 브라우저 확장 지갑)를 선택합니다.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. 보유자 이자 선택 및 기본 정보 입력
 
 '토큰 유형 선택'에서 **보유자 이자(복리) 토큰**을 누르고 토큰 이름, 심볼, 소수점, 총 발행량, 마케팅 지갑 주소를 입력합니다.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>보유자 이자 선택 및 기본 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>보유자 이자 선택 및 기본 정보 입력</p></figcaption></figure>
 
 ### 3. 복리와 수수료 설정
 
@@ -38,13 +38,13 @@ description: "보유자 이자(복리) 토큰: 보유 잔액이 일일 이율로
 
 이어서 필요에 따라 매수·매도세와 마케팅 환류 등의 파라미터를 설정합니다. 복리형 토큰은 거래 로직이 더 복잡해 Gas도 표준 토큰보다 높습니다.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>복리 파라미터와 수수료 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>복리 파라미터와 수수료 설정</p></figcaption></figure>
 
 ### 4. 요금 확인 후 배포
 
 '이번 플랫폼 배포 서비스 요금'이 **0.05 BNB**인지 확인합니다. 지갑 네트워크 수수료는 별도입니다. '토큰 생성'을 누르고 지갑에서 네트워크, 플랫폼 요금, Gas를 확인해 거래를 승인한 뒤 온체인 반영을 기다립니다.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
 
 ### 5. 배포 완료 후
 

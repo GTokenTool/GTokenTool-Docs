@@ -28,9 +28,9 @@ Apri la [pagina di creazione](https://www.gtokentool.com/tokenfactory?chainId=56
 
 Clicca "Connetti portafoglio" in alto a destra, nella finestra scegli **Injected** (portafoglio come estensione del browser, MetaMask per esempio) e controlla che la rete del portafoglio sia la stessa della pagina.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli il token standard e compila i dati
 
@@ -42,7 +42,7 @@ In "Scegli il tipo di token" clicca **Token standard** e compila i dati di base:
 * **Offerta totale**: la quantità coniata in un'unica soluzione all'indirizzo del proprietario al momento del deploy.
 * **Indirizzo del proprietario**: di default il portafoglio connesso, ma puoi indicarne un altro.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Compila i dati del token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Compila i dati del token</p></figcaption></figure>
 
 ### 3. Controlla i costi e fai il deploy
 
@@ -53,7 +53,7 @@ Scorri fino alla sezione "Deploy":
 
 Clicca "Crea token", controlla nel portafoglio rete, commissione della piattaforma e gas, poi conferma e aspetta che la transazione vada on-chain. Se il portafoglio non è ancora connesso, il pulsante ti invita a connetterlo.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
 
 ### 4. Dopo il deploy
 

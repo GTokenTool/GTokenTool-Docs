@@ -18,13 +18,13 @@ Gợi ý: hãy cài tiện ích MetaMask trước, hướng dẫn: [https://docs
 
 Mở [Công cụ địa chỉ vanity hợp đồng](https://gtokentool.com/tool/vanity?chainId=56), kết nối ví và xác nhận mạng.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Kết nối ví rồi vào công cụ địa chỉ vanity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Kết nối ví rồi vào công cụ địa chỉ vanity</p></figcaption></figure>
 
 ### 2. Đặt tiền tố/hậu tố và quét
 
 Điền tiền tố hoặc hậu tố địa chỉ mong muốn, nhấp bắt đầu quét; quét tính cục bộ, không thu phí.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Sao chép Bytecode để triển khai
 

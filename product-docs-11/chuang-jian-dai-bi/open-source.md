@@ -14,7 +14,7 @@ description: Come pubblicare il codice del contratto su un block explorer. Rifer
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Entra nella chain Core per verificare il codice e pubblicarlo come open source.
 

@@ -28,9 +28,9 @@ description: "표준 토큰 생성 흐름: 네트워크 선택, 지갑 연결, �
 
 오른쪽 위의 '지갑 연결'을 누르고 팝업에서 **Injected**(MetaMask 같은 브라우저 확장 지갑)를 선택한 뒤 지갑의 현재 네트워크가 페이지와 같은지 확인합니다.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. 표준 토큰 선택 및 정보 입력
 
@@ -42,7 +42,7 @@ description: "표준 토큰 생성 흐름: 네트워크 선택, 지갑 연결, �
 * **총 발행량**: 배포 시 소유자 주소로 한 번에 발행되는 수량.
 * **소유자 주소**: 기본값은 현재 연결된 지갑이며 다른 주소를 입력할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>토큰 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>토큰 정보 입력</p></figcaption></figure>
 
 ### 3. 요금 확인 후 배포
 
@@ -53,7 +53,7 @@ description: "표준 토큰 생성 흐름: 네트워크 선택, 지갑 연결, �
 
 '토큰 생성'을 누르고 지갑에서 네트워크, 플랫폼 요금, Gas를 확인한 뒤 거래를 승인하고 온체인 반영을 기다립니다. 아직 지갑을 연결하지 않았다면 버튼 위치에 먼저 연결하라는 안내가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
 
 ### 4. 배포 완료 후
 

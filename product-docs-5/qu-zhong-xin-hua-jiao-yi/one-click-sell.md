@@ -35,7 +35,7 @@ Escolher a DEX errada faz a cotação não carregar.
 
 Abra [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) e confirme se a rede no canto superior direito é a **BNB Chain**. A página não precisa de carteira conectada.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
 
 Em “Escolha da DEX”, clique na opção certa: FOUR.MEME, SWAP (V2) ou SWAP (V3).
 

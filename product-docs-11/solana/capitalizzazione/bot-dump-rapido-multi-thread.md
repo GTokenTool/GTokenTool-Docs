@@ -1,5 +1,4 @@
 ---
-icon: robot
 ---
 
 # Bot dump rapido multi-thread

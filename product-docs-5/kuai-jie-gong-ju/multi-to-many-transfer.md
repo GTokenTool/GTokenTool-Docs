@@ -25,7 +25,7 @@ Abra a página e confirme se a rede no canto superior direito é a BNB Chain (vo
 
 Ao sair do campo, as duplicatas são removidas automaticamente e a página mostra “Carteiras de origem: N / Endereços de destino: N”; os dois números precisam bater para seguir.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Preencha as chaves privadas e os endereços por linha e clique em “Avançar” (as chaves aparecem borradas na imagem)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Preencha as chaves privadas e os endereços por linha e clique em “Avançar” (as chaves aparecem borradas na imagem)</p></figcaption></figure>
 
 ### 2. Escolha o modo de valor e o intervalo entre envios
 
@@ -36,7 +36,7 @@ Clique em “Avançar” para ir à página de confirmação. Os quatro números
 
 A tabela lista, par por par, “carteira de origem / saldo / endereço de destino / quantidade”. Nos pares em que o saldo não cobre transferência, taxa e Gas, a quantidade fica em vermelho e a página explica o motivo abaixo; o ícone de atualizar ao lado de “Saldo” relê os valores.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Página de confirmação: modo de valor, intervalo e conferência par por par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Página de confirmação: modo de valor, intervalo e conferência par por par</p></figcaption></figure>
 
 ### 3. Confira a taxa e envie
 
@@ -44,7 +44,7 @@ No rodapé aparece a taxa da rede atual — por exemplo, na BNB Chain, “Taxa: 
 
 No envio, a chave privada de cada carteira de origem assina localmente e a transação é transmitida na hora, sem precisar confirmar uma a uma na carteira do navegador. No meio do processo dá para clicar em “Parar”, que interrompe apenas os pares seguintes; pares que falharam podem ser repetidos individualmente, e o resultado pode ser exportado em CSV para conciliação.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>A taxa por par fica no rodapé; confira de novo antes de enviar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>A taxa por par fica no rodapé; confira de novo antes de enviar</p></figcaption></figure>
 
 ## Resultado e cuidados
 
