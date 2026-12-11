@@ -21,7 +21,7 @@ What sets V3 apart from V2 is that **one pair can exist at several fee tiers** (
 
 Go to `https://www.gtokentool.com/FourSell?chainId=56` and check that the network in the top-right corner is **BNB Chain**. There is no wallet connection on this page.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page; check that the top right says BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Sell All page: BNB Chain in the top right, with Token address, Slippage, and the DEX buttons</p></figcaption></figure>
 
 ### 2. Enter the token address and select SWAP(V3)
 
