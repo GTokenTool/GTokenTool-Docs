@@ -73,13 +73,13 @@ Scroll further for:
 * **Open source**: [Visit the GitHub repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **Video tutorials**: [Subscribe on YouTube](https://www.youtube.com/@GTokenTool)
 
-<figure><img src="../../.gitbook/assets/nl-LlCZJkgXoyPH1LfETxDA-image.png" alt=""><figcaption><p>选择正确网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>选择正确网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/nl-HBu0ZGgKlYkPCPsZ84wy-image.png" alt=""><figcaption><p>输入代币，点击分析</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>输入代币，点击分析</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/nl-bLU0LcSVen0BuvOmN62x-image.png" alt=""><figcaption><p>基本信息与风险分析</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>基本信息与风险分析</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/nl-XuihcAQXAieA62aetTFs-image.png" alt=""><figcaption><p>流动性池与持币分布</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>流动性池与持币分布</p></figcaption></figure>
 
 ## GTokenTool verbinden
 

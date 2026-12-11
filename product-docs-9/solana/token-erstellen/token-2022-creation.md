@@ -138,27 +138,27 @@ Or go to the SOL blockchain browser ([https://solscan.io](https://solscan.io)) t
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>选择钱包并连接主网</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>选择钱包并连接主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-basic-info.png" alt=""><figcaption><p>填写代币信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-GeidbCO7Bf1eQAE398mK-image.png" alt=""><figcaption><p>参数参考</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (500).png" alt=""><figcaption><p>参数参考</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-B3pKd7StXeTCtzdMzvi7-image.png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate.png" alt=""><figcaption><p>转账费率设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-contacts.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate-off.png" alt=""><figcaption><p>添加联系方式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/05-advanced.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-advanced-settings.png" alt=""><figcaption><p>高级设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/04-vanity.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>靓号合约生成</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-vyHAXFVZHdtNPOq6iwE9-image.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-authority.png" alt=""><figcaption><p>权限设置</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-0iaYYcOvutMJpzCQPk9q-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (373).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-RQwc2dOOCDtdpyL4EBvu-image.png" alt=""><figcaption><p>合约地址显示以及哈希显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (375).png" alt=""><figcaption><p>合约地址显示以及哈希显示</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/de-P0mCujs9vTUFuOx0e21t-snip.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-02-03.png" alt=""><figcaption><p>区块链浏览器代币信息显示</p></figcaption></figure>
 
 ## GTokenTool kontaktieren
 
