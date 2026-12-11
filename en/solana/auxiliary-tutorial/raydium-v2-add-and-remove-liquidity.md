@@ -41,13 +41,13 @@ Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.
 
 1. Find your position under Liquidity / Portfolio on Raydium.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption><p>My Portfolio, where your positions are listed under the Liquidity tab</p></figcaption></figure>
 
 2. Choose remove, enter the LP amount or percentage (MAX takes all), and confirm in your wallet.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption><p>A standard pool page, with the My Position card on the right</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption><p>Set the percentage on the Remove Liquidity tab</p></figcaption></figure>
 
 You can also use GTokenTool's [remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/remove) tool (service fee **0.005 SOL**).
 
