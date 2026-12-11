@@ -18,7 +18,7 @@ Testnet TON is only for testing token creation, batch transfers and other operat
 
 Go to the faucet bot at [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) and click **Send message**.
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption><p>The Testgiver TON Bot page with the START BOT button</p></figcaption></figure>
 
 ### 2. Click Start in Telegram
 
