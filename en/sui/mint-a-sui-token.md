@@ -26,7 +26,7 @@ Token management: [https://sui.gtokentool.com/en/Token/management](https://sui.g
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and use Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Check Mainnet in the top right, then click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
 
 ### 2. Search for or select a token
 
@@ -38,7 +38,7 @@ Enter the token address under **Search token** and click **Search**, or just cli
 
 With the token selected, click the **Mint token** tab at the top. In the editor, enter one `address,amount` pair per line, or click **Upload file** to import them. **Auto-fill amount** fills the same amount for every address.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Token management actions"><figcaption><p>Token management: action area for the selected tab</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Token management actions"><figcaption><p>Mint Token tab in Token management</p></figcaption></figure>
 
 ### 4. Click Mint and confirm in your wallet
 

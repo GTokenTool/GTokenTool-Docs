@@ -26,7 +26,7 @@ Token management: [https://sui.gtokentool.com/en/Token/management](https://sui.g
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and use Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Check Mainnet in the top right, then click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
 
 ### 2. Search for or select a token
 
@@ -38,7 +38,7 @@ Enter the token address under **Search token** and click **Search**, or just cli
 
 Click the **Burn token** tab at the top and enter how many tokens to destroy under **Amount**.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Token management actions"><figcaption><p>Token management: action area for the selected tab</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Token management actions"><figcaption><p>Burn Token tab in Token management</p></figcaption></figure>
 
 ### 4. Click Burn and confirm in your wallet
 
