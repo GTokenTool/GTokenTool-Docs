@@ -28,7 +28,7 @@ Open the Chrome Web Store, search for `Sui Wallet` or `Slush`, pick the official
 
 Once installed, open the wallet from the extensions bar in the top right of the browser:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Slush wallet welcome screen"><figcaption><p>Slush (formerly Sui Wallet) welcome screen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Slush wallet welcome screen"><figcaption><p>Slush (formerly Sui Wallet) welcome screen</p></figcaption></figure>
 
 ### 2. Create or import an account
 
@@ -39,7 +39,7 @@ Click `Get started`. You can sign in with a phone number or email, or click `Ski
 * **Private key**: import an existing account with its private key
 * **Ledger**: connect a hardware wallet
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Choose how to create the account"><figcaption><p>Choose how to create the account: social login / 12-word phrase / private key / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Choose how to create the account"><figcaption><p>Choose how you would like to add an account: social login or Ledger</p></figcaption></figure>
 
 ### 3. Back up the recovery phrase and set a password
 
@@ -73,9 +73,9 @@ The official wallet is now branded **Slush** (formerly Sui Wallet):
 * Account creation on mobile works the same as the extension: choose "Passphrase" to create or import a 12-word account (social login and private key import also work), save the recovery phrase, and set a password.
 * Developers switch Mainnet / Testnet / Devnet under "Profile → Network" and get test SUI from the official Sui faucet: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Slush mobile welcome screen"><figcaption><p>Slush mobile: welcome screen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Slush mobile welcome screen"><figcaption><p>Slush mobile: welcome screen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush mobile account creation"><figcaption><p>Slush mobile: choose how to create the account</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Slush mobile account creation"><figcaption><p>Slush mobile: choose how to create the account</p></figcaption></figure>
 
 ## Results and notes
 
