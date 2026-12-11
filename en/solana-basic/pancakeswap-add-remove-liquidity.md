@@ -70,7 +70,7 @@ After both approvals go through, click **Add** and confirm in your wallet. The p
 
 Find your position on the liquidity page and click **Manage this pair**.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Managing the position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Opening the position expands its manage actions</p></figcaption></figure>
 
 Click **Remove**.
 
@@ -82,13 +82,13 @@ Choose how much to withdraw: 50% pulls half, `Max` pulls 100%.
 
 Click approve and confirm in your wallet.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Approve</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Click Enable to approve the LP token</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Confirm in your wallet</p></figcaption></figure>
 
 Click **Remove** again and confirm each transaction; the liquidity comes out. The position disappears from the liquidity page once it settles.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Confirming the removal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>The You will receive summary before Confirm</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Waiting for the transaction</p></figcaption></figure>
 

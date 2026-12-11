@@ -41,23 +41,23 @@ The first time you provide liquidity for a token you need to approve it. With US
 
 Click **Add** again to confirm and wait for the transaction to land. The position then shows on the pools page.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Confirming the liquidity deposit</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Reviewing the deposit before Create</p></figcaption></figure>
 
 ### 6. Check the position receipt
 
 Click **In range** to see the NFT that represents the position. It shows the pair, fee tier, ID, and price range.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>The V3 position NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>The position NFT with its ID and tick range</p></figcaption></figure>
 
 ### 7. Remove liquidity
 
 On the pools page, click **Remove Liquidity** and enter the amount to withdraw. To pull everything, click `Max`, then click **Remove**.
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Removing liquidity</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Setting the withdrawal amount to 100%</p></figcaption></figure>
 
 Confirm again and wait for the transaction. The position NFT stays in your wallet after the withdrawal, but Uniswap marks it as Inactive.
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Confirming the removal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Confirming the removal</p></figcaption></figure>
 
 ## Results and notes
 
