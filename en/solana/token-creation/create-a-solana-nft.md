@@ -28,13 +28,13 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. The screenshot uses testnet; use Main for a real NFT.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Connecting a wallet and choosing Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connect a wallet with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Choose NFT mode and enter the NFT details
 
 Choose **NFT** in Token mode and the page switches to the NFT fields. Upload the NFT image, then fill in the details:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Choosing NFT mode</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Choose NFT under Select Token Type</p></figcaption></figure>
 
 **NFT name**: the name of the NFT, up to 32 characters.
 
@@ -46,7 +46,7 @@ Choose **NFT** in Token mode and the page switches to the NFT fields. Upload the
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Add Social Links opens the website, Telegram, Twitter and Discord fields</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -60,7 +60,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 
 Switch on Advanced options to decide which authorities to revoke at creation:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Authority settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Advanced Options holds Revoke Update, Revoke Freeze and Revoke Mint</p></figcaption></figure>
 
 * **Revoke update authority**: the NFT's metadata (name, symbol, image, and so on) can no longer be changed.
 * **Revoke freeze authority**: you can no longer freeze tokens in holder wallets.
@@ -70,7 +70,7 @@ Switch on Advanced options to decide which authorities to revoke at creation:
 
 Check all the details, then click **Confirm**. Your wallet asks you to approve the transaction. Approve it and pay the fee to finish.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Wallet confirmation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Confirm sends the creation transaction and shows the 0.05 SOL fee</p></figcaption></figure>
 
 ### 6. Check the NFT details
 
