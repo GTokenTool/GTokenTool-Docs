@@ -22,19 +22,19 @@ Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.
 
 1. Open the Meteora app at [https://app.meteora.ag](https://app.meteora.ag) (follow the site navigation for the pool types). Find Create Pool:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption><p>Create in the Meteora top navigation, next to Discover and Exchange</p></figcaption></figure>
 
 2. Choose Create Pool and pick the pool type that fits your project: volatile, stable, and so on. Some meme presets lock liquidity permanently, so read the description carefully.
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption><p>Pick DLMM or DAMM V2, then Standard Pool</p></figcaption></figure>
 
 3. Select Base (your token) and Quote (SOL/USDC and so on), then enter the initial amounts, which set the price.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption><p>Base Token, Quote Token, and the initial amounts on the DAMM v2 Standard Pool form</p></figcaption></figure>
 
 4. Confirm in your wallet and you land on the pool page, where you can manage it with Deposit, Withdraw, and Swap.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption><p>The pool page with the Create Position and Swap tabs</p></figcaption></figure>
 
 ### Remove the pool
 
