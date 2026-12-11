@@ -22,13 +22,13 @@ Open: [https://sol.gtokentool.com/en/pump/pumpMakerBuyers](https://sol.gtokentoo
 
 The page title is **New wallet buy**. Confirm **Solana Mainnet** in the top bar; **Connect** shows while you are disconnected. **Send back to main wallet** is on by default.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/1Ccixdw5hMX4orVoRS6E/pump-makers-01-full.png" alt="New wallet buy page, wallet not connected, collect switched on"><figcaption><p>Full page before connecting: token to buy, funding wallet, buy parameters, and execution parameters; Send back to main wallet is on by default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-makers-01-full.png" alt="New wallet buy page, wallet not connected, collect switched on"><figcaption><p>Full page before connecting: buy token, wallet, buy settings, and execution; the transfer switch is on by default</p></figcaption></figure>
 
 ### 2. Choose the token and DEX
 
 Under **01 Token to buy**, enter the token at the "Select or enter a token address" placeholder. DEX defaults to **Pump** (this guide does not change the dropdown).
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/Xg3KnKFY9ZJkZZjoIzR3/pump-makers-02-token-dex.png" alt="Empty token and DEX form"><figcaption><p>Select or enter the address under token to buy; DEX shows as Pump</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-makers-02-token-dex.png" alt="Empty token and DEX form"><figcaption><p>Select or enter the address under Buy Token; the DEX shows as Pump</p></figcaption></figure>
 
 ### 3. Enter the funding wallet private key
 
@@ -38,7 +38,7 @@ Under **02 Wallet**, paste the funding wallet private key into the **Private key
 Only enter private keys on the official page, and never send them to anyone or paste them into a chat. After entering one, refresh the balance before you continue.
 {% endhint %}
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/RW0jSBOJIGEu82kclPK5/pump-makers-03-payer-empty.png" alt="Empty funding wallet private key input"><figcaption><p>Enter the funding wallet under Private key; the address and balances show -- until you do</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-makers-03-payer-empty.png" alt="Empty funding wallet private key input"><figcaption><p>Enter the funding wallet under Private key; the wallet address and balances show -- until you do</p></figcaption></figure>
 
 ### 4. Set the buy parameters and the tip
 
@@ -55,7 +55,7 @@ Under **04 Execution parameters**, the unclicked button reads **Start**. The not
 
 The on-page guide adds: a service fee of 0.001 SOL per new wallet, and a balance pre-check of "count × (0.009 or 0.006 funding buffer + buy amount + tip + service fee + 0.000005), plus ATA rent when collecting is on".
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/XrN2pcl9Ea4glDyIeKJi/pump-makers-04-params.png" alt="Buy parameters, Start button, and fee"><figcaption><p>Set the number of addresses, the amount, the collect switch, and the bribe tip; check the note next to Start and the 0.001 SOL fee</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-makers-04-params.png" alt="Buy parameters, Start button, and fee"><figcaption><p>Set the buyer wallets, the buy amount, the transfer switch, and the bribe tip; check the note under Start and the 0.001 SOL fee</p></figcaption></figure>
 
 ## Results and notes
 
