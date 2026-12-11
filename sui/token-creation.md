@@ -60,13 +60,7 @@ GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与�
 
 <figure><img src="../.gitbook/assets/token-step5.png" alt="发行按钮与费用"><figcaption><p>发行区：部署费用 10 SUI</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="钱包确认交易"><figcaption><p>在钱包中确认交易</p></figcaption></figure>
-
-签名成功后，页面会显示交易哈希，说明代币已经发行上链：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-47.png" alt="创建成功"><figcaption><p>发行成功，页面显示交易哈希</p></figcaption></figure>
-
-点击哈希可以在 [Sui 浏览器](https://suiscan.xyz/) 查看交易与代币信息：
+部署成功后，可以在 [Sui 浏览器](https://suiscan.xyz/) 查看交易与代币信息：
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan 中的代币页面</p></figcaption></figure>
 
