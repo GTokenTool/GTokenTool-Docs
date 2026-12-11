@@ -23,13 +23,13 @@ Open the auto-freeze page: [https://sol.gtokentool.com/en/market/autoFreeze](htt
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Auto-freeze page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the auto-freeze page, connect a wallet, and confirm the network is Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Auto Freeze page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the Auto Freeze page, click Connect, and confirm the network is Solana Mainnet</p></figcaption></figure>
 
 ### 2. Pick a monitoring mode
 
 Choose a mode in **Monitor settings**. The page defaults to **One-to-many**, described as picking a single wallet that then watches every selected token. **Multi-sender** maps wallets to tokens, wallet 1 to token 1 and so on. Choose one-to-many when every token shares one signing wallet, and multi-sender when each token needs its own wallet.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Monitor settings: one-to-many, auto-freeze, auto-attach monitoring, advanced settings"><figcaption><p>One-to-many is the default. Auto-freeze and auto-attach monitoring are off by default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Monitoring settings: one-to-many, auto-freeze, auto-attach monitoring, advanced settings"><figcaption><p>One-to-many is the default; Auto Freeze and Auto Setup Monitoring are both off</p></figcaption></figure>
 
 ### 3. Turn on auto-freeze and auto-attach monitoring as needed
 
@@ -45,19 +45,19 @@ Auto-freeze and Telegram alerts are two separate switches: turn on either one, o
 
 **Telegram notifications:** off by default on this page. Once it is on, **Group ID** appears with the placeholder "Enter your Telegram group ID". To get the group ID and add the alert bot, see [Set up auto-freeze alerts](set-up-auto-freeze-alerts.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram notifications and group ID once expanded"><figcaption><p>Telegram notifications is off by default on this page; switch it on and enter the group ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram alerts switched on, with the Group ID field"><figcaption><p>Telegram alerts is off by default on this page; switch it on and enter the group ID</p></figcaption></figure>
 
 **Trigger conditions:** everything triggers by default. **Filter by buy order size** is off by default. Turning it on reveals **SOL buy amount ≥** and **TOKEN buy amount ≥**, with the placeholder "leave it empty to skip this condition". There is no USDC field here.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Filter by buy order size: SOL buy amount and TOKEN buy amount"><figcaption><p>With filter by buy order size on, set conditions on the SOL buy amount or the TOKEN buy amount</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Order-size filter on, with the SOL order size and TOKEN order size fields"><figcaption><p>With Order-size filter on, set the SOL order size or the TOKEN order size, or leave a field blank</p></figcaption></figure>
 
 **Freeze allowlist:** addresses on the allowlist are never frozen. Turn it on and enter one wallet address per line.
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Freeze allowlist, placeholder for one wallet address per line"><figcaption><p>Freeze allowlist: one wallet address per line</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Freeze Whitelist switched on, with one wallet address per line"><figcaption><p>Freeze Whitelist takes one wallet address per line</p></figcaption></figure>
 
 **DEX selection / Liquidity pool route:** the default is PumpFun Swap, and the dropdown currently offers Raydium CLMM and PumpFun Swap. At the same time, the page's **Notes** say: "It currently supports adding and tracking Raydium CLMM USDC liquidity pools. Make sure the tracking wallets hold enough SOL and tokens, and a little USDC." and "To top up the tokens, stop tracking first. If it won't stop, refresh the page." The dropdown includes PumpFun Swap while the notes only mention Raydium CLMM. Go by the pool you actually want to watch, pick the matching DEX on the page, and keep the notes in mind.
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="DEX selection dropdown: Raydium CLMM and PumpFun Swap"><figcaption><p>DEX selection currently offers Raydium CLMM and PumpFun Swap, with PumpFun Swap as the default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="DEX Selection dropdown: Raydium CLMM and pump.fun Swap"><figcaption><p>DEX Selection offers Raydium CLMM and pump.fun Swap, with pump.fun Swap as the default</p></figcaption></figure>
 
 ### 5. Add tokens to the queue
 
@@ -65,7 +65,7 @@ Auto-freeze and Telegram alerts are two separate switches: turn on either one, o
 
 Click **Add token** or **+ Add token** to open the **Add token monitor** window, the same one used on the copy-sell page: enter token addresses one per line, the deduplicated count shows at the bottom, and you can **Clear** or **Confirm**.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Add token monitor window"><figcaption><p>Add tokens to the queue, one address per line</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Add Token Monitoring window"><figcaption><p>Paste the token addresses into Add Token Monitoring, one address per line, then click Confirm</p></figcaption></figure>
 
 To top up the tokens, stop tracking first. If it won't stop, refresh the page.
 
@@ -75,7 +75,7 @@ In **Freeze wallets**, click **Import wallet**. You can also use **Refresh walle
 
 In one-to-many mode every selected token shares one signing wallet. In multi-sender mode wallet 1 maps to token 1, the number of wallets you select cannot exceed the number of tokens, and removing a token automatically deselects any wallet over the limit.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Freeze wallets, empty state"><figcaption><p>Import freeze wallets. The list is empty until you do</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Freeze execution wallets, empty state"><figcaption><p>Freeze execution wallets stays empty until you click Import Wallet</p></figcaption></figure>
 
 ### 7. Click **Run selected** and keep the page open
 
@@ -83,7 +83,7 @@ Select the tokens to watch and their wallets, check the monitoring rules, then c
 
 With no events yet, the execution log says you can view caught buy orders and results once it starts. Use **Clear log** to wipe the records. Below the log the page shows "Fee: 5%".
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="Token queue and execution log, 5% fee"><figcaption><p>Click Run selected in the token queue and follow results in the execution log. The bottom shows the 5% fee</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="Token queue with three tokens and an empty execution log, 5% fee"><figcaption><p>Click Run Selected in the token queue and follow results in the execution log; Fee: 5% sits at the bottom</p></figcaption></figure>
 
 If Telegram notifications are on, alerts also arrive in the group. The screenshot below only shows the message format; it is not the result of these steps.
 

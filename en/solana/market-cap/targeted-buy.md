@@ -20,9 +20,9 @@ Targeted buy purchases the token straight into the wallet addresses you enter, o
 
 Open the targeted buy page: [https://sol.gtokentool.com/en/market/buyToDesignatedAddress](https://sol.gtokentool.com/en/market/buyToDesignatedAddress)
 
-Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
+Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to English. All screenshots in this guide show the page before a wallet is connected.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Targeted buy page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the targeted buy page, connect a wallet, and confirm the network is Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Buy Into Target Wallets page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the Buy Into Target Wallets page, click Connect, and confirm the network is Solana Mainnet</p></figcaption></figure>
 
 ### 2. Fill in the token to buy, and pick the pay token and DEX
 
@@ -34,9 +34,9 @@ Pay token options: native SOL (the default when the page opens), USDC, and USDT.
 
 The in-page notes state that slippage is fixed at 10% (1000 bps). There is no slippage input on this page.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Pay token and DEX selection, first half of the dropdown"><figcaption><p>Pay token defaults to SOL; DEX selection defaults to Raydium CLMM. The first half of the dropdown covers Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, and Pump website</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Payment token and DEX Selection, first half of the dropdown"><figcaption><p>Payment token opens on SOL; DEX Selection opens on Raydium CLMM, and the top of the list covers Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, and pump.fun</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Second half of the DEX selection dropdown"><figcaption><p>The second half adds PumpFun Swap, BoopFun, Moonit, Meteora (Believe), and Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Second half of the DEX Selection dropdown"><figcaption><p>The rest of the list adds pump.fun Swap, BoopFun, Moonit, Meteora (Believe), and Orca</p></figcaption></figure>
 
 ### 3. Import the funding wallet
 
@@ -46,23 +46,23 @@ Only ever enter your private key on the official page, and never send it to anyo
 
 The funding wallet pays everything: the 0.001 SOL service fee on each buy, network fees, and the rent when a receiving address doesn't have a token account yet.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Funding wallet: private key, not imported, load wallet"><figcaption><p>The funding wallet is imported with a private key. Before import it shows Not imported and Load wallet is disabled</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Funding wallet: private key, Not imported badge, Import and check"><figcaption><p>The funding wallet is imported with a private key; before import it shows Not imported and Import and check stays greyed out</p></figcaption></figure>
 
 ### 4. Enter the wallet addresses that will receive the token
 
 Under **03 Buy settings**, enter the receiving addresses in **Wallet addresses to receive the token**; the placeholder reads "One wallet address per line". Below it the page shows "One address per line · deduplicated count", starting at 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Wallet addresses to receive the token, empty state"><figcaption><p>One receiving address per line; the deduplicated count shows below</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Wallet addresses to buy the token into, empty state"><figcaption><p>One address per line; the deduplicated count shows underneath</p></figcaption></figure>
 
 ### 5. Set the buy amount
 
 By default **Buy amount · random** is off, and the single **Buy amount** field is 0.00001 SOL (a fixed value). Change it to what you actually need; don't keep the page default unless that is really all you want to buy.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Default fixed buy amount of 0.00001 SOL"><figcaption><p>Buy amount · random is off by default, and Buy amount is 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Default fixed Buy Amount of 0.00001 SOL"><figcaption><p>Buy Amount · Random is off by default, and Buy Amount opens at 0.00001 SOL</p></figcaption></figure>
 
 For a random amount, turn on **Buy amount · random** and fill in **Min** and **Max**. The in-page notes state that the random amount is drawn once, so every address in the run uses the same number; use a fixed amount when you need an exact size.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Min and max after turning on Buy amount · random"><figcaption><p>Turn on Buy amount · random, then set min and max</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Min and Max fields after turning on Buy Amount · Random"><figcaption><p>Turn on Buy Amount · Random, then set a Min and a Max</p></figcaption></figure>
 
 ### 6. Click **Start** and watch the execution log
 
@@ -70,7 +70,7 @@ Under **04 Execution settings**, the button reads **Start** when idle, with "Fee
 
 After you click **Start**, the addresses are bought one by one in order. The run stops automatically after the last address; the in-page notes state that you can also stop it midway. A failed row is recorded in the log and the run moves on to the next address. Keep the page open until the task finishes. This guide has no screenshots of run results.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Execution settings: Start, fee 0.001 SOL, empty execution log"><figcaption><p>Click Start. The fee is 0.001 SOL, and the execution log shows its explainer text while empty</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Execution: Start, Fee 0.001 SOL, empty Execution Log"><figcaption><p>Click Start; Fee shows 0.001 SOL, and the Execution Log shows its explainer text while empty</p></figcaption></figure>
 
 ## Results and notes
 
