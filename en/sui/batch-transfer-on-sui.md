@@ -26,7 +26,7 @@ Batch transfer: [https://sui.gtokentool.com/en/batchTool/batchTransfer/Token](ht
 
 Check that the network in the top right is **Mainnet**, then click **Connect wallet**. The **This module** panel on the right switches between the four modes; this one is one-to-many.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Confirm Mainnet in the top right and click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connect wallet in the top right"><figcaption><p>Main network and Connect in the top right</p></figcaption></figure>
 
 ### 2. Choose the token to send
 
