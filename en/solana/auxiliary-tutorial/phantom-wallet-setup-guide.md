@@ -16,11 +16,11 @@ It has also become the default wallet for most people working on Solana. If you 
 
 1. Open the Phantom download page at [https://phantom.app/download](https://phantom.app/download) and choose **Chrome**.
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption><p>Choose Chrome under Download for desktop</p></figcaption></figure>
 
 2. Click **Add to Chrome**.
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption><p>Click Add to Chrome on the Phantom listing</p></figcaption></figure>
 
 3. Chrome asks you to confirm. Click **Add extension**.
 
