@@ -21,7 +21,7 @@ The platform service fee is **2 TON per wallet operation**, with on-chain gas on
 
 Open the page: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Create liquidity"><figcaption><p>The create liquidity page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Create liquidity"><figcaption><p>The Create a pool page with the wallet, DEX and Liquidity parameters sections</p></figcaption></figure>
 
 ### 2. Prepare the wallet
 
@@ -30,13 +30,13 @@ Open the page: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokento
 
 Once imported, the page shows the wallet address and its TON balance.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Prepare the wallet"><figcaption><p>Connect a wallet, or import a private key or mnemonic below</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Prepare the wallet"><figcaption><p>Private key entered, with the Wallet address and TON balance filled in next to it</p></figcaption></figure>
 
 ### 3. Choose the DEX
 
 Check **STON.fi** under **DEX selection**. STON.fi is the only DEX supported right now; others are being added.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Choose the DEX"><figcaption><p>Red box: choose STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Choose the DEX"><figcaption><p>STON.fi selected under DEX, next to More DEXes coming soon</p></figcaption></figure>
 
 ### 4. Set Token A and Token B
 
@@ -46,7 +46,7 @@ Check **STON.fi** under **DEX selection**. STON.fi is the only DEX supported rig
 
 The ratio of that first deposit is the pool's starting price. Put in 100 TON and 10,000 tokens, for example, and the starting price is 1 TON = 100 tokens.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Set Token A and Token B"><figcaption><p>Red box: choose Token B, then enter the amounts for both sides</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Set Token A and Token B"><figcaption><p>Token B picked and both sides filled in, 10 TON against 1000 USD₮, with the Estimated starting price below them</p></figcaption></figure>
 
 ### 5. Check slippage and fees
 
