@@ -27,7 +27,7 @@ Open [https://sol.gtokentool.com/en/walletManagement/LiangHao](https://sol.gtoke
 
 Check the top right shows Chinese and **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Vanity address generator page"><figcaption><p>Vanity address generator (Base58, 58 characters)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Vanity address generator page"><figcaption><p>The Solana Vanity Wallet Generator page</p></figcaption></figure>
 
 ### 2. Set the prefix, suffix, and options
 
@@ -35,9 +35,9 @@ Check the top right shows Chinese and **Solana Mainnet**.
 * **Case sensitive**: off by default. Turn it on when exact capitalization matters.
 * **Threads**: 1 / 4 / 8 / 16, with 1 as the default. Raise it to search faster if the machine can handle it.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Prefix and suffix"><figcaption><p>Enter the vanity prefix and suffix</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Prefix and suffix"><figcaption><p>Prefix and Suffix filled in, with the example address</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Turning on case sensitivity"><figcaption><p>Set case sensitive to on</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Turning on case sensitivity"><figcaption><p>Case sensitive switched to Yes</p></figcaption></figure>
 
 {% hint style="warning" %}
 Don't use characters Base58 leaves out: `0`, `O`, `I`, `l`. A long custom string can run for a very long time without a hit.
@@ -47,7 +47,7 @@ Don't use characters Base58 leaves out: `0`, `O`, `I`, `l`. A long custom string
 
 Click **Generate**. The page shows how many it has produced, the speed, the difficulty, and the estimated time. **Save the private key immediately** when it hits, then import it into Phantom or another wallet. Click **Stop** to abort.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Generate and stop"><figcaption><p>Threads and the Generate / Stop buttons</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Generate and stop"><figcaption><p>The Threads row with the Generate and Stop buttons</p></figcaption></figure>
 
 {% hint style="danger" %}
 A private key is control of the assets. Back it up offline and don't screenshot it into a chat app; lose it and it's gone for good. A vanity address stands out, so guard it even more carefully.

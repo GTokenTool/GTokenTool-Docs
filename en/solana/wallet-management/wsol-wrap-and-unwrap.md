@@ -22,19 +22,19 @@ Open [https://sol.gtokentool.com/en/walletManagement/WSOL](https://sol.gtokentoo
 
 The default direction is **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL wrap form"><figcaption><p>Wrap direction: SOL on top, WSOL below</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="WSOL wrap form"><figcaption><p>SOL on top, WSOL below, the amount mirrored 1:1</p></figcaption></figure>
 
 ### 2. Enter an amount and confirm the wrap
 
 Enter an amount, or use **25% / 50% / 75% / MAX**. Once you've checked the rate is 1:1, click connect/confirm and sign in your wallet.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Confirm the wrap"><figcaption><p>1 SOL = 1 WSOL; sign after confirming</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Confirm the wrap"><figcaption><p>1 SOL = 1 WSOL, then Confirm and Limited-Time Free</p></figcaption></figure>
 
 ### 3. Switch to unwrap (WSOL → SOL)
 
 Click the swap arrow in the middle to switch to WSOL → SOL. The percentage buttons disappear, and the page keeps reminding you that WSOL to SOL only works for the full amount.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="WSOL unwrap direction"><figcaption><p>Switched to WSOL → SOL (full amount only)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="WSOL unwrap direction"><figcaption><p>Switched to WSOL on top, with the full-balance warning</p></figcaption></figure>
 
 {% hint style="warning" %}
 Unwrapping is all or nothing. If you only want to move part of your WSOL, handle it in another tool first, or wrap only as much as you need.
