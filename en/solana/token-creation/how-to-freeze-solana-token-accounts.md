@@ -22,7 +22,7 @@ Open the freeze account page: [https://sol.gtokentool.com/en/Token/management/ac
 
 Connect your wallet and select **Main** (mainnet) as the network node.
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Connect a wallet and select the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-connect.png" alt=""><figcaption><p>Freeze Account with Solana Mainnet selected and Connect in the header</p></figcaption></figure>
 
 ### 2. Choose single or bulk freeze and unfreeze
 
@@ -30,13 +30,13 @@ Two modes sit at the top of the page: **Freeze / unfreeze** handles one address 
 
 For a single account, click **Freeze / unfreeze**. Use it to freeze or unfreeze one holder wallet or token account. A frozen account can't receive the token or send it out.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Single freeze</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-single.png" alt=""><figcaption><p>Freeze / Thaw selected under the mode tabs</p></figcaption></figure>
 
 ### 3. Enter the address, then freeze or unfreeze
 
 Start with **Token address**. Once it loads, **Operation summary** on the right shows the freeze authority address and whether the connected wallet holds it (you can only continue when it reads that the current wallet holds the authority).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Enter the token address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-token.png" alt=""><figcaption><p>Token loaded, with the freeze authority check in Operation summary</p></figcaption></figure>
 
 Then work through the **Operation address** fields in order:
 
@@ -46,29 +46,29 @@ Then work through the **Operation address** fields in order:
 
 When the fields are filled, the operation summary on the right shows the token ticker, the target address's token balance and its freeze status. Check it, click the button on the right and confirm the transaction in your wallet.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Pick the address type, enter the address and pick the action</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-target.png" alt=""><figcaption><p>Holder Wallet Address, the target address and the Freeze action, with the summary on the right</p></figcaption></figure>
 
 ### 4. Bulk freeze and unfreeze
 
 To handle several addresses at once, click **Bulk freeze / unfreeze**. It filters holder addresses first, then freezes or unfreezes every selected account in one go.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Bulk freeze</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-batch.png" alt=""><figcaption><p>Batch Freeze / Thaw selected under the mode tabs</p></figcaption></figure>
 
 **① Enter the token address**: same as a single operation, start with the token address.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Enter the token address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-batch-token.png" alt=""><figcaption><p>Token address loaded in batch mode</p></figcaption></figure>
 
 **② Pick the address type and action**: the address type is **Holder wallet address** or **Holder account address**; the action is **Freeze** or **Unfreeze**.
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Pick the address type and the action</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-batch-action.png" alt=""><figcaption><p>Address Type and the Freeze action in batch mode</p></figcaption></figure>
 
 **③ Set filters (optional)**: fill in **Holdings value** (≥ how many SOL) and **Token balance** (≥ how much). Holdings value is converted into a token amount at the current price; if you fill both, any address meeting either condition is kept.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Holdings value and token balance are optional</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-filters.png" alt=""><figcaption><p>Holdings Value and Token Balance, with the white list below</p></figcaption></figure>
 
 **④ Add an allowlist (optional)**: one wallet address per line. Addresses on the allowlist are never frozen.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Allowlist (exclusions)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-freeze-allowlist.png" alt=""><figcaption><p>WhiteList holds the excluded wallets, one address per line</p></figcaption></figure>
 
 **⑤ Generate the freeze list**: click **Query holder wallet addresses** and the matching addresses go into the **blocklist**, with a count. Review the list entry by entry, submit the bulk operation and confirm the transaction in your wallet.
 
