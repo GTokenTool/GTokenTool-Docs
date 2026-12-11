@@ -1,0 +1,11 @@
+---
+description: コントラクトのバニティアドレス、トークンスナップショット、画像アップロード、所有権、コントラクト呼び出し、インスクリプション刻印、流動性の修復などのオンチェーンツール。
+---
+
+# ツール
+
+トークンを発行しなくても使えるオンチェーンツールをまとめています。コントラクトのバニティアドレス、トークンスナップショット、画像の一括アップロード、任意のコントラクトの読み取り／書き込み、文字列の calldata への書き込み、コントラクト所有権の移転・放棄、V2 プールのリザーブを目標値に調整する機能などです。ほとんどの操作は EVM ウォレット 1 つとガス代だけで完結します。
+
+各チュートリアルは「準備 → 操作手順 → 結果と注意点 → よくある質問」の順で構成しています。書き込みを伴うツールは署名前にシミュレーションを実行し、パラメータに誤りがあれば署名前に止めるため、無駄なガス代を払わずに済みます。
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-key">:key:</i></h3></td><td><strong>所有権ツール：コントラクト所有権の移転／放棄</strong></td><td>owner() を読み取り、新しいアドレスへ移転するか永久に放棄</td><td><a href="ownership.md">ownership.md</a></td></tr><tr><td><h3><i class="fa-square-terminal">:square-terminal:</i></h3></td><td><strong>コントラクト呼び出しツール：ABI を貼り付けて任意のコントラクトを読み書き</strong></td><td>ABI からメソッドを一覧表示し、N 回の反復実行にも対応</td><td><a href="call.md">call.md</a></td></tr><tr><td><h3><i class="fa-pen-nib">:pen-nib:</i></h3></td><td><strong>EVM インスクリプション刻印</strong></td><td>テキストや 16 進数を calldata に書き込み、複数ウォレットの一括処理に対応</td><td><a href="inscriber.md">inscriber.md</a></td></tr><tr><td><h3><i class="fa-fill-drip">:fill-drip:</i></h3></td><td><strong>流動性の修復</strong></td><td>目標リザーブを入力すると、コントラクトが差分だけ補充して LP をミント</td><td><a href="repair-liquidity.md">repair-liquidity.md</a></td></tr><tr><td><h3><i class="fa-cube">:cube:</i></h3></td><td><strong>コントラクトのバニティアドレスツール</strong></td><td>CREATE2 の salt を走査し、8888 のような並びを持つアドレスを生成</td><td><a href="../../kuai-jie-gong-ju/vanity-address-generator.md">../../kuai-jie-gong-ju/vanity-address-generator.md</a></td></tr><tr><td><h3><i class="fa-camera-viewfinder">:camera-viewfinder:</i></h3></td><td><strong>トークンスナップショット</strong></td><td>保有アドレスと残高を書き出し、絞り込んでからエクスポート</td><td><a href="../../kuai-jie-gong-ju/token-snapshot.md">../../kuai-jie-gong-ju/token-snapshot.md</a></td></tr><tr><td><h3><i class="fa-camera-viewfinder">:camera-viewfinder:</i></h3></td><td><strong>画像の一括アップロード</strong></td><td>画像をアップロードしてリンクを取得し、そのままコントラクトに記述可能</td><td><a href="../../kuai-jie-gong-ju/upload-images.md">../../kuai-jie-gong-ju/upload-images.md</a></td></tr></tbody></table>
