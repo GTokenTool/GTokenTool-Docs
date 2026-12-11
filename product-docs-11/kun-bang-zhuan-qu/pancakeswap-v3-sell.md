@@ -21,7 +21,7 @@ La differenza rispetto a V2 è che **la stessa coppia può avere più livelli di
 
 Vai su `https://www.gtokentool.com/FourSell?chainId=56` e verifica che in alto a destra la rete sia **BNB Chain**. La pagina non richiede la connessione del portafoglio.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e scegli SWAP(V3)
 

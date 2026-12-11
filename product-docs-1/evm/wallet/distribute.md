@@ -21,11 +21,11 @@ description: 여러 중계 지갑으로 나눠 무작위 간격으로 초기 자
 
 STEP 01에서 중계 수를 입력하고 '중계 1개 생성'을 누르거나 수량대로 생성합니다. 중계 지갑은 로컬에서 생성되므로 따로 준비할 필요가 없습니다.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: 중계 수 입력 및 중계 지갑 생성</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: 중계 수 입력 및 중계 지갑 생성</p></figcaption></figure>
 
 생성 후 페이지에 니모닉이 표시됩니다. 오프라인에 저장했는지 확인하고 '니모닉을 저장했습니다'를 체크한 뒤 다음으로 넘어갑니다.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>중계 지갑 생성 후 니모닉 저장</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-distribute-generated.png" alt=""><figcaption><p>중계 지갑 생성 후 니모닉 저장</p></figcaption></figure>
 
 ### 2. 송금
 

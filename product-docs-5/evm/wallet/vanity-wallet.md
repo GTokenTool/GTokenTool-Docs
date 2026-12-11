@@ -18,7 +18,7 @@ A carteira vanity gera chaves privadas sem parar, deriva o endereço e compara, 
 
 Abra a página e preencha “Sufixo” com os caracteres desejados; se quiser prefixo, preencha “Prefixo (opcional)”, sem o `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Preencha o prefixo / sufixo e comece a varredura</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-vanity-form.png" alt=""><figcaption><p>Preencha o prefixo / sufixo e comece a varredura</p></figcaption></figure>
 
 ### 2. Comece a varredura
 
@@ -28,7 +28,7 @@ Clique em `Iniciar varredura` e o navegador passa a gerar chaves privadas nesta 
 
 Quando um endereço com o prefixo/sufixo aparece, a varredura para e a página mostra endereço e chave privada. Clique em `Copiar chave privada` ou `Baixar backup` e guarde offline na hora.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Quando encontra, a página mostra endereço e chave privada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-vanity-result.png" alt=""><figcaption><p>Quando encontra, a página mostra endereço e chave privada</p></figcaption></figure>
 
 ## Resultado e cuidados
 

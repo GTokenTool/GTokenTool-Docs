@@ -21,11 +21,11 @@ description: 複数の中継ウォレットを使い、金額と間隔をラン�
 
 STEP 01 で中継数を入力し、「中継を 1 個生成」をクリックするか、数量を指定して生成します。中継ウォレットはローカルで生成されるため、別途用意する必要はありません。
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01：中継数を入力して中継ウォレットを生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01：中継数を入力して中継ウォレットを生成</p></figcaption></figure>
 
 生成後、ページにニーモニックが表示されます。オフラインで保存したことを確認し、「ニーモニックを保存しました」にチェックを入れて次へ進みます。
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>中継ウォレット生成後にニーモニックを保存</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-distribute-generated.png" alt=""><figcaption><p>中継ウォレット生成後にニーモニックを保存</p></figcaption></figure>
 
 ### 2. 送金
 

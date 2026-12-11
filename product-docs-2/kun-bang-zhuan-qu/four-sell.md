@@ -21,7 +21,7 @@ Vào `https://www.gtokentool.com/FourSell?chainId=56`, xác nhận mạng ở g�
 
 Trang này **không cần kết nối ví**: ví thêm bằng nhập khóa riêng hoặc tạo trực tiếp, khóa riêng chỉ dùng trên máy.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
 
 ### 2. Điền địa chỉ token và chọn FOUR.MEME
 

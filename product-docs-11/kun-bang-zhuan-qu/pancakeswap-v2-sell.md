@@ -23,7 +23,7 @@ Vai su `https://www.gtokentool.com/FourSell?chainId=56` e verifica che in alto a
 
 La pagina non richiede la connessione del portafoglio: i portafogli si aggiungono importando la chiave privata o generandoli.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Pagina di vendita con un clic: controlla BNB Chain in alto a destra</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e scegli SWAP(V2)
 

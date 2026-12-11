@@ -18,7 +18,7 @@ description: 브라우저 로컬에서 개인키를 스캔해 끝자리가 8888�
 
 페이지를 열고 '접미사'에 원하는 문자를 입력합니다. 접두사가 필요하면 '접두사(선택)'에 입력하며 `0x`는 포함하지 않습니다.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>접두사 / 접미사 입력 후 스캔 시작</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-vanity-form.png" alt=""><figcaption><p>접두사 / 접미사 입력 후 스캔 시작</p></figcaption></figure>
 
 ### 2. 스캔 시작
 
@@ -28,7 +28,7 @@ description: 브라우저 로컬에서 개인키를 스캔해 끝자리가 8888�
 
 조건에 맞는 주소에 접두사/접미사가 붙으면 멈추고 페이지에 주소와 개인키가 표시됩니다. `개인키 복사`나 `백업 다운로드`를 눌러 즉시 오프라인으로 저장하세요.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>조건에 맞으면 주소와 개인키 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-vanity-result.png" alt=""><figcaption><p>조건에 맞으면 주소와 개인키 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

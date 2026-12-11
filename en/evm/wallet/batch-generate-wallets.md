@@ -19,13 +19,13 @@ Batch wallet generation gives you a batch of brand-new addresses in one run. Eac
 
 Open the page and enter a number in **Generate amount** on the Batch-generate wallets card. The field only accepts whole numbers, 1 or more. If it is empty or set to 0, a red message appears and **Generate** is blocked.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Enter the number of wallets; before you generate, **Copy all** and **Download private key table** are greyed out</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-form.png" alt=""><figcaption><p>Enter the number of wallets; before you generate, **Copy all** and **Download private key table** are greyed out</p></figcaption></figure>
 
 ### 2. Generate, then take the addresses and private keys
 
 Click **Generate** and your browser creates that many wallets locally. Each row shows an address and its private key, with **Copy private key** on the right. The keys never touch a server, so the speed depends only on your device.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Results: one wallet per row, address on top and private key below (keys are redacted in this screenshot)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-result.png" alt=""><figcaption><p>Results: one wallet per row, address on top and private key below (keys are redacted in this screenshot)</p></figcaption></figure>
 
 ### 3. Export a backup
 
@@ -36,11 +36,11 @@ Export right away. There are two ways:
 
 A toast confirms the copy or the download. The results live only in the current page: refresh it or close it and the list is gone, so export first and do everything else after.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>The toast after you click **Copy all**</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-copy-toast.png" alt=""><figcaption><p>The toast after you click **Copy all**</p></figcaption></figure>
 
 There is also a security note at the bottom of the page making the same point: keys are generated locally and never uploaded, but a key kept on this device is a key exposed on this device.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Security note at the bottom of the page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-gen-security.png" alt=""><figcaption><p>Security note at the bottom of the page</p></figcaption></figure>
 
 ## Results and notes
 

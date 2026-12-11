@@ -21,11 +21,11 @@ Tre passaggi: generi i portafogli di passaggio → invii i fondi → controlli l
 
 Nel passaggio 01 indica quanti passaggi intermedi servono e clicca "Genera 1 passaggio" o genera in base alla quantità. I portafogli di passaggio vengono creati in locale, non serve prepararli prima.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>Passaggio 01: indica la quantità e genera i portafogli di passaggio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-distribute-step1.png" alt=""><figcaption><p>Passaggio 01: indica la quantità e genera i portafogli di passaggio</p></figcaption></figure>
 
 Dopo la generazione la pagina mostra la frase di recupero. Verifica di averla salvata offline, spunta "Ho salvato la frase di recupero" e passa al punto successivo.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Salva la frase di recupero dopo aver generato i portafogli di passaggio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-wallet-distribute-generated.png" alt=""><figcaption><p>Salva la frase di recupero dopo aver generato i portafogli di passaggio</p></figcaption></figure>
 
 ### 2. Invia i fondi
 

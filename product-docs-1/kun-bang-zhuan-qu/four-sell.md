@@ -21,7 +21,7 @@ description: '여러 주소에서 FOUR.MEME 내부 마켓 토큰을 동시에 �
 
 이 페이지는 **지갑 연결이 필요 없습니다**. 이후 지갑은 개인키 가져오기나 직접 생성으로 추가하며 개인키는 본인 기기에서만 사용됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 FOUR.MEME 선택
 

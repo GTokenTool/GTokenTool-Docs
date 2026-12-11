@@ -21,7 +21,7 @@ description: 複数アドレスから FOUR.MEME 内盤のトークンを同期�
 
 このページは**ウォレット接続が不要**です。以降のウォレットは秘密鍵のインポートまたは生成で追加し、秘密鍵は本機内でのみ使用します。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して FOUR.MEME を選択
 

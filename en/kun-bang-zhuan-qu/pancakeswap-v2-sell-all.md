@@ -23,7 +23,7 @@ Go to `https://www.gtokentool.com/FourSell?chainId=56` and check that the networ
 
 There is no wallet connection on this page. You add the wallets by importing private keys or generating them.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page; check that the top right says BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page; check that the top right says BNB Chain</p></figcaption></figure>
 
 ### 2. Enter the token address and select SWAP(V2)
 
