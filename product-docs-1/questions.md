@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: 토큰 발행 초보자를 위한 자주 묻는 질문을 기초 개념, 발행 실전, 상장과 유통, 주요 도구로 나눠 정리했습니다.
 ---
 
-# 신규 토큰 발행자를 위한 100문
+# 초보자를 위한 자주 묻는 질문
 
-{% hint style="info" %}
-현지화 스크린샷은 추후 추가됩니다. 서드파티 UI는 영어일 수 있으니 캡션에 표기하세요.
-{% endhint %}
+처음 토큰을 발행한다면 먼저 [기능 개요](functions.md)와 [표준 토큰](chuang-jian-dai-bi/standard-token.md)을 확인하세요. 아래는 단계별로 정리한 자주 묻는 질문이며, 각 글 상단에 해당 조작 튜토리얼을 연결해 두었습니다.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [기초 개념](questions/basics.md): 토큰 발행이란 무엇인지, 어떤 체인을 고를지, 코드가 필요한지
+- [발행 실전](questions/practice.md): 지갑 연결, 값 입력, 수수료 확인까지의 전체 흐름
+- [상장과 유통](questions/launch.md): 로고 등록, 풀 추가, 락업, 시가총액 운영
+- [주요 도구](questions/tools.md): 일괄 전송, 지갑 관리, 일상 운영 도구

@@ -1,0 +1,11 @@
+---
+description: "토큰 생성: 여러 EVM 체인과 7가지 토큰 유형 지원."
+---
+
+# 토큰 생성
+
+생성 페이지는 여러 EVM 체인과 7가지 토큰 유형을 지원합니다. 지원 체인, 체인별 요금, 체인을 넘나들며 쓸 수 있는 기능은 [멀티체인 지원](../../evm/start/duo-lian-zhi-chi.md)을, 유형별 메커니즘 차이와 선택 기준은 [토큰 유형 비교](../dai-bi-lei-xing.md)를 참고하세요.
+
+각 튜토리얼은 '준비 사항 → 진행 단계 → 결과와 주의사항 → 자주 묻는 질문' 순서로 작성되었으며, 단계와 입력 양식은 모든 EVM 네트워크에서 동일합니다. 메인 사이트에 연결되지 않은 체인은 [임의 체인 토큰 생성](../any-chain-token.md)을 사용하며, 바이트코드를 지갑에서 직접 배포합니다.
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-scale-balanced">:scale-balanced:</i></h3></td><td><strong>토큰 유형 비교</strong></td><td></td><td><a href="../dai-bi-lei-xing.md">../dai-bi-lei-xing.md</a></td></tr><tr><td><h3><i class="fa-coins">:coins:</i></h3></td><td><strong>표준 토큰</strong></td><td></td><td><a href="../standard-token.md">../standard-token.md</a></td></tr><tr><td><h3><i class="fa-circle-nodes">:circle-nodes:</i></h3></td><td><strong>임의 체인 토큰 생성</strong></td><td></td><td><a href="../any-chain-token.md">../any-chain-token.md</a></td></tr><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>블랙홀 배당 토큰</strong></td><td></td><td><a href="../black-hole-dividends.md">../black-hole-dividends.md</a></td></tr><tr><td><h3><i class="fa-bullhorn">:bullhorn:</i></h3></td><td><strong>마케팅 환류 토큰</strong></td><td></td><td><a href="../liquidity-generator-token.md">../liquidity-generator-token.md</a></td></tr><tr><td><h3><i class="fa-sack-dollar">:sack-dollar:</i></h3></td><td><strong>보유자 배당 토큰</strong></td><td></td><td><a href="../baby-token.md">../baby-token.md</a></td></tr><tr><td><h3><i class="fa-layer-group">:layer-group:</i></h3></td><td><strong>풀 추가(LP 배당 토큰)</strong></td><td></td><td><a href="../add-pool-lp-dividend-token.md">../add-pool-lp-dividend-token.md</a></td></tr><tr><td><h3><i class="fa-recycle">:recycle:</i></h3></td><td><strong>보유자 이자(복리) 토큰</strong></td><td></td><td><a href="../interest-bearing-token.md">../interest-bearing-token.md</a></td></tr><tr><td><h3><i class="fa-hexagon-vertical-nft">:hexagon-vertical-nft:</i></h3></td><td><strong>NFT 배당 + LP 배당 토큰</strong></td><td></td><td><a href="../nft-dividend-token.md">../nft-dividend-token.md</a></td></tr></tbody></table>
