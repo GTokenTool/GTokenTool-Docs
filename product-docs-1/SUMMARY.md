@@ -177,6 +177,25 @@
 * [룬](solana/rune/pre-sale-creation.md)
   * [Solana 프리세일 생성](solana/rune/pre-sale-creation.md)
 
+## Sui
+
+* [토큰 관리](sui/token-management/README.md)
+  * [Sui 토큰 생성](sui/token-creation.md)
+  * [Sui 토큰 민팅](sui/mint-token.md)
+  * [Sui 토큰 소각](sui/burn-token.md)
+  * [Sui 토큰 정보 업데이트](sui/update-token.md)
+  * [Sui 권한 포기](sui/revoke-authority.md)
+  * [Sui 차단 및 해제](sui/block-and-unblock.md)
+* [시가총액](sui/market-cap/README.md)
+  * [Sui 시가총액 봇](sui/sui-volume-bot.md)
+* [일괄 도구](sui/batch-tools/README.md)
+  * [Sui 일괄 전송](sui/batch-transfer.md)
+  * [Sui 일괄 수거](sui/batch-collection.md)
+  * [Sui 다대다 전송](sui/multi-to-multi-transfer.md)
+  * [Sui 중계 전송](sui/relay-transfer.md)
+* [지갑 관리](sui/wallet-management/README.md)
+  * [Sui 지갑 일괄 생성](sui/batch-generates-wallet-addresses.md)
+
 ## Legacy docs
 
 * [Solana (기존)](solana/undefined/README.md)
