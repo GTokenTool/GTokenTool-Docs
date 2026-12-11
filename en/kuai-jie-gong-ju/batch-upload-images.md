@@ -13,15 +13,15 @@ description: "Batch upload images: upload several images at once and get back li
 
 ### 1. Open the tool and pick your images
 
-Open [Batch upload images](https://gtokentool.com/tool/upload?chainId=56) and pick image files from your device. Common image formats are supported.
+Open [Batch upload images](https://gtokentool.com/tool/upload?chainId=56) and click `Choose files`, or drop the images into the box. Common image formats are supported.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>The batch image upload tool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>The batch image upload tool</p></figcaption></figure>
 
 ### 2. Upload and copy the links
 
-When the upload finishes you get links you can write straight into a contract. Copy them one by one as you need them.
+Click `Upload images` and wait for the job to finish. Every file comes back with a link and a CID; hit `Copy` on the ones you need and paste them straight into your contract.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Copy the image links once the upload finishes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Every uploaded file gets its own link and Copy button</p></figcaption></figure>
 
 ## Results and notes
 
@@ -33,7 +33,7 @@ When the upload finishes you get links you can write straight into a contract. C
 
 ### Q: How many can I upload at once?
 
-**A:** The platform caps it at 4 images.
+**A:** Pick several files at once; the tool uploads them in order and returns one link per file.
 
 ### Q: Does uploading cost anything?
 

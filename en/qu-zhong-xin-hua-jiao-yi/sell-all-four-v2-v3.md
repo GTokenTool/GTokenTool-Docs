@@ -17,7 +17,7 @@ Which option you pick depends on where the token's liquidity sits right now. The
 1. A computer or a phone.
 2. A BSC wallet ([MetaMask setup guide](../fu-zhu-xin-xi/install-metamask.md)).
 3. The address of the token you want to sell, and which DEX holds it: FOUR, V2, or V3.
-4. V2/V3 need the base asset; V3 also needs the fee tier (0.01% / 0.05% / 0.25% / 1%).
+4. V2/V3 need the quote token; V3 also needs the fee tier (0.01% / 0.05% / 0.25% / 1%).
 5. The private keys of the wallets holding the token, with about 0.001 BNB of gas left in each.
 6. Service fee: 0.008 BNB per address for 10 addresses or fewer; above 10, every address drops to 0.005 BNB. The first wallet pays it all.
 
@@ -35,22 +35,22 @@ The wrong DEX won't return a quote.
 
 Open [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) and check that the network in the top right is **BNB Chain**. The page needs no wallet connection.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page: check BNB Chain in the top right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>The sell-all page: check BNB Chain in the top right</p></figcaption></figure>
 
 Under DEX, click the matching option: FOUR.MEME, SWAP(V2), or SWAP(V3).
 
-### 3. Enter the token, base asset, and slippage
+### 3. Enter the token, quote token, and slippage
 
 * Enter the token contract address and check the name, ticker, and decimals.
-* For V2/V3, choose the base asset; for V3, also choose the fee tier.
+* For V2/V3, choose the quote token; for V3, also choose the fee tier.
 * Set slippage: the quote for each wallet's actual sell amount is discounted to give a minimum proceeds figure. Too tight and the sell fails easily; too loose and you may accept a poor price.
 
 ### 4. Import or generate wallets
 
-Click Generate wallet or Import wallet:
+Click Generate wallets or Import wallets:
 
-* **Generate wallet**: enter a count and generate. Wallets are encrypted and kept in your browser; export the private keys right away as a backup.
-* **Import wallet**: paste one private key per line.
+* **Generate wallets**: enter a count and generate. Wallets are encrypted and kept in your browser; export the private keys right away as a backup.
+* **Import wallets**: paste one private key per line.
 
 Keep at least 0.001 BNB in each wallet for gas.
 
@@ -58,15 +58,15 @@ Keep at least 0.001 BNB in each wallet for gas.
 
 In the Sell amount column, enter an amount for every wallet:
 
-* Same amount: type one figure under Uniform sell amount and click Apply to all.
+* Same amount: type one figure under Same sell amount for all and click Apply to all.
 * Selling everything: click Max on that row.
 * Every row needs a value; empty rows get called out by name.
 
-### 6. Click "Sell all"
+### 6. Click "Sell all at once"
 
 The page fetches quotes → fetches nonces → simulates the whole batch → signs locally → submits the bundle → waits for inclusion. If any transaction fails simulation, it stops before signing and spends nothing.
 
-On success, Status shows **On-chain**, and the page lists each wallet's approval, sell, and service fee; click Block explorer next to a hash to check it.
+On success, Status shows **Confirmed**, and the page lists each wallet's approval, sell, and service fee; click Block explorer next to a hash to check it.
 
 ## Results and notes
 

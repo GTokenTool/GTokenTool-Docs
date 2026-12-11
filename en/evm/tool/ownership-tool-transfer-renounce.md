@@ -18,21 +18,21 @@ The ownership tool reads the contract's `owner()` first, so the current owner is
 
 In the **Token contract** card, enter the token address and click `Read owner`. Below the box the page shows the name, ticker and decimals the contract reports, so you can confirm the address is right; the next line reads `Current owner: 0x…`. If the contract has no `owner()` method, the page reports that the read failed.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Reading owner(); the token info and current owner appear below the box</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Reading owner(); the token info and current owner appear below the box</p></figcaption></figure>
 
-When the connected wallet isn't the owner, a note under the card says "This wallet 0x… is not the owner of this contract (0x…). Switch to the owner wallet to continue." and both action buttons stay gray.
+When the connected wallet isn't the owner, a note under the card says "This wallet (0x…) isn't the contract's owner (0x…). Switch to the owner wallet to continue." and both action buttons stay gray.
 
 ### 2. Transfer ownership
 
 In the **Transfer ownership** card, enter the new owner address, click `Transfer ownership` and confirm in your wallet. The status moves from simulating, to waiting for signature, to confirmed. In the screenshot the connected wallet isn't the contract owner, which is why the button is gray; it only becomes clickable with the owner wallet.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Enter the new owner address and submit the transfer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Enter the new owner address and submit the transfer</p></figcaption></figure>
 
 ### 3. Renounce ownership
 
-The **Renounce ownership** card spells out the consequences first: confirm the marketing wallet and dividends have been paid before you renounce; fees only auto-swap once they reach the **Set threshold** amount, which may never happen if trading volume is low, liquidity is thin or too much supply has been burned, and after renouncing you can no longer lower that threshold. Tick `I understand renouncing ownership is irreversible and cannot be undone`, then click the red `Renounce ownership` button (owner wallet only, same as above).
+The **Renounce ownership** card spells out the consequences first: confirm the marketing wallet and dividends have been paid before you renounce; fees only auto-swap once they reach the **Set threshold** amount, which may never happen if trading volume is low, liquidity is thin or too much supply has been burned, and after renouncing you can no longer lower that threshold. Tick `I understand renouncing ownership is permanent and can't be reversed`, then click `Renounce ownership` (owner wallet only, same as above).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>You can only submit the renounce after ticking the box</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>You can only submit the renounce after ticking the box</p></figcaption></figure>
 
 ## Results and notes
 

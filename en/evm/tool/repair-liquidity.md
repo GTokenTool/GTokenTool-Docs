@@ -18,21 +18,21 @@ Repair liquidity doesn't ask how much you want to add; it asks how much the pool
 
 Pick the `V2 factory` and the `Currency (other side of the pool)` first, then enter the pool's other token address under **Token address (ERC-20)**. The page fills in the token name, ticker and decimals below the box, so a mistyped address stands out immediately.
 
-Both `Target reserves` fields take the pool's **final total**, not the amount you're adding this time; the **Current …** figure under each box is what's on-chain right now. When you're done, click `Read pool and calculate gap`: you have to click it again for the **Calculation breakdown** below to refresh against the new target.
+Both `Target reserves` fields take the pool's **final total**, not the amount you're adding this time; the **Current …** figure under each box is what's on-chain right now. When you're done, click `Read pool and calculate the gap`: you have to click it again for the **Calculation breakdown** below to refresh against the new target.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Choose the factory and currency, then enter the total target reserves</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Choose the factory and currency, then enter the total target reserves</p></figcaption></figure>
 
 ### 2. Check the calculation breakdown
 
 The **Calculation breakdown** pins the gap down: pair address, current reserves, target reserves, top-up needed, estimated LP received, and price (it stays put when your target ratio matches the current one). The on-chain figure comes from `calculateTokenAmount`, and the page also computes it locally to compare; if the two disagree, the page tells you to check before continuing.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Current reserves, target reserves and the top-up needed at a glance</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Current reserves, target reserves and the top-up needed at a glance</p></figcaption></figure>
 
 ### 3. Run the repair
 
-The **Execute** card lists the balance on each side first, and a side that's short is highlighted in red. Click `Repair liquidity` and the steps run in order: step 1 approves the token to the repair contract, step 2 approves the currency when the other side is a token too, and then the repair transaction is submitted. The native side is paid through `msg.value` and needs no approval.
+The **Run** card lists the balance on each side first, and a side that's short is called out before you click. Click `Repair liquidity` and the steps run in order: step 1 approves the token to the repair contract, step 2 approves the currency when the other side is a token too, and then the repair transaction is submitted. The native side is paid through `msg.value` and needs no approval.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>A short balance is flagged in red, so you don't find out after clicking</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>A short balance is flagged before you can run the repair</p></figcaption></figure>
 
 ## Results and notes
 
@@ -58,7 +58,7 @@ The **Execute** card lists the balance on each side first, and a side that's sho
 
 ### Q: Why is the button grayed out?
 
-**A:** It stays disabled when the pool hasn't been read, no gap was calculated, or the target is below the current reserves. Fix the targets and click `Read pool and calculate gap` again.
+**A:** It stays disabled when the pool hasn't been read, no gap was calculated, or the target is below the current reserves. Fix the targets and click `Read pool and calculate the gap` again.
 
 ## Connect with GTokenTool
 

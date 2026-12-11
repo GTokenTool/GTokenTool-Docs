@@ -18,13 +18,13 @@ Note: install the MetaMask browser extension first. Guide: [Installing MetaMask]
 
 Open the [vanity contract address tool](https://gtokentool.com/tool/vanity?chainId=56), connect your wallet and check the network.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 2. Set the prefix or suffix and start the scan
 
 Enter the prefix or suffix you want and start the scan. It runs locally and costs nothing.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Copy the bytecode and deploy
 

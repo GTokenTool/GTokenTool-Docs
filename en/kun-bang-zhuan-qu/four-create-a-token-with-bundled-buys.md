@@ -32,7 +32,7 @@ Go to `https://www.gtokentool.com/bundle` and check that the network in the top-
 
 The FOUR section only runs on BNB Chain mainnet. If a banner at the top says BNB Chain only, switch networks first.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>The FOUR section: create a Four.meme token and make the first buys from several wallets in one block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>The FOUR section: create a Four.meme token and make the first buys from several wallets in one block</p></figcaption></figure>
 
 ### 2. Fill in the token details and upload a logo
 
@@ -44,7 +44,7 @@ Under **Token info**, fill in:
 * **Description**: one sentence about the token.
 * **Website / X / Telegram**: optional. Whatever you enter goes into the create parameters.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Token details and logo; the social links are optional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Token details and logo; the social links are optional</p></figcaption></figure>
 
 ### 3. Pick the quote token
 
@@ -52,24 +52,24 @@ Under **Token info**, fill in:
 
 On the right the page shows that pool's total raise, first-tier amount, and price ladder. Parameters differ from one quote token to the next; go with what the page shows.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Pick a quote token; the total raise and price ladder appear on the right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Pick a quote token; the total raise and price ladder appear on the right</p></figcaption></figure>
 
 ### 4. Set the tax (optional)
 
-Leave it off and you get a standard token, with no tax on buys or sells. For a tax token, tick **Enable tax** and fill in:
+Leave it off and you get a standard token, with no tax on buys or sells. For a tax token, tick **Enable taxes** and fill in:
 
-* **Buy tax / Sell tax**: 1% to 10%.
-* **Tax allocation**: wallet (marketing or donations), burn, rewards, and liquidity (add liquidity). **The four must add up to exactly 100%**.
-* **Wallet share address**: required when the wallet share is not 0.
-* **Minimum holding for rewards**: holders must hold at least this many tokens to earn rewards, 10000 tokens minimum.
+* **Buy tax (%) / Sell tax (%)**: 1% to 10%.
+* **Where the tax goes**: wallet (marketing/donations), burn, rewards (holder rewards), and liquidity (add liquidity). **The four must add up to exactly 100%**.
+* **Wallet share receiving address**: required when the wallet share is not 0.
+* **Minimum holding for rewards (tokens)**: holders must hold at least this many tokens to earn rewards, 10000 tokens minimum.
 
 The page updates "Current total: x%" as you type and only lets you submit at exactly 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>With tax on, the four allocations must total 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>With tax on, the four allocations must total 100%</p></figcaption></figure>
 
 ### 5. Import or generate wallets
 
-Under **Batch wallets**, click **Generate wallets** or **Import wallets**:
+Under **Bulk wallets**, click **Generate wallets** or **Import wallets**:
 
 * **Generate wallets**: enter how many, then click **Generate**. The wallets are encrypted and kept in your browser, so export the private keys and back them up right away.
 * **Import wallets**: paste one private key per line.
@@ -81,19 +81,19 @@ Keep in mind:
 * Leave about 0.001 BNB in each wallet for the buy gas.
 * Private keys sign locally only; nothing is uploaded and nothing is written to disk. Retire the wallets once you are done.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Wallet manager: paste private keys or generate new wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Wallet manager: paste private keys or generate new wallets</p></figcaption></figure>
 
 ### 6. Set the buy amount for each wallet
 
-Fill in the **Buy amount (BNB)** column row by row. To give every wallet the same amount, use **Uniform buy amount** with **Apply to all**. To spend a wallet's whole balance, click **Max** on that row.
+Fill in the **Buy amount (BNB)** column row by row. To give every wallet the same amount, use **Same buy amount for all** with **Apply to all**. To spend a wallet's whole balance, click **Max** on that row.
 
-The page totals **Total buy** and the service fee. With 3 wallets you send **5 transactions**: the create, the service fee, and 3 buys.
+The page totals **Buy total (BNB)** and the service fee. With 3 wallets you send **5 transactions**: the create, the service fee, and 3 buys.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>3 wallets, each with its own buy amount</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>3 wallets, each with its own buy amount</p></figcaption></figure>
 
-### 7. Click **Create and first buy**
+### 7. Click **Launch & bundle**
 
-Check the service fee and total buy, then click **Create and first buy**. The page runs these in order:
+Check the service fee and the buy total, then click **Launch & bundle**. The page runs these in order:
 
 1. Sign in to the Four API.
 2. Upload the logo, if you picked a local image.
@@ -104,7 +104,7 @@ Check the service fee and total buy, then click **Create and first buy**. The pa
 
 On success the page shows the **token contract address**. Copy it, or click **Go to volume bot** to carry that address into the bot.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Check the service fee and total buy, then click Create and first buy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Check the service fee and the buy total, then click Launch & bundle</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Created: the token address and the steps that completed</p></figcaption></figure>
 
@@ -124,7 +124,7 @@ On success the page shows the **token contract address**. Copy it, or click **Go
 
 ### Q: How much BNB do I need?
 
-**A:** Wallet 1 has to cover the full service fee, the creation fee, its own buy amount, and gas. Every other wallet needs its buy amount plus about 0.001 BNB of gas. The **Total service fee** and **Total buy** figures on the page let you check the math.
+**A:** Wallet 1 has to cover the full service fee, the creation fee, its own buy amount, and gas. Every other wallet needs its buy amount plus about 0.001 BNB of gas. The service fee and **Buy total** figures on the page let you check the math.
 
 ### Q: Why do I get "simulation failed"?
 
@@ -136,7 +136,7 @@ On success the page shows the **token contract address**. Copy it, or click **Go
 
 ### Q: Standard token or tax token?
 
-**A:** Leave **Enable tax** unticked if you do not need a trading tax. Turn it on when you want marketing, rewards, burn, or liquidity mechanics. The four allocations must total 100%.
+**A:** Leave **Enable taxes** unticked if you do not need a trading tax. Turn it on when you want marketing, rewards, burn, or liquidity mechanics. The four allocations must total 100%.
 
 ### Q: Are private keys safe?
 

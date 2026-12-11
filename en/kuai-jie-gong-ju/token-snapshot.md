@@ -9,40 +9,40 @@ description: Snapshot and filter token holders in seconds, so you can plan marke
 ## Before you start
 
 * Have the token contract address ready.
-* Decide which block or timestamp you want to snapshot (whatever the page supports).
+* Decide how many holders you need, and whether to set a minimum balance.
 * The tool is read-only, so you don't need to connect a wallet.
 
 ## Steps
 
-### 1. Connect to mainnet and enter the token
+### 1. Pick the network and enter the token
 
-Open [Token snapshot](https://gtokentool.com/tool/snapshot?chainId=56), connect your wallet and enter the token contract address. Add a block number only if you want a snapshot from a past block.
+Open [Token snapshot](https://gtokentool.com/tool/snapshot?chainId=56), switch the top bar to the network the token is on and paste the contract address. `Minimum balance` and `How many to collect` are optional.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Enter the token address; the block number is optional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Enter the token address; the minimum balance and count are optional</p></figcaption></figure>
 
-### 2. Click **Query**
+### 2. Click **Build snapshot**
 
-The query pulls every holder address and balance and lists the results below.
+The request pulls every holder address and balance and lists the results below.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Results: holder addresses and balances</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Results: holder addresses and balances</p></figcaption></figure>
 
-### 3. Filter the list
+### 3. Narrow the list if you need to
 
-Filter by holdings, address and other conditions, and remove the addresses you don't need.
+`Minimum balance` drops dust addresses and `How many to collect` caps the size; change either one and run the snapshot again. The table shows the first 100 and the export has all of them.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filtering the holder list</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Every row is an address and its balance</p></figcaption></figure>
 
-### 4. Take the snapshot and export
+### 4. Export the snapshot
 
-Once the list looks right, click **Snapshot now** and export the table for your airdrop or dividend payout.
+Once the list looks right, click `Download CSV`, or `Copy address list` / `Copy addresses and balances` if you just need the text.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Snapshot now and export the list</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>The list ends at the count you set; Download CSV exports it all</p></figcaption></figure>
 
 ## Results and notes
 
-* The snapshot exports holder addresses and balances at one block, which is what airdrop lists are built from.
+* The snapshot exports holder addresses and balances as they stand right now, which is what airdrop lists are built from.
 * The results are on-chain data. Reading them costs nothing.
-* Double-check the token address and snapshot block before you export.
+* Double-check the token address before you export.
 
 ## FAQ
 
@@ -64,7 +64,7 @@ Once the list looks right, click **Snapshot now** and export the table for your 
 
 ### Q: Can I export the results?
 
-**A:** Yes, as an Excel file with wallet addresses, wallet balances, holdings and the rest of the details.
+**A:** Yes, as a CSV with the wallet address and balance of every holder, ready to paste into a batch send.
 
 ### Connect with GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

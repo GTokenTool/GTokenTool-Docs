@@ -29,15 +29,15 @@ A **standard launch** is open to any wallet. **Binance AI only** accepts wallets
 
 Open [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) and connect your wallet in the top right. The network at the top of the page is the chain this deployment uses; the service fee and available features follow whichever network you pick.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Fill in the launch parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Fill in the launch parameters</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Choose Binance AI only</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Choose Binance AI only</p></figcaption></figure>
 
 ### 2. Fill in the launch parameters
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Enter the token address, unit price, tokens per portion, and receiving address</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Enter the token address, price per share, tokens per share, and payout address</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Standard launch or Binance AI only</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Standard launch or Binance AI only</p></figcaption></figure>
 
 On BNB Chain, you fill in:
 
@@ -48,12 +48,12 @@ On BNB Chain, you fill in:
 
 ### 3. Advanced settings (optional)
 
-Turn on **Advanced: total portions and per-address cap** to limit:
+Turn on **Advanced: set the total mint supply and the per-address cap** to limit:
 
-* **Total portions:** how many portions can be minted in total.
-* **Per-address cap (portions):** the most any one address can mint, so a single address cannot take the whole supply.
+* **Total mint supply (shares):** how many shares can be minted in total.
+* **Mint cap per address (shares):** the most any one address can mint, so a single address cannot take the whole supply.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Set the total and the per-address cap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Set the total and the per-address cap</p></figcaption></figure>
 
 ### 4. Check the fees and create
 
@@ -63,21 +63,21 @@ The bottom of the page shows:
 * **Platform fee:** 2% of launch sales.
 * **Tokens you need for the launch:** calculated from the total portions and tokens per portion.
 
-When it all checks out, click `Confirm create` and pay the deployment fee and gas in your wallet. Minting opens as soon as the deployment succeeds.
+When it all checks out, click `Create` and pay the deployment fee and gas in your wallet. Minting opens as soon as the deployment succeeds.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Check the deployment fee, submit, and confirm in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Check the deployment fee, submit, and confirm in your wallet</p></figcaption></figure>
 
 ## Results and notes
 
 * Every launch has its own detail page, so you can send the link straight to users.
-* [My launches](https://www.gtokentool.com/createInscription/list?chainId=56) shows sales progress, and you can `Close minting` or `Open minting` at any time. Closing stops new mints; tokens already issued are unaffected.
+* [My launches](https://www.gtokentool.com/createInscription/list?chainId=56) shows sales progress, and you can `Turn minting off` or `Turn minting on` at any time. Closing stops new mints; tokens already issued are unaffected.
 * Every project appears in the [launch list](https://www.gtokentool.com/fwlist), where users can search by token address.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Manage minting status in My launches</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Manage minting status in My launches</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Launch list</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Launch list</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>The launch page users see</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>The launch page users see</p></figcaption></figure>
 
 ## FAQ
 

@@ -24,11 +24,11 @@ Creating an IDO covers the essentials: schedule, limits, exchange rate, and refe
 
 Open [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), connect your wallet, and pick a network. The deployment fee and platform fee both display in the current network's currency.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Fill in the IDO parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Fill in the IDO parameters</p></figcaption></figure>
 
 ### 2. Set the start and end times
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Set when subscriptions open and close</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Set when subscriptions open and close</p></figcaption></figure>
 
 * **Start time:** users can subscribe from this moment on.
 * **End time:** must be later than the start time.
@@ -37,7 +37,7 @@ Both can be changed in the console after creation.
 
 ### 3. Choose what users pay and at what rate
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Choose the payment currency and exchange rate</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Choose the payment currency and exchange rate</p></figcaption></figure>
 
 * **Payment currency (fundraising token):** what users buy with. Pick BNB or enter any ERC-20 address. This is not the project token users end up holding.
 * **Minimum / maximum purchase:** the lowest and highest amount per address. Leave empty for no limit.
@@ -53,7 +53,7 @@ Choose one payout currency:
 * **Pay instantly in the payment currency:** referral rewards go to the referrer in the payment currency the moment the user subscribes.
 * **Pay in project tokens:** rewards are converted into project tokens and claimed together with the user's own allocation. This requires binding the project token and depositing it in the console first.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Set up referral reward levels</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Set up referral reward levels</p></figcaption></figure>
 
 ### 5. Vanity address (optional)
 
@@ -61,7 +61,7 @@ In **Vanity address**, enter a hex suffix and click `Start scanning`; the page s
 
 ### 6. Choose a project website template
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Choose a project website template</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Choose a project website template</p></figcaption></figure>
 
 At creation you can pick a project website template for this IDO round, and the console uses the same one by default:
 
@@ -71,15 +71,15 @@ At creation you can pick a project website template for this IDO round, and the 
 * **#4 Quiet order:** rice-paper calm, a full-width poster with the subscribe card on the right.
 * **#5 Vision:** creamy paper texture, scrolling visuals with the subscribe panel on the right.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Choose a project website template</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Choose a project website template</p></figcaption></figure>
 
 ### 7. Check the fees and create
 
-The bottom of the page shows the deployment service fee and the 2% platform fee on funds raised. Once the parameters are right, click `Confirm IDO creation` and pay the deployment fee and gas in your wallet.
+The bottom of the page shows the deployment service fee and the 2% platform fee on funds raised. Once the parameters are right, click `Create IDO` and pay the deployment fee and gas in your wallet.
 
 On success the page assigns this IDO round a temporary domain you can open to view the project website.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Check the fees, then create the IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Check the fees, then create the IDO</p></figcaption></figure>
 
 ## Results and notes
 
