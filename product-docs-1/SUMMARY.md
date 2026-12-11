@@ -1,5 +1,7 @@
 # Table of contents
 
+## 시작하기
+
 * [GTokenTool 브랜드 소개](README.md)
 * [기능 개요](functions.md)
 * [서비스 요금](fu-wu-fei-yong.md)
