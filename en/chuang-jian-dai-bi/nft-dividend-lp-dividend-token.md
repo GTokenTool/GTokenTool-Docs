@@ -22,32 +22,32 @@ The NFT contract has to be a non-burnable collection issued by the platform. Ano
 
 Open the token creation page at [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pick the network from the menu at the top, click **Connect wallet** in the top right, and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select NFT dividend + LP dividend and fill in the basics
 
-Under **Select token type**, click **NFT dividend + LP dividend**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
+Under **Choose a token type**, click **NFT rewards + LP rewards**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>Select NFT dividend + LP dividend and fill in the basics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>Select NFT rewards + LP rewards and fill in the basics</p></figcaption></figure>
 
 ### 3. Set the NFT, trading pair, and dividends
 
 Fill in, in order:
 
 * **NFT contract address**: only non-burnable NFT collections issued by the platform.
-* **Dividend per NFT per payout**: priced in the dividend token, 0.005 by default. On a buy, sell, or ordinary transfer the contract checks the dividend router balance and pays out automatically.
-* **Minimum add-pool amount**: measured in the amount of the pair token that actually goes into the Pair; add-liquidity transactions below it revert.
-* **Exchange/router, base token, and dividend token.**
+* **Reward per NFT**: priced in the reward token, 0.005 by default. On a buy, sell, or ordinary transfer the contract checks the reward router balance and pays out automatically.
+* **Minimum liquidity deposit**: measured in the amount of the pair token that actually goes into the Pair; add-liquidity transactions below it revert.
+* **Exchange / router, quote token, and reward token.**
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>Enter the NFT contract, dividend amount, and trading pair</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>Enter the NFT contract and reward per NFT, then pick the exchange and tokens</p></figcaption></figure>
 
 ### 4. Check the fee and deploy
 
 Confirm the **platform deployment fee** is **0.05 BNB**; the wallet network fee is charged separately. Click **Create token**, check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 5. After deployment
 

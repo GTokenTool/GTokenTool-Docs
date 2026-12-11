@@ -22,29 +22,29 @@ Dividends come from real trades, so volume decides how much gets paid out. The c
 
 Open the token creation page at [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pick the network from the menu at the top, click **Connect wallet** in the top right, and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select holder dividend and fill in the basics
 
-Under **Select token type**, click **Holder dividend**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
+Under **Choose a token type**, click **Holder rewards token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Select holder dividend and fill in the basics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Select Holder rewards token and fill in the basics</p></figcaption></figure>
 
 ### 3. Set the trading pair and dividend settings
 
-Under **Trading pair and dividends**, pick the exchange/router, base token, and dividend token. The dividend token is what holders get paid in, for example BNB or a stablecoin.
+Under **Pair and reward settings**, pick the exchange/router, quote token, and reward token. The reward token is what holders get paid in, for example BNB or a stablecoin.
 
-Under **Feature options**, turn on **Buy/sell fee settings** and set the buy and sell tax plus the dividend share; details such as the payout threshold go in the expanded settings. On a dividend token with fees on, the buy and sell dividend fees cannot both be 0, or no dividends are produced.
+Under **Options**, turn on **Buy / sell fee settings** and set the buy and sell tax plus the dividend share; details such as the payout threshold go in the expanded settings. On a dividend token with fees on, the buy and sell dividend fees cannot both be 0, or no dividends are produced.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Pick the dividend token and set the fees</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Pick the reward token, then set the fees</p></figcaption></figure>
 
 ### 4. Check the fee and deploy
 
 Confirm the **platform deployment fee** is **0.05 BNB**; the wallet network fee is charged separately. Click **Create token**, check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 5. After deployment
 

@@ -22,29 +22,29 @@ It suits projects with a clear long-term holding incentive. You can set the comp
 
 Open the token creation page at [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pick the network from the menu at the top, click **Connect wallet** in the top right, and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select interest-bearing and fill in the basics
 
-Under **Select token type**, click **Interest-bearing (compounding) token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
+Under **Choose a token type**, click **Interest-bearing (compounding) token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Select interest-bearing and fill in the basics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Select Interest-bearing (compounding) token and fill in the basics</p></figcaption></figure>
 
 ### 3. Set compounding and fees
 
-Under **Feature options**, turn on **Compounding settings** and enter the daily rate, start time, and number of days. When the period ends, balances stop growing and hold their final value.
+Under **Options**, turn on **Compounding settings** and enter the daily rate, start time, and number of days. When the period ends, balances stop growing and hold their final value.
 
 Then set the buy and sell tax, marketing and liquidity, and other parameters as needed. Compounding tokens have more complex trading logic and use more gas than a standard token.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Set the compounding parameters and fees</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Set the compounding settings and fees under Options</p></figcaption></figure>
 
 ### 4. Check the fee and deploy
 
 Confirm the **platform deployment fee** is **0.05 BNB**; the wallet network fee is charged separately. Click **Create token**, check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 5. After deployment
 

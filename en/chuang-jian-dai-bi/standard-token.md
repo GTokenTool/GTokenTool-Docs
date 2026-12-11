@@ -28,13 +28,13 @@ Open the [create token page](https://www.gtokentool.com/tokenfactory?chainId=56)
 
 Click **Connect wallet** in the top right, choose **Injected** in the popup (a browser extension wallet such as MetaMask), and make sure your wallet is on the same network as the page.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select standard token and fill in the details
 
-Under **Select token type**, click **Standard token**, then fill in the basics:
+Under **Choose a token type**, click **Standard token**, then fill in the basics:
 
 * **Token name**: the full name shown in wallets and trackers, for example `GToken Demo`.
 * **Token symbol**: the short ticker, for example `GTD`, usually 3-5 uppercase letters.
@@ -42,7 +42,7 @@ Under **Select token type**, click **Standard token**, then fill in the basics:
 * **Total supply**: minted once to the owner address at deployment.
 * **Owner address**: defaults to the connected wallet, or enter another address.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Fill in the token details</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Fill in the token details</p></figcaption></figure>
 
 ### 3. Check the fee and deploy
 
@@ -53,7 +53,7 @@ Scroll down to the **Deploy** section:
 
 Click **Create token**, then check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land. If no wallet is connected, the button prompts you to connect first.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 4. After deployment
 

@@ -26,29 +26,29 @@ Buy and sell tax rates are set separately, and the portion that flows back keeps
 
 Open the token creation page at [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pick the network from the menu at the top, click **Connect wallet** in the top right, and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select marketing and liquidity token and fill in the basics
 
-Under **Select token type**, click **Marketing and liquidity token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
+Under **Choose a token type**, click **Marketing + liquidity token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Select marketing and liquidity token and fill in the basics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Select Marketing + liquidity token and fill in the basics</p></figcaption></figure>
 
 ### 3. Set the trading pair and feature options
 
-Under **Trading pair and dividends**, pick the exchange/router and base token, for example PancakeSwap V2 + BNB. The portion of the fee that flows back is added to this pool automatically.
+Under **Pair and reward settings**, pick the exchange/router and quote token, for example PancakeSwap V2 + BNB. The portion of the fee that flows back is added to this pool automatically.
 
-Turn on the **Feature options** you need: trading start, buy/sell fee settings (marketing/reflow/burn split), anti-bot, increase holder addresses, buy limits, transfer fee, referral rebates. With **Buy/sell fee settings** off, no buy or sell tax is charged, and other options such as buy limits do not take effect either.
+Turn on the **Options** you need: trading start, buy/sell fee settings (marketing/reflow/burn split), anti-bot, increase holder addresses, buy limits, transfer fee, referral rebates. With **Buy / sell fee settings** off, no buy or sell tax is charged, and other options such as buy limits do not take effect either.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Pick the trading pair, then set fees and features as needed</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Pick the exchange and quote token, then set fees and options as needed</p></figcaption></figure>
 
 ### 4. Check the fee and deploy
 
 Confirm the **platform deployment fee** is **0.05 BNB**; the wallet network fee is charged separately. Click **Create token**, check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 5. After deployment
 

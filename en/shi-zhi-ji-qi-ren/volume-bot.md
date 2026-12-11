@@ -21,29 +21,29 @@ The bot runs in your own browser tab and is never uploaded to a server. It follo
 
 Open [Volume bot](https://www.gtokentool.com/bot/robot?chainId=56), pick a chain in the network menu at the top, then click **Connect wallet** in the top right and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
 
 ### 2. Enter the token address and pick a pool
 
-Paste the token contract address into **1 · Target**, and the panel reads the tradable pools for you. The node defaults to the platform node (members use shared nodes at no per-trade charge). For the pool, choose **Auto by liquidity** or **Manual**.
+Paste the token contract address into **1 · What to trade**, and the panel reads the tradable pools for you. The node defaults to the platform node (members use shared nodes at no per-trade charge). For the pool, choose **Automatic, by liquidity** or **Manual setup**.
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Enter the token address, then pick the node and pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Enter the token address, then pick the node and pool</p></figcaption></figure>
 
 ### 3. Choose a strategy and set the parameters
 
-Under **2 · Strategy**, pick buy, sell, volume boost, buy low/sell high, or anti-sandwich volume. Then set the amount range per trade, the interval between batches, and slippage. **Advanced settings** lets you set a target price and wallet allocation.
+Under **2 · Run strategy**, pick buy, sell, generate volume, buy low/sell high, or anti-MEV volume. Then set the amount range per trade, the interval between batches, and slippage. **Advanced settings** lets you set a target price and wallet allocation.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Pick a strategy, then set amounts, intervals, and slippage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Pick a strategy, then set amounts, intervals, and slippage</p></figcaption></figure>
 
 ### 4. Prepare wallets and start the run
 
-Under **3 · Run**, click **Manage wallets** to generate or import trading wallets. Do **Wallet prep** first (top up gas and the buy amount in each wallet), then click **Approve in advance**.
+Under **3 · Run**, click **Manage wallets** to generate or import trading wallets. Open **Wallet** first to top up gas and the buy amount in each wallet, then click **Approve in advance**.
 
 Choose **Safe** or **Fast** execution and set how many wallets run per round. For the first run, use 1 wallet per round with a small amount; scale up once the fills and failure reasons in the log look right.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Bot wallets: generate or import a batch of wallets</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Bot wallets: generate or import a batch of wallets</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Set the execution mode and wallets per round, then start</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Set the execution mode and wallets per round, then start</p></figcaption></figure>
 
 ### 5. Watch the log and stop the bot
 

@@ -26,21 +26,21 @@ Dividends come from real volume and from people burning their own tokens; they d
 
 Open the token creation page at [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pick the network from the menu at the top, click **Connect wallet** in the top right, and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select black hole dividend and fill in the basics
 
-Under **Select token type**, click **Black hole dividend**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
+Under **Choose a token type**, click **Burn token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Select black hole dividend and fill in the basics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Select Burn token and fill in the basics</p></figcaption></figure>
 
 ### 3. Set the trading pair and dividends
 
-Under **Trading pair and dividends**, pick the exchange/router, base token, and dividend token, for example PancakeSwap V2 + BNB + BNB.
+Under **Pair and reward settings**, pick the exchange/router, quote token, and reward token, for example PancakeSwap V2 + BNB + BNB.
 
-Turn on the **Feature options** you need below; each toggle expands into its own settings:
+Turn on the **Options** you need below; each toggle expands into its own settings:
 
 * **Trading start**: open trading immediately or schedule a time. With this off, trading stays disabled after creation and you can enable it later from the console.
 * **Buy/sell fee settings**: set buy and sell tax separately and split each one across the marketing wallet, black hole, liquidity pool, and dividends.
@@ -50,13 +50,13 @@ Turn on the **Feature options** you need below; each toggle expands into its own
 * **Transfer fee**: also charge tax on wallet-to-wallet transfers. By default only DEX buys and sells are taxed.
 * **Referral rebates**: a user transfers 1 token to bind a referrer and earns rebates by tier.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Pick the trading pair and dividend token, then enable the feature options you need</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Pick the quote and reward token, then turn on the options you need</p></figcaption></figure>
 
 ### 4. Check the fee and deploy
 
 Scroll down to **Deploy** and confirm the platform deployment fee is **0.01 BNB**; the wallet network fee is charged separately. Click **Create token**, check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 5. After deployment
 

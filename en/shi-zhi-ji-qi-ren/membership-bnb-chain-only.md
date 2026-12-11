@@ -21,23 +21,23 @@ This page covers buying and checking a membership only; the bot itself is on the
 
 Open [Volume membership](https://www.gtokentool.com/bot?chainId=56) and connect your wallet while on BNB Chain. The page shows **Expiry** and **Transaction status**, and fills in the connected wallet by default.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Enter the address to activate after connecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Enter the address to activate after connecting</p></figcaption></figure>
 
 ### 2. Choose the membership type
 
-Pick the monthly plan under **Membership type**; the **Price** on the right is read live from the contract.
+Pick the monthly plan under **Plan**; the **Price** on the right is read live from the contract.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Choose the type; the price is read live</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Choose the type; the price is read live</p></figcaption></figure>
 
 ### 3. Optional: add a referrer or use an invite link
 
 With a valid referrer address, you and the referrer each get a 20% bonus on the membership period. **My invite link** at the bottom of the page is generated once you connect, so anyone who opens it gets you pre-filled as their referrer.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Your invite link is generated after you connect</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Your invite link is generated after you connect</p></figcaption></figure>
 
 ### 4. Check the price and activate
 
-Confirm the address and price, click **Activate membership**, then sign and pay in your wallet. Afterwards you can use **Check membership expiry** to see when it ends; the page also lists your referred addresses and their expiry dates.
+Confirm the address and price, click **Subscribe**, then sign and pay in your wallet. Afterwards you can use **Check membership expiry** to see when it ends; the page also lists your referred addresses and their expiry dates.
 
 ## Results and notes
 

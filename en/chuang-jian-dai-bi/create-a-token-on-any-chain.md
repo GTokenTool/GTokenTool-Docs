@@ -19,35 +19,35 @@ The create page on the main site only lists common networks. If your target chai
 
 1. An EVM wallet with the target network's RPC and chainId added.
 2. The target network's native coin, to cover the deployment fee and gas. The FEE at the top of the page shows the deployment fee, and appears once a wallet is connected.
-3. Token details: name, symbol, decimals (18 by default), total supply, and admin address.
+3. Token details: name, symbol, decimals (18 by default), total supply, and owner address.
 
 ## Steps
 
 ### 1. Open the page and connect your wallet
 
-Open [token.gtokentool.com](https://token.gtokentool.com/), click **Connect wallet** in the top right, and switch your wallet to the network you want to deploy on. **Current network** at the top of the page shows where your wallet is.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>After connecting, the address shows at the top, with FEE and the current network above the create section</p></figcaption></figure>
+Open [token.gtokentool.com](https://token.gtokentool.com/), click **Connect wallet** in the top right, and switch your wallet to the network you want to deploy on. **NETWORK** at the top of the page shows where your wallet is.
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>After connecting, the address shows at the top, with the FEE and NETWORK rows above the create section</p></figcaption></figure>
 
 
 ### 2. Choose a token mode
 
 - **Standard token**: just name, symbol, decimals, supply, and owner. A clean contract.
-- **Tax token**: adds a marketing tax, a burn tax, and a marketing wallet on top of the standard token.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Choosing Tax token adds marketing tax, burn tax, and a marketing wallet</p></figcaption></figure>
+- **Tax token**: adds a marketing fee, a burn fee, and a marketing wallet on top of the standard token.
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Choosing Tax token adds marketing fee, burn fee, and a marketing wallet</p></figcaption></figure>
 
 
 ### 3. Fill in the token details
 
-Enter the token name, symbol, decimals, total supply, and admin address. If you chose tax token, also set the marketing tax, burn tax, and the marketing wallet that receives the tax.
+Enter the token name, symbol, decimals, total supply, and owner address. If you chose tax token, also set the marketing fee, burn fee, and the marketing wallet that receives the fee.
 
-**Source code options** is collapsed by default; expand it only if you want to configure those too.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Enter the token name, symbol, decimals, supply, and admin address</p></figcaption></figure>
+**Source and constructor parameters** is collapsed by default; expand it only if you want to configure those too.
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Enter the token name, symbol, decimals, total supply, and owner address</p></figcaption></figure>
 
 
 ### 4. Check the fee and deploy
 
 The FEE area shows the deployment fee for this deployment; gas is charged separately. When the details look right, click **Create token**, check the network and amount in your wallet popup, then confirm.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>After deploying, you can renounce contract ownership under Token tools</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>After deploying, you can renounce contract ownership under Token tools</p></figcaption></figure>
 
 
 ## After deployment

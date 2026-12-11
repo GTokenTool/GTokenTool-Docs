@@ -22,29 +22,29 @@ Dividends go to LPs only, so liquidity has to exist first. The **minimum add-poo
 
 Open the token creation page at [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pick the network from the menu at the top, click **Connect wallet** in the top right, and choose **Injected** (a browser extension wallet such as MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pick the network from the menu at the top</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting a wallet</p></figcaption></figure>
 
 ### 2. Select add pool (LP dividend) and fill in the basics
 
-Under **Select token type**, click **Add pool (LP dividend token)**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
+Under **Choose a token type**, click **LP rewards token**, then enter the token name, symbol, decimals, total supply, and marketing wallet address.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Select add pool (LP dividend) and fill in the basics</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Select LP rewards token and fill in the basics</p></figcaption></figure>
 
 ### 3. Set the trading pair and dividend settings
 
-Enter **minimum add-pool amount** in the amount of the pair token that actually goes into the Pair: 5 for USDT, or the equivalent amount for BNB. Add-liquidity transactions below that amount revert.
+Enter the **minimum liquidity deposit** in the amount of the pair token that actually goes into the Pair: 5 for USDT, or the equivalent amount for BNB. Add-liquidity transactions below that amount revert.
 
-Then pick the exchange/router, base token, and dividend token. Turn on **Buy/sell fee settings** to set the buy and sell tax and the LP dividend share.
+Then pick the exchange/router, quote token, and reward token. Turn on **Buy / sell fee settings** to set the buy and sell tax and the LP dividend share.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Enter the minimum add-pool amount and pick the trading pair</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Enter the minimum liquidity deposit, then pick the exchange and tokens</p></figcaption></figure>
 
 ### 4. Check the fee and deploy
 
 Confirm the **platform deployment fee** is **0.05 BNB**; the wallet network fee is charged separately. Click **Create token**, check the network, platform fee, and gas in your wallet, confirm, and wait for the transaction to land.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Check the platform fee, then click Create token</p></figcaption></figure>
 
 ### 5. After deployment
 
