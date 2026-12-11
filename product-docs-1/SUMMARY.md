@@ -111,6 +111,8 @@
   * [Letsbonk 발행 및 번들 매수](solana/pump/letsbonk-issuance-and-bundled-buy.md)
   * [Pump 원클릭 매도](solana/pump/pump-bundled-sell.md)
   * [Pump 원클릭 매수](solana/pump/pump-bundled-buy.md)
+  * [Letsbonk 원클릭 매도](solana/pump/letsbonk-bundled-sell.md)
+  * [Pump 소량 거래량 생성](solana/pump/pump-micro-trading.md)
 
 ## Legacy docs
 
