@@ -26,7 +26,7 @@ Token management: [https://sui.gtokentool.com/en/Token/management](https://sui.g
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and use Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Check Mainnet in the top right, then click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
 
 ### 2. Search for or select a token
 
@@ -43,7 +43,7 @@ Click the **Revoke authority** tab at the top. The page shows the token address 
 
 Check what you want to revoke, review it, and click **Revoke selected authorities**. The page warns: "This can't be undone. Only revoke authorities you're sure you won't need."
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Token management actions"><figcaption><p>Token management: action area for the selected tab</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Token management actions"><figcaption><p>Revoke permission tab in Token management</p></figcaption></figure>
 
 ### 4. Confirm in your wallet
 
