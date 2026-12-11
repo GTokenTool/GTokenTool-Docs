@@ -23,7 +23,7 @@ The platform fee is **0.1 SUI per source wallet**, and network gas is extra. Eve
 
 ### 1. Open the many-to-one page
 
-Batch sweep: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne)
+Batch sweep: [https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToOne](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToOne)
 
 Check that the network in the top right is **Mainnet**; you can also switch over from another mode in the **This module** panel on the right.
 

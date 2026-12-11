@@ -18,7 +18,7 @@
 
 ### 1. Connect your wallet
 
-Open the SOL presale page: [https://sol.gtokentool.com/zh-CN/presale](https://sol.gtokentool.com/zh-CN/presale)
+Open the SOL presale page: [https://sol.gtokentool.com/en/presale](https://sol.gtokentool.com/en/presale)
 
 On the rune creation page, click **Connect** in the top right corner and select the Main network. The screenshots here use testnet.
 
@@ -60,7 +60,7 @@ When creation succeeds, a "Created successfully" message appears. You can then f
 
 ### Q: Where can I see the runes I've created?
 
-**A:** On the [Manage runes](https://sol.gtokentool.com/zh-CN/presale/managementPresale) page. Make sure you're connected with the right wallet.
+**A:** On the [Manage runes](https://sol.gtokentool.com/en/presale/managementPresale) page. Make sure you're connected with the right wallet.
 
 ### Q: Can I change the name or supply after creating a rune?
 

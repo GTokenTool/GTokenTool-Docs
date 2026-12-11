@@ -21,7 +21,7 @@ description: Sell pump.fun positions from many wallets in the same block.
 
 ### 1. Open the batch sell page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.com/zh-CN/pump/pumpSell)
+Open: [https://sol.gtokentool.com/en/pump/pumpSell](https://sol.gtokentool.com/en/pump/pumpSell)
 
 The page title is **Batch sell from multiple wallets**. Click **Connect** and confirm **Solana Mainnet**. There is no DEX or pool type dropdown on this page; the PUMP / SEL labels in the top bar are static.
 

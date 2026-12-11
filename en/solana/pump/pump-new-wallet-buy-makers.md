@@ -18,7 +18,7 @@ description: Batch-create new addresses from a funding wallet and buy the token 
 
 ### 1. Open the new wallet buy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers)
+Open: [https://sol.gtokentool.com/en/pump/pumpMakerBuyers](https://sol.gtokentool.com/en/pump/pumpMakerBuyers)
 
 The page title is **New wallet buy**. Confirm **Solana Mainnet** in the top bar; **Connect** shows while you are disconnected. **Send back to main wallet** is on by default.
 

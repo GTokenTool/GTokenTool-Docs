@@ -18,7 +18,7 @@ The page lists the fee as **free for a limited time** (no service fee). The firs
 
 ### 1. Open WSOL exchange and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https://sol.gtokentool.com/zh-CN/walletManagement/WSOL)
+Open [https://sol.gtokentool.com/en/walletManagement/WSOL](https://sol.gtokentool.com/en/walletManagement/WSOL)
 
 The default direction is **SOL → WSOL**.
 

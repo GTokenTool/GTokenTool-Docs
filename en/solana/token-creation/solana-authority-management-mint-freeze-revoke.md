@@ -28,7 +28,7 @@ Tokens launched on GTokenTool with a Logo uploaded carry all three authorities. 
 
 ### 1. Open the revoke authority page and connect your wallet
 
-Open the authority management page: [https://sol.gtokentool.com/zh-CN/Token/management/actions/permission](https://sol.gtokentool.com/zh-CN/Token/management/actions/permission)
+Open the authority management page: [https://sol.gtokentool.com/en/Token/management/actions/permission](https://sol.gtokentool.com/en/Token/management/actions/permission)
 
 Connect your wallet and select **Main** (mainnet) as the network node.
 

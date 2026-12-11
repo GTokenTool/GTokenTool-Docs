@@ -18,7 +18,7 @@ Dump is a mode on the **Volume** page, and multi-threading is an option inside t
 
 ### 1. Open volume and set the token and wallets
 
-Open [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket), or use the [Raydium entry](https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
+Open [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket), or use the [Raydium entry](https://sol.gtokentool.com/en/market/jupMarket?dex=0). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
 
 Pick the target and base token in **Token pair**, pick the matching pool in **DEX selection**, then click **Import wallet** in **Wallet list**. For the full walkthrough, see [Volume bot tutorial](jup-volume-bot.md).
 

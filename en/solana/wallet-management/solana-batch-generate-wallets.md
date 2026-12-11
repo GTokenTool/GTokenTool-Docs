@@ -22,7 +22,7 @@ The service fee is **none**. Generation happens entirely on your device, so the 
 
 ### 1. Open the batch generate wallets page
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
+Open [https://sol.gtokentool.com/en/walletManagement/batchCreateWallet](https://sol.gtokentool.com/en/walletManagement/batchCreateWallet)
 
 In the top right, check the language is Chinese and the network is **Solana Mainnet**. The page notes that wallets are generated on your own computer.
 

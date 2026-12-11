@@ -24,7 +24,7 @@ The service fee is **0.0005 SOL per address**, counted on the addresses actually
 
 ### 1. Open the batch sweep page
 
-Open [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+Open [https://sol.gtokentool.com/en/batchTool/gather](https://sol.gtokentool.com/en/batchTool/gather)
 
 Pick **Solana Mainnet** in the top right and click **Connect** if you want to connect a wallet.
 

@@ -20,7 +20,7 @@ In community docs, "Raydium V3" usually refers to the route that uses **standard
 
 ### Recommended: GTokenTool
 
-1. Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool).
+1. Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool).
 2. Choose **CPMM** (standard constant product) or **CLMM**.
 3. Enter the token pair and the amounts or price, then sign. See the [Raydium CPMM guide](../liquidity-management/create-raydium-cpmm-liquidity.md) and the [CLMM guide](../liquidity-management/add-stablecoin-clmm-liquidity.md).
 
@@ -60,7 +60,7 @@ For the start time, Raydium usually shows UTC alongside your local time zone:
 
 <figure><img src="../../.gitbook/assets/image (325).png" alt=""><figcaption></figcaption></figure>
 
-* Or use GTokenTool's [remove liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) tool.
+* Or use GTokenTool's [remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/remove) tool.
 
 If you set a future start time, your position may not appear until trading opens.
 
@@ -72,7 +72,7 @@ If you set a future start time, your position may not appear until trading opens
 
 ### Q: What if I didn't revoke the freeze authority?
 
-**A:** Revoke it in [Token management](https://sol.gtokentool.com/zh-CN/Token/management) and try again. If it still fails, clear your cache or switch networks and retry.
+**A:** Revoke it in [Token management](https://sol.gtokentool.com/en/Token/management) and try again. If it still fails, clear your cache or switch networks and retry.
 
 ## Connect with GTokenTool
 

@@ -4,7 +4,7 @@ description: Create a Meteora DLMM pool from the unified create liquidity page. 
 
 # Create Meteora DLMM liquidity
 
-GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **DLMM stable pool**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), and this guide covers the **DLMM stable pool** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: about **0.3 SOL**, so keep around 0.4 SOL available. Meteora **DLMM** is discrete liquidity. It supports a price range and fee tier, and a single-sided pool is optional.
+GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **DLMM stable pool**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **DLMM stable pool** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: about **0.3 SOL**, so keep around 0.4 SOL available. Meteora **DLMM** is discrete liquidity. It supports a price range and fee tier, and a single-sided pool is optional.
 
 ## Before you start
 
@@ -18,7 +18,7 @@ GTokenTool's **create liquidity pool** tool puts pool creation for several platf
 
 ### 1. Open the create liquidity page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 

@@ -22,7 +22,7 @@ The platform fee is **1 SUI per transaction** (check the page for the current fi
 
 ### 1. Open token management and connect a wallet
 
-Token management: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
+Token management: [https://sui.gtokentool.com/en/Token/management](https://sui.gtokentool.com/en/Token/management)
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and use Sui Wallet (Slush).
 

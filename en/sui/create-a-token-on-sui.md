@@ -23,7 +23,7 @@ The platform fee is **10 SUI per transaction**, and you pay network gas on top.
 
 ### 1. Open the create token page and connect a wallet
 
-Create a token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gtokentool.com/zh-CN/Token/createToken)
+Create a token: [https://sui.gtokentool.com/en/Token/createToken](https://sui.gtokentool.com/en/Token/createToken)
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and approve in the wallet popup. Once it connects, your wallet address shows in the top right.
 

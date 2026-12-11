@@ -19,7 +19,7 @@ The page currently charges **about 0.001 SOL per wallet**. The help text says 0.
 
 ### 1. Open the migration page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets)
+Open [https://sol.gtokentool.com/en/walletManagement/migrateAssets](https://sol.gtokentool.com/en/walletManagement/migrateAssets)
 
 Pick **Solana Mainnet** in the top right and click **Connect**.
 

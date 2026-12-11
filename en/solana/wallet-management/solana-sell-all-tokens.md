@@ -19,7 +19,7 @@ Service fee: **1%** of the SOL each trade receives, taken with the swap; **faile
 
 ### 1. Open sell all tokens and choose a source
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)
+Open [https://sol.gtokentool.com/en/walletManagement/swapWalletAllToken](https://sol.gtokentool.com/en/walletManagement/swapWalletAllToken)
 
 The default **Wallet** mode: connect your wallet, then click **Refresh list**.
 

@@ -26,7 +26,7 @@ The page runs in three stages: **Prepare → Confirm → Send**. Step 1 below ha
 
 ### 1. Open the page and fill in "Prepare"
 
-Open [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)
+Open [https://sol.gtokentool.com/en/batchTool/batchTransfer/ManyToManyTransfer](https://sol.gtokentool.com/en/batchTool/batchTransfer/ManyToManyTransfer)
 
 Pick **Solana Mainnet** in the top right. In **Prepare**, fill in:
 

@@ -24,7 +24,7 @@ For the full walkthrough (picking the token pair, importing wallets, the four mo
 
 ### 1. Open the Volume page
 
-Open [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). The left nav says Volume and the default DEX is PumpFun AMM. You can also start from the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
+Open [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket). The left nav says Volume and the default DEX is PumpFun AMM. You can also start from the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
 
 <figure><img src="../../.gitbook/assets/jup-enter.png" alt="Volume page with PumpFun AMM as the default DEX"><figcaption><p>Open the Volume page. This is not a separate Letsbonk interface</p></figcaption></figure>
 

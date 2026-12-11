@@ -22,7 +22,7 @@ Whether you can change it depends on the update authority: only tokens created w
 
 ### 1. Open the token update page and connect a wallet
 
-Open the token update page: [https://sol.gtokentool.com/zh-CN/Token/management/actions/update](https://sol.gtokentool.com/zh-CN/Token/management/actions/update)
+Open the token update page: [https://sol.gtokentool.com/en/Token/management/actions/update](https://sol.gtokentool.com/en/Token/management/actions/update)
 
 Connect your wallet and select **Main** as the network.
 

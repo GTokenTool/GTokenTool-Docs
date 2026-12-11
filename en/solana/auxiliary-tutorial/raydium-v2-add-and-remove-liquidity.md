@@ -9,15 +9,15 @@ This page walks through creating and removing a pool on **Raydium's legacy liqui
 ## Before you start
 
 1. A Solana wallet such as Phantom, on mainnet.
-2. Your token usually needs its **freeze authority revoked** first, otherwise the official pool creation may return `freeze authority enabled`. You can do that in [Token management](https://sol.gtokentool.com/zh-CN/Token/management).
-3. The official legacy V2 route usually needs an **OpenBook Market ID** first. On GTokenTool, use [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) with **AMM V4** instead; the flow creates the market for you, so there is no separate create/query market ID page to deal with.
+2. Your token usually needs its **freeze authority revoked** first, otherwise the official pool creation may return `freeze authority enabled`. You can do that in [Token management](https://sol.gtokentool.com/en/Token/management).
+3. The official legacy V2 route usually needs an **OpenBook Market ID** first. On GTokenTool, use [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool) with **AMM V4** instead; the flow creates the market for you, so there is no separate create/query market ID page to deal with.
 4. Budget for the official pool creation fee, market rent, and network fees. The amounts depend on Raydium/OpenBook settings, so go by what each page shows.
 
 ## Steps
 
 ### Recommended: create the pool in GTokenTool
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), choose **AMM V4** (or CPMM and so on), and follow the matching tutorial under [Liquidity management](../liquidity-management/README.md). The platform fee is **0.08 SOL per pool**.
+Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), choose **AMM V4** (or CPMM and so on), and follow the matching tutorial under [Liquidity management](../liquidity-management/README.md). The platform fee is **0.08 SOL per pool**.
 
 ### Create a pool on the official V2 interface (optional)
 
@@ -49,7 +49,7 @@ Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 <figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
 
-You can also use GTokenTool's [remove liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) tool (service fee **0.005 SOL**).
+You can also use GTokenTool's [remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/remove) tool (service fee **0.005 SOL**).
 
 ## Results and notes
 

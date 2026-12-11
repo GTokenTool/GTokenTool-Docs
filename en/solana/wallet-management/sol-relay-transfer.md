@@ -19,7 +19,7 @@ The service fee is **0.0001 SOL per relay address**. There's also a base network
 
 ### 1. Open relay transfer and choose where the payment comes from
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer)
+Open [https://sol.gtokentool.com/en/walletManagement/relayTransfer](https://sol.gtokentool.com/en/walletManagement/relayTransfer)
 
 The paying wallet can be a **wallet** or a **private key**. Connect or import it, then click **Refresh**.
 

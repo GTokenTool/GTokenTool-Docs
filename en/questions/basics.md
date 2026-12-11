@@ -63,7 +63,7 @@ This section focuses on the core concepts behind creating a token and how the me
 * Bonding-curve launch: no pool to create afterwards, but you don't hold any of the tokens and have to buy them. There are no features either, so the team has almost no control.
 * Creating a token: all tokens land in your own address, but you have to create the pool manually. The team has more control and can add different features.
 
-Besides [creating a token](https://sol.gtokentool.com/zh-CN/Token/createToken), GTokenTool also supports [bonding-curve launches on Pump](https://sol.gtokentool.com/zh-CN/pump/bundle) and [launches on LetsBonk](https://sol.gtokentool.com/zh-CN/LetsBonk/createToken), along with a set of bundled trading tools that make trading faster.
+Besides [creating a token](https://sol.gtokentool.com/en/Token/createToken), GTokenTool also supports [bonding-curve launches on Pump](https://sol.gtokentool.com/en/pump/bundle) and [launches on LetsBonk](https://sol.gtokentool.com/en/LetsBonk/createToken), along with a set of bundled trading tools that make trading faster.
 
 ### 13. Who holds the token's authorities, and how do I change features?
 

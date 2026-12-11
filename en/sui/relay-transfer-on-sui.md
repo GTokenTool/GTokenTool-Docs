@@ -23,7 +23,7 @@ The fee depends on the number of relay addresses and hops (the page example: abo
 
 ### 1. Open the relay transfer page
 
-Relay transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay)
+Relay transfer: [https://sui.gtokentool.com/en/batchTool/batchTransfer/relay](https://sui.gtokentool.com/en/batchTool/batchTransfer/relay)
 
 Check that the network in the top right is **Mainnet**; you can also switch over from the **This module** panel on the right. The page runs in three stages: generate, review, relay.
 

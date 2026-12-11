@@ -16,7 +16,7 @@ Meteora provides liquidity infrastructure on Solana, including dynamic pools and
 
 ### Recommended: GTokenTool
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), choose **DLMM** or **DAMM V2**, and fill in the form as described in the matching tutorial. Platform fee: **0.08 SOL per pool**.
+Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), choose **DLMM** or **DAMM V2**, and fill in the form as described in the matching tutorial. Platform fee: **0.08 SOL per pool**.
 
 ### Official app (optional)
 
@@ -38,7 +38,7 @@ Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 ### Remove the pool
 
-Choose **Withdraw** on the official pool page, or use GTokenTool's [remove liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) tool. For DAMM V2 and similar, make sure you select the right pool type.
+Choose **Withdraw** on the official pool page, or use GTokenTool's [remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/remove) tool. For DAMM V2 and similar, make sure you select the right pool type.
 
 ## FAQ
 

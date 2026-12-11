@@ -6,7 +6,7 @@ description: Close accounts and reclaim rent in bulk in the Batch import wallets
 
 Batch rent reclaim is the **same tool** as current-wallet rent reclaim, on a different tab. The batch entry point redirects to:
 
-[https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)
+[https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch)
 
 (`/walletManagement/batchRentRecovery` also redirects to the address above.)
 
@@ -27,7 +27,7 @@ In this mode you import private keys for many wallets and scan and close idle ac
 
 ### 1. Open batch mode
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)
+Open [https://sol.gtokentool.com/en/walletManagement/batchRentRecovery](https://sol.gtokentool.com/en/walletManagement/batchRentRecovery)
 
 Make sure you've landed on the **Batch import wallets** tab. The title still reads "Close accounts - reclaim Solana", and the subtitle describes closing idle accounts in bulk and getting the rent back.
 

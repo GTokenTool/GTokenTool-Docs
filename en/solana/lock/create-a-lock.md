@@ -9,7 +9,7 @@ GTokenTool's **create lock** tool moves a set amount of SPL or Token-2022 tokens
 Platform fee: **0.02 SOL per lock** (the page shows `Fee: 0.02 SOL`), plus network fees and the lock account rent. Claiming at maturity in **Lock management** costs another **0.0001 SOL** plus network fees.
 
 {% hint style="info" %}
-The docs tree currently has only this one page for locking. This guide covers both **creating a lock** and **Lock management**; the management page is at https://sol.gtokentool.com/zh-CN/locks/managementLock
+The docs tree currently has only this one page for locking. This guide covers both **creating a lock** and **Lock management**; the management page is at https://sol.gtokentool.com/en/locks/managementLock
 {% endhint %}
 
 ## Before you start
@@ -25,7 +25,7 @@ The docs tree currently has only this one page for locking. This guide covers bo
 
 ### 1. Open the create lock page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtokentool.com/zh-CN/locks/createLock)
+Open [https://sol.gtokentool.com/en/locks/createLock](https://sol.gtokentool.com/en/locks/createLock)
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect**.
 
@@ -53,7 +53,7 @@ Check the fee line at **Fee: 0.02 SOL**, submit, and pay the service fee, networ
 
 ### 5. Open Lock management and connect the **same** wallet that created the lock
 
-Open [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
+Open [https://sol.gtokentool.com/en/locks/managementLock](https://sol.gtokentool.com/en/locks/managementLock)
 
 <figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Lock management list with no wallet connected"><figcaption><p>Lock management (connect a wallet / fee: free)</p></figcaption></figure>
 

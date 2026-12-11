@@ -21,7 +21,7 @@ Supported pool types: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 ### 1. Open the burn liquidity page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken](https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken)
+Open [https://sol.gtokentool.com/en/liquidityManagement/burnToken](https://sol.gtokentool.com/en/liquidityManagement/burnToken)
 
 Check that the network is **Solana Mainnet**, then click **Connect**.
 

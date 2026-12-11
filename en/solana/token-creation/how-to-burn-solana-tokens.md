@@ -18,7 +18,7 @@ Projects use it to run a deflation plan or a burn event and show the community a
 
 ### 1. Connect your wallet
 
-Open the [GTokenTool](https://www.gtokentool.com) token burn page: [https://sol.gtokentool.com/zh-CN/Token/management/actions/burn-token](https://sol.gtokentool.com/zh-CN/Token/management/actions/burn-token)
+Open the [GTokenTool](https://www.gtokentool.com) token burn page: [https://sol.gtokentool.com/en/Token/management/actions/burn-token](https://sol.gtokentool.com/en/Token/management/actions/burn-token)
 
 Click connect in the top right, choose Phantom and select **Main** (mainnet) as the network node. The screenshot below uses testnet; select Main for real use.
 

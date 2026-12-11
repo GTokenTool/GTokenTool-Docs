@@ -18,7 +18,7 @@ Common uses: freezing stolen assets during a hack or exploit so they can't be mo
 
 ### 1. Open the freeze account page and connect your wallet
 
-Open the freeze account page: [https://sol.gtokentool.com/zh-CN/Token/management/actions/freeze](https://sol.gtokentool.com/zh-CN/Token/management/actions/freeze)
+Open the freeze account page: [https://sol.gtokentool.com/en/Token/management/actions/freeze](https://sol.gtokentool.com/en/Token/management/actions/freeze)
 
 Connect your wallet and select **Main** (mainnet) as the network node.
 

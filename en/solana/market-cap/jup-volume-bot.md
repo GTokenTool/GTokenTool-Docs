@@ -25,9 +25,9 @@ This guide starts from the **Volume** entry, where the default DEX is PumpFun AM
 
 ### 1. Open the Volume page and check the network
 
-Open the Volume page: [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket)
+Open the Volume page: [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket)
 
-The left nav says **Volume** and the right panel says "This module · Volume". The page title is **Volume**, and the default DEX is PumpFun AMM. The old address `https://sol.gtokentool.com/zh-CN/market/marketManagement` redirects here.
+The left nav says **Volume** and the right panel says "This module · Volume". The page title is **Volume**, and the default DEX is PumpFun AMM. The old address `https://sol.gtokentool.com/en/market/marketManagement` redirects here.
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
 

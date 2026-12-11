@@ -20,7 +20,7 @@ Before you create a Solana token or set up liquidity, get clear on pool types, w
 * **CPMM:** a newer constant-product pool that generally does **not** need a self-built OpenBook market, so it works better with Token-2022.
 * **CLMM:** concentrated liquidity (similar in spirit to Uniswap V3). You set a price range, the parameters are more involved, and you can run a steadier market-making range.
 
-On GTokenTool these all live under [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool).
+On GTokenTool these all live under [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool).
 
 ### What each authority does
 
@@ -35,7 +35,7 @@ Renouncing is usually **irreversible**, so plan it before you create the token.
 | Type             | Liquidity pool                                                                                                                                    | Token ownership            | Control      |
 | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- | -------- |
 | Bonding-curve launch (Pump-style) | Usually handled by the protocol curve or the internal market mechanism                                                                                       | The team may not hold the whole circulating supply at the start | Heavily constrained by the mechanism |
-| Token creation (SPL)      | You [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) yourself | Tokens normally land in your wallet first      | More control over authorities and the pool |
+| Token creation (SPL)      | You [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool) yourself | Tokens normally land in your wallet first      | More control over authorities and the pool |
 
 ### Do I have to deposit the whole supply when creating a pool?
 

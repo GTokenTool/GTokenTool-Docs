@@ -19,7 +19,7 @@ Auto-freeze watches the Solana tokens you choose and acts on qualifying holder a
 
 ### 1. Open the auto-freeze page and connect your wallet
 
-Open the auto-freeze page: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentool.com/zh-CN/market/autoFreeze)
+Open the auto-freeze page: [https://sol.gtokentool.com/en/market/autoFreeze](https://sol.gtokentool.com/en/market/autoFreeze)
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**.
 

@@ -24,7 +24,7 @@ The clone is a brand-new, independent token with a different contract address; t
 
 ### 1. Connect your wallet
 
-Open the token clone page: [https://sol.gtokentool.com/zh-CN/Token/cloneToken](https://sol.gtokentool.com/zh-CN/Token/cloneToken)
+Open the token clone page: [https://sol.gtokentool.com/en/Token/cloneToken](https://sol.gtokentool.com/en/Token/cloneToken)
 
 You can switch language in the top right corner. Select the **Main** network node, then click to connect a wallet and confirm in your wallet. The screenshot below uses testnet; select Main for real use.
 

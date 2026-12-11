@@ -190,70 +190,70 @@ Current EVM networks: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Core,
 
 ## SUI
 
-* [Create a token](https://sui.gtokentool.com/zh-CN/Token/createToken): 10 SUI
-* [Update a token](https://sui.gtokentool.com/zh-CN/Token/management): 5 SUI
-* [Renounce authority](https://sui.gtokentool.com/zh-CN/Token/management): 2 SUI
-* [Mint tokens](https://sui.gtokentool.com/zh-CN/Token/mint): 1 SUI
-* [Burn tokens](https://sui.gtokentool.com/zh-CN/Token/burn): 1 SUI
-* [Block an address](https://sui.gtokentool.com/zh-CN/Token/block): 1 SUI
-* [Create a pool](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool): 1 SUI
-* [Add liquidity](https://sui.gtokentool.com/zh-CN/LiquidityManagement/addLiquidity): 3 SUI
-* [Remove liquidity](https://sui.gtokentool.com/zh-CN/LiquidityManagement/removeLiquidity): 2 SUI
-* [Market cap](https://sui.gtokentool.com/zh-CN/market): 0.02 SUI
-* [Batch transfer](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token): 2 SUI per transaction
-* [Collect](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne): 0.1 SUI per source wallet
-* [Multi-sender](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany): 0.1 SUI per sending wallet
-* [Relay transfer](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay): 10 SUI / 100 relay addresses
-* [Batch-create wallets](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet): free
+* [Create a token](https://sui.gtokentool.com/en/Token/createToken): 10 SUI
+* [Update a token](https://sui.gtokentool.com/en/Token/management): 5 SUI
+* [Renounce authority](https://sui.gtokentool.com/en/Token/management): 2 SUI
+* [Mint tokens](https://sui.gtokentool.com/en/Token/mint): 1 SUI
+* [Burn tokens](https://sui.gtokentool.com/en/Token/burn): 1 SUI
+* [Block an address](https://sui.gtokentool.com/en/Token/block): 1 SUI
+* [Create a pool](https://sui.gtokentool.com/en/LiquidityManagement/createPool): 1 SUI
+* [Add liquidity](https://sui.gtokentool.com/en/LiquidityManagement/addLiquidity): 3 SUI
+* [Remove liquidity](https://sui.gtokentool.com/en/LiquidityManagement/removeLiquidity): 2 SUI
+* [Market cap](https://sui.gtokentool.com/en/market): 0.02 SUI
+* [Batch transfer](https://sui.gtokentool.com/en/batchTool/batchTransfer/Token): 2 SUI per transaction
+* [Collect](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToOne): 0.1 SUI per source wallet
+* [Multi-sender](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany): 0.1 SUI per sending wallet
+* [Relay transfer](https://sui.gtokentool.com/en/batchTool/batchTransfer/relay): 10 SUI / 100 relay addresses
+* [Batch-create wallets](https://sui.gtokentool.com/en/walletManagement/batchCreateWallet): free
 
 ## Solana
 
-* [Copy-selling bot](https://sol.gtokentool.com/zh-CN/airdropSection/ReTran): 5%
-* [Auto-freeze](https://sol.gtokentool.com/zh-CN/airdropSection/AutoFreeze): 5%
-* [Quick freeze](https://sol.gtokentool.com/zh-CN/airdropSection/ConvenientFreeze): 0.05 SOL
-* [Targeted buy](https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress): 0.001 SOL
-* [Create a presale](https://sol.gtokentool.com/zh-CN/presale/createPresale): 2%
-* [Create a token](https://sol.gtokentool.com/zh-CN/Token/createToken): 0.05 SOL
-* [Update a token](https://sol.gtokentool.com/zh-CN/Token/management): 0.05 SOL
-* [Mint more / freeze / blocklist / withdraw trading tax / update metadata](https://sol.gtokentool.com/zh-CN/Token/management): 0.05 SOL each
-* [Remove authorities](https://sol.gtokentool.com/zh-CN/Token/management): 0.05 SOL
-* [Token snapshot](https://sol.gtokentool.com/zh-CN/Token/Snapshot): free
-* [Clone a token](https://sol.gtokentool.com/zh-CN/Token/cloneToken): 0.05 SOL
-* [Jup volume bot](https://sol.gtokentool.com/zh-CN/market/jupMarket): 0.001 SOL
-* [Raydium volume bot](https://sol.gtokentool.com/zh-CN/market/marketManagement): 0.001 SOL
-* [Pump volume bot](https://sol.gtokentool.com/zh-CN/market/jupMarket): 0.001 SOL
-* [Monthly volume bot membership](https://sol.gtokentool.com/zh-CN/market/member): 3 SOL
-* [Pump open trading and buy](https://sol.gtokentool.com/zh-CN/pump/bundle): 0.02 SOL
-* [Bonk open trading and buy](https://sol.gtokentool.com/zh-CN/LetsBonk/createToken): 0.03 SOL
-* [Pump sell all](https://sol.gtokentool.com/zh-CN/pump/pumpSell): 0.005 SOL
-* [Pump buy all](https://sol.gtokentool.com/zh-CN/pump/pumpBuy): 0.005 SOL
-* [Pump micro trades](https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade): 0.001 SOL per transaction
-* [Pump buy from new addresses (↑Makers)](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers): 0.001 SOL
-* [Pump buy from new addresses (↑Holders)](https://sol.gtokentool.com/zh-CN/pump/pumpHolderMaker): 0.001 SOL
-* [Pump sell and bundled buy](https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy): 0.005 SOL
-* [Pump migrate and buy](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy): 0.005 SOL
-* [Pump creator rewards](https://sol.gtokentool.com/zh-CN/pump/creatorFees): 5%
-* [Batch send SOL](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL): 0.004 SOL per transaction (up to 19 addresses per transaction)
-* [Batch send tokens](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token): 0.004 SOL per transaction (up to 8 addresses per transaction)
-* [Multi-sender](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer): 0.001 SOL
-* [Batch sweep](https://sol.gtokentool.com/zh-CN/batchTool/gather): 0.0005 SOL per address
-* [Batch-generate wallets](https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet): free
-* [Vanity addresses](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao): free
-* [Migrate assets](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets): 0.001 SOL
-* [Rent recovery](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery): 5%
-* [Batch rent recovery](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery): 5%
-* [Sell all holdings](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken): 1% fee
-* [SOL relay transfer](https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer): 0.0001 SOL per address (0.01 SOL for 100 addresses)
-* [WSOL swap](https://sol.gtokentool.com/zh-CN/walletManagement/WSOL): free for a limited time
-* [Create a market ID](https://sol.gtokentool.com/zh-CN/liquidityManagement/createMarket): 0.06 SOL
-* [Look up a market ID](https://sol.gtokentool.com/zh-CN/liquidityManagement/searchId): free
-* [Create liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool): 0.08 SOL per address
-* [Burn tokens](https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken): 0.01 SOL
-* [Burn liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken): 0.01 SOL
-* [Remove liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove): 0.005 SOL
-* [Batch remove liquidity](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove): 0.001 SOL
-* [Create a lock](https://sol.gtokentool.com/zh-CN/locks/createLock): 0.02 SOL
-* [Unlock tokens](https://sol.gtokentool.com/zh-CN/locks/managementLock): free
+* [Copy-selling bot](https://sol.gtokentool.com/en/airdropSection/ReTran): 5%
+* [Auto-freeze](https://sol.gtokentool.com/en/airdropSection/AutoFreeze): 5%
+* [Quick freeze](https://sol.gtokentool.com/en/airdropSection/ConvenientFreeze): 0.05 SOL
+* [Targeted buy](https://sol.gtokentool.com/en/airdropSection/buyToDesignatedAddress): 0.001 SOL
+* [Create a presale](https://sol.gtokentool.com/en/presale/createPresale): 2%
+* [Create a token](https://sol.gtokentool.com/en/Token/createToken): 0.05 SOL
+* [Update a token](https://sol.gtokentool.com/en/Token/management): 0.05 SOL
+* [Mint more / freeze / blocklist / withdraw trading tax / update metadata](https://sol.gtokentool.com/en/Token/management): 0.05 SOL each
+* [Remove authorities](https://sol.gtokentool.com/en/Token/management): 0.05 SOL
+* [Token snapshot](https://sol.gtokentool.com/en/Token/Snapshot): free
+* [Clone a token](https://sol.gtokentool.com/en/Token/cloneToken): 0.05 SOL
+* [Jup volume bot](https://sol.gtokentool.com/en/market/jupMarket): 0.001 SOL
+* [Raydium volume bot](https://sol.gtokentool.com/en/market/marketManagement): 0.001 SOL
+* [Pump volume bot](https://sol.gtokentool.com/en/market/jupMarket): 0.001 SOL
+* [Monthly volume bot membership](https://sol.gtokentool.com/en/market/member): 3 SOL
+* [Pump open trading and buy](https://sol.gtokentool.com/en/pump/bundle): 0.02 SOL
+* [Bonk open trading and buy](https://sol.gtokentool.com/en/LetsBonk/createToken): 0.03 SOL
+* [Pump sell all](https://sol.gtokentool.com/en/pump/pumpSell): 0.005 SOL
+* [Pump buy all](https://sol.gtokentool.com/en/pump/pumpBuy): 0.005 SOL
+* [Pump micro trades](https://sol.gtokentool.com/en/pump/pumpMicroTrade): 0.001 SOL per transaction
+* [Pump buy from new addresses (↑Makers)](https://sol.gtokentool.com/en/pump/pumpMakerBuyers): 0.001 SOL
+* [Pump buy from new addresses (↑Holders)](https://sol.gtokentool.com/en/pump/pumpHolderMaker): 0.001 SOL
+* [Pump sell and bundled buy](https://sol.gtokentool.com/en/pump/pumpSellAndBuy): 0.005 SOL
+* [Pump migrate and buy](https://sol.gtokentool.com/en/pump/pumpMigrationAndBuy): 0.005 SOL
+* [Pump creator rewards](https://sol.gtokentool.com/en/pump/creatorFees): 5%
+* [Batch send SOL](https://sol.gtokentool.com/en/batchTool/batchTransfer/SOL): 0.004 SOL per transaction (up to 19 addresses per transaction)
+* [Batch send tokens](https://sol.gtokentool.com/en/batchTool/batchTransfer/Token): 0.004 SOL per transaction (up to 8 addresses per transaction)
+* [Multi-sender](https://sol.gtokentool.com/en/batchTool/batchTransfer/ManyToManyTransfer): 0.001 SOL
+* [Batch sweep](https://sol.gtokentool.com/en/batchTool/gather): 0.0005 SOL per address
+* [Batch-generate wallets](https://sol.gtokentool.com/en/walletManagement/batchCreateWallet): free
+* [Vanity addresses](https://sol.gtokentool.com/en/walletManagement/LiangHao): free
+* [Migrate assets](https://sol.gtokentool.com/en/walletManagement/migrateAssets): 0.001 SOL
+* [Rent recovery](https://sol.gtokentool.com/en/walletManagement/rentRecovery): 5%
+* [Batch rent recovery](https://sol.gtokentool.com/en/walletManagement/batchRentRecovery): 5%
+* [Sell all holdings](https://sol.gtokentool.com/en/walletManagement/swapWalletAllToken): 1% fee
+* [SOL relay transfer](https://sol.gtokentool.com/en/walletManagement/relayTransfer): 0.0001 SOL per address (0.01 SOL for 100 addresses)
+* [WSOL swap](https://sol.gtokentool.com/en/walletManagement/WSOL): free for a limited time
+* [Create a market ID](https://sol.gtokentool.com/en/liquidityManagement/createMarket): 0.06 SOL
+* [Look up a market ID](https://sol.gtokentool.com/en/liquidityManagement/searchId): free
+* [Create liquidity](https://sol.gtokentool.com/en/liquidityManagement/CreatePool): 0.08 SOL per address
+* [Burn tokens](https://sol.gtokentool.com/en/liquidityManagement/burnToken): 0.01 SOL
+* [Burn liquidity](https://sol.gtokentool.com/en/liquidityManagement/burnToken): 0.01 SOL
+* [Remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/remove): 0.005 SOL
+* [Batch remove liquidity](https://sol.gtokentool.com/en/liquidityManagement/batchRemove): 0.001 SOL
+* [Create a lock](https://sol.gtokentool.com/en/locks/createLock): 0.02 SOL
+* [Unlock tokens](https://sol.gtokentool.com/en/locks/managementLock): free
 
 ## Connect with GTokenTool
 

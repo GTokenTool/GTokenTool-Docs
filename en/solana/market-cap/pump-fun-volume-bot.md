@@ -35,7 +35,7 @@ With the Pump.fun volume bot you can manage many accounts in one place, run batc
 
 ### 1. Connect your wallet
 
-Open the Pump.fun volume bot page: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket). Click to connect a wallet in the top right and choose the Main network.
+Open the Pump.fun volume bot page: [https://sol.gtokentool.com/en/market/pumpMarket](https://sol.gtokentool.com/en/market/pumpMarket). Click to connect a wallet in the top right and choose the Main network.
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
 

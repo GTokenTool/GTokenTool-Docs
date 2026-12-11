@@ -24,7 +24,7 @@ hidden: true
 
 ### 1. Connect your wallet
 
-Open the Solana auto-sell page: [https://sol.gtokentool.com/zh-CN/market/AutoSell](https://sol.gtokentool.com/zh-CN/market/AutoSell). Click to connect a wallet in the top right and choose the Main network.
+Open the Solana auto-sell page: [https://sol.gtokentool.com/en/market/AutoSell](https://sol.gtokentool.com/en/market/AutoSell). Click to connect a wallet in the top right and choose the Main network.
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-08-22.png" alt=""><figcaption></figcaption></figure>
 

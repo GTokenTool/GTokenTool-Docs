@@ -23,7 +23,7 @@ The service fee is **0.004 SOL per transaction**. One SOL transaction carries up
 
 ### 1. Open batch transfer and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer)
+Open [https://sol.gtokentool.com/en/batchTool/batchTransfer](https://sol.gtokentool.com/en/batchTool/batchTransfer)
 
 Pick **Solana Mainnet** in the top right, then click **Connect**. Once connected, the confirmation panel shows your balance and other details.
 

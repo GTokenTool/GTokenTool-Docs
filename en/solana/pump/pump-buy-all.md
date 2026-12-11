@@ -21,7 +21,7 @@ description: Buy a pump.fun token from several imported wallets in one Jito bund
 
 ### 1. Open the batch buy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.com/zh-CN/pump/pumpBuy)
+Open: [https://sol.gtokentool.com/en/pump/pumpBuy](https://sol.gtokentool.com/en/pump/pumpBuy)
 
 The page title is **Batch buy from imported wallets**. Click **Connect** to connect your wallet.
 

@@ -23,7 +23,7 @@ The platform fee is shown on the page, and network gas is extra.
 
 ### 1. Open the multi-sender page
 
-Multi-sender: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany)
+Multi-sender: [https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany)
 
 Check that the network in the top right is **Mainnet**; you can also switch over from the **This module** panel on the right. The page runs in three stages: prepare, confirm, send.
 

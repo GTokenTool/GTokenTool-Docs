@@ -19,7 +19,7 @@ The copy-sell bot watches buy orders on the Solana tokens you choose and sells a
 
 ### 1. Open the copy-sell bot page and connect your wallet
 
-Open the copy-sell bot page: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)
+Open the copy-sell bot page: [https://sol.gtokentool.com/en/market/followUpSell](https://sol.gtokentool.com/en/market/followUpSell)
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**.
 

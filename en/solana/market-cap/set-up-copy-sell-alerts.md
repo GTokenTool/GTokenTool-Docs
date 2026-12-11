@@ -33,7 +33,7 @@ In the same group, add <mark style="color:purple;">@hdjfnmdbot</mark>. After tha
 
 ### 3. Enter the group ID on the copy-sell page
 
-Open the copy-sell bot page: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)
+Open the copy-sell bot page: [https://sol.gtokentool.com/en/market/followUpSell](https://sol.gtokentool.com/en/market/followUpSell)
 
 Under **Sell rules** you will find **Notifications and infrastructure**. It is optional; monitoring works fine without it. **Telegram notifications** is on by default on the copy-sell page. Enter the group ID you copied in **Group ID**; the placeholder reads "Enter your Telegram group ID".
 

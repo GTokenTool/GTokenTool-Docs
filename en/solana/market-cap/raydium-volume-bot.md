@@ -24,7 +24,7 @@ The Raydium entry opens the same volume tool. Only the left nav says Raydium, th
 
 ### 1. Open volume from the Raydium entry
 
-Open the Raydium entry: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0)
+Open the Raydium entry: [https://sol.gtokentool.com/en/market/jupMarket?dex=0](https://sol.gtokentool.com/en/market/jupMarket?dex=0)
 
 Check that the left nav says Raydium, the right panel says "This module · Raydium zone", and **DEX selection** defaults to Raydium AMM. Click **Connect** in the top right and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
 
@@ -55,7 +55,7 @@ The buttons under **Run log** are **Start**, **Stop**, **Clear log**, and **Chec
 
 ### Q: Where does the old marketManagement address point now?
 
-**A:** `https://sol.gtokentool.com/zh-CN/market/marketManagement` redirects to the Jup entry at `https://sol.gtokentool.com/zh-CN/market/jupMarket`. To start from the Raydium entry with Raydium AMM selected by default, use `https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0`.
+**A:** `https://sol.gtokentool.com/en/market/marketManagement` redirects to the Jup entry at `https://sol.gtokentool.com/en/market/jupMarket`. To start from the Raydium entry with Raydium AMM selected by default, use `https://sol.gtokentool.com/en/market/jupMarket?dex=0`.
 
 ### Q: Can I still pick Raydium V2 or V3?
 

@@ -22,7 +22,7 @@ The platform fee is **2 SUI per transfer** (check the page for the current rate)
 
 ### 1. Open the batch transfer page
 
-Batch transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)
+Batch transfer: [https://sui.gtokentool.com/en/batchTool/batchTransfer/Token](https://sui.gtokentool.com/en/batchTool/batchTransfer/Token)
 
 Check that the network in the top right is **Mainnet**, then click **Connect wallet**. The **This module** panel on the right switches between the four modes; this one is one-to-many.
 

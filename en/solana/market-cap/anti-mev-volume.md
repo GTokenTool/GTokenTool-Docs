@@ -6,7 +6,7 @@ description: The anti-MEV volume mode on the Volume page, including token as fee
 
 Anti-MEV volume is a mode on the **Volume** page, not a separate URL. Choosing the token pair, importing wallets, setting the execution interval, and reading the log work the same way as in [Volume bot tutorial](jup-volume-bot.md). This guide only covers the extra fields this mode adds.
 
-You can start from the Jup entry [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) or the [Raydium entry](raydium-volume-bot.md), then select anti-MEV volume in **Mode**.
+You can start from the Jup entry [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket) or the [Raydium entry](raydium-volume-bot.md), then select anti-MEV volume in **Mode**.
 
 ## Video demo
 
@@ -24,7 +24,7 @@ You can start from the Jup entry [https://sol.gtokentool.com/zh-CN/market/jupMar
 
 ### 1. Open volume and set the token, DEX, and wallets
 
-Open [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) (default DEX PumpFun AMM), or use the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
+Open [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket) (default DEX PumpFun AMM), or use the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
 
 Pick the target and base token in **Token pair**, pick the matching pool in **DEX selection**, then click **Import wallet** in **Wallet list**. Screenshots and the full walkthrough for these steps are in the main tutorial.
 

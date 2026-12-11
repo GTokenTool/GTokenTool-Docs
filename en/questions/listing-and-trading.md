@@ -147,7 +147,7 @@ A token only creates value once it circulates; creating it is not the end of the
 
 ### 27. **So what is a market ID?**\* An Openbook Market ID is a unique ID that lets your token trade on DeFi platforms. Trading platforms use it to find your liquidity, so one ID maps to one trading pair (USDT/SOL, for example). It is a legacy product and not required.
 
-* [Create a market ID tool](https://sol.gtokentool.com/zh-CN/liquidityManagement/createMarket), [create a market ID guide](https://docs.gtokentool.com/solana/liquidity-management/openbook-marketplace-id-creation).
+* [Create a market ID tool](https://sol.gtokentool.com/en/liquidityManagement/createMarket), [create a market ID guide](https://docs.gtokentool.com/solana/liquidity-management/openbook-marketplace-id-creation).
 
 ### 28. **I created a pool, but trading still says liquidity is insufficient. Why?**\* Usually there are two reasons:
 

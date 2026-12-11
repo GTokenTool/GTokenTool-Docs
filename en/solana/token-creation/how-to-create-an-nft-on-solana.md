@@ -21,7 +21,7 @@ This is the same feature as [Create a Solana NFT](create-a-solana-nft.md), which
 
 ### 1. Connect Phantom
 
-Open the token creation page: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), click **Connect wallet**, and select **Main** as the network. The screenshot uses testnet; use Main for a real NFT.
+Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](https://sol.gtokentool.com/en/Token/createToken), click **Connect wallet**, and select **Main** as the network. The screenshot uses testnet; use Main for a real NFT.
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Clicking connect wallet and choosing the network</p></figcaption></figure>
 

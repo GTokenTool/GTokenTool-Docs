@@ -12,13 +12,13 @@ Targeted buy purchases the token straight into the wallet addresses you enter, o
 2. The address of the token to buy, and the wallet addresses that will receive it (one per line).
 3. A funding wallet. This page imports it under **Funding wallet** with **Private key**; there is no button called local import. Never send your private key to anyone, and never expose it in chats or screenshots. This guide does not show a filled-in private key field.
 4. Enough of the pay token in the funding wallet (SOL when the page opens, or USDC or USDT if you prefer), plus enough SOL for the 0.001 SOL service fee, network fees, and the rent to create a token account when a receiving address doesn't have one yet.
-5. The old address `https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress` redirects to the current entry.
+5. The old address `https://sol.gtokentool.com/en/airdropSection/buyToDesignatedAddress` redirects to the current entry.
 
 ## Steps
 
 ### 1. Open the targeted buy page and check the network
 
-Open the targeted buy page: [https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress](https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress)
+Open the targeted buy page: [https://sol.gtokentool.com/en/market/buyToDesignatedAddress](https://sol.gtokentool.com/en/market/buyToDesignatedAddress)
 
 Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
 

@@ -23,7 +23,7 @@ If you only need a plain token without fees, see [Create a Solana token](create-
 
 ### 1. Connect Phantom
 
-Open the token creation page: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)
+Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](https://sol.gtokentool.com/en/Token/createToken)
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. The screenshot uses testnet; use Main for a real token.
 

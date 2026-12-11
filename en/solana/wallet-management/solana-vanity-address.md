@@ -23,7 +23,7 @@ The service fee is **none**. The character set is Base58 (58 characters), which 
 
 ### 1. Open the vanity address page
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao)
+Open [https://sol.gtokentool.com/en/walletManagement/LiangHao](https://sol.gtokentool.com/en/walletManagement/LiangHao)
 
 Check the top right shows Chinese and **Solana Mainnet**.
 

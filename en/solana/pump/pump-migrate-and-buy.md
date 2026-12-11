@@ -20,7 +20,7 @@ description: Buy on the pump.fun bonding curve, migrate the token to PumpSwap, a
 
 ### 1. Open the Pump migrate and buy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy)
+Open: [https://sol.gtokentool.com/en/pump/pumpMigrationAndBuy](https://sol.gtokentool.com/en/pump/pumpMigrationAndBuy)
 
 The page title is **Pump migrate and buy**. **Connect** is visible while you are disconnected.
 

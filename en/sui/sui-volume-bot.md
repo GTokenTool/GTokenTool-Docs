@@ -24,7 +24,7 @@ The platform fee is **0.02 SUI per on-chain transaction**, and you pay network g
 
 ### 1. Open the volume bot and connect a wallet
 
-Volume bot: [https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool.com/zh-CN/market)
+Volume bot: [https://sui.gtokentool.com/en/market](https://sui.gtokentool.com/en/market)
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and use Sui Wallet (Slush).
 

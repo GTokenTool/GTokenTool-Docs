@@ -21,7 +21,7 @@ Snapshots are commonly used to distribute airdrops, settle voting power or rewar
 
 ### 1. Open the snapshot page and select mainnet
 
-Open the [token snapshot](https://sol.gtokentool.com/zh-CN/Token/Snapshot) page and select **Main** (mainnet) as the network node. This feature needs no wallet.
+Open the [token snapshot](https://sol.gtokentool.com/en/Token/Snapshot) page and select **Main** (mainnet) as the network node. This feature needs no wallet.
 
 <figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Open the token snapshot page and select mainnet</p></figcaption></figure>
 

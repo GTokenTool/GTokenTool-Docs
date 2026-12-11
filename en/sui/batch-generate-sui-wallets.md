@@ -23,7 +23,7 @@ Generation happens entirely in your browser. Nothing goes through a server, and 
 
 ### 1. Open the batch create wallet page
 
-Open [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
+Open [https://sui.gtokentool.com/en/walletManagement/batchCreateWallet](https://sui.gtokentool.com/en/walletManagement/batchCreateWallet)
 
 <figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Batch create wallet page"><figcaption><p>Batch create wallet page: enter a count</p></figcaption></figure>
 

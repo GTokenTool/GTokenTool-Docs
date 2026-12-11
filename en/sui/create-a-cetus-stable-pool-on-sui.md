@@ -22,7 +22,7 @@ The platform fee is **1 SUI per transaction**. Cetus's own pool creation fee and
 
 ### 1. Open create liquidity and connect your wallet
 
-Create liquidity: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool)
+Create liquidity: [https://sui.gtokentool.com/en/LiquidityManagement/createPool](https://sui.gtokentool.com/en/LiquidityManagement/createPool)
 
 Check that the network in the top right is **Mainnet**, then click **Connect wallet**. Sui Wallet (Slush) is recommended.
 

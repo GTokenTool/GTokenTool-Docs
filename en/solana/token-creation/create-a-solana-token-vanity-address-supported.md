@@ -24,7 +24,7 @@ This guide covers the standard SPL token. If you need a token that charges a fee
 
 ### 1. Connect Phantom
 
-Open the token creation page: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)
+Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](https://sol.gtokentool.com/en/Token/createToken)
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. Once connected, your wallet address appears in the top right corner. The screenshot uses testnet; use Main for a real token.
 

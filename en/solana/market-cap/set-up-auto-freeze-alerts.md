@@ -33,7 +33,7 @@ In the same group, add <mark style="color:purple;">@OfflineTxBot</mark>. After t
 
 ### 3. Turn on notifications on the auto-freeze page and enter the group ID
 
-Open the auto-freeze page: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentool.com/zh-CN/market/autoFreeze)
+Open the auto-freeze page: [https://sol.gtokentool.com/en/market/autoFreeze](https://sol.gtokentool.com/en/market/autoFreeze)
 
 In **Monitor settings**, open **Advanced settings** (optional, collapsed by default). On this page **Telegram notifications** is off by default, so switch it on, then enter the group ID you copied in **Group ID**; the placeholder reads "Enter your Telegram group ID".
 

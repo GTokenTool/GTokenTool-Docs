@@ -22,7 +22,7 @@ Open the **Pump launch and buy** page, enter your token details, and upload a lo
 
 ### 1. Open the Pump launch and buy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/zh-CN/pump/bundle)
+Open: [https://sol.gtokentool.com/en/pump/bundle](https://sol.gtokentool.com/en/pump/bundle)
 
 The page title is **Pump launch and buy**. Click **Connect** in the top right and confirm the network is **Solana Mainnet**. The language switcher is set to Chinese.
 

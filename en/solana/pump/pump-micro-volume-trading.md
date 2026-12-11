@@ -21,7 +21,7 @@ description: Keep placing small buy orders on a pump.fun token from imported wal
 
 ### 1. Open the micro volume trading page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade)
+Open: [https://sol.gtokentool.com/en/pump/pumpMicroTrade](https://sol.gtokentool.com/en/pump/pumpMicroTrade)
 
 The page title is **Micro volume trading**. Click **Connect** to connect your wallet.
 

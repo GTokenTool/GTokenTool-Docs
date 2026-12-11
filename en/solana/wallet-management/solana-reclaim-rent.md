@@ -23,7 +23,7 @@ The service fee is **5%** of what you reclaim, about **0.0001 SOL** per account.
 
 ### 1. Open rent reclaim and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
+Open [https://sol.gtokentool.com/en/walletManagement/rentRecovery](https://sol.gtokentool.com/en/walletManagement/rentRecovery)
 
 Choose **Solana Mainnet** and click **Connect**. You land on the **Current wallet** tab.
 
@@ -54,7 +54,7 @@ Burning a non-empty account can't be undone. Check once more that the list holds
 
 ### 4. When you need a batch of private keys
 
-Switch to the **Batch import wallets** tab (the URL becomes `rentRecovery?mode=batch`); the workflow is in the batch guide. You can also start from the [batch entry point](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery), which redirects to the batch mode of the same page.
+Switch to the **Batch import wallets** tab (the URL becomes `rentRecovery?mode=batch`); the workflow is in the batch guide. You can also start from the [batch entry point](https://sol.gtokentool.com/en/walletManagement/batchRentRecovery), which redirects to the batch mode of the same page.
 
 <figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Batch import wallets tab"><figcaption><p>The Batch import wallets mode on the same page</p></figcaption></figure>
 

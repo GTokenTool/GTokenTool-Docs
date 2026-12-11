@@ -17,7 +17,7 @@ description: Sell from one wallet and buy from several others in the same Jito b
 
 ### 1. Open the sell and rebuy page
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpSellAndBuy)
+Open: [https://sol.gtokentool.com/en/pump/pumpSellAndBuy](https://sol.gtokentool.com/en/pump/pumpSellAndBuy)
 
 The page title is **Sell and rebuy**. While disconnected the main action is **Connect**. The empty form has no DEX selector.
 

@@ -4,7 +4,7 @@ description: Sell on LetsBonk. The product page is Batch sell from multiple wall
 
 # Letsbonk sell all
 
-This tool sells on LetsBonk. Open [Batch sell from multiple wallets](https://sol.gtokentool.com/zh-CN/pump/pumpSell); the empty form is titled **Batch sell from multiple wallets**. The full steps are the same as in the Pump sell all guide, and this page keeps the original video.
+This tool sells on LetsBonk. Open [Batch sell from multiple wallets](https://sol.gtokentool.com/en/pump/pumpSell); the empty form is titled **Batch sell from multiple wallets**. The full steps are the same as in the Pump sell all guide, and this page keeps the original video.
 
 ## Video tutorial
 
@@ -21,7 +21,7 @@ This tool sells on LetsBonk. Open [Batch sell from multiple wallets](https://sol
 
 ### 1. Open Batch sell from multiple wallets
 
-Open: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.com/zh-CN/pump/pumpSell)
+Open: [https://sol.gtokentool.com/en/pump/pumpSell](https://sol.gtokentool.com/en/pump/pumpSell)
 
 The page title is **Batch sell from multiple wallets**. Click **Connect** and confirm **Solana Mainnet**. There is no DEX or pool type dropdown on this page. The Pump sell all guide has the finer steps.
 

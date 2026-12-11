@@ -20,7 +20,7 @@ Supported: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 ### 1. Open the remove liquidity page and connect your wallet
 
-Open [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
+Open [https://sol.gtokentool.com/en/liquidityManagement/remove](https://sol.gtokentool.com/en/liquidityManagement/remove)
 
 <figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Remove liquidity form with no wallet connected"><figcaption><p>Remove liquidity on Solana (not connected / fee 0.005 SOL)</p></figcaption></figure>
 
