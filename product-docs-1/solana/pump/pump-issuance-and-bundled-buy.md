@@ -24,7 +24,7 @@ description: 'Pump.fun에서 토큰을 만들고 생성 지갑의 첫 매수와 
 
 [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/zh-CN/pump/bundle)을 엽니다.
 
-페이지 제목은 'Pump 출시 및 매수'입니다. 오른쪽 위 **Connect**를 눌러 지갑을 연결하고 네트워크가 **Solana Mainnet**인지 확인합니다. 언어 전환은 '中文'으로 표시됩니다.
+페이지 제목은 'Pump 출시 및 매수'입니다. 오른쪽 위 **Connect**를 눌러 지갑을 연결하고 네트워크가 **Solana Mainnet**인지 확인합니다. 언어 전환은 '한국어'로 표시됩니다.
 
 <figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Pump 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 토큰 정보, 토큰 아이콘, 기능 옵션, 다른 지갑 매수 파라미터, 토큰 컨트랙트와 발행 영역, 발행 버튼은 Connect</p></figcaption></figure>
 

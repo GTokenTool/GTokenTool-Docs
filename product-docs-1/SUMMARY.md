@@ -15,7 +15,6 @@
 * [시작하기](evm/start/README.md)
   * [MetaMask 지갑 설치](fu-zhu-xin-xi/metamask-installation.md)
   * [테스트 코인 수도꼭지](fu-zhu-xin-xi/ce-shi-bi-shui-long-tou.md)
-  * [테스트 코인 수도꼭지](fu-zhu-xin-xi/ce-shi-bi-shui-long-tou.md)
   * [멀티체인 지원](evm/start/duo-lian-zhi-chi.md)
 * [토큰 생성](chuang-jian-dai-bi/biao-zhun-dai-bi/README.md)
   * [토큰 유형 비교](chuang-jian-dai-bi/dai-bi-lei-xing.md)
@@ -206,6 +205,17 @@
   * [Suiet 지갑 설치(서비스 종료)](sui/suiet-qian-bao-an-zhuang-jiao-cheng.md)
   * [Sui NFT 생성(Move)](sui/sui-chuang-jian-yi-ge-fei-tong-zhi-hua-dai-bi.md)
 
+## Tron
+
+* [SUNswap 유동성 추가](tron/sunswap-tian-jia-liu-dong-xing-jiao-cheng.md)
+* [TronLink 지갑 설치](tron/tronlink.md)
+* [Tron 원클릭 발행](tron/tron-yi-jian-fa-bi-jiao-cheng.md)
+* [Tron 일괄 전송](tron/tron-pi-liang-fa-song-dai-bi-jiao-cheng.md)
+* [Tron 일괄 수거](tron/tron-pi-liang-gui-ji-jiao-cheng.md)
+* [Tron 지갑 일괄 생성](tron/tron-pi-liang-sheng-cheng-qian-bao-jiao-cheng.md)
+* [Tron 에너지 임대](tron/tron-neng-liang-zu-ling-jiao-cheng.md)
+* [토큰 소스 공개](tron/dai-bi-kai-yuan.md)
+
 ## TON
 
 * [TON 토큰](ton-jiao-cheng/dai-bi/README.md)
@@ -226,9 +236,15 @@
   * [TON 테스트 코인 수령](ton-jiao-cheng/ton-ling-qu-ce-shi-bi-jiao-cheng.md)
   * [TonRaffles 락 플랫폼](ton-jiao-cheng/ton-suo-chi-ping-tai-tonraffles-shi-yong-jiao-cheng.md)
 
-## Legacy docs
+## Auxiliary
 
-* [Solana (기존)](solana/undefined/README.md)
-* [TON](ton.md)
-* [SUI](sui.md)
-* [TRON](tron.md)
+* [X Layer 토큰 소스 공개 검증](fu-zhu-xin-xi/x-layer-dai-bi-kai-yuan-yan-zheng-jiao-cheng.md)
+* [Ave 검사에서 전부 초록색이 되려면?](fu-zhu-xin-xi/ave-check.md)
+* [자주 발생하는 오류 점검](fu-zhu-xin-xi/issues-and-fixes.md)
+* [자주 쓰는 용어집](fu-zhu-xin-xi/glossary.md)
+
+## More
+
+* [뉴스](xin-wen/README.md)
+* [서비스 약관](xiang-guan-sheng-ming/fu-wu-tiao-kuan.md)
+* [면책 조항](xiang-guan-sheng-ming/mian-ze-sheng-ming.md)

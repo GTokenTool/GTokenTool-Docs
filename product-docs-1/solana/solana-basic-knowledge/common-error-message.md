@@ -1,5 +1,5 @@
 ---
-description: 'Solana / GTokenTool 사용 중 흔한 Program Error 메시지와 대응思路.'
+description: 'Solana / GTokenTool 사용 중 흔한 Program Error 메시지와 대응 방향.'
 ---
 
 # Solana 온체인 흔한 오류 정리
