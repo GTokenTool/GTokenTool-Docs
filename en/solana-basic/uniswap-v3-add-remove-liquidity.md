@@ -19,7 +19,7 @@ Uniswap V3 uses concentrated liquidity: you can provide liquidity inside a singl
 
 Click **Pools** → **+ New Position** and select two tokens.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Creating a V3 position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Selecting the pair and the fee tier</p></figcaption></figure>
 
 ### 2. Choose the fee tier
 
@@ -29,13 +29,13 @@ Click **Pools** → **+ New Position** and select two tokens.
 
 Min Price is the lower bound, Max Price the upper bound, and Current Price the price you're trading at now. The narrower the range, the more capital efficient the position, but the more easily the price leaves it and fees stop.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Setting the price range</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Setting the price range</p></figcaption></figure>
 
 ### 4. Enter amounts and approve
 
 The first time you provide liquidity for a token you need to approve it. With USDT, click **Approve USDT**, wait for the approval, then click **Add**.
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Approving and entering amounts</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Entering the deposit amounts</p></figcaption></figure>
 
 ### 5. Confirm the deposit
 
