@@ -30,9 +30,9 @@ Open the [MetaMask download page](https://metamask.io/download/) and pick your b
 
 Check for the fox logo and the `metamask.io` publisher, then click **Add to Chrome** → **Add extension**. Once it installs, pin the icon to your browser toolbar so it is one click away next time.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Search the Chrome Web Store for MetaMask and check the publisher is metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Search the Chrome Web Store for MetaMask and check the publisher is metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Click Add to Chrome to install the extension</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Pick Chrome on the MetaMask download page</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Click Add extension in the browser prompt</p></figcaption></figure>
 
