@@ -36,7 +36,7 @@ The page notes that you can lower GAS when running anti-MEV volume, and raise it
 
 Advanced settings are off by default: multi-threaded, multiple tokens in one run, token as fee, flash loan, rounds. **Token as fee** and **Flash loan** are the two options anti-MEV volume adds over pump. The advanced settings note reads: "All the optional features live here, collapsed by default; leave it alone unless you need it."
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Anti-MEV volume mode: amount, execution parameters, token as fee, and flash loan"><figcaption><p>Select anti-MEV volume. Token as fee and flash loan appear in advanced settings, off by default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Snipe protection mode with Advanced Settings expanded"><figcaption><p><strong>Snipe protection</strong> is the mode this guide calls anti-MEV volume. <strong>Amount</strong> (03) is <strong>Fixed</strong> 0.01 SOL like Buy, and the expanded <strong>Advanced Settings</strong> (05) holds <strong>Multithreading</strong>, <strong>Multi-token mode</strong>, <strong>Pay the fee with the token</strong>, <strong>Flash Loan</strong> and <strong>Rounds</strong>, all off by default</p></figcaption></figure>
 
 ### 3. Click **Start** and keep the page open
 
