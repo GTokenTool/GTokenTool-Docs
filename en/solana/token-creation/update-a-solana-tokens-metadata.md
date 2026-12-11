@@ -26,7 +26,7 @@ Open the token update page: [https://sol.gtokentool.com/en/Token/management/acti
 
 Connect your wallet and select **Main** as the network.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Connect a wallet and choose the Solana Mainnet node</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Connect a wallet on Solana to continue, with Phantom detected</p></figcaption></figure>
 
 ### 2. Enter the token and check the update authority
 

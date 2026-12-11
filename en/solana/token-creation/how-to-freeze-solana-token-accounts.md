@@ -22,7 +22,7 @@ Open the freeze account page: [https://sol.gtokentool.com/en/Token/management/ac
 
 Connect your wallet and select **Main** (mainnet) as the network node.
 
-<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Connect a wallet and choose the Solana Mainnet node</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Connect a wallet on Solana to continue, with Phantom detected</p></figcaption></figure>
 
 ### 2. Choose single or bulk freeze and unfreeze
 
