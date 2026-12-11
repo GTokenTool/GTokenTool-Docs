@@ -28,7 +28,7 @@ Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 with no wallet connected"><figcaption><p>Create liquidity pool · Raydium AMM V4 (fee: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="Create liquidity pool with the Raydium AMM V4 tab selected"><figcaption><p>Create liquidity pool, Raydium · AMM V4 selected (fee: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Pick the pool type "AMM V4"
 
