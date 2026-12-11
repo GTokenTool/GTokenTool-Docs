@@ -54,13 +54,13 @@ The ratio of that first deposit is the pool's starting price. Put in 100 TON and
 * **Service fee**: 2 TON per wallet operation, plus on-chain gas.
 * Make sure the wallet holds enough TON and Jettons.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage and fees"><figcaption><p>Red box: slippage; the service fee notes sit below</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage and fees"><figcaption><p>SLIPPAGE (%) at 1%, the note on the minimum LP out, and the pool and wallet notices below</p></figcaption></figure>
 
 ### 6. Create the liquidity
 
 Click **Create liquidity** and confirm the transaction in your wallet. Once it lands on-chain, the pool shows up on STON.fi and the LP goes into your wallet.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Create liquidity button"><figcaption><p>Red box: Create liquidity; the button works once a wallet is connected and the fields are filled</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Create liquidity button"><figcaption><p>The service fee line for 2 TON and the Create a pool button under it</p></figcaption></figure>
 
 ## Results and notes
 

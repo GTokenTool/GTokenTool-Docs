@@ -26,13 +26,13 @@ At the top of the page you can choose the operation mode:
 * **Wallet operation**: use the connected wallet, one signature per step;
 * **Private key operation**: import a private key or mnemonic and sign locally, which suits withdrawing from several wallets.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Remove liquidity"><figcaption><p>The remove liquidity page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Remove liquidity"><figcaption><p>The Remove liquidity page with Wallet Operation selected and My liquidity below</p></figcaption></figure>
 
 ### 2. Find the LP position and select it
 
 Connect or import a wallet, then click **Refresh**. **My liquidity** lists the pools the address holds, along with the LP balance, LP share and value. Check the pool, then click **Select**.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP positions"><figcaption><p>Red box: select the LP position to withdraw</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP positions"><figcaption><p>A wallet imported with Private Key Operation, and My liquidity waiting until that wallet holds LP</p></figcaption></figure>
 
 ### 3. Set the withdrawal percentage
 

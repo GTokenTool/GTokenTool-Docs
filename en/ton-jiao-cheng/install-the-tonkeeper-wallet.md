@@ -18,7 +18,7 @@ Tonkeeper is one of the most widely used wallets in the TON ecosystem, available
 
 Open the store link above and click **Add to Chrome**.
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption><p>The Keeper listing in the Chrome Web Store, with Add to Chrome next to the name</p></figcaption></figure>
 
 A dialog appears; click **Add extension**.
 

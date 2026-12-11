@@ -36,7 +36,7 @@ A list of wallets appears. Choose Tonkeeper, then approve the connection in the 
 
 Click `Add liquidity` on the page and choose the token you want to pair.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption><p>The STON.fi Pools page with Provide liquidity and earn fees and the Add liquidity button</p></figcaption></figure>
 
 Enter the token contract address, then set how many of the token you are adding.
 

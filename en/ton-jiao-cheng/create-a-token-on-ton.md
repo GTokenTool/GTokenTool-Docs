@@ -52,7 +52,7 @@ The **Fee breakdown** at the bottom of the page lists the **5 TON** service fee;
 
 When everything looks right, click **Deploy**, confirm the transaction in Tonkeeper and pay the fees, then wait for it to land on-chain. (The wallet popup may be titled Keeper; it is the same wallet. Before you connect, the button reads **Connect wallet**; it only changes to **Deploy** once a wallet is connected.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Confirm the transaction in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>The Connect wallet button above the Fee breakdown, which lists the 5 TON platform fee</p></figcaption></figure>
 
 ### 4. After deployment
 
