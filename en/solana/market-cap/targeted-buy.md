@@ -20,7 +20,7 @@ Targeted buy purchases the token straight into the wallet addresses you enter, o
 
 Open the targeted buy page: [https://sol.gtokentool.com/en/market/buyToDesignatedAddress](https://sol.gtokentool.com/en/market/buyToDesignatedAddress)
 
-Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to Chinese. All screenshots in this guide show the page before a wallet is connected.
+Click **Connect** in the top right to connect a wallet, and confirm the network is **Solana Mainnet**; the language switcher is set to English. All screenshots in this guide show the page before a wallet is connected.
 
 <figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Buy Into Target Wallets page with Connect and Solana Mainnet in the top right"><figcaption><p>Open the Buy Into Target Wallets page, click Connect, and confirm the network is Solana Mainnet</p></figcaption></figure>
 
