@@ -149,6 +149,12 @@
   * [Solana 카피셀 봇](solana/market-cap/solana-follow-up-robot-tutorial.md)
   * [Raydium 시가총액 봇](solana/market-cap/raydium-volume-bot.md)
   * [시가총액 봇](solana/market-cap/jup-volume-bot.md)
+  * [시가총액 샌드위치 방지 거래량](solana/market-cap/pump.fun-market-cap-anti-pinch-brush-amount.md)
+  * [시가총액 멀티스레드 빠른 매도](solana/market-cap/market-cap-multi-threaded-rapid-market-dumping.md)
+  * [Letsbonk 토큰 Jup 시가총액](solana/market-cap/jup-market-cap-management-robot-letsbonk.md)
+  * [지정 매수](solana/market-cap/target-buy.md)
+  * [Solana 자동 동결](solana/market-cap/solana-auto-freeze-tutorial.md)
+  * [Solana 자동 매도](solana/market-cap/solana-automatic-sell.md)
 * [룬](solana/rune/pre-sale-creation.md)
   * [Solana 프리세일 생성](solana/rune/pre-sale-creation.md)
 
