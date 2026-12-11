@@ -1,0 +1,89 @@
+---
+description: "En la página única de creación, elige Orca; 0,08 SOL por pool."
+---
+
+# Orca: crear pool estable
+
+La herramienta de **creación de pools** reúne varios DEX en una página: conectas el monedero, eliges la plataforma **Orca**, indicas el par y las cantidades (o el precio) y firmas. La entrada actual es [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); este artículo solo cubre **Orca**.
+
+La comisión es de **0,08 SOL por pool** (una vez). Aparte, la cadena cobra la creación y el alquiler de cada pool según lo que indique la opción en CreatePool (cada tipo tiene un coste en cadena distinto). **Orca** crea el pool estable; después se ve en el frontend de Orca y, cuando lo recogen los agregadores, puede enrutar operaciones.
+
+## Antes de empezar
+
+1. Un monedero de Solana ([instalar Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), en **Solana Mainnet**.
+2. Reserva **0,08 SOL** de comisión, el coste en cadena y algo de red.
+3. El **token objetivo** (SPL fungible o Token-2022; NFT no) y saldo de cotización.
+4. Reserva 0,08 SOL de plataforma, más el coste de cuentas/pool de Orca que indique la página, más red.
+5. Conexión estable (VPN si hace falta).
+
+## Pasos
+
+### 1. Abre la página y conecta
+
+Abre [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
+
+Confirma el idioma y **Solana Mainnet** y pulsa «Connect».
+
+<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="Orca"><figcaption><p>Crear pool · Orca (0,08 SOL por pool)</p></figcaption></figure>
+
+### 2. Elige la pestaña «Orca»
+
+Arriba selecciona **Orca** (la etiqueta actual dice Orca, no «Orca stable»; el formulario puede seguir mencionando «stable pool»). Cada plataforma es un DEX y contrato distintos; las posiciones no se comparten.
+
+Rellena precio inicial y cantidad según el formulario de pool concentrado/estable y revisa antes de firmar.
+
+### 3. Elige el par y rellena los parámetros
+
+* **Precio inicial**: según la definición de la página.
+* **Cantidad a depositar**: según la página.
+* **Otros parámetros del pool**: según las etiquetas actuales.
+
+### 4. Revisa el coste, crea y firma
+
+La línea muestra **0,08 SOL por pool**. Revisa precio y cantidades, pulsa crear/confirmar y firma.
+
+{% hint style="warning" %}
+Al crear, el pool ya es operable. La primera vez usa solo fondos que puedas perder. Las extensiones de Token-2022 no admitidas se bloquean antes de firmar.
+{% endhint %}
+
+### 5. Guarda la información del pool
+
+Guarda la **dirección** y la firma, y confirma que recibiste LP o el NFT de posición antes de añadir, bloquear o quemar.
+
+## Resultado y avisos
+
+* Comisión **0,08 SOL por pool** más creación en cadena y red.
+* Crear no es bloquear: después puedes [retirar liquidez](remove-liquidity.md); para que «no se retire», usa [quemar](burn-liquidity.md) o [crear un bloqueo](../lock/create-lock.md).
+* Una posición creada en A no aparece en B.
+
+## Preguntas frecuentes
+
+### P: ¿Cuánto cuesta crear el pool?
+
+**R:** 0,08 SOL de comisión, más la creación/alquiler del DEX y la red; consulta «Antes de empezar» y la página.
+
+### P: ¿Admite Token-2022?
+
+**R:** Sí, SPL fungible y Token-2022 con extensiones de la lista; las demás se rechazan. Un NFT no puede crear pool.
+
+### P: ¿Hace falta OpenBook?
+
+**R:** Con **AMM V4** se crea automáticamente; CPMM / CLMM / DLMM / DAMM V2 / PumpSwap / Orca no lo usan.
+
+### P: ¿El pool bloquea los tokens?
+
+**R:** No; recibes LP o posición y puedes retirar. Solo quemar o bloquear limita la retirada.
+
+## Conecta con GTokenTool
+
+* **Comunidad de Telegram**: [únete al grupo oficial](https://t.me/gtokentool)
+* **Twitter (X)**: [síguenos para ver las novedades](https://x.com/gtokentool)
+* **Documentación oficial**: [consulta la documentación en GitBook](https://docs.gtokentool.com/)
+* **Código abierto**: [visita el repositorio de GitHub](https://github.com/GTokenTool/GTokenTool-Docs)
+* **Videotutoriales**: [suscríbete al canal de YouTube](https://www.youtube.com/@GTokenTool)
+
+> **Aviso de riesgo y exención de responsabilidad**
+>
+> GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
+>
+> La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
