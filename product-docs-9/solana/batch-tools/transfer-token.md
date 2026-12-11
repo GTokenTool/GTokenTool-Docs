@@ -1,113 +1,110 @@
 ---
-description: >-
-  Solana-Sammeltransfer: einmal signieren und SOL oder SPL-Token an viele
-  Adressen senden.
-icon: list
+description: "Solana-Sammeltransfer: mit einer Signatur SOL oder SPL-Token an viele Adressen senden."
 ---
 
-# Solana-Sammeltransfer-Tutorial
+# Batch-Überweisung auf Solana
 
-Das Sammeltransfer-Tool von GTokenTool sendet SOL oder SPL-Token von **einer Wallet** an viele Adressen: Token angeben, Empfänger und Beträge einfügen/hochladen, bestätigen und in Batches signieren. Ideal für Airdrops, Belohnungen und Multi-Wallet-Funding.
+Das Sammeltransfer-Tool von GTokenTool sendet SOL oder SPL-Token von **einer Wallet** an viele Adressen: Token eintragen, Empfängeradressen und Beträge einfügen oder hochladen, bestätigen und in Batches signiert senden. Ideal für Airdrops, Belohnungen und das Verteilen auf viele Adressen.
 
-Plattformgebühr: **0,004 SOL pro Transaktion**. SOL bis **19** Adressen/Tx; SPL bis **8**. Längere Listen werden aufgeteilt und brauchen mehrere Signaturen.
+Die Servicegebühr der Plattform beträgt **0,004 SOL pro Transaktion**. Pro Transaktion sind bis zu **19** Adressen bei SOL und bis zu **8** Adressen bei SPL-Token möglich; längere Listen werden auf mehrere Transaktionen aufgeteilt und brauchen mehrere Signaturen.
 
-## Video-Tutorial
+## Videotutorial
 
 {% embed url="https://youtu.be/ohBvBowS-yQ" %}
 
-## Voraussetzungen
+## Vorbereitung
 
-1. Eine Solana-Wallet ([Phantom-Wallet Installationsanleitung](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
-2. Die zu sendenden SOL oder SPL-Token sowie die Empfängeradressen.
-3. Genug SOL lassen: Servicegebühr und Netzwerkgebühren; neue Empfänger brauchen beim SOL-Empfang etwa **0,001 SOL** Rent.
-4. Netzwerk **Mainnet (Main)** wählen. Demo-Screenshots können 「Connect」 ohne echte Verbindung zeigen — Wallet verbinden und Mainnet nutzen.
+1. Solana-Wallet ([Phantom Wallet installieren](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
+2. Die zu sendenden SOL oder SPL-Token sowie die Liste der Empfängeradressen.
+3. Genug SOL in der Wallet: neben der Servicegebühr auch für Netzwerkgebühren; ist eine Empfängeradresse neu, belegt der SOL-Empfang zusätzlich etwa **0,001 SOL** Miete für das Konto.
+4. Netzwerk **Mainnet (Main)** wählen. Demo-Screenshots können „Connect“ ohne echte Verbindung zeigen – verbinde in der Praxis die Wallet und wähle Mainnet.
 
 ## Schritte
 
 ### 1. Sammeltransfer öffnen und Wallet verbinden
 
-Öffnen: [https://sol.gtokentool.com/de/batchTool/batchTransfer](https://sol.gtokentool.com/de/batchTool/batchTransfer)
+Öffne: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer)
 
-Oben rechts **Solana Mainnet** wählen und 「Connect」 klicken. Nach dem Verbinden zeigt der Bestätigungsbereich Salden an.
+Wähle oben rechts **Solana Mainnet** und klicke auf „Connect“, um die Wallet zu verbinden. Nach erfolgreicher Verbindung zeigt der Bestätigungsbereich Guthaben und weitere Informationen.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Sammeltransfer-Formular (Asset / Empfänger / Bestätigung)"><figcaption><p>Sammeltransfer-Formular (Asset / Empfänger / Bestätigung)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formular für den Sammeltransfer"><figcaption><p>Sammeltransfer-Formular (Asset / Empfängeradresse / Bestätigung)</p></figcaption></figure>
 
 ### 2. Zu sendendes Asset wählen
 
-In 「Vermögenswert übertragen」 die Token-Mint-Adresse einfügen; **Leer lassen, um SOL zu senden**. Danach erscheint der Saldo. SPL Token-2022-Fee-Token werden unterstützt.
+Trage unter „Zu sendendes Asset“ die Mint-Adresse des Tokens ein; **leer lassen, um SOL im Batch zu senden**. Danach siehst du das passende Guthaben. SPL-Token-2022 mit Transfergebühr werden unterstützt.
 
-Eine neue Adresse braucht beim ersten SOL-Empfang ca. **0,001 SOL** Rent; an neue Adressen besser mehr als **0,002 SOL** senden.
+Die Seite weist darauf hin: Eine neue Adresse braucht beim ersten SOL-Empfang etwa **0,001 SOL** Miete; an neue Adressen solltest du mehr als **0,002 SOL** senden, damit das Guthaben für die weitere Nutzung reicht.
 
-### 3. Empfängeradressen und Beträge eingeben
+### 3. Empfängeradressen und Mengen eintragen
 
-Im Editor 「Empfänger」 eine Zeile pro Empfänger:
+Fülle den Bereich „Empfängeradresse“ zeilenweise im Format:
 
 ```
-Adresse,Betrag
+Adresse,Menge
 ```
 
-Oder nur Adressen einfügen und 「Betrag automatisch ausfüllen」 klicken.
+Du kannst auch nur Adressen eintragen und danach über „Menge automatisch ausfüllen“ einheitlich ergänzen. Unterstützt werden:
 
-* **Datei hochladen**: Adressen oder `Adresse,Betrag`-Listen importieren
-* **Leeren**: Editor leeren
-* **+ Zufällige Adresse**: Zufällige Beispieladressen erzeugen (vor dem echten Versand ersetzen)
+* **Datei hochladen**: eine Liste aus Adressen oder „Adresse,Menge“ importieren
+* **Leeren**: den aktuellen Eingabebereich leeren
+* **+ Zufällige Adresse**: Zufallsadressen zum Ausprobieren erzeugen (für echte Transfers durch echte Empfänger ersetzen)
 
-Duplikate werden entfernt und 「Wallets insgesamt」 angezeigt. Rechts fasst 「Bestätigen」 Summe, Saldo und Adressanzahl zusammen.
+Das System entfernt Duplikate und zeigt die Zahl der verbleibenden Adressen. Der Bereich „Bestätigung“ rechts fasst benötigte Gesamtmenge, Guthaben und Adresszahl zusammen.
 
-### 4. Beträge automatisch ausfüllen (optional)
+### 4. Menge automatisch ausfüllen (optional)
 
-「Betrag automatisch ausfüllen」 klicken und wählen:
+Klicke auf „Menge automatisch ausfüllen“ und wähle:
 
-* **Gleicher Betrag für alle**: gleicher Betrag für alle Adressen
-* **Zufällig im Bereich**: Zufallsbetrag zwischen Min und Max je Adresse
+* **Einheitlicher Betrag**: alle Adressen erhalten dieselbe Menge
+* **Zufällig im Bereich**: jede Adresse erhält eine zufällige Menge zwischen Minimum und Maximum
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Auto-Fill: gleicher Betrag"><figcaption><p>Auto-Fill: gleicher Betrag</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Automatisch einheitlichen Betrag ausfüllen"><figcaption><p>Menge automatisch ausfüllen: einheitlicher Betrag</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Auto-Fill: Zufall im Bereich"><figcaption><p>Auto-Fill: Zufall im Bereich</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Automatisch zufällig im Bereich ausfüllen"><figcaption><p>Menge automatisch ausfüllen: zufällig im Bereich</p></figcaption></figure>
 
-### 5. Prüfen und senden
+### 5. Prüfen und Transaktion senden
 
-Rechte Zusammenfassung prüfen und den Senden-Button neben 「Connect」 klicken. Jeden Batch in der Wallet bestätigen.
+Wenn die Zusammenfassung rechts stimmt, klicke auf den Sende-Button neben „Connect“ (nach dem Verbinden „Transaktion senden“). Die Wallet fragt nach der Bestätigung; signiere die Batches nacheinander.
 
-* SOL: bis 19 Adressen pro Transaktion
-* SPL: bis 8 Adressen pro Transaktion
+* SOL: maximal 19 Adressen pro Transaktion
+* SPL: maximal 8 Adressen pro Transaktion
 
-Über dem Limit mehrfach signieren. Danach zeigt die Seite das Ergebnis.
+Überschreitet die Adressliste das Limit pro Transaktion, sind mehrere Signaturen nötig. Danach zeigt die Seite das Ergebnis des Transfers.
 
 {% hint style="info" %}
-Private Keys und Signaturen bleiben im Browser; die Plattform speichert Ihren Private Key nicht. Im Zweifel eine neue Wallet mit kleinem Saldo nutzen.
+Private Schlüssel und Signaturen bleiben im Frontend; die Plattform speichert deine privaten Schlüssel nicht. Wenn dir das nicht reicht, nutze eine neue Wallet mit wenig Guthaben.
 {% endhint %}
 
-## Ergebnisse & Hinweise
+## Ergebnis und Hinweise
 
-* Erfolg auf der Seite plus Eintrag auf [Solscan](https://solscan.io) (Hash oder Empfänger) = Batch on-chain.
-* Gebühren/Limits laut Seitenfuß (aktuell 0,004 SOL/Tx; SOL 19, SPL 8).
-* Neue SOL-Empfänger zahlen Rent; sehr kleine Beträge können die Adresse später kaum nutzbar machen.
+* Wenn die Seite Erfolg meldet und du die Transaktion auf [Solscan](https://solscan.io) per Hash oder Empfängeradresse findest, ist der Batch on-chain.
+* Gebühren und Limits richten sich nach dem Hinweis unten auf der Seite (derzeit 0,004 SOL pro Transaktion; SOL 19 Adressen, SPL 8 Adressen).
+* Neue Empfängeradressen belegen beim SOL-Empfang Miete; bei zu kleinen Beträgen kann die Adresse danach kaum noch Transaktionen auslösen.
 
 ## FAQ
 
-### Q: Kann jede Adresse einen anderen Betrag bekommen?
+### F: Kann jede Adresse eine andere Menge erhalten?
 
-**A:** Ja. `Adresse,Betrag` pro Zeile oder 「Zufällig im Bereich」.
+**A:** Ja. Trage zeilenweise `Adresse,Menge` ein oder nutze „Zufällig im Bereich“ für unterschiedliche Mengen.
 
-### Q: Wie importiere ich Empfänger?
+### F: Wie importiere ich Empfängeradressen?
 
-**A:** Einfügen oder Datei hochladen. Reine Adresslisten und `Adresse,Betrag` werden unterstützt.
+**A:** Du kannst sie einfügen oder über „Datei hochladen“ importieren. Unterstützt werden reine Adresslisten und das Format „Adresse,Menge“.
 
-### Q: Adresse und Saldo stimmen — warum Fehler?
+### F: Adressen und Guthaben stimmen, warum schlägt es trotzdem fehl?
 
-**A:** Oft Node/Netzwerk. RPC wechseln, neu laden, erneut versuchen; SOL für Service- und Netzwerkgebühr prüfen.
+**A:** Meist liegt es an einem Node- oder Netzwerk-Aussetzer. Wechsle den Node, lade neu und versuche es erneut; prüfe außerdem, ob das SOL-Guthaben für Service- und Netzwerkgebühr reicht.
 
-## Mit GTokenTool verbinden
+## Verbinde dich mit GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
-* **Telegram**: [Offizielle Gruppe beitreten](https://t.me/gtokentool)
-* **Twitter (X)**: [Updates folgen](https://x.com/gtokentool)
-* **Docs**: [GitBook-Dokumentation](https://docs.gtokentool.com/)
-* **GitHub**: [GitHub-Repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
-* **YouTube**: [YouTube abonnieren](https://www.youtube.com/@GTokenTool)
+* **Telegram**: [offizielle Gruppe beitreten](https://t.me/gtokentool)
+* **Twitter (X)**: [Neuigkeiten folgen](https://x.com/gtokentool)
+* **Offizielle Doku**: [GitBook-Dokumentation](https://docs.gtokentool.com/)
+* **Open Source**: [GitHub-Repository](https://github.com/GTokenTool/GTokenTool-Docs)
+* **Videotutorials**: [YouTube-Kanal abonnieren](https://www.youtube.com/@GTokenTool)
 
-> **Risikohinweis & Haftungsausschluss**
+> **Risikohinweis und Haftungsausschluss**
 >
-> GTokenTool kann diesen Hinweis jederzeit ohne Vorankündigung ändern oder streichen.
+> GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
-> Nur zu Informationszwecken. GTokenTool empfiehlt oder garantiert keine virtuellen Assets, Produkte oder Aktionen. Preise sind hochvolatil, Risiko ist groß. **Sorgfältig investieren.**
+> Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
