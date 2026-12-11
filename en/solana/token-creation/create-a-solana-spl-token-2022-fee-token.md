@@ -27,13 +27,13 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. The screenshot uses testnet; use Main for a real token.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Choosing a wallet and connecting to Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>Choose Phantom in the wallet modal</p></figcaption></figure>
 
 ### 2. Choose the token mode, enter the token details, and set the transfer fee
 
 Start with Token mode and choose **Fee token**, then fill in the basics:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Entering the token details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-basic-info.png" alt=""><figcaption><p>Transfer Fee Token selected with the basic details filled in</p></figcaption></figure>
 
 **Token name**: the name of the token (for example GTOKENTOOL). English, Chinese, or a mix of both, up to 32 characters.
 
@@ -51,7 +51,7 @@ Start with Token mode and choose **Fee token**, then fill in the basics:
 
 Then set up the fee:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Setting the transfer fee rate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate.png" alt=""><figcaption><p>Set the transfer fee rate and the per-transfer fee cap</p></figcaption></figure>
 
 **Transfer fee rate**: the percentage taken from every transaction or transfer.
 
@@ -65,7 +65,7 @@ Then set up the fee:
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-rate-off.png" alt=""><figcaption><p>Add Social Links switched on with the links filled in</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -81,7 +81,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 If you don't understand the advanced features below, leave them untouched and keep the defaults.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Advanced settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-advanced-settings.png" alt=""><figcaption><p>Advanced settings: permanent delegate, interest bearing, non-transferable</p></figcaption></figure>
 
 **Authority delegation**: delegate the token authority to another address, which can then burn or transfer any amount of the token.
 
@@ -93,7 +93,7 @@ If you don't understand the advanced features below, leave them untouched and ke
 
 **Vanity contract**: to customize the look of the token address, generate a vanity address and then create the token with it.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Generating a vanity contract address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>Generate a vanity contract address from a prefix</p></figcaption></figure>
 
 **Authority settings**: decide which authorities to revoke at creation:
 
@@ -101,7 +101,7 @@ If you don't understand the advanced features below, leave them untouched and ke
 * **Revoke freeze authority**: you can no longer freeze tokens in holder wallets.
 * **Revoke mint authority**: no new tokens can be minted, so the total supply is fixed. Revoking mint authority usually reassures buyers.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Authority settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-fee-authority.png" alt=""><figcaption><p>Authority settings: revoke update, freeze, and mint</p></figcaption></figure>
 
 ### 6. Click "Confirm" to create the token
 

@@ -28,13 +28,13 @@ Open the token clone page: [https://sol.gtokentool.com/en/Token/cloneToken](http
 
 You can switch language in the top right corner. Select the **Main** network node, then click to connect a wallet and confirm in your wallet. The screenshot below uses testnet; select Main for real use.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Connect a wallet and select the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-clone-connected.png" alt=""><figcaption><p>Clone a Token page, connected on Solana Mainnet</p></figcaption></figure>
 
 ### 2. Enter the contract address of the token to clone
 
 Paste the contract address of the token to clone into the input box.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Enter the token address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-clone-enter-address.png" alt=""><figcaption><p>Enter the token address and select Preview</p></figcaption></figure>
 
 If you don't know the address yet, look it up on a third-party price platform or a block explorer. Here's where the contract address sits on a few common platforms:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 After you enter the address, the tool reads the original token's details and fills them into the form: full name, ticker, decimals, total supply, description and Logo. Check the result first to make sure it's the token you want to clone.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Review the token details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-clone-preview-1.png" alt=""><figcaption><p>Source token detected with its supply, decimals, and type</p></figcaption></figure>
 
 ### 4. Edit the clone and configure authorities
 
@@ -66,7 +66,7 @@ Change whatever you need, for example the full name or a new Logo (1000×1000 px
 
 Then decide in the authority settings whether to revoke the update, freeze and mint authorities. Each authority means the same as in a normal token launch; see "Advanced options" in the [Solana token creation tutorial](create-a-solana-token-vanity-address-supported.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Edit the token details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-clone-preview-2.png" alt=""><figcaption><p>Review and launch your copy with the details filled in</p></figcaption></figure>
 
 ### 5. Submit and finish the clone
 
