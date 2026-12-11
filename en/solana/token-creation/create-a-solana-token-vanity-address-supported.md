@@ -28,13 +28,13 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. Once connected, your wallet address appears in the top right corner. The screenshot uses testnet; use Main for a real token.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Connecting a wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connected-header.png" alt=""><figcaption><p>Connected wallet address shown in the top right</p></figcaption></figure>
 
 ### 2. Choose the token mode, enter the token details, and upload a logo
 
 Start with Token mode. This guide creates a standard SPL token, so choose **Standard token**, then fill in the details:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Entering the token details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-spl-basic-info.png" alt=""><figcaption><p>Standard SPL token details filled in</p></figcaption></figure>
 
 **Token name**: the name of the token (for example GTokenTool). English, Chinese, or a mix of both, up to 32 characters.
 
@@ -54,7 +54,7 @@ Start with Token mode. This guide creates a standard SPL token, so choose **Stan
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need. Leave the rest blank.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-spl-social-links.png" alt=""><figcaption><p>Add Social Links switched on with the links filled in</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -68,7 +68,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 
 **Vanity contract**: to customize the look of the token address, generate a vanity address and then create the token with it.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Generating a vanity contract address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>Generate a vanity contract address from a prefix</p></figcaption></figure>
 
 **Authority settings**: decide whether to revoke the token's update, freeze, and mint authorities at creation, and whether to mint the supply to another address.
 
@@ -77,7 +77,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 * **Revoke mint authority**: no new tokens can be minted, so the total supply is fixed. Revoking mint authority usually reassures buyers.
 * **Mint to a specific address**: the supply is minted to the address you enter instead of the wallet creating the token.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Advanced settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-spl-advanced.png" alt=""><figcaption><p>Advanced options: revoke authorities and mint to a specific address</p></figcaption></figure>
 
 {% hint style="warning" %}
 Revoking an authority can't be undone. If you plan to add liquidity on Raydium later, you need to revoke the freeze and mint authorities. The update authority is your call; once revoked, metadata can't be changed.

@@ -27,27 +27,27 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Clicking **Connect wallet** opens a wallet picker. Choose Phantom and approve the connection in your wallet. The wallet needs enough SOL for the 0.05 SOL service fee plus account rent, network fees, and other extras; the page shows the exact amount before you submit.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Choosing Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>Choose Phantom in the wallet modal</p></figcaption></figure>
 
 Once connected, your wallet address appears in the top right corner.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Wallet address in the top right corner</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connected-header.png" alt=""><figcaption><p>Wallet address shown in the top right corner</p></figcaption></figure>
 
 ### 2. Choose NFT mode
 
 Open the Token mode dropdown and choose **NFT**. The page switches to the NFT fields.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Choosing NFT mode</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-mode.png" alt=""><figcaption><p>Select NFT as the token type</p></figcaption></figure>
 
 ### 3. Upload the NFT image
 
 Click the logo area and pick the image for your NFT. The page recommends 1000×1000 pixels, and png, jpg, and gif are supported. If the upload fails, switch networks and try again. Once uploaded, the image and file name show in the upload area.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Uploading the NFT image</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-details.png" alt=""><figcaption><p>NFT image uploaded and shown as Icon ready</p></figcaption></figure>
 
 ### 4. Enter the NFT details
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Entering the NFT details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-details.png" alt=""><figcaption><p>NFT name, symbol, and description filled in</p></figcaption></figure>
 
 **NFT name**: the name of the NFT, up to 32 characters.
 
@@ -59,7 +59,7 @@ Click the logo area and pick the image for your NFT. The page recommends 1000×1
 
 Everything here is optional, so leave blank whatever you don't need:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Filling in the optional fields</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-advanced.png" alt=""><figcaption><p>Add Social Links switched on with the links filled in</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -75,7 +75,7 @@ Everything here is optional, so leave blank whatever you don't need:
 
 Switch on Advanced options to decide which authorities to revoke at creation:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Advanced options</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-social-links.png" alt=""><figcaption><p>Advanced options: revoke update, freeze, and mint</p></figcaption></figure>
 
 **Revoke update authority**: the NFT's metadata (name, symbol, image, and so on) can no longer be changed.
 

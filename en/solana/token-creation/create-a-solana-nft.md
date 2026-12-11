@@ -28,13 +28,13 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. The screenshot uses testnet; use Main for a real NFT.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Connecting a wallet and choosing Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>Choose Phantom in the wallet modal</p></figcaption></figure>
 
 ### 2. Choose NFT mode and enter the NFT details
 
 Choose **NFT** in Token mode and the page switches to the NFT fields. Upload the NFT image, then fill in the details:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Choosing NFT mode</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-mode.png" alt=""><figcaption><p>Select NFT as the token type</p></figcaption></figure>
 
 **NFT name**: the name of the NFT, up to 32 characters.
 
@@ -46,7 +46,7 @@ Choose **NFT** in Token mode and the page switches to the NFT fields. Upload the
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-advanced.png" alt=""><figcaption><p>Add Social Links switched on with the links filled in</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -60,7 +60,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 
 Switch on Advanced options to decide which authorities to revoke at creation:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Authority settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-nft-social-links.png" alt=""><figcaption><p>Authority settings: revoke update, freeze, and mint</p></figcaption></figure>
 
 * **Revoke update authority**: the NFT's metadata (name, symbol, image, and so on) can no longer be changed.
 * **Revoke freeze authority**: you can no longer freeze tokens in holder wallets.
