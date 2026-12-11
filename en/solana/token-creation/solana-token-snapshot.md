@@ -23,13 +23,13 @@ Snapshots are commonly used to distribute airdrops, settle voting power or rewar
 
 Open the [token snapshot](https://sol.gtokentool.com/en/Token/Snapshot) page and select **Main** (mainnet) as the network node. This feature needs no wallet.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Open the token snapshot page and select mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>The snapshot page with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Enter the token address
 
 Paste the token address into **Token address**. Once it's recognized, the token's name and icon appear below; check that it's the token you mean to look up.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Enter the token address to display its details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Paste the token address and the holder filters appear</p></figcaption></figure>
 
 ### 3. Set the filters and click snapshot
 
