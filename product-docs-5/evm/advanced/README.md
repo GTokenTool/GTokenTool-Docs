@@ -1,0 +1,11 @@
+---
+description: "Pré-venda, IDO, staking de mineração e NFTs: os produtos em destaque."
+---
+
+# Produtos em destaque
+
+Pré-venda (rune / inscription), IDO, staking de mineração e coleções NFT: o caminho avançado, da emissão e da venda ao staking.
+
+Cada tutorial segue sempre a mesma ordem: “Antes de começar → Passo a passo → Resultado e cuidados → Perguntas frequentes”. Nos recursos que envolvem implantar contrato, confira os parâmetros e as permissões antes de conectar a carteira e assinar.
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>Criar pré-venda (rune / inscription)</strong></td><td></td><td><a href="../../ming-xing-chan-pin/create-runes.md">../../ming-xing-chan-pin/create-runes.md</a></td></tr><tr><td><h3><i class="fa-meteor">:meteor:</i></h3></td><td><strong>Criar IDO</strong></td><td></td><td><a href="../../ming-xing-chan-pin/create-ido.md">../../ming-xing-chan-pin/create-ido.md</a></td></tr><tr><td><h3><i class="fa-cubes">:cubes:</i></h3></td><td><strong>Criar staking de mineração</strong></td><td></td><td><a href="../../ming-xing-chan-pin/create-mining.md">../../ming-xing-chan-pin/create-mining.md</a></td></tr><tr><td><h3><i class="fa-hexagon-vertical-nft">:hexagon-vertical-nft:</i></h3></td><td><strong>Criar NFT</strong></td><td></td><td><a href="../../ming-xing-chan-pin/nft-minting.md">../../ming-xing-chan-pin/nft-minting.md</a></td></tr><tr><td><h3><i class="fa-sack-dollar">:sack-dollar:</i></h3></td><td><strong>Venda de NFT</strong></td><td></td><td><a href="../../ming-xing-chan-pin/nft-sale.md">../../ming-xing-chan-pin/nft-sale.md</a></td></tr><tr><td><h3><i class="fa-lock-hashtag">:lock-hashtag:</i></h3></td><td><strong>Criar staking NFT</strong></td><td></td><td><a href="../../ming-xing-chan-pin/create-staking-nft.md">../../ming-xing-chan-pin/create-staking-nft.md</a></td></tr><tr><td><h3><i class="fa-globe">:globe:</i></h3></td><td><strong>Criar site oficial</strong></td><td>Informe os dados do projeto, escolha um template, a copy é gerada sozinha e você publica com um clique</td><td><a href="../site/create-site.md">../site/create-site.md</a></td></tr></tbody></table>
