@@ -20,7 +20,7 @@ The platform fee is **0.001 SOL per selected position** (the page summary reads 
 
 Open [https://sol.gtokentool.com/en/liquidityManagement/batchRemove](https://sol.gtokentool.com/en/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Batch remove liquidity with no wallet connected"><figcaption><p>Batch remove liquidity (0 positions / service fee 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Batch remove liquidity with no wallet connected"><figcaption><p>Batch remove liquidity: position list and remove summary before connecting (service fee 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Review the overview and the position list
 
