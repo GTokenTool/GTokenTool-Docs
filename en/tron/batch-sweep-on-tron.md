@@ -31,7 +31,7 @@ Batch sweep does not need your main wallet connected: the assets come from the p
 
 When you collect TRX, the service fee and bandwidth cost are deducted from the source wallet.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Set the collection target"><figcaption><p>Enter the destination and how much each wallet sends</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Set the collection target"><figcaption><p>Collect to and Amount per wallet; the token address stays blank for TRX</p></figcaption></figure>
 
 ### 3. Import the source wallets
 
@@ -39,7 +39,7 @@ Paste the private keys into the key box, one per line; commas or spaces work too
 
 Keys stay in page memory for local signing only: they are not uploaded, not written to browser storage, and not sent to any server. Only paste throwaway wallets set aside for collection, never the private key of your main wallet.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Import the source wallets"><figcaption><p>One key per line; keys are used for local signing only</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Import the source wallets"><figcaption><p>One private key per line; keys stay in the tab and sign locally</p></figcaption></figure>
 
 ### 4. Check the cost and any flagged addresses
 
@@ -48,7 +48,7 @@ Keys stay in page memory for local signing only: they are not uploaded, not writ
 
 An address whose balance cannot cover the service fee is flagged up front rather than signed.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Check the cost"><figcaption><p>Check the 2 TRX per address service fee, then click Start collecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Check the cost"><figcaption><p>Service fee 2 TRX per address and the total, then Start collecting</p></figcaption></figure>
 
 ### 5. Start the collection
 
