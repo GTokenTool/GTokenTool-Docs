@@ -1,5 +1,5 @@
 ---
-description: Các thành phần của chuỗi Sui: blockchain, token, đồng thuận và mạng.
+description: "Các thành phần của chuỗi Sui: blockchain, token, đồng thuận và mạng."
 ---
 
 # Chuỗi Sui gồm những thành phần nào

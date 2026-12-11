@@ -1,5 +1,5 @@
 ---
-description: Phát hành token trên Sui bằng một cú nhấp: kết nối ví, điền tham số rồi ký là xong.
+description: "Phát hành token trên Sui bằng một cú nhấp: kết nối ví, điền tham số rồi ký là xong."
 ---
 
 # Hướng dẫn tạo token trên chuỗi Sui

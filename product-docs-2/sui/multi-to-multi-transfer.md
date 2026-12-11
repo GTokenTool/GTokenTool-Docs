@@ -1,5 +1,5 @@
 ---
-description: Chuyển nhiều-nhiều trên Sui: ghép tự do giữa ví gửi và địa chỉ nhận.
+description: "Chuyển nhiều-nhiều trên Sui: ghép tự do giữa ví gửi và địa chỉ nhận."
 ---
 
 # Hướng dẫn chuyển nhiều-nhiều trên chuỗi Sui

@@ -1,5 +1,5 @@
 ---
-description: Cập nhật thông tin token trên Sui: sửa tên, ký hiệu và Logo ngay trên trang quản lý token.
+description: "Cập nhật thông tin token trên Sui: sửa tên, ký hiệu và Logo ngay trên trang quản lý token."
 ---
 
 # Hướng dẫn cập nhật thông tin token trên chuỗi Sui

@@ -1,5 +1,5 @@
 ---
-description: Tạo ví Sui hàng loạt: địa chỉ và private key được tạo ngay trên máy, xuất Excel để sao lưu.
+description: "Tạo ví Sui hàng loạt: địa chỉ và private key được tạo ngay trên máy, xuất Excel để sao lưu."
 ---
 
 # Hướng dẫn tạo ví hàng loạt trên chuỗi Sui

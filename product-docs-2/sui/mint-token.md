@@ -1,5 +1,5 @@
 ---
-description: Mint thêm token trên Sui: vào trang quản lý token để mint thêm cho token đã phát hành.
+description: "Mint thêm token trên Sui: vào trang quản lý token để mint thêm cho token đã phát hành."
 ---
 
 # Hướng dẫn mint token trên chuỗi Sui

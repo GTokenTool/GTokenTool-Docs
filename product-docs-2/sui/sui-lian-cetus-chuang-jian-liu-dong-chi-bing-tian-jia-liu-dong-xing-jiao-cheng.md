@@ -1,5 +1,5 @@
 ---
-description: Tạo pool Cetus trên Sui: tạo pool CLMM và bơm thanh khoản ban đầu.
+description: "Tạo pool Cetus trên Sui: tạo pool CLMM và bơm thanh khoản ban đầu."
 ---
 
 # Hướng dẫn tạo pool và thêm thanh khoản Cetus trên chuỗi Sui

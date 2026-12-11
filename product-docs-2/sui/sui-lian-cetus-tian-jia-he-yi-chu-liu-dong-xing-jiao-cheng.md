@@ -1,5 +1,5 @@
 ---
-description: Thêm và rút thanh khoản Cetus trên Sui: tăng giảm vị thế trong pool đã có.
+description: "Thêm và rút thanh khoản Cetus trên Sui: tăng giảm vị thế trong pool đã có."
 ---
 
 # Hướng dẫn thêm và rút thanh khoản Cetus trên chuỗi Sui

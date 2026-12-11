@@ -1,5 +1,5 @@
 ---
-description: Tạo NFT trên Solana: chọn chế độ NFT, tải ảnh lên, điền tên và mô tả, rồi thiết lập quyền.
+description: "Tạo NFT trên Solana: chọn chế độ NFT, tải ảnh lên, điền tên và mô tả, rồi thiết lập quyền."
 ---
 
 # Tạo NFT Solana

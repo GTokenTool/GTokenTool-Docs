@@ -1,5 +1,5 @@
 ---
-description: Cài và dùng ví Suiet: tạo, nhập, xuất private key.
+description: "Cài và dùng ví Suiet: tạo, nhập, xuất private key."
 ---
 
 # Hướng dẫn cài ví Suiet

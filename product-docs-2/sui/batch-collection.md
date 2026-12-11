@@ -1,5 +1,5 @@
 ---
-description: Thu gom hàng loạt trên Sui: gom tài sản từ nhiều ví về một địa chỉ.
+description: "Thu gom hàng loạt trên Sui: gom tài sản từ nhiều ví về một địa chỉ."
 ---
 
 # Hướng dẫn thu gom hàng loạt trên chuỗi Sui

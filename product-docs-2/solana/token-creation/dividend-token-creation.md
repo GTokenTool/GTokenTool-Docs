@@ -1,5 +1,5 @@
 ---
-description: Tạo token chia thưởng người nắm giữ trên nền Token-2022: thu phí chuyển theo mức đặt sẵn và chia lại cho người nắm giữ.
+description: "Tạo token chia thưởng người nắm giữ trên nền Token-2022: thu phí chuyển theo mức đặt sẵn và chia lại cho người nắm giữ."
 hidden: true
 ---
 
