@@ -32,13 +32,13 @@ Open the authority management page: [https://sol.gtokentool.com/en/Token/managem
 
 Connect your wallet and select **Main** (mainnet) as the network node.
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Connect a wallet and select mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>Connect a wallet and choose the Solana Mainnet node</p></figcaption></figure>
 
 ### 2. Enter the token address and load it
 
 Enter the token address in **Token address** and load it. The page shows the token details (name, token standard, total supply), and the **Authority control** section below lists all three options: revoke freeze authority, revoke mint authority and revoke update authority.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Enter the token address and load it</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>Load the token address to read Token Info and the Permission rows</p></figcaption></figure>
 
 ### 3. Check whether you hold each authority
 
@@ -48,7 +48,7 @@ If an authority shows as a toggle you can switch, the connected wallet holds it 
 
 If an authority reads as revoked, the connected wallet doesn't hold it and you can't touch it. You can only revoke authorities you hold.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Authority already revoked</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>A revoked authority reads Revoked on its own row</p></figcaption></figure>
 
 ### 4. Select the authorities to revoke and confirm
 
