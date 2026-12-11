@@ -30,7 +30,7 @@ There is no **Target price** field here, and no RaydiumV2, RaydiumV3, or separat
 
 Execution interval (seconds) defaults to 0 to 1, slippage (%) to 10, and GAS is set to **Default** with 500000. Advanced settings are off by default: multi-threaded, multiple tokens in one run, rounds. The advanced settings note reads: "All the optional features live here, collapsed by default; leave it alone unless you need it."
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Dump mode default parameters, multi-threading off"><figcaption><p>Select dump. The default fixed amount is 1000, and multi-threading is off by default</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Sell mode with a fixed amount of 1000"><figcaption><p>Select <strong>Sell</strong>, the mode this guide calls dump. The default amount is <strong>Fixed</strong> 1000 with no SOL suffix, execution interval 0 to 1 second, slippage 10, <strong>GAS Default</strong> 500000</p></figcaption></figure>
 
 ### 3. Turn on multi-threading to send several trades at once
 
@@ -38,13 +38,13 @@ With **Multi-threaded** on, advanced settings shows "1 enabled". A **Multi-threa
 
 If you don't need several trades at once, leave multi-threading off.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Multi-threading on in dump mode, default 4, interval 3 to 4 seconds"><figcaption><p>With multi-threading on, the page shows 1 enabled: 4 parallel trades by default, task interval 3 to 4 seconds</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Advanced Settings with Multithreading on, 4 parallel transactions and task interval 3 to 4 seconds"><figcaption><p>With <strong>Multithreading</strong> on, the panel reads "1 options on": <strong>MULTITHREADING (MULTIPLE TRANSACTIONS AT THE SAME TIME)</strong> 4 and <strong>TASK EXECUTION INTERVAL (SECONDS)</strong> 3 to 4</p></figcaption></figure>
 
 ### 4. Click **Start** and keep the page open
 
 In **Run log**, click **Start**, and click **Stop** when you are done. Before a token is selected, **Current price** may show $ NaN. The right side shows "Fee: 0.001 SOL". Keep the page open while it runs. This guide has no screenshots of run results.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Run log: Start, Stop, fee 0.001 SOL"><figcaption><p>Click Start. The fee is 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Run Log with Start, Stop, Clear Log and Check Pool"><figcaption><p>Click <strong>Start</strong>. The <strong>Run Log</strong> shows <strong>Current Price</strong> and <strong>Fee: 0.001 SOL</strong>, with <strong>Stop</strong>, <strong>Clear Log</strong> and <strong>Check Pool</strong> next to it</p></figcaption></figure>
 
 ## Results and notes
 
