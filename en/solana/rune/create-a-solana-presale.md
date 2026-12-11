@@ -22,11 +22,11 @@ Open the SOL presale page: [https://sol.gtokentool.com/en/presale](https://sol.g
 
 On the rune creation page, click **Connect** in the top right corner and select the Main network. The screenshots here use testnet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>Connecting a wallet and choosing the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>Connect a wallet on Solana to continue: Solong or Phantom</p></figcaption></figure>
 
 ### 2. Fill in the parameters
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>Filling in the parameters</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>Presale name, token address, price per share, tokens per share, total shares and buy limit</p></figcaption></figure>
 
 **Name:** the name of the theme you want to create.
 

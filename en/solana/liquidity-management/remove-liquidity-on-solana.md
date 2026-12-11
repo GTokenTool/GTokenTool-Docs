@@ -22,7 +22,7 @@ Supported: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 Open [https://sol.gtokentool.com/en/liquidityManagement/remove](https://sol.gtokentool.com/en/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Remove liquidity form with no wallet connected"><figcaption><p>Remove liquidity on Solana (not connected / fee 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Remove liquidity page with no wallet connected"><figcaption><p>Remove liquidity, waiting for a token address (fee: 0.005 SOL)</p></figcaption></figure>
 
 ### 2. Enter the token, quote token, and pool type
 

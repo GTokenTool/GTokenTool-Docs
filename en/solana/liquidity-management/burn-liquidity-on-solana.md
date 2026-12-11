@@ -25,7 +25,7 @@ Open [https://sol.gtokentool.com/en/liquidityManagement/burnToken](https://sol.g
 
 Check that the network is **Solana Mainnet**, then click **Connect**.
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Burn liquidity form with no wallet connected"><figcaption><p>Burn liquidity (not connected / fee 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Burn liquidity page with no wallet connected"><figcaption><p>Burn liquidity, waiting for a token address (fee: 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Enter the token and choose the quote token and pool type
 

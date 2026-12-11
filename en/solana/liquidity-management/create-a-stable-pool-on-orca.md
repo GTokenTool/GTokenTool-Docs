@@ -22,7 +22,7 @@ Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca with no wallet connected"><figcaption><p>Create liquidity pool · Orca (fee: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="Create liquidity pool with the Orca venue selected"><figcaption><p>Create liquidity pool, Orca · Whirlpool selected (fee: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Pick the platform tab "Orca"
 

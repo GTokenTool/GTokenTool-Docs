@@ -29,7 +29,7 @@ Open [https://sol.gtokentool.com/en/locks/createLock](https://sol.gtokentool.com
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect**.
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Create lock form with no wallet connected"><figcaption><p>Create lock (not connected / fee: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Lock Creation page with no wallet connected"><figcaption><p>Lock Creation: token or LP, lock name, amount and unlock date (fee: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Pick the token or LP
 
@@ -55,7 +55,7 @@ Check the fee line at **Fee: 0.02 SOL**, submit, and pay the service fee, networ
 
 Open [https://sol.gtokentool.com/en/locks/managementLock](https://sol.gtokentool.com/en/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Lock management list with no wallet connected"><figcaption><p>Lock management (connect a wallet / fee: free)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Manage Lock page with no wallet connected"><figcaption><p>Manage Lock: your locked positions before connecting (fee: free)</p></figcaption></figure>
 
 Another wallet will not see the same records. Browsing and filtering are **free**; the status is usually locked, claimable, or claimed.
 

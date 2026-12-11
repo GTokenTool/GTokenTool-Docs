@@ -36,7 +36,7 @@ Pick **Solana Mainnet** in the top right. In **Prepare**, fill in:
 
 Check that both sides have the same number of rows and that no address is wrong, then click **Next**. The bottom of the page shows a fee of about **0.001 SOL**, counted per pair.
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Multi-sender, prepare step"><figcaption><p>Multi-sender: step 1, prepare</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Many-to-Many Batch Send, Prepare step"><figcaption><p>Many-to-Many Batch Send: step 1, Prepare</p></figcaption></figure>
 
 ### 2. "Confirm": set amounts and interval
 

@@ -22,7 +22,7 @@ Open [https://sol.gtokentool.com/en/liquidityManagement/CreatePool](https://sol.
 
 In the top right, check that the network is **Solana Mainnet**, then click **Connect** and pick the wallet that holds your tokens.
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="CreatePool DLMM with no wallet connected"><figcaption><p>Create liquidity pool · Meteora DLMM stable pool (fee: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="Create liquidity pool with Meteora DLMM Stable Pool selected"><figcaption><p>Create liquidity pool, Meteora · DLMM Stable Pool selected (fee: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Pick the pool type "DLMM stable pool"
 
