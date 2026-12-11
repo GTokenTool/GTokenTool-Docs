@@ -69,7 +69,7 @@ site:
       path: ar
       content:
         directory: ./product-docs-7
-        language: ar
+        language: en
     - type: space
       key: space-12
       title: Français 🇫🇷
@@ -82,7 +82,7 @@ site:
       path: de
       content:
         directory: ./product-docs-9
-        language: de
+        language: en
     - type: space
       key: space-14
       title: Türkçe 🇹🇷
