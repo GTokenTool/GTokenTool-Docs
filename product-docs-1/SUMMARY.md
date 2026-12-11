@@ -1,6 +1,6 @@
 # Table of contents
 
-## 시작하기
+## Getting started
 
 * [GTokenTool 브랜드 소개](README.md)
 * [기능 개요](functions.md)
