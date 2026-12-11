@@ -82,23 +82,23 @@ Review everything, click **Confirm**, and approve payment in the wallet popup. O
 * **Open source**: [Visit the GitHub repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **Video tutorials**: [Subscribe on YouTube](https://www.youtube.com/@GTokenTool)
 
-<figure><img src="../../.gitbook/assets/01-connect.png" alt=""><figcaption><p>点击连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>点击连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-gKjmpbHvI8fbjJsWkc1p-snip.png" alt=""><figcaption><p>选择幻影钱包</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>选择幻影钱包</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-dytbdseDabQevKWQbAhv-snip.png" alt=""><figcaption><p>右上角显示钱包地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>右上角显示钱包地址</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-form.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>选择NFT模式</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-wrMmMClitzUZ1pAs0Kh7-snip.png" alt=""><figcaption><p>上传NFT图片</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>上传NFT图片</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-y69TkTOGYnVhd6lrv95M-snip.png" alt=""><figcaption><p>填写NFT信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>填写NFT信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-vxx2lmk7SbG7gLA4c937-snip.png" alt=""><figcaption><p>填写选填信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>填写选填信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-dWrgCZsTwhsugUuSLrbl-snip.png" alt=""><figcaption><p>高级选项</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>高级选项</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/tr-4yzBgpgyzv6qlZgq9Ele-snip.png" alt=""><figcaption><p>创建成功，显示合约地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-54-10.png" alt=""><figcaption><p>创建成功，显示合约地址</p></figcaption></figure>
 
 ## GTokenTool ile bağlantı
 

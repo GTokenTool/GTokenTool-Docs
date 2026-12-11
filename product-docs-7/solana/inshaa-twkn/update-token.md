@@ -109,15 +109,15 @@ We can view token information in the wallet or through the [Solana browser](http
 >
 > GTokenTool reserves the right to modify this notice without prior notice. All platform information is for reference only. We do not endorse any virtual assets or activities. Virtual assets are highly volatile and carry significant financial risk. Please invest with caution and conduct your own due diligence.
 
-<figure><img src="../../.gitbook/assets/ar-OzBDggOwJ5uGdrlGJdB1-image.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>连接钱包并选择主网</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ar-update-02-form.png" alt=""><figcaption><p>输入代币加载代币信息</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>输入代币加载代币信息</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ar-jR4QID17h6KnYJybQEzu-image.png" alt=""><figcaption><p>没有权限的效果</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>没有权限的效果</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ar-Ey71hpHnElCEwPlNChvX-image.png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (455).png" alt=""><figcaption><p>钱包确认</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/ar-0AXdgZgPDJTq9wkEH2Xg-image.png" alt=""><figcaption><p>链上信息对比</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (460).png" alt=""><figcaption><p>链上信息对比</p></figcaption></figure>
 
 ### تواصل مع GTokenTool
 

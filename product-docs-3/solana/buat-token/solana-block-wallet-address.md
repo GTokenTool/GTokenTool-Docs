@@ -90,25 +90,25 @@ To handle many addresses at once, click **Batch freeze / unfreeze**. It filters 
 * **Open source**: [Visit the GitHub repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **Video tutorials**: [Subscribe on YouTube](https://www.youtube.com/@GTokenTool)
 
-<figure><img src="../../.gitbook/assets/id-20ipbQz1IYOochBznIhR-image.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>连接钱包并选择网络</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-C8WesjnueUVsxwGmWE29-image.png" alt=""><figcaption><p>单个冻结</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>单个冻结</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-freeze-02-form.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-ecrv6e7CJCmd9py0O7CE-image.png" alt=""><figcaption><p>选择地址类型、输入地址并选择执行动作</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>选择地址类型、输入地址并选择执行动作</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-EcZnL4kHUvZwTxJBZRdA-image.png" alt=""><figcaption><p>批量冻结</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>批量冻结</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-eD7NTHFZlBhnT6iaLr63-image.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>输入代币地址</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-XgExOExIQpXPk8adjdbg-image.png" alt=""><figcaption><p>选择地址类型以及执行动作</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>选择地址类型以及执行动作</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-Rg8GKlznrQHO7J88Xwlv-image.png" alt=""><figcaption><p>持仓价值、代币余额选填</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>持仓价值、代币余额选填</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-fQJXNVC9xcL02nMGXUWh-image.png" alt=""><figcaption><p>白名单（排除项）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>白名单（排除项）</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/id-JRj91oIk85MFNPMKgUvq-image.png" alt=""><figcaption><p>查询持币钱包地址，生成冻结清单</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>查询持币钱包地址，生成冻结清单</p></figcaption></figure>
 
 ## Hubungkan GTokenTool
 

@@ -48,11 +48,11 @@ Click scan and confirm withdraw. The tool scans withheld balances on every token
 * **Open source**: [Visit the GitHub repo](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 * **Video tutorials**: [Subscribe on YouTube](https://www.youtube.com/@GTokenTool)
 
-<figure><img src="../../.gitbook/assets/es-CtkYqXvUMELN6FS2xcMF-image.png" alt=""><figcaption><p>输入token-2022代币</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>输入token-2022代币</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/es-pheDzVoKILiXuNNUXUg2-image.png" alt=""><figcaption><p>提取权限地址和当前钱包地址一致</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (290).png" alt=""><figcaption><p>提取权限地址和当前钱包地址一致</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/es-cRr1L5r5IhN2Q82csMTK-image.png" alt=""><figcaption><p>点击扫描并提取</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (294).png" alt=""><figcaption><p>点击扫描并提取</p></figcaption></figure>
 
 ## Conectar GTokenTool
 
