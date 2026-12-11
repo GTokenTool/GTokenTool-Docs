@@ -23,11 +23,11 @@ The setup matches [Create a staking pool](create-staking.md); the only differenc
 
 Open [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), connect your wallet, and pick a network.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Fill in the NFT staking parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Fill in the NFT staking parameters</p></figcaption></figure>
 
 ### 2. Fill in the staking parameters
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Enter the NFT contract, reward token, and daily reward</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Enter the NFT contract, reward token, and daily reward</p></figcaption></figure>
 
 * **Start time:** rewards begin accruing at this point.
 * **Pool duration (days):** how many days the pool runs.
@@ -38,7 +38,7 @@ Open [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.co
 
 ### 3. Optional limits
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Set optional limits such as the lock-up and per-address stakes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Set optional limits such as the lock-up and per-address stakes</p></figcaption></figure>
 
 Turn on the matching switches to set:
 
@@ -52,7 +52,7 @@ The page calculates the total rewards live, so check the reward token balance be
 
 When the parameters are right, click `Confirm NFT staking pool creation`, approve the reward token in your wallet, and pay the deployment fee and gas. The pool appears in the [NFT staking list](https://www.gtokentool.com/miningListnft) as soon as it deploys.
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Check the fees, then confirm NFT staking pool creation</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Check the fees, then confirm NFT staking pool creation</p></figcaption></figure>
 
 ## Results and notes
 

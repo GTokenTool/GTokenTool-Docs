@@ -23,11 +23,11 @@ This page only creates the collection, without paid minting or referral payouts.
 
 Open [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) and connect your wallet. The current network must already have the NFT collection factory deployed, and the page tells you right away whether it is supported.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Fill in the collection details</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Fill in the collection details</p></figcaption></figure>
 
 ### 2. Fill in the collection details
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Enter the name, symbol, supply, owner address, and cover</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Enter the name, symbol, supply, owner address, and cover</p></figcaption></figure>
 
 * **NFT name:** the collection name, for example `G Token Pass`.
 * **NFT symbol:** the collection ticker, for example `GTP`.
@@ -42,7 +42,7 @@ The page works out the contract address before deployment, so you can check it f
 
 Check the deployment fee, click `Create NFT`, and pay the fee and gas in your wallet. The NFT contract address appears once it succeeds.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Check the deployment fee, then click Create NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Check the deployment fee, then click Create NFT</p></figcaption></figure>
 
 ## Results and notes
 

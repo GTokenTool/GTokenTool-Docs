@@ -24,11 +24,11 @@ If you just want a collection you can keep minting from, with no price or referr
 
 Open [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) and connect your wallet. The page checks whether the NFT sale factory is deployed on the current network.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Fill in the NFT sale parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Fill in the NFT sale parameters</p></figcaption></figure>
 
 ### 2. Fill in the basics
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Enter the sale name, NFT contract, and payment currency</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Enter the sale name, NFT contract, and payment currency</p></figcaption></figure>
 
 * **Sale name:** for example `G Token Pass`.
 * **Sale symbol:** for example `GTP`.
@@ -36,14 +36,14 @@ Open [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Add the visuals
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Upload the cover and visuals</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Upload the cover and visuals</p></figcaption></figure>
 
 * **NFT image:** the image shown on the mint page; upload it or paste a link.
 * **Group link:** a Telegram group link, for example `https://t.me/gtoken`, shown to participants.
 
 ### 4. Set the sale rules
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Set the price, purchase limits, and timing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Set the price, purchase limits, and timing</p></figcaption></figure>
 
 * **Mint price:** what a user pays to mint one NFT.
 * **Payment currency:** pick a common payment token on that chain, or enter an ERC-20 address.
@@ -64,7 +64,7 @@ The bottom of the page shows:
 
 Confirm, click `Create NFT sale`, and pay the fee and gas in your wallet. The sale contract address appears once it succeeds.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Check the fees, then create the sale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Check the fees, then create the sale</p></figcaption></figure>
 
 ## Results and notes
 

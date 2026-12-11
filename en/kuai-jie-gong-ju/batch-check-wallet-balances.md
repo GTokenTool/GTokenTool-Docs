@@ -17,13 +17,13 @@ description: Free, fast, and all in one place. Check the balances of many wallet
 
 Open [Batch check balances](https://gtokentool.com/batchCheckBalance?chainId=56) and paste your addresses into the list. Newlines, commas, semicolons, and spaces all work as separators, and duplicate addresses are removed automatically. Leave the token address empty to check the native coin.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Paste the addresses and confirm the valid count; the token address can stay empty</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Paste the addresses and confirm the valid count; the token address can stay empty</p></figcaption></figure>
 
 ### 2. Click **Check balance**
 
 All the addresses go out in a single batch request, and the results list each address with its native coin or token balance.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Results: address, balance, and total</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Results: address, balance, and total</p></figcaption></figure>
 
 ### 3. Export or keep going
 
