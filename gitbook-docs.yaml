@@ -69,6 +69,7 @@ site:
       path: ar
       content:
         directory: ./product-docs-7
+        language: ar
     - type: space
       key: space-12
       title: Français 🇫🇷
