@@ -30,7 +30,7 @@ The page title is **Pump migrate and buy**. **Connect** is visible while you are
 
 Under **01 Token to buy**, enter the token address. The empty form on this page has no DEX / PumpFun selector (the tool is built for Pump).
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/SOC15a3nKVHsGhVXB84q/pump-migrate-02-token-dex.png" alt="Empty token input"><figcaption><p>Enter the token you want to migrate and buy; there is no DEX dropdown</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-migrate-02-token-dex.png" alt="Empty token input"><figcaption><p>Buy Token field on the migration page; there is no DEX dropdown</p></figcaption></figure>
 
 ### 3. Configure the bonding-curve buying wallets
 
@@ -52,13 +52,13 @@ Make sure the first new-pool wallet holds enough SOL. Import private keys only o
 
 Under **04 Priority tip**, pick a tier. Read the whole yellow notice (key points): the bonding-curve buys, the migration, and the new-pool buys are signed into one Jito bundle and run in that order, so the bundle lands together or fails together; up to 12 bonding-curve wallets; 6/4/2 new-pool wallets depending on the bonding-curve count; the Jito tip and the 0.005 SOL per wallet service fee are paid by the first new-pool wallet; **Simulate result** only simulates the whole bundle and does not broadcast.
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/x2DxS1SRfSJoWYHV1CYT/pump-migrate-05-tip.png" alt="Priority tip and yellow notice"><figcaption><p>Bribe tip tiers with the yellow notice on address caps and who pays</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-migrate-05-tip.png" alt="Priority tip and yellow notice"><figcaption><p>Bribe tip tiers with the amber notice on the bundle order, the address caps, and who pays</p></figcaption></figure>
 
 ### 6. Simulate and bundle-buy after connecting
 
 While disconnected, the form's main action is an unclicked **Connect**, and neither **Simulate result** nor **Bundled buy** is shown. The guide's how-to says: click **Simulate result** first to simulate the whole bundle on mainnet (no broadcast), then click **Bundled buy** once it looks right. After connecting, use the buttons that actually appear on screen and confirm in your wallet. The fee at the bottom shows **0.005 SOL** (unit price).
 
-<figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/WUJEkgLq9MaV8PWBqzL9/pump-migrate-06-actions.png" alt="Connect button and fee while disconnected"><figcaption><p>While disconnected you only see Connect and the 0.005 SOL fee; use the simulate and bundled buy buttons as the page shows them after connecting</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-migrate-06-actions.png" alt="Connect button and fee while disconnected"><figcaption><p>While disconnected you only see Connect and the 0.005 SOL fee</p></figcaption></figure>
 
 ## Results and notes
 

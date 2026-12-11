@@ -25,13 +25,13 @@ Open: [https://sol.gtokentool.com/en/pump/pumpSell](https://sol.gtokentool.com/e
 
 The page title is **Batch sell from multiple wallets**. Click **Connect** and confirm **Solana Mainnet**. There is no DEX or pool type dropdown on this page; the PUMP / SEL labels in the top bar are static.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Batch sell from multiple wallets page, wallet not connected"><figcaption><p>Full page before connecting: token address, wallet list, and priority tip; the action button reads Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Batch sell from multiple wallets page, wallet not connected"><figcaption><p>Full page before connecting: token address, wallet list, and priority tip</p></figcaption></figure>
 
 ### 2. Enter the token address
 
 Under **01 Token address**, enter the token you want to sell, following the "Select or enter a token address" placeholder.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Empty token address input"><figcaption><p>Select or enter the token you want to sell in the token address field</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Empty token address input"><figcaption><p>Sell Token field with the Select or enter the token address placeholder</p></figcaption></figure>
 
 ### 3. Import the selling wallets
 
@@ -41,7 +41,7 @@ Under **02 Wallet list**, click **Import wallet**. **Refresh wallets**, **Delete
 Only enter keys through the import flow on the official page; never send a private key to anyone or paste it into a chat. After importing, click **Refresh wallets** to check balances before you continue.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Empty wallet list"><figcaption><p>With an empty wallet list, click Import wallet to add; refresh wallets, delete all, transfer, and collect are available</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Empty wallet list"><figcaption><p>Empty wallet list; refresh wallets, delete all, transfer, and sweep are available</p></figcaption></figure>
 
 ### 4. Check the fees and set the bribe tip
 
@@ -55,7 +55,7 @@ Under **03 Priority tip**, choose **Default 0.0001** / **Fast 0.0003** / **Turbo
 
 The page intro and the guide's "who pays" line also say the first address pays the service fee and the **last address pays the Jito tip**, which does not match the form's note that the bribe tip also comes from the first wallet. Read both notes, and go with the wording on the page when you submit.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Fee notes and priority tip"><figcaption><p>Check the service fee, bribe tip, and network fee notes, then pick a priority tip tier</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Fee notes and priority tip"><figcaption><p>Check the service fee, bribe tip, and network fee notes, then pick a priority tip tier</p></figcaption></figure>
 
 ## Results and notes
 

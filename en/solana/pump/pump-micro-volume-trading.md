@@ -25,13 +25,13 @@ Open: [https://sol.gtokentool.com/en/pump/pumpMicroTrade](https://sol.gtokentool
 
 The page title is **Micro volume trading**. Click **Connect** to connect your wallet.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Micro volume trading page, wallet not connected"><figcaption><p>Full page before connecting: token, wallet list, trading settings, and an empty execution log</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Micro volume trading page, wallet not connected"><figcaption><p>Full page before connecting: trading token, wallet list, transaction settings, and an empty execution log</p></figcaption></figure>
 
 ### 2. Choose the token and the exchange
 
 Under **01 Token**, enter the token at "Select or enter a token address" and confirm the exchange (**Pump** in the screenshot). The dropdown covers Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca, and more. If the token has left the bonding curve, the page may not continue until you switch to the exchange it actually trades on.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Empty token input and exchange"><figcaption><p>Enter the token address and confirm the exchange (Pump in the example)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Empty token input and exchange"><figcaption><p>Enter the trading token and confirm the DEX selection (Pump in the example)</p></figcaption></figure>
 
 ### 3. Import the trading wallets
 
@@ -41,7 +41,7 @@ Under **02 Wallet list**, click **Import wallet**. Empty state: no wallets impor
 Do not paste private keys into a chat. Once imported, you can refresh to check balances; a wallet holding less than the per-order amount plus reserved fees may be skipped.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Empty micro volume trading wallet list"><figcaption><p>Import the wallets used for the run; the list is empty until you do</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Empty micro volume trading wallet list"><figcaption><p>Import the wallets used for the run; the list is empty until you do</p></figcaption></figure>
 
 ### 4. Set the trading parameters
 
@@ -55,13 +55,13 @@ Under **03 Trading settings** (leave the task stopped while you configure it):
 
 Before you connect the button reads **Connect**; once you connect and select wallets, use the page button to start. The fee shows as **0.001 SOL per order**. Stop the run before changing parameters, then start again.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Trading settings and fee"><figcaption><p>Set the per-order amount, interval, wallet order, gas, and rounds; the fee is 0.001 SOL per order</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Trading settings and fee"><figcaption><p>Transaction settings: single transaction amount, interval between rounds, wallet execution order, network fee, and rounds; the fee reads 0.001 SOL per trade</p></figcaption></figure>
 
 ### 5. Watch the execution log
 
 The **Execution log** reads 0 until the run starts. Empty state: every execution shows up here with its wallet, time, and transaction hash. This guide only shows the empty log and does not capture real hashes.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Empty execution log"><figcaption><p>The execution log is empty before you start; once running it lists the time, wallet, and hash for each order</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Empty execution log"><figcaption><p>The execution log is empty before you start; runs show up with the wallet, the time, and the hash</p></figcaption></figure>
 
 ## Results and notes
 
