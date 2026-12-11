@@ -62,9 +62,9 @@ Check **Deployment fee: 10 SUI** (network gas is extra), click **Issue**, and ap
 
 After a successful launch, you can view the transaction and the token on [Suiscan](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Token page on Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>The coin page on Suiscan: name, API badge and coin type</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Token info on Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Other Info: package ID, creator, created, decimals and symbol</p></figcaption></figure>
 
 ## Results and notes
 
