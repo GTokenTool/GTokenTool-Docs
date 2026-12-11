@@ -27,7 +27,7 @@ Create a token: [https://sui.gtokentool.com/en/Token/createToken](https://sui.gt
 
 Check that the network in the top right is **Mainnet**, click **Connect wallet**, and approve in the wallet popup. Once it connects, your wallet address shows in the top right.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connect wallet in the top right"><figcaption><p>Check Mainnet in the top right, then click Connect wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connect wallet in the top right"><figcaption><p>Check Main in the top right, then click Connect</p></figcaption></figure>
 
 ### 2. Fill in the basics
 
@@ -38,7 +38,7 @@ The **Basic info** section asks for four things:
 * **Decimals:** 9 is recommended; with 9 decimals the maximum total supply is 10,000,000,000.
 * **Total supply:** Whole numbers only. The whole amount is minted to the connected wallet.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Fill in the basics"><figcaption><p>Basic info: name, symbol, decimals, total supply</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-create-baseinfo.png" alt="Fill in the basics"><figcaption><p>Base info: token name, symbol, decimals and total supply</p></figcaption></figure>
 
 ### 3. Upload a logo and description (optional)
 
@@ -52,13 +52,13 @@ The **Basic info** section asks for four things:
 * **Enable blocklist:** After launch you can add addresses to the blocklist under **Token management → Block**.
 * **Custom suffix:** The suffix becomes part of the module name and can only use lowercase letters.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Feature options"><figcaption><p>Feature options: blocklist, custom suffix</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-create-features.png" alt="Feature options"><figcaption><p>Features: Blacklist and Custom suffix</p></figcaption></figure>
 
 ### 5. Confirm and sign
 
 Check **Deployment fee: 10 SUI** (network gas is extra), click **Issue**, and approve the payment in your wallet:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Issue button and fee"><figcaption><p>Issue section: 10 SUI deployment fee</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-create-fee.png" alt="Issue button and fee"><figcaption><p>Deployment fee of 10 SUI and the Token Creation button</p></figcaption></figure>
 
 After a successful launch, you can view the transaction and the token on [Suiscan](https://suiscan.xyz/):
 
