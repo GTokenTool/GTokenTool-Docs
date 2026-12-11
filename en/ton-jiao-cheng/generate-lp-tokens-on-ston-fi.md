@@ -22,13 +22,13 @@ This guide follows the flow in order: connect a wallet, choose the token, enter 
 
 Open the STON.fi website: [https://app.ston.fi/pools](https://app.ston.fi/pools), then click `Connect Wallet` in the top right.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption><p>The STON.fi Pools page with the Connect wallet button in the top right</p></figcaption></figure>
 
 A list of wallets appears. Choose Tonkeeper, then approve the connection in the wallet extension popup.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption><p>The Connect wallet dialog with Ton Connect and WalletConnect under TON</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption><p>The Keeper screen: scan the QR code, or choose Browser Extension or Desktop</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Click `Add liquidity` on the page and choose the token you want to pair.
 
 Enter the token contract address, then set how many of the token you are adding.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption><p>Provide liquidity with the USD₮ / tsTON pair selected and the Enter tokens amount fields below</p></figcaption></figure>
 
 ### 3. Confirm the transaction
 
