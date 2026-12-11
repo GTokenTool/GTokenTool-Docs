@@ -1,6 +1,5 @@
 ---
 description: Clonare un token Solana
-icon: copy
 ---
 
 # Clonare un token Solana

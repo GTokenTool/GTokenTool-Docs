@@ -23,17 +23,17 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken](htt
 
 La modalità predefinita è "Portafoglio": collega il portafoglio e clicca "Aggiorna elenco".
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Vendi tutto in modalità portafoglio"><figcaption><p>Portafoglio di origine: modalità portafoglio / chiave privata</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Vendi tutto in modalità portafoglio"><figcaption><p>Portafoglio di origine: modalità portafoglio / chiave privata</p></figcaption></figure>
 
 Se scegli la modalità "Chiave privata", importala seguendo le indicazioni (mai in ambienti di cui non ti fidi).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Vendi tutto in modalità chiave privata"><figcaption><p>Modalità chiave privata: importa la chiave e aggiorna l'elenco</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Vendi tutto in modalità chiave privata"><figcaption><p>Modalità chiave privata: importa la chiave e aggiorna l'elenco</p></figcaption></figure>
 
 ### 2. Spunta i token da vendere
 
 L'elenco mostra simbolo, indirizzo, valore e saldo di ogni token. Puoi spuntarli a mano oppure impostare "Seleziona automaticamente ≥ $" e cliccare "Seleziona" (il valore dimostrativo tipico è 1, modificabile). La pagina riepiloga token selezionati, valore selezionato e valore totale del portafoglio.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Elenco token e selezione automatica"><figcaption><p>Elenco token, soglia di selezione automatica e riepilogo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Elenco token e selezione automatica"><figcaption><p>Elenco token, soglia di selezione automatica e riepilogo</p></figcaption></figure>
 
 {% hint style="warning" %}
 Vendere significa uscire dalla posizione: ci sono slippage e rischio che lo scambio non vada a buon fine. Controlla l'elenco prima di inviare; con importi importanti conviene provare prima con una piccola vendita.
@@ -43,7 +43,7 @@ Vendere significa uscire dalla posizione: ci sono slippage e rischio che lo scam
 
 Controllata la riga dei costi (**Commissione: 1%**), avvia la transazione e conferma nel portafoglio. Uno scambio fallito non comporta commissione di servizio, ma le commissioni di rete possono essere già state spese.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Conferma e riga dei costi"><figcaption><p>Riepilogo e costi: dopo "Connect" si firma e si invia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Conferma e riga dei costi"><figcaption><p>Riepilogo e costi: dopo "Connect" si firma e si invia</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

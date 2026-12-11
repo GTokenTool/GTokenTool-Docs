@@ -25,11 +25,11 @@ Công cụ staking đào coin của GTokenTool triển khai pool trong một cú
 
 Mở [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), kết nối ví và chọn mạng. Phí triển khai hiển thị theo mạng hiện tại.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Điền tham số đào coin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Điền tham số đào coin</p></figcaption></figure>
 
 ### 2. Điền tham số đào coin
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Điền token stake, token thưởng và thưởng mỗi ngày</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Điền token stake, token thưởng và thưởng mỗi ngày</p></figcaption></figure>
 
 * **Thời gian bắt đầu**: đến giờ này mới bắt đầu tính lãi, có thể đặt ở tương lai.
 * **Thời gian đào (ngày)**: pool chạy bao nhiêu ngày.
@@ -40,7 +40,7 @@ Mở [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 
 ### 3. Các giới hạn tùy chọn
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Đặt thời gian khóa, hạn mức mỗi địa chỉ và các giới hạn tùy chọn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Đặt thời gian khóa, hạn mức mỗi địa chỉ và các giới hạn tùy chọn</p></figcaption></figure>
 
 * **Stake tối đa**: giới hạn mỗi địa chỉ stake tối đa bao nhiêu.
 * **Stake tối thiểu**: giới hạn mỗi địa chỉ stake ít nhất bao nhiêu.
@@ -53,16 +53,16 @@ Trang tự tính 「tổng số thưởng」 theo thời gian thực; trước k
 
 Cuối trang hiển thị phí dịch vụ triển khai. Kiểm tra tham số rồi nhấp `Xác nhận tạo staking đào coin`, approve token thưởng và trả phí triển khai cùng Gas trong ví. Nếu hạn mức approve đã đủ, bước approve được bỏ qua và triển khai luôn.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi tạo pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi tạo pool</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
 * Pool xuất hiện trong [Danh sách staking đào coin](https://www.gtokentool.com/miningList); người dùng tìm theo địa chỉ token stake rồi vào trang stake.
 * Trang pool hiển thị số người tham gia, tổng stake, thời gian bắt đầu/kết thúc, tổng lượng phát, thời gian khóa cùng token stake và token thưởng. Người dùng stake, rút và nhận thưởng tại đây.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Dữ liệu on-chain hiển thị trên trang pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Dữ liệu on-chain hiển thị trên trang pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Người dùng stake và nhận thưởng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Người dùng stake và nhận thưởng</p></figcaption></figure>
 
 * Chủ sở hữu trong [Quản lý pool](https://www.gtokentool.com/mining/info?chainId=56) có thể:
   * sửa tên dự án, giới thiệu, website, Telegram, Twitter, YouTube; trang stake sẽ hiển thị những thông tin này;
@@ -70,7 +70,7 @@ Cuối trang hiển thị phí dịch vụ triển khai. Kiểm tra tham số r�
   * xem lượng stake, số dư thưởng và các thông tin on-chain khác.
 * Ngoài thông tin dự án và thời gian khóa, các tham số như thưởng, thời gian, hạn mức không sửa được sau khi tạo.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Trang quản lý pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Trang quản lý pool</p></figcaption></figure>
 
 ## Câu hỏi thường gặp
 

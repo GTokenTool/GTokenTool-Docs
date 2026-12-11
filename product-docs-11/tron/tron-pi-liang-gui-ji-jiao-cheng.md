@@ -31,7 +31,7 @@ La raccolta in blocco non richiede di collegare il portafoglio principale: gli a
 
 Raccogliendo TRX, commissione di servizio e costo di banda vengono detratti dal portafoglio di origine.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Impostazione della raccolta"><figcaption><p>Inserisci l'indirizzo di raccolta e quanto trasferire per portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Impostazione della raccolta"><figcaption><p>Inserisci l'indirizzo di raccolta e quanto trasferire per portafoglio</p></figcaption></figure>
 
 ### 3. Importa i portafogli di origine
 
@@ -39,7 +39,7 @@ Nel campo delle chiavi private incolla le chiavi, una per riga; sono accettati a
 
 Le chiavi private restano in memoria su questa pagina e servono solo alla firma locale: non vengono caricate, non finiscono nella memoria del browser e non vengono inviate a nessun server. Inserisci solo portafogli temporanei dedicati alla raccolta, mai la chiave del portafoglio principale.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Importazione dei portafogli di origine"><figcaption><p>Una chiave privata per riga: la firma avviene solo in locale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Importazione dei portafogli di origine"><figcaption><p>Una chiave privata per riga: la firma avviene solo in locale</p></figcaption></figure>
 
 ### 4. Controlla costi e indirizzi anomali
 
@@ -48,7 +48,7 @@ Le chiavi private restano in memoria su questa pagina e servono solo alla firma 
 
 Gli indirizzi senza saldo sufficiente per la commissione vengono elencati come anomali e non vengono firmati.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Controllo dei costi"><figcaption><p>Controlla la commissione di 2 TRX per indirizzo e clicca "Avvia raccolta"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Controllo dei costi"><figcaption><p>Controlla la commissione di 2 TRX per indirizzo e clicca "Avvia raccolta"</p></figcaption></figure>
 
 ### 5. Avvia la raccolta
 

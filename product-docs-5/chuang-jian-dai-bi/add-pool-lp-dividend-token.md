@@ -22,15 +22,15 @@ Os dividendos vão só para quem tem LP, então é preciso haver liquidez antes.
 
 Abra a [página de criação](https://www.gtokentool.com/tokenfactory?chainId=56), escolha a rede no menu do topo, clique em “Conectar carteira” no canto superior direito e selecione **Injected** (carteira de extensão do navegador, como a MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha com pool (dividendos de LP) e preencha os dados básicos
 
 Em “Escolher o tipo de token”, clique em **Com pool (dividendos de LP)** e preencha nome, símbolo, decimais, oferta total e o endereço da carteira de marketing.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Escolha com pool (dividendos de LP) e preencha os dados básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Escolha com pool (dividendos de LP) e preencha os dados básicos</p></figcaption></figure>
 
 ### 3. Defina o par e a configuração dos dividendos
 
@@ -38,13 +38,13 @@ Preencha “Valor mínimo de liquidez” com a quantidade da moeda do par que re
 
 Depois escolha a exchange / rota, a moeda do pool e a moeda de dividendos. Ligue “Imposto de compra e venda” e defina as alíquotas de compra e de venda e a proporção destinada aos dividendos de LP.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Preencha o valor mínimo de liquidez e escolha o par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Preencha o valor mínimo de liquidez e escolha o par</p></figcaption></figure>
 
 ### 4. Confira a taxa e implante
 
 Confirme se a taxa de serviço de implantação é de **0.05 BNB**; a taxa de rede da carteira é cobrada à parte. Clique em “Criar token”, confira rede, taxa da plataforma e Gas na carteira e aguarde a confirmação.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
 
 ### 5. Depois da implantação
 

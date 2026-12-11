@@ -19,7 +19,7 @@ GTokenTool의 지갑 일괄 생성 도구는 한 번에 여러 개의 TRON 지�
 
 이 페이지는 지갑 연결이 필요 없으며 수량만 입력하면 생성됩니다.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="지갑 일괄 생성"><figcaption><p>지갑 일괄 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="지갑 일괄 생성"><figcaption><p>지갑 일괄 생성</p></figcaption></figure>
 
 ### 2. 생성 수량 입력
 
@@ -29,7 +29,7 @@ GTokenTool의 지갑 일괄 생성 도구는 한 번에 여러 개의 TRON 지�
 
 「생성」을 누르면 키 쌍이 페이지 안에서 로컬 난수로 생성되며 TronWeb과 같은 secp256k1 경로를 사용하고 서버로 업로드되지 않습니다. 생성 중에는 「생성 중… x / 전체」와 진행 표시줄이 나타나고, 수량이 많을 때는 언제든지 「중지」를 눌러도 이미 생성된 지갑은 유지됩니다. 완료되면 표에 지갑별 주소와 개인키가 나열됩니다.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="생성 결과"><figcaption><p>생성 결과(스크린샷의 개인키는 가려져 있습니다)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="생성 결과"><figcaption><p>생성 결과(스크린샷의 개인키는 가려져 있습니다)</p></figcaption></figure>
 
 ### 4. 내보내기 또는 복사
 

@@ -25,11 +25,11 @@ GTokenTool のステーキングマイニングツールは、開始時間、マ
 
 [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56) を開き、ウォレットを接続してネットワークを選択します。デプロイ費は現在のネットワーク建てで表示されます。
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>マイニングパラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>マイニングパラメータを入力</p></figcaption></figure>
 
 ### 2. マイニングパラメータを入力
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>ステーキングトークン、報酬トークン、日次報酬を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>ステーキングトークン、報酬トークン、日次報酬を入力</p></figcaption></figure>
 
 * **開始時間**：この時刻から利息の計算を開始します。将来の日時も設定できます。
 * **マイニング期間（日）**：プールを運用する日数。
@@ -40,7 +40,7 @@ GTokenTool のステーキングマイニングツールは、開始時間、マ
 
 ### 3. 任意の制限
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>ロック期間や 1 アドレス上限などの任意制限を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>ロック期間や 1 アドレス上限などの任意制限を設定</p></figcaption></figure>
 
 * **最大ステーキング**：各アドレスが預けられる最大量。
 * **最小ステーキング**：各アドレスが預ける最低量。
@@ -53,16 +53,16 @@ GTokenTool のステーキングマイニングツールは、開始時間、マ
 
 ページ下部にデプロイサービス料が表示されます。パラメータを確認して `ステーキングマイニングの作成を確定` をクリックし、ウォレットで報酬トークンの承認とデプロイ費・ガス代の支払いを完了します。承認額が十分な場合は承認をスキップして直接デプロイします。
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>デプロイ費を確認してプールを作成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>デプロイ費を確認してプールを作成</p></figcaption></figure>
 
 ## 結果と注意点
 
 * プールは [ステーキングマイニング一覧](https://www.gtokentool.com/miningList) に表示され、ユーザーはステーキングトークンアドレスで検索してステーキングページへ進めます。
 * プールページには参加人数、総ステーキング量、開始・終了時間、総発行量、ロック期間、ステーキング/報酬トークンが表示されます。ユーザーはここでステーキング、アンボンド、報酬受取を行います。
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>プールページに表示されるオンチェーンデータ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>プールページに表示されるオンチェーンデータ</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>ユーザーのステーキングと報酬受取</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>ユーザーのステーキングと報酬受取</p></figcaption></figure>
 
 * 所有者は [プール管理](https://www.gtokentool.com/mining/info?chainId=56) で以下を行えます。
   * プロジェクト名、概要、公式サイト、Telegram、Twitter、YouTube を変更。ステーキングページに表示されます。
@@ -70,7 +70,7 @@ GTokenTool のステーキングマイニングツールは、開始時間、マ
   * ステーキング量、報酬残高などのオンチェーン情報を確認。
 * プロジェクト情報とロック期間以外の報酬、期間、枠などのパラメータは作成後に変更できません。
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>プール管理ページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>プール管理ページ</p></figcaption></figure>
 
 ## よくある質問
 

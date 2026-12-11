@@ -26,15 +26,15 @@ As alíquotas de compra e de venda são configuradas separadamente, e a parte de
 
 Abra a [página de criação](https://www.gtokentool.com/tokenfactory?chainId=56), escolha a rede no menu do topo, clique em “Conectar carteira” no canto superior direito e selecione **Injected** (carteira de extensão do navegador, como a MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha o retorno de marketing e preencha os dados básicos
 
 Em “Escolher o tipo de token”, clique em **Token com retorno de marketing** e preencha nome, símbolo, decimais, oferta total e o endereço da carteira de marketing.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Escolha o retorno de marketing e preencha os dados básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Escolha o retorno de marketing e preencha os dados básicos</p></figcaption></figure>
 
 ### 3. Defina o par e as opções de função
 
@@ -42,13 +42,13 @@ Em “Par e dividendos”, escolha a exchange / rota e a moeda do pool — por e
 
 Em “Opções de função”, ligue o que precisar: configuração de abertura, imposto de compra e venda (proporções de marketing, retorno e queima), bloqueio de bots, aumentar holders, limite de compra, imposto de transferência e comissão de indicação. Sem “Imposto de compra e venda” ligado, não há imposto de negociação, e o limite de compra e as demais opções também não fazem efeito.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Escolha o par e configure os impostos e as funções que quiser</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Escolha o par e configure os impostos e as funções que quiser</p></figcaption></figure>
 
 ### 4. Confira a taxa e implante
 
 Confirme se a taxa de serviço de implantação é de **0.05 BNB**; a taxa de rede da carteira é cobrada à parte. Clique em “Criar token”, confira rede, taxa da plataforma e Gas na carteira e aguarde a confirmação.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
 
 ### 5. Depois da implantação
 

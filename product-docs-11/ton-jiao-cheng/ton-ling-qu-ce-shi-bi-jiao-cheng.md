@@ -18,7 +18,7 @@ I TON di testnet servono solo a provare emissioni, invii in blocco e altre opera
 
 Apri il link del bot: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) e clicca "`Invia messaggio`".
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Clicca Avvia in Telegram
 

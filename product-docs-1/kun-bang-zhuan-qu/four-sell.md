@@ -21,7 +21,7 @@ description: '여러 주소에서 FOUR.MEME 내부 마켓 토큰을 동시에 �
 
 이 페이지는 **지갑 연결이 필요 없습니다**. 이후 지갑은 개인키 가져오기나 직접 생성으로 추가하며 개인키는 본인 기기에서만 사용됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 FOUR.MEME 선택
 
@@ -31,7 +31,7 @@ description: '여러 주소에서 FOUR.MEME 내부 마켓 토큰을 동시에 �
 
 '이 토큰은 FOUR.MEME에서 졸업했습니다'가 뜨면 내부 마켓이 닫힌 것이므로 **SWAP(V2)** 또는 **SWAP(V3)**를 선택하세요.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>토큰 주소 입력, FOUR.MEME 선택, 풀 사용 가능 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>토큰 주소 입력, FOUR.MEME 선택, 풀 사용 가능 확인</p></figcaption></figure>
 
 ### 3. 슬리피지 설정
 
@@ -48,7 +48,7 @@ description: '여러 주소에서 FOUR.MEME 내부 마켓 토큰을 동시에 �
 
 가져오기를 마치고 팝업을 닫으면 아래 표에 지갑이 나타납니다. 각 지갑에 Gas로 BNB를 최소 0.001 BNB 남겨 두세요.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>지갑 관리: 개인키 가져오기 또는 새 지갑 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>지갑 관리: 개인키 가져오기 또는 새 지갑 생성</p></figcaption></figure>
 
 ### 5. 행별로 매도 수량 입력
 
@@ -60,7 +60,7 @@ description: '여러 주소에서 FOUR.MEME 내부 마켓 토큰을 동시에 �
 
 표 위의 '매도 합계'가 모든 지갑 수량을 합산하므로 총수량을 확인하세요.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>지갑 3개에 매도 수량 입력, 서비스 요금은 단계별로 합산</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>지갑 3개에 매도 수량 입력, 서비스 요금은 단계별로 합산</p></figcaption></figure>
 
 ### 6. '원클릭 매도' 클릭
 
@@ -74,7 +74,7 @@ description: '여러 주소에서 FOUR.MEME 내부 마켓 토큰을 동시에 �
 
 성공하면 '상태'가 **온체인 완료**로 바뀌고 아래에 이 묶음의 모든 거래(각 지갑의 승인·매도, 1번 지갑이 지불한 서비스 요금)가 나열되며 해시를 눌러 '블록 탐색기'에서 확인할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>매도 성공: 승인, 매도, 서비스 요금이 모두 묶여 온체인 처리</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>매도 성공: 승인, 매도, 서비스 요금이 모두 묶여 온체인 처리</p></figcaption></figure>
 
 ## 결과와 주의사항
 

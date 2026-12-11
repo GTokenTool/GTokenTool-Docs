@@ -19,37 +19,37 @@ Arbitrum は Ethereum の Layer 2 で、ガス代はメインネットより安�
 
 [Uniswap のスワップページ](https://app.uniswap.org/swap?chain=arbitrum) を開き、ウォレットのネットワークを Arbitrum に切り替えて接続し、V3 プールページを開きます。
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Arbitrum ネットワークに接続</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Arbitrum ネットワークに接続</p></figcaption></figure>
 
 ### 2. 新規ポジションを作成
 
 「New Position」をクリックし、流動性を提供する 2 つのトークンを選択します。
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>新規ポジション</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>新規ポジション</p></figcaption></figure>
 
 ### 3. 価格帯を入力
 
 Min Price と Max Price を設定します。帯が狭いほど資金効率は高くなりますが、価格が帯の外に出やすくなります。
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>価格帯を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>価格帯を設定</p></figcaption></figure>
 
 ### 4. 手数料率を選択
 
 0.05% はステーブルコインペア、0.3% は一般的な資産、1% はマイナーな資産向けです。
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>手数料率を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>手数料率を選択</p></figcaption></figure>
 
 ### 5. 両側の数量を入力
 
 画面の案内に従って 2 種類のトークンの数量を入力し、比率と推定ポジション情報を確認します。
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>数量を入力</p></figcaption></figure>
 
 ### 6. 承認して送信
 
 あるトークンの初回利用時は先に承認が必要です。その後ウォレットで追加を確認します。成功するとポジション NFT がプールページに表示されます。
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>追加を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>追加を確認</p></figcaption></figure>
 
 流動性の撤去は、同じプールページのポジション管理から行います。
 

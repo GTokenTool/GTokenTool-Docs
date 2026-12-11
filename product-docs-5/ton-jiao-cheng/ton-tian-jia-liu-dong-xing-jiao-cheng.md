@@ -21,13 +21,13 @@ A taxa da plataforma é de **2 TON por operação de carteira**, com o Gas da re
 
 Abra: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Adição de liquidez"><figcaption><p>Página de adição de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Adição de liquidez"><figcaption><p>Página de adição de liquidez</p></figcaption></figure>
 
 ### 2. Escolha o par
 
 Em «Escolha do par», confirme a moeda base e a moeda de cotação e selecione a pool correspondente na STON.fi.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Escolha do par"><figcaption><p>Em destaque: confirme o par, como TON / USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Escolha do par"><figcaption><p>Em destaque: confirme o par, como TON / USD₮</p></figcaption></figure>
 
 ### 3. Defina as quantidades
 
@@ -38,19 +38,19 @@ Em «Definição das quantidades», preencha a quantidade de um dos lados:
 
 Depois do depósito, você recebe LPs conforme a sua cota.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Definição das quantidades"><figcaption><p>Em destaque: informe a quantidade em TON ou em USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Definição das quantidades"><figcaption><p>Em destaque: informe a quantidade em TON ou em USD₮</p></figcaption></figure>
 
 ### 4. Confira a prévia da transação
 
 A «Prévia da transação», à direita, mostra as quantidades dos dois lados, os LPs estimados, a sua fatia da pool depois do depósito, o slippage, a taxa de serviço e o Gas da rede.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Prévia da transação"><figcaption><p>Prévia: quantidades, LPs estimados, slippage e taxa de serviço</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Prévia da transação"><figcaption><p>Prévia: quantidades, LPs estimados, slippage e taxa de serviço</p></figcaption></figure>
 
 ### 5. Adicione a liquidez
 
 Clique em «Adicionar liquidez» e confirme a transação na carteira. Depois da inclusão on-chain, os LPs entram na sua carteira e as reservas dos dois lados da pool crescem junto.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Botão de adição de liquidez"><figcaption><p>Em destaque: conecte a carteira e clique em «Adicionar liquidez»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Botão de adição de liquidez"><figcaption><p>Em destaque: conecte a carteira e clique em «Adicionar liquidez»</p></figcaption></figure>
 
 ## Resultado e cuidados
 

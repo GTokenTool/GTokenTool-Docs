@@ -1,5 +1,4 @@
 ---
-icon: trash-can
 ---
 
 # Rimuovere liquidità in batch

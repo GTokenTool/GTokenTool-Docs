@@ -26,14 +26,14 @@ A página de criação da plataforma cobre só as redes mais usadas. Se a sua ch
 ### 1. Abra a página e conecte a carteira
 
 Abra o [token.gtokentool.com](https://token.gtokentool.com/), clique em “Conectar carteira” no canto superior direito e troque para a rede de destino na carteira. O “Rede atual” no topo da página mostra a rede em que a carteira está.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Depois de conectar, o topo mostra o endereço; FEE e rede atual ficam acima da área de criação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Depois de conectar, o topo mostra o endereço; FEE e rede atual ficam acima da área de criação</p></figcaption></figure>
 
 
 ### 2. Escolha o modelo de token
 
 - **Token padrão**: só nome, símbolo, decimais, oferta total e proprietário, com contrato limpo.
 - **Token só com taxas**: parte do token padrão e acrescenta imposto de marketing, imposto de queima e carteira de marketing.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Com “Token só com taxas” aparecem imposto de marketing, imposto de queima e carteira de marketing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Com “Token só com taxas” aparecem imposto de marketing, imposto de queima e carteira de marketing</p></figcaption></figure>
 
 
 ### 3. Preencha as informações do token
@@ -41,13 +41,13 @@ Abra o [token.gtokentool.com](https://token.gtokentool.com/), clique em “Conec
 Preencha, na ordem, nome, símbolo, decimais, oferta total e endereço do administrador. Se escolheu o token só com taxas, informe também o imposto de marketing, o imposto de queima e a carteira de marketing que recebe os valores.
 
 Os “Parâmetros de código aberto” ficam recolhidos por padrão; abra e preencha só se quiser configurá-los agora.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Preencha nome, símbolo, decimais, oferta total e endereço do administrador</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Preencha nome, símbolo, decimais, oferta total e endereço do administrador</p></figcaption></figure>
 
 
 ### 4. Confira a taxa e implante
 
 A página mostra a taxa desta implantação na área FEE; o Gas on-chain é à parte. Confira os dados e clique em “Criar token”; na janela da carteira, confira rede e valor e confirme a transação.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Depois da implantação, “Ferramentas do token” permite renunciar à propriedade do contrato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Depois da implantação, “Ferramentas do token” permite renunciar à propriedade do contrato</p></figcaption></figure>
 
 
 ## Depois da implantação

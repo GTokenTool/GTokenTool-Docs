@@ -25,7 +25,7 @@ GTokenTool의 **유동성 소각** 도구는 지원 풀에서 LP 토큰이나 �
 
 한국어와 **Solana Mainnet**을 확인하고 'Connect'를 누릅니다.
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="유동성 소각 빈 양식"><figcaption><p>유동성 소각(미연결 / 요금 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="유동성 소각 빈 양식"><figcaption><p>유동성 소각(미연결 / 요금 0.01 SOL)</p></figcaption></figure>
 
 ### 2. 토큰 입력, 기준 코인과 풀 유형 선택
 

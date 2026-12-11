@@ -1,5 +1,4 @@
 ---
-icon: scale-balanced
 ---
 
 # Aggiungere liquidità stablecoin (CLMM)

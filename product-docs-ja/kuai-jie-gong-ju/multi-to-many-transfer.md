@@ -25,7 +25,7 @@ description: 送信ウォレットと受取アドレスを 1 対 1 で対応さ�
 
 入力欄を離れると自動で重複排除され、下に「送信ウォレット：N 個 / 受取アドレス：N 個」と表示されます。2 つの数字が一致したときだけ次へ進めます。
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>秘密鍵と受取アドレスを行ごとに入力して「次へ」（図の秘密鍵はマスク済み）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>秘密鍵と受取アドレスを行ごとに入力して「次へ」（図の秘密鍵はマスク済み）</p></figcaption></figure>
 
 ### 2. 金額モードと送信間隔を選択
 
@@ -36,7 +36,7 @@ description: 送信ウォレットと受取アドレスを 1 対 1 で対応さ�
 
 表には「送信ウォレット / 残高 / 受取アドレス / 数量」がペアごとに表示されます。残高が送金、サービス料、ガス代を賄えないペアは数量が赤く表示され、下に理由が出ます。「残高」横の更新アイコンで再読み込みできます。
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>確定ページ：金額モード、送信間隔、ペアごとの確認表</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>確定ページ：金額モード、送信間隔、ペアごとの確認表</p></figcaption></figure>
 
 ### 3. サービス料を確認して送信
 
@@ -44,7 +44,7 @@ description: 送信ウォレットと受取アドレスを 1 対 1 で対応さ�
 
 送信時は送信元ウォレットの秘密鍵でローカル署名して直接ブロードキャストするため、ブラウザウォレットで 1 件ずつ確認する必要はありません。途中で「停止」をクリックできますが、停止するのは以降のペアのみです。失敗したペアは個別に再試行でき、結果は CSV にエクスポートして照合できます。
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>ペアごとのサービス料はページ下部に表示。送信前にもう一度確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>ペアごとのサービス料はページ下部に表示。送信前にもう一度確認</p></figcaption></figure>
 
 ## 結果と注意点
 

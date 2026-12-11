@@ -26,7 +26,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/
 
 Il titolo della pagina è "Apri su Pump e compra". Clicca **Connect** in alto a destra per collegare il portafoglio e verifica che la rete sia **Solana Mainnet**. Il selettore della lingua mostra "Cinese".
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Pagina Apri su Pump e compra non connessa, vista intera"><figcaption><p>Pagina non connessa: dati del token, icona, opzioni, parametri di acquisto degli altri portafogli, contratto e sezione di emissione; il pulsante è Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Pagina Apri su Pump e compra non connessa, vista intera"><figcaption><p>Pagina non connessa: dati del token, icona, opzioni, parametri di acquisto degli altri portafogli, contratto e sezione di emissione; il pulsante è Connect</p></figcaption></figure>
 
 ### 2. Compila i dati del token e scegli la valuta di raccolta
 
@@ -38,13 +38,13 @@ In "Dati del token" compila:
 * **Descrizione**
 * **Valuta di raccolta**: SOL o USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Campi dei dati del token"><figcaption><p>Compila nome, simbolo e quantità d'acquisto e scegli la valuta di raccolta, SOL o USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Campi dei dati del token"><figcaption><p>Compila nome, simbolo e quantità d'acquisto e scegli la valuta di raccolta, SOL o USDC</p></figcaption></figure>
 
 ### 3. Carica l'icona del token
 
 In "Icona del token" trascina o clicca per caricare il logo. Dimensione consigliata 256×256 pixel; formati png, jpg, jpeg, gif. Se non si carica, prova a cambiare rete.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Area di caricamento dell'icona vuota"><figcaption><p>Area dell'icona: trascina o clicca per caricare, 256×256 consigliato</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Area di caricamento dell'icona vuota"><figcaption><p>Area dell'icona: trascina o clicca per caricare, 256×256 consigliato</p></figcaption></figure>
 
 ### 4. Attiva le opzioni che ti servono
 
@@ -57,9 +57,9 @@ In "Opzioni" puoi attivare o disattivare (di default sono spente):
 
 All'inizio conviene lasciare spente le ultime tre e attivarle solo dopo aver chiarito costi e requisiti del primo acquisto. Attivando "Aggiungi contatti" puoi compilare i campi facoltativi sito web, Telegram, Twitter e così via.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Interruttori delle opzioni tutti spenti"><figcaption><p>Opzioni: aggiungi contatti, modalità caos, premi per i possessori, apri e migra comprando</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Interruttori delle opzioni tutti spenti"><figcaption><p>Opzioni: aggiungi contatti, modalità caos, premi per i possessori, apri e migra comprando</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Campi vuoti dopo l'apertura di Aggiungi contatti"><figcaption><p>Attivando "Aggiungi contatti" puoi compilare sito web, Telegram e Twitter (facoltativi)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Campi vuoti dopo l'apertura di Aggiungi contatti"><figcaption><p>Attivando "Aggiungi contatti" puoi compilare sito web, Telegram e Twitter (facoltativi)</p></figcaption></figure>
 
 ### 5. (Facoltativo) Importa portafogli secondari per comprare per primi
 
@@ -69,7 +69,7 @@ In "Parametri d'acquisto degli altri portafogli" attiva "Importa portafogli seco
 Le chiavi private importate servono solo per firmare localmente nel browser. Non inviarle a nessuno e non mostrarle negli screenshot dei tutorial o in chat. L'importo d'acquisto di ogni portafoglio importato non deve consumare tutto il saldo: lascia spazio alle commissioni di rete.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Interruttore Importa portafogli secondari spento"><figcaption><p>Area dei parametri con "Importa portafogli secondari per comprare per primi" spento; attivalo solo se serve e importa come indicato in pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Interruttore Importa portafogli secondari spento"><figcaption><p>Area dei parametri con "Importa portafogli secondari per comprare per primi" spento; attivalo solo se serve e importa come indicato in pagina</p></figcaption></figure>
 
 ### 6. Controlla costi e opzioni del contratto, poi crea dopo la connessione
 
@@ -79,7 +79,7 @@ Finché non sei connesso il pulsante di emissione è **Connect**. Dopo aver coll
 
 Il limite di indirizzi indicato nella guida della pagina può non coincidere con il "massimo 12 indirizzi" del modulo: vale il testo che vedi in pagina prima di inviare.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Costi della sezione di emissione e guida in pagina"><figcaption><p>Costi nella sezione di emissione e, nella guida "Come comprare in bundle su pump.fun" della stessa pagina, limite di indirizzi e commissioni di servizio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Costi della sezione di emissione e guida in pagina"><figcaption><p>Costi nella sezione di emissione e, nella guida "Come comprare in bundle su pump.fun" della stessa pagina, limite di indirizzi e commissioni di servizio</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

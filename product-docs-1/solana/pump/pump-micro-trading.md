@@ -25,13 +25,13 @@ description: '가져온 지갑으로 pump.fun 토큰에 지속적으로 소액 �
 
 페이지 제목은 '소량 거래량 생성'입니다. **Connect**를 눌러 지갑을 연결합니다.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="소량 거래량 생성 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 거래량 대상 토큰, 지갑 목록, 설정, 빈 실행 로그</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="소량 거래량 생성 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 거래량 대상 토큰, 지갑 목록, 설정, 빈 실행 로그</p></figcaption></figure>
 
 ### 2. 대상 토큰과 거래 플랫폼 선택
 
 '01 대상 토큰'에서 '토큰 주소를 선택하거나 입력하세요'에 따라 토큰을 입력하고 거래 플랫폼(그림 기준 **Pump**)을 확인합니다. 드롭다운 옵션에는 Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca 등이 있습니다. 토큰이 본드 커브에서 벗어났다면 페이지가 진행되지 않을 수 있으므로 실제 플랫폼으로 바꿔야 합니다.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="대상 토큰 빈 입력과 플랫폼"><figcaption><p>거래량 대상 토큰 주소 입력, 거래 플랫폼 확인(예: Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="대상 토큰 빈 입력과 플랫폼"><figcaption><p>거래량 대상 토큰 주소 입력, 거래 플랫폼 확인(예: Pump)</p></figcaption></figure>
 
 ### 3. 거래량 생성 지갑 가져오기
 
@@ -41,7 +41,7 @@ description: '가져온 지갑으로 pump.fun 토큰에 지속적으로 소액 �
 채팅에 개인키를 붙여 넣지 마세요. 가져온 뒤 새로고침으로 잔액을 확인하며 잔액이 건당 금액과 예약 요금보다 적으면 해당 지갑은 건너뛸 수 있습니다.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="소량 거래량 생성 지갑 목록 빈 상태"><figcaption><p>거래량 생성용 지갑 가져오기. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="소량 거래량 생성 지갑 목록 빈 상태"><figcaption><p>거래량 생성용 지갑 가져오기. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
 
 ### 4. 거래량 생성 파라미터 설정
 
@@ -55,13 +55,13 @@ description: '가져온 지갑으로 pump.fun 토큰에 지속적으로 소액 �
 
 미연결 시 버튼은 **Connect**이고 연결 후 지갑을 체크한 뒤 페이지 버튼으로 시작합니다. 요금은 **0.001 SOL/건**으로 표시됩니다. 파라미터를 바꾸려면 먼저 중지한 뒤 다시 시작하세요.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="설정과 요금"><figcaption><p>건당 매수 금액, 실행 간격, 지갑 순서, Gas, 라운드 설정. 요금 0.001 SOL/건</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="설정과 요금"><figcaption><p>건당 매수 금액, 실행 간격, 지갑 순서, Gas, 라운드 설정. 요금 0.001 SOL/건</p></figcaption></figure>
 
 ### 5. 실행 로그 확인
 
 '실행 로그'는 실행 전 0입니다. 빈 표 안내: 실행마다 지갑, 시간, 거래 해시가 여기에 나타납니다. 이 튜토리얼은 빈 로그만 보여 주고 실제 해시는 캡처하지 않습니다.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="빈 실행 로그"><figcaption><p>시작 전 실행 로그는 비어 있음. 시작 후 건별 시간, 지갑, 해시 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="빈 실행 로그"><figcaption><p>시작 전 실행 로그는 비어 있음. 시작 후 건별 시간, 지갑, 해시 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

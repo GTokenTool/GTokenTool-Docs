@@ -37,7 +37,7 @@ Mở trang bot bán theo dõi: [https://sol.gtokentool.com/zh-CN/market/followUp
 
 Tìm mục 「Thông báo và hạ tầng」 ngay dưới 「Quy tắc bán」. Đây là phần tùy chọn, để trống vẫn theo dõi bình thường. Trang bán theo dõi mặc định bật 「Thông báo Telegram」. Điền ID nhóm đã sao chép ở bước trên vào ô 「ID nhóm」, gợi ý trong ô là 「Nhập ID nhóm Telegram của bạn」.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Thông báo Telegram và ID nhóm trong phần Thông báo và hạ tầng"><figcaption><p>Điền ID nhóm Telegram của bạn vào ô 「ID nhóm」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Thông báo Telegram và ID nhóm trong phần Thông báo và hạ tầng"><figcaption><p>Điền ID nhóm Telegram của bạn vào ô 「ID nhóm」</p></figcaption></figure>
 
 Sau khi điền, khởi động theo dõi và giữ trang luôn mở. Nếu cấu hình đúng, nhóm sẽ nhận được tin nhắn liên quan đến lệnh bán. Ảnh dưới là mẫu định dạng thông báo cũ, chỉ để đối chiếu cấu trúc tin nhắn, không phải kết quả của lần thao tác này.
 

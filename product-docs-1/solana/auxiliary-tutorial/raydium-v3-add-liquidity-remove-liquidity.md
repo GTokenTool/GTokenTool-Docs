@@ -28,23 +28,23 @@ description: 'Raydium 표준/CPMM 등 공식 화면에서 풀 추가·제거 보
 
 1. [https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/)(또는 공식 내비게이션의 유동성 입구)를 열고 지갑을 연결합니다. 오른쪽 위 설정에서 언어를 바꿀 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-settings-language.png" alt=""><figcaption></figcaption></figure>
 
 2. 생성 → 표준 AMM / CPMM을 선택합니다(집중 유동성은 CLMM을 선택하며 조작이 더 복잡합니다).
 
-<figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-pools-page.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. 토큰 수량, 기준 수량, 출시 시간, 초기 가격을 입력 → 초기화 후 지갑 확인.
 
-<figure><img src="../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-initial-liquidity.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time.png" alt=""><figcaption></figcaption></figure>
 
 출시 시간에 대해 Raydium은 보통 UTC와 로컬 시간대 대조를 제공합니다.
 
-<figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time-calendar.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 

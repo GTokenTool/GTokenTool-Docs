@@ -30,9 +30,9 @@ MetaMask はブラウザ拡張ウォレットで、Chrome、Edge、Brave、Firef
 
 キツネのアイコンと発行者 `metamask.io` を確認し、「Add to Chrome」→「拡張機能を追加」をクリックします。インストール後、ブラウザのツールバーにアイコンを固定しておくと次回から開きやすくなります。
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Chrome ウェブストアで MetaMask を検索し、発行者 metamask.io を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Chrome ウェブストアで MetaMask を検索し、発行者 metamask.io を確認</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>「Add to Chrome」で拡張機能をインストール</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>「Add to Chrome」で拡張機能をインストール</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>ブラウザのダイアログで「拡張機能を追加」</p></figcaption></figure>
 

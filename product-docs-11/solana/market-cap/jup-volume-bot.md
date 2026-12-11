@@ -33,15 +33,15 @@ Clicca **Connect** in alto a destra e verifica che la rete sia **Solana Mainnet*
 
 In alto ci sono due schede, "Capitalizzazione" e "Storico esecuzioni", più "Schermo intero". Sotto trovi "Report dati" (con la nota "i dati si aggiornano automaticamente ogni 40 secondi") e "Verifica saldo".
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Pagina Capitalizzazione, DEX predefinito PumpFun AMM"><figcaption><p>Dall'ingresso "Capitalizzazione": collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Pagina Capitalizzazione, DEX predefinito PumpFun AMM"><figcaption><p>Dall'ingresso "Capitalizzazione": collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
 
 ### 2. Scegli coppia e DEX
 
 In "Coppia" (01) clicca "Scegli il token di destinazione" e inserisci il token. Il "Token di base (di valore)" è SOL per impostazione predefinita (nello screenshot l'indirizzo appare come So11...1112). Cliccandolo si apre la finestra "Scegli il token di base", con l'elenco: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Coppia: token di destinazione, token di base SOL, DEX PumpFun AMM"><figcaption><p>Scegli token di destinazione e token di base. Dall'ingresso "Capitalizzazione" il DEX predefinito è PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Coppia: token di destinazione, token di base SOL, DEX PumpFun AMM"><figcaption><p>Scegli token di destinazione e token di base. Dall'ingresso "Capitalizzazione" il DEX predefinito è PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Finestra di scelta del token di base"><figcaption><p>Scegli il token di base: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Finestra di scelta del token di base"><figcaption><p>Scegli il token di base: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 Nell'ingresso "Capitalizzazione" il "DEX" predefinito è PumpFun AMM. Il menu a tendina ha 11 voci, nell'ordine: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Non ci sono voci chiamate Letsbonk o LetsBonk, né Raydium Auto, RaydiumV2 o RaydiumV3, e in pagina non esiste un controllo separato "tipo di pool".
 
@@ -49,9 +49,9 @@ La nota in pagina dice che Raydium Auto sceglie da solo tra AMM v4 / CPMM / CLMM
 
 Sotto la coppia c'è l'avviso "Da leggere prima di usare": non impostare uno slippage d'acquisto troppo alto e non comprare troppo in fretta, altrimenti si rischia l'attacco dei bot sandwich; se il token ha più pool, scegli il DEX giusto. La piattaforma non risponde di perdite causate da impostazioni o scelte di pool sbagliate. Fa fede quanto scritto in pagina.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Prima parte del menu DEX"><figcaption><p>Prima parte del menu DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Prima parte del menu DEX"><figcaption><p>Prima parte del menu DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Seconda parte del menu DEX"><figcaption><p>Seconda parte del menu DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Seconda parte del menu DEX"><figcaption><p>Seconda parte del menu DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Importa i portafogli
 
@@ -59,7 +59,7 @@ In "Elenco portafogli" (06) i pulsanti sono "Importa portafoglio", "Aggiorna por
 
 "Vendi tutto" serve a vendere il token di destinazione presente nei portafogli selezionati. Qui spieghiamo solo a cosa serve il pulsante, senza eseguirlo. Prima di ogni utilizzo conviene cliccare "Aggiorna portafogli" per vedere i saldi aggiornati. Non incollare chiavi private in tutorial o chat.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Elenco portafogli vuoto"><figcaption><p>Clicca "Importa portafoglio" per aggiungerli. Finché non lo fai l'elenco resta vuoto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Elenco portafogli vuoto"><figcaption><p>Clicca "Importa portafoglio" per aggiungerli. Finché non lo fai l'elenco resta vuoto</p></figcaption></figure>
 
 ### 4. Guarda le quattro modalità e imposta i parametri del Pump
 
@@ -74,13 +74,13 @@ La descrizione delle impostazioni avanzate recita: "Le funzioni facoltative sono
 
 Qui usiamo il **Pump** come esempio: verifica che la modalità sia "Pump", controlla importo, intervallo, slippage e GAS, poi apri le impostazioni avanzate solo se servono.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Modalità Pump: importo predefinito, parametri e impostazioni avanzate"><figcaption><p>Esempio con il Pump: importo fisso 0.01 SOL, intervallo 0-1 secondo, slippage 10%, GAS 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Modalità Pump: importo predefinito, parametri e impostazioni avanzate"><figcaption><p>Esempio con il Pump: importo fisso 0.01 SOL, intervallo 0-1 secondo, slippage 10%, GAS 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Parametri predefiniti della modalità Dump"><figcaption><p>Panoramica del Dump. Passaggi completi nella guida alla vendita rapida multithread</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Parametri predefiniti della modalità Dump"><figcaption><p>Panoramica del Dump. Passaggi completi nella guida alla vendita rapida multithread</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Parametri predefiniti della modalità Volume di trading"><figcaption><p>Panoramica del Volume: probabilità di acquisto e vendita, intervallo d'acquisto, percentuale di vendita</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Parametri predefiniti della modalità Volume di trading"><figcaption><p>Panoramica del Volume: probabilità di acquisto e vendita, intervallo d'acquisto, percentuale di vendita</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Parametri predefiniti della modalità Volume anti-sandwich"><figcaption><p>Panoramica del Volume anti-sandwich. Passaggi completi nella guida dedicata</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Parametri predefiniti della modalità Volume anti-sandwich"><figcaption><p>Panoramica del Volume anti-sandwich. Passaggi completi nella guida dedicata</p></figcaption></figure>
 
 ### 5. Clicca "Avvia" e guarda il registro
 
@@ -88,7 +88,7 @@ In "Registro esecuzione" (07) i pulsanti sono "Avvia" e "Ferma". Se non hai scel
 
 Dopo "Avvia" lascia la pagina aperta e clicca "Ferma" quando devi finire. L'esito compare nel registro. Questa guida non include screenshot dei risultati.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL. Senza token scelto il prezzo può mostrare $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Registro esecuzione: avvia, ferma, commissione 0.001 SOL"><figcaption><p>Clicca "Avvia". La commissione è 0.001 SOL. Senza token scelto il prezzo può mostrare $ NaN</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

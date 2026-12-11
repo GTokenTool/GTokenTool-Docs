@@ -18,17 +18,17 @@ Sem computador, dá para emitir pela GTokenTool usando a carteira TP ou a cartei
 
 Abra a TP (ou a carteira Web3 da OKX), troque para a rede em que o token vai ser emitido e toque em “descobrir”, na barra de baixo.
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Abrir a carteira TP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Abrir a carteira TP</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>Trocar de rede e entrar em descobrir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>Trocar de rede e entrar em descobrir</p></figcaption></figure>
 
 ### 2. Digite o site e conecte a carteira
 
 Na barra de endereço de “descobrir”, digite o site da plataforma: [www.gtokentool.com](https://www.gtokentool.com/) e, quando abrir, toque em “conectar carteira”.
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Abrir o site da GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Abrir o site da GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Conectar a carteira</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Conectar a carteira</p></figcaption></figure>
 
 ### 3. Toque no módulo de criação de token
 

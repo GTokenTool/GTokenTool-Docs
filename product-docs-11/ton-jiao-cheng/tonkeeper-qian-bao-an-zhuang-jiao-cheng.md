@@ -18,7 +18,7 @@ Tonkeeper è uno dei portafogli più usati nell'ecosistema TON, disponibile come
 
 Apri il link dello store indicato sopra e clicca "Aggiungi a Chrome".
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Compare una finestra: clicca "Aggiungi estensione".
 

@@ -23,7 +23,7 @@ GTokenTool の Tron 発行ツールは、TRON 上で標準 TRC-20 または税�
 
 まず右上のネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリックして、ウォレットのダイアログで TronLink を選んで承認します。ページ上部の「エネルギー方案」に現在のアドレスのエネルギーと帯域幅が表示されます。エネルギーがなくても事前ステーキングは不要で、「作成を開始」時に不足分が市場価格で自動レンタルされます。
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="ウォレットを接続"><figcaption><p>右上でネットワークを確認してウォレットを接続</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="ウォレットを接続"><figcaption><p>右上でネットワークを確認してウォレットを接続</p></figcaption></figure>
 
 ### 2. トークン種別を選択
 
@@ -34,7 +34,7 @@ GTokenTool の Tron 発行ツールは、TRON 上で標準 TRC-20 または税�
 
 通常のトークンだけが必要なら標準トークンを選んでください。
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="トークン種別を選択"><figcaption><p>標準トークンまたは税付きトークンを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="トークン種別を選択"><figcaption><p>標準トークンまたは税付きトークンを選択</p></figcaption></figure>
 
 ### 3. トークン情報を入力
 
@@ -44,7 +44,7 @@ GTokenTool の Tron 発行ツールは、TRON 上で標準 TRC-20 または税�
 * **総供給量**：デプロイ時に一度にすべて管理者アドレスへミントされます。コントラクトに追加発行メソッドはなく、デプロイ後に総量は変わりません。
 * **管理者アドレス**：トークンを保有するウォレットアドレス。通常は現在接続中のウォレットです。コントラクトの owner として記録され、権限移転（transferOwnership）と放棄（renounceOwnership）の 2 つだけを持ち、一時停止、ブラックリスト、税率変更の入口はありません。
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="トークン情報を入力"><figcaption><p>トークン情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="トークン情報を入力"><figcaption><p>トークン情報を入力</p></figcaption></figure>
 
 ### 4. 費用を確認して作成
 
@@ -56,7 +56,7 @@ GTokenTool の Tron 発行ツールは、TRON 上で標準 TRC-20 または税�
 
 「予想必要額」の合計がウォレット残高以内であることを確認し、「作成を開始」をクリックして TronLink のダイアログで取引を確認します。オンチェーン確認後、ページに新しいトークンのコントラクトアドレスと、今回のデプロイで使ったコントラクトソースが表示されます。
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="費用を確認して作成"><figcaption><p>費用を確認して「作成を開始」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="費用を確認して作成"><figcaption><p>費用を確認して「作成を開始」</p></figcaption></figure>
 
 ### 5. ソース公開が必要な場合（任意）
 

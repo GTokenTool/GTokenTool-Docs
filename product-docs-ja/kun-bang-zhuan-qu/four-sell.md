@@ -21,7 +21,7 @@ description: 複数アドレスから FOUR.MEME 内盤のトークンを同期�
 
 このページは**ウォレット接続が不要**です。以降のウォレットは秘密鍵のインポートまたは生成で追加し、秘密鍵は本機内でのみ使用します。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して FOUR.MEME を選択
 
@@ -31,7 +31,7 @@ description: 複数アドレスから FOUR.MEME 内盤のトークンを同期�
 
 「このトークンはすでに FOUR.MEME を卒業しています」と表示された場合は内盤が閉じているため、**SWAP(V2)** または **SWAP(V3)** に切り替えてください。
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>トークンアドレスを入力し、FOUR.MEME を選んでプールが利用可能か確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>トークンアドレスを入力し、FOUR.MEME を選んでプールが利用可能か確認</p></figcaption></figure>
 
 ### 3. スリッページを設定
 
@@ -48,7 +48,7 @@ Meme トークンは価格変動が大きいため、スリッページが小さ
 
 インポート後にダイアログを閉じると、ウォレットが下の表に表示されます。各ウォレットにはガス代用の BNB を残し、最低 0.001 BNB を推奨します。
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>ウォレット管理：秘密鍵のインポートまたは新規生成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>ウォレット管理：秘密鍵のインポートまたは新規生成</p></figcaption></figure>
 
 ### 5. 行ごとに売却数量を入力
 
@@ -60,7 +60,7 @@ Meme トークンは価格変動が大きいため、スリッページが小さ
 
 表上部の「売却合計」にすべてのウォレットの数量が集計されるので、合計数量が正しいか確認します。
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>3 つのウォレットに売却数量を入力。サービス料は段階制で集計</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>3 つのウォレットに売却数量を入力。サービス料は段階制で集計</p></figcaption></figure>
 
 ### 6. 「ワンクリック売却」をクリック
 
@@ -74,7 +74,7 @@ Meme トークンは価格変動が大きいため、スリッページが小さ
 
 成功すると「状態」が **オンチェーン済み** になり、下にこのバッチの各取引（各ウォレットの承認・売却、1 つ目のウォレットが支払うサービス料）が表示されます。各ハッシュは「ブロックエクスプローラー」から確認できます。
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>売却成功：承認、売却、サービス料がまとめてオンチェーン済み</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>売却成功：承認、売却、サービス料がまとめてオンチェーン済み</p></figcaption></figure>
 
 ## 結果と注意点
 

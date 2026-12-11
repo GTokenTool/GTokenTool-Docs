@@ -1,5 +1,4 @@
 ---
-icon: circle-info
 ---
 
 # Pool V2 vs V3

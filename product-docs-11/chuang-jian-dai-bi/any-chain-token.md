@@ -26,14 +26,14 @@ La pagina di creazione del sito principale copre solo le reti più usate. Se la 
 ### 1. Apri la pagina e connetti il portafoglio
 
 Apri [token.gtokentool.com](https://token.gtokentool.com/), clicca "Connetti portafoglio" in alto a destra e passa nel portafoglio alla rete su cui vuoi fare il deploy. La voce "Rete attuale" in alto nella pagina mostra la rete del portafoglio.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Dopo la connessione in alto compaiono l'indirizzo, la FEE e la rete attuale, sopra l'area di creazione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Dopo la connessione in alto compaiono l'indirizzo, la FEE e la rete attuale, sopra l'area di creazione</p></figcaption></figure>
 
 
 ### 2. Scegli la modalità del token
 
 - **Token standard**: solo nome, simbolo, decimali, offerta totale e proprietario, contratto pulito.
 - **Token con sole commissioni**: al token standard aggiunge imposta marketing, imposta di burn e portafoglio marketing.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Con "Token con sole commissioni" compaiono imposta marketing, imposta di burn e portafoglio marketing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Con "Token con sole commissioni" compaiono imposta marketing, imposta di burn e portafoglio marketing</p></figcaption></figure>
 
 
 ### 3. Compila i dati del token
@@ -41,13 +41,13 @@ Apri [token.gtokentool.com](https://token.gtokentool.com/), clicca "Connetti por
 Inserisci nome, simbolo, decimali, offerta totale e indirizzo dell'amministratore. Se hai scelto il token con sole commissioni, compila anche imposta marketing, imposta di burn e il portafoglio marketing che le riceve.
 
 "Parametri open source" è chiuso per impostazione predefinita: aprilo solo se devi configurarli anche tu.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Compila nome, simbolo, decimali, offerta totale e indirizzo dell'amministratore</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Compila nome, simbolo, decimali, offerta totale e indirizzo dell'amministratore</p></figcaption></figure>
 
 
 ### 4. Controlla i costi e fai il deploy
 
 La sezione FEE mostra il costo di questo deploy, il gas on-chain è a parte. Controlla i dati e clicca "Crea token": nella finestra del portafoglio verifica rete e importo, poi conferma.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Dopo il deploy puoi rinunciare alla proprietà del contratto da "Strumenti token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Dopo il deploy puoi rinunciare alla proprietà del contratto da "Strumenti token"</p></figcaption></figure>
 
 
 ## Dopo il deploy

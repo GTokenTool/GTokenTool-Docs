@@ -23,7 +23,7 @@ description: 複数の TON ウォレットの TON または Jetton を 1 つの�
 
 一括回収ではメインウォレットの接続は不要です。資産は下に貼り付けたウォレットから取得し、受取アドレスは別途入力します。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="回収設定"><figcaption><p>回収設定の入口</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="回収設定"><figcaption><p>回収設定の入口</p></figcaption></figure>
 
 ### 2. 回収先を設定
 
@@ -34,7 +34,7 @@ description: 複数の TON ウォレットの TON または Jetton を 1 つの�
 
 TON を回収する場合、プラットフォームのサービス料とネットワーク Gas は移行元ウォレットから差し引かれます。全額回収では最後の取引が残高を持ち去るため、移行元ウォレットの最終残高は 0 になります。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="回収先を設定"><figcaption><p>赤枠：回収アドレスを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="回収先を設定"><figcaption><p>赤枠：回収アドレスを入力</p></figcaption></figure>
 
 ### 3. 移行元ウォレットをインポート
 
@@ -44,7 +44,7 @@ TON を回収する場合、プラットフォームのサービス料とネッ�
 
 新しく生成したウォレットは「未アクティブ」と表示される場合があります。初回回収でウォレットが自動デプロイ・アクティブ化されるため、初回デプロイと Gas に足る TON を残す必要があり、ページに最低残高が表示されます。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="移行元ウォレットをインポート"><figcaption><p>赤枠：認識済み / 実行可能数。下にウォレット一覧</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="移行元ウォレットをインポート"><figcaption><p>赤枠：認識済み / 実行可能数。下にウォレット一覧</p></figcaption></figure>
 
 ### 4. 費用を確認して回収を開始
 
@@ -54,7 +54,7 @@ TON を回収する場合、プラットフォームのサービス料とネッ�
 
 受取アドレス、実行可能ウォレット数、サービス料合計に間違いがないことを確認し、「回収を開始」をクリックします。ツールはウォレットごとに署名・送信し、完了後に各ウォレットの結果を表示します。
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="回収を開始"><figcaption><p>赤枠：上部の費用を確認して「回収を開始」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="回収を開始"><figcaption><p>赤枠：上部の費用を確認して「回収を開始」</p></figcaption></figure>
 
 ## 結果と注意点
 

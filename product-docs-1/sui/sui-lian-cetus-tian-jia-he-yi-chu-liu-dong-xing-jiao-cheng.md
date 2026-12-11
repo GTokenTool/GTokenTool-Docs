@@ -26,13 +26,13 @@ description: 'Sui Cetus 유동성 추가·제거: 기존 풀에서 포지션 증
 
 토큰 주소를 입력하고 '모든 풀'을 누릅니다.
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 생성한 풀 정보를 조회할 수 있고 항목을 클릭하면 풀 상세 페이지로 들어갑니다.
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ description: 'Sui Cetus 유동성 추가·제거: 기존 풀에서 포지션 증
 
 보통 기본 슬리피지를 그대로 사용합니다. 추가할 유동성 수량을 선택하고 유동성 추가를 눌러 지갑에서 거래를 확인하면 완료됩니다.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

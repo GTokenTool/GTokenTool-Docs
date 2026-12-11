@@ -22,7 +22,7 @@ Mở trang đốt token của [GTokenTool](https://www.gtokentool.com): [https:/
 
 Nhấp kết nối ví ở góc phải trên, chọn ví Phantom và chọn nút mạng **Main** (mainnet). Ảnh dưới minh họa bằng testnet; thao tác thật thì chọn Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Kết nối ví và chọn mạng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Kết nối ví và chọn mạng</p></figcaption></figure>
 
 ### 2. Nhập token cần đốt
 

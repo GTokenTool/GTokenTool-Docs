@@ -23,17 +23,17 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToke
 
 Mặc định ở chế độ 「Ví」: kết nối ví hiện tại rồi bấm 「Làm mới danh sách」.
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Bán toàn bộ ở chế độ ví"><figcaption><p>Ví nguồn: hai chế độ ví / khóa riêng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Bán toàn bộ ở chế độ ví"><figcaption><p>Ví nguồn: hai chế độ ví / khóa riêng</p></figcaption></figure>
 
 Nếu dùng chế độ 「Khóa riêng」, nhập khóa riêng theo hướng dẫn (đừng thao tác trong môi trường không tin cậy).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Bán toàn bộ ở chế độ khóa riêng"><figcaption><p>Chế độ khóa riêng: nhập khóa riêng rồi mới làm mới danh sách</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Bán toàn bộ ở chế độ khóa riêng"><figcaption><p>Chế độ khóa riêng: nhập khóa riêng rồi mới làm mới danh sách</p></figcaption></figure>
 
 ### 2. Tích token cần bán
 
 Danh sách hiển thị ký hiệu token, địa chỉ, giá trị và số dư. Có thể tích tay, hoặc đặt 「Tự tích ≥ $」rồi bấm 「Tích」 (giá trị demo thường là 1, có thể đổi tùy nhu cầu). Trang tổng hợp số token đã chọn, giá trị đã chọn, tổng giá trị ví…
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Danh sách token và tự tích"><figcaption><p>Danh sách token, ngưỡng tự tích và phần tổng hợp</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Danh sách token và tự tích"><figcaption><p>Danh sách token, ngưỡng tự tích và phần tổng hợp</p></figcaption></figure>
 
 {% hint style="warning" %}
 Bán hết là bán thật, có thể gặp trượt giá và lệnh không khớp. Hãy kiểm tra danh sách rồi mới gửi; khoản lớn nên thử một lệnh nhỏ trước.
@@ -43,7 +43,7 @@ Bán hết là bán thật, có thể gặp trượt giá và lệnh không kh�
 
 Kiểm tra dòng phí (**Phí: 1%**) rồi gửi giao dịch, xác nhận trong ví. Lệnh hoán đổi thất bại không thu phí dịch vụ nền tảng, nhưng phí mạng có thể đã phát sinh.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Xác nhận và dòng phí"><figcaption><p>Phần tổng hợp và dòng phí: ký gửi sau khi Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Xác nhận và dòng phí"><figcaption><p>Phần tổng hợp và dòng phí: ký gửi sau khi Connect</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

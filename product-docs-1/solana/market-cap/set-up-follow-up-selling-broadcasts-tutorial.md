@@ -37,7 +37,7 @@ This group ID: -100xxxxxxxxxx
 
 '매도 규칙' 아래 '알림 및 인프라'를 찾습니다. 선택 사항이며 입력하지 않아도 정상 모니터링됩니다. 카피셀 페이지는 기본으로 'Telegram 알림'이 켜져 있습니다. '그룹 ID'에 이전 단계에서 복사한 그룹 ID를 입력하며 자리 표시자는 'Telegram 그룹 ID 입력'입니다.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="알림 및 인프라의 Telegram 알림과 그룹 ID"><figcaption><p>'그룹 ID'에 Telegram 그룹 ID 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="알림 및 인프라의 Telegram 알림과 그룹 ID"><figcaption><p>'그룹 ID'에 Telegram 그룹 ID 입력</p></figcaption></figure>
 
 입력 후 모니터링을 시작하고 페이지를 열어 두세요. 구성이 맞으면 그룹에 매도 관련 메시지가 도착합니다. 아래 그림은 이전 알림 형식 예시이며 메시지 구조 참고용일 뿐 이번 작업 결과가 아닙니다.
 

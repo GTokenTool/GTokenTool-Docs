@@ -21,7 +21,7 @@ Abra `https://www.gtokentool.com/FourSell?chainId=56` e confirme se a rede no ca
 
 Esta página **não precisa de carteira conectada**: as carteiras entram por chave privada importada ou gerada na própria página, e a chave só é usada no seu computador.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e escolha FOUR.MEME
 
@@ -31,7 +31,7 @@ Em seguida, clique em **FOUR.MEME** em “Escolha da DEX”. A página verifica 
 
 Se aparecer “Este token já migrou da FOUR.MEME”, o mercado interno foi encerrado: escolha **SWAP (V2)** ou **SWAP (V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Informe o endereço, escolha FOUR.MEME e confirme que o pool está disponível</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Informe o endereço, escolha FOUR.MEME e confirme que o pool está disponível</p></figcaption></figure>
 
 ### 3. Defina o slippage
 
@@ -48,7 +48,7 @@ Clique em “Gerar carteiras” ou “Importar carteiras” para abrir a gestão
 
 Feche a janela quando terminar; as carteiras aparecem na tabela abaixo. Cada carteira precisa de um pouco de BNB para o Gas — pelo menos 0,001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Gestão de carteiras: importe chaves privadas ou gere carteiras novas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Gestão de carteiras: importe chaves privadas ou gere carteiras novas</p></figcaption></figure>
 
 ### 5. Preencha a quantidade de venda linha por linha
 
@@ -60,7 +60,7 @@ Na coluna “Quantidade de venda (símbolo do token)”, informe a quantidade de
 
 O “Total de venda” acima da tabela soma todas as carteiras — confira se o total está certo.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Três carteiras com quantidades próprias; a taxa de serviço é somada por faixa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Três carteiras com quantidades próprias; a taxa de serviço é somada por faixa</p></figcaption></figure>
 
 ### 6. Clique em “Venda com um clique”
 
@@ -74,7 +74,7 @@ Ao clicar em “Venda com um clique”, a página executa nesta ordem:
 
 Quando dá certo, “Status” vira **On-chain** e a lista abaixo traz cada transação do lote (aprovação e venda de cada carteira, mais a taxa de serviço paga pela primeira carteira); cada hash abre no explorador de blocos.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Venda concluída: aprovação, venda e taxa de serviço já empacotadas on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Venda concluída: aprovação, venda e taxa de serviço já empacotadas on-chain</p></figcaption></figure>
 
 ## Resultado e cuidados
 

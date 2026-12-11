@@ -1,6 +1,5 @@
 ---
 description: Bruciare token Solana
-icon: circle-minus
 ---
 
 # Bruciare token Solana

@@ -19,7 +19,7 @@ Apri la pagina: [https://tron.gtokentool.com/energy](https://tron.gtokentool.com
 
 La pagina mostra il prezzo attuale dell'energia sul mercato, i quantitativi minimo e massimo per ordine e le durate disponibili.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Ordine di noleggio energia"><figcaption><p>Indica quantità e durata</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Ordine di noleggio energia"><figcaption><p>Indica quantità e durata</p></figcaption></figure>
 
 ### 2. Collega il portafoglio
 
@@ -39,7 +39,7 @@ Compilato il modulo, a destra vedi i dati dell'ordine, l'importo da pagare e i "
 
 Per esempio: 100.000 di energia per 1 ora vengono quotati circa **8,75 TRX**, con circa 3 trasferimenti TRC-20 standard stimati.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Quotazione energia"><figcaption><p>Dati dell'ordine, importo da pagare e trasferimenti stimati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Quotazione energia"><figcaption><p>Dati dell'ordine, importo da pagare e trasferimenti stimati</p></figcaption></figure>
 
 ### 6. Paga e verifica l'accredito
 

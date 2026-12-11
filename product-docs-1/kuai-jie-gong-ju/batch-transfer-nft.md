@@ -19,19 +19,19 @@ description: '하나의 주소에서 여러 수신자에게 NFT를 전송. CSV �
 
 [NFT 일괄 전송](https://gtokentool.com/sendernft?chainId=56)을 열고 지갑을 연결한 뒤 보낼 ERC-721 컨트랙트 주소를 입력합니다.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>NFT 컨트랙트 주소 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>NFT 컨트랙트 주소 입력</p></figcaption></figure>
 
 ### 2. 승인 및 수신 주소 입력
 
 먼저 해당 NFT 컨트랙트의 전송 권한을 일괄 도구 컨트랙트에 승인하고(한 번만), '수신 주소,TokenID' 형식으로 행별 입력하며 한 배치 최대 200건입니다.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>수신 주소와 TokenID 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>수신 주소와 TokenID 입력</p></figcaption></figure>
 
 ### 3. 확인 후 전송
 
 서비스 요금을 확인하고 전송을 눌러 지갑에서 거래를 승인합니다.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>확인 후 전송</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>확인 후 전송</p></figcaption></figure>
 
 ## 결과와 주의사항
 

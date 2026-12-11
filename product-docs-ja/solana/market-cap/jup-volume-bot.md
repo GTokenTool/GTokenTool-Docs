@@ -33,15 +33,15 @@ description: 時価総額管理ページでトークンペアと DEX を選び�
 
 ページ上部には「時価総額管理」「実行履歴」の 2 つのタブと「全画面」があります。その下に「データレポート」（「現在のデータは 40 秒ごとに自動更新」と表示）と「残高を検証」があります。
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="時価総額管理ページ。左は時価総額、デフォルト DEX は PumpFun AMM"><figcaption><p>「時価総額」入口から時価総額管理へ。ウォレットを接続し Solana Mainnet を確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="時価総額管理ページ。左は時価総額、デフォルト DEX は PumpFun AMM"><figcaption><p>「時価総額」入口から時価総額管理へ。ウォレットを接続し Solana Mainnet を確認</p></figcaption></figure>
 
 ### 2. トークンペアと DEX を選択
 
 「トークンペア」（01）で「対象トークンを選択」をクリックし、対象トークンを入力します。「基軸トークン（価値トークン）」はデフォルト SOL（スクリーンショットではアドレスが So11...1112 と表示）です。クリックすると「基軸トークンを選択」ウィンドウが開き、リストは SOL / Wrapped SOL、USDC / USD Coin、USDT / USDT、USD1 / USD1、ANTFUN / ANTFUN です。
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="トークンペア：対象トークンを選択、基軸トークンは SOL、DEX は PumpFun AMM"><figcaption><p>対象トークンと基軸トークンを選択。「時価総額」入口のデフォルト DEX は PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="トークンペア：対象トークンを選択、基軸トークンは SOL、DEX は PumpFun AMM"><figcaption><p>対象トークンと基軸トークンを選択。「時価総額」入口のデフォルト DEX は PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="基軸トークンの選択ウィンドウ"><figcaption><p>基軸トークンの選択：SOL、USDC、USDT、USD1、ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="基軸トークンの選択ウィンドウ"><figcaption><p>基軸トークンの選択：SOL、USDC、USDT、USD1、ANTFUN</p></figcaption></figure>
 
 「DEX 選択」は「時価総額」入口ではデフォルト PumpFun AMM です。ドロップダウンは全 11 項目で、ラベルは順に Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe です。メニューに Letsbonk または LetsBonk という名前はなく、Raydium Auto、RaydiumV2、RaydiumV3 という項目もなく、ページに独立した「プール種別」コントロールもありません。
 
@@ -49,9 +49,9 @@ description: 時価総額管理ページでトークンペアと DEX を選び�
 
 トークンペアの下には「使用上の注意」があります。購入時のスリッページを高くしすぎず、購入を速くしすぎないこと。そうしないとサンドイッチボットに攻撃されるリスクがあります。複数のプールがある場合は該当する DEX を選んでください。設定やプール選択の誤りによる経済的損失について、プラットフォームは責任を負いません。ページの案内を基準にしてください。
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX 選択ドロップダウンの前半"><figcaption><p>DEX 選択の前半：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX 選択ドロップダウンの前半"><figcaption><p>DEX 選択の前半：Raydium AMM、Raydium CPMM、Raydium CLMM、Bonk、PUMP、PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="DEX 選択ドロップダウンの後半"><figcaption><p>DEX 選択の後半：PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="DEX 選択ドロップダウンの後半"><figcaption><p>DEX 選択の後半：PumpFun AMM、BoopFun、Moonit、Meteora、Orca、Believe</p></figcaption></figure>
 
 ### 3. ウォレットをインポート
 
@@ -59,7 +59,7 @@ description: 時価総額管理ページでトークンペアと DEX を選び�
 
 「すべて売却」は、選択したウォレット内の対象トークンを売却します。本文ではボタンの用途のみ説明し、「すべて売却」は実行していません。使用前に毎回「ウォレットを更新」で最新残高を確認することをおすすめします。チュートリアルやチャットに秘密鍵を貼り付けないでください。
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="ウォレット一覧の空状態"><figcaption><p>「ウォレットをインポート」で追加。未インポート時はリストが空</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="ウォレット一覧の空状態"><figcaption><p>「ウォレットをインポート」で追加。未インポート時はリストが空</p></figcaption></figure>
 
 ### 4. 4 つのモードを確認し、「価格押し上げ」を例に設定
 
@@ -74,13 +74,13 @@ description: 時価総額管理ページでトークンペアと DEX を選び�
 
 このページでは「価格押し上げ」を例にします。モードが「価格押し上げ」であることを確認し、金額、実行間隔、スリッページ、GAS を確認してから、必要に応じて詳細設定を開きます。
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="価格押し上げモードのデフォルト金額、実行パラメータ、詳細設定"><figcaption><p>「価格押し上げ」の例：デフォルト固定 0.01 SOL、実行間隔 0〜1 秒、スリッページ 10%、GAS デフォルト 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="価格押し上げモードのデフォルト金額、実行パラメータ、詳細設定"><figcaption><p>「価格押し上げ」の例：デフォルト固定 0.01 SOL、実行間隔 0〜1 秒、スリッページ 10%、GAS デフォルト 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="売り崩しモードのデフォルトパラメータ"><figcaption><p>売り崩しモード一覧。完全な手順はマルチスレッド高速売り崩しを参照</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="売り崩しモードのデフォルトパラメータ"><figcaption><p>売り崩しモード一覧。完全な手順はマルチスレッド高速売り崩しを参照</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="出来高生成モードのデフォルトパラメータ"><figcaption><p>出来高生成モード一覧：購入・売却確率、購入金額範囲、売却金額割合</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="出来高生成モードのデフォルトパラメータ"><figcaption><p>出来高生成モード一覧：購入・売却確率、購入金額範囲、売却金額割合</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="サンドイッチ対策出来高生成モードのデフォルトパラメータ"><figcaption><p>サンドイッチ対策出来高生成モード一覧。完全な手順は時価総額の防衛・出来高生成を参照</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="サンドイッチ対策出来高生成モードのデフォルトパラメータ"><figcaption><p>サンドイッチ対策出来高生成モード一覧。完全な手順は時価総額の防衛・出来高生成を参照</p></figcaption></figure>
 
 ### 5. 「開始」をクリックして実行ログを確認
 
@@ -88,7 +88,7 @@ description: 時価総額管理ページでトークンペアと DEX を選び�
 
 「開始」後は現在のページを開いたままにし、終了時は「停止」をクリックします。実行結果はログに表示されます。本文には実行結果のスクリーンショットはありません。
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>「開始」をクリック。費用は 0.001 SOL。トークン未選択時は現在価格が $ NaN になる場合があります</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>「開始」をクリック。費用は 0.001 SOL。トークン未選択時は現在価格が $ NaN になる場合があります</p></figcaption></figure>
 
 ## 結果と注意点
 

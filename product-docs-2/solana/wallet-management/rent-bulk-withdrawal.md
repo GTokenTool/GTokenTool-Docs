@@ -31,7 +31,7 @@ Mở: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](http
 
 Xác nhận đang ở tab 「Nhập ví hàng loạt」, tiêu đề vẫn là 「Đóng tài khoản - thu hồi Solana」, dòng phụ nói về việc đóng tài khoản nhàn rỗi hàng loạt để lấy lại rent.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Biểu mẫu thu hồi rent hàng loạt"><figcaption><p>Nhập ví hàng loạt: phí dịch vụ, nhập ví và đóng toàn bộ tài khoản</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Biểu mẫu thu hồi rent hàng loạt"><figcaption><p>Nhập ví hàng loạt: phí dịch vụ, nhập ví và đóng toàn bộ tài khoản</p></figcaption></figure>
 
 Cũng có thể vào bằng cách chuyển tab từ trang [thu hồi rent](rent-withdrawal.md).
 
@@ -39,7 +39,7 @@ Cũng có thể vào bằng cách chuyển tab từ trang [thu hồi rent](rent-
 
 Bấm 「Nhập ví」, chọn 「Trợ lý ví cục bộ」hoặc 「Nhập ví thủ công」. Khi nhập thủ công, dán khóa riêng theo dòng hoặc tải tệp lên, hệ thống tự loại trùng; có thể tích 「Lưu đồng thời vào trợ lý ví cục bộ」.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Hộp nhập hàng loạt"><figcaption><p>Hộp nhập ví (mỗi dòng một khóa riêng)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Hộp nhập hàng loạt"><figcaption><p>Hộp nhập ví (mỗi dòng một khóa riêng)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Khóa riêng chỉ được ký cục bộ. Sau khi dùng tính năng có liên quan khóa riêng nên đổi ví kịp thời; đừng vì ngại phiền mà bỏ qua an toàn.
@@ -61,7 +61,7 @@ Bật 「Trả hộ Gas (khuyến nghị)」để ví có số dư dồi dào th
 
 Kiểm tra phần tổng hợp (tổng số tài khoản, SOL nhận được, số lượng đã chọn…) rồi bấm 「Thu hồi」và hoàn tất ký. Xong bấm 「Làm mới ví」để kiểm tra trạng thái.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Danh sách ví hàng loạt"><figcaption><p>Danh sách ví: địa chỉ, số tài khoản, SOL nhận được và trạng thái</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Danh sách ví hàng loạt"><figcaption><p>Danh sách ví: địa chỉ, số tài khoản, SOL nhận được và trạng thái</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Đóng tài khoản còn token sẽ hủy token/NFT, không thể hoàn tác.

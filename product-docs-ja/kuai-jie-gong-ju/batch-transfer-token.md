@@ -19,19 +19,19 @@ description: 1 つのアドレスから複数の受取人へ同時にトーク�
 
 [一括エアドロップ](https://gtokentool.com/sendertoken?chainId=56) を開き、ウォレットを接続してネットワークを確認します。
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>ウォレットを接続してネットワークを確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>ウォレットを接続してネットワークを確認</p></figcaption></figure>
 
 ### 2. 送信先とリストを入力
 
 トークンアドレスを空欄にするとネイティブトークンのエアドロップ、ERC-20 アドレスを入力すると先に総額分の承認を 1 回行います。アドレスと金額は CSV/TXT をアップロードするか、1 行 1 件で直接貼り付けます。
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>アドレスと金額を入力すると、右側に有効件数が表示されます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>アドレスと金額を入力すると、右側に有効件数が表示されます</p></figcaption></figure>
 
 ### 3. サービス料を確認して送信
 
 200 アドレスを超えると自動で分割され、サービス料はバッチ単位で徴収されます。金額を確認して送信をクリックし、ウォレットでバッチごとに確認します。
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>サービス料を確認して送信</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>サービス料を確認して送信</p></figcaption></figure>
 
 ## 結果と注意点
 

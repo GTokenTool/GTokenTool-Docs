@@ -23,7 +23,7 @@ GTokenTool의 Tron 발행 도구는 TRON에서 표준 TRC-20 또는 세금 포�
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 눌러 지갑 팝업에서 TronLink를 선택해 승인합니다. 페이지 위 '에너지 플랜'에 현재 주소의 에너지와 대역폭이 표시되며 에너지가 없어도 미리 스테이킹할 필요 없이 '생성 시작' 시 시장가로 부족분을 자동 임대합니다.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="지갑 연결"><figcaption><p>오른쪽 위 네트워크 확인 후 지갑 연결</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="지갑 연결"><figcaption><p>오른쪽 위 네트워크 확인 후 지갑 연결</p></figcaption></figure>
 
 ### 2. 토큰 유형 선택
 
@@ -34,7 +34,7 @@ GTokenTool의 Tron 발행 도구는 TRON에서 표준 TRC-20 또는 세금 포�
 
 일반 토큰만 원하면 표준 토큰을 선택하세요.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="토큰 유형 선택"><figcaption><p>표준 토큰 또는 세금 토큰 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="토큰 유형 선택"><figcaption><p>표준 토큰 또는 세금 토큰 선택</p></figcaption></figure>
 
 ### 3. 토큰 정보 입력
 
@@ -44,7 +44,7 @@ GTokenTool의 Tron 발행 도구는 TRON에서 표준 TRC-20 또는 세금 포�
 * **총 공급량**: 배포 시 관리자 주소로 전량 민팅되며 컨트랙트에 추가 발행 메서드가 없어 배포 후 총량이 변하지 않습니다.
 * **관리자 주소**: 토큰을 보유할 지갑 주소, 보통 현재 연결 지갑. 컨트랙트 owner로 기록되며 transferOwnership과 renounceOwnership 두 권한만 있고 일시정지, 블랙리스트, 세율 변경 입구가 없습니다.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="토큰 정보 입력"><figcaption><p>토큰 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="토큰 정보 입력"><figcaption><p>토큰 정보 입력</p></figcaption></figure>
 
 ### 4. 요금 확인 후 생성
 
@@ -56,7 +56,7 @@ GTokenTool의 Tron 발행 도구는 TRON에서 표준 TRC-20 또는 세금 포�
 
 '예상 필요' 총액이 지갑 잔액 이내인지 확인하고 '생성 시작'을 눌러 TronLink 팝업에서 거래를 확인합니다. 온체인 확인 후 페이지에 새 토큰 컨트랙트 주소와 이번 배포에 사용한 컨트랙트 소스가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="요금 확인 후 생성"><figcaption><p>요금 확인 후 '생성 시작'</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="요금 확인 후 생성"><figcaption><p>요금 확인 후 '생성 시작'</p></figcaption></figure>
 
 ### 5. 소스 공개가 필요할 때(선택)
 

@@ -23,7 +23,7 @@ description: '여러 TON 지갑의 TON 또는 Jetton을 한 주소로 모으기.
 
 일괄 수거는 메인 지갑 연결이 필요 없습니다. 자산은 아래 붙인 지갑에서 오고 대상 주소는 따로 입력합니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="수거 설정"><figcaption><p>수거 설정 입구</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="수거 설정"><figcaption><p>수거 설정 입구</p></figcaption></figure>
 
 ### 2. 수거 대상 설정
 
@@ -34,7 +34,7 @@ description: '여러 TON 지갑의 TON 또는 Jetton을 한 주소로 모으기.
 
 TON 수거 시 플랫폼 서비스 요금과 네트워크 Gas가 원본 지갑에서 차감되며 전액 수거 시 마지막 거래가 남은 잔액을 가져가 원본 지갑 최종 잔액이 0이 됩니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="수거 대상 설정"><figcaption><p>빨간 상자: 수거 주소 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="수거 대상 설정"><figcaption><p>빨간 상자: 수거 주소 입력</p></figcaption></figure>
 
 ### 3. 원본 지갑 가져오기
 
@@ -44,7 +44,7 @@ TON 수거 시 플랫폼 서비스 요금과 네트워크 Gas가 원본 지갑�
 
 새로 생성한 지갑은 '미활성'으로 표시될 수 있습니다. 처음 수거 시 자동 배포·활성화되며 첫 배포와 Gas를 낼 TON이 필요하고 페이지에 최소 잔액이 안내됩니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="원본 지갑 가져오기"><figcaption><p>빨간 상자: 인식/실행 가능 수, 아래는 지갑 목록</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="원본 지갑 가져오기"><figcaption><p>빨간 상자: 인식/실행 가능 수, 아래는 지갑 목록</p></figcaption></figure>
 
 ### 4. 요금 확인 후 수거 시작
 
@@ -54,7 +54,7 @@ TON 수거 시 플랫폼 서비스 요금과 네트워크 Gas가 원본 지갑�
 
 대상 주소, 실행 가능 지갑 수, 서비스 요금 합계를 확인하고 '수거 시작'을 누릅니다. 도구가 지갑마다 서명·전송하고 완료 후 지갑별 결과를 표시합니다.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="수거 시작"><figcaption><p>빨간 상자: 요금 확인 후 '수거 시작'</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="수거 시작"><figcaption><p>빨간 상자: 요금 확인 후 '수거 시작'</p></figcaption></figure>
 
 ## 결과와 주의사항
 

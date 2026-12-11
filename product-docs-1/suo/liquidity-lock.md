@@ -28,9 +28,9 @@ description: 'DEX 유동성 증서(LP 토큰)를 잠그고 유동성 약속을 �
 
 토큰 콘솔의 유동성 입구로 들어왔다면 페이지가 현재 풀의 LP 토큰 주소를 자동 입력하므로 3단계로 바로 넘어갈 수 있습니다.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>거래 쌍 선택 및 LP 토큰 주소 분석</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>거래 쌍 선택 및 LP 토큰 주소 분석</p></figcaption></figure>
 
 ### 2. LP 토큰 주소 분석
 
@@ -46,7 +46,7 @@ description: 'DEX 유동성 증서(LP 토큰)를 잠그고 유동성 약속을 �
 * **해제 시간**: 반드시 미래 시점.
 * **락 이름**: 컨트랙트에 기록되며 비워 둘 수 있습니다. 예: '유동성 2년 잠금'.
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>거래 쌍 선택, LP 주소 분석, 잠금 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>거래 쌍 선택, LP 주소 분석, 잠금 파라미터 입력</p></figcaption></figure>
 
 ### 4. 제출
 
@@ -54,7 +54,7 @@ description: 'DEX 유동성 증서(LP 토큰)를 잠그고 유동성 약속을 �
 
 `유동성 잠금 확인`을 누르고 지갑에서 승인과 잠금 거래를 완료합니다. 성공하면 [내 락 기록](https://www.gtokentool.com/lockrecords?chainId=56)에서 이 LP 락을 볼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>확인 후 '제출'을 눌러 지갑에서 승인 및 잠금</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>확인 후 '제출'을 눌러 지갑에서 승인 및 잠금</p></figcaption></figure>
 
 ## 결과와 주의사항
 
@@ -63,7 +63,7 @@ description: 'DEX 유동성 증서(LP 토큰)를 잠그고 유동성 약속을 �
 * 만기 전에는 `잠금 기간 연장`이나 `잠금 수량 추가`가 가능하며 컨트랙트는 수량 감소를 지원하지 않습니다.
 * 잠금은 거래에 영향을 주지 않으며 사용자는 정상적으로 매매할 수 있고 풀의 유동성만 해제 전까지 인출할 수 없습니다.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>생성 후 '내 락 기록'에서 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>생성 후 '내 락 기록'에서 확인</p></figcaption></figure>
 
 ## 자주 묻는 질문
 

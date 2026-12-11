@@ -29,7 +29,7 @@ GTokenTool の**ロック作成**ツールは、指定数量の SPL または To
 
 右上で中国語と **Solana Mainnet** を確認し、「Connect」をクリックします。
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="ロック作成の空フォーム"><figcaption><p>ロックの作成（未接続 / 費用: 0.02 SOL）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="ロック作成の空フォーム"><figcaption><p>ロックの作成（未接続 / 費用: 0.02 SOL）</p></figcaption></figure>
 
 ### 2. トークンまたは LP を選択
 
@@ -55,7 +55,7 @@ GTokenTool の**ロック作成**ツールは、指定数量の SPL または To
 
 開きます：[https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="ロック管理の空一覧"><figcaption><p>ロック管理（ウォレットを接続してください / 費用: 無料）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="ロック管理の空一覧"><figcaption><p>ロック管理（ウォレットを接続してください / 費用: 無料）</p></figcaption></figure>
 
 別のウォレットでは同じ記録が見えません。表示と絞り込みは**無料**です。状態は通常、ロック中 / 受け取り可能 / 受け取り済みです。
 

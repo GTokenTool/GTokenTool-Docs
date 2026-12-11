@@ -16,11 +16,11 @@ Phantom は Solana エコシステムで最もよく使われるウォレット�
 
 1. まず Phantom 公式サイトを開きます：[https://phantom.app/download](https://phantom.app/download)。「`Chrome`」ブラウザをクリックします。
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. 下図のように「`Chrome に追加`」をクリックします。
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. 「`拡張機能を追加`」の確認が表示されるので、追加をクリックします。
 

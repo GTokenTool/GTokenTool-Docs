@@ -26,13 +26,13 @@ description: STON.fi プールから流動性を撤出し、LP シェアに応�
 * **ウォレット操作**：接続済みウォレットを使い、各ステップで 1 回署名。
 * **秘密鍵操作**：秘密鍵またはニーモニックをインポートしてローカル署名。複数ウォレットの一括撤去に向いています。
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="流動性の削除"><figcaption><p>流動性削除ページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="流動性の削除"><figcaption><p>流動性削除ページ</p></figcaption></figure>
 
 ### 2. LP ポジションを探して選択
 
 ウォレットを接続またはインポートしたら「更新」をクリックします。「マイ流動性」にアドレスが保有するプール、LP 残高、LP 比率、評価額が一覧表示されます。プールを確認して「選択」をクリックします。
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP ポジション"><figcaption><p>赤枠：撤出する LP ポジションを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP ポジション"><figcaption><p>赤枠：撤出する LP ポジションを選択</p></figcaption></figure>
 
 ### 3. 撤出比率を設定
 

@@ -32,7 +32,7 @@ description: 'Four.meme에서 토큰을 만들면서 여러 지갑으로 같은 
 
 Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 상단에 'BNB Chain 전용' 안내가 나오면 먼저 네트워크를 전환하세요.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four 전용: Four.meme 토큰 생성과 다중 지갑 동일 블록 첫 매수</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Four 전용: Four.meme 토큰 생성과 다중 지갑 동일 블록 첫 매수</p></figcaption></figure>
 
 ### 2. 토큰 정보 입력 및 로고 업로드
 
@@ -44,7 +44,7 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 * **설명**: 토큰을 한 줄로 소개.
 * **공식 웹사이트 / X / Telegram**: 선택 사항이며 입력하면 생성 파라미터에 기록됩니다.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>토큰 정보와 로고 입력, SNS 링크는 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>토큰 정보와 로고 입력, SNS 링크는 선택</p></figcaption></figure>
 
 ### 3. 기본 풀 코인 선택
 
@@ -52,7 +52,7 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 
 오른쪽에 이 풀의 모금 총액, 첫 구간 금액, 가격 단계가 표시됩니다. 풀마다 파라미터가 다르므로 페이지 표시를 기준으로 하세요.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>기본 풀 코인 선택, 오른쪽에 모금 총액과 가격 단계 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>기본 풀 코인 선택, 오른쪽에 모금 총액과 가격 단계 표시</p></figcaption></figure>
 
 ### 4. 세금 설정(선택)
 
@@ -65,7 +65,7 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 
 페이지에 '현재 합계 x%'가 실시간 표시되며 100%일 때만 제출할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>세금 활성화 시 네 항목 합계가 100%여야 함</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>세금 활성화 시 네 항목 합계가 100%여야 함</p></figcaption></figure>
 
 ### 5. 지갑 가져오기 또는 생성
 
@@ -80,7 +80,7 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 * 각 지갑에 매수 Gas로 약 0.001 BNB를 남깁니다.
 * 개인키는 로컬에서만 서명하며 업로드·저장되지 않습니다. 사용 후 교체를 권장합니다.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>지갑 관리: 개인키 가져오기 또는 새 지갑 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>지갑 관리: 개인키 가져오기 또는 새 지갑 생성</p></figcaption></figure>
 
 ### 6. 지갑별 매수 금액 설정
 
@@ -88,7 +88,7 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 
 페이지가 '매수 합계'와 서비스 요금을 집계합니다. 지갑 3개 기준으로 **5건**이 발생합니다: 생성 + 서비스 요금 + 매수 3건.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>지갑 3개 생성, 행별로 매수 금액 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>지갑 3개 생성, 행별로 매수 금액 입력</p></figcaption></figure>
 
 ### 7. '생성 및 첫 매수' 클릭
 
@@ -103,9 +103,9 @@ Four 전용은 BNB Chain 메인넷에서만 사용할 수 있으며, 페이지 �
 
 성공하면 아래에 이번에 생성한 **토큰 컨트랙트 주소**가 표시되며 복사하거나 '시가총액 봇으로 이동'을 눌러 이 주소로 이어서 작업할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>서비스 요금과 매수 합계 확인 후 생성 및 첫 매수 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>서비스 요금과 매수 합계 확인 후 생성 및 첫 매수 클릭</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>생성 성공: 토큰 주소와 완료 단계 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>생성 성공: 토큰 주소와 완료 단계 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

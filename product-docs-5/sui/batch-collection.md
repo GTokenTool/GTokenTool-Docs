@@ -27,7 +27,7 @@ Coleta em lote: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyTo
 
 Confirme no canto superior direito que a rede é a «Mainnet». Também dá para chegar aqui por «Este módulo», à direita, trocando de modo.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Escolha o token e informe o endereço de coleta
 
@@ -35,19 +35,19 @@ Confirme no canto superior direito que a rede é a «Mainnet». Também dá para
 * **Endereço de coleta:** tudo o que for coletado vai para cá;
 * **Quantidade por carteira:** em branco significa tudo; no SUI nativo, o Gas é descontado antes.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Configurações da coleta"><figcaption><p>Configurações: token, endereço de destino e quantidade por carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Configurações da coleta"><figcaption><p>Configurações: token, endereço de destino e quantidade por carteira</p></figcaption></figure>
 
 ### 3. Confirme a taxa
 
 A taxa é cobrada por carteira de origem (0.1 SUI cada) e sai junto com a transação de coleta daquela carteira. A página mostra o total estimado; carteiras sem saldo, ignoradas ou com falha não são cobradas.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Taxa"><figcaption><p>Taxa: 0.1 SUI por carteira de origem</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Taxa"><figcaption><p>Taxa: 0.1 SUI por carteira de origem</p></figcaption></figure>
 
 ### 4. Importe as carteiras de origem
 
 Em «Importar carteiras de origem», cole uma chave privada por linha ou envie um arquivo; aceita os formatos `suiprivkey…`, Base64 e Hex. A chave é usada só na memória local para assinar: não é enviada e não fica salva no navegador.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Importação das carteiras de origem"><figcaption><p>Carteiras de origem: a chave privada só assina localmente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Importação das carteiras de origem"><figcaption><p>Carteiras de origem: a chave privada só assina localmente</p></figcaption></figure>
 
 ### 5. Comece a coleta
 

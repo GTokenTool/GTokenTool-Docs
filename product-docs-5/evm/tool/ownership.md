@@ -18,7 +18,7 @@ A ferramenta de propriedade lê primeiro o `owner()` do contrato, mostra quem é
 
 No cartão “Contrato do token”, informe o endereço do token e clique em `Ler proprietário`. Abaixo do campo aparecem nome, símbolo e decimais que o próprio contrato informa, o que ajuda a confirmar que o endereço está certo; na linha seguinte aparece `Proprietário atual: 0x…`. Se o contrato não tiver o método `owner()`, a página avisa que a leitura falhou.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Leitura do owner(), com as informações do token e o dono atual abaixo do campo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Leitura do owner(), com as informações do token e o dono atual abaixo do campo</p></figcaption></figure>
 
 Se a carteira conectada não for o dono, o cartão avisa “A carteira atual 0x… não é a proprietária deste contrato (0x…). Troque para a carteira proprietária antes de operar” e os dois botões ficam cinza.
 
@@ -26,13 +26,13 @@ Se a carteira conectada não for o dono, o cartão avisa “A carteira atual 0x�
 
 No cartão “Transferir propriedade”, informe o endereço do novo dono, clique em `Transferir propriedade` e confirme na carteira. O status passa por simulação, espera da assinatura e confirmado. Na captura de exemplo a carteira conectada não é a dona, por isso o botão está cinza; com a carteira do dono ele fica clicável.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Informe o endereço do novo dono e envie a transferência</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Informe o endereço do novo dono e envie a transferência</p></figcaption></figure>
 
 ### 3. Renunciar à propriedade
 
 O cartão “Renunciar à propriedade” começa pelas consequências: antes de renunciar, confirme que a carteira de marketing e os dividendos estão recebendo, e lembre que as taxas só se convertem automaticamente ao acumular até o “limite definido”, o que pode nunca acontecer com volume baixo, pouca liquidez ou queima excessiva — e depois da renúncia não dá mais para baixar esse limite. Marque `Entendo que renunciar à propriedade é irreversível e não pode ser desfeito` e clique no botão vermelho `Renunciar à propriedade` (também só funciona com a carteira do dono).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Só depois de marcar a confirmação o botão de renúncia libera</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Só depois de marcar a confirmação o botão de renúncia libera</p></figcaption></figure>
 
 ## Resultado e cuidados
 

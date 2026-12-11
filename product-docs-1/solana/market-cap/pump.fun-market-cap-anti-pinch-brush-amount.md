@@ -36,13 +36,13 @@ Jup 입구 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtoke
 
 고급 설정은 기본 꺼짐입니다. 멀티스레드, 다중 코인 동시, 토큰을 수수료로, 플래시 론, 거래량 생성 라운드. 이 중 '토큰을 수수료로'와 '플래시 론'은 가격 부양 대비 추가된 옵션입니다. 고급 설정 설명: '선택 기능은 모두 여기에 모여 있고 기본 접힘이며 필요 없으면 건드리지 마세요.'
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="샌드위치 방지 거래량 모드: 금액, 실행 파라미터, 토큰을 수수료로와 플래시 론"><figcaption><p>'샌드위치 방지 거래량' 선택. 고급 설정에 '토큰을 수수료로'와 '플래시 론'이 보이며 기본 꺼짐</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="샌드위치 방지 거래량 모드: 금액, 실행 파라미터, 토큰을 수수료로와 플래시 론"><figcaption><p>'샌드위치 방지 거래량' 선택. 고급 설정에 '토큰을 수수료로'와 '플래시 론'이 보이며 기본 꺼짐</p></figcaption></figure>
 
 ### 3. '시작'을 누르고 페이지 열어 두기
 
 '실행 로그'에서 '시작'을 누르고 끝낼 때 '중지'를 누릅니다. 토큰을 선택하지 않으면 '현재 가격'이 $ NaN으로 표시될 수 있습니다. 오른쪽에 '요금: 0.001 SOL'이 표시됩니다. 실행 중에는 페이지를 열어 두세요. 이 글에는 실행 결과 스크린샷이 없습니다.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="실행 로그: 시작, 중지, 요금 0.001 SOL"><figcaption><p>'시작' 클릭. 요금 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="실행 로그: 시작, 중지, 요금 0.001 SOL"><figcaption><p>'시작' 클릭. 요금 0.001 SOL</p></figcaption></figure>
 
 ## 결과와 주의사항
 

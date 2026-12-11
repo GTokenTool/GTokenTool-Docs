@@ -19,19 +19,19 @@ description: 1 つのアドレスから複数の受取人へ NFT を一括送信
 
 [NFT 一括送信](https://gtokentool.com/sendernft?chainId=56) を開き、ウォレットを接続し、送信する ERC-721 コントラクトアドレスを入力します。
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>NFT コントラクトアドレスを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>NFT コントラクトアドレスを入力</p></figcaption></figure>
 
 ### 2. 承認して受取アドレスを入力
 
 まずこの NFT コントラクトの送信権限を一括ツールのコントラクトに承認し（1 回のみ）、「受取アドレス,TokenID」を 1 行ずつ入力します。1 バッチ最大 200 件です。
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>受取アドレスと TokenID を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>受取アドレスと TokenID を入力</p></figcaption></figure>
 
 ### 3. 確認して送信
 
 サービス料を確認して送信をクリックし、ウォレットで取引を確認します。
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>確認して送信</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>確認して送信</p></figcaption></figure>
 
 ## 結果と注意点
 

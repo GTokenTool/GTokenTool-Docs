@@ -23,13 +23,13 @@ description: カスタムルールでトークンの買い注文を監視し、T
 
 右上の **Connect** をクリックしてウォレットを接続し、ネットワークが **Solana Mainnet** であることを確認します。
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="自動凍結ページ。右上は Connect と Solana Mainnet"><figcaption><p>自動凍結ページに入り、ウォレットを接続して Solana Mainnet を確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="自動凍結ページ。右上は Connect と Solana Mainnet"><figcaption><p>自動凍結ページに入り、ウォレットを接続して Solana Mainnet を確認</p></figcaption></figure>
 
 ### 2. 監視モードを選択
 
 「監視設定」でモードを選びます。デフォルトは「1 対多監視」で、1 つのウォレットを選ぶだけで選択した全トークンを監視できると説明されています。「多対多監視」はウォレットとトークンが対応し、1 つ目のウォレットが 1 つ目のトークンに対応します。全トークンで 1 つの署名ウォレットを共有する場合は「1 対多」、トークンごとに独立したウォレットが必要な場合は「多対多」を選びます。
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="監視設定：1 対多監視、自動凍結、自動で監視に登録、詳細設定"><figcaption><p>デフォルトは「1 対多監視」。自動凍結と自動で監視に登録はデフォルトでオフ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="監視設定：1 対多監視、自動凍結、自動で監視に登録、詳細設定"><figcaption><p>デフォルトは「1 対多監視」。自動凍結と自動で監視に登録はデフォルトでオフ</p></figcaption></figure>
 
 ### 3. 必要に応じて「自動凍結」と「自動で監視に登録」をオン
 
@@ -45,19 +45,19 @@ description: カスタムルールでトークンの買い注文を監視し、T
 
 **Telegram 通知：** このページはデフォルトでオフです。オンにすると「グループ ID」が現れ、プレースホルダーは「Telegram グループ ID を入力」です。グループ ID の取得と通知ボットの招待方法は [自動凍結通知の設定](set-up-auto-freeze-broadcasts-tutorial.md) を参照してください。
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="開いた後の Telegram 通知とグループ ID"><figcaption><p>このページの Telegram 通知はデフォルトでオフ。オンにして「グループ ID」を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="開いた後の Telegram 通知とグループ ID"><figcaption><p>このページの Telegram 通知はデフォルトでオフ。オンにして「グループ ID」を入力</p></figcaption></figure>
 
 **トリガー条件：** デフォルトはすべてトリガーです。「買い注文のサイズでフィルター」はデフォルトでオフです。オンにすると「SOL 購入数量 ≥」と「TOKEN 購入数量 ≥」が現れ、プレースホルダーは「この条件を設定しない場合は空欄」です。ここに USDC フィールドはありません。
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="買い注文サイズでフィルター：SOL 購入数量と TOKEN 購入数量"><figcaption><p>「買い注文のサイズでフィルター」をオンにし、SOL 購入数量または TOKEN 購入数量で条件を設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="買い注文サイズでフィルター：SOL 購入数量と TOKEN 購入数量"><figcaption><p>「買い注文のサイズでフィルター」をオンにし、SOL 購入数量または TOKEN 購入数量で条件を設定</p></figcaption></figure>
 
 **凍結ホワイトリスト：** 追加したホワイトリストアドレスは凍結されません。オンにすると「1 行に 1 つのウォレットアドレス」で入力します。
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="凍結ホワイトリスト。プレースホルダーは 1 行に 1 つのウォレットアドレス"><figcaption><p>凍結ホワイトリスト：1 行に 1 つのウォレットアドレス</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="凍結ホワイトリスト。プレースホルダーは 1 行に 1 つのウォレットアドレス"><figcaption><p>凍結ホワイトリスト：1 行に 1 つのウォレットアドレス</p></figcaption></figure>
 
 **DEX 選択 / 流動性プールルート：** デフォルト値は PumpFun Swap で、ドロップダウンの選択肢は現在 Raydium CLMM と PumpFun Swap です。一方、ページの「説明」には「現在、Raydium CLMM の USDC 流動性プールの追加と追跡に対応しています。追跡ウォレットに十分な SOL とトークン、少量の USDC を用意してください」とあり、「トークンを補充する場合は先に追跡を停止してください。停止に失敗した場合は Web ページを更新してください」ともあります。ドロップダウンには PumpFun Swap がありますが、説明には現在 Raydium CLMM のみが書かれています。実際に監視するプールを基準にページで該当 DEX を選び、「説明」の注意も確認してください。
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="DEX 選択ドロップダウン：Raydium CLMM と PumpFun Swap"><figcaption><p>DEX 選択は現在 Raydium CLMM と PumpFun Swap、デフォルトは PumpFun Swap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="DEX 選択ドロップダウン：Raydium CLMM と PumpFun Swap"><figcaption><p>DEX 選択は現在 Raydium CLMM と PumpFun Swap、デフォルトは PumpFun Swap</p></figcaption></figure>
 
 ### 5. トークンキューにトークンを追加
 
@@ -65,7 +65,7 @@ description: カスタムルールでトークンの買い注文を監視し、T
 
 「トークンを追加」または「+ トークンを追加」をクリックすると、「トークン監視を追加」ウィンドウが開きます。フォローセールページと同じで、トークンアドレスを 1 行に 1 つ入力し、下部に重複排除後のアドレス数が表示され、「クリア」または「確定」を選べます。
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="トークン監視を追加するウィンドウ"><figcaption><p>トークンキューにトークンを追加。1 行に 1 つのアドレス</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="トークン監視を追加するウィンドウ"><figcaption><p>トークンキューにトークンを追加。1 行に 1 つのアドレス</p></figcaption></figure>
 
 トークンを補充する場合は先に追跡を停止してください。停止に失敗した場合は Web ページを更新してください。
 
@@ -75,7 +75,7 @@ description: カスタムルールでトークンの買い注文を監視し、T
 
 1 対多モードでは、選択した全トークンが 1 つの署名ウォレットを共有します。多対多モードでは、1 つ目のウォレットが 1 つ目のトークンに対応し、チェックしたウォレット数は選択トークン数を超えられません。トークンを外すと、上限を超えたウォレットは自動でチェックが外れます。
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="凍結実行ウォレットの空状態"><figcaption><p>凍結実行ウォレットをインポート。未インポート時はリストが空</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="凍結実行ウォレットの空状態"><figcaption><p>凍結実行ウォレットをインポート。未インポート時はリストが空</p></figcaption></figure>
 
 ### 7. 「選択を実行」をクリックし、ページを開いたままにする
 
@@ -83,7 +83,7 @@ description: カスタムルールでトークンの買い注文を監視し、T
 
 実行ログはイベントがない場合、開始後に捕捉した買い注文と結果を確認できる旨を表示します。「ログをクリア」で記録を消せます。ログの下には「費用: 5%」と表示されます。
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="トークンキューと実行ログ、費用 5%"><figcaption><p>トークンキューで「選択を実行」をクリックし、実行ログで結果を確認。下部に費用 5%</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="トークンキューと実行ログ、費用 5%"><figcaption><p>トークンキューで「選択を実行」をクリックし、実行ログで結果を確認。下部に費用 5%</p></figcaption></figure>
 
 Telegram 通知をオンにしていれば、グループにも通知が届きます。下図はメッセージ形式の参考用で、今回の操作結果ではありません。
 

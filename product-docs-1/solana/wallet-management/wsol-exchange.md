@@ -22,19 +22,19 @@ GTokenTool의 **WSOL 스왑** 도구는 네이티브 SOL과 Wrapped SOL(WSOL)을
 
 기본 방향은 **SOL → WSOL**입니다.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL 래핑 양식"><figcaption><p>래핑 방향: 위 SOL, 아래 WSOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="WSOL 래핑 양식"><figcaption><p>래핑 방향: 위 SOL, 아래 WSOL</p></figcaption></figure>
 
 ### 2. 수량 입력 후 래핑 확인
 
 금액을 입력하거나 **25% / 50% / 75% / MAX**를 사용합니다. 환율이 1:1인지 확인하고 연결/확인을 누른 뒤 지갑에서 서명합니다.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="래핑 확인"><figcaption><p>1 SOL = 1 WSOL, 확인 후 서명</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="래핑 확인"><figcaption><p>1 SOL = 1 WSOL, 확인 후 서명</p></figcaption></figure>
 
 ### 3. 언랩(WSOL → SOL)으로 전환
 
 가운데 '스왑' 화살표를 눌러 WSOL → SOL로 전환합니다. 퍼센트 버튼은 숨겨지고 페이지는 항상 'WSOL을 SOL로 교환할 때는 전액만 가능'이라고 안내합니다.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="WSOL 언랩 방향"><figcaption><p>WSOL → SOL로 전환(전액만)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="WSOL 언랩 방향"><figcaption><p>WSOL → SOL로 전환(전액만)</p></figcaption></figure>
 
 {% hint style="warning" %}
 언랩은 전액만 가능합니다. WSOL 일부만 보내고 싶다면 다른 도구에서 먼저 처리하거나 필요한 수량만 래핑하세요.

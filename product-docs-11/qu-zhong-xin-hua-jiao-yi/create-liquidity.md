@@ -38,7 +38,7 @@ In "Indirizzo del token" incolla l'indirizzo del tuo ERC-20 e clicca `Leggi mone
 * Se non c'è una moneta di base registrata, la pagina ti chiede di sceglierla insieme al router.
 * Se la coppia esiste già viene mostrato subito l'indirizzo della coppia; altrimenti viene creata al momento dell'aggiunta, rispettando le proporzioni.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Aggiunta liquidità V2: indirizzo del token, router, quantità dei due lati e commissione di piattaforma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Aggiunta liquidità V2: indirizzo del token, router, quantità dei due lati e commissione di piattaforma</p></figcaption></figure>
 
 ### 3. Scegli la moneta di base, inserisci quantità e slippage
 
@@ -62,7 +62,7 @@ Passa alla scheda "Ritira liquidità":
 
 Il lato in moneta nativa viene riconvertito dal router e restituito come BNB.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Ritiro liquidità V2: letti gli LP, i due asset tornano in proporzione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Ritiro liquidità V2: letti gli LP, i due asset tornano in proporzione</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

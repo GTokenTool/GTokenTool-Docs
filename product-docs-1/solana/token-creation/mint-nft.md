@@ -28,13 +28,13 @@ GTokenTool의 NFT 생성 기능은 Solana에서 NFT(대체 불가능 토큰)를 
 
 '지갑 연결'을 누르고 지갑에서 연결을 확인한 뒤 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 아래 그림은 테스트넷으로 설명하지만 실제 생성은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>지갑 연결 및 메인넷 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>지갑 연결 및 메인넷 선택</p></figcaption></figure>
 
 ### 2. NFT 모드 선택, NFT 정보 입력
 
 '토큰 모드'에서 'NFT'를 선택하면 페이지가 NFT 입력 항목으로 전환됩니다. NFT 이미지를 업로드한 뒤 다음 정보를 입력합니다.
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>NFT 모드 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT 모드 선택</p></figcaption></figure>
 
 **NFT 전체 이름**: NFT 이름, 최대 32자.
 
@@ -46,7 +46,7 @@ GTokenTool의 NFT 생성 기능은 Solana에서 NFT(대체 불가능 토큰)를 
 
 프로젝트 SNS 링크를 표시하려면 '`연락처 추가`' 스위치를 켜고 필요한 항목을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
 
 **공식 웹사이트**: 프로젝트 공식 웹사이트 링크.
 
@@ -60,7 +60,7 @@ GTokenTool의 NFT 생성 기능은 Solana에서 NFT(대체 불가능 토큰)를 
 
 고급 옵션을 켜면 생성 시 다음 권한을 포기할지 결정할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>권한 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>권한 설정</p></figcaption></figure>
 
 * **업데이트 권한 포기**: 포기 후 NFT 메타데이터(이름, 심볼, 이미지 등)를 수정할 수 없습니다.
 * **동결 권한 포기**: 포기 후 보유자 지갑의 토큰을 동결할 수 없습니다.
@@ -70,7 +70,7 @@ GTokenTool의 NFT 생성 기능은 Solana에서 NFT(대체 불가능 토큰)를 
 
 모든 정보를 확인하고 '`Confirm`' 버튼을 누릅니다. 지갑에 거래 확인이 뜨면 지갑에서 '`Confirm`'을 눌러 요금을 지불하면 생성이 완료됩니다.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
 
 ### 6. NFT 정보 확인
 

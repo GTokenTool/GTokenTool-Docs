@@ -28,7 +28,7 @@ hidden: true
 
 '지갑 연결'을 누르고 지갑에서 연결을 확인한 뒤 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 아래 그림은 테스트넷으로 설명하지만 실제 생성은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
 
 ### 2. 토큰 모드 선택, 토큰 정보와 수수료 설정 입력
 
@@ -38,7 +38,7 @@ hidden: true
 '보유자 배당'을 선택하면 페이지가 '이 토큰은 Raydium V3 거래소만 지원하며 다른 DApp은 모두 지원하지 않으니 신중히 사용하세요'라고 안내합니다.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>토큰 기본 정보 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>토큰 기본 정보 입력</p></figcaption></figure>
 
 **토큰 이름**: 토큰 이름(예: GTOKEN). 영문, 한글 또는 혼용, 최대 32자.
 
@@ -54,7 +54,7 @@ hidden: true
 
 이어서 수수료 관련 설정을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>이체 요율 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>이체 요율 설정</p></figcaption></figure>
 
 **이체 요율**: 거래나 이체마다 받는 수수료 비율(백분율).
 
@@ -66,7 +66,7 @@ hidden: true
 
 프로젝트 SNS 링크를 표시하려면 '`연락처 추가`' 스위치를 켜고 필요한 항목을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>연락처 추가</p></figcaption></figure>
 
 **공식 웹사이트**: 프로젝트 공식 웹사이트 링크.
 
@@ -82,7 +82,7 @@ hidden: true
 아래 고급 기능을 이해하지 못한다면 입력하거나 수정하지 말고 기본값을 유지하세요.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>고급 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>고급 설정</p></figcaption></figure>
 
 **권한 위임**: 토큰 권한을 다른 주소에 위임하면 그 주소가 임의 수량의 토큰을 소각하거나 이체할 수 있습니다.
 
@@ -94,7 +94,7 @@ hidden: true
 
 **배니티 컨트랙트**: 토큰 컨트랙트 주소 형태를 직접 정하고 싶다면 배니티 컨트랙트 기능으로 주소를 생성한 뒤 그 주소로 토큰을 만들 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>배니티 컨트랙트 생성</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>배니티 컨트랙트 생성</p></figcaption></figure>
 
 **권한 설정**: 생성 시 다음 권한을 포기할지 결정합니다.
 
@@ -102,7 +102,7 @@ hidden: true
 * **동결 권한 포기**: 포기 후 보유자 지갑의 토큰을 동결할 수 없습니다.
 * **추가 발행 권한 포기**: 포기 후 새 토큰을 민팅할 수 없어 총 공급량이 고정됩니다. 추가 발행 포기는 보통 투자자에게 더 안심을 줍니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>권한 설정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>권한 설정</p></figcaption></figure>
 
 ### 6. 'Confirm'을 눌러 토큰 생성
 

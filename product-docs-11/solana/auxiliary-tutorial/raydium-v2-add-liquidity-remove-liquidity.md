@@ -23,17 +23,17 @@ Apri [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. Con il Market ID pronto, apri la pagina di liquidità di Raydium (domini e ingressi ufficiali possono cambiare: fai riferimento alla navigazione attuale di [raydium.io](https://raydium.io); la vecchia documentazione citava spesso `v2.raydium.io/pools`). Se non hai salvato il Market ID, cerca l'hash di creazione su un explorer Solana e recuperalo dai dettagli della transazione:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Collega il portafoglio, crea il pool e inserisci l'OpenBook Market ID.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Imposta le quantità dei due lati e l'orario di apertura, poi conferma l'inizializzazione. Di solito il portafoglio chiede di approvare **più** transazioni: se ne salti una, l'operazione fallisce.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. Salva l'ID dell'AMM e del pool. Se l'orario di apertura non è ancora arrivato, la posizione può non comparire nell'interfaccia.
 
@@ -41,13 +41,13 @@ Apri [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 1. In "Liquidity / Portfolio" di Raydium trova la tua posizione.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Scegli di rimuovere, inserisci la quantità o la percentuale di LP (MAX per tutto) e conferma nel portafoglio.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 In alternativa puoi usare [Rimuovere liquidità](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) di GTokenTool (commissione **0.005 SOL**).
 

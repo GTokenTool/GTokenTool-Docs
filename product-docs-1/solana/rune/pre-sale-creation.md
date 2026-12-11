@@ -22,11 +22,11 @@ SOL 프리세일 생성 링크: [https://sol.gtokentool.com/zh-CN/presale](https
 
 룬 생성 페이지에 들어가 오른쪽 위 '`Connect`'를 눌러 지갑을 연결하고 Main 네트워크 노드를 선택합니다. 여기서는 테스트넷으로 설명합니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
 
 ### 2. 파라미터 입력
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>파라미터 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>파라미터 입력</p></figcaption></figure>
 
 **이름:** 만들려는 테마/프로젝트 이름.
 
@@ -44,7 +44,7 @@ SOL 프리세일 생성 링크: [https://sol.gtokentool.com/zh-CN/presale](https
 
 ### 3. '확인'을 눌러 프리세일 생성
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>1차 지갑 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt=""><figcaption><p>1차 지갑 확인</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>2차 지갑 확인</p></figcaption></figure>
 

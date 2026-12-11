@@ -18,19 +18,19 @@ description: コントラクトアドレスと ABI を貼り付けて、任意�
 
 「コントラクトと ABI」カードにアドレスを入力し、ABI を貼り付けて `ABI を解析` をクリックします。解析に成功すると、下に `読み取りメソッド X 件 · 書き込みメソッド Y 件` と表示されます。一度解析したコントラクトは、このブラウザの「保存済みコントラクト」プルダウンに残り、次回からは選ぶだけです。
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>ABI を貼り付けて解析すると、読み取り／書き込みメソッドの件数が表示される</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>ABI を貼り付けて解析すると、読み取り／書き込みメソッドの件数が表示される</p></figcaption></figure>
 
 ### 2. 呼び出すメソッドを選ぶ
 
 「メソッドを選択」カードは読み取り用と書き込み用の 2 グループに分かれ、ボタンには完全なシグネチャが表示されます。例：`balanceOf(address)`、`transfer(address,uint256)`。
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>読み取り用と書き込み用のメソッドが 2 グループで並ぶ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>読み取り用と書き込み用のメソッドが 2 グループで並ぶ</p></figcaption></figure>
 
 ### 3. パラメータを入力して読み取る
 
 読み取りメソッドを選ぶと、各項目のヒントに従ってパラメータを入力し（配列はカンマ区切り）、`読み取る` をクリックします。結果は「実行結果」カードに表示されます：`計 1 回：成功 1 · 失敗 0`。その下に何回目か、ステータス、戻り値が並びます。
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>balanceOf を読み取ると生の uint256 値が返る</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>balanceOf を読み取ると生の uint256 値が返る</p></figcaption></figure>
 
 戻り値はチェーン上の生の値で、精度換算はされていません。ERC-20 の残高は自分で `10^decimals` で割る必要があり、上の画像の値は 10^18 で割るとトークン数量になります。
 
@@ -38,7 +38,7 @@ description: コントラクトアドレスと ABI を貼り付けて、任意�
 
 書き込みメソッドを選ぶと、「呼び出し方法」カードが追加されます。`呼び出し回数` は 1 なら単発、最大 50 回。`ラウンド間隔（ミリ秒）` は 0 なら前のラウンドの終了後すぐに開始で、最大 60000 ミリ秒です。署名方法は 2 択で、`接続ウォレット（毎回確認）` か `ローカル秘密鍵（都度確認なし）` を選びます。
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>書き込みメソッドでは回数・間隔・署名方法を設定できる</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>書き込みメソッドでは回数・間隔・署名方法を設定できる</p></figcaption></figure>
 
 書き込み前に `静的呼び出し（ガス代なし）` を押して 1 回試せば、戻り値や具体的な失敗理由を確認できます。問題がなければ `トランザクションを送信` または `トランザクションを N 回繰り返す` を押してください。ループ中に `停止` を押しても影響するのは以降のラウンドだけで、すでに送信したトランザクションは取り消せません。
 

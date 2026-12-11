@@ -23,13 +23,13 @@ Abra `https://www.gtokentool.com/FourSell?chainId=56` e confirme se a rede no ca
 
 Esta página não precisa de carteira conectada: as carteiras entram por chave privada importada ou gerada na própria página.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e escolha SWAP (V2)
 
 Cole o endereço do contrato do token, confira se nome, símbolo e decimais que aparecem abaixo estão certos e clique em **SWAP (V2)** em “Escolha da DEX”.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>Escolha SWAP (V2) e informe o endereço do token e a moeda de base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>Escolha SWAP (V2) e informe o endereço do token e a moeda de base</p></figcaption></figure>
 
 ### 3. Escolha a moeda de base
 
@@ -50,7 +50,7 @@ Clique em “Gerar carteiras” ou “Importar carteiras” para abrir a gestão
 
 Deixe pelo menos 0,001 BNB de Gas em cada carteira.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Gestão de carteiras: importe chaves privadas ou gere carteiras novas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Gestão de carteiras: importe chaves privadas ou gere carteiras novas</p></figcaption></figure>
 
 ### 6. Preencha a quantidade de venda linha por linha
 
@@ -60,7 +60,7 @@ Na coluna “Quantidade de venda (símbolo do token)”, informe a quantidade de
 * Para vender tudo: clique em “Máx.” na linha;
 * Toda linha precisa de valor; linha em branco gera aviso.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Três carteiras com quantidades próprias; a taxa de serviço é somada por faixa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Três carteiras com quantidades próprias; a taxa de serviço é somada por faixa</p></figcaption></figure>
 
 ### 7. Clique em “Venda com um clique”
 
@@ -68,7 +68,7 @@ Ao clicar, a página faz em sequência: **buscar cotação → buscar nonce → 
 
 Quando dá certo, “Status” mostra **On-chain** e a lista abaixo traz a aprovação e a venda de cada carteira mais a taxa de serviço paga pela primeira carteira; o hash abre no explorador de blocos.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Venda concluída: aprovação, venda e taxa de serviço já empacotadas on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Venda concluída: aprovação, venda e taxa de serviço já empacotadas on-chain</p></figcaption></figure>
 
 ## Resultado e cuidados
 

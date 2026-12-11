@@ -19,51 +19,51 @@ SushiSwap은 자동 시장 조성(AMM) 기반 탈중앙화 거래소로, 유동�
 
 [https://www.sushi.com/pools](https://www.sushi.com/pools)에 접속해 `Create Position`을 누르고 지갑을 연결합니다.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>SushiSwap 풀 열기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>SushiSwap 풀 열기</p></figcaption></figure>
 
 ### 2. 네트워크와 거래 쌍 선택
 
 오른쪽 위 네트워크가 맞는지 확인한 뒤 유동성을 추가할 두 토큰을 선택합니다.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>네트워크와 거래 쌍 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>네트워크와 거래 쌍 선택</p></figcaption></figure>
 
 ### 3. 수수료와 가격 구간 선택
 
 자산 유형에 따라 수수료를 선택하고 가격 구간을 설정합니다.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>수수료와 구간 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>수수료와 구간 선택</p></figcaption></figure>
 
 ### 4. 유동성 수량 입력 및 승인
 
 양쪽 수량을 입력하고 페이지 안내에 따라 승인을 완료합니다.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>수량 입력 및 승인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>수량 입력 및 승인</p></figcaption></figure>
 
 ### 5. 미리보기 및 확인
 
 `Preview`를 눌러 상세를 확인합니다.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>미리보기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>미리보기</p></figcaption></figure>
 
 확인 후 `Add Liquidity`를 누르고 지갑에서 거래를 승인합니다. 완료하면 LP 토큰이 지갑으로 들어옵니다.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>유동성 추가</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>유동성 추가</p></figcaption></figure>
 
 ### 6. 유동성 제거
 
 `Pools` → `My Positions`를 누르고 포지션을 찾아 엽니다.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>내 포지션</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>내 포지션</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>포지션 상세</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>포지션 상세</p></figcaption></figure>
 
 `Decrease Liquidity`를 누릅니다.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>유동성 감소</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>유동성 감소</p></figcaption></figure>
 
 제거 수량을 입력하고 `Remove`를 누른 뒤 지갑에서 확인합니다.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>제거 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>제거 확인</p></figcaption></figure>
 
 ## 결과와 주의사항
 

@@ -19,51 +19,51 @@ O SushiSwap é uma exchange descentralizada baseada em formador de mercado autom
 
 Abra [https://www.sushi.com/pools](https://www.sushi.com/pools), clique em `Create Position` e conecte a carteira.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>Abra os pools do SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>Abra os pools do SushiSwap</p></figcaption></figure>
 
 ### 2. Escolha a rede e o par
 
 Confirme que a rede no canto superior direito está certa e escolha as duas moedas que vão receber a liquidez.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Escolha a rede e o par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Escolha a rede e o par</p></figcaption></figure>
 
 ### 3. Escolha a taxa e a faixa de preço
 
 Escolha a taxa conforme o tipo de ativo e defina a faixa de preço.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Escolha a taxa e a faixa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Escolha a taxa e a faixa</p></figcaption></figure>
 
 ### 4. Informe a liquidez e aprove
 
 Preencha as quantidades dos dois lados e conclua a aprovação conforme a página pede.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Informe as quantidades e aprove</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Informe as quantidades e aprove</p></figcaption></figure>
 
 ### 5. Confira e confirme
 
 Clique em `Preview` para ver os detalhes.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Prévia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Prévia</p></figcaption></figure>
 
 Depois de conferir, clique em `Add Liquidity` e confirme a transação na carteira. Quando ela passa, os tokens LP caem na sua carteira.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Adicione liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Adicione liquidez</p></figcaption></figure>
 
 ### 6. Remova a liquidez
 
 Clique em `Pools` → `My Positions`, encontre a posição e abra.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Minhas posições</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Minhas posições</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Detalhes da posição</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Detalhes da posição</p></figcaption></figure>
 
 Clique em `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Reduza a liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Reduza a liquidez</p></figcaption></figure>
 
 Informe quanto quer retirar, clique em `Remove` e confirme na carteira.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Confirme a retirada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Confirme a retirada</p></figcaption></figure>
 
 ## Resultado e cuidados
 

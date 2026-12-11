@@ -28,23 +28,23 @@ Na documentação da comunidade, “Raydium V3” costuma designar o caminho de 
 
 1. Abra [https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/) (ou a entrada de liquidez na navegação do site) e conecte a carteira. O idioma pode ser trocado nas configurações do canto superior direito:
 
-<figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-settings-language.png" alt=""><figcaption></figcaption></figure>
 
 2. Escolha criar → AMM padrão / CPMM (para liquidez concentrada, escolha CLMM; a operação é mais complexa).
 
-<figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-pools-page.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Informe a quantidade do token, a quantidade de cotação, o horário de abertura e o preço inicial → inicialize e confirme na carteira.
 
-<figure><img src="../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-initial-liquidity.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time.png" alt=""><figcaption></figcaption></figure>
 
 Sobre o horário de abertura, a Raydium costuma mostrar UTC e o fuso local lado a lado:
 
-<figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time-calendar.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 

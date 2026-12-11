@@ -23,13 +23,13 @@ O snapshot costuma ser usado para distribuir airdrops, definir direito de voto o
 
 Abra a página [Snapshot de token](https://sol.gtokentool.com/zh-CN/Token/Snapshot) e escolha **Main** (mainnet) no seletor de rede. Este recurso não precisa de carteira conectada.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Abrir a página de snapshot e escolher a mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Abrir a página de snapshot e escolher a mainnet</p></figcaption></figure>
 
 ### 2. Informe o endereço do token
 
 Cole em “Endereço do token” o endereço que será fotografado. Quando o token é reconhecido, a página mostra o nome e o ícone logo abaixo — confirme se é o token certo.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Informar o endereço e ver as informações do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Informar o endereço e ver as informações do token</p></figcaption></figure>
 
 ### 3. Defina os filtros e clique em “Fazer snapshot agora”
 

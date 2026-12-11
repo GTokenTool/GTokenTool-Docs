@@ -19,19 +19,19 @@ description: "Hệ sinh thái dự án tiếp tục phát triển, số địa c
 
 Mở [Tăng địa chỉ nắm giữ](https://gtokentool.com/increaseAddr?chainId=56), kết nối ví và xác nhận mạng.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
 ### 2. Điền token và số lượng
 
 Điền địa chỉ token, số lượng phát cho mỗi địa chỉ và tổng số địa chỉ cần tạo; một lệnh tối đa 200 địa chỉ, vượt sẽ tự chia lô.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Điền token, số lượng mỗi địa chỉ và tổng số địa chỉ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Điền token, số lượng mỗi địa chỉ và tổng số địa chỉ</p></figcaption></figure>
 
 ### 3. Kiểm tra phí dịch vụ và gửi
 
 Phí dịch vụ thu theo lô; kiểm tra rồi nhấp gửi, xác nhận trong ví.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Kiểm tra phí dịch vụ rồi gửi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Kiểm tra phí dịch vụ rồi gửi</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

@@ -19,7 +19,7 @@ GTokenTool의 에너지 임대 도구는 TRON 에너지를 시간 단위로 구�
 
 페이지에 현재 시장의 에너지 가격, 최소·최대 주문량, 지원 기간이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="에너지 임대 주문"><figcaption><p>임대 수량과 기간 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="에너지 임대 주문"><figcaption><p>임대 수량과 기간 입력</p></figcaption></figure>
 
 ### 2. 지갑 연결
 
@@ -39,7 +39,7 @@ GTokenTool의 에너지 임대 도구는 TRON 에너지를 시간 단위로 구�
 
 예: 100,000 에너지를 1시간 임대하면 페이지 견적은 약 **8.75 TRX**이며 일반 TRC-20 전송 3회를 처리할 수 있는 양으로 계산됩니다.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="에너지 견적"><figcaption><p>주문 정보, 결제 금액, 예상 전송 가능 횟수</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="에너지 견적"><figcaption><p>주문 정보, 결제 금액, 예상 전송 가능 횟수</p></figcaption></figure>
 
 ### 6. 결제 및 도착 확인
 

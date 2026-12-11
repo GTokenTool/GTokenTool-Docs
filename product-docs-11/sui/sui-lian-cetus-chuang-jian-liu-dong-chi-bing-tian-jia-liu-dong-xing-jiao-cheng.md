@@ -18,7 +18,7 @@ Attenzione: su Cetus non si possono creare pool AMM, solo pool CLMM.
 2. Abbastanza SUI nel portafoglio per il gas.
 3. I due token che formeranno la coppia, con saldi sufficienti per la liquidità iniziale.
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## Procedura
 
@@ -26,49 +26,49 @@ Attenzione: su Cetus non si possono creare pool AMM, solo pool CLMM.
 
 Apri il sito di Cetus: [https://app.cetus.zone/](https://app.cetus.zone/) e clicca "Collega portafoglio" in alto a destra.
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 Scegli l'app del portafoglio che usi:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 A connessione avvenuta l'indirizzo compare in alto a destra. Clicca **Earn** → **Pools** in alto a sinistra, oppure apri direttamente [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Entra nella pagina di creazione pool
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Scegli la coppia di token
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 Per modificare la coppia clicca il token che vuoi cambiare e selezionane un altro; puoi cercarlo incollando l'indirizzo del token. Nell'esempio usiamo SUI e GToken (un token creato da noi).
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 Quando hai finito clicca continue per passare al passo successivo:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Scegli l'importo del deposito e versa i token nel pool
 
 Indica l'importo da depositare: questi token entrano nel pool al momento della creazione.
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 Clicca create:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 Ricontrolla i dati del pool appena impostati e, se tutto torna, clicca il pulsante di conferma:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 A questo punto il portafoglio chiede la conferma della transazione:
 
@@ -82,11 +82,11 @@ Confermando la transazione si completano creazione del pool e aggiunta della liq
 
 Torna alla pagina del primo passo, incolla l'indirizzo del token e clicca "Tutti i pool". Il frontend di Cetus impiega in genere circa 3 minuti a mostrare un pool nuovo:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 A quel punto trovi i dati del pool appena creato:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## Risultato e cose da sapere
 

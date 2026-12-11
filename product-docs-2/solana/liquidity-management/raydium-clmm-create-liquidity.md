@@ -22,7 +22,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](ht
 
 Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
 
-<figure><img src="../../.gitbook/assets/liq-08-createpool-clmm.png" alt="CreatePool CLMM khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium CLMM stable pool (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="CreatePool CLMM khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium CLMM stable pool (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
 ### 2. Chọn loại pool 「CLMM stable pool」
 

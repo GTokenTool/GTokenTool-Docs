@@ -20,7 +20,7 @@ Per far comparire il logo bisogna quindi presentare domanda separatamente a ques
 
 Su Ave il logo del token si richiede insieme alle info sulla moneta e ai link social; al momento basta pagare.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Icona su Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Icona su Ave</p></figcaption></figure>
 
 | Voce | Dettaglio |
 | --- | --- |
@@ -36,7 +36,7 @@ Su Ave il logo del token si richiede insieme alle info sulla moneta e ai link so
 
 Il logo su TokenPocket si richiede tramite la loro pagina GitHub, seguendo la loro procedura: non basta pagare. Il metodo è descritto qui: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo su TokenPocket</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo su TokenPocket</p></figcaption></figure>
 
 | Voce | Dettaglio |
 | --- | --- |
@@ -54,7 +54,7 @@ Su Bitget Wallet (ex BK Wallet) il logo si richiede di solito dal sito desktop: 
 
 Link per la richiesta: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo su BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Logo su BK</p></figcaption></figure>
 
 | Voce | Dettaglio |
 | --- | --- |
@@ -83,7 +83,7 @@ Il logo su OKX Web3 Wallet si richiede tramite l'explorer OKLink: una volta appr
 
 Qui si parla dell'icona del token nell'explorer della chain su cui è emesso. Per esempio, se hai emesso su BNB Chain puoi richiedere icona, sito e altri dati sull'explorer di BNB Chain.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>Pagina del token nell'explorer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/photo_2024-10-30_15-20-39.jpg" alt=""><figcaption><p>Pagina del token nell'explorer</p></figcaption></figure>
 
 | Voce | Dettaglio |
 | --- | --- |
@@ -98,7 +98,7 @@ Qui si parla dell'icona del token nell'explorer della chain su cui è emesso. Pe
 
 CoinMarketCap (CMC) e CoinGecko (CG) sono piattaforme di aggregazione dati note in tutto il mondo crypto. Se il token viene inserito su CMC e CG, di solito significa che il progetto ha un minimo di riconoscimento, e questo aiuta la promozione.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Pagina del token su CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Pagina del token su CoinMarketCap</p></figcaption></figure>
 
 | Voce | Dettaglio |
 | --- | --- |

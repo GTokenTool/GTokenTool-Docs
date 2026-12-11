@@ -19,13 +19,13 @@ TronLink có hai bản: ứng dụng điện thoại và tiện ích trình duy�
 
 Mở trang chính thức của TronLink: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/), nhấp biểu tượng trình duyệt Chrome là sẽ chuyển tới địa chỉ cài tiện ích.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Nhấp biểu tượng trình duyệt Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Nhấp biểu tượng trình duyệt Chrome</p></figcaption></figure>
 
 Hoặc vào thẳng trang cài tiện ích theo liên kết:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu), rồi nhấp Add To Chrome (thêm vào Chrome).
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Thêm vào Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Thêm vào Chrome</p></figcaption></figure>
 
 Trong hộp thoại hiện ra, nhấp thêm tiện ích.
 

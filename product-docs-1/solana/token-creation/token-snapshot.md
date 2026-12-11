@@ -23,13 +23,13 @@ GTokenTool의 토큰 스냅샷 도구는 특정 토큰의 현재 시점 보유 �
 
 [토큰 스냅샷](https://sol.gtokentool.com/zh-CN/Token/Snapshot) 페이지를 열고 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 이 기능은 지갑 연결이 필요 없습니다.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>토큰 스냅샷 페이지 열기 및 메인넷 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>토큰 스냅샷 페이지 열기 및 메인넷 선택</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력
 
 '토큰 주소'에 스냅샷할 토큰 주소를 붙여 넣습니다. 인식되면 아래에 토큰 이름과 아이콘이 표시되므로 조회할 토큰이 맞는지 확인하세요.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>토큰 주소 입력 및 토큰 정보 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>토큰 주소 입력 및 토큰 정보 표시</p></figcaption></figure>
 
 ### 3. 필터 조건 설정 후 '즉시 스냅샷' 클릭
 

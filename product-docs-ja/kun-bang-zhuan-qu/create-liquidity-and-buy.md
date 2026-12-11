@@ -25,7 +25,7 @@ description: PancakeSwap V2 の流動性プールを作成すると同時に、�
 
 ページでウォレットを接続する必要はなく、作成ウォレットは手順 2 で秘密鍵をインポートします。
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>プール作成と同時購入：プール作成と複数ウォレットの初回購入を同一ブロックで完了</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>プール作成と同時購入：プール作成と複数ウォレットの初回購入を同一ブロックで完了</p></figcaption></figure>
 
 ### 2. 作成ウォレットの秘密鍵を入力
 
@@ -37,7 +37,7 @@ description: PancakeSwap V2 の流動性プールを作成すると同時に、�
 プール作成専用の新しいウォレットを使い、長期間資産を保管しているウォレットは使わないでください。秘密鍵はローカルで署名するだけで、アップロードや保存は行いません。
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>作成ウォレットの秘密鍵を入力すると、アドレスと BNB 残高が表示されます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>作成ウォレットの秘密鍵を入力すると、アドレスと BNB 残高が表示されます</p></figcaption></figure>
 
 ### 3. 流動性パラメータを入力
 
@@ -48,7 +48,7 @@ description: PancakeSwap V2 の流動性プールを作成すると同時に、�
 
 2 つの数量が始値を決めます。`TokenA 数量 ÷ TokenB 数量` が初期価格です。入力すると、トークンのシンボル、精度、ウォレット残高が表示されます。
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>TokenA / TokenB のアドレスと入金数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>TokenA / TokenB のアドレスと入金数量を入力</p></figcaption></figure>
 
 ### 4. 取引スイッチを設定（任意）
 
@@ -56,7 +56,7 @@ TokenB コントラクトに「取引開始」などの引数なしメソッド�
 
 TokenB にこのメソッドがあるか分からない場合は、オフのままにしてください。
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>取引スイッチ：プール作成後に TokenB の引数なしメソッドを呼び出して交換を開始</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>取引スイッチ：プール作成後に TokenB の引数なしメソッドを呼び出して交換を開始</p></figcaption></figure>
 
 ### 5. 購入ウォレットを生成またはインポート
 
@@ -67,7 +67,7 @@ TokenB にこのメソッドがあるか分からない場合は、オフのま�
 * 各ウォレットには約 0.001 BNB のガス代を残してください。
 * プラットフォームのサービス料とプール作成費用は上の作成ウォレットがまとめて支払い、表内のウォレットは自分の購入分とガス代だけを担当します。
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>購入ウォレットを 3 つ生成し、行ごとに購入金額を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>購入ウォレットを 3 つ生成し、行ごとに購入金額を入力</p></figcaption></figure>
 
 ### 6. 「確認」をクリック
 
@@ -82,7 +82,7 @@ TokenB にこのメソッドがあるか分からない場合は、オフのま�
 
 成功すると「状態」が **オンチェーン済み** になり、下にこのバッチの各取引（3 ウォレットの例では合計 6 件）が表示されます。ハッシュは「ブロックエクスプローラー」から確認できます。
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>プール作成と購入に成功：サービス料、プール作成、各ウォレットの購入が同一ブロックにまとまっています</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>プール作成と購入に成功：サービス料、プール作成、各ウォレットの購入が同一ブロックにまとまっています</p></figcaption></figure>
 
 ## 結果と注意点
 

@@ -2,7 +2,6 @@
 description: >-
   Trasferimento batch su Solana: una sola firma per inviare SOL o token SPL a
   più indirizzi.
-icon: list
 ---
 
 # Tutorial di trasferimento batch su Solana

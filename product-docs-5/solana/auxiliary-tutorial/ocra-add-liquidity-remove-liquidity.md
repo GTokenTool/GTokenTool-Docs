@@ -23,11 +23,11 @@ A Orca é uma das principais DEX da Solana. Você pode criar o pool na interface
 
 1. Abra a entrada de liquidez/pools em [https://www.orca.so](https://www.orca.so) (documentos antigos citam `orca.so/create-pool`) e conecte a carteira. Preencha as informações do token:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Escolha o par e o tipo de pool e informe a quantidade ou a faixa de preço.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Confirme a transação e guarde as informações da posição. Você acompanha tudo em Liquidez / Portfolio:
 

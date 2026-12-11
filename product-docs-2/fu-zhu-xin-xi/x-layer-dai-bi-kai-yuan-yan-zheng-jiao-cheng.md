@@ -18,7 +18,7 @@ Trước tiên mở trang quản lý token: [https://www.gtokentool.com/manageto
 
 Vào trang rồi, chọn chain X Layer và kết nối ví.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Kết nối ví và chọn chain X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Kết nối ví và chọn chain X Layer</p></figcaption></figure>
 
 ### **2. Chọn token để vào bảng điều khiển**
 
@@ -38,7 +38,7 @@ Vào trang rồi, chọn chain X Layer và kết nối ví.
 
 Điền xong nhấp 「`Tiếp theo`」.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Điền các tham số tương ứng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Điền các tham số tương ứng</p></figcaption></figure>
 
 ### 7. Chọn các tham số tương ứng
 
@@ -52,7 +52,7 @@ Vào trang rồi, chọn chain X Layer và kết nối ví.
 
 **Phiên bản máy ảo:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Chọn các tham số tương ứng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Chọn các tham số tương ứng</p></figcaption></figure>
 
 ### 8. Sao chép mã nguồn
 
@@ -62,11 +62,11 @@ Quay lại bảng điều khiển, nhấp 「`Sao chép mã nguồn`」.
 
 Sao chép xong dán vào trang công khai source.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Dán mã nguồn hợp đồng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Dán mã nguồn hợp đồng</p></figcaption></figure>
 
 ### 9. Nhấp 「Gửi」
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Nhấp 「Gửi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Nhấp 「Gửi」</p></figcaption></figure>
 
 Đợi một lát là công khai source thành công.
 
@@ -74,7 +74,7 @@ Sao chép xong dán vào trang công khai source.
 
 Nhấp vào địa chỉ hợp đồng rồi nhấp 「`Hợp đồng`」 là thấy hợp đồng đã được công khai.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Mã nguồn hợp đồng đã được xác minh</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Mã nguồn hợp đồng đã được xác minh</p></figcaption></figure>
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

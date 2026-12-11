@@ -24,11 +24,11 @@ NFT 販売は、有料ミント付きのコントラクトをオンチェーン�
 
 [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) を開き、ウォレットを接続します。ページは現在のネットワークに NFT 販売ファクトリーがデプロイされているか確認します。
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>NFT 販売パラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>NFT 販売パラメータを入力</p></figcaption></figure>
 
 ### 2. 基本情報を入力
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>販売名称、NFT コントラクト、支払通貨を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>販売名称、NFT コントラクト、支払通貨を入力</p></figcaption></figure>
 
 * **販売名称**：例 `G Token Pass`。
 * **販売シンボル**：例 `GTP`。
@@ -36,14 +36,14 @@ NFT 販売は、有料ミント付きのコントラクトをオンチェーン�
 
 ### 3. 表示素材を入力
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>カバー画像と表示素材をアップロード</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>カバー画像と表示素材をアップロード</p></figcaption></figure>
 
 * **NFT 画像**：ミントページに表示する画像。アップロードまたはリンク貼り付けが可能です。
 * **グループリンク**：Telegram グループリンク。例 `https://t.me/gtoken`。参加者に表示されます。
 
 ### 4. 販売ルールを設定
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>価格、購入制限、時間を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>価格、購入制限、時間を設定</p></figcaption></figure>
 
 * **ミント価格**：ユーザーが NFT 1 個をミントするのに支払う額。
 * **支払通貨**：そのチェーンのよく使う支払通貨を選ぶか、ERC-20 アドレスを手動で入力します。
@@ -64,7 +64,7 @@ NFT 販売は、有料ミント付きのコントラクトをオンチェーン�
 
 確認して `NFT 販売を作成` をクリックし、ウォレットで費用とガス代を支払います。成功すると販売コントラクトアドレスが表示されます。
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>費用を確認して販売を作成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>費用を確認して販売を作成</p></figcaption></figure>
 
 ## 結果と注意点
 

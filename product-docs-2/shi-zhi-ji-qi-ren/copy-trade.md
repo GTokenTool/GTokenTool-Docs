@@ -23,7 +23,7 @@ Ví thực thi dùng lại bộ đã nhập trong [bot vốn hóa](market-cap-ro
 
 Mở [Copy trade](https://www.gtokentool.com/bot/follow?chainId=56), xác nhận menu mạng đầu trang là BNB Chain, nhấp 「Kết nối ví」góc phải trên, chọn **Injected** (ví tiện ích như MetaMask). Kết nối mới thấy ví thực thi và gửi được giao dịch.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn DEX, điền địa chỉ token, chọn mức phí
 
@@ -31,7 +31,7 @@ Trong 「Cài đặt copy trade」chọn DEX (BNB Chain có PancakeSwap V2/V3, U
 
 Chọn DEX V3 thì còn chọn mức phí: PancakeSwap V3 0.01% / 0.05% / 0.25% / 1%, Uniswap V3 0.01% / 0.05% / 0.3% / 1%; mức không có pool sẽ xám. Giá khác nhau theo mức, theo mức nào do bạn chọn. 「Coin định giá (bể gốc)」để trống là pool coin gốc (BNB), cũng chọn được USDT…
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Chọn DEX, điền địa chỉ token, bảng tự tìm cặp và pool theo dõi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Chọn DEX, điền địa chỉ token, bảng tự tìm cặp và pool theo dõi</p></figcaption></figure>
 
 ### 3. Đặt danh sách trắng, khoảng tiền và hướng
 
@@ -41,7 +41,7 @@ Chọn DEX V3 thì còn chọn mức phí: PancakeSwap V3 0.01% / 0.05% / 0.25% 
 
 Cuối cùng chọn hướng: lệnh mua có thể 「theo mua」hoặc 「đảo bán」, lệnh bán có thể 「theo bán」hoặc 「đảo mua」, hai công tắc có thể chỉ bật một. Lưu ý ghi ngay dưới: khớp luật là gửi giao dịch ngay, không xác nhận lần hai, mỗi lệnh thu 5% giá trị khớp.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Danh sách trắng, khoảng tiền, tỷ lệ, trượt giá và hướng mua bán</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Danh sách trắng, khoảng tiền, tỷ lệ, trượt giá và hướng mua bán</p></figcaption></figure>
 
 ### 4. Chuẩn bị ví thực thi
 
@@ -49,19 +49,19 @@ Mở thẻ 「Ví thực thi」, đây là bộ ví dùng chung với bot vốn 
 
 Thiếu ví hoặc muốn đổi bộ, nhấp 「Quản lý ví」bên phải thẻ để mở 「Ví bot」, nhập khóa riêng hoặc tạo ví mới; đang chạy không đổi được bộ ví, phải dừng trước.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Ví thực thi: địa chỉ, số dư và thứ tự copy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Ví thực thi: địa chỉ, số dư và thứ tự copy</p></figcaption></figure>
 
 ### 5. Khởi động copy trade
 
 Nhấp 「Khởi động copy trade」để bắt đầu theo dõi. Trong lúc chạy, đầu bảng hiện thanh đỏ 「Copy trade đang chạy」kèm bốn bộ đếm quét / khớp / thực thi / bỏ qua; cấu hình bị khóa, muốn sửa thì nhấp 「Dừng copy trade」. Chuyển trang khác trong site không dừng; đóng hoặc làm mới trang, đổi chuỗi sẽ dừng.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Nhấp 「Khởi động copy trade」để theo dõi lệnh trong pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Nhấp 「Khởi động copy trade」để theo dõi lệnh trong pool</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
 Sau khi chạy, nhật ký ghi từng dòng: cặp giao dịch và số pool theo dõi, thiết lập thực tế, lý do từng lệnh copy hoặc bỏ qua.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Nhật ký: pool theo dõi, thiết lập hiệu lực và lệnh bị lọc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Nhật ký: pool theo dõi, thiết lập hiệu lực và lệnh bị lọc</p></figcaption></figure>
 
 * Hash đánh dấu 「lệnh nguồn」là giao dịch của người khác kích hoạt; 「giao dịch」mới là lệnh bạn gửi; nhấp hash xem được trên trình duyệt khối.
 * Bỏ qua có hai kiểu: không trong danh sách trắng, trúng địa chỉ loại trừ, chưa bật hướng tương ứng — gộp một dòng 「lọc gần 1 phút」kèm số lệnh; vượt khoảng tiền, thiếu số dư ví, thiếu dự phòng Gas — ghi ngay một dòng bỏ qua. 「Ẩn dòng đã bỏ qua」để ẩn.

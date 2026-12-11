@@ -15,13 +15,13 @@ description: 画像の一括アップロード：複数の画像をまとめて�
 
 [画像の一括アップロード](https://gtokentool.com/tool/upload?chainId=56) を開き、アップロードをクリックしてローカル画像を選択します。一般的な画像形式に対応します。
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>画像一括アップロードツール</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>画像一括アップロードツール</p></figcaption></figure>
 
 ### 2. アップロードしてリンクをコピー
 
 アップロードが完了すると、コントラクトにそのまま書き込めるリンクが返るので、1 件ずつコピーして使います。
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>アップロード完了後に画像リンクをコピー</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>アップロード完了後に画像リンクをコピー</p></figcaption></figure>
 
 ## 結果と注意点
 

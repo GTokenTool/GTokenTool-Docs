@@ -21,13 +21,13 @@ A diferença em relação ao V2 é que **o mesmo par pode ter várias faixas de 
 
 Abra `https://www.gtokentool.com/FourSell?chainId=56` e confirme se a rede no canto superior direito é a **BNB Chain**. Esta página não precisa de carteira conectada.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Página da venda com um clique: confirme a BNB Chain no canto superior direito</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e escolha SWAP (V3)
 
 Cole o endereço do contrato, confira nome, símbolo e decimais e clique em **SWAP (V3)** em “Escolha da DEX”.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>Escolha SWAP (V3), a moeda de base e o Fee Tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>Escolha SWAP (V3), a moeda de base e o Fee Tier</p></figcaption></figure>
 
 ### 3. Escolha a moeda de base
 
@@ -56,13 +56,13 @@ Clique em “Gerar carteiras” ou “Importar carteiras”:
 
 Deixe pelo menos 0,001 BNB de Gas em cada carteira.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Gestão de carteiras: importe chaves privadas ou gere carteiras novas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Gestão de carteiras: importe chaves privadas ou gere carteiras novas</p></figcaption></figure>
 
 ### 7. Preencha a quantidade de venda linha por linha
 
 Na coluna “Quantidade de venda (símbolo do token)”, informe a quantidade de cada carteira; se for o mesmo valor, use “Aplicar a todas”, e para vender tudo clique em “Máx.” na linha. Toda linha precisa de valor.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Três carteiras com quantidades próprias; a taxa de serviço é somada por faixa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Três carteiras com quantidades próprias; a taxa de serviço é somada por faixa</p></figcaption></figure>
 
 ### 8. Clique em “Venda com um clique”
 
@@ -70,7 +70,7 @@ Ao clicar, a página faz em sequência: **buscar cotação → buscar nonce → 
 
 Quando dá certo, “Status” mostra **On-chain** e a lista abaixo traz a aprovação e a venda de cada carteira mais a taxa de serviço paga pela primeira carteira.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Venda concluída: aprovação, venda e taxa de serviço já empacotadas on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Venda concluída: aprovação, venda e taxa de serviço já empacotadas on-chain</p></figcaption></figure>
 
 ## Resultado e cuidados
 

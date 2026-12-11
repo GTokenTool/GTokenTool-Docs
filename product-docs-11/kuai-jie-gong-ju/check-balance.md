@@ -17,13 +17,13 @@ description: "Completamente gratuito ed efficiente: controlla i saldi di più po
 
 Apri [Controllo saldi in blocco](https://gtokentool.com/batchCheckBalance?chainId=56) e incolla gli indirizzi nella lista: sono accettati separatori come a capo, virgola, punto e virgola o spazio, e i duplicati vengono rimossi da soli. Con l'indirizzo del token vuoto si controlla la moneta nativa.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Incolla gli indirizzi e controlla quante voci sono valide; il campo del token può restare vuoto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Incolla gli indirizzi e controlla quante voci sono valide; il campo del token può restare vuoto</p></figcaption></figure>
 
 ### 2. Clicca "Controlla i saldi"
 
 Un batch di indirizzi corrisponde a una richiesta: nei risultati compaiono i saldi in moneta nativa o in token di ogni indirizzo.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Risultati: indirizzo, saldo e totale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Risultati: indirizzo, saldo e totale</p></figcaption></figure>
 
 ### 3. Esporta o continua
 

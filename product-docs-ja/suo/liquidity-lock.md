@@ -28,9 +28,9 @@ description: DEX の流動性証明トークン（LP トークン）をロック
 
 トークンコンソールの流動性メニューから来た場合は、現在のプールの LP トークンアドレスが自動で入力されます。そのまま手順 3 に進めます。
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>取引ペアを選択して LP トークンアドレスを解析</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>取引ペアを選択して LP トークンアドレスを解析</p></figcaption></figure>
 
 ### 2. LP トークンアドレスを解析
 
@@ -46,7 +46,7 @@ description: DEX の流動性証明トークン（LP トークン）をロック
 * **ロック解除日時**：将来の日時を指定します。
 * **ロック名**：コントラクトに書き込まれます。空欄でもかまいません（例：「流動性ロック 2 年」）。
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>取引ペアを選択して LP アドレスを解析し、ロックのパラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>取引ペアを選択して LP アドレスを解析し、ロックのパラメータを入力</p></figcaption></figure>
 
 ### 4. 送信
 
@@ -54,7 +54,7 @@ description: DEX の流動性証明トークン（LP トークン）をロック
 
 `流動性ロックを確定` を押し、ウォレットで承認とロックの取引を完了します。成功すると [マイロック記録](https://www.gtokentool.com/lockrecords?chainId=56) にこの LP ロックが表示されます。
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>内容を確認して「送信」を押し、ウォレットで承認とロックを完了</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>内容を確認して「送信」を押し、ウォレットで承認とロックを完了</p></figcaption></figure>
 
 ## 結果と注意点
 
@@ -63,7 +63,7 @@ description: DEX の流動性証明トークン（LP トークン）をロック
 * 満了前は `ロック期間の延長` または `ロック量の追加` ができます。コントラクトはロック量の減少には対応していません。
 * ロックは取引に影響しません。ユーザーは通常どおり売買でき、プールの流動性がロック解除前に引き上げられないだけです。
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>作成後は「マイロック記録」で確認できます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>作成後は「マイロック記録」で確認できます</p></figcaption></figure>
 
 ## よくある質問
 

@@ -21,19 +21,19 @@ description: '시가총액 멤버십. BNB Chain에서 개설하며 개설 후 �
 
 [시가총액 멤버십](https://www.gtokentool.com/bot?chainId=56)을 열고 BNB Chain에서 지갑을 연결합니다. 페이지에 '만료 시간'과 '거래 상태'가 표시되고 지갑 주소가 기본으로 입력됩니다.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>지갑 연결 후 개설할 주소 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>지갑 연결 후 개설할 주소 입력</p></figcaption></figure>
 
 ### 2. 개설 유형 선택
 
 '개설 유형'에서 월간 멤버십을 선택하면 오른쪽 '요금'이 컨트랙트에서 이번 비용을 실시간으로 읽습니다.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>개설 유형 선택, 가격 실시간 조회</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>개설 유형 선택, 가격 실시간 조회</p></figcaption></figure>
 
 ### 3. 선택: 추천인 입력 또는 초대 링크 사용
 
 유효한 추천인 주소를 입력하면 개설 후 본인과 추천인이 각각 20% 기간 보상을 받습니다. 페이지 아래의 '내 초대 링크'는 지갑 연결 후 자동 생성되며 링크를 보내면 상대가 열었을 때 추천인 주소가 자동으로 본인으로 채워집니다.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>지갑 연결 후 본인 초대 링크 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>지갑 연결 후 본인 초대 링크 생성</p></figcaption></figure>
 
 ### 4. 가격 확인 후 개설
 

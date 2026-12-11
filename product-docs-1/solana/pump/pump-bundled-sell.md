@@ -25,13 +25,13 @@ description: '여러 지갑으로 pump.fun 포지션을 같은 블록에서 번�
 
 페이지 제목은 '다중 지갑 일괄 매도'입니다. **Connect**를 눌러 지갑을 연결하고 **Solana Mainnet**인지 확인합니다. 이 페이지에는 DEX / 풀 유형 드롭다운이 없으며 상단 PUMP / SEL 등은 정적 표시입니다.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="다중 지갑 일괄 매도 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 토큰 주소, 지갑 목록, 가속 팁. 작업 버튼은 Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="다중 지갑 일괄 매도 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 토큰 주소, 지갑 목록, 가속 팁. 작업 버튼은 Connect</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력
 
 '01 토큰 주소'에서 '토큰 주소를 선택하거나 입력하세요' 안내에 따라 매도할 토큰을 입력합니다.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="토큰 주소 빈 입력"><figcaption><p>토큰 주소에서 매도할 토큰 선택 또는 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="토큰 주소 빈 입력"><figcaption><p>토큰 주소에서 매도할 토큰 선택 또는 입력</p></figcaption></figure>
 
 ### 3. 매도 지갑 가져오기
 
@@ -41,7 +41,7 @@ description: '여러 지갑으로 pump.fun 포지션을 같은 블록에서 번�
 공식 페이지의 가져오기 입구에서만 작업하고 개인키를 타인에게 보내거나 채팅에 붙여 넣지 마세요. 가져온 뒤 '지갑 새로고침'으로 잔액을 확인한 다음 계속하세요.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="지갑 목록 빈 상태"><figcaption><p>지갑 목록이 비면 '지갑 가져오기'로 추가. 새로고침, 전체 삭제, 전송, 수거 사용 가능</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="지갑 목록 빈 상태"><figcaption><p>지갑 목록이 비면 '지갑 가져오기'로 추가. 새로고침, 전체 삭제, 전송, 수거 사용 가능</p></figcaption></figure>
 
 ### 4. 요금 확인 및 뇌물 팁 설정
 
@@ -55,7 +55,7 @@ description: '여러 지갑으로 pump.fun 포지션을 같은 블록에서 번�
 
 페이지 상단 소개와 안내의 '요금 부담 주체'에는 첫 주소가 서비스 요금을, **마지막 주소가 Jito 팁**을 낸다고도 적혀 있습니다. 이는 폼 내 '뇌물 팁도 첫 지갑에서 차감'과 다릅니다. 두 설명을 함께 읽고 제출 전 페이지 실제 문구를 기준으로 하세요.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="요금 설명과 가속 팁"><figcaption><p>서비스 요금, 뇌물 팁, 네트워크 수수료 설명과 가속 팁 등급 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="요금 설명과 가속 팁"><figcaption><p>서비스 요금, 뇌물 팁, 네트워크 수수료 설명과 가속 팁 등급 선택</p></figcaption></figure>
 
 ## 결과와 주의사항
 

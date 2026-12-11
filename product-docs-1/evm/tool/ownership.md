@@ -18,7 +18,7 @@ description: 온체인 owner()를 읽어 컨트랙트 소유권을 새 주소로
 
 '토큰 컨트랙트' 카드에 토큰 주소를 입력하고 `소유자 읽기`를 누릅니다. 입력란 아래에 온체인이 알려 주는 이름, 심볼, 소수점이 표시되어 주소를 잘못 입력하지 않았는지 확인할 수 있고, 다음 줄에 `현재 소유자: 0x…`가 표시됩니다. 컨트랙트에 `owner()` 메서드가 없으면 읽기 실패 안내가 나옵니다.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>owner() 읽기, 입력란 아래에 토큰 정보와 현재 소유자 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>owner() 읽기, 입력란 아래에 토큰 정보와 현재 소유자 표시</p></figcaption></figure>
 
 현재 지갑이 소유자가 아니면 카드 아래에 '현재 지갑 0x…은(는) 이 컨트랙트의 소유자(0x…)가 아닙니다. 소유권 지갑으로 전환한 뒤 다시 작업하세요'라고 안내되고 두 작업 버튼은 회색으로 유지됩니다.
 
@@ -26,13 +26,13 @@ description: 온체인 owner()를 읽어 컨트랙트 소유권을 새 주소로
 
 '소유권 이전' 카드에 새 소유자 주소를 입력하고 `소유권 이전`을 누른 뒤 지갑에서 확인합니다. 거래 상태는 시뮬레이션 중, 서명 대기, 확인 완료 순으로 진행됩니다. 예시 그림에서는 컨트랙트 소유자가 아닌 지갑을 연결해 버튼이 회색이며, 소유자 지갑으로 바꾸면 클릭할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>새 소유자 주소 입력 후 이전 제출</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>새 소유자 주소 입력 후 이전 제출</p></figcaption></figure>
 
 ### 3. 소유권 포기
 
 '소유권 포기' 카드는 먼저 결과를 설명합니다. 포기 전에 마케팅 지갑과 배당이 입금되는지 확인하고, 수수료는 '설정 임계값'까지 누적되어야 자동 교환되므로 거래량이 적거나 유동성이 작거나 소각이 과다하면 오랫동안 도달하지 못할 수 있고, 포기 후에는 임계값을 낮출 수 없습니다. `소유권 포기는 되돌릴 수 없으며 복구할 수 없음을 이해했습니다`를 체크한 뒤 빨간 버튼 `소유권 포기`를 누릅니다(역시 소유자 지갑만 가능).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>체크 후에만 포기 제출 가능</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>체크 후에만 포기 제출 가능</p></figcaption></figure>
 
 ## 결과와 주의사항
 

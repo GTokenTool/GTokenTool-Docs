@@ -26,13 +26,13 @@ description: 'LP 토큰을 블랙홀 주소로 보내 유동성을 영구 소각
 * **지갑 작업**: 연결 지갑 사용, 단계마다 한 번 서명;
 * **개인키 작업**: 개인키/니모닉 가져오기, 로컬 서명.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="유동성 소각"><figcaption><p>유동성 소각 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="유동성 소각"><figcaption><p>유동성 소각 페이지</p></figcaption></figure>
 
 ### 2. LP 포지션 찾기 및 선택
 
 지갑 연결 또는 가져온 뒤 '새로고침'을 누르면 '내 유동성'에 보유 풀, LP 잔액, 비율이 나열됩니다. 풀을 확인하고 '선택'을 누릅니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP 포지션"><figcaption><p>빨간 상자: 소각할 LP 포지션 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="LP 포지션"><figcaption><p>빨간 상자: 소각할 LP 포지션 선택</p></figcaption></figure>
 
 ### 3. 소각 수량 입력 및 되돌릴 수 없음 확인
 

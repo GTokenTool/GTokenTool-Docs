@@ -23,13 +23,13 @@ PancakeSwap V2로 졸업했거나 원래 V2 풀에서 거래되는 토큰에 적
 
 이 페이지는 지갑 연결이 필요 없으며 이후 지갑은 개인키 가져오기나 직접 생성으로 추가합니다.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 SWAP(V2) 선택
 
 토큰 컨트랙트 주소를 입력하고 아래에 표시되는 토큰 이름, 심볼, 소수점이 맞는지 확인한 뒤 'DEX 선택'에서 **SWAP(V2)**&#xB97C; 누릅니다.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) 선택, 토큰 주소와 기본 풀 코인 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) 선택, 토큰 주소와 기본 풀 코인 입력</p></figcaption></figure>
 
 ### 3. 기본 풀 코인 선택
 
@@ -50,7 +50,7 @@ PancakeSwap V2로 졸업했거나 원래 V2 풀에서 거래되는 토큰에 적
 
 각 지갑에 최소 0.001 BNB Gas를 남깁니다.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>지갑 관리: 개인키 가져오기 또는 새 지갑 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>지갑 관리: 개인키 가져오기 또는 새 지갑 생성</p></figcaption></figure>
 
 ### 6. 행별로 매도 수량 입력
 
@@ -60,7 +60,7 @@ PancakeSwap V2로 졸업했거나 원래 V2 풀에서 거래되는 토큰에 적
 * 전량 매도하려면 해당 행의 '최대';
 * 모든 행을 채워야 하며 비어 있으면 어느 지갑인지 알려 줍니다.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>지갑 3개에 매도 수량 입력, 서비스 요금은 단계별로 합산</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>지갑 3개에 매도 수량 입력, 서비스 요금은 단계별로 합산</p></figcaption></figure>
 
 ### 7. '원클릭 매도' 클릭
 
@@ -68,7 +68,7 @@ PancakeSwap V2로 졸업했거나 원래 V2 풀에서 거래되는 토큰에 적
 
 성공하면 '상태'가 **온체인 완료**로 표시되고 각 지갑의 승인·매도, 첫 번째 지갑이 지불한 서비스 요금이 나열되며 해시를 눌러 '블록 탐색기'에서 볼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>매도 성공: 승인, 매도, 서비스 요금이 모두 묶여 온체인 처리</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>매도 성공: 승인, 매도, 서비스 요금이 모두 묶여 온체인 처리</p></figcaption></figure>
 
 ## 결과와 주의사항
 

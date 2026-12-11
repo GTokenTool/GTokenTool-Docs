@@ -26,7 +26,7 @@ GTokenTool の Sui トークン管理ページにはミント機能が組み込�
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンを検索または選択
 
@@ -38,7 +38,7 @@ GTokenTool の Sui トークン管理ページにはミント機能が組み込�
 
 トークンを選択したら、上部の「トークンをミント」タブをクリックします。編集エリアに「アドレス,数量」を 1 行ずつ入力するか、「ファイルをアップロード」でインポート。「数量を自動追加」でまとめて補うこともできます。
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
 
 ### 4. 「ミント」をクリックしてウォレットで確認
 

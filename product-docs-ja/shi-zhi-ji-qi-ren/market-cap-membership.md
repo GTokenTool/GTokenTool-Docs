@@ -21,19 +21,19 @@ description: 時価総額メンバーシップ：BNB Chain で開通すると、
 
 [時価総額メンバーシップ](https://www.gtokentool.com/bot?chainId=56) を開き、BNB Chain でウォレットを接続します。ページに「有効期限」と「取引状態」が表示され、ウォレットアドレスには現在のウォレットが自動で入ります。
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>ウォレット接続後に開通するアドレスを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>ウォレット接続後に開通するアドレスを入力</p></figcaption></figure>
 
 ### 2. 開通タイプを選択
 
 「開通タイプ」で月額カードを選択すると、右側の「料金」に今回の費用がコントラクトからリアルタイムで表示されます。
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>開通タイプを選択。価格はリアルタイムで読み取り</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>開通タイプを選択。価格はリアルタイムで読み取り</p></figcaption></figure>
 
 ### 3. 任意：紹介者を入力、または招待リンクを使用
 
 有効な紹介者アドレスを入力すると、開通後にあなたと紹介者がそれぞれ 20% の期間ボーナスを受け取ります。ページ下部の「マイ招待リンク」はウォレット接続後に自動生成され、リンクを送った相手が開くと紹介者アドレスにあなたが自動で入ります。
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>ウォレット接続後に自分の招待リンクを生成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>ウォレット接続後に自分の招待リンクを生成</p></figcaption></figure>
 
 ### 4. 価格を確認して開通
 

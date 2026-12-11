@@ -19,19 +19,19 @@ description: '하나의 주소에서 여러 수신자에게 동시에 토큰 전
 
 [일괄 에어드롭](https://gtokentool.com/sendertoken?chainId=56)을 열고 지갑을 연결해 네트워크를 확인합니다.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>지갑 연결 및 네트워크 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>지갑 연결 및 네트워크 확인</p></figcaption></figure>
 
 ### 2. 에어드롭 대상과 명단 입력
 
 토큰 주소를 비우면 네이티브 코인을 에어드롭하고, ERC-20 주소를 입력하면 총액 기준으로 한 번 승인합니다. 주소와 금액은 CSV/TXT를 업로드하거나 직접 붙여 넣으며 한 줄에 하나씩 입력합니다.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>주소와 금액 입력, 오른쪽에 유효 항목 수 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>주소와 금액 입력, 오른쪽에 유효 항목 수 표시</p></figcaption></figure>
 
 ### 3. 서비스 요금 확인 후 전송
 
 주소가 200개를 넘으면 자동으로 배치가 나뉘고 서비스 요금은 배치 단위로 받습니다. 금액을 확인한 뒤 전송을 누르고 지갑에서 배치별로 승인합니다.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>서비스 요금 확인 후 전송</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>서비스 요금 확인 후 전송</p></figcaption></figure>
 
 ## 결과와 주의사항
 

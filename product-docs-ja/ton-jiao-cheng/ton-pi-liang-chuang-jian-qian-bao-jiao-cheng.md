@@ -23,19 +23,19 @@ description: ブラウザ内で TON V4R2 ウォレットのアドレスと秘密
 
 ウォレット接続は不要で、数量を入力するだけで生成できます。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="ウォレット生成器"><figcaption><p>ウォレット生成器の入口</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="ウォレット生成器"><figcaption><p>ウォレット生成器の入口</p></figcaption></figure>
 
 ### 2. 生成数を入力
 
 「数量を入力」に生成するウォレット数を入力します。500 の上限はなく、数が多いほど時間がかかります。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="生成数を入力"><figcaption><p>入力欄に数量を入力（赤枠）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="生成数を入力"><figcaption><p>入力欄に数量を入力（赤枠）</p></figcaption></figure>
 
 ### 3. 「ウォレットを生成」をクリック
 
 「ウォレットを生成」をクリックすると、「生成中 x / 総数」と進捗バーが表示され、表は 25 個ごとに更新されます。生成中はいつでも「停止」をクリックでき、生成済みのウォレットは残ります。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="生成の進捗"><figcaption><p>赤枠：進捗と「停止」ボタン。下に生成済みウォレット</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="生成の進捗"><figcaption><p>赤枠：進捗と「停止」ボタン。下に生成済みウォレット</p></figcaption></figure>
 
 生成が完了すると、表に各ウォレットのアドレスと秘密鍵（ニーモニック）が一覧表示されます。次に Excel へエクスポートします。
 
@@ -45,7 +45,7 @@ description: ブラウザ内で TON V4R2 ウォレットのアドレスと秘密
 
 次のバッチを生成する場合は、先に現在の分をエクスポートします。新しいバッチは現在の表を置き換え、累積されません。
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Excel にエクスポート"><figcaption><p>赤枠：生成完了後に「Excel にエクスポート」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Excel にエクスポート"><figcaption><p>赤枠：生成完了後に「Excel にエクスポート」</p></figcaption></figure>
 
 ## 結果と注意点
 

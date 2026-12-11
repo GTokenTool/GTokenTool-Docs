@@ -22,7 +22,7 @@ Abra a página de queima do [GTokenTool](https://www.gtokentool.com): [https://s
 
 Clique em conectar carteira no canto superior direito, escolha a Phantom e selecione **Main** (mainnet) no seletor de rede. As imagens abaixo foram feitas na testnet; na operação real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Conectar a carteira e escolher a rede</p></figcaption></figure>
 
 ### 2. Informe o token a queimar
 

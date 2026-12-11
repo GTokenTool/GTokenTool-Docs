@@ -28,7 +28,7 @@ Apri la pagina di creazione: [https://sol.gtokentool.com/zh-CN/Token/createToken
 
 Clicca "Connetti portafoglio", conferma nel portafoglio e scegli il nodo **Main** (mainnet). Gli screenshot qui sotto sono fatti in testnet: per creare davvero il token scegli Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della rete</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della rete</p></figcaption></figure>
 
 ### 2. Scegli la modalità, compila i dati e le impostazioni delle commissioni
 
@@ -38,7 +38,7 @@ Seleziona "Dividendi ai possessori" in "Modalità token", poi compila i dati di 
 Dopo aver scelto "Dividendi ai possessori" la pagina avvisa che questo token funziona solo sull'exchange Raydium V3 e non è supportato dalle altre DApp: valutalo con attenzione.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>Compilazione dei dati di base del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>Compilazione dei dati di base del token</p></figcaption></figure>
 
 **Nome del token**: il nome (per esempio GTOKEN). Accetta caratteri inglesi, cinesi o misti, fino a 32 caratteri.
 
@@ -54,7 +54,7 @@ Dopo aver scelto "Dividendi ai possessori" la pagina avvisa che questo token fun
 
 Passa poi alle impostazioni delle commissioni:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Impostazione dell'aliquota di trasferimento</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>Impostazione dell'aliquota di trasferimento</p></figcaption></figure>
 
 **Aliquota di trasferimento**: la percentuale di commissione applicata a ogni transazione o trasferimento.
 
@@ -66,7 +66,7 @@ Passa poi alle impostazioni delle commissioni:
 
 Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi contatti`" e compila solo i campi che ti servono.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Aggiunta dei contatti</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>Aggiunta dei contatti</p></figcaption></figure>
 
 **Sito web**: l'indirizzo del sito del progetto.
 
@@ -82,7 +82,7 @@ Se vuoi mostrare i canali social del progetto, attiva l'interruttore "`Aggiungi 
 Se non conosci le funzioni avanzate descritte qui sotto, non compilare e non modificare nulla: lascia i valori predefiniti.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Impostazioni avanzate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>Impostazioni avanzate</p></figcaption></figure>
 
 **Delega delle autorità**: affida le autorità del token a un altro indirizzo, che potrà bruciare o trasferire qualsiasi quantità di token.
 
@@ -94,7 +94,7 @@ Se non conosci le funzioni avanzate descritte qui sotto, non compilare e non mod
 
 **Contratto vanity**: se vuoi un indirizzo del contratto con un formato personalizzato, generane uno con la funzione vanity e usalo per creare il token.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Generazione del contratto vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>Generazione del contratto vanity</p></figcaption></figure>
 
 **Autorità**: qui decidi se rinunciare, già in creazione, alle seguenti autorità:
 
@@ -102,7 +102,7 @@ Se non conosci le funzioni avanzate descritte qui sotto, non compilare e non mod
 * **Rinuncia all'autorità di congelamento**: dopo la rinuncia non puoi più congelare i token nei portafogli dei possessori.
 * **Rinuncia all'autorità di mint**: dopo la rinuncia non puoi più creare nuovi token e la supply totale resta fissa. Rinunciare all'autorità di mint di solito rassicura gli investitori.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Impostazione delle autorità</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>Impostazione delle autorità</p></figcaption></figure>
 
 ### 6. Clicca "Confirm" per creare il token
 

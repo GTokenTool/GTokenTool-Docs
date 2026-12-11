@@ -20,19 +20,19 @@ description: 목표 준비금 합계를 입력하면 컨트랙트가 차액만 �
 
 두 `목표 준비금`은 이번에 추가할 수량이 아니라 풀의 **최종 합계**입니다. 입력란 아래의 '현재 …'가 온체인의 기존 준비금입니다. 입력 후 `풀 읽기 및 차액 계산`을 눌러야 아래 '계산 상세'가 새 목표로 갱신됩니다.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>팩토리·통화 선택, 목표 준비금 합계 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>팩토리·통화 선택, 목표 준비금 합계 입력</p></figcaption></figure>
 
 ### 2. 계산 상세 확인
 
 '계산 상세'에서 차액이 확정됩니다: 거래 쌍 주소, 현재 준비금, 목표 준비금, 이번 보충량, 예상 LP, 가격(목표 비율이 현재와 거의 같으면 가격 불변). 차액은 온체인 `calculateTokenAmount`에서 나오며 페이지도 로컬에서 한 번 계산해 대조합니다. 양쪽이 다르면 먼저 확인하고 계속하지 말라는 안내가 나옵니다.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>현재 준비금, 목표 준비금, 이번 보충량 한눈에 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>현재 준비금, 목표 준비금, 이번 보충량 한눈에 확인</p></figcaption></figure>
 
 ### 3. 유동성 복구 실행
 
 '실행' 카드에 양쪽 잔액이 먼저 나오고 부족한 줄은 빨간색으로 표시됩니다. `유동성 복구 실행`을 누르면 진행 순서대로 1단계에서 토큰을 복구 컨트랙트에 승인하고, 반대쪽도 토큰이면 2단계에서 통화를 승인한 뒤 마지막으로 복구 거래를 제출합니다. 네이티브 쪽은 `msg.value`로 지불해 승인이 필요 없습니다.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>잔액 부족은 빨간색으로 표시해 누른 뒤에야 실패하는 일 방지</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>잔액 부족은 빨간색으로 표시해 누른 뒤에야 실패하는 일 방지</p></figcaption></figure>
 
 ## 결과와 주의사항
 

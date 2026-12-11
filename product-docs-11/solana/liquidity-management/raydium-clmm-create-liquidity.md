@@ -22,7 +22,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://
 
 In alto a destra verifica lingua e rete **Solana Mainnet**, poi clicca "Connect" e collega il portafoglio che contiene i token.
 
-<figure><img src="../../.gitbook/assets/liq-08-createpool-clmm.png" alt="CreatePool CLMM vuoto"><figcaption><p>Crea pool di liquidità · Raydium CLMM pool stabile (commissione: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="CreatePool CLMM vuoto"><figcaption><p>Crea pool di liquidità · Raydium CLMM pool stabile (commissione: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Scegli il tipo di pool "CLMM pool stabile"
 

@@ -16,13 +16,13 @@ description: >-
 
 Truy cập trang chính thức của Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock), nhấp `Connect Wallet` ở góc phải trên để kết nối ví.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Trang chọn ví hiện ra, bạn cài Tonkeeper thì chọn Tonkeeper. Nếu cài tiện ích ví khác thì chọn tiện ích bạn đã cài.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Kết nối ví xong, góc phải trên sẽ hiện địa chỉ ví của bạn.
 
@@ -32,11 +32,11 @@ Kết nối ví xong, góc phải trên sẽ hiện địa chỉ ví của bạn
 
 Nhấp `Add lock` ở giữa trang.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Điền thông tin khóa pool/khóa token
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** địa chỉ hợp đồng liên quan đến việc khóa token/khóa pool của bạn.
 

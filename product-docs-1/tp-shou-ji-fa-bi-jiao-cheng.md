@@ -18,17 +18,17 @@ PC가 없을 때는 휴대폰의 TP 지갑이나 OKX Web3 지갑으로 GTokenToo
 
 TP 지갑(또는 OKX Web3 지갑)을 열고 토큰을 발행할 체인으로 전환한 뒤 하단의 '발견(Discover)'을 누릅니다.
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>TP 지갑 열기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>TP 지갑 열기</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>체인 전환 후 발견으로 이동</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618360-y.jpg" alt="" width="297"><figcaption><p>체인 전환 후 발견으로 이동</p></figcaption></figure>
 
 ### 2. 공식 웹사이트 입력 후 지갑 연결
 
 '발견'의 주소창에 플랫폼 공식 웹사이트 [www.gtokentool.com](https://www.gtokentool.com/)을 입력해 접속한 뒤 '지갑 연결'을 누릅니다.
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>GTokenTool 공식 웹사이트 열기</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>GTokenTool 공식 웹사이트 열기</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
 
 ### 3. 토큰 생성 모듈 클릭
 

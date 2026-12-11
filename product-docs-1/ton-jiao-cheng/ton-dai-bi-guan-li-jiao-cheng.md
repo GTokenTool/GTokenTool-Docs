@@ -21,7 +21,7 @@ description: '토큰 정보 확인, 전송, 추가 발행, 소각, 메타데이�
 
 오른쪽 위 '지갑 연결'을 누르고 Tonkeeper를 선택해 확인합니다. 연결 후 지갑이 보유·관리하는 Jetton이 나열됩니다.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="토큰 관리 목록"><figcaption><p>토큰 관리: 목록, 검색, 토큰 열기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="토큰 관리 목록"><figcaption><p>토큰 관리: 목록, 검색, 토큰 열기</p></figcaption></figure>
 
 ### 2. 토큰 찾기
 
@@ -32,7 +32,7 @@ description: '토큰 정보 확인, 전송, 추가 발행, 소각, 메타데이�
 
 상세 페이지에 이름, 심볼, 총 공급량, 보유 주소 수, 소수점, 관리자 주소, 메타데이터 상태가 표시됩니다. 관리자는 '추가 발행', '토큰 편집', '소유권 포기' 입구도 볼 수 있고 오른쪽 '내 지갑'에서 바로 전송할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="토큰 상세 페이지"><figcaption><p>빨간 상자: 추가 발행, 토큰 편집, 소유권 포기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="토큰 상세 페이지"><figcaption><p>빨간 상자: 추가 발행, 토큰 편집, 소유권 포기</p></figcaption></figure>
 
 ### 4. 전송
 

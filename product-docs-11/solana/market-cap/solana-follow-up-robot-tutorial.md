@@ -23,7 +23,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokent
 
 Clicca **Connect** in alto a destra e verifica che la rete sia **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Pagina del bot di vendita follow-up con Connect e Solana Mainnet in alto a destra"><figcaption><p>Entra nella pagina, collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Pagina del bot di vendita follow-up con Connect e Solana Mainnet in alto a destra"><figcaption><p>Entra nella pagina, collega il portafoglio e verifica la rete Solana Mainnet</p></figcaption></figure>
 
 ### 2. Scegli la modalità di monitoraggio e aggiungi i token
 
@@ -31,11 +31,11 @@ In "Token monitorati" scegli la modalità. La pagina seleziona di default "Monit
 
 Se non ci sono ancora token, l'elenco mostra "Nessun token. Aggiungi un indirizzo per creare il primo monitoraggio."
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Token monitorati: uno-a-molti e molti-a-molti, elenco vuoto"><figcaption><p>Scegli "uno-a-molti" o "molti-a-molti" e poi aggiungi i token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Token monitorati: uno-a-molti e molti-a-molti, elenco vuoto"><figcaption><p>Scegli "uno-a-molti" o "molti-a-molti" e poi aggiungi i token</p></figcaption></figure>
 
 Clicca "+ Aggiungi token" e nella finestra "Aggiungi token al monitoraggio" compila il campo con un indirizzo per riga. In fondo alla finestra vedi il numero di indirizzi dopo la rimozione dei duplicati. Puoi cliccare "Svuota" e riscrivere, oppure "Conferma" per aggiungere.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Finestra Aggiungi token al monitoraggio"><figcaption><p>Un indirizzo per riga, poi conferma per aggiungere</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Finestra Aggiungi token al monitoraggio"><figcaption><p>Un indirizzo per riga, poi conferma per aggiungere</p></figcaption></figure>
 
 ### 3. Imposta le regole di vendita
 
@@ -43,13 +43,13 @@ Nelle regole di vendita il routing del pool è attualmente RAYDIUM CLMM, contras
 
 "Filtra per dimensione dell'acquisto" e "Svuota tutto e passa al follow-up" si attivano se servono. Attivando il filtro puoi indicare "Importo USDC minimo" e "Quantità di token minima"; se lasci vuoto non c'è limite. Attivando lo svuotamento puoi indicare una "Soglia USDC": quando viene raggiunta, il bot vende subito tutto una volta e poi continua a seguire gli acquisti successivi. Senza filtri, segue ogni acquisto intercettato.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Regole di vendita: RAYDIUM CLMM, token di base USDC"><figcaption><p>Regole di vendita: routing RAYDIUM CLMM, token di base USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Regole di vendita: RAYDIUM CLMM, token di base USDC"><figcaption><p>Regole di vendita: routing RAYDIUM CLMM, token di base USDC</p></figcaption></figure>
 
 ### 4. Imposta la notifica Telegram (facoltativo)
 
 "Notifiche e infrastruttura" è una sezione facoltativa: il monitoraggio funziona anche senza compilarla. Nella pagina della vendita follow-up "Notifica Telegram" è attiva di default. Nel campo "ID del gruppo" inserisci l'ID del tuo gruppo Telegram (il segnaposto dice "Inserisci l'ID del tuo gruppo Telegram"). Per recuperare l'ID e invitare il bot degli avvisi vedi [Impostare avvisi di vendita follow-up](set-up-follow-up-selling-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notifica Telegram e ID del gruppo"><figcaption><p>La notifica Telegram è attiva di default: inserisci l'ID del gruppo nel campo apposito</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notifica Telegram e ID del gruppo"><figcaption><p>La notifica Telegram è attiva di default: inserisci l'ID del gruppo nel campo apposito</p></figcaption></figure>
 
 ### 5. Importa il portafoglio di esecuzione
 
@@ -59,7 +59,7 @@ Prima di ogni utilizzo conviene cliccare "Aggiorna portafogli" per vedere i sald
 
 Con "uno-a-molti" un portafoglio segue tutti i token selezionati. Con "molti-a-molti" il primo portafoglio segue il primo token; le FAQ in pagina richiedono che il numero di portafogli spuntati coincida con quello dei token selezionati, e le note d'uso aggiungono che non può superarlo.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Portafoglio di esecuzione vuoto"><figcaption><p>Importa i portafogli di esecuzione; finché non lo fai l'elenco resta vuoto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Portafoglio di esecuzione vuoto"><figcaption><p>Importa i portafogli di esecuzione; finché non lo fai l'elenco resta vuoto</p></figcaption></figure>
 
 ### 6. Controlla il preavvio e clicca "Avvia i token non monitorati"
 
@@ -67,13 +67,13 @@ In "Avvia monitoraggio" trovi il "Controllo prima dell'avvio". Se qualcosa manca
 
 Finché token e portafogli non sono pronti, "Avvia i token non monitorati" resta disabilitato.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Controllo prima dell'avvio, avvia i token non monitorati, ferma selezionati"><figcaption><p>Dopo il controllo del preavvio, clicca "Avvia i token non monitorati"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Controllo prima dell'avvio, avvia i token non monitorati, ferma selezionati"><figcaption><p>Dopo il controllo del preavvio, clicca "Avvia i token non monitorati"</p></figcaption></figure>
 
 ### 7. Lascia la pagina aperta e controlla il registro
 
 Dopo l'avvio la pagina deve restare aperta. Senza eventi il registro mostra: "Nessun evento. Dopo l'avvio qui compariranno gli acquisti intercettati, l'esito delle vendite e i link alle transazioni." Puoi cancellare la cronologia con "Svuota il registro". Sotto il registro compaiono "Commissione di vendita · 5%" e "Sessione locale · nessuna custodia delle chiavi private".
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Registro vuoto con la commissione di vendita del 5% in fondo"><figcaption><p>Registro di esecuzione: in fondo la commissione del 5% e la nota su sessione locale e chiavi non custodite</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Registro vuoto con la commissione di vendita del 5% in fondo"><figcaption><p>Registro di esecuzione: in fondo la commissione del 5% e la nota su sessione locale e chiavi non custodite</p></figcaption></figure>
 
 Se hai configurato gli avvisi Telegram, nel gruppo arrivano anche i messaggi sulle vendite. L'immagine sotto serve solo a mostrare il formato, non è il risultato di questa operazione.
 

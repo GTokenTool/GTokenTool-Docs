@@ -19,13 +19,13 @@ description: 브라우저에서 여러 개의 새 EVM 지갑(주소 + 개인키)
 
 페이지를 열고 '지갑 일괄 생성' 카드에서 '생성 수량'을 입력합니다. 입력란은 정수만 받고 최소 1개이며, 비우거나 0을 입력하면 빨간 글씨 안내가 나오고 '생성'도 차단됩니다.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>생성 수량 입력, 생성 전에는 '전체 복사'와 '개인키 표 다운로드'가 회색</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>생성 수량 입력, 생성 전에는 '전체 복사'와 '개인키 표 다운로드'가 회색</p></figcaption></figure>
 
 ### 2. 생성 클릭 후 주소와 개인키 확인
 
 '생성'을 누르면 브라우저가 해당 수량만큼 지갑을 로컬에서 생성하고 각 줄에 주소와 개인키, 오른쪽에 '개인키 복사'가 표시됩니다. 개인키는 서버를 거치지 않으므로 생성 속도는 이 기기의 성능에만 달려 있습니다.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>생성 결과: 한 줄에 지갑 하나, 위에는 주소 아래에는 개인키(그림의 개인키는 가림 처리)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>생성 결과: 한 줄에 지갑 하나, 위에는 주소 아래에는 개인키(그림의 개인키는 가림 처리)</p></figcaption></figure>
 
 ### 3. 백업 내보내기
 
@@ -36,11 +36,11 @@ description: 브라우저에서 여러 개의 새 EVM 지갑(주소 + 개인키)
 
 완료하면 복사 또는 다운로드 확인 알림이 표시됩니다. 생성 결과는 현재 페이지에만 존재하므로 새로고침하거나 페이지를 닫으면 목록이 비워집니다. 먼저 내보낸 뒤 다른 일을 하세요.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>'전체 복사' 클릭 후 알림</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>'전체 복사' 클릭 후 알림</p></figcaption></figure>
 
 페이지 하단에도 보안 안내가 있으며, 개인키는 로컬에서만 생성되고 업로드되지 않지만 이 기기에 저장되는 것은 이 기기에 저장되는 것이라는 점을 알려 줍니다.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>페이지 하단 보안 안내</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>페이지 하단 보안 안내</p></figcaption></figure>
 
 ## 결과와 주의사항
 

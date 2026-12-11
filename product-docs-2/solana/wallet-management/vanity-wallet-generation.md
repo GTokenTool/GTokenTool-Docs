@@ -27,7 +27,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https:/
 
 Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Trang tạo địa chỉ vanity"><figcaption><p>Tạo địa chỉ vanity (Base58, 58 ký tự)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Trang tạo địa chỉ vanity"><figcaption><p>Tạo địa chỉ vanity (Base58, 58 ký tự)</p></figcaption></figure>
 
 ### 2. Điền tiền tố, hậu tố và các tùy chọn
 
@@ -35,9 +35,9 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https:/
 * **Phân biệt hoa thường**: mặc định 「Không」; cần khớp chính xác hoa thường thì chuyển sang 「Có」.
 * **Số luồng**: chọn 1 / 4 / 8 / 16, mặc định 1. Máy đủ khỏe có thể tăng để dò nhanh hơn.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Tiền tố và hậu tố"><figcaption><p>Điền tiền tố và hậu tố vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Tiền tố và hậu tố"><figcaption><p>Điền tiền tố và hậu tố vanity</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Bật phân biệt hoa thường"><figcaption><p>Đặt 「Phân biệt hoa thường」thành 「Có」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Bật phân biệt hoa thường"><figcaption><p>Đặt 「Phân biệt hoa thường」thành 「Có」</p></figcaption></figure>
 
 {% hint style="warning" %}
 Đừng dùng những ký tự bị Base58 loại: `0`, `O`, `I`, `l`. Số ký tự tự đặt quá dài có thể rất lâu vẫn không khớp.
@@ -47,7 +47,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https:/
 
 Bấm 「Tạo」, trang hiển thị số lượng đã tạo, tốc độ, độ khó và thời gian dự kiến. Khi khớp, **lưu khóa riêng ngay**, rồi nhập vào Phantom hoặc ví khác. Cần dừng thì bấm 「Dừng」.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Tạo và dừng"><figcaption><p>Số luồng và nút 「Tạo / Dừng」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Tạo và dừng"><figcaption><p>Số luồng và nút 「Tạo / Dừng」</p></figcaption></figure>
 
 {% hint style="danger" %}
 Khóa riêng chính là quyền kiểm soát tài sản. Hãy sao lưu ngoại tuyến, đừng chụp màn hình gửi vào ứng dụng chat; mất là không lấy lại được. Địa chỉ vanity càng nổi bật càng phải giữ kín.

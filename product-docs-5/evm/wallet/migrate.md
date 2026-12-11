@@ -20,7 +20,7 @@ A migração move os tokens e a moeda nativa das carteiras antigas para um ender
 
 Preencha “Chave privada da carteira de origem” com uma chave por linha e “Endereço de destino” com a carteira nova. Endereços copiados da página de saque da Binance, sem `0x`, também podem ser colados.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Informe as chaves privadas de origem e o endereço de destino</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Informe as chaves privadas de origem e o endereço de destino</p></figcaption></figure>
 
 ### 2. Ative o pagamento de Gas por terceiro, se precisar
 
@@ -35,7 +35,7 @@ Se a carteira de origem só tem tokens e não tem moeda nativa para o Gas, ative
 
 Clique em “Varrer ativos” e a página lista tokens, saldos, decimais e taxa de serviço.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Depois da varredura, confira a lista de ativos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Depois da varredura, confira a lista de ativos</p></figcaption></figure>
 
 ### 4. Confira a lista e migre
 

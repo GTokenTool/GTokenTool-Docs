@@ -26,9 +26,9 @@ Mở [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/l
 
 Nếu vào từ lối thanh khoản trong bảng điều khiển token, trang tự điền sẵn địa chỉ token LP của pool hiện tại, có thể bỏ qua bước 2 và làm bước 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Chọn Injected khi kết nối ví</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Chọn cặp giao dịch và phân giải địa chỉ token LP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Chọn cặp giao dịch và phân giải địa chỉ token LP</p></figcaption></figure>
 
 ### 2. Phân giải địa chỉ token LP
 
@@ -44,7 +44,7 @@ Cũng có thể chuyển sang chế độ thủ công, điền trực tiếp đ�
 * **Thời điểm mở khóa**: phải là thời gian tương lai.
 * **Tên khóa**: ghi vào hợp đồng, có thể để trống, ví dụ 「Khóa thanh khoản 2 năm」.
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Chọn cặp, phân giải LP và điền tham số khóa</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Chọn cặp, phân giải LP và điền tham số khóa</p></figcaption></figure>
 
 ### 4. Gửi
 
@@ -52,7 +52,7 @@ Lần đầu khóa cần approve token LP cho hợp đồng khóa; hạn mức a
 
 Nhấp `Xác nhận khóa thanh khoản`, hoàn tất approve và giao dịch khóa trong ví. Thành công thì thấy bản ghi LP trong [Lịch sử khóa của tôi](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Kiểm tra đúng rồi nhấp 「Gửi」, approve và khóa trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Kiểm tra đúng rồi nhấp 「Gửi」, approve và khóa trong ví</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
@@ -61,7 +61,7 @@ Nhấp `Xác nhận khóa thanh khoản`, hoàn tất approve và giao dịch kh
 * Chưa hết hạn có thể `Tăng thời gian khóa` hoặc `Khóa thêm`; hợp đồng không hỗ trợ giảm lượng khóa.
 * Khóa không ảnh hưởng giao dịch; người dùng vẫn mua bán bình thường, chỉ là thanh khoản của pool không rút được trước khi hết hạn.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong 「Lịch sử khóa của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong 「Lịch sử khóa của tôi」</p></figcaption></figure>
 
 ## Câu hỏi thường gặp
 

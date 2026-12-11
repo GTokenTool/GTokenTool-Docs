@@ -14,27 +14,27 @@ description: G TOKEN 公式サイト：https://www.gtokentool.com
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Core チェーンにアクセスしてコードを検証・オープンソース化します。
 
 #### 以下の方法でご自身のコントラクトを入力し、図のパラメータを選択します。
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### オープンソースパラメータパネルのソースコードとコンストラクタ引数をコピーして、ソースコードの該当箇所に入力します。広告を消したい場合は、コントラクトコード最上部のプラットフォーム URL を削除するだけです。
 
 #### 注意：本プラットフォームはコンストラクタ引数なしでオープンソース化できます。ブロックエクスプローラーが自動で生成している場合は空にしてください。
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Optimization は「yes」を選び、最適化を有効にします。`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### 設定が終わったら下部の `Verify and Publish` をクリックすると、オープンソース化が完了します。
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### GTokenTool へのリンク <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -26,13 +26,13 @@ GTokenTool の一括配布ツールには 4 つのモードがあります。**1
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリックします。右側の「本モジュール」で 4 つのモードを切り替えられ、現在は「1 対多」です。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. 送信するトークンを選択
 
 「エアドロップ対象」でトークンをクリックし、送る SUI または特定のトークンを選びます。右側にトークン種別、精度、ウォレット残高が表示されます。
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="エアドロップトークンを選択"><figcaption><p>エアドロップ対象：トークンを選択して残高を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="エアドロップトークンを選択"><figcaption><p>エアドロップ対象：トークンを選択して残高を確認</p></figcaption></figure>
 
 ### 3. 受取アドレスを入力
 
@@ -42,7 +42,7 @@ GTokenTool の一括配布ツールには 4 つのモードがあります。**1
 * **直接貼り付け**：1 行に 1 つ、またはカンマ / スペース区切り。
 * アドレスだけ入力した場合は、右側の「統一金額」でまとめて補えます。
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="受取アドレスを入力"><figcaption><p>受取アドレス：ファイルをアップロード、または 1 行ずつアドレスと金額を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="受取アドレスを入力"><figcaption><p>受取アドレス：ファイルをアップロード、または 1 行ずつアドレスと金額を入力</p></figcaption></figure>
 
 ### 4. 金額を設定
 
@@ -51,13 +51,13 @@ GTokenTool の一括配布ツールには 4 つのモードがあります。**1
 * **統一金額**：すべてのアドレスに同じ数量。
 * **範囲ランダム**：最小 / 最大の間でアドレスごとにランダム生成。
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="金額を設定"><figcaption><p>金額：統一金額または範囲ランダムをすべてに適用</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="金額を設定"><figcaption><p>金額：統一金額または範囲ランダムをすべてに適用</p></figcaption></figure>
 
 ### 5. 送信してウォレットで確認
 
 受取アドレスと金額（数は左側のアドレスと 1 行ずつ対応）を確認し、送信ボタンをクリックしてウォレットで取引を確認します。
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="費用と送信"><figcaption><p>費用エリア：合計とサービス料を確認して送信</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="費用と送信"><figcaption><p>費用エリア：合計とサービス料を確認して送信</p></figcaption></figure>
 
 ## 結果と注意点
 

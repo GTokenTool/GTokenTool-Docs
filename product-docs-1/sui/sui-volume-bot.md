@@ -28,19 +28,19 @@ GTokenTool의 Sui 시가총액 봇은 일괄 지갑으로 설정한 간격마다
 
 페이지에 들어가 오른쪽 위 네트워크가 '메인넷'인지 확인하고 '지갑 연결'을 누릅니다. Sui Wallet(Slush) 사용을 권장합니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 쌍 선택
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="토큰 쌍"><figcaption><p>토큰 쌍: 기초 토큰과 대상 토큰</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="토큰 쌍"><figcaption><p>토큰 쌍: 기초 토큰과 대상 토큰</p></figcaption></figure>
 
 **기초 토큰(가치 코인):**&#xAE30;초 토큰 영역을 클릭하고 팝업에서 SUI, USDC, USDT를 선택합니다.
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="기초 토큰 선택"><figcaption><p>기초 토큰: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="기초 토큰 선택"><figcaption><p>기초 토큰: SUI / USDC / USDT</p></figcaption></figure>
 
 **대상 토큰:**&#xB300;상 토큰 영역을 클릭하고 팝업에 전체 Sui 토큰 유형(`0x…::module::SYMBOL` 형식, 예: `0x0eab…369c::echo::ECHO`)을 입력해 검색 후 선택합니다. 온체인 토큰을 검색하려면 먼저 지갑을 연결해야 합니다.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="대상 토큰 선택"><figcaption><p>대상 토큰: 전체 토큰 유형 입력 후 검색</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="대상 토큰 선택"><figcaption><p>대상 토큰: 전체 토큰 유형 입력 후 검색</p></figcaption></figure>
 
 ### 3. 모드 선택 및 파라미터 설정
 
@@ -48,9 +48,9 @@ GTokenTool의 Sui 시가총액 봇은 일괄 지갑으로 설정한 간격마다
 * **매도(가격 하락):**&#xBAA9;표 가격이 현재 가격보다 낮아야 하며 금액은 매도할 토큰 수량입니다.
 * **거래량 생성:**&#xB9E4;수와 매도를 무작위로 하며 매수/매도 확률, 금액, 최소 임계값을 설정할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="매도 모드 파라미터"><figcaption><p>매도(가격 하락) 모드 파라미터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="매도 모드 파라미터"><figcaption><p>매도(가격 하락) 모드 파라미터</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="거래량 생성 모드 파라미터"><figcaption><p>거래량 생성 모드 파라미터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="거래량 생성 모드 파라미터"><figcaption><p>거래량 생성 모드 파라미터</p></figcaption></figure>
 
 실행 파라미터:
 
@@ -68,13 +68,13 @@ GTokenTool의 Sui 시가총액 봇은 일괄 지갑으로 설정한 간격마다
 * 가져온 뒤 '지갑 새로고침'으로 잔액 갱신, '전체 삭제'로 비우기;
 * 체크한 지갑만 거래에 참여합니다.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="봇 지갑"><figcaption><p>봇 지갑: 가져와 체크한 지갑만 거래 참여</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="봇 지갑"><figcaption><p>봇 지갑: 가져와 체크한 지갑만 거래 참여</p></figcaption></figure>
 
 ### 5. 실행 시작
 
 '시가총액 봇' 탭으로 돌아가 지갑을 체크하고 '시작'을 누르면 실행 로그가 실시간 출력되며 중지하려면 '중지'를 누릅니다. 실행할 때마다 실행 기록이 저장됩니다.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="실행 로그"><figcaption><p>실행 로그: 시작 / 중지, 로그, 현재 가격</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="실행 로그"><figcaption><p>실행 로그: 시작 / 중지, 로그, 현재 가격</p></figcaption></figure>
 
 ## 결과와 주의사항
 

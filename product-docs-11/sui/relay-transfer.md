@@ -27,7 +27,7 @@ Trasferimento intermedio: [https://sui.gtokentool.com/zh-CN/batchTool/batchTrans
 
 In alto a destra controlla che la rete sia "Mainnet"; puoi anche arrivare qui dal pannello "Questo modulo". La pagina procede in tre passi: "Genera → Ricontrolla → Trasferisci".
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Scegli origine e token
 
@@ -43,7 +43,7 @@ In alto a destra controlla che la rete sia "Mainnet"; puoi anche arrivare qui da
 
 Inserisci l'indirizzo finale (quello che riceve il SUI rimasto): la pagina mostra la stima.
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Impostazioni e stima del trasferimento"><figcaption><p>Impostazioni: origine, importo, passaggi, destinazione e stima</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Impostazioni e stima del trasferimento"><figcaption><p>Impostazioni: origine, importo, passaggi, destinazione e stima</p></figcaption></figure>
 
 * **Commissione**: calcolata su indirizzi intermedi e passaggi;
 * **Gas detratto**: il gas effettivamente consumato on-chain;

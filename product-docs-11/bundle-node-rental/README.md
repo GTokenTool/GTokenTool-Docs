@@ -1,5 +1,4 @@
 ---
-icon: server
 ---
 
 # Bundle / noleggio nodi

@@ -23,31 +23,31 @@ Questa guida segue l'ordine della pagina di creazione e spiega passo per passo c
 
 Apri la pagina di creazione: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), clicca "Connetti portafoglio" e scegli il nodo **Main** (mainnet). Gli screenshot qui sotto sono fatti in testnet: per creare davvero l'NFT scegli Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Clic su "Connetti portafoglio" e scelta della rete</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Clic su "Connetti portafoglio" e scelta della rete</p></figcaption></figure>
 
 Dopo il clic si apre la finestra di scelta del portafoglio: seleziona Phantom e conferma la connessione nel portafoglio. Dentro deve esserci abbastanza SOL per la commissione di servizio di 0.05 SOL, il rent dell'account, le commissioni di rete e le altre voci; l'importo preciso è quello mostrato in pagina prima dell'invio.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Scelta del portafoglio Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Scelta del portafoglio Phantom</p></figcaption></figure>
 
 A connessione riuscita, in alto a destra compare l'indirizzo del tuo portafoglio.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>L'indirizzo del portafoglio in alto a destra</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>L'indirizzo del portafoglio in alto a destra</p></figcaption></figure>
 
 ### 2. Scegli la modalità NFT
 
 Apri il menu "Modalità token" e seleziona "NFT": la pagina passa ai campi dedicati.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Scelta della modalità NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Scelta della modalità NFT</p></figcaption></figure>
 
 ### 3. Carica l'immagine dell'NFT
 
 Clicca sull'area del logo e scegli l'immagine da usare come NFT. La pagina consiglia 1000×1000 pixel, con formati png, jpg e gif. Se il caricamento non funziona, cambia rete e riprova. A caricamento riuscito, immagine e nome del file compaiono nell'area di upload.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Caricamento dell'immagine dell'NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Caricamento dell'immagine dell'NFT</p></figcaption></figure>
 
 ### 4. Compila i dati dell'NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Compilazione dei dati dell'NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Compilazione dei dati dell'NFT</p></figcaption></figure>
 
 **Nome dell'NFT**: il nome, fino a 32 caratteri.
 
@@ -59,7 +59,7 @@ Clicca sull'area del logo e scegli l'immagine da usare come NFT. La pagina consi
 
 Sono tutti facoltativi: puoi lasciare vuoto quello che non ti serve.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Compilazione dei campi facoltativi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Compilazione dei campi facoltativi</p></figcaption></figure>
 
 **Sito web**: l'indirizzo del sito del progetto.
 
@@ -75,7 +75,7 @@ Sono tutti facoltativi: puoi lasciare vuoto quello che non ti serve.
 
 Attivando l'interruttore "Opzioni avanzate" decidi se rinunciare, già in creazione, alle seguenti autorità:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Opzioni avanzate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Opzioni avanzate</p></figcaption></figure>
 
 **Rinuncia all'autorità di aggiornamento**: dopo la rinuncia non puoi più modificare i metadati dell'NFT (nome, simbolo, immagine e così via).
 

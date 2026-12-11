@@ -28,23 +28,23 @@ description: Hướng dẫn thêm và rút pool trên giao diện chính thức 
 
 1. Mở [https://raydium.io/liquidity-pools/](https://raydium.io/liquidity-pools/) (hoặc lối thanh khoản trong điều hướng trang chính thức), kết nối ví. Có thể nhấp phần cài đặt ở góc phải trên để đổi ngôn ngữ:
 
-<figure><img src="../../.gitbook/assets/image (327).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-settings-language.png" alt=""><figcaption></figcaption></figure>
 
 2. Chọn tạo → AMM chuẩn / CPMM (thanh khoản tập trung thì chọn CLMM, thao tác phức tạp hơn).
 
-<figure><img src="../../.gitbook/assets/image (317).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-pools-page.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (318).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Điền số lượng token, số lượng báo giá, thời điểm mở bán và giá khởi điểm → khởi tạo và xác nhận trong ví.
 
-<figure><img src="../../.gitbook/assets/image (319).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-initial-liquidity.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time.png" alt=""><figcaption></figcaption></figure>
 
 Về thời điểm mở bán, Raydium thường hiển thị đối chiếu giữa UTC và múi giờ địa phương:
 
-<figure><img src="../../.gitbook/assets/image (321).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium-v3-start-time-calendar.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (322).png" alt=""><figcaption></figcaption></figure>
 

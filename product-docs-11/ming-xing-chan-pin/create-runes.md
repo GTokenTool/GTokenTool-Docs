@@ -29,15 +29,15 @@ Ci sono due modi di partecipare: alla **pre-vendita standard** può partecipare 
 
 Apri [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) e connetti il portafoglio in alto a destra. La rete in cima alla pagina è quella usata per il deploy: cambiando rete cambiano anche la commissione di servizio e le funzioni disponibili.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Compila i parametri della pre-vendita</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Compila i parametri della pre-vendita</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Scegli la pre-vendita Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Scegli la pre-vendita Binance AI</p></figcaption></figure>
 
 ### 2. Compila i parametri della pre-vendita
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Inserisci indirizzo del token, prezzo unitario, quantità per quota e indirizzo di incasso</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Inserisci indirizzo del token, prezzo unitario, quantità per quota e indirizzo di incasso</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Pre-vendita standard o Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Pre-vendita standard o Binance AI</p></figcaption></figure>
 
 Con BNB Chain come esempio, compila:
 
@@ -53,7 +53,7 @@ Attivando «Avanzate: tetto totale di coniazione e limite per indirizzo» puoi i
 * **Tetto totale (quote)**: quante quote si possono coniare in tutto.
 * **Limite per indirizzo (quote)**: quante quote può coniare al massimo ogni indirizzo, per evitare che uno solo le prenda tutte.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Imposta tetto totale e limite per indirizzo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Imposta tetto totale e limite per indirizzo</p></figcaption></figure>
 
 ### 4. Controlla i costi e crea
 
@@ -65,7 +65,7 @@ In fondo alla pagina vedi:
 
 Se tutto torna, tocca `Conferma creazione` e paga commissione e gas dal portafoglio. A deploy completato la coniazione è subito aperta.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Controlla la commissione di deploy, invia e conferma nel portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Controlla la commissione di deploy, invia e conferma nel portafoglio</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 
@@ -73,11 +73,11 @@ Se tutto torna, tocca `Conferma creazione` e paga commissione e gas dal portafog
 * In [Le mie pre-vendite](https://www.gtokentool.com/createInscription/list?chainId=56) vedi i progressi di vendita e puoi `Chiudere la coniazione` o `Aprire la coniazione` quando vuoi. Da chiusa non accetta nuove quote; i token già distribuiti non cambiano.
 * Tutti i progetti compaiono in [Elenco pre-vendite](https://www.gtokentool.com/fwlist), dove si cerca per indirizzo del token.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Gestisci lo stato della coniazione in «Le mie pre-vendite»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Gestisci lo stato della coniazione in «Le mie pre-vendite»</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Elenco pre-vendite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Elenco pre-vendite</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>La pagina di dettaglio che vede l'utente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>La pagina di dettaglio che vede l'utente</p></figcaption></figure>
 
 ## Domande frequenti
 

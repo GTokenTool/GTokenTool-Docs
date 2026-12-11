@@ -19,19 +19,19 @@ Công cụ chuyển khoản hàng loạt dành cho nhà phát triển và dự �
 
 Mở [Airdrop hàng loạt](https://gtokentool.com/sendertoken?chainId=56), kết nối ví và xác nhận mạng.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Kết nối ví và xác nhận mạng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Kết nối ví và xác nhận mạng</p></figcaption></figure>
 
 ### 2. Điền đối tượng và danh sách airdrop
 
 Để trống địa chỉ token là gửi coin gốc; điền địa chỉ ERC-20 sẽ approve tổng một lần trước. Địa chỉ và số tiền có thể upload CSV/TXT hoặc dán trực tiếp, mỗi dòng một bản ghi.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Điền địa chỉ và số tiền, bên phải hiển thị số dòng hợp lệ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Điền địa chỉ và số tiền, bên phải hiển thị số dòng hợp lệ</p></figcaption></figure>
 
 ### 3. Kiểm tra phí dịch vụ và gửi
 
 Trên 200 địa chỉ sẽ tự chia lô, phí dịch vụ thu theo lô; kiểm tra số tiền rồi nhấp gửi và xác nhận từng lô trong ví.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Kiểm tra phí dịch vụ rồi gửi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Kiểm tra phí dịch vụ rồi gửi</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

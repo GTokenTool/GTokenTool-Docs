@@ -22,7 +22,7 @@ description: ロゴ設定、流動性追加、ロック、時価総額運用、�
 
 * ウォレットによっては自動で表示されません。カスタムトークンの追加から手動で追加してください。
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. 発行後にソースコードを公開・検証するには？
 
@@ -60,7 +60,7 @@ description: ロゴ設定、流動性追加、ロック、時価総額運用、�
 * **データ連携：**PancakeSwap や Trust ウォレットなどは、CMC・CG のデータを取り込んで表示します。
 * アイコンの設定はグループ管理者 [@xuxugege](https://t.me/xuxugege) までご連絡ください。
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. トークンに価格が表示されないのはなぜですか？
 

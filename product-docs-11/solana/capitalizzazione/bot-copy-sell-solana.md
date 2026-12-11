@@ -1,5 +1,4 @@
 ---
-icon: crosshairs
 ---
 
 # Bot copy-sell Solana

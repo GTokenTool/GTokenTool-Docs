@@ -18,19 +18,19 @@ description: 複数のウォレットにある BNB や BEP20 トークンを指�
 
 [一括回収](https://gtokentool.com/collection?chainId=56) を開きます。トークンアドレスを空欄にするとネイティブトークンを回収します。「回収先」に目標アドレスを、「各ウォレットからいくら送るか」を空欄にすると、ガス代を残して全額を送ります。
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>トークンアドレス、回収先、各ウォレットの数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>トークンアドレス、回収先、各ウォレットの数量</p></figcaption></figure>
 
 ### 2. 送金元ウォレットをインポート
 
 1 行に 1 ウォレットの秘密鍵、またはカンマ/スペース区切りで入力します。秘密鍵はページのメモリ内でローカル署名にのみ使われ、アップロードや保存は行いません。インポート後、認識されたウォレットと残高が一覧表示されます。
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>インポート後に認識されたウォレットと残高を表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>インポート後に認識されたウォレットと残高を表示</p></figcaption></figure>
 
 ### 3. 回収を開始し、ウォレットで確認
 
 回収先とウォレット数を確認して「回収を開始」をクリックします。各ウォレットが自分のガス代を支払い、残高不足のウォレットは理由とともにスキップされます。
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>確認して回収を開始</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>確認して回収を開始</p></figcaption></figure>
 
 ## 結果と注意点
 

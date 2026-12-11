@@ -1,5 +1,4 @@
 ---
-icon: boxes-stacked
 ---
 
 # Bundle Jito

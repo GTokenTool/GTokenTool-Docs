@@ -23,31 +23,31 @@ O recurso é o mesmo de [Criar NFT Solana](mint-nft.md), que tem vídeo de demon
 
 Abra a página de emissão em [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), clique em “Conectar carteira” e escolha **Main** (mainnet) no seletor de rede. As imagens abaixo foram feitas na testnet; na criação real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Clicar em conectar carteira e escolher a rede</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Clicar em conectar carteira e escolher a rede</p></figcaption></figure>
 
 Ao clicar em “Conectar carteira”, abre uma janela para escolher a carteira. Selecione a Phantom e confirme a conexão nela. A carteira precisa ter SOL suficiente para a taxa de 0.05 SOL e para aluguel de conta, taxa de rede e outras despesas; o valor exato aparece na página antes de enviar.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Escolher a Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Escolher a Phantom</p></figcaption></figure>
 
 Quando a conexão dá certo, o endereço da carteira aparece no canto superior direito.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Endereço da carteira no canto superior direito</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>Endereço da carteira no canto superior direito</p></figcaption></figure>
 
 ### 2. Escolha o modo NFT
 
 Abra a lista “Modo de token” e escolha “NFT”. A página passa a mostrar os campos de NFT.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Escolher o modo NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Escolher o modo NFT</p></figcaption></figure>
 
 ### 3. Envie a imagem do NFT
 
 Clique na área do logo e escolha a imagem que será o NFT. A página recomenda 1000×1000 pixels e aceita png, jpg e gif. Se o upload não funcionar, troque de rede e tente de novo. Quando o envio termina, a imagem e o nome do arquivo aparecem na área de upload.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Enviar a imagem do NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Enviar a imagem do NFT</p></figcaption></figure>
 
 ### 4. Preencha as informações do NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Preencher as informações do NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Preencher as informações do NFT</p></figcaption></figure>
 
 **Nome do NFT**: o nome, com até 32 caracteres.
 
@@ -59,7 +59,7 @@ Clique na área do logo e escolha a imagem que será o NFT. A página recomenda 
 
 Tudo aqui é opcional; o que não for usado pode ficar em branco:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Preencher os dados opcionais</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Preencher os dados opcionais</p></figcaption></figure>
 
 **Site**: link do site do projeto.
 
@@ -75,7 +75,7 @@ Tudo aqui é opcional; o que não for usado pode ficar em branco:
 
 Com a chave “Opções avançadas” ligada, você decide se abre mão destas autoridades na criação:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Opções avançadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Opções avançadas</p></figcaption></figure>
 
 **Renunciar à autoridade de atualização**: depois disso não dá mais para alterar os metadados do NFT (nome, símbolo, imagem etc.).
 

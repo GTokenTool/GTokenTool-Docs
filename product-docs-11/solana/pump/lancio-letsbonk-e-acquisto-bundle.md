@@ -1,5 +1,4 @@
 ---
-icon: rocket
 ---
 
 # Lancio Letsbonk e acquisto bundle

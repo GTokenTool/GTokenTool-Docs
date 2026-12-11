@@ -23,7 +23,7 @@ GTokenTool の**中継送金**（プラットフォームのサイドバーで�
 
 支払いウォレットは「ウォレット」または「秘密鍵」から選べます。接続またはインポート後に「更新」をクリックできます。
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="支払いソース"><figcaption><p>支払いソース：ウォレットまたは秘密鍵。右側は送金経路</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="支払いソース"><figcaption><p>支払いソース：ウォレットまたは秘密鍵。右側は送金経路</p></figcaption></figure>
 
 ### 2. 送金数量、回数、最終受取アドレスを入力
 
@@ -33,13 +33,13 @@ GTokenTool の**中継送金**（プラットフォームのサイドバーで�
 
 下に推定損失 GAS、推定サービス料、推定着金額が表示されます。推定着金額が十分か確認してください（少なすぎると失敗する場合があります）。
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="送金パラメータ"><figcaption><p>送金数量、最終受取ウォレット、送金回数</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="送金パラメータ"><figcaption><p>送金数量、最終受取ウォレット、送金回数</p></figcaption></figure>
 
 ### 3. Jito チップと取引ロールバックを設定（任意）
 
 チップはデフォルト 0.0001、高速 0.0003、極速 0.0008、またはカスタム。「取引ロールバック」はデフォルトでオフです。オンにすると失敗時に Gas はかかりませんが、より高い Jito バンドルチップ（ページでは実測約 0.0008 SOL 以上）が必要で、通常はオフを推奨します。
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="詳細設定"><figcaption><p>取引ロールバックとチップ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="詳細設定"><figcaption><p>取引ロールバックとチップ</p></figcaption></figure>
 
 ### 4. 中継ウォレットを生成し、必ずニーモニックを保存
 
@@ -49,15 +49,15 @@ GTokenTool の**中継送金**（プラットフォームのサイドバーで�
 生成後すぐに中継ウォレットのニーモニックをダウンロード / オフライン保存してください。ニーモニックは秘密鍵と同じです。保存せずに送金を続け、途中で中断すると資金が中継アドレスに滞留し、回復が難しくなる場合があります。「既存のニーモニックがありますか？タスクを復元」で中断後に続行することもできます。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="中継ウォレットの生成"><figcaption><p>中継ウォレットを生成。「タスクを復元」で中断した送金を続行</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="中継ウォレットの生成"><figcaption><p>中継ウォレットを生成。「タスクを復元」で中断した送金を続行</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="中断タスクの復元"><figcaption><p>中断タスクの復元：12/24 単語を貼り付け</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="中断タスクの復元"><figcaption><p>中断タスクの復元：12/24 単語を貼り付け</p></figcaption></figure>
 
 ### 5. 経路を確認して送金を開始
 
 経路の例：起点 → N 個の中継アドレス → 終点。ニーモニックを保存済みで受取アドレスに誤りがないことを再確認し、送金を開始してウォレットで署名します。費用行：**0.0001 SOL / アドレス**。
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="送金経路と費用見積もり"><figcaption><p>送金経路と費用見積もり</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="送金経路と費用見積もり"><figcaption><p>送金経路と費用見積もり</p></figcaption></figure>
 
 {% hint style="info" %}
 このツールはローカルで動作します。中継のニーモニックはオフラインで保存してください。プラットフォームが代わりに保管することはありません。

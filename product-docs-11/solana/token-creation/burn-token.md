@@ -22,7 +22,7 @@ Apri la pagina di burn di [GTokenTool](https://www.gtokentool.com): [https://sol
 
 Clicca in alto a destra per collegare il portafoglio, scegli Phantom e seleziona il nodo **Main** (mainnet). Gli screenshot qui sotto sono fatti in testnet: per operare davvero scegli Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Connessione del portafoglio e scelta della rete</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Connessione del portafoglio e scelta della rete</p></figcaption></figure>
 
 ### 2. Inserisci il token da bruciare
 

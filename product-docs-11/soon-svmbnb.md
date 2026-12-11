@@ -1,5 +1,4 @@
 ---
-icon: cc-visa
 ---
 
 # Soon svmBNB

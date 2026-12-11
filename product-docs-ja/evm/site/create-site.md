@@ -22,7 +22,7 @@ description: 公式サイトの作成：プロジェクト情報を入力し、�
 
 公開ページを開いてウォレットを接続します。右上にウォレットアドレスが表示されると、「帰属ウォレット」にこのアドレスが入り、以降の保存と公開はすべてこのウォレットで署名します。
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>左に情報を入力し、右にリアルタイムプレビュー</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>左に情報を入力し、右にリアルタイムプレビュー</p></figcaption></figure>
 
 ### 2. プロジェクト情報を入力
 
@@ -32,7 +32,7 @@ description: 公式サイトの作成：プロジェクト情報を入力し、�
 
 「テンプレート」で 1 つ選び、「テーマ」で配色を選びます。右側の品質チェックリストがテンプレート、コピー、プロジェクト名、コンプライアンス、SEO を同時に確認します。
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 テンプレート、3 テーマ。クリックで切り替え</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 テンプレート、3 テーマ。クリックで切り替え</p></figcaption></figure>
 
 ### 4. コピー、SEO、連絡先を微調整
 
@@ -44,7 +44,7 @@ description: 公式サイトの作成：プロジェクト情報を入力し、�
 
 「公式サイトを公開」（または先に「下書きを保存」）をクリックし、ウォレットで署名します。品質チェックがすべて合格してから公開することをおすすめします。公開後のアドレスは `{接頭辞}.gtokensite.com` です。
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>サブドメイン、カスタムドメイン、公開ボタン</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>サブドメイン、カスタムドメイン、公開ボタン</p></figcaption></figure>
 
 ## 結果と注意点
 

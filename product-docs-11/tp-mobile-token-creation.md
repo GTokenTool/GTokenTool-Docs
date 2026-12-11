@@ -1,6 +1,5 @@
 ---
 description: Creare un token in TokenPocket (mobile)
-icon: mobile-screen
 ---
 
 # Creare un token in TokenPocket (mobile)

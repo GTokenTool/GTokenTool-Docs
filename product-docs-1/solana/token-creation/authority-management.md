@@ -32,13 +32,13 @@ GTokenTool에서 발행하고 로고를 업로드한 토큰은 이 세 권한을
 
 지갑을 연결하고 네트워크 노드에서 **Main**(메인넷)을 선택합니다.
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>지갑 연결 및 메인넷 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>지갑 연결 및 메인넷 선택</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 로드
 
 '토큰 주소'에 토큰 주소를 입력해 로드합니다. 페이지에 토큰 정보(이름, 토큰 표준, 총 공급량)가 표시되고 아래 '권한 제어' 영역에 동결 권한 포기, 추가 발행 권한 포기, 업데이트 권한 포기 세 항목이 나열됩니다.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>토큰 정보 입력 및 로드</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>토큰 정보 입력 및 로드</p></figcaption></figure>
 
 ### 3. 해당 권한 보유 여부 확인
 
@@ -48,7 +48,7 @@ GTokenTool에서 발행하고 로고를 업로드한 토큰은 이 세 권한을
 
 어떤 권한이 '포기됨'으로 표시되면 현재 지갑에 그 권한이 없어 조작할 수 없습니다. 본인이 보유한 권한만 조작할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>포기된 상태</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>포기된 상태</p></figcaption></figure>
 
 ### 4. 포기할 권한 선택 및 확인
 

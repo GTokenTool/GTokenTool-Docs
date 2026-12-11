@@ -28,7 +28,7 @@ GTokenTool の一括回収ツールは、**複数のウォレット**にある S
 
 右上で **Solana Mainnet** を選択し、必要に応じて「Connect」をクリックしてウォレットを接続します。
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="一括回収ページ上部"><figcaption><p>一括回収：受取設定とウォレット一覧</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="一括回収ページ上部"><figcaption><p>一括回収：受取設定とウォレット一覧</p></figcaption></figure>
 
 ### 2. 受取アドレスと回収トークンを入力
 
@@ -42,15 +42,15 @@ GTokenTool の一括回収ツールは、**複数のウォレット**にある S
 * **ローカルウォレットアシスタント**：本機に保存済みのウォレットを使う
 * **手動インポート**：秘密鍵を貼り付けまたはアップロード（1 行に 1 つ）
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="ウォレットインポートメニュー"><figcaption><p>ウォレットインポートの入口</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="ウォレットインポートメニュー"><figcaption><p>ウォレットインポートの入口</p></figcaption></figure>
 
 初回の手動インポート時には安全説明が表示されます。秘密鍵はローカル署名にのみ使われ、プラットフォームには保存されません。Web3 環境には依然としてリスクがあるため、専用の少額ウォレットを使い、公式サイトへアクセスしていることを確認してください。
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="インポート時の安全注意"><figcaption><p>インポート前の安全注意</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="インポート時の安全注意"><figcaption><p>インポート前の安全注意</p></figcaption></figure>
 
 インポートダイアログで秘密鍵を貼り付けるかファイルをアップロードし、ローカルウォレットアシスタントへ同時保存するか選んでから、インポートを確定します。
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="手動インポートのダイアログ"><figcaption><p>ウォレットの手動インポート</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="手動インポートのダイアログ"><figcaption><p>ウォレットの手動インポート</p></figcaption></figure>
 
 インポート後、一覧にアドレス、SOL 残高などが表示されます。「更新」で残高を更新し、削除で不要なウォレットを外せます。
 
@@ -62,9 +62,9 @@ GTokenTool の一括回収ツールは、**複数のウォレット**にある S
 * **回収数量**：各ウォレットから固定数量を送金
 * **残高を保持**：各ウォレットに指定数量を残し、残りを送金
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="回収方式：全額送信"><figcaption><p>回収方式：全額送信</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="回収方式：全額送信"><figcaption><p>回収方式：全額送信</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="回収方式：数量指定または残高保持"><figcaption><p>回収方式：回収数量 / 残高を保持（費用 0.0005 SOL / アドレス）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="回収方式：数量指定または残高保持"><figcaption><p>回収方式：回収数量 / 残高を保持（費用 0.0005 SOL / アドレス）</p></figcaption></figure>
 
 ### 5. ウォレットを選択して回収を実行
 

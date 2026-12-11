@@ -26,9 +26,9 @@ Raydium 입구 [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](https:/
 
 왼쪽 내비게이션이 Raydium, 오른쪽 사이드바가 '이 모듈 · Raydium 전용', 'DEX 선택'이 Raydium AMM인지 확인합니다. 오른쪽 위 **Connect**를 누르고 네트워크가 **Solana Mainnet**, 언어가 한국어인지 확인합니다. 이 글의 스크린샷은 모두 지갑 미연결 빈 상태입니다.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Raydium 입구로 시가총액 관리 진입, 기본 DEX Raydium AMM"><figcaption><p>Raydium 입구의 페이지 제목은 여전히 시가총액 관리, 기본 DEX는 Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Raydium 입구로 시가총액 관리 진입, 기본 DEX Raydium AMM"><figcaption><p>Raydium 입구의 페이지 제목은 여전히 시가총액 관리, 기본 DEX는 Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="토큰 쌍, DEX 선택 기본 Raydium AMM"><figcaption><p>Jup 입구와 같은 토큰 쌍 영역, 기본 DEX만 Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="토큰 쌍, DEX 선택 기본 Raydium AMM"><figcaption><p>Jup 입구와 같은 토큰 쌍 영역, 기본 DEX만 Raydium AMM</p></figcaption></figure>
 
 페이지에는 RaydiumV2, RaydiumV3 또는 별도 '풀 유형' 컨트롤이 없습니다. Raydium 계열에서 풀을 바꾸려면 'DEX 선택'에서 Raydium AMM, Raydium CPMM, Raydium CLMM을 선택하세요. 전체 11개 목록과 페이지 설명의 'Raydium Auto'와 드롭다운 불일치는 [시가총액 봇 튜토리얼](jup-volume-bot.md)을 참고하세요.
 
@@ -40,7 +40,7 @@ Raydium 입구 [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](https:/
 
 '실행 로그'의 버튼도 '시작', '중지', '로그 비우기', '유동성 풀 조회'이며 오른쪽에 '요금: 0.001 SOL'이 표시됩니다. '시작' 후 페이지를 열어 두고 끝낼 때 '중지'를 누릅니다. 이 글에는 실행 결과 스크린샷이 없고 '유동성 풀 조회'나 '전량 매도'도 누르지 않았습니다.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="실행 로그: 시작, 중지, 요금 0.001 SOL"><figcaption><p>Raydium 입구의 실행 로그는 Jup 입구와 같고 요금은 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="실행 로그: 시작, 중지, 요금 0.001 SOL"><figcaption><p>Raydium 입구의 실행 로그는 Jup 입구와 같고 요금은 0.001 SOL</p></figcaption></figure>
 
 ## 결과와 주의사항
 

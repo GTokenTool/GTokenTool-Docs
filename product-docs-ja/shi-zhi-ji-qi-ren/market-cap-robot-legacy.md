@@ -32,7 +32,7 @@ description: 時価総額ボット（旧版）：旧インターフェースと�
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>パブリックチェーンを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>パブリックチェーンを選択</p></figcaption></figure>
 
 ### 2. 基本設定
 
@@ -60,7 +60,7 @@ description: 時価総額ボット（旧版）：旧インターフェースと�
 
 ウォレット同時取引を使う場合は、先に「`承認`」をクリックし、次に「`一括購入`」をクリックします。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>価格押し上げモードのパラメータ設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>価格押し上げモードのパラメータ設定</p></figcaption></figure>
 
 #### 価格押し下げモード：
 
@@ -74,7 +74,7 @@ description: 時価総額ボット（旧版）：旧インターフェースと�
 
 ウォレット同時取引を使う場合は、先に「`承認`」をクリックし、次に「`一括売却`」をクリックします。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>価格押し下げモードのパラメータ設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>価格押し下げモードのパラメータ設定</p></figcaption></figure>
 
 #### 出来高生成モード：
 
@@ -89,7 +89,7 @@ description: 時価総額ボット（旧版）：旧インターフェースと�
 * **ウォレットの使い方：**&#x9806;序、ランダム
 * **gasLimit**_**gasPrice**_**ウォレット同時取引：**&#x8907;数ウォレットで同時に売買（<mark style="color:purple;">出来高生成モードは非対応</mark>）。実行回数を設定できます（デフォルト 1 回）
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>出来高生成モードのパラメータ設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>出来高生成モードのパラメータ設定</p></figcaption></figure>
 
 #### 高値売り・安値買いモード：
 
@@ -103,7 +103,7 @@ description: 時価総額ボット（旧版）：旧インターフェースと�
 * **ウォレットの使い方：**&#x9806;序、ランダム
 * **gasLimit**_**gasPrice**_**ウォレット同時取引：**&#x8907;数ウォレットで同時に売買（<mark style="color:purple;">高値売り・安値買いモードは非対応</mark>）。実行回数を設定できます（デフォルト 1 回）
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>高値売り・安値買いモードのパラメータ設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>高値売り・安値買いモードのパラメータ設定</p></figcaption></figure>
 
 ### 4. ウォレットをインポート
 

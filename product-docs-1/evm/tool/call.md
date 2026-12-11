@@ -18,19 +18,19 @@ description: 컨트랙트 주소와 ABI를 붙여 임의 컨트랙트 메서드�
 
 '컨트랙트와 ABI' 카드에 주소와 ABI를 입력하고 `ABI 분석`을 누릅니다. 성공하면 아래에 `읽기 메서드 X개 · 쓰기 메서드 Y개`가 표시되며, 분석한 컨트랙트는 브라우저의 '저장된 컨트랙트' 드롭다운에 저장되어 다음에 바로 선택할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>ABI를 붙여 읽기 / 쓰기 메서드 수 분석</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>ABI를 붙여 읽기 / 쓰기 메서드 수 분석</p></figcaption></figure>
 
 ### 2. 호출할 메서드 선택
 
 '메서드 선택' 카드는 읽기 전용과 쓰기로 두 그룹을 나누며 버튼에 전체 시그니처가 표시됩니다. 예: `balanceOf(address)`, `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>읽기와 쓰기 메서드를 두 그룹으로 나열</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>읽기와 쓰기 메서드를 두 그룹으로 나열</p></figcaption></figure>
 
 ### 3. 파라미터 입력 후 읽기
 
 읽기 메서드를 선택한 뒤 필드 안내에 따라 파라미터를 입력(배열은 쉼표로 구분)하고 `읽기`를 누릅니다. 결과는 '실행 결과' 카드에 표시됩니다: `총 1회: 성공 1 · 실패 0`과 그 아래에 회차, 상태, 반환값이 나옵니다.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>balanceOf 읽기 후 원시 uint256 값 반환</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>balanceOf 읽기 후 원시 uint256 값 반환</p></figcaption></figure>
 
 반환값은 온체인 원시값으로 소수점 변환이 없습니다. ERC-20 잔액은 직접 `10^decimals`로 나눠야 하며, 위 그림의 값을 10^18로 나눈 것이 토큰 수량입니다.
 
@@ -38,7 +38,7 @@ description: 컨트랙트 주소와 ABI를 붙여 임의 컨트랙트 메서드�
 
 쓰기 메서드를 선택하면 '호출 방식' 카드가 추가됩니다. `호출 횟수`는 1이면 단일 호출이고 최대 50회, `라운드 간격(밀리초)`은 0이면 이전 라운드 종료 후 즉시 시작하며 최대 60000밀리초입니다. 서명 방식은 `연결된 지갑(건별 확인)` 또는 `로컬 개인키(건별 확인 없음)` 중 하나를 선택합니다.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>쓰기 메서드는 횟수, 간격, 서명 방식 설정 가능</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>쓰기 메서드는 횟수, 간격, 서명 방식 설정 가능</p></figcaption></figure>
 
 쓰기 전에 `정적 호출(Gas 없음)`을 눌러 한 번 실행해 반환값이나 구체적인 실패 원인을 확인할 수 있습니다. 문제가 없으면 `거래 전송` 또는 `거래 N회 반복`을 누릅니다. 반복 중 `중지`를 눌러도 이후 라운드에만 영향을 주며 이미 발송된 거래는 취소할 수 없습니다.
 

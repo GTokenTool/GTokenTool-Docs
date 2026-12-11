@@ -18,19 +18,19 @@ A **ferramenta de coleta em lote do GTokenTool** junta, com um clique, os ativos
 
 Abra a [coleta em lote](https://gtokentool.com/collection?chainId=56). Com o endereço do token em branco, a coleta é da moeda nativa; informe o endereço de destino em “Coletar para”. Em “Quanto transferir de cada carteira”, deixar em branco significa transferir tudo, preservando o suficiente para o Gas.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Endereço do token, destino da coleta e quantidade por carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Endereço do token, destino da coleta e quantidade por carteira</p></figcaption></figure>
 
 ### 2. Importe as carteiras de origem
 
 Uma chave privada por linha, ou separadas por vírgula/espaço. A chave privada é usada só na memória da página, para assinar localmente: não é enviada nem gravada em disco. Depois da importação, a página lista as carteiras reconhecidas e os saldos.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>Depois de importar, as carteiras reconhecidas e os saldos aparecem</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Depois de importar, as carteiras reconhecidas e os saldos aparecem</p></figcaption></figure>
 
 ### 3. Inicie a coleta e confirme na carteira
 
 Confira o endereço de destino e o número de carteiras e clique em “Iniciar coleta”; cada carteira paga o próprio Gas, e as que estiverem sem saldo são puladas com a explicação do motivo.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Confira e inicie a coleta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Confira e inicie a coleta</p></figcaption></figure>
 
 ## Resultado e cuidados
 

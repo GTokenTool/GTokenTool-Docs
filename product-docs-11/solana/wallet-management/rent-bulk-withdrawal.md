@@ -31,7 +31,7 @@ Apri: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](http
 
 Verifica di essere sulla scheda "Importa portafogli in blocco": il titolo resta "Chiudi conti e recupera SOL" e il sottotitolo parla di chiudere i conti inutilizzati in blocco e riprendere il rent.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Modulo di recupero rent in blocco"><figcaption><p>Importa portafogli in blocco: commissione, importazione e chiusura di tutti i conti</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Modulo di recupero rent in blocco"><figcaption><p>Importa portafogli in blocco: commissione, importazione e chiusura di tutti i conti</p></figcaption></figure>
 
 Puoi arrivare qui anche cambiando scheda dalla pagina [Recuperare il rent](rent-withdrawal.md).
 
@@ -39,7 +39,7 @@ Puoi arrivare qui anche cambiando scheda dalla pagina [Recuperare il rent](rent-
 
 Clicca "Importa portafoglio" e scegli "Assistente wallet locale" o "Importazione manuale". Con l'importazione manuale incolli le chiavi private una per riga o carichi un file; i duplicati vengono eliminati. Puoi spuntare "Salva anche nell'assistente wallet locale".
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Finestra di importazione in blocco"><figcaption><p>Finestra di importazione (una chiave privata per riga)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Finestra di importazione in blocco"><figcaption><p>Finestra di importazione (una chiave privata per riga)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Le chiavi private servono solo per firmare in locale. Dopo aver usato funzioni che le coinvolgono è meglio cambiare portafoglio; non trascurare la sicurezza per comodità.
@@ -61,7 +61,7 @@ Con "Indirizzo di ricezione" puoi far arrivare i SOL recuperati su un indirizzo 
 
 Controllati il riepilogo (numero totale di conti, SOL ritirabili, quantità selezionata e così via), clicca "Recupera" e firma. Alla fine clicca "Aggiorna portafogli" per verificare lo stato.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Elenco portafogli in blocco"><figcaption><p>Elenco portafogli: indirizzo, numero di conti, SOL ritirabili e stato</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Elenco portafogli in blocco"><figcaption><p>Elenco portafogli: indirizzo, numero di conti, SOL ritirabili e stato</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Chiudere un conto non vuoto brucia token/NFT, senza possibilità di annullare.

@@ -28,7 +28,7 @@ GTokenTool TON 사이트에서 토큰 이름, 심볼, 소수점, 초기 민팅 �
 
 팝업에서 **Wallets**를 선택하고 **Tonkeeper**를 고른 뒤 지갑에서 연결을 확인합니다.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>오른쪽 위 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>오른쪽 위 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 토큰 정보 입력
 
@@ -44,7 +44,7 @@ GTokenTool TON 사이트에서 토큰 이름, 심볼, 소수점, 초기 민팅 �
 
 **소개:** 선택, 한 줄 프로젝트 소개.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt="토큰 정보 입력"><figcaption><p>토큰 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt="토큰 정보 입력"><figcaption><p>토큰 정보 입력</p></figcaption></figure>
 
 ### 3. 요금 확인 후 배포
 
@@ -52,7 +52,7 @@ GTokenTool TON 사이트에서 토큰 이름, 심볼, 소수점, 초기 민팅 �
 
 정보가 맞으면 '배포'를 눌러 Tonkeeper에서 거래를 확인하고 요금을 지불한 뒤 온체인 반영을 기다립니다. (지갑 팝업 제목이 Keeper로 표시될 수 있으며 같은 지갑입니다. 미연결 시 버튼은 '지갑 연결'이고 연결 후 '배포'로 바뀝니다.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt="지갑에서 거래 확인"><figcaption><p>지갑에서 거래 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt="지갑에서 거래 확인"><figcaption><p>지갑에서 거래 확인</p></figcaption></figure>
 
 ### 4. 배포 완료 후
 

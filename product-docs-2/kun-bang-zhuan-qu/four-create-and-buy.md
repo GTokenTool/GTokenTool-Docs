@@ -32,7 +32,7 @@ Vào `https://www.gtokentool.com/bundle`, xác nhận mạng ở góc phải tr�
 
 Khu vực Four chỉ dùng trên mạng chính BNB Chain; nếu đầu trang hiện nhắc 「chỉ BNB Chain」thì chuyển mạng trước.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Khu vực Four: tạo token Four.meme và cho nhiều ví mua đầu cùng khối</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Khu vực Four: tạo token Four.meme và cho nhiều ví mua đầu cùng khối</p></figcaption></figure>
 
 ### 2. Điền thông tin token và upload logo
 
@@ -44,7 +44,7 @@ Trong 「Thông tin token」điền:
 * **Mô tả**: một câu giới thiệu coin.
 * **Website / X / Telegram**: không bắt buộc, điền sẽ ghi vào tham số tạo.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Điền thông tin token, upload logo, liên kết xã hội không bắt buộc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Điền thông tin token, upload logo, liên kết xã hội không bắt buộc</p></figcaption></figure>
 
 ### 3. Chọn coin bể gốc
 
@@ -52,7 +52,7 @@ Trong 「Thông tin token」điền:
 
 Bên phải hiển thị tổng quyên góp, mức đầu tiên và bậc giá của bể này; tham số khác nhau theo bể, lấy theo hiển thị trên trang.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Chọn coin bể gốc, bên phải hiển thị tổng quyên góp và bậc giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Chọn coin bể gốc, bên phải hiển thị tổng quyên góp và bậc giá</p></figcaption></figure>
 
 ### 4. Đặt thuế (tùy chọn)
 
@@ -65,7 +65,7 @@ Không bật thuế là token chuẩn, mua bán không trừ thuế. Cần token
 
 Trang hiển thị thời gian thực 「Tổng hiện tại x%」; chỉ khi bằng 100% mới gửi được.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Bật thuế thì tổng bốn phần phải bằng 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Bật thuế thì tổng bốn phần phải bằng 100%</p></figcaption></figure>
 
 ### 5. Nhập hoặc tạo ví
 
@@ -81,7 +81,7 @@ Lưu ý:
 * Mỗi ví để dư khoảng 0.001 BNB làm Gas mua;
 * Khóa riêng chỉ ký cục bộ, không tải lên, không ghi ra đĩa; xong nên thay ví.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Quản lý ví: nhập khóa riêng hoặc tạo ví mới</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Quản lý ví: nhập khóa riêng hoặc tạo ví mới</p></figcaption></figure>
 
 ### 6. Đặt số tiền mua từng ví
 
@@ -89,7 +89,7 @@ Lưu ý:
 
 Trang tổng hợp 「Tổng mua」và phí dịch vụ. Ví dụ 3 ví sẽ phát **5 lệnh**: tạo + phí dịch vụ + 3 lệnh mua.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>Tạo 3 ví, điền số tiền mua từng dòng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Tạo 3 ví, điền số tiền mua từng dòng</p></figcaption></figure>
 
 ### 7. Nhấp 「Tạo và mua đầu」
 
@@ -104,9 +104,9 @@ Xác nhận phí dịch vụ và tổng mua đúng rồi nhấp 「Tạo và mua
 
 Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token** vừa tạo, có thể sao chép hoặc nhấp 「Đến bot vốn hóa」để tiếp tục với địa chỉ này.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Xác nhận phí dịch vụ và tổng mua, nhấp tạo và mua đầu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Xác nhận phí dịch vụ và tổng mua, nhấp tạo và mua đầu</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Tạo thành công: hiển thị địa chỉ token và các bước đã xong</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Tạo thành công: hiển thị địa chỉ token và các bước đã xong</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

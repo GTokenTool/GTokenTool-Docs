@@ -23,13 +23,13 @@ Snapshot thường dùng để chia airdrop, xác định quyền bỏ phiếu h
 
 Mở trang [Snapshot token](https://sol.gtokentool.com/zh-CN/Token/Snapshot), chọn nút mạng **Main** (mainnet). Tính năng này không cần kết nối ví.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Mở trang snapshot token và chọn mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Mở trang snapshot token và chọn mainnet</p></figcaption></figure>
 
 ### 2. Nhập địa chỉ token
 
 Dán địa chỉ token cần snapshot vào ô "Địa chỉ token". Nhận diện xong, phía dưới sẽ hiện tên và biểu tượng của token, hãy xác nhận đúng là token bạn cần tra.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Nhập địa chỉ token để hiện thông tin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Nhập địa chỉ token để hiện thông tin</p></figcaption></figure>
 
 ### 3. Đặt điều kiện lọc rồi nhấp "Snapshot ngay"
 

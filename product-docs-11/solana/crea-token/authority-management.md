@@ -1,6 +1,5 @@
 ---
 description: Revoking the authorities to update, freeze and mint Solana tokens
-icon: lock
 ---
 
 # Gestione autorità Solana (mint, freeze, revoke)

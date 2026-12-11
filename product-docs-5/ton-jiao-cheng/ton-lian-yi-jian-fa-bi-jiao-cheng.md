@@ -28,7 +28,7 @@ Abra a página de emissão [https://ton.gtokentool.com/create](https://ton.gtoke
 
 Na janela, escolha **Wallets** e depois **Tonkeeper**; volte à carteira para confirmar a conexão.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Clique em «Conectar carteira» no canto superior direito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Clique em «Conectar carteira» no canto superior direito</p></figcaption></figure>
 
 ### 2. Preencha os dados do token
 
@@ -44,7 +44,7 @@ Na janela, escolha **Wallets** e depois **Tonkeeper**; volte à carteira para co
 
 **Descrição:** opcional, uma frase sobre o projeto.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Preencha os dados do token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Preencha os dados do token</p></figcaption></figure>
 
 ### 3. Confira as taxas e implante
 
@@ -52,7 +52,7 @@ O «Detalhamento de taxas», no rodapé da página, mostra a taxa de serviço da
 
 Confira tudo e clique em «Implantar», confirmando a transação e o pagamento na Tonkeeper até a inclusão on-chain. (O título da janela da carteira pode aparecer como Keeper — é a mesma carteira. Enquanto a carteira não estiver conectada, o botão mostra «Conectar carteira» e só vira «Implantar» depois da conexão.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Confirme a transação na carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Confirme a transação na carteira</p></figcaption></figure>
 
 ### 4. Depois da implantação
 

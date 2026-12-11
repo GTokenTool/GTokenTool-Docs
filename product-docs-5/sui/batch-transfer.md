@@ -26,13 +26,13 @@ Envio em lote: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token](
 
 Confirme no canto superior direito que a rede é a «Mainnet» e clique em «Conectar carteira». Em «Este módulo», à direita, dá para alternar entre os quatro modos; o atual é «Um para muitos».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Escolha o token a enviar
 
 Em «Token do airdrop», clique na moeda e escolha SUI ou o token específico; à direita aparecem o tipo do token, os decimais e o saldo da carteira.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Escolha do token do airdrop"><figcaption><p>Token do airdrop: escolha a moeda e confira o saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Escolha do token do airdrop"><figcaption><p>Token do airdrop: escolha a moeda e confira o saldo</p></figcaption></figure>
 
 ### 3. Preencha os endereços de destino
 
@@ -42,7 +42,7 @@ Em «Endereços de destino», preencha endereço e valor linha por linha (`ender
 * **Colar direto:** um por linha ou separados por vírgula/espaço;
 * se você preencher só os endereços, use «Valor uniforme» à direita para completar tudo de uma vez.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Preenchimento dos endereços de destino"><figcaption><p>Endereços de destino: envie um arquivo ou preencha endereço e valor por linha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Preenchimento dos endereços de destino"><figcaption><p>Endereços de destino: envie um arquivo ou preencha endereço e valor por linha</p></figcaption></figure>
 
 ### 4. Defina o valor
 
@@ -51,13 +51,13 @@ Na área «Valor», escolha «Valor uniforme» ou «Aleatório no intervalo», d
 * **Valor uniforme:** todos os endereços recebem a mesma quantidade;
 * **Aleatório no intervalo:** cada endereço recebe um valor sorteado entre mínimo e máximo.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Definição do valor"><figcaption><p>Valor: uniforme ou aleatório no intervalo, aplicado a todos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Definição do valor"><figcaption><p>Valor: uniforme ou aleatório no intervalo, aplicado a todos</p></figcaption></figure>
 
 ### 5. Envie e confirme na carteira
 
 Confira endereços e valores (cada linha de valor precisa corresponder à linha do endereço), clique no botão de envio e confirme a transação na carteira.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Taxa e envio"><figcaption><p>Área de taxas: confira o total e a taxa antes de enviar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Taxa e envio"><figcaption><p>Área de taxas: confira o total e a taxa antes de enviar</p></figcaption></figure>
 
 ## Resultado e cuidados
 

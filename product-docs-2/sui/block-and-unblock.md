@@ -26,7 +26,7 @@ Quản lý token: [https://sui.gtokentool.com/zh-CN/Token/management](https://su
 
 Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Tìm hoặc chọn token
 
@@ -42,7 +42,7 @@ Nhấp tab 「Đóng băng tài khoản」, nhập địa chỉ muốn chặn v�
 * **Chặn toàn bộ**: chặn toàn bộ giao dịch của token này trong một lần, phù hợp khi cần cắt lỗ khẩn cấp
 * **Bỏ chặn toàn bộ**: khôi phục giao dịch toàn bộ
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
 
 Kiểm tra địa chỉ rồi nhấp nút tương ứng, xác nhận giao dịch trong cửa sổ ví (phí 1 SUI).
 
@@ -50,7 +50,7 @@ Kiểm tra địa chỉ rồi nhấp nút tương ứng, xác nhận giao dịch
 
 Nhấp tab 「Bỏ đóng băng tài khoản」, nhập địa chỉ cần bỏ chặn, nhấp 「Bỏ chặn」rồi xác nhận trong ví.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
 
 ### 5. Xem kết quả
 

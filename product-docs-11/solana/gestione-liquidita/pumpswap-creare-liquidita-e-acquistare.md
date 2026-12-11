@@ -1,5 +1,4 @@
 ---
-icon: capsules
 ---
 
 # PumpSwap — creare liquidità e acquistare

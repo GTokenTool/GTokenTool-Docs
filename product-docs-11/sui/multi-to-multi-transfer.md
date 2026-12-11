@@ -27,7 +27,7 @@ Trasferimento molti-a-molti: [https://sui.gtokentool.com/zh-CN/batchTool/batchTr
 
 In alto a destra controlla che la rete sia "Mainnet"; puoi anche arrivare qui dal pannello "Questo modulo". La pagina procede in tre passi: "Prepara → Conferma → Invia in blocco".
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Collegamento del portafoglio in alto a destra"><figcaption><p>In alto a destra controlla la Mainnet e clicca "Collega portafoglio"</p></figcaption></figure>
 
 ### 2. Scegli token e modalità di importo
 
@@ -42,9 +42,9 @@ In alto a destra controlla che la rete sia "Mainnet"; puoi anche arrivare qui da
 * **Portafogli di invio (chiavi private)**: una chiave per riga oppure un file; sono accettate solo chiavi private Sui Ed25519;
 * **Indirizzi di ricezione**: uno per riga oppure un file; i duplicati vengono rimossi automaticamente.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Impostazioni molti-a-molti"><figcaption><p>Modalità di importo, portafogli di invio e indirizzi di ricezione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Impostazioni molti-a-molti"><figcaption><p>Modalità di importo, portafogli di invio e indirizzi di ricezione</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Quantità e invio"><figcaption><p>Quantità per destinatario, controllo saldi e mappa invio-ricezione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Quantità e invio"><figcaption><p>Quantità per destinatario, controllo saldi e mappa invio-ricezione</p></figcaption></figure>
 
 ### 4. Imposta la quantità per destinatario
 

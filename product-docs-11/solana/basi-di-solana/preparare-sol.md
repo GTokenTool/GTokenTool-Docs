@@ -1,5 +1,4 @@
 ---
-icon: coins
 ---
 
 # Preparare SOL

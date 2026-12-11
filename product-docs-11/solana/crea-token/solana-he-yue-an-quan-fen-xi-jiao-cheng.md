@@ -1,5 +1,4 @@
 ---
-icon: shield-check
 ---
 
 # Analisi di sicurezza dei contratti Solana

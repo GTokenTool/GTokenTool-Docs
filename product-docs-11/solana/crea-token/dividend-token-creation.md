@@ -1,6 +1,5 @@
 ---
 description: Creare un token con dividendi di holding su Solana
-icon: coins
 ---
 
 # Creare un token con dividendi di holding su Solana

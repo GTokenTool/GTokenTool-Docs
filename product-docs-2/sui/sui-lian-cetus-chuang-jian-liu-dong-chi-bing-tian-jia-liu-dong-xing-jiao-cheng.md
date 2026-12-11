@@ -18,7 +18,7 @@ Lưu ý: Cetus không tạo được pool AMM, chỉ tạo được pool CLMM.
 2. Trong ví có đủ SUI để trả Gas.
 3. Chuẩn bị hai token để tạo thành cặp, và kiểm tra số dư đủ để bơm thanh khoản ban đầu.
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## Các bước thao tác
 
@@ -26,49 +26,49 @@ Lưu ý: Cetus không tạo được pool AMM, chỉ tạo được pool CLMM.
 
 Mở trang chính thức của Cetus: [https://app.cetus.zone/](https://app.cetus.zone/), nhấp nút 「Kết nối ví」ở góc phải trên.
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 Chọn ứng dụng ví bạn đang dùng:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 Kết nối thành công, góc phải trên sẽ hiển thị địa chỉ ví. Nhấp **Earn** → **Pools** ở góc trái trên, hoặc mở thẳng [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Vào trang tạo pool
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Chọn cặp token
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 Sửa cặp token: nhấp vào token muốn đổi để chọn token khác, có thể nhập địa chỉ token để tìm; ví dụ chọn SUI và GToken (token tự phát hành).
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 Chọn xong nhấp continue để sang bước tiếp theo:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Chọn số lượng nạp và đưa token vào pool
 
 Chỉ định số lượng nạp, phần token này sẽ được đưa vào pool khi tạo xong:
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 Nhấp tạo:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 Kiểm tra thông tin pool vừa đặt, chắc chắn đúng rồi nhấp nút:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 Nhấp xong sẽ hiện cửa sổ xác nhận giao dịch của ví:
 
@@ -82,11 +82,11 @@ Xác nhận giao dịch là hoàn tất việc tạo pool và thêm thanh khoả
 
 Quay lại trang ở bước một, nhập địa chỉ token và nhấp 「Tất cả pool」. Giao diện Cetus thường cần khoảng 3 phút để hiển thị pool mới:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Có thể tra thông tin pool vừa tạo:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## Kết quả và lưu ý
 

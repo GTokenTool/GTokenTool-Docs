@@ -1,5 +1,4 @@
 ---
-icon: circle-nodes
 ---
 
 # Solana

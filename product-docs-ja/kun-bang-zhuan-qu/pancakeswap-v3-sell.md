@@ -21,13 +21,13 @@ V3 と V2 の違いは、**同じトークンペアに複数の手数料ティ�
 
 `https://www.gtokentool.com/FourSell?chainId=56` を開き、右上のネットワークが **BNB Chain** であることを確認します。このページはウォレット接続が不要です。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して SWAP(V3) を選択
 
 トークンのコントラクトアドレスを入力し、トークン名、シンボル、精度を確認します。「DEX 選択」で **SWAP(V3)** をクリックします。
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) を選択し、基軸トークンと Fee Tier を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) を選択し、基軸トークンと Fee Tier を選択</p></figcaption></figure>
 
 ### 3. 基軸トークンを選択
 
@@ -56,13 +56,13 @@ V3 と V2 の違いは、**同じトークンペアに複数の手数料ティ�
 
 各ウォレットには最低 0.001 BNB のガス代を残してください。
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>ウォレット管理：秘密鍵のインポートまたは新規生成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>ウォレット管理：秘密鍵のインポートまたは新規生成</p></figcaption></figure>
 
 ### 7. 行ごとに売却数量を入力
 
 「売却数量（シンボル）」列でウォレットごとに数量を入力します。同じ数量なら「すべてに適用」、全量売却ならその行の「最大」を使えます。すべての行に入力してください。
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>3 つのウォレットに売却数量を入力。サービス料は段階制で集計</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>3 つのウォレットに売却数量を入力。サービス料は段階制で集計</p></figcaption></figure>
 
 ### 8. 「ワンクリック売却」をクリック
 
@@ -70,7 +70,7 @@ V3 と V2 の違いは、**同じトークンペアに複数の手数料ティ�
 
 成功すると「状態」が **オンチェーン済み** になり、各ウォレットの承認・売却と、1 つ目のウォレットが支払うサービス料が表示されます。
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>売却成功：承認、売却、サービス料がまとめてオンチェーン済み</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>売却成功：承認、売却、サービス料がまとめてオンチェーン済み</p></figcaption></figure>
 
 ## 結果と注意点
 

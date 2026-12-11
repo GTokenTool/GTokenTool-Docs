@@ -18,25 +18,25 @@ A **ferramenta de snapshot de token do GTokenTool** foi feita para projetos, des
 
 Abra o [snapshot de token](https://gtokentool.com/tool/snapshot?chainId=56), conecte a carteira e informe o endereço do contrato do token; para um snapshot de um bloco histórico, informe também o número do bloco.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Informe o endereço do token; o bloco é opcional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Informe o endereço do token; o bloco é opcional</p></figcaption></figure>
 
 ### 2. Clique em “Consultar”
 
 A consulta lê os endereços com saldo e as quantidades, e o resultado aparece na lista abaixo.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Resultado: endereços com saldo e quantidades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Resultado: endereços com saldo e quantidades</p></figcaption></figure>
 
 ### 3. Filtre a lista
 
 Filtre por quantidade em carteira, por endereço e outros critérios, e tire os endereços que não interessam.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filtre a lista de holders</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Filtre a lista de holders</p></figcaption></figure>
 
 ### 4. Tire o snapshot e exporte
 
 Depois de confirmar a lista, clique em “Snapshot agora” e exporte a planilha para usar no airdrop ou na distribuição de dividendos.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Tire o snapshot e exporte a lista</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Tire o snapshot e exporte a lista</p></figcaption></figure>
 
 ## Resultado e cuidados
 

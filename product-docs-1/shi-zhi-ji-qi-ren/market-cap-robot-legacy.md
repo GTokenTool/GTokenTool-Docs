@@ -32,7 +32,7 @@ description: '시가총액 봇(구버전). 이전 버전의 인터페이스와 �
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>체인 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>체인 선택</p></figcaption></figure>
 
 ### 2. 기본 설정
 
@@ -60,7 +60,7 @@ description: '시가총액 봇(구버전). 이전 버전의 인터페이스와 �
 
 지갑 동시 거래를 쓰려면 먼저 '`승인`'을 누른 뒤 '`원클릭 매수`'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>가격 부양 모드 파라미터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>가격 부양 모드 파라미터</p></figcaption></figure>
 
 #### 가격 하락 모드
 
@@ -74,7 +74,7 @@ description: '시가총액 봇(구버전). 이전 버전의 인터페이스와 �
 
 지갑 동시 거래를 쓰려면 먼저 '`승인`'을 누른 뒤 '`원클릭 매도`'를 누릅니다.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>가격 하락 모드 파라미터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>가격 하락 모드 파라미터</p></figcaption></figure>
 
 #### 거래량 생성 모드
 
@@ -89,7 +89,7 @@ description: '시가총액 봇(구버전). 이전 버전의 인터페이스와 �
 * **지갑 사용 방식:**&#xC21C;차, 무작위
 * **gasLimit / gasPrice / 지갑 동시 거래:**&#xB2E4;중 지갑 동시 매매(<mark style="color:purple;">거래량 생성 모드에서는 지원하지 않음</mark>), 실행 횟수 설정 가능(기본 1회)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>거래량 생성 모드 파라미터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>거래량 생성 모드 파라미터</p></figcaption></figure>
 
 #### 고점 매도·저점 매수 모드
 
@@ -103,7 +103,7 @@ description: '시가총액 봇(구버전). 이전 버전의 인터페이스와 �
 * **지갑 사용 방식:**&#xC21C;차, 무작위
 * **gasLimit / gasPrice / 지갑 동시 거래:**&#xB2E4;중 지갑 동시 매매(<mark style="color:purple;">고점 매도·저점 매수 모드에서는 지원하지 않음</mark>), 실행 횟수 설정 가능(기본 1회)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>고점 매도·저점 매수 모드 파라미터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>고점 매도·저점 매수 모드 파라미터</p></figcaption></figure>
 
 ### 4. 지갑 가져오기
 

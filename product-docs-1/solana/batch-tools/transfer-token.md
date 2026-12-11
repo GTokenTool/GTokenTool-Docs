@@ -27,7 +27,7 @@ GTokenTool의 일괄 전송 도구는 **하나의 지갑**에서 여러 주소�
 
 오른쪽 위에서 **Solana Mainnet**을 선택하고 'Connect'를 눌러 지갑을 연결합니다. 연결에 성공하면 확인 영역에서 잔액 등을 볼 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="일괄 전송 양식"><figcaption><p>일괄 전송 양식(전송 자산 / 수취 주소 / 확인)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="일괄 전송 양식"><figcaption><p>일괄 전송 양식(전송 자산 / 수취 주소 / 확인)</p></figcaption></figure>
 
 ### 2. 전송할 자산 선택
 
@@ -58,9 +58,9 @@ GTokenTool의 일괄 전송 도구는 **하나의 지갑**에서 여러 주소�
 * **통일 금액**: 모든 주소에 같은 수량
 * **범위 무작위**: 최소/최대 사이에서 주소마다 무작위 입력
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="자동 입력 통일 금액"><figcaption><p>금액 자동 입력: 통일 금액</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="자동 입력 통일 금액"><figcaption><p>금액 자동 입력: 통일 금액</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="자동 입력 범위 무작위"><figcaption><p>금액 자동 입력: 범위 무작위</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="자동 입력 범위 무작위"><figcaption><p>금액 자동 입력: 범위 무작위</p></figcaption></figure>
 
 ### 5. 확인 후 거래 전송
 

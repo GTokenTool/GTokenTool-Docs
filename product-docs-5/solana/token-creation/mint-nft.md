@@ -28,13 +28,13 @@ Abra a página de emissão: [https://sol.gtokentool.com/zh-CN/Token/createToken]
 
 Clique em “Conectar carteira”, confirme a conexão na carteira e escolha **Main** (mainnet) no seletor de rede. As imagens abaixo foram feitas na testnet; na criação real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Conectar a carteira e escolher a mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Conectar a carteira e escolher a mainnet</p></figcaption></figure>
 
 ### 2. Escolha o modo NFT e preencha os dados
 
 Em “Modo de token”, escolha “NFT” e a página passa a mostrar os campos de NFT. Envie a imagem e preencha:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Escolher o modo NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Escolher o modo NFT</p></figcaption></figure>
 
 **Nome do NFT**: o nome, com até 32 caracteres.
 
@@ -46,7 +46,7 @@ Em “Modo de token”, escolha “NFT” e a página passa a mostrar os campos 
 
 Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e preencha apenas o que quiser.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
 
 **Site**: link do site do projeto.
 
@@ -60,7 +60,7 @@ Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e pre
 
 Com as opções avançadas abertas, você decide se abre mão destas autoridades na criação:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Configuração de autoridades</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Configuração de autoridades</p></figcaption></figure>
 
 * **Renunciar à autoridade de atualização**: depois disso não dá mais para alterar os metadados do NFT (nome, símbolo, imagem etc.).
 * **Renunciar à autoridade de congelamento**: depois disso não dá mais para congelar os tokens que estão nas carteiras dos holders.
@@ -70,7 +70,7 @@ Com as opções avançadas abertas, você decide se abre mão destas autoridades
 
 Confira tudo e clique em “`Confirm`”. A carteira vai pedir a confirmação da transação: clique em “`Confirm`” nela para pagar a taxa e concluir a criação.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Confirmação na carteira</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Confirmação na carteira</p></figcaption></figure>
 
 ### 6. Veja as informações do NFT
 

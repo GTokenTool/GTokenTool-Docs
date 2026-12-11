@@ -1,6 +1,5 @@
 ---
 description: Guida pratica per far comparire il logo del token in wallet ed explorer
-icon: image
 ---
 
 # Come aggiungere un logo al token

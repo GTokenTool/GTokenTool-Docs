@@ -25,13 +25,13 @@ description: 複数ウォレットで同一ブロック内に pump.fun のポジ
 
 ページタイトルは「複数ウォレットの一括売却」です。**Connect** をクリックしてウォレットを接続し、**Solana Mainnet** を確認します。このページに DEX / プール種別のドロップダウンはありません。上部バーの PUMP / SEL などは固定表示です。
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="複数ウォレット一括売却の未接続ページ全体"><figcaption><p>未接続時のページ全体：トークンアドレス、ウォレット一覧、加速チップ。操作ボタンは Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="複数ウォレット一括売却の未接続ページ全体"><figcaption><p>未接続時のページ全体：トークンアドレス、ウォレット一覧、加速チップ。操作ボタンは Connect</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力
 
 「01 トークンアドレス」で、プレースホルダー「トークンアドレスを選択または入力」に従って売却するトークンを入力します。
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="トークンアドレスの空入力"><figcaption><p>トークンアドレスを選択または入力して売却対象を指定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="トークンアドレスの空入力"><figcaption><p>トークンアドレスを選択または入力して売却対象を指定</p></figcaption></figure>
 
 ### 3. 売却ウォレットをインポート
 
@@ -41,7 +41,7 @@ description: 複数ウォレットで同一ブロック内に pump.fun のポジ
 インポートは公式ページの入口からのみ行い、秘密鍵を他人へ送ったりチャットに貼り付けたりしないでください。インポート後は「ウォレットを更新」で残高を確認してから進めることをおすすめします。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="ウォレット一覧の空状態"><figcaption><p>ウォレット一覧が空のときは「ウォレットをインポート」で追加。更新、すべて削除、送金、回収も利用可能</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="ウォレット一覧の空状態"><figcaption><p>ウォレット一覧が空のときは「ウォレットをインポート」で追加。更新、すべて削除、送金、回収も利用可能</p></figcaption></figure>
 
 ### 4. 費用を確認してチップを設定
 
@@ -55,7 +55,7 @@ description: 複数ウォレットで同一ブロック内に pump.fun のポジ
 
 ページ冒頭の紹介とガイドの「費用負担者」の行には、最初のアドレスがサービス料を支払い、**最後のアドレスが Jito チップを支払う**とも書かれています。これはフォーム内の「チップも最初のウォレットから差し引く」という表現と一致しません。両方の説明を読み、送信前のページの実際の文言を優先してください。
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="費用説明と加速チップ"><figcaption><p>サービス料、チップ、ネットワーク費の説明を確認し、加速チップの段階を選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="費用説明と加速チップ"><figcaption><p>サービス料、チップ、ネットワーク費の説明を確認し、加速チップの段階を選択</p></figcaption></figure>
 
 ## 結果と注意点
 

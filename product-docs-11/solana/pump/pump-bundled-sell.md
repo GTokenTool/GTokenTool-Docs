@@ -25,13 +25,13 @@ Apri: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.co
 
 Il titolo della pagina è "Vendita in blocco da più portafogli". Clicca **Connect** per collegare il portafoglio e verifica **Solana Mainnet**. In questa pagina non c'è il menu DEX / tipo di pool; le voci PUMP / SEL nella barra in alto sono etichette statiche.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Pagina Vendita in blocco da più portafogli non connessa, vista intera"><figcaption><p>Pagina non connessa: indirizzo del token, elenco portafogli e mancia di accelerazione; il pulsante è Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Pagina Vendita in blocco da più portafogli non connessa, vista intera"><figcaption><p>Pagina non connessa: indirizzo del token, elenco portafogli e mancia di accelerazione; il pulsante è Connect</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token
 
 In "01 Indirizzo del token", seguendo il segnaposto "Scegli o inserisci l'indirizzo del token", indica il token da vendere.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Campo indirizzo del token vuoto"><figcaption><p>Scegli o inserisci l'indirizzo del token da vendere</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Campo indirizzo del token vuoto"><figcaption><p>Scegli o inserisci l'indirizzo del token da vendere</p></figcaption></figure>
 
 ### 3. Importa i portafogli che vendono
 
@@ -41,7 +41,7 @@ In "02 Elenco portafogli" clicca "Importa portafoglio". Sono disponibili anche "
 Importa le chiavi private solo dal modulo ufficiale della pagina e non inviarle a nessuno né incollarle in chat. Dopo l'importazione conviene cliccare "Aggiorna portafogli", controllare i saldi e poi proseguire.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Elenco portafogli vuoto"><figcaption><p>Con l'elenco vuoto clicca "Importa portafoglio"; sono disponibili aggiorna, elimina tutto, trasferisci e raccogli</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Elenco portafogli vuoto"><figcaption><p>Con l'elenco vuoto clicca "Importa portafoglio"; sono disponibili aggiorna, elimina tutto, trasferisci e raccogli</p></figcaption></figure>
 
 ### 4. Controlla i costi e imposta la mancia
 
@@ -55,7 +55,7 @@ In "03 Mancia di accelerazione" scegli **standard 0.0001** / **veloce 0.0003** /
 
 La presentazione in testa alla pagina e la riga "Chi paga i costi" della guida aggiungono che il primo indirizzo paga la commissione di servizio e **l'ultimo indirizzo paga la mancia Jito**. Non coincide con la nota del modulo, secondo cui la mancia viene addebitata anch'essa sul primo portafoglio. Leggi entrambe le indicazioni e regolati sul testo effettivamente mostrato in pagina prima di inviare.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Note sui costi e mancia di accelerazione"><figcaption><p>Controlla le note su commissione, mancia e rete e scegli la fascia di mancia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Note sui costi e mancia di accelerazione"><figcaption><p>Controlla le note su commissione, mancia e rete e scegli la fascia di mancia</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

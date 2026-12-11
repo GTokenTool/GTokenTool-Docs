@@ -21,13 +21,13 @@ description: '기존 STON.fi 풀에 유동성 추가, 풀 비율로 반대쪽 �
 
 페이지 [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)을 엽니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="유동성 추가"><figcaption><p>유동성 추가 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="유동성 추가"><figcaption><p>유동성 추가 페이지</p></figcaption></figure>
 
 ### 2. 거래 쌍 선택
 
 '거래 쌍 선택'에서 기초·기준 토큰을 확인하고 해당 STON.fi 풀을 선택합니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="거래 쌍 선택"><figcaption><p>빨간 상자: TON / USD₮ 등 거래 쌍 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="거래 쌍 선택"><figcaption><p>빨간 상자: TON / USD₮ 등 거래 쌍 확인</p></figcaption></figure>
 
 ### 3. 투입 수량 설정
 
@@ -38,19 +38,19 @@ description: '기존 STON.fi 풀에 유동성 추가, 풀 비율로 반대쪽 �
 
 추가 후 LP 지분에 따라 LP 토큰을 받습니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="투입 수량 설정"><figcaption><p>빨간 상자: TON 또는 USD₮ 한쪽에 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="투입 수량 설정"><figcaption><p>빨간 상자: TON 또는 USD₮ 한쪽에 수량 입력</p></figcaption></figure>
 
 ### 4. 거래 미리보기 확인
 
 오른쪽 '거래 미리보기'에 이번 투입 양쪽 수량, 예상 LP, 추가 후 LP 비율, 슬리피지, 서비스 요금, 네트워크 Gas가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="거래 미리보기"><figcaption><p>거래 미리보기: 투입 수량, 예상 LP, 슬리피지, 서비스 요금</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="거래 미리보기"><figcaption><p>거래 미리보기: 투입 수량, 예상 LP, 슬리피지, 서비스 요금</p></figcaption></figure>
 
 ### 5. 유동성 추가
 
 '유동성 추가'를 눌러 지갑에서 거래를 확인합니다. 온체인 반영 후 LP가 지갑으로 들어오고 풀 양쪽 준비금이 함께 늘어납니다.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="유동성 추가 버튼"><figcaption><p>빨간 상자: 지갑 연결 후 '유동성 추가'</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="유동성 추가 버튼"><figcaption><p>빨간 상자: 지갑 연결 후 '유동성 추가'</p></figcaption></figure>
 
 ## 결과와 주의사항
 

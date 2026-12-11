@@ -22,15 +22,15 @@ Il contratto NFT deve essere una collezione emessa dalla piattaforma e non bruci
 
 Apri la pagina di creazione [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), scegli la rete dal menu in alto, clicca "Connetti portafoglio" in alto a destra e scegli **Injected** (portafoglio come estensione del browser, MetaMask per esempio).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli i dividendi NFT + LP e compila i dati di base
 
 In "Scegli il tipo di token" clicca **Dividendi NFT + LP**, poi compila nome, simbolo, decimali, offerta totale e indirizzo del portafoglio marketing.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>Scegli i dividendi NFT + LP e compila i dati di base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>Scegli i dividendi NFT + LP e compila i dati di base</p></figcaption></figure>
 
 ### 3. Compila l'NFT, la coppia di scambio e le impostazioni dei dividendi
 
@@ -41,13 +41,13 @@ In ordine:
 * **Importo minimo di aggiunta alla pool**: la quantità di token della coppia che arriva davvero nel Pair; le aggiunte sotto questa soglia tornano indietro.
 * **Exchange/router, token base e token dei dividendi**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>Compila contratto NFT, importo dei dividendi e coppia di scambio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>Compila contratto NFT, importo dei dividendi e coppia di scambio</p></figcaption></figure>
 
 ### 4. Controlla i costi e fai il deploy
 
 Verifica che la commissione di servizio per questo deploy sia **0.05 BNB**: le commissioni di rete del portafoglio sono a parte. Clicca "Crea token", controlla nel portafoglio rete, commissione della piattaforma e gas, poi conferma e aspetta che la transazione vada on-chain.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
 
 ### 5. Dopo il deploy
 

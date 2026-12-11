@@ -23,13 +23,13 @@ PancakeSwap V2 に卒業済み、またはもともと V2 プールで取引さ�
 
 このページはウォレット接続が不要です。以降のウォレットは秘密鍵のインポートまたは生成で追加します。
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>ワンクリック売却ページ：右上で BNB Chain を確認</p></figcaption></figure>
 
 ### 2. トークンアドレスを入力して SWAP(V2) を選択
 
 トークンのコントラクトアドレスを入力し、下に表示されるトークン名、シンボル、精度が正しいか確認してから、「DEX 選択」で **SWAP(V2)** をクリックします。
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) を選択し、トークンアドレスと基軸トークンを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) を選択し、トークンアドレスと基軸トークンを入力</p></figcaption></figure>
 
 ### 3. 基軸トークンを選択
 
@@ -50,7 +50,7 @@ PancakeSwap V2 に卒業済み、またはもともと V2 プールで取引さ�
 
 各ウォレットには最低 0.001 BNB のガス代を残してください。
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>ウォレット管理：秘密鍵のインポートまたは新規生成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>ウォレット管理：秘密鍵のインポートまたは新規生成</p></figcaption></figure>
 
 ### 6. 行ごとに売却数量を入力
 
@@ -60,7 +60,7 @@ PancakeSwap V2 に卒業済み、またはもともと V2 プールで取引さ�
 * 全量売却する場合はその行の「最大」をクリックします。
 * すべての行に入力が必要です。空欄があると該当行が指摘されます。
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>3 つのウォレットに売却数量を入力。サービス料は段階制で集計</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>3 つのウォレットに売却数量を入力。サービス料は段階制で集計</p></figcaption></figure>
 
 ### 7. 「ワンクリック売却」をクリック
 
@@ -68,7 +68,7 @@ PancakeSwap V2 に卒業済み、またはもともと V2 プールで取引さ�
 
 成功すると「状態」が **オンチェーン済み** になり、各ウォレットの承認・売却と、1 つ目のウォレットが支払うサービス料が表示されます。ハッシュは「ブロックエクスプローラー」から確認できます。
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>売却成功：承認、売却、サービス料がまとめてオンチェーン済み</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>売却成功：承認、売却、サービス料がまとめてオンチェーン済み</p></figcaption></figure>
 
 ## 結果と注意点
 

@@ -20,19 +20,19 @@ description: GoDaddy でドメインを購入し、IDO サイトへ解決しま�
 
 ### 2. 最下部までスクロールし、支払い方法を選択
 
-<figure><img src=".gitbook/assets/image (384).png" alt=""><figcaption><p>支払い方法を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (384).png" alt=""><figcaption><p>支払い方法を選択</p></figcaption></figure>
 
 ### 3. 希望のドメインを選び、カートへ追加
 
-<figure><img src=".gitbook/assets/image (383).png" alt=""><figcaption><p>ドメインを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (383).png" alt=""><figcaption><p>ドメインを選択</p></figcaption></figure>
 
 ### 4. 「続行」をクリックしてカートへ
 
-<figure><img src=".gitbook/assets/image (385).png" alt=""><figcaption><p>カートへ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (385).png" alt=""><figcaption><p>カートへ</p></figcaption></figure>
 
 ### 5. 「支払いの準備ができました」をクリック
 
-<figure><img src=".gitbook/assets/image (388).png" alt=""><figcaption><p>支払い準備</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (388).png" alt=""><figcaption><p>支払い準備</p></figcaption></figure>
 
 ### 6. 支払いを完了
 
@@ -44,15 +44,15 @@ description: GoDaddy でドメインを購入し、IDO サイトへ解決しま�
 
 [マイプロダクトページへ](https://account.godaddy.com/products?go_redirect=disabled)
 
-<figure><img src=".gitbook/assets/image (389).png" alt=""><figcaption><p>マイプロダクト</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (389).png" alt=""><figcaption><p>マイプロダクト</p></figcaption></figure>
 
 ### 2. 購入したドメインを選び、DNS をクリック
 
-<figure><img src=".gitbook/assets/image (390).png" alt=""><figcaption><p>DNS 設定へ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (390).png" alt=""><figcaption><p>DNS 設定へ</p></figcaption></figure>
 
 ### 3. 「新しいレコードを追加」をクリック
 
-<figure><img src=".gitbook/assets/image (391).png" alt=""><figcaption><p>新しいレコードを追加</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (391).png" alt=""><figcaption><p>新しいレコードを追加</p></figcaption></figure>
 
 ### 4. 図に従ってレコードを入力し、保存
 
@@ -60,13 +60,13 @@ description: GoDaddy でドメインを購入し、IDO サイトへ解決しま�
 * 名前：`ido`
 * 値：`dns.gtokentool.com`
 
-<figure><img src=".gitbook/assets/image (393).png" alt=""><figcaption><p>CNAME レコードを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (393).png" alt=""><figcaption><p>CNAME レコードを入力</p></figcaption></figure>
 
 ### 5. IDO コンソールでドメインをバインド
 
 IDO コンソールの「ドメイン設定」を開き、`ido.あなたのドメイン`（例 `ido.example.com`）を入力して確定します。
 
-<figure><img src=".gitbook/assets/image (394).png" alt=""><figcaption><p>コンソールでドメインをバインド</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (394).png" alt=""><figcaption><p>コンソールでドメインをバインド</p></figcaption></figure>
 
 ### 6. 解決の反映を待つ
 

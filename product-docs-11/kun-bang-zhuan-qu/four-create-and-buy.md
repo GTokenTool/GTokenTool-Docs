@@ -32,7 +32,7 @@ Vai su `https://www.gtokentool.com/bundle` e verifica che in alto a destra la re
 
 L'area Four funziona solo sulla mainnet di BNB Chain; se in cima compare l'avviso "solo BNB Chain", cambia prima rete.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Area Four: crea il token su Four.meme e fai il primo acquisto da più portafogli nello stesso blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Area Four: crea il token su Four.meme e fai il primo acquisto da più portafogli nello stesso blocco</p></figcaption></figure>
 
 ### 2. Compila i dati del token e carica il logo
 
@@ -44,7 +44,7 @@ In "Dati del token" compila:
 * **Descrizione**: una frase che presenta il token.
 * **Sito / X / Telegram**: facoltativi, se li compili finiscono nei parametri di creazione.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Compila i dati del token e carica il logo; i link social sono facoltativi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Compila i dati del token e carica il logo; i link social sono facoltativi</p></figcaption></figure>
 
 ### 3. Scegli la moneta di base
 
@@ -52,7 +52,7 @@ In "Dati del token" compila:
 
 A destra compaiono il totale della raccolta, l'importo della prima fascia e la scaletta dei prezzi di quel pool; ogni pool ha parametri diversi, fai riferimento a quanto mostrato in pagina.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Scegli la moneta di base: a destra vedi totale della raccolta e scaletta dei prezzi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Scegli la moneta di base: a destra vedi totale della raccolta e scaletta dei prezzi</p></figcaption></figure>
 
 ### 4. Imposta le imposte (facoltativo)
 
@@ -65,7 +65,7 @@ Senza imposte il token è standard e compravendite non vengono tassate. Se ti se
 
 La pagina mostra in tempo reale "Totale attuale x%": puoi inviare solo quando è 100%.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Con le imposte attive le quattro voci devono sommare 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Con le imposte attive le quattro voci devono sommare 100%</p></figcaption></figure>
 
 ### 5. Importa o genera i portafogli
 
@@ -81,7 +81,7 @@ Da tenere presente:
 * lascia circa 0,001 BNB di gas per l'acquisto su ogni portafoglio;
 * le chiavi private firmano solo in locale, non vengono caricate né salvate su disco; dopo l'uso meglio cambiare portafogli.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Gestione portafogli: importa le chiavi private o genera portafogli nuovi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Gestione portafogli: importa le chiavi private o genera portafogli nuovi</p></figcaption></figure>
 
 ### 6. Imposta l'importo di acquisto di ogni portafoglio
 
@@ -89,7 +89,7 @@ Compila riga per riga la colonna "Importo di acquisto (BNB)". Se l'importo è ug
 
 La pagina somma "Totale acquisti" e commissioni. Con 3 portafogli, per esempio, partiranno **5 transazioni**: creazione + commissione di servizio + 3 acquisti.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>Genera 3 portafogli e compila gli importi di acquisto riga per riga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Genera 3 portafogli e compila gli importi di acquisto riga per riga</p></figcaption></figure>
 
 ### 7. Clicca "Crea e compra subito"
 
@@ -104,9 +104,9 @@ Controllati commissioni e totale acquisti, clicca "Crea e compra subito". La pag
 
 A operazione riuscita sotto compare **l'indirizzo del contratto del token** creato: puoi copiarlo oppure cliccare "Vai al bot capitalizzazione" per continuare con quell'indirizzo.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Controlla commissioni e totale acquisti, poi clicca crea e compra subito</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Controlla commissioni e totale acquisti, poi clicca crea e compra subito</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Creazione riuscita: indirizzo del token e passaggi completati</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Creazione riuscita: indirizzo del token e passaggi completati</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

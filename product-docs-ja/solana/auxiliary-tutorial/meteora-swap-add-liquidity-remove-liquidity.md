@@ -22,19 +22,19 @@ Meteora は Solana の流動性インフラ（動的プール、DLMM など）�
 
 1. Meteora アプリを開きます：[https://app.meteora.ag](https://app.meteora.ag)（プール種別の入口は公式ナビを基準）。Create Pool / プール作成を探します。
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. Create Pool / プール作成を選び、プロジェクトに応じてプール種別（変動プール / ステーブルプールなど。一部の meme オプションは流動性を永久ロックする場合があるため、説明をよく読んでください）を選択します。
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Base（自分のトークン）と Quote（SOL/USDC など）を選び、初期数量を入力して価格を決めます。
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. ウォレットで確認するとプールページへ進み、Deposit / Withdraw / Swap で管理できます。
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### プールの撤去
 

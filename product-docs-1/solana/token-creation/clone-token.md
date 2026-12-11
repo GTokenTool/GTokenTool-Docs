@@ -28,13 +28,13 @@ GTokenTool의 토큰 복제 도구는 기존 Solana 토큰의 파라미터(이�
 
 페이지 오른쪽 위에서 언어를 전환할 수 있습니다. **Main** 네트워크 노드를 선택하고 지갑 연결을 누른 뒤 지갑에서 확인합니다. 아래 그림은 테스트넷으로 설명하지만 실제 작업은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
 
 ### 2. 복제할 토큰 컨트랙트 주소 입력
 
 입력란에 복제할 토큰 컨트랙트 주소를 붙여 넣습니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>토큰 주소 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>토큰 주소 입력</p></figcaption></figure>
 
 컨트랙트 주소를 모르면 제3자 시세 플랫폼이나 온체인에서 찾을 수 있습니다. 자주 쓰는 플랫폼의 주소 위치는 다음과 같습니다.
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 주소를 입력하면 도구가 원본 토큰 정보를 읽어 양식에 자동 입력합니다. 전체 이름, 심볼, 소수점, 총 공급량, 소개, 로고를 포함합니다. 먼저 읽은 결과를 확인해 복제할 토큰이 맞는지 보세요.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>토큰 정보 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>토큰 정보 확인</p></figcaption></figure>
 
 ### 4. 복제 정보와 권한 구성 수정
 
@@ -66,7 +66,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 이어서 권한 구성에서 업데이트·동결·추가 발행 권한을 포기할지 결정합니다. 각 권한의 의미는 일반 발행과 같으며 [Solana 원클릭 발행 튜토리얼](token-creation.md)의 '고급 옵션 설정'을 참고하세요.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>토큰 정보 수정</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>토큰 정보 수정</p></figcaption></figure>
 
 ### 5. 제출하고 복제 완료
 

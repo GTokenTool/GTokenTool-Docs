@@ -20,19 +20,19 @@ O guia tem duas partes: comprar o domínio na GoDaddy e apontar o domínio para 
 
 ### 2. Desça até o fim da página e escolha a forma de pagamento
 
-<figure><img src=".gitbook/assets/image (384).png" alt=""><figcaption><p>Escolher a forma de pagamento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (384).png" alt=""><figcaption><p>Escolher a forma de pagamento</p></figcaption></figure>
 
 ### 3. Escolha o domínio e adicione ao carrinho
 
-<figure><img src=".gitbook/assets/image (383).png" alt=""><figcaption><p>Escolher o domínio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (383).png" alt=""><figcaption><p>Escolher o domínio</p></figcaption></figure>
 
 ### 4. Clique em continuar para ir ao carrinho
 
-<figure><img src=".gitbook/assets/image (385).png" alt=""><figcaption><p>Ir ao carrinho</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (385).png" alt=""><figcaption><p>Ir ao carrinho</p></figcaption></figure>
 
 ### 5. Clique em “estou pronto para pagar”
 
-<figure><img src=".gitbook/assets/image (388).png" alt=""><figcaption><p>Pronto para pagar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (388).png" alt=""><figcaption><p>Pronto para pagar</p></figcaption></figure>
 
 ### 6. Conclua o pagamento
 
@@ -44,15 +44,15 @@ Siga as instruções da página até o fim; o domínio aparece em “meus produt
 
 [Ir para a página meus produtos](https://account.godaddy.com/products?go_redirect=disabled)
 
-<figure><img src=".gitbook/assets/image (389).png" alt=""><figcaption><p>Meus produtos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (389).png" alt=""><figcaption><p>Meus produtos</p></figcaption></figure>
 
 ### 2. Selecione o domínio recém-comprado e clique em DNS
 
-<figure><img src=".gitbook/assets/image (390).png" alt=""><figcaption><p>Entrar nas configurações de DNS</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (390).png" alt=""><figcaption><p>Entrar nas configurações de DNS</p></figcaption></figure>
 
 ### 3. Clique em “adicionar novo registro”
 
-<figure><img src=".gitbook/assets/image (391).png" alt=""><figcaption><p>Adicionar novo registro</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (391).png" alt=""><figcaption><p>Adicionar novo registro</p></figcaption></figure>
 
 ### 4. Preencha o registro como na imagem e salve
 
@@ -60,13 +60,13 @@ Siga as instruções da página até o fim; o domínio aparece em “meus produt
 * Nome: `ido`
 * Valor: `dns.gtokentool.com`
 
-<figure><img src=".gitbook/assets/image (393).png" alt=""><figcaption><p>Preencher o registro CNAME</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (393).png" alt=""><figcaption><p>Preencher o registro CNAME</p></figcaption></figure>
 
 ### 5. Vincule o domínio no console da IDO
 
 Abra “configurações de domínio” no console da IDO, informe `ido.seudominio` (por exemplo `ido.example.com`) e confirme.
 
-<figure><img src=".gitbook/assets/image (394).png" alt=""><figcaption><p>Vincular o domínio no console</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (394).png" alt=""><figcaption><p>Vincular o domínio no console</p></figcaption></figure>
 
 ### 6. Espere a resolução propagar
 

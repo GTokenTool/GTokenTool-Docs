@@ -1,5 +1,4 @@
 ---
-icon: arrows-up-down
 ---
 
 # Vendita e acquisto bundle Pump

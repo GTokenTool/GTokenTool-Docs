@@ -16,13 +16,13 @@ description: >-
 
 Apri il sito di Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock) e clicca `Connect Wallet` in alto a destra per collegare il portafoglio.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Compare la pagina di scelta del portafoglio: se hai installato Tonkeeper scegli Tonkeeper, altrimenti l'estensione che usi.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 A collegamento avvenuto in alto a destra compare l'indirizzo del portafoglio.
 
@@ -32,11 +32,11 @@ A collegamento avvenuto in alto a destra compare l'indirizzo del portafoglio.
 
 Clicca `Add lock` al centro della pagina.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Compila i dati del blocco
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** l'indirizzo del contratto che vuoi bloccare.
 

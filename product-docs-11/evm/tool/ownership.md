@@ -18,7 +18,7 @@ Lo strumento legge prima `owner()` dal contratto, ti mostra chi è il proprietar
 
 Nella scheda "Contratto del token" inserisci l'indirizzo e clicca `Leggi il proprietario`. Sotto il campo compaiono nome, simbolo e decimali dichiarati on-chain, utili per capire che l'indirizzo è giusto; la riga sotto mostra `Proprietario attuale: 0x…`. Se il contratto non ha il metodo `owner()`, la pagina segnala che la lettura è fallita.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Legge owner() e mostra sotto il campo i dati del token e il proprietario attuale</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Legge owner() e mostra sotto il campo i dati del token e il proprietario attuale</p></figcaption></figure>
 
 Se il portafoglio connesso non è il proprietario, sotto la scheda compare "Il portafoglio 0x… non è il proprietario di questo contratto (0x…): passa al portafoglio proprietario per operare" e i due pulsanti restano in grigio.
 
@@ -26,13 +26,13 @@ Se il portafoglio connesso non è il proprietario, sotto la scheda compare "Il p
 
 Nella scheda "Trasferisci la proprietà" inserisci l'indirizzo del nuovo proprietario, clicca `Trasferisci la proprietà` e conferma nel portafoglio. Lo stato passa da simulazione in corso a in attesa di firma fino a confermato. Nello screenshot di esempio il portafoglio connesso non è il proprietario, quindi il pulsante è grigio: passa al portafoglio proprietario e diventa cliccabile.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Inserisci il nuovo proprietario e invia il trasferimento</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Inserisci il nuovo proprietario e invia il trasferimento</p></figcaption></figure>
 
 ### 3. Rinuncia alla proprietà
 
 La scheda "Rinuncia alla proprietà" spiega prima le conseguenze: verifica che portafoglio marketing e dividendi siano già arrivati, che le commissioni si accumulano fino alla "soglia impostata" per essere convertite automaticamente e che con volumi bassi, liquidità ridotta o burn eccessivo la soglia può non essere mai raggiunta, e dopo la rinuncia non potrai più abbassarla. Spunta `Capisco che la rinuncia alla proprietà è irreversibile e non si può annullare` e clicca il pulsante rosso `Rinuncia alla proprietà` (anche questo attivo solo dal portafoglio proprietario).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Bisogna spuntare la conferma prima di inviare la rinuncia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Bisogna spuntare la conferma prima di inviare la rinuncia</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

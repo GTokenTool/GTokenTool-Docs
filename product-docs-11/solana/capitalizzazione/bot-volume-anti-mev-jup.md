@@ -1,5 +1,4 @@
 ---
-icon: robot
 ---
 
 # Bot volume anti-MEV Jup

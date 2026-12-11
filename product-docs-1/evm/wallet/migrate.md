@@ -20,7 +20,7 @@ description: 여러 기존 지갑의 네이티브 코인과 토큰을 새 주소
 
 '원본 지갑 개인키'에 한 줄에 하나씩 입력하고 '대상 주소'에 새 지갑 주소를 입력합니다. 바이낸스 출금 페이지에서 복사한 주소처럼 `0x`가 없어도 바로 붙여 넣을 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>원본 지갑 개인키와 대상 주소 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>원본 지갑 개인키와 대상 주소 입력</p></figcaption></figure>
 
 ### 2. 필요한 경우 Gas 대납 켜기
 
@@ -35,7 +35,7 @@ description: 여러 기존 지갑의 네이티브 코인과 토큰을 새 주소
 
 '자산 스캔'을 누르면 페이지에 토큰, 잔액, 소수점, 서비스 요금이 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>스캔 후 자산 목록 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>스캔 후 자산 목록 확인</p></figcaption></figure>
 
 ### 4. 목록 확인 후 이전
 

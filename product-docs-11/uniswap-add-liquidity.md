@@ -1,6 +1,5 @@
 ---
 description: Aggiungere liquidità a un pool Uniswap V2.
-icon: droplet
 ---
 
 # Aggiungere liquidità su Uniswap

@@ -19,7 +19,7 @@ Apri la pagina: [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com
 
 Non serve collegare il portafoglio: basta indicare la quantità e generare.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Generazione portafogli in blocco"><figcaption><p>Generazione portafogli in blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Generazione portafogli in blocco"><figcaption><p>Generazione portafogli in blocco</p></figcaption></figure>
 
 ### 2. Indica la quantità
 
@@ -29,7 +29,7 @@ In "Numero di portafogli da generare" scrivi quanti portafogli vuoi: nessun limi
 
 Clicca "Genera": le coppie di chiavi vengono create in pagina con numeri casuali locali, sullo stesso percorso secp256k1 di TronWeb, senza essere inviate a un server. Durante la generazione vedi "Generazione… x / totale" e la barra di avanzamento; con numeri alti puoi fermarti quando vuoi con "Stop" e i portafogli già creati restano. Al termine la tabella elenca indirizzo e chiave privata di ogni portafoglio.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Risultato della generazione"><figcaption><p>Risultato (nell'immagine le chiavi private sono mascherate)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Risultato della generazione"><figcaption><p>Risultato (nell'immagine le chiavi private sono mascherate)</p></figcaption></figure>
 
 ### 4. Esporta o copia
 

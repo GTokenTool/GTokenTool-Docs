@@ -25,7 +25,7 @@ description: '각 발신 지갑이 하나의 수신 주소에 대응하는 EVM �
 
 입력란을 벗어나면 자동으로 중복을 제거하고 아래에 '발신 지갑: N개 / 수신 주소: N개'가 표시됩니다. 두 숫자가 같아야 다음 단계로 넘어갈 수 있습니다.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>행별로 개인키와 수신 주소 입력 후 '다음'(그림의 개인키는 가림 처리)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>행별로 개인키와 수신 주소 입력 후 '다음'(그림의 개인키는 가림 처리)</p></figcaption></figure>
 
 ### 2. 금액 모드와 전송 간격 선택
 
@@ -36,7 +36,7 @@ description: '각 발신 지갑이 하나의 수신 주소에 대응하는 EVM �
 
 표에 '발신 지갑 / 잔액 / 수신 주소 / 수량'이 쌍별로 나열되며 잔액이 이체액·서비스 요금·Gas를 감당하지 못하는 쌍은 수량이 빨간색으로 표시되고 아래에 이유가 나옵니다. '잔액' 옆 새로고침 아이콘으로 다시 읽을 수 있습니다.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>확정 페이지: 금액 모드, 전송 간격, 쌍별 확인 표</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>확정 페이지: 금액 모드, 전송 간격, 쌍별 확인 표</p></figcaption></figure>
 
 ### 3. 서비스 요금 확인 후 전송
 
@@ -44,7 +44,7 @@ description: '각 발신 지갑이 하나의 수신 주소에 대응하는 EVM �
 
 전송 시 발신 지갑의 개인키가 로컬에서 서명한 뒤 바로 브로드캐스트되므로 브라우저 지갑에서 건별로 확인할 필요가 없습니다. 중간에 '중지'를 눌러 뒤쪽 쌍만 멈출 수 있고, 실패한 쌍은 개별 재시도하며 결과를 CSV로 내보내 대조할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>지갑 쌍당 서비스 요금이 페이지 하단에 표시, 전송 전 다시 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>지갑 쌍당 서비스 요금이 페이지 하단에 표시, 전송 전 다시 확인</p></figcaption></figure>
 
 ## 결과와 주의사항
 

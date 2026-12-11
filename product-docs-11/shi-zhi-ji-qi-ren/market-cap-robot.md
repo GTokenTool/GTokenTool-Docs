@@ -21,19 +21,19 @@ Il bot gira nella tua scheda del browser e non carica nulla su un server; la ret
 
 Apri [Bot capitalizzazione](https://www.gtokentool.com/bot/robot?chainId=56), scegli la chain dal menu in alto e tocca «Connetti portafoglio» in alto a destra, poi seleziona **Injected** (portafoglio come estensione del browser, per esempio MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Inserisci l'indirizzo del token e scegli la pool
 
 In «1 · Oggetto delle operazioni» incolla l'indirizzo del contratto del token: il pannello legge da solo le pool su cui puoi operare. Il nodo di default è quello della piattaforma (con l'abbonamento i nodi pubblici sono gratuiti); per la pool puoi scegliere «automatica in base alla liquidità» o «manuale».
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Inserisci l'indirizzo del token, scegli nodo e pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Inserisci l'indirizzo del token, scegli nodo e pool</p></figcaption></figure>
 
 ### 3. Scegli la strategia e imposta i parametri
 
 In «2 · Strategia» scegli una modalità: acquisto, vendita, volume, compra sui ribassi e rivendi sui rialzi oppure volume anti-sandwich. Poi imposta l'intervallo di importo per transazione, la pausa tra un ciclo e l'altro e lo slippage; in «Impostazioni avanzate» puoi definire prezzo target e distribuzione sui portafogli.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Scegli la strategia e imposta importo, pause e slippage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Scegli la strategia e imposta importo, pause e slippage</p></figcaption></figure>
 
 ### 4. Prepara i portafogli e avvia
 
@@ -41,9 +41,9 @@ In «3 · Esecuzione» tocca «Gestisci portafogli» per generare o importare i 
 
 Come modalità di esecuzione scegli «Prudente» o «Veloce» e imposta quanti portafogli per ciclo. Al primo giro conviene 1 portafoglio per ciclo con importi piccoli: quando nel log esecuzioni e motivi di errore sono normali, puoi salire.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Portafogli del bot: genera o importa portafogli in blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Portafogli del bot: genera o importa portafogli in blocco</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Imposta modalità di esecuzione e portafogli per ciclo, poi avvia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Imposta modalità di esecuzione e portafogli per ciclo, poi avvia</p></figcaption></figure>
 
 ### 5. Controlla il log e ferma il bot
 

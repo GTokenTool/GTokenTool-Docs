@@ -1,5 +1,4 @@
 ---
-icon: recycle
 ---
 
 # Recuperare il rent Solana

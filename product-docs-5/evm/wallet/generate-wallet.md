@@ -19,13 +19,13 @@ A geração em lote entrega um lote de endereços novos, cada um com chave priva
 
 Abra a página e preencha “Quantidade a gerar” no cartão “Gerar carteiras em lote”. O campo só aceita números inteiros, no mínimo 1; vazio ou 0 mostra aviso em vermelho, e o botão “Gerar” também barra o envio.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Informe a quantidade; antes de gerar, “Copiar tudo” e “Baixar planilha de chaves” ficam cinza</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Informe a quantidade; antes de gerar, “Copiar tudo” e “Baixar planilha de chaves” ficam cinza</p></figcaption></figure>
 
 ### 2. Clique em gerar e receba endereços e chaves
 
 Clique em “Gerar” e o navegador cria a quantidade pedida nesta máquina. Cada linha mostra endereço e chave privada, com “Copiar chave privada” ao lado. A chave privada não passa por servidor, então a velocidade depende só desta máquina.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Resultado: uma carteira por linha, endereço em cima e chave privada embaixo (chaves borradas na imagem)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Resultado: uma carteira por linha, endereço em cima e chave privada embaixo (chaves borradas na imagem)</p></figcaption></figure>
 
 ### 3. Exporte o backup
 
@@ -36,11 +36,11 @@ Exporte logo depois de gerar. São dois caminhos:
 
 A página mostra um aviso confirmando a cópia ou o download. O resultado fica só na página atual: se você atualizar ou fechar, a lista se apaga — exporte antes de fazer qualquer outra coisa.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Aviso depois de clicar em “Copiar tudo”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Aviso depois de clicar em “Copiar tudo”</p></figcaption></figure>
 
 No rodapé há um lembrete de segurança justamente sobre isso: a chave privada é gerada nesta máquina e não é enviada, mas estar nesta máquina é estar nesta máquina.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Lembrete de segurança no rodapé da página</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Lembrete de segurança no rodapé da página</p></figcaption></figure>
 
 ## Resultado e cuidados
 

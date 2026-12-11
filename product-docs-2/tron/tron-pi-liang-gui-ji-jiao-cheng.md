@@ -31,7 +31,7 @@ Thu gom hàng loạt không cần kết nối ví chính: tài sản đến từ
 
 Khi thu gom TRX, phí dịch vụ và phí băng thông được trừ từ ví nguồn.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Đặt mục tiêu thu gom"><figcaption><p>Điền địa chỉ thu gom và số lượng mỗi ví chuyển</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Đặt mục tiêu thu gom"><figcaption><p>Điền địa chỉ thu gom và số lượng mỗi ví chuyển</p></figcaption></figure>
 
 ### 3. Nhập ví nguồn
 
@@ -39,7 +39,7 @@ Dán private key của ví vào ô private key, mỗi dòng một key, cũng h�
 
 Private key chỉ dùng trong bộ nhớ của trang này để ký tại máy: không tải lên, không ghi vào bộ nhớ trình duyệt, không gửi tới bất kỳ máy chủ nào. Chỉ điền ví tạm chuyên để thu gom, đừng dán private key ví chính.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Nhập ví nguồn"><figcaption><p>Mỗi dòng một private key, private key chỉ ký tại máy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Nhập ví nguồn"><figcaption><p>Mỗi dòng một private key, private key chỉ ký tại máy</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và địa chỉ bất thường
 
@@ -48,7 +48,7 @@ Private key chỉ dùng trong bộ nhớ của trang này để ký tại máy: 
 
 Địa chỉ không đủ số dư trả phí dịch vụ sẽ được liệt kê là bất thường trước, không ký ngay.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Kiểm tra phí"><figcaption><p>Kiểm tra phí 2 TRX / địa chỉ rồi nhấp 「Bắt đầu thu gom」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Kiểm tra phí"><figcaption><p>Kiểm tra phí 2 TRX / địa chỉ rồi nhấp 「Bắt đầu thu gom」</p></figcaption></figure>
 
 ### 5. Bắt đầu thu gom
 

@@ -72,9 +72,9 @@ Oggi GTokenTool, oltre all'[emissione con un clic](https://sol.gtokentool.com/zh
 * Alcuni token hanno autorità, altri no (per esempio il token standard). Se il token che crei ha autorità, per impostazione predefinita vanno al portafoglio che ha pagato la commissione di emissione. Dalla nostra console o dagli strumenti di gestione delle autorità puoi usare queste autorità, oppure rinunciarci.
 * [Gestione token Solana](https://sol.gtokentool.com/), [console multi-chain dei token su BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Che portafoglio serve per creare un token?
 

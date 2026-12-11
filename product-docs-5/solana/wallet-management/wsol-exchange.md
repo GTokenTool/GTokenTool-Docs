@@ -22,19 +22,19 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https:/
 
 A direção padrão é **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Formulário de embrulho de WSOL"><figcaption><p>Direção de embrulho: SOL em cima, WSOL embaixo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Formulário de embrulho de WSOL"><figcaption><p>Direção de embrulho: SOL em cima, WSOL embaixo</p></figcaption></figure>
 
 ### 2. Informe o valor e confirme o embrulho
 
 Digite o valor ou use **25% / 50% / 75% / MAX**. Confira a taxa de 1:1, clique em conectar/confirmar e assine na carteira.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Confirmar o embrulho"><figcaption><p>1 SOL = 1 WSOL; assine depois de confirmar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Confirmar o embrulho"><figcaption><p>1 SOL = 1 WSOL; assine depois de confirmar</p></figcaption></figure>
 
 ### 3. Mude para desembrulho (WSOL → SOL)
 
 Clique na seta “trocar” do meio para inverter para WSOL → SOL. Os botões de porcentagem desaparecem e a página lembra: trocar WSOL por SOL só funciona no valor total.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Direção de desembrulho de WSOL"><figcaption><p>Inverter para WSOL → SOL (somente total)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Direção de desembrulho de WSOL"><figcaption><p>Inverter para WSOL → SOL (somente total)</p></figcaption></figure>
 
 {% hint style="warning" %}
 O desembrulho é sempre total. Se quiser usar só parte do WSOL, resolva em outra ferramenta antes, ou embrulhe apenas a quantidade necessária.

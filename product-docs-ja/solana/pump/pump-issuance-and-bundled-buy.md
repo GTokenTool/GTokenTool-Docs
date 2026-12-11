@@ -26,7 +26,7 @@ description: Pump.fun でトークンを作成し、作成ウォレットの初�
 
 ページタイトルは「Pump のローンチと購入」です。右上の **Connect** をクリックしてウォレットを接続し、ネットワークが **Solana Mainnet** であることを確認します。言語切り替えは「中文」と表示されます。
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Pump ローンチと購入の未接続ページ全体"><figcaption><p>未接続時のページ全体：トークン情報、トークンアイコン、機能オプション、他ウォレットの購入パラメータ、トークンコントラクト、発行エリアが見えます。発行ボタンは Connect です</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Pump ローンチと購入の未接続ページ全体"><figcaption><p>未接続時のページ全体：トークン情報、トークンアイコン、機能オプション、他ウォレットの購入パラメータ、トークンコントラクト、発行エリアが見えます。発行ボタンは Connect です</p></figcaption></figure>
 
 ### 2. トークン情報を入力して調達通貨を選択
 
@@ -38,13 +38,13 @@ description: Pump.fun でトークンを作成し、作成ウォレットの初�
 * **概要**
 * **調達通貨**：SOL または USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="トークン情報の項目"><figcaption><p>トークン名、シンボル、購入数量を入力し、調達通貨 SOL または USDC を選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="トークン情報の項目"><figcaption><p>トークン名、シンボル、購入数量を入力し、調達通貨 SOL または USDC を選択</p></figcaption></figure>
 
 ### 3. トークンアイコンをアップロード
 
 「トークンアイコン」にロゴをドラッグするか、クリックしてアップロードします。推奨サイズは 256×256 ピクセルで、png、jpg、jpeg、gif に対応します。アップロードできない場合はネットワークを切り替えて試してください。
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="トークンアイコンアップロード領域の空状態"><figcaption><p>トークンアイコン領域：ドラッグまたはクリックでアップロード、256×256 推奨</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="トークンアイコンアップロード領域の空状態"><figcaption><p>トークンアイコン領域：ドラッグまたはクリックでアップロード、256×256 推奨</p></figcaption></figure>
 
 ### 4. 必要に応じて機能オプションをオン
 
@@ -57,9 +57,9 @@ description: Pump.fun でトークンを作成し、作成ウォレットの初�
 
 初めて使う場合は、後の 3 項目をオフのままにし、費用と初回購入の要件を理解してからオンにすることをおすすめします。「連絡先を追加」をオンにすると、公式サイト、Telegram、X などの空欄を入力できます。
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="機能オプションのスイッチはすべてオフ"><figcaption><p>機能オプション：連絡先追加、カオスモード、保有者報酬、ローンチと移行購入</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="機能オプションのスイッチはすべてオフ"><figcaption><p>機能オプション：連絡先追加、カオスモード、保有者報酬、ローンチと移行購入</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="連絡先追加を展開した空欄"><figcaption><p>「連絡先を追加」をオンにすると、公式サイト、Telegram、X を入力できます（任意）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="連絡先追加を展開した空欄"><figcaption><p>「連絡先を追加」をオンにすると、公式サイト、Telegram、X を入力できます（任意）</p></figcaption></figure>
 
 ### 5. （任意）サブアカウントを優先購入に使う
 
@@ -69,7 +69,7 @@ description: Pump.fun でトークンを作成し、作成ウォレットの初�
 インポートした秘密鍵はブラウザ内のローカル署名にのみ使われます。誰にも秘密鍵を送らず、チュートリアルのスクリーンショットやチャットにも晒さないでください。各インポートウォレットの購入金額は残高を使い切らず、ネットワーク費を残してください。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="サブアカウント優先購入のスイッチがオフ"><figcaption><p>「サブアカウントを優先購入に使う」がオフのパラメータ領域。必要なときにオンにして画面の案内に従ってインポートします</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="サブアカウント優先購入のスイッチがオフ"><figcaption><p>「サブアカウントを優先購入に使う」がオフのパラメータ領域。必要なときにオンにして画面の案内に従ってインポートします</p></figcaption></figure>
 
 ### 6. 費用とトークンコントラクトのオプションを確認し、接続して作成
 
@@ -79,7 +79,7 @@ description: Pump.fun でトークンを作成し、作成ウォレットの初�
 
 同じページのガイドのアドレス上限と、フォームの「最大 12 アドレス対応」が一致しない場合があります。送信前のページの実際の文言を優先してください。
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="発行エリアの費用とページ内ガイド"><figcaption><p>発行エリアの費用説明と、同ページ「pump.fun でのバンドル購入方法」ガイドのアドレス上限・サービス料の説明</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="発行エリアの費用とページ内ガイド"><figcaption><p>発行エリアの費用説明と、同ページ「pump.fun でのバンドル購入方法」ガイドのアドレス上限・サービス料の説明</p></figcaption></figure>
 
 ## 結果と注意点
 

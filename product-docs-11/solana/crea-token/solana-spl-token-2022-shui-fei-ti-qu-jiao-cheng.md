@@ -1,5 +1,4 @@
 ---
-icon: lock
 ---
 
 # Prelevare le fee SPL Token-2022

@@ -23,14 +23,14 @@ Mở trang: [https://tron.gtokentool.com/batchSender](https://tron.gtokentool.co
 
 Nhấp 「Kết nối ví」ở góc phải trên và cấp quyền cho TronLink, mạng giữ ở 「Mạng chính thức」.
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Kết nối ví"><figcaption><p>Kiểm tra mạng ở góc phải trên và kết nối ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Kết nối ví"><figcaption><p>Kiểm tra mạng ở góc phải trên và kết nối ví</p></figcaption></figure>
 
 ### 2. Chọn tài sản cần airdrop
 
 * **Để trống địa chỉ token**: gửi TRX gốc.
 * **Điền địa chỉ hợp đồng TRC-20**: gửi token đó. Lần gửi đầu tiên cần cấp quyền tổng tiền của lô cho hợp đồng hàng loạt, sau đó một lần gọi sẽ chuyển số tiền của bạn đi từng khoản, không phải ký cho từng địa chỉ.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Chọn tài sản airdrop"><figcaption><p>Để trống để gửi TRX, điền địa chỉ hợp đồng để gửi TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Chọn tài sản airdrop"><figcaption><p>Để trống để gửi TRX, điền địa chỉ hợp đồng để gửi TRC-20</p></figcaption></figure>
 
 ### 3. Chuẩn bị danh sách nhận
 
@@ -41,7 +41,7 @@ Hỗ trợ hai cách:
 
 Trang có mẫu danh sách để tải về. Trước khi tính tổng, địa chỉ trùng được tự động gộp thành một khoản và liệt kê trên trang.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Chuẩn bị danh sách nhận"><figcaption><p>Dán danh sách hoặc tải CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Chuẩn bị danh sách nhận"><figcaption><p>Dán danh sách hoặc tải CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Đặt số lượng
 
@@ -52,7 +52,7 @@ Trang có mẫu danh sách để tải về. Trước khi tính tổng, địa c
 
 Số lượng phải khớp số chữ số thập phân của token.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Đặt số lượng"><figcaption><p>Số lượng đồng nhất hoặc ngẫu nhiên trong khoảng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Đặt số lượng"><figcaption><p>Số lượng đồng nhất hoặc ngẫu nhiên trong khoảng</p></figcaption></figure>
 
 ### 5. Kiểm tra bản xem trước và phí
 
@@ -65,7 +65,7 @@ Chi phí gồm hai phần:
 
 Danh sách quá 200 địa chỉ sẽ tự cắt thành các lô liên tiếp, mỗi lô thu 30 TRX.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Kiểm tra xem trước và phí"><figcaption><p>Kiểm tra xem trước ghép cặp và phí rồi nhấp 「Bắt đầu airdrop」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Kiểm tra xem trước và phí"><figcaption><p>Kiểm tra xem trước ghép cặp và phí rồi nhấp 「Bắt đầu airdrop」</p></figcaption></figure>
 
 ### 6. Ký và gửi
 

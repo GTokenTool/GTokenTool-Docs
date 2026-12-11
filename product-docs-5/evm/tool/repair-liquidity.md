@@ -20,19 +20,19 @@ Escolha `Factory V2` e `Moeda (outro lado do pool)` e, em “Endereço do token 
 
 Os dois campos `Reserva alvo` recebem o **total final** do pool, não o quanto será adicionado agora; o “Atual …” abaixo dos campos é a reserva que está on-chain. Depois de preencher, clique em `Ler pool e calcular diferença` — é preciso clicar de novo para o “Detalhamento do cálculo” abaixo ser atualizado com o novo alvo.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Escolha factory e moeda e informe a reserva alvo total</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Escolha factory e moeda e informe a reserva alvo total</p></figcaption></figure>
 
 ### 2. Confira o detalhamento do cálculo
 
 O “Detalhamento do cálculo” fixa a diferença: endereço do par, reserva atual, reserva alvo, quanto falta completar, LP estimado e preço (que não muda quando a proporção alvo é praticamente igual à atual). A diferença vem do `calculateTokenAmount` on-chain, e a página também calcula localmente para comparar; se os dois não baterem, ela avisa para conferir antes de continuar, e não seguir.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Reserva atual, reserva alvo e o que falta completar, de uma vez</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Reserva atual, reserva alvo e o que falta completar, de uma vez</p></figcaption></figure>
 
 ### 3. Execute o reparo de liquidez
 
 O cartão “Executar” lista primeiro os saldos dos dois lados, e a linha sem saldo suficiente fica em vermelho. Clique em `Executar reparo de liquidez` e o processo vai por etapas: no passo 1 o token é aprovado para o contrato de reparo, no passo 2 a moeda é aprovada se ela também for token, e por fim a transação de reparo é enviada. O lado da moeda nativa é pago via `msg.value` e não precisa de aprovação.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Saldo insuficiente fica em vermelho, para não falhar só depois do clique</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Saldo insuficiente fica em vermelho, para não falhar só depois do clique</p></figcaption></figure>
 
 ## Resultado e cuidados
 

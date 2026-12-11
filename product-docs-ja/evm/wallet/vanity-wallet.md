@@ -18,7 +18,7 @@ description: ブラウザ内で秘密鍵を走査し、末尾が 8888 のよう�
 
 ページを開き、「接尾辞」に希望する文字を入力します。接頭辞が必要な場合は「接頭辞（任意）」に入力し、`0x` は含めません。
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>接頭辞 / 接尾辞を入力して走査を開始</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>接頭辞 / 接尾辞を入力して走査を開始</p></figcaption></figure>
 
 ### 2. 走査を開始
 
@@ -28,7 +28,7 @@ description: ブラウザ内で秘密鍵を走査し、末尾が 8888 のよう�
 
 条件に合うアドレスが見つかると停止し、ページにアドレスと秘密鍵が表示されます。`秘密鍵をコピー` または `バックアップをダウンロード` をクリックし、すぐにオフラインで保存します。
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>見つかったアドレスと秘密鍵を表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>見つかったアドレスと秘密鍵を表示</p></figcaption></figure>
 
 ## 結果と注意点
 

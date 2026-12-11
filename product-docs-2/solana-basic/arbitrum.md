@@ -19,37 +19,37 @@ Arbitrum là Layer 2 của Ethereum, Gas thấp hơn mạng chính. Uniswap trê
 
 Mở [trang swap Uniswap](https://app.uniswap.org/swap?chain=arbitrum), chuyển mạng ví sang Arbitrum, kết nối ví rồi mở trang pool V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Kết nối mạng Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Kết nối mạng Arbitrum</p></figcaption></figure>
 
 ### 2. Tạo vị thế mới
 
 Nhấp 「New Position」, chọn hai token muốn cung cấp thanh khoản.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Tạo vị thế mới</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Tạo vị thế mới</p></figcaption></figure>
 
 ### 3. Điền dải giá
 
 Đặt Min Price và Max Price. Dải càng hẹp hiệu quả vốn càng cao nhưng giá càng dễ ra khỏi dải.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Đặt dải giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Đặt dải giá</p></figcaption></figure>
 
 ### 4. Chọn mức phí
 
 0.05% phù hợp cặp stablecoin, 0.3% phù hợp tài sản thông thường, 1% phù hợp tài sản ít phổ biến.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Chọn mức phí</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Chọn mức phí</p></figcaption></figure>
 
 ### 5. Nhập số lượng hai bên
 
 Điền số lượng hai token theo hướng dẫn trên trang, xác nhận tỷ lệ và thông tin vị thế dự kiến.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Nhập số lượng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Nhập số lượng</p></figcaption></figure>
 
 ### 6. Approve và gửi
 
 Lần đầu dùng một token cần approve trước, sau đó xác nhận thêm trong ví. Thành công thì NFT vị thế hiển thị trên trang pool.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Xác nhận thêm</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Xác nhận thêm</p></figcaption></figure>
 
 Rút thanh khoản thực hiện trong phần quản lý vị thế trên cùng trang pool.
 

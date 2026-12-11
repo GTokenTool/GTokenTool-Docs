@@ -23,7 +23,7 @@ description: '지정 토큰의 매수 주문을 모니터링하고 사전 규칙
 
 오른쪽 위 **Connect**를 눌러 지갑을 연결하고 네트워크가 **Solana Mainnet**인지 확인합니다.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="카피셀 봇 페이지, 오른쪽 위 Connect와 Solana Mainnet"><figcaption><p>카피셀 봇 페이지 진입, 지갑 연결 및 Solana Mainnet 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="카피셀 봇 페이지, 오른쪽 위 Connect와 Solana Mainnet"><figcaption><p>카피셀 봇 페이지 진입, 지갑 연결 및 Solana Mainnet 확인</p></figcaption></figure>
 
 ### 2. 모니터링 모드 선택 및 토큰 추가
 
@@ -31,11 +31,11 @@ description: '지정 토큰의 매수 주문을 모니터링하고 사전 규칙
 
 토큰이 없으면 목록에 '아직 토큰이 없습니다. 토큰 주소를 추가해 첫 모니터링 작업을 만드세요'가 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="모니터링 토큰: 일대다·다대다, 목록 비어 있음"><figcaption><p>'일대다' 또는 '다대다' 선택 후 토큰 추가</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="모니터링 토큰: 일대다·다대다, 목록 비어 있음"><figcaption><p>'일대다' 또는 '다대다' 선택 후 토큰 추가</p></figcaption></figure>
 
 '+ 토큰 추가'를 누르고 '토큰 모니터링 추가' 창에서 '토큰 주소를 입력하세요, 한 줄에 하나'에 따라 입력합니다. 창 하단에 중복 제거 후 주소 수가 표시됩니다. '비우기'로 다시 입력하거나 '확인'으로 추가합니다.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="토큰 모니터링 추가 창"><figcaption><p>토큰 주소를 한 줄에 하나 입력하고 확인 후 추가</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="토큰 모니터링 추가 창"><figcaption><p>토큰 주소를 한 줄에 하나 입력하고 확인 후 추가</p></figcaption></figure>
 
 ### 3. 매도 규칙 설정
 
@@ -43,13 +43,13 @@ description: '지정 토큰의 매수 주문을 모니터링하고 사전 규칙
 
 '매수 주문 크기로 필터'와 '전량 매도 후 카피셀'을 필요에 따라 켭니다. '매수 주문 크기로 필터'를 켜면 'USDC 금액 최소'와 '토큰 수량 최소'를 입력할 수 있고 비우면 제한 없음입니다. '전량 매도 후 카피셀'을 켜면 'USDC 임계값'을 입력할 수 있으며 임계값에 도달하면 먼저 전량 매도한 뒤 이후 매수 주문을 계속 따릅니다. 필터를 켜지 않으면 포착한 모든 매수 주문을 모니터링합니다.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="매도 규칙: RAYDIUM CLMM, 기초 토큰 USDC"><figcaption><p>매도 규칙: 유동성 풀 라우트 RAYDIUM CLMM, 기초 토큰 USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="매도 규칙: RAYDIUM CLMM, 기초 토큰 USDC"><figcaption><p>매도 규칙: 유동성 풀 라우트 RAYDIUM CLMM, 기초 토큰 USDC</p></figcaption></figure>
 
 ### 4. Telegram 알림 설정(선택)
 
 '알림 및 인프라'는 선택 사항이며 입력하지 않아도 정상 모니터링됩니다. 카피셀 페이지는 기본으로 'Telegram 알림'이 켜져 있습니다. '그룹 ID'에 Telegram 그룹 ID를 입력하며 자리 표시자는 'Telegram 그룹 ID 입력'입니다. 그룹 ID 획득과 알림 봇 초대는 [카피셀 알림 설정 튜토리얼](set-up-follow-up-selling-broadcasts-tutorial.md)을 참고하세요.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram 알림과 그룹 ID"><figcaption><p>카피셀 페이지는 Telegram 알림 기본 켜짐, '그룹 ID' 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram 알림과 그룹 ID"><figcaption><p>카피셀 페이지는 Telegram 알림 기본 켜짐, '그룹 ID' 입력</p></figcaption></figure>
 
 ### 5. 실행 지갑 가져오기
 
@@ -59,7 +59,7 @@ description: '지정 토큰의 매수 주문을 모니터링하고 사전 규칙
 
 일대다 모드에서는 지갑 하나가 모든 선택 토큰을 감시합니다. 다대다 모드에서는 1번 지갑이 1번 토큰에 대응하며 페이지 FAQ는 지갑 체크 수가 선택 토큰 수와 같아야 하고 사용 설명은 체크 수가 선택 토큰 수를 넘을 수 없다고 안내합니다.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="실행 지갑 빈 상태"><figcaption><p>실행 지갑 가져오기. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="실행 지갑 빈 상태"><figcaption><p>실행 지갑 가져오기. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
 
 ### 6. 시작 전 검사 후 '미모니터링 토큰 시작'
 
@@ -67,13 +67,13 @@ description: '지정 토큰의 매수 주문을 모니터링하고 사전 규칙
 
 토큰과 지갑 준비가 끝나지 않으면 '미모니터링 토큰 시작'이 비활성화됩니다.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="시작 전 검사, 미모니터링 토큰 시작, 선택 중지"><figcaption><p>시작 전 검사 후 '미모니터링 토큰 시작' 클릭</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="시작 전 검사, 미모니터링 토큰 시작, 선택 중지"><figcaption><p>시작 전 검사 후 '미모니터링 토큰 시작' 클릭</p></figcaption></figure>
 
 ### 7. 페이지를 열어 두고 실행 로그 확인
 
 시작 후 페이지를 열어 두세요. 이벤트가 없으면 실행 로그에 '아직 이벤트가 없습니다. 모니터링을 시작하면 포착된 매수 주문, 매도 결과, 거래 링크가 여기에 표시됩니다'가 나옵니다. '로그 비우기'로 기록을 지울 수 있습니다. 로그 아래에 '매도 수수료 · 5%'와 '로컬 세션 · 개인키 비수탁'이 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="빈 실행 로그, 하단 매도 수수료 5%"><figcaption><p>실행 로그. 하단에 매도 수수료 5%, 로컬 세션·비수탁 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="빈 실행 로그, 하단 매도 수수료 5%"><figcaption><p>실행 로그. 하단에 매도 수수료 5%, 로컬 세션·비수탁 표시</p></figcaption></figure>
 
 Telegram 알림을 설정했다면 그룹에도 매도 관련 메시지가 도착합니다. 아래 그림은 메시지 형식 참고용이며 이번 작업 결과가 아닙니다.
 

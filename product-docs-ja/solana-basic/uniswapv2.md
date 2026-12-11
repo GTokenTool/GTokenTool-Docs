@@ -21,19 +21,19 @@ Uniswap V2 は自動マーケットメイカー（AMM）方式です。2 種類�
 
 「Pool」をクリックし、ウォレットを接続します。
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>プールページを開く</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>プールページを開く</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
 
 ### 2. V2 プールを選択
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>V2 を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>V2 を選択</p></figcaption></figure>
 
 ### 3. プールを作成、または V2 流動性を追加
 
 V2 ページを開くと、追加済みの流動性が表示されます。ない場合は「No liquidity found」と表示されます。
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>ペア作成または V2 流動性の追加</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>ペア作成または V2 流動性の追加</p></figcaption></figure>
 
 * **Create pair**：新しいペアを作成します。初回の追加はこちらを選びます。
 * **Import pool**：既存のプールを読み込みます。
@@ -43,11 +43,11 @@ V2 ページを開くと、追加済みの流動性が表示されます。な�
 
 コントラクトアドレスからトークンを検索し、ETH（または他の基軸トークン）とペアにします。
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>コントラクトアドレスでトークンを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>コントラクトアドレスでトークンを選択</p></figcaption></figure>
 
 両側の数量を入力します。比率が初期価格を決めます。
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>両側の数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>両側の数量を入力</p></figcaption></figure>
 
 ### 5. 承認して確認
 

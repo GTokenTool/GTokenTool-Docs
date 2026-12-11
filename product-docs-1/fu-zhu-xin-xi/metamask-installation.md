@@ -30,9 +30,9 @@ MetaMask는 Chrome, Edge, Brave, Firefox를 지원하는 브라우저 확장 지
 
 여우 아이콘과 게시자 `metamask.io`를 확인하고 'Add to Chrome' → '확장 프로그램 추가'를 누릅니다. 설치가 끝나면 브라우저 툴바에 아이콘을 고정해 두면 다음에 열기 편합니다.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Chrome 웹 스토어에서 MetaMask 검색, 게시자 metamask.io 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Chrome 웹 스토어에서 MetaMask 검색, 게시자 metamask.io 확인</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>'Add to Chrome'을 눌러 확장 프로그램 설치</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>'Add to Chrome'을 눌러 확장 프로그램 설치</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>브라우저 팝업에서 '확장 프로그램 추가' 클릭</p></figcaption></figure>
 

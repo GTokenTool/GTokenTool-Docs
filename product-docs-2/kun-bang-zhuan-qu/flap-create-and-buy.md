@@ -38,9 +38,9 @@ Trong 「Cách phát hành」chọn:
 * **Chỉ bundle sàn nội bộ**: chỉ tạo + mua nội bộ, không chuyển sàn ngoài;
 * **Tạo và phát hành thẳng sàn ngoài**: mua đầy nội bộ rồi mua đầu trên PancakeSwap, cần ít nhất 3 ví (1 tạo, 1 nội bộ, 1 ngoài).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Sàn nội bộ Flap: xác nhận mạng rồi chọn cách phát hành</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Sàn nội bộ Flap: xác nhận mạng rồi chọn cách phát hành</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Cách phát hành: chỉ bundle nội bộ / tạo và phát hành thẳng sàn ngoài</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Cách phát hành: chỉ bundle nội bộ / tạo và phát hành thẳng sàn ngoài</p></figcaption></figure>
 
 ### 2. Chuẩn bị ví
 
@@ -51,7 +51,7 @@ Trong 「Ví hàng loạt」nhấp 「Tạo ví」hoặc 「Nhập ví」:
 
 Ví 1 chịu tạo và trả toàn bộ phí dịch vụ; mỗi ví để dư khoảng 0.001 BNB Gas. Xong nhấp 「Tiếp theo」.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Chuẩn bị ví: tạo hoặc nhập, ví đầu chịu tạo và thanh toán</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Chuẩn bị ví: tạo hoặc nhập, ví đầu chịu tạo và thanh toán</p></figcaption></figure>
 
 ### 3. Điền thông tin token
 
@@ -64,7 +64,7 @@ Trong 「Thông tin token」điền:
 
 Điền xong 「Tiếp theo」mới bấm được; thiếu ảnh hoặc tên thì đầu wizard nhắc thiếu gì.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Điền token: logo, tên, ký hiệu, mô tả, coin bể gốc và liên kết xã hội</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Điền token: logo, tên, ký hiệu, mô tả, coin bể gốc và liên kết xã hội</p></figcaption></figure>
 
 ### 4. Đặt thuế (tùy chọn)
 
@@ -79,7 +79,7 @@ Không cần thuế giao dịch thì bỏ qua. Cần token có thuế thì chọ
 
 Trang hiển thị thời gian thực 「Tổng hiện tại x%」, chỉ 100% mới đi tiếp được.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Tổng bốn phần phân bổ thuế phải bằng 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Tổng bốn phần phân bổ thuế phải bằng 100%</p></figcaption></figure>
 
 ### 5. Bật vault (tùy chọn)
 
@@ -87,7 +87,7 @@ Cần cấu hình thuế theo quy tắc vault thì chọn 「Bật vault」trong
 
 Thứ tự: chọn vault factory (hoặc dán địa chỉ) → nhấp 「Đọc tham số vault」→ điền các trường vault yêu cầu → tiếp tục. Không cần vault thì để trống.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Vault (Vault) là tính năng tùy chọn, cần bật thuế và dùng coin bể gốc BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Vault (Vault) là tính năng tùy chọn, cần bật thuế và dùng coin bể gốc BNB</p></figcaption></figure>
 
 ### 6. Cài đặt mua
 
@@ -101,7 +101,7 @@ Vào 「Cài đặt mua」, trang chia ví thành hai nhóm nội bộ và ngoà
 
 Ví 1 chịu tạo và trả toàn bộ phí dịch vụ, cũng có thể tham gia mua; các ví còn lại chia nhau mua nội bộ và ngoài.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Cài đặt mua: điền số tiền từng dòng, trang tổng hợp phí</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Cài đặt mua: điền số tiền từng dòng, trang tổng hợp phí</p></figcaption></figure>
 
 ### 7. Kiểm tra và tạo
 
@@ -113,11 +113,11 @@ Vào 「Kiểm tra và tạo」, trước hết nhấp **Kiểm tra cấu hình*
 
 Nhấp **Xác nhận tạo**, trang ký cục bộ và gửi: phí dịch vụ nền tảng, tạo token, mua từng ví vào cùng bundle. Thành công hiển thị 「Đã gửi x lệnh」và địa chỉ hợp đồng token lần này.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Kiểm tra và tạo: kiểm tra cấu hình trước, rồi xác nhận tạo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Kiểm tra và tạo: kiểm tra cấu hình trước, rồi xác nhận tạo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Kiểm tra qua: không gửi giao dịch, không trừ phí</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Kiểm tra qua: không gửi giao dịch, không trừ phí</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Tạo thành công: hiển thị địa chỉ token và các bước đã xong</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Tạo thành công: hiển thị địa chỉ token và các bước đã xong</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

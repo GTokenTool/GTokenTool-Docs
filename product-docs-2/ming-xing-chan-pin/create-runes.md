@@ -25,9 +25,9 @@ Hai cách tham gia: **pre-sale thường** mọi ví đều tham gia; **AI độ
 
 Mở [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56), kết nối ví góc phải trên. Mạng đầu trang là chuỗi dùng cho lần triển khai này; đổi mạng thì phí dịch vụ và tính năng khả dụng thay đổi theo.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Điền tham số pre-sale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Điền tham số pre-sale</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Chọn AI độc quyền Binance</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Chọn AI độc quyền Binance</p></figcaption></figure>
 
 ### 2. Điền tham số pre-sale
 
@@ -45,7 +45,7 @@ Mở 「Nâng cao: đặt tổng số mint và hạn mức mỗi địa chỉ」
 * **Tổng số mint (phần)**: tổng cộng mint được bao nhiêu phần.
 * **Hạn mức mỗi địa chỉ (phần)**: mỗi địa chỉ mint tối đa bao nhiêu phần, chống một địa chỉ mua hết.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Đặt tổng lượng và hạn mức mỗi địa chỉ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Đặt tổng lượng và hạn mức mỗi địa chỉ</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và tạo
 
@@ -57,7 +57,7 @@ Cuối trang hiển thị:
 
 Xác nhận đúng rồi nhấp `Xác nhận tạo`, trả phí triển khai và Gas trong ví. Triển khai xong pre-sale mở mint ngay.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi gửi, xác nhận trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi gửi, xác nhận trong ví</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
@@ -65,11 +65,11 @@ Xác nhận đúng rồi nhấp `Xác nhận tạo`, trả phí triển khai và
 * Trong [Pre-sale của tôi](https://www.gtokentool.com/createInscription/list?chainId=56) xem tiến độ bán, `Đóng mint` hoặc `Mở mint` bất cứ lúc nào. Đóng xong không nhận mint mới, token đã phát không ảnh hưởng.
 * Mọi dự án xuất hiện trong [Danh sách pre-sale](https://www.gtokentool.com/fwlist), người dùng tìm theo địa chỉ token.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Quản lý trạng thái mint trong 「Pre-sale của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Quản lý trạng thái mint trong 「Pre-sale của tôi」</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Danh sách pre-sale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Danh sách pre-sale</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>Trang chi tiết người dùng thấy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>Trang chi tiết người dùng thấy</p></figcaption></figure>
 
 ## Câu hỏi thường gặp
 

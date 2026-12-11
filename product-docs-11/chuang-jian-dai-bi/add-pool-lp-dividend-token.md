@@ -22,15 +22,15 @@ I dividendi vanno solo agli LP, quindi la liquidità deve già esserci; l'"impor
 
 Apri la pagina di creazione [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), scegli la rete dal menu in alto, clicca "Connetti portafoglio" in alto a destra e scegli **Injected** (portafoglio come estensione del browser, MetaMask per esempio).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli il pool (dividendi LP) e compila i dati di base
 
 In "Scegli il tipo di token" clicca **Pool (dividendi LP)**, poi compila nome, simbolo, decimali, offerta totale e indirizzo del portafoglio marketing.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Scegli il pool (dividendi LP) e compila i dati di base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Scegli il pool (dividendi LP) e compila i dati di base</p></figcaption></figure>
 
 ### 3. Compila la coppia di scambio e le impostazioni dei dividendi
 
@@ -38,13 +38,13 @@ L'"importo minimo di aggiunta alla pool" si compila con la quantità di token de
 
 Poi scegli exchange/router, token base e token dei dividendi. Apri "Commissioni di acquisto e vendita" e imposta le imposte di acquisto e di vendita e la quota di dividendi LP.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Compila l'importo minimo di aggiunta alla pool e scegli la coppia di scambio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Compila l'importo minimo di aggiunta alla pool e scegli la coppia di scambio</p></figcaption></figure>
 
 ### 4. Controlla i costi e fai il deploy
 
 Verifica che la commissione di servizio per questo deploy sia **0.05 BNB**: le commissioni di rete del portafoglio sono a parte. Clicca "Crea token", controlla nel portafoglio rete, commissione della piattaforma e gas, poi conferma e aspetta che la transazione vada on-chain.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
 
 ### 5. Dopo il deploy
 

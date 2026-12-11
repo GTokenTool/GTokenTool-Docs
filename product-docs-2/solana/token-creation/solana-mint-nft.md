@@ -23,31 +23,31 @@ Bài này đi theo đúng thứ tự của trang tạo, giải thích từng bư
 
 Mở trang tạo token: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), nhấp "Kết nối ví" và chọn nút mạng **Main** (mainnet). Ảnh dưới minh họa bằng testnet; tạo thật thì chọn Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Nhấp kết nối ví và chọn mạng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Nhấp kết nối ví và chọn mạng</p></figcaption></figure>
 
 Nhấp "Kết nối ví" xong sẽ bật cửa sổ chọn ví, chọn ví Phantom và xác nhận kết nối trong ví. Trong ví cần có đủ SOL để trả phí dịch vụ 0.05 SOL cùng tiền thuê tài khoản, phí mạng và các khoản linh tinh; số tiền cụ thể lấy theo hiển thị trước khi gửi trên trang.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Chọn ví Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Chọn ví Phantom</p></figcaption></figure>
 
 Kết nối thành công, góc phải trên trang sẽ hiện địa chỉ ví của bạn.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Địa chỉ ví hiển thị ở góc phải trên</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>Địa chỉ ví hiển thị ở góc phải trên</p></figcaption></figure>
 
 ### 2. Chọn chế độ NFT
 
 Nhấp vào ô chọn "Chế độ token" và chọn "NFT". Trang sẽ chuyển sang các ô dành cho NFT.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Chọn chế độ NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Chọn chế độ NFT</p></figcaption></figure>
 
 ### 3. Tải ảnh NFT lên
 
 Nhấp vào khu vực Logo và chọn ảnh muốn dùng làm NFT. Trang khuyến nghị kích thước 1000×1000 pixel, nhận định dạng png, jpg, gif. Nếu ảnh không tải lên được, hãy đổi mạng rồi thử lại. Tải lên thành công, ảnh và tên file sẽ hiển thị trong khu vực tải lên.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Tải ảnh NFT lên</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Tải ảnh NFT lên</p></figcaption></figure>
 
 ### 4. Điền thông tin NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Điền thông tin NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Điền thông tin NFT</p></figcaption></figure>
 
 **Tên NFT**: tên của NFT, tối đa 32 ký tự.
 
@@ -59,7 +59,7 @@ Nhấp vào khu vực Logo và chọn ảnh muốn dùng làm NFT. Trang khuyế
 
 Các mục dưới đây đều không bắt buộc, không cần thì để trống:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Điền các mục không bắt buộc</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Điền các mục không bắt buộc</p></figcaption></figure>
 
 **Website**: link trang chủ của dự án.
 
@@ -75,7 +75,7 @@ Các mục dưới đây đều không bắt buộc, không cần thì để tr�
 
 Bật công tắc "Tùy chọn nâng cao", bạn quyết định có từ bỏ các quyền sau ngay khi tạo hay không:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Tùy chọn nâng cao</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Tùy chọn nâng cao</p></figcaption></figure>
 
 **Từ bỏ quyền cập nhật**: từ bỏ rồi thì không sửa được metadata của NFT nữa (tên, ký hiệu, ảnh...).
 

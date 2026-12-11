@@ -22,7 +22,7 @@ description: トークンの凍結権限を使い、単一または複数の保�
 
 ウォレットを接続し、ネットワークノードで **Main**（メインネット）を選択します。
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>ウォレットを接続してネットワークを選択</p></figcaption></figure>
 
 ### 2. 操作方式を選択：単一凍結 / 解除
 
@@ -30,13 +30,13 @@ description: トークンの凍結権限を使い、単一または複数の保�
 
 単一操作では「凍結 / 解除」をクリックします。1 つの保有ウォレットまたはトークンアカウントを凍結・解除するためのものです。凍結されたアカウントはそのトークンの入金も出金もできません。
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>単一凍結</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>単一凍結</p></figcaption></figure>
 
 ### 3. アドレスを入力して「凍結」または「解除」を実行
 
 まず「トークンアドレス」にトークンアドレスを入力します。読み込むと、右側の「操作サマリー」に凍結権限アドレスと、現在のウォレットが権限を持つかが表示されます（「現在のウォレットは権限を保有」と表示された場合のみ続行できます）。
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>トークンアドレスを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>トークンアドレスを入力</p></figcaption></figure>
 
 次に「操作アドレス」で以下を順に入力します。
 
@@ -46,33 +46,33 @@ description: トークンの凍結権限を使い、単一または複数の保�
 
 入力すると、右側の操作サマリーにトークンシンボル、対象アドレスの保有量、凍結状態が表示されます。確認して右側のボタンをクリックし、ウォレットで取引を確認します。
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>アドレス種別を選び、アドレスを入力して実行アクションを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>アドレス種別を選び、アドレスを入力して実行アクションを選択</p></figcaption></figure>
 
 ### 4. 一括凍結 / 解除
 
 複数アドレスを一度に処理する場合は「一括凍結 / 解除」をクリックします。保有アドレスを先に絞り込み、選択したアカウントにまとめて凍結または解除を実行します。
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>一括凍結</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>一括凍結</p></figcaption></figure>
 
 **① トークンアドレスを入力**：単一操作と同じく、まずトークンアドレスを入力します。
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>トークンアドレスを入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>トークンアドレスを入力</p></figcaption></figure>
 
 **② アドレス種別と実行アクションを選択**：アドレス種別は「保有ウォレットアドレス」または「保有アカウントアドレス」、実行アクションは「凍結」または「解除」を選びます。
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>アドレス種別と実行アクションを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>アドレス種別と実行アクションを選択</p></figcaption></figure>
 
 **③ 絞り込み条件を設定（任意）**：「保有価値」（SOL 以上）と「トークン残高」（以上）を入力できます。保有価値は現在価格でトークン数に換算され、両方を入力した場合はどちらかを満たすアドレスが残ります。
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>保有価値、トークン残高は任意</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>保有価値、トークン残高は任意</p></figcaption></figure>
 
 **④ ホワイトリストを入力（任意）**：1 行に 1 ウォレットアドレス。ホワイトリストのアドレスは凍結されません。
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>ホワイトリスト（除外対象）</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>ホワイトリスト（除外対象）</p></figcaption></figure>
 
 **⑤ 凍結リストを生成**：「保有ウォレットアドレスを照会」をクリックすると、条件に合うアドレスが「ブラックリスト」に追加され、件数が表示されます。リストを 1 件ずつ確認してから一括操作を送信し、ウォレットで取引を確認します。
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>保有ウォレットアドレスを照会して凍結リストを生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>保有ウォレットアドレスを照会して凍結リストを生成</p></figcaption></figure>
 
 ## 結果と注意点
 

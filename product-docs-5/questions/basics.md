@@ -72,9 +72,9 @@ Hoje o GTokenTool, além da [emissão com um clique](https://sol.gtokentool.com/
 * Alguns tokens têm autoridade, outros não (o token padrão, por exemplo). Se o seu token tiver, a autoridade fica por padrão na carteira que pagou a taxa de emissão. Pelo nosso console ou pelas ferramentas de gestão de autoridades, você usa essas permissões ou abre mão delas.
 * [Gestão de tokens Solana](https://sol.gtokentool.com/), [console multichain de tokens na BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Que carteira preciso ter para emitir?
 

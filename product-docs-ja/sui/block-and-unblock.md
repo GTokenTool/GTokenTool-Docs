@@ -26,7 +26,7 @@ GTokenTool の Sui トークン管理ページには凍結・解除機能があ�
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. トークンを検索または選択
 
@@ -42,7 +42,7 @@ GTokenTool の Sui トークン管理ページには凍結・解除機能があ�
 * **全体ブラックリスト**：そのトークンの全送金を一括で制限。緊急の損切りに適しています。
 * **全体ブラックリスト解除**：全体の送金を復旧。
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
 
 アドレスを確認して該当ボタンをクリックし、ウォレットのダイアログで取引を確認します（費用 1 SUI）。
 
@@ -50,7 +50,7 @@ GTokenTool の Sui トークン管理ページには凍結・解除機能があ�
 
 「アカウント解除」タブをクリックし、解除するアドレスを入力して「ブラックリスト解除」をクリックし、ウォレットで確認します。
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="トークン管理の操作"><figcaption><p>トークン管理：該当タブの操作エリア</p></figcaption></figure>
 
 ### 5. 結果を確認
 

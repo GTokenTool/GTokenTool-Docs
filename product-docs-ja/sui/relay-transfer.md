@@ -27,7 +27,7 @@ GTokenTool 一括配布の「中継送金」モードは、**多段の新規ウ�
 
 右上でネットワークが「メインネット」であることを確認します。右側の「本モジュール」から切り替えて入ることもできます。ページは「生成 → 確認 → 中継」の 3 ステップです。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. 移行元とトークンを選択
 
@@ -43,7 +43,7 @@ GTokenTool 一括配布の「中継送金」モードは、**多段の新規ウ�
 
 最終受取アドレス（残りの SUI を受け取る最終アドレス）を入力すると、ページに推定が表示されます。
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="中継設定と推定"><figcaption><p>中継設定：移行元、金額、回数、受取アドレス、推定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="中継設定と推定"><figcaption><p>中継設定：移行元、金額、回数、受取アドレス、推定</p></figcaption></figure>
 
 * **サービス料**：中継アドレスとホップ数で計算。
 * **Gas 控除**：オンチェーンの実際の Gas に基づく。

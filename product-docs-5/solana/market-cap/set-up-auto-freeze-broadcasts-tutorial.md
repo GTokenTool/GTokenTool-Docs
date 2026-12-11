@@ -37,7 +37,7 @@ Abra a página de congelamento automático: [https://sol.gtokentool.com/zh-CN/ma
 
 Em “Configurações de monitoramento”, abra “Configurações avançadas” (opcional, vem recolhido). Nesta página, “Notificação do Telegram” vem **desligada**: é preciso ativar manualmente e depois colar em “ID do grupo” o valor copiado no passo anterior; o campo mostra a dica “informe o ID do seu grupo do Telegram”.
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Ativar a notificação do Telegram e preencher o ID do grupo"><figcaption><p>A página de congelamento vem com a notificação do Telegram desligada; ative e preencha o “ID do grupo”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Ativar a notificação do Telegram e preencher o ID do grupo"><figcaption><p>A página de congelamento vem com a notificação do Telegram desligada; ative e preencha o “ID do grupo”</p></figcaption></figure>
 
 Congelamento automático e aviso no Telegram são dois interruptores independentes: dá para só avisar, só congelar ou usar os dois juntos. Depois de preencher, mantenha a página aberta. A imagem abaixo é um exemplo do formato antigo de alerta, só para comparar a estrutura da mensagem — não é o resultado desta operação.
 

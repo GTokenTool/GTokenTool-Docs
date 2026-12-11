@@ -26,14 +26,14 @@ description: 任意の EVM チェーンでトークンを作成：バイトコ�
 ### 1. ページを開いてウォレットを接続
 
 [token.gtokentool.com](https://token.gtokentool.com/) を開き、右上の「ウォレットを接続」をクリックしてから、ウォレット側でデプロイ先のネットワークに切り替えます。ページ上部の「現在のネットワーク」にウォレットの接続先が表示されます。
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>接続後は上部にアドレスが表示され、FEE と現在のネットワークは作成エリアの上に出ます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>接続後は上部にアドレスが表示され、FEE と現在のネットワークは作成エリアの上に出ます</p></figcaption></figure>
 
 
 ### 2. トークンモードを選択
 
 - **標準トークン**：名称、シンボル、精度、総量、所有者だけを持つシンプルなコントラクトです。
 - **手数料トークン**：標準トークンにマーケティング税、バーン税、マーケティングウォレットを加えたものです。
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>「手数料トークン」を選ぶと、マーケティング税、バーン税、マーケティングウォレットの項目が増えます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>「手数料トークン」を選ぶと、マーケティング税、バーン税、マーケティングウォレットの項目が増えます</p></figcaption></figure>
 
 
 ### 3. トークン情報を入力
@@ -41,13 +41,13 @@ description: 任意の EVM チェーンでトークンを作成：バイトコ�
 トークン名、シンボル、精度、発行総量、管理者アドレスを順に入力します。手数料トークンを選んだ場合は、マーケティング税、バーン税、税の受取先となるマーケティングウォレットも入力します。
 
 「オープンソースパラメータ」は既定では折りたたまれています。あわせて設定する場合だけ展開してください。
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>トークン名、シンボル、精度、総量、管理者アドレスを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>トークン名、シンボル、精度、総量、管理者アドレスを入力</p></figcaption></figure>
 
 
 ### 4. 料金を確認してデプロイ
 
 ページの FEE エリアに今回のデプロイ料金が表示されます。ガス代は別途かかります。内容を確認して「トークンを作成」をクリックし、ウォレットの画面でネットワークと金額を確認してから取引を承認します。
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>デプロイ後は「トークンツール」からコントラクトの所有権を放棄できます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>デプロイ後は「トークンツール」からコントラクトの所有権を放棄できます</p></figcaption></figure>
 
 
 ## デプロイ完了後

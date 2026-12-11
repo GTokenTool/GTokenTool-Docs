@@ -28,19 +28,19 @@ Bot de valor de mercado: [https://sui.gtokentool.com/zh-CN/market](https://sui.g
 
 Na página, confirme no canto superior direito que a rede é a «Mainnet» e clique em «Conectar carteira». Recomendamos a Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Escolha o par de tokens
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Par de tokens"><figcaption><p>Par de tokens: moeda base e token de destino</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Par de tokens"><figcaption><p>Par de tokens: moeda base e token de destino</p></figcaption></figure>
 
 **Moeda base (moeda de valor):** clique na área da moeda base e escolha SUI, USDC ou USDT na janela que abrir:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Escolha da moeda base"><figcaption><p>Moeda base: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Escolha da moeda base"><figcaption><p>Moeda base: SUI / USDC / USDT</p></figcaption></figure>
 
 **Token de destino:** clique na área do token de destino e informe o tipo completo do token Sui (formato `0x…::module::SYMBOL`, por exemplo `0x0eab…369c::echo::ECHO`), busque e selecione. A carteira precisa estar conectada para buscar tokens on-chain.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Escolha do token de destino"><figcaption><p>Token de destino: informe o tipo completo e busque</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Escolha do token de destino"><figcaption><p>Token de destino: informe o tipo completo e busque</p></figcaption></figure>
 
 ### 3. Escolha o modo e ajuste os parâmetros
 
@@ -48,9 +48,9 @@ Na página, confirme no canto superior direito que a rede é a «Mainnet» e cli
 * **Venda (derrubar o preço):** o preço-alvo precisa ficar abaixo do atual; o valor é a quantidade de tokens a vender.
 * **Gerar volume:** compras e vendas aleatórias, com probabilidade de compra/venda, valores e limite mínimo configuráveis.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Parâmetros do modo de venda"><figcaption><p>Parâmetros do modo de venda (derrubar o preço)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Parâmetros do modo de venda"><figcaption><p>Parâmetros do modo de venda (derrubar o preço)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Parâmetros do modo de volume"><figcaption><p>Parâmetros do modo de geração de volume</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Parâmetros do modo de volume"><figcaption><p>Parâmetros do modo de geração de volume</p></figcaption></figure>
 
 Sobre os parâmetros de execução:
 
@@ -68,13 +68,13 @@ Clique na aba «Carteiras do bot» à direita (ou em «Gerenciar carteiras») e 
 * depois de importar, use «Atualizar carteiras» para renovar os saldos e «Excluir todas» para limpar;
 * só as carteiras marcadas participam das operações.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Carteiras do bot"><figcaption><p>Carteiras do bot: importe e marque as que vão operar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Carteiras do bot"><figcaption><p>Carteiras do bot: importe e marque as que vão operar</p></figcaption></figure>
 
 ### 5. Comece a rodar
 
 Volte para a aba «Bot de valor de mercado», marque as carteiras e clique em «Iniciar»; o log aparece em tempo real. Para parar, clique em «Parar». Cada execução gera um registro.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Log de execução"><figcaption><p>Log de execução: iniciar / parar, registros e preço atual</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Log de execução"><figcaption><p>Log de execução: iniciar / parar, registros e preço atual</p></figcaption></figure>
 
 ## Resultado e cuidados
 

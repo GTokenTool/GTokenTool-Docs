@@ -26,7 +26,7 @@ I passaggi completi (coppia, importazione portafogli, quattro modalità, costi e
 
 Apri [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). La navigazione a sinistra mostra "Capitalizzazione" e il DEX predefinito è PumpFun AMM. Puoi entrare anche dall'[ingresso Raydium](raydium-volume-bot.md). Clicca **Connect** in alto a destra e verifica che la rete sia **Solana Mainnet**. Gli screenshot di questa guida mostrano lo stato vuoto senza portafoglio collegato.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Pagina Capitalizzazione con DEX predefinito PumpFun AMM"><figcaption><p>Entra nella pagina di capitalizzazione. Non è una schermata Letsbonk dedicata</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Pagina Capitalizzazione con DEX predefinito PumpFun AMM"><figcaption><p>Entra nella pagina di capitalizzazione. Non è una schermata Letsbonk dedicata</p></figcaption></figure>
 
 ### 2. Scegli "Bonk" in "DEX"
 
@@ -34,7 +34,7 @@ In "Coppia" apri il menu "DEX". Ha 11 voci, tra cui "Bonk"; non ci sono Letsbonk
 
 Dopo aver scelto "Bonk", seleziona token di destinazione e token di base, clicca "Importa portafoglio" in "Elenco portafogli" e imposta Pump, Dump, Volume di trading o Volume anti-sandwich. I passaggi sono quelli della guida principale e non li ripetiamo qui.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Il menu DEX mostra la voce Bonk"><figcaption><p>Scegli "Bonk" nel DEX. Nel menu non esiste il nome Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Il menu DEX mostra la voce Bonk"><figcaption><p>Scegli "Bonk" nel DEX. Nel menu non esiste il nome Letsbonk</p></figcaption></figure>
 
 ### 3. Avvia seguendo il flusso normale della capitalizzazione
 

@@ -23,7 +23,7 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets
 
 No canto superior direito, escolha **Solana Mainnet** e clique em “Connect” para conectar a carteira.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Migração de ativos de uma carteira"><figcaption><p>Carteira de origem: uma carteira / várias carteiras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Migração de ativos de uma carteira"><figcaption><p>Carteira de origem: uma carteira / várias carteiras</p></figcaption></figure>
 
 ### 2. Uma carteira: marque os ativos e informe o destino
 
@@ -31,7 +31,7 @@ O modo “uma carteira”, padrão, varre a carteira conectada. Clique em “Atu
 
 Em “Informe o endereço de destino”, preencha o endereço alvo. O rodapé resume quantas carteiras estão marcadas, quantos tokens e a taxa estimada.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Lista de tokens"><figcaption><p>Atualizar lista, marcar ativos e “incluir envio de SOL”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Lista de tokens"><figcaption><p>Atualizar lista, marcar ativos e “incluir envio de SOL”</p></figcaption></figure>
 
 ### 3. Várias carteiras: importe e depois migre (opcional)
 
@@ -42,11 +42,11 @@ Mude para “várias carteiras” e clique em “Importar carteira”. As opçõ
 
 Na importação manual, cole uma chave privada por linha ou envie um arquivo; o sistema remove duplicadas. Você também pode marcar “salvar também no assistente de carteiras local”.
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Modo várias carteiras"><figcaption><p>Modo várias carteiras: importe e migre em lote</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Modo várias carteiras"><figcaption><p>Modo várias carteiras: importe e migre em lote</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menu de importação de carteiras"><figcaption><p>Menu de importação: assistente local / importação manual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menu de importação de carteiras"><figcaption><p>Menu de importação: assistente local / importação manual</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Pop-up de importação de carteiras"><figcaption><p>Importação manual: uma chave privada por linha, com opção de arquivo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Pop-up de importação de carteiras"><figcaption><p>Importação manual: uma chave privada por linha, com opção de arquivo</p></figcaption></figure>
 
 {% hint style="warning" %}
 A chave privada é usada apenas localmente para assinar. Depois de qualquer operação que envolva chave privada, troque de carteira; nunca cole chaves privadas em ambiente que você não confia.
@@ -56,7 +56,7 @@ A chave privada é usada apenas localmente para assinar. Depois de qualquer oper
 
 Com o destino e os ativos marcados conferidos, clique no botão de migração e confirme a assinatura na carteira. A tarifa de rede real pode variar um pouco; vale o resultado on-chain.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Endereço de destino e taxa"><figcaption><p>Endereço de destino, resumo e taxa; assine após conectar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Endereço de destino e taxa"><figcaption><p>Endereço de destino, resumo e taxa; assine após conectar</p></figcaption></figure>
 
 ## Resultado e cuidados
 

@@ -1,5 +1,4 @@
 ---
-icon: book-open
 ---
 
 # Basi Solana per principianti

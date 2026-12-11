@@ -37,7 +37,7 @@ This group ID: -100xxxxxxxxxx
 
 '모니터링 설정'에서 '고급 설정'을 엽니다(선택, 기본 접힘). 이 페이지의 'Telegram 알림'은 기본 꺼짐이므로 직접 켠 뒤 '그룹 ID'에 이전 단계에서 복사한 그룹 ID를 입력합니다. 자리 표시자는 'Telegram 그룹 ID 입력'입니다.
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram 알림 켜고 그룹 ID 입력"><figcaption><p>자동 동결 페이지는 Telegram 알림이 기본 꺼짐이며 켠 뒤 '그룹 ID' 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram 알림 켜고 그룹 ID 입력"><figcaption><p>자동 동결 페이지는 Telegram 알림이 기본 꺼짐이며 켠 뒤 '그룹 ID' 입력</p></figcaption></figure>
 
 자동 동결과 Telegram 알림은 독립 스위치입니다. 알림만 보내거나 자동 동결만 켜거나 둘 다 켤 수 있습니다. 입력 후 페이지를 열어 두세요. 아래 그림은 이전 알림 형식 예시이며 메시지 구조 참고용일 뿐 이번 작업 결과가 아닙니다.
 

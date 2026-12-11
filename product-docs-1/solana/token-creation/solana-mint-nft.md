@@ -23,31 +23,31 @@ hidden: true
 
 발행 페이지 [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)을 열고 '지갑 연결'을 누른 뒤 네트워크 노드에서 **Main**(메인넷)을 선택합니다. 아래 그림은 테스트넷으로 설명하지만 실제 생성은 Main을 선택하세요.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>지갑 연결 클릭 및 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>지갑 연결 클릭 및 네트워크 선택</p></figcaption></figure>
 
 '지갑 연결'을 누르면 지갑 선택 창이 뜹니다. Phantom을 선택하고 지갑에서 연결을 확인합니다. 지갑에는 0.05 SOL 서비스 요금과 계정 렌트·네트워크 수수료를 낼 충분한 SOL이 있어야 하며 정확한 금액은 제출 전 페이지 표시를 기준으로 합니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Phantom 지갑 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Phantom 지갑 선택</p></figcaption></figure>
 
 연결에 성공하면 페이지 오른쪽 위에 지갑 주소가 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>오른쪽 위 지갑 주소 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>오른쪽 위 지갑 주소 표시</p></figcaption></figure>
 
 ### 2. NFT 모드 선택
 
 '토큰 모드' 드롭다운을 눌러 'NFT'를 선택합니다. 페이지가 NFT 입력 항목으로 전환됩니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>NFT 모드 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT 모드 선택</p></figcaption></figure>
 
 ### 3. NFT 이미지 업로드
 
 Logo 영역을 눌러 NFT로 사용할 이미지를 선택합니다. 권장 크기는 1000×1000픽셀이며 png, jpg, gif를 지원합니다. 업로드되지 않으면 네트워크를 바꿔 다시 시도하세요. 성공하면 업로드 영역에 이미지와 파일명이 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>NFT 이미지 업로드</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>NFT 이미지 업로드</p></figcaption></figure>
 
 ### 4. NFT 정보 입력
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>NFT 정보 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>NFT 정보 입력</p></figcaption></figure>
 
 **NFT 전체 이름**: NFT 이름, 최대 32자.
 
@@ -59,7 +59,7 @@ Logo 영역을 눌러 NFT로 사용할 이미지를 선택합니다. 권장 크�
 
 아래 항목은 모두 선택이며 필요 없으면 비워 둡니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>선택 정보 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>선택 정보 입력</p></figcaption></figure>
 
 **공식 웹사이트**: 프로젝트 공식 웹사이트 링크.
 
@@ -75,7 +75,7 @@ Logo 영역을 눌러 NFT로 사용할 이미지를 선택합니다. 권장 크�
 
 '고급 옵션' 스위치를 켜면 생성 시 다음 권한을 포기할지 결정할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>고급 옵션</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>고급 옵션</p></figcaption></figure>
 
 **업데이트 권한 포기**: 포기 후 NFT 메타데이터(이름, 심볼, 이미지 등)를 수정할 수 없습니다.
 

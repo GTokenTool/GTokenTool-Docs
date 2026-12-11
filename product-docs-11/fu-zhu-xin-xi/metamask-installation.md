@@ -30,9 +30,9 @@ Apri la [pagina di download del sito ufficiale MetaMask](https://metamask.io/dow
 
 Controlla l'icona della volpe e l'autore `metamask.io`, clicca "Add to Chrome" → "Aggiungi estensione" e, a installazione conclusa, fissa l'icona nella barra degli strumenti del browser per ritrovarla facilmente.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Cerca MetaMask nel Chrome Web Store e verifica che l'autore sia metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Cerca MetaMask nel Chrome Web Store e verifica che l'autore sia metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Clicca "Add to Chrome" per installare l'estensione</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Clicca "Add to Chrome" per installare l'estensione</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Nella finestra del browser clicca "Aggiungi estensione"</p></figcaption></figure>
 

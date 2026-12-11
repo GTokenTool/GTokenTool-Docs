@@ -20,47 +20,47 @@ PancakeSwap は BSC で最もよく使われる DEX です。このページで�
 
 PancakeSwap を開きます：[https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc)。右上の「Connect」をクリックします。
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>PancakeSwap を開く</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>PancakeSwap を開く</p></figcaption></figure>
 
 MetaMask を選択し、ウォレットで確認します。
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>ウォレットを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>ウォレットを選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>接続完了</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>接続完了</p></figcaption></figure>
 
 ### 2. 流動性ページを開いて V2 を選択
 
 メニューの「Earn」→「Farms / Liquidity」を開くか、[流動性ポジション](https://pancakeswap.finance/liquidity/positions) を直接開きます。
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>流動性へ移動</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>流動性へ移動</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>流動性ポジションのページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>流動性ポジションのページ</p></figcaption></figure>
 
 「Add Liquidity」をクリックします。
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>流動性を追加</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>流動性を追加</p></figcaption></figure>
 
 ### 3. ペアを選択
 
 2 つのトークンを選びます。通常は左に BNB か USDT、右に自分のトークンを選びます。
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>ペアを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>ペアを選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>自分のトークンを検索</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>自分のトークンを検索</p></figcaption></figure>
 
 ペアを選んだら、必ず「V2」を選択してください。V3 は標準トークン向けで、独自の仕組みを持つトークンは V2 に追加する必要があります。
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>V2 を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>V2 を選択</p></figcaption></figure>
 
 ### 4. 数量を入力し、承認して追加
 
 計画に沿って両側の数量を入力します。2 つの数量の比率が初期価格になります。たとえば 1000 USDT と 1000 トークンなら、上場価格は 1U です。
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>両側の数量を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>両側の数量を入力</p></figcaption></figure>
 
 USDT と自分のトークンを順に承認します。
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>トークンを承認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>トークンを承認</p></figcaption></figure>
 
 承認が完了したら「Add」をクリックし、ウォレットで確認します。完了後に流動性ページへ戻ると、プール情報が表示されます。
 
@@ -70,25 +70,25 @@ USDT と自分のトークンを順に承認します。
 
 流動性ページで自分のポジションを開き、「Manage」をクリックします。
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>ポジションを管理</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>ポジションを管理</p></figcaption></figure>
 
 「Remove」をクリックします。
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>流動性を削除</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>流動性を削除</p></figcaption></figure>
 
 撤去する割合を選びます。50% で半分、`Max` で 100% です。
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>撤去割合を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>撤去割合を選択</p></figcaption></figure>
 
 「Approve」をクリックし、ウォレットで承認します。
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>承認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>承認</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
 
 続いて「Remove」をクリックし、取引を順に確認すると流動性を撤去できます。流動性ページへ戻ると、ポジションは消えています。
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>削除を確認</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>削除を確認</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>オンチェーン確認待ち</p></figcaption></figure>
 

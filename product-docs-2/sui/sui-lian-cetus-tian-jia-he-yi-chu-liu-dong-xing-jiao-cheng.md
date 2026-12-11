@@ -26,13 +26,13 @@ Mở [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 Nhập địa chỉ token cần tìm và nhấp 「Tất cả pool」:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Tra được thông tin pool đã tạo, nhấp vào dòng đó để vào trang chi tiết pool:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Tra được thông tin pool đã tạo, nhấp vào dòng đó để vào trang
 
 Thường dùng trượt giá mặc định là được. Chọn số lượng thanh khoản muốn thêm, nhấp thêm thanh khoản, xác nhận giao dịch trong ví hiện ra là hoàn tất.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

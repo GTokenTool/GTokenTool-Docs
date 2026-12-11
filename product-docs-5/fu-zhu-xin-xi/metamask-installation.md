@@ -30,9 +30,9 @@ Abra a [página de download do site da MetaMask](https://metamask.io/download/) 
 
 Confira o ícone da raposinha e o publisher `metamask.io`, clique em "Add to Chrome" → "Adicionar extensão" e, ao terminar, fixe o ícone na barra de ferramentas para abrir mais rápido depois.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Busque MetaMask na Chrome Web Store e confirme o publisher metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Busque MetaMask na Chrome Web Store e confirme o publisher metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Clique em "Add to Chrome" para instalar a extensão</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Clique em "Add to Chrome" para instalar a extensão</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>No pop-up do navegador, clique em "Adicionar extensão"</p></figcaption></figure>
 

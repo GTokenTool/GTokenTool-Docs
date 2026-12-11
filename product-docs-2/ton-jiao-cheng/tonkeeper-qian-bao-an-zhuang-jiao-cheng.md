@@ -18,7 +18,7 @@ Tonkeeper là một trong những ví phổ biến nhất của hệ sinh thái 
 
 Mở link cửa hàng ở trên, nhấp 「Thêm vào Chrome」.
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Một hộp thoại hiện ra, nhấp 「Thêm tiện ích」.
 

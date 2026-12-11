@@ -28,9 +28,9 @@ Apri [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/l
 
 Se sei arrivato dall'ingresso liquidità della dashboard del token, la pagina precompila da sola l'indirizzo dei token LP del pool attuale e puoi passare direttamente al punto 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Scegli la coppia e ricava l'indirizzo dei token LP</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Scegli la coppia e ricava l'indirizzo dei token LP</p></figcaption></figure>
 
 ### 2. Ricava l'indirizzo dei token LP
 
@@ -46,7 +46,7 @@ Puoi anche passare alla modalità manuale e inserire direttamente l'indirizzo de
 * **Data di sblocco**: deve essere nel futuro.
 * **Nome del blocco**: finisce nel contratto, puoi lasciarlo vuoto; per esempio "Liquidità bloccata 2 anni".
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Scegli la coppia, ricava l'indirizzo LP e compila i parametri del blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Scegli la coppia, ricava l'indirizzo LP e compila i parametri del blocco</p></figcaption></figure>
 
 ### 4. Invia
 
@@ -54,7 +54,7 @@ Al primo blocco devi autorizzare i token LP al contratto di lock; se l'autorizza
 
 Clicca `Conferma il blocco della liquidità` e completa nel portafoglio le transazioni di autorizzazione e blocco. A operazione riuscita il blocco LP compare in [I miei blocchi](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Dopo il controllo clicca "Invia" e completa autorizzazione e blocco nel portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Dopo il controllo clicca "Invia" e completa autorizzazione e blocco nel portafoglio</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 
@@ -63,7 +63,7 @@ Clicca `Conferma il blocco della liquidità` e completa nel portafoglio le trans
 * Prima della scadenza puoi `Proroga la durata` oppure `Aggiungi quantità`; il contratto non permette di ridurre la quantità bloccata.
 * Il blocco non influisce sugli scambi: gli utenti comprano e vendono come prima, solo la liquidità bloccata non può essere ritirata prima dello sblocco.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Dopo la creazione il blocco è visibile in "I miei blocchi"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Dopo la creazione il blocco è visibile in "I miei blocchi"</p></figcaption></figure>
 
 ## Domande frequenti
 

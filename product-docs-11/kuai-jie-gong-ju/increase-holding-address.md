@@ -19,19 +19,19 @@ description: Più indirizzi che possiedono il token, passo dopo passo, con distr
 
 Apri [Aumenta gli holder](https://gtokentool.com/increaseAddr?chainId=56), connetti il portafoglio e controlla la rete.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Inserisci token e quantità
 
 Inserisci l'indirizzo del token, la quantità da inviare a ogni indirizzo e quanti indirizzi generare; un'operazione copre al massimo 200 indirizzi, oltre si divide in batch automaticamente.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Inserisci token, quantità per indirizzo e numero totale di indirizzi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Inserisci token, quantità per indirizzo e numero totale di indirizzi</p></figcaption></figure>
 
 ### 3. Controlla la commissione e invia
 
 La commissione si paga per batch: controllala, clicca invia e conferma nel portafoglio.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Controlla la commissione e invia</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Controlla la commissione e invia</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

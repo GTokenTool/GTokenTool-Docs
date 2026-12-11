@@ -1,5 +1,4 @@
 ---
-icon: megaphone
 ---
 
 # Configurare avvisi auto-freeze

@@ -27,7 +27,7 @@ GTokenTool の Sui 発行ツールはコード不要です。ウォレットを�
 
 ページに入ったら、右上でネットワークが **メインネット** であることを確認し、「ウォレットを接続」をクリックして、表示されるウォレット拡張で承認します。接続に成功すると右上にウォレットアドレスが表示されます。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. 基本情報を入力
 
@@ -38,7 +38,7 @@ GTokenTool の Sui 発行ツールはコード不要です。ウォレットを�
 * **トークン精度：**9 を推奨。精度 9 の場合、総量上限は 10,000,000,000。
 * **発行総量：**整数のみ。すべて現在接続中のウォレットへミントされます。
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="基本情報を入力"><figcaption><p>基本情報：名称、シンボル、精度、発行総量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="基本情報を入力"><figcaption><p>基本情報：名称、シンボル、精度、発行総量</p></figcaption></figure>
 
 ### 3. ロゴと概要をアップロード（任意）
 
@@ -52,13 +52,13 @@ GTokenTool の Sui 発行ツールはコード不要です。ウォレットを�
 * **ブラックリストを有効化：**発行後、「トークン管理 → ブラックリスト」で指定アドレスを追加できます。
 * **カスタム末尾：**末尾はモジュール名の一部としてコントラクトに書き込まれ、小文字のみ使用できます。
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="機能オプション"><figcaption><p>機能オプション：ブラックリスト、カスタム末尾</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="機能オプション"><figcaption><p>機能オプション：ブラックリスト、カスタム末尾</p></figcaption></figure>
 
 ### 5. 発行を確認して署名
 
 「デプロイ費用：**10 SUI**」（ネットワーク Gas は別途）を確認し、「発行」をクリックして、ウォレットで承認と費用の支払いを確認します。
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="発行ボタンと費用"><figcaption><p>発行エリア：デプロイ費用 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="発行ボタンと費用"><figcaption><p>発行エリア：デプロイ費用 10 SUI</p></figcaption></figure>
 
 デプロイに成功したら、[Sui エクスプローラー](https://suiscan.xyz/) で取引とトークン情報を確認できます。
 

@@ -22,7 +22,7 @@ description: '토큰 동결 권한으로 단일 또는 여러 보유 계정을 �
 
 지갑을 연결하고 네트워크 노드에서 **Main**(메인넷)을 선택합니다.
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>지갑 연결 및 네트워크 선택</p></figcaption></figure>
 
 ### 2. 작업 방식 선택: 단일 동결 / 해제
 
@@ -30,13 +30,13 @@ description: '토큰 동결 권한으로 단일 또는 여러 보유 계정을 �
 
 단일 작업은 '동결 / 해제'를 누릅니다. 보유 지갑이나 토큰 계정 하나를 동결·해제하며 동결된 계정은 해당 토큰을 받거나 보낼 수 없습니다.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>단일 동결</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>단일 동결</p></figcaption></figure>
 
 ### 3. 주소 입력 후 '동결' 또는 '해제' 실행
 
 먼저 '토큰 주소'에 토큰 주소를 입력합니다. 로드되면 오른쪽 '작업 요약'에 동결 권한 주소와 현재 지갑의 권한 보유 여부가 표시됩니다('현재 지갑에 권한 있음'일 때만 계속 가능).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>토큰 주소 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>토큰 주소 입력</p></figcaption></figure>
 
 이어서 '작업 주소'에서 차례로 설정합니다.
 
@@ -46,33 +46,33 @@ description: '토큰 동결 권한으로 단일 또는 여러 보유 계정을 �
 
 입력 후 오른쪽 작업 요약에 토큰 심볼, 대상 주소 보유량, 동결 상태가 표시됩니다. 확인 후 오른쪽 버튼을 누르고 지갑에서 거래를 승인합니다.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>주소 유형 선택, 주소 입력, 실행 동작 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>주소 유형 선택, 주소 입력, 실행 동작 선택</p></figcaption></figure>
 
 ### 4. 일괄 동결 / 해제
 
 여러 주소를 한 번에 처리하려면 '일괄 동결 / 해제'를 누릅니다. 먼저 보유 주소를 필터링한 뒤 선택한 계정에 동결·해제를 일괄 실행합니다.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>일괄 동결</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>일괄 동결</p></figcaption></figure>
 
 **① 토큰 주소 입력**: 단일 작업과 같이 먼저 토큰 주소를 입력합니다.
 
-<figure><img src="../.gitbook/assets/image (515).png" alt=""><figcaption><p>토큰 주소 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>토큰 주소 입력</p></figcaption></figure>
 
 **② 주소 유형과 실행 동작 선택**: 주소 유형은 '보유 지갑 주소' 또는 '보유 계정 주소', 실행 동작은 '동결' 또는 '해제'.
 
-<figure><img src="../.gitbook/assets/image (516).png" alt=""><figcaption><p>주소 유형과 실행 동작 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>주소 유형과 실행 동작 선택</p></figcaption></figure>
 
 **③ 필터 조건 설정(선택)**: '보유 가치'(SOL 이상)와 '토큰 잔액'(이상)을 입력할 수 있습니다. 보유 가치는 현재 가격으로 토큰 수량을 환산하며 두 항목을 모두 입력하면 어느 하나를 충족하는 주소가 유지됩니다.
 
-<figure><img src="../.gitbook/assets/image (517).png" alt=""><figcaption><p>보유 가치, 토큰 잔액 선택 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>보유 가치, 토큰 잔액 선택 입력</p></figcaption></figure>
 
 **④ 화이트리스트 입력(선택)**: 한 줄에 지갑 주소 하나. 화이트리스트 주소는 동결되지 않습니다.
 
-<figure><img src="../.gitbook/assets/image (519).png" alt=""><figcaption><p>화이트리스트(제외 항목)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>화이트리스트(제외 항목)</p></figcaption></figure>
 
 **⑤ 동결 목록 생성**: '보유 지갑 주소 조회'를 누르면 조건에 맞는 주소가 '블랙리스트'에 들어가고 주소 수가 표시됩니다. 목록을 하나씩 확인한 뒤 일괄 작업을 제출하고 지갑에서 거래를 승인합니다.
 
-<figure><img src="../.gitbook/assets/image (521).png" alt=""><figcaption><p>보유 지갑 주소 조회, 동결 목록 생성</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>보유 지갑 주소 조회, 동결 목록 생성</p></figcaption></figure>
 
 ## 결과와 주의사항
 

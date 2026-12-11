@@ -19,7 +19,7 @@ GTokenTool の一括生成ツールは、複数の TRON ウォレットアドレ
 
 ウォレット接続は不要で、数量を入力するだけで生成できます。
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="ウォレットの一括生成"><figcaption><p>ウォレットの一括生成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="ウォレットの一括生成"><figcaption><p>ウォレットの一括生成</p></figcaption></figure>
 
 ### 2. 生成数を入力
 
@@ -29,7 +29,7 @@ GTokenTool の一括生成ツールは、複数の TRON ウォレットアドレ
 
 「生成」をクリックすると、鍵ペアがページ内のローカル乱数で生成されます。TronWeb と同じ secp256k1 経路を使い、サーバーへアップロードされません。生成中は「生成中… x / 総数」と進捗バーが表示され、数が多い場合はいつでも「停止」をクリックできます。生成済みのウォレットは残ります。完了すると、表に各ウォレットのアドレスと秘密鍵が表示されます。
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="生成結果"><figcaption><p>生成結果（スクリーンショットの秘密鍵はマスク済み）</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="生成結果"><figcaption><p>生成結果（スクリーンショットの秘密鍵はマスク済み）</p></figcaption></figure>
 
 ### 4. エクスポートまたはコピー
 

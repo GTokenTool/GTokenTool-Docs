@@ -23,7 +23,7 @@ description: コピートレード：1 つのトークンの V2/V3 プールを�
 
 [コピートレード](https://www.gtokentool.com/bot/follow?chainId=56) を開き、上部のネットワークメニューで BNB Chain であることを確認し、右上の「ウォレットを接続」をクリックして **Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。接続後に実行ウォレットの表示と取引の送信が可能になります。
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. DEX を選び、トークンアドレスを入力して手数料ティアを選択
 
@@ -31,7 +31,7 @@ description: コピートレード：1 つのトークンの V2/V3 プールを�
 
 V3 の DEX を選んだ場合は手数料レベルも選びます。PancakeSwap V3 は 0.01% / 0.05% / 0.25% / 1%、Uniswap V3 は 0.01% / 0.05% / 0.3% / 1% です。この DEX にプールがないティアはグレー表示になります。ティアごとに価格が異なるため、どのティアを追うかは自分で決めます。「基軸トークン（プール）」を空欄にするとネイティブトークン（BNB）プール、USDT などの基軸トークンも選べます。
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX を選び、トークンアドレスを入力するとペアと監視プールが自動表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>DEX を選び、トークンアドレスを入力するとペアと監視プールが自動表示</p></figcaption></figure>
 
 ### 3. ホワイトリスト、金額範囲、コピー方向を設定
 
@@ -41,7 +41,7 @@ V3 の DEX を選んだ場合は手数料レベルも選びます。PancakeSwap 
 
 最後に方向をチェックします。買い注文は「買いを追う」または「逆に売る」、売り注文は「売りを追う」または「逆に買う」を選べ、2 つのスイッチは片方だけオンにできます。このブロックの下に重要な事実が書かれています：ルールに一致すると即座に取引を送信し、二次確認はなく、1 回ごとに約定額の 5% のサービス料がかかります。
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>ホワイトリスト、金額範囲、比率、スリッページ、売買方向</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>ホワイトリスト、金額範囲、比率、スリッページ、売買方向</p></figcaption></figure>
 
 ### 4. 実行ウォレットを準備
 
@@ -49,19 +49,19 @@ V3 の DEX を選んだ場合は手数料レベルも選びます。PancakeSwap 
 
 ウォレットが足りない、または入れ替えたい場合は、カード右側の「ウォレット管理」をクリックして「ボットウォレット」を開き、秘密鍵のインポートまたは新規生成を行います。コピートレードの実行中はウォレットプールを変更できず、先に停止する必要があります。
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>実行ウォレット：アドレス、残高、コピー順序</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>実行ウォレット：アドレス、残高、コピー順序</p></figcaption></figure>
 
 ### 5. コピートレードを開始
 
 「コピートレードを開始」をクリックして監視を始めます。実行中はパネル上部に赤い「コピートレード実行中」バーが表示され、その後に スキャン / マッチ / 実行 / スキップ の 4 つのカウントが続きます。この間は設定がロックされ、変更するには先に「コピートレードを停止」をクリックします。サイト内の他のページへ移動しても停止せず、ページを閉じるか更新する、またはパブリックチェーンを切り替えると停止します。
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>「コピートレードを開始」でプールの約定監視を開始</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>「コピートレードを開始」でプールの約定監視を開始</p></figcaption></figure>
 
 ## 結果と注意点
 
 開始後、ログには監視を始めたペアとプール数、実際に有効な設定、各コピーまたはスキップの理由が 1 行ずつ記録されます。
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>実行ログ：監視プール、有効な設定、除外された約定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>実行ログ：監視プール、有効な設定、除外された約定</p></figcaption></figure>
 
 * ログで「元注文」と表示されるハッシュはコピーのきっかけになった他人の取引、「取引」と表示されるのが自分が送った取引です。ハッシュはクリックするとブロックエクスプローラーで確認できます。
 * スキップは 2 種類の表示があります。ホワイトリスト外、除外アドレスに一致、対応する方向がオフなどは「直近 1 分間のフィルター」として 1 行にまとめて件数を表示します。金額が範囲外、ウォレット残高不足、ガス代予備不足などはその場で 1 行のスキップとして表示します。「スキップ済みを隠す」でスキップ行を隠せます。

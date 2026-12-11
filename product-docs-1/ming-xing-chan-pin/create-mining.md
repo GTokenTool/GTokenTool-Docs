@@ -23,11 +23,11 @@ GTokenTool의 스테이킹 마이닝 도구는 시작 시간, 마이닝 기간, 
 
 [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56)을 열고 지갑을 연결해 네트워크를 선택합니다. 배포 요금은 현재 네트워크 기준으로 표시됩니다.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>마이닝 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>마이닝 파라미터 입력</p></figcaption></figure>
 
 ### 2. 마이닝 파라미터 입력
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>스테이킹 토큰, 보상 토큰, 일일 보상 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>스테이킹 토큰, 보상 토큰, 일일 보상 입력</p></figcaption></figure>
 
 * **시작 시간**: 이 시각부터 이자가 발생하며 미래로 설정할 수 있습니다.
 * **마이닝 기간(일)**: 풀이 운영되는 일수.
@@ -38,7 +38,7 @@ GTokenTool의 스테이킹 마이닝 도구는 시작 시간, 마이닝 기간, 
 
 ### 3. 선택 제한
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>락업 기간과 주소당 상한 등 선택 제한 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>락업 기간과 주소당 상한 등 선택 제한 설정</p></figcaption></figure>
 
 * **최대 스테이킹**: 주소당 최대 스테이킹 수량.
 * **최소 스테이킹**: 주소당 최소 스테이킹 수량.
@@ -51,16 +51,16 @@ GTokenTool의 스테이킹 마이닝 도구는 시작 시간, 마이닝 기간, 
 
 페이지 하단에 배포 서비스 요금이 표시됩니다. 파라미터를 확인하고 `스테이킹 마이닝 생성 확인`을 누른 뒤 지갑에서 보상 토큰 승인, 배포 요금, Gas를 완료합니다. 승인 한도가 충분하면 승인을 건너뛰고 바로 배포합니다.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>배포 요금 확인 후 풀 생성</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>배포 요금 확인 후 풀 생성</p></figcaption></figure>
 
 ## 결과와 주의사항
 
 * 풀이 [스테이킹 마이닝 목록](https://www.gtokentool.com/miningList)에 나타나며 사용자가 스테이킹 토큰 주소로 검색해 스테이킹 페이지로 들어갈 수 있습니다.
 * 풀 페이지에 참여 인원, 총 스테이킹량, 시작·종료 시간, 총 지급량, 락업 기간, 스테이킹/보상 토큰이 표시됩니다. 사용자는 여기서 스테이킹·해제·수익 수령을 합니다.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>풀 페이지에 표시되는 온체인 데이터</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>풀 페이지에 표시되는 온체인 데이터</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>사용자가 스테이킹하고 수익 수령</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>사용자가 스테이킹하고 수익 수령</p></figcaption></figure>
 
 * 소유자는 [풀 관리](https://www.gtokentool.com/mining/info?chainId=56)에서 다음을 할 수 있습니다.
   * 프로젝트 이름, 소개, 공식 웹사이트, Telegram, Twitter, YouTube 수정. 스테이킹 페이지에 표시됩니다.
@@ -68,7 +68,7 @@ GTokenTool의 스테이킹 마이닝 도구는 시작 시간, 마이닝 기간, 
   * 스테이킹량, 보상 잔액 등 온체인 정보 확인.
 * 프로젝트 자료와 락업 기간 외에 보상, 기간, 한도 등 파라미터는 생성 후 변경할 수 없습니다.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>풀 관리 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>풀 관리 페이지</p></figcaption></figure>
 
 ## 자주 묻는 질문
 

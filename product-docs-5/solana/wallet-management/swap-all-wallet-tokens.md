@@ -23,17 +23,17 @@ Abra a página: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAll
 
 O modo padrão é “carteira”: conecte a carteira e clique em “Atualizar lista”.
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Venda total no modo carteira"><figcaption><p>Origem: modo carteira / modo chave privada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Venda total no modo carteira"><figcaption><p>Origem: modo carteira / modo chave privada</p></figcaption></figure>
 
 Se for usar o modo “chave privada”, importe a chave conforme a orientação da página (nunca em ambiente que você não confia).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Venda total no modo chave privada"><figcaption><p>Modo chave privada: importe a chave e atualize a lista</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Venda total no modo chave privada"><figcaption><p>Modo chave privada: importe a chave e atualize a lista</p></figcaption></figure>
 
 ### 2. Marque os tokens a vender
 
 A lista mostra o símbolo do token, o endereço, o valor e o saldo. Marque manualmente ou defina “selecionar automaticamente ≥ $” e clique em “Selecionar” (o valor de exemplo costuma ser 1; ajuste como quiser). A página resume quantos tokens foram marcados, o valor marcado e o valor total da carteira.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Lista de tokens e seleção automática"><figcaption><p>Lista de tokens, limite de seleção automática e resumo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Lista de tokens e seleção automática"><figcaption><p>Lista de tokens, limite de seleção automática e resumo</p></figcaption></figure>
 
 {% hint style="warning" %}
 Vender é executar a venda: existe slippage e existe chance de a operação não ser preenchida. Confira a lista antes de enviar; para valores altos, teste primeiro com uma quantia pequena.
@@ -43,7 +43,7 @@ Vender é executar a venda: existe slippage e existe chance de a operação não
 
 Confira a linha de taxa (**taxa: 1%**) e dispare a transação, confirmando na carteira. Trocas que falham não pagam taxa de plataforma, mas a tarifa de rede pode ter sido cobrada.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Confirmação e linha de taxa"><figcaption><p>Resumo e linha de taxa: assine e envie depois de conectar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Confirmação e linha de taxa"><figcaption><p>Resumo e linha de taxa: assine e envie depois de conectar</p></figcaption></figure>
 
 ## Resultado e cuidados
 

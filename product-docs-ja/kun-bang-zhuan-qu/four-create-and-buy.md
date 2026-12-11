@@ -32,7 +32,7 @@ description: Four.meme でトークンを作成すると同時に、複数ウォ
 
 Four 専用エリアは BNB Chain メインネットでのみ利用できます。画面上部に「BNB Chain のみ」という案内が出ている場合は、先にネットワークを切り替えてください。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four 専用エリア：Four.meme トークンを作成し、複数ウォレットで同一ブロックの初回購入</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Four 専用エリア：Four.meme トークンを作成し、複数ウォレットで同一ブロックの初回購入</p></figcaption></figure>
 
 ### 2. トークン情報を入力してロゴをアップロード
 
@@ -44,7 +44,7 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 * **説明**：このトークンを 1 文で紹介します。
 * **公式サイト / X / Telegram**：任意。入力すると作成パラメータに含まれます。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>トークン情報とロゴを入力。ソーシャルリンクは任意</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>トークン情報とロゴを入力。ソーシャルリンクは任意</p></figcaption></figure>
 
 ### 3. 基軸トークンを選択
 
@@ -52,7 +52,7 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 
 右側には、この基軸トークンの調達総額、初回区分の金額、価格ステップが表示されます。基軸トークンごとにパラメータが異なるため、画面表示に従ってください。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>基軸トークンを選択。右側に調達総額と価格ステップを表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>基軸トークンを選択。右側に調達総額と価格ステップを表示</p></figcaption></figure>
 
 ### 4. 税率を設定（任意）
 
@@ -65,7 +65,7 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 
 画面には「現在の合計 x%」がリアルタイムで表示され、100% のときだけ送信できます。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>税を有効にすると、4 項目の配分合計を 100% にする必要があります</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>税を有効にすると、4 項目の配分合計を 100% にする必要があります</p></figcaption></figure>
 
 ### 5. ウォレットを生成またはインポート
 
@@ -81,7 +81,7 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 * 各ウォレットに約 0.001 BNB の購入ガス代を残します。
 * 秘密鍵はローカルで署名するだけで、アップロードや保存は行いません。使用後はウォレットの切り替えをおすすめします。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>ウォレット管理：秘密鍵をインポートするか、新しいウォレットを生成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>ウォレット管理：秘密鍵をインポートするか、新しいウォレットを生成</p></figcaption></figure>
 
 ### 6. ウォレットごとの購入金額を設定
 
@@ -89,7 +89,7 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 
 画面には「購入合計」とサービス料が集計されます。3 ウォレットの例では、**5 件**の取引が送信されます（作成 + サービス料 + 3 件の購入）。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>3 つのウォレットを生成し、行ごとに購入金額を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>3 つのウォレットを生成し、行ごとに購入金額を入力</p></figcaption></figure>
 
 ### 7. 「作成して初回購入」をクリック
 
@@ -104,9 +104,9 @@ Four 専用エリアは BNB Chain メインネットでのみ利用できます�
 
 成功すると下に今回作成した**トークンのコントラクトアドレス**が表示され、コピーできます。「時価総額ボットへ」をクリックすると、このアドレスを持ったまま続けて操作できます。
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>サービス料と購入合計を確認し、作成して初回購入をクリック</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>サービス料と購入合計を確認し、作成して初回購入をクリック</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>作成成功：トークンアドレスと完了したステップを表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>作成成功：トークンアドレスと完了したステップを表示</p></figcaption></figure>
 
 ## 結果と注意点
 

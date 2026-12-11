@@ -15,13 +15,13 @@ description: "Upload ảnh hàng loạt: tải nhiều ảnh một lần, nhận
 
 Mở [Upload ảnh hàng loạt](https://gtokentool.com/tool/upload?chainId=56), nhấp upload chọn ảnh cục bộ, hỗ trợ định dạng ảnh thông thường.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Công cụ upload ảnh hàng loạt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Công cụ upload ảnh hàng loạt</p></figcaption></figure>
 
 ### 2. Upload và sao chép liên kết
 
 Upload xong sẽ trả về liên kết dùng được trực tiếp trong hợp đồng; sao chép từng liên kết để dùng.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Upload xong sao chép liên kết ảnh</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Upload xong sao chép liên kết ảnh</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

@@ -15,13 +15,13 @@ description: "Caricamento immagini in blocco: più immagini in una volta e link 
 
 Apri [Carica immagini in blocco](https://gtokentool.com/tool/upload?chainId=56) e clicca per scegliere le immagini dal tuo computer; sono supportati i formati più comuni.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Lo strumento per caricare immagini in blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Lo strumento per caricare immagini in blocco</p></figcaption></figure>
 
 ### 2. Carica e copia i link
 
 Terminato il caricamento la pagina restituisce i link da scrivere direttamente nel contratto: copiali uno per uno e usali.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Dopo il caricamento copia i link delle immagini</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Dopo il caricamento copia i link delle immagini</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

@@ -1,6 +1,5 @@
 ---
 description: A quick and easy tutorial on how to issue Solana tokens.
-icon: coins
 ---
 
 # Creazione token Solana in un clic (indirizzo vanity)

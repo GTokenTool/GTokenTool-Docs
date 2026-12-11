@@ -23,13 +23,13 @@ Abra a página de congelamento automático: [https://sol.gtokentool.com/zh-CN/ma
 
 Clique em **Connect** no canto superior direito e confirme a rede **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Página de congelamento automático, com Connect e Solana Mainnet no canto superior direito"><figcaption><p>Entre na página, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Página de congelamento automático, com Connect e Solana Mainnet no canto superior direito"><figcaption><p>Entre na página, conecte a carteira e confirme a rede Solana Mainnet</p></figcaption></figure>
 
 ### 2. Escolha o modo de monitoramento
 
 Em “configurações de monitoramento”, escolha o modo. A página vem com “monitoramento um-para-muitos”, explicando que basta uma carteira para monitorar todos os tokens selecionados. Em “monitoramento muitos-para-muitos”, carteira e token se correspondem, a 1ª carteira para o 1º token, e assim por diante. Use “um-para-muitos” quando todos os tokens compartilham a mesma carteira de assinatura; use “muitos-para-muitos” quando cada token precisa de uma carteira própria.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Configurações de monitoramento: um-para-muitos, congelamento automático, adicionar ao monitoramento automaticamente, configurações avançadas"><figcaption><p>Padrão “um-para-muitos”. Congelamento automático e adição automática ao monitoramento vêm desligados</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Configurações de monitoramento: um-para-muitos, congelamento automático, adicionar ao monitoramento automaticamente, configurações avançadas"><figcaption><p>Padrão “um-para-muitos”. Congelamento automático e adição automática ao monitoramento vêm desligados</p></figcaption></figure>
 
 ### 3. Ative, se precisar, “congelamento automático” e “adicionar ao monitoramento automaticamente”
 
@@ -45,19 +45,19 @@ Congelamento automático e aviso no Telegram são dois interruptores independent
 
 **Notificação do Telegram:** nesta página vem desligada. Ao ativar, aparece o “ID do grupo”, com a dica “informe o ID do seu grupo do Telegram”. Para descobrir o ID e convidar o bot, veja [Configurar alertas de congelamento automático](set-up-auto-freeze-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Notificação do Telegram ativada e ID do grupo"><figcaption><p>Nesta página a notificação do Telegram vem desligada; ative e preencha o “ID do grupo”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Notificação do Telegram ativada e ID do grupo"><figcaption><p>Nesta página a notificação do Telegram vem desligada; ative e preencha o “ID do grupo”</p></figcaption></figure>
 
 **Condições de disparo:** por padrão, todas disparam. “Filtrar pelo tamanho da ordem de compra” vem desligado. Ao ativar, aparecem “quantidade comprada em SOL ≥” e “quantidade comprada em TOKEN ≥”, com a dica “deixe em branco se não quiser usar esta condição”. Aqui não existe campo de USDC.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Filtro por tamanho da ordem: quantidade comprada em SOL e em TOKEN"><figcaption><p>Com “filtrar pelo tamanho da ordem de compra” ativado, defina a condição por SOL ou por TOKEN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Filtro por tamanho da ordem: quantidade comprada em SOL e em TOKEN"><figcaption><p>Com “filtrar pelo tamanho da ordem de compra” ativado, defina a condição por SOL ou por TOKEN</p></figcaption></figure>
 
 **Lista branca de congelamento:** endereços na lista branca não são congelados. Ao ativar, preencha no formato “um endereço de carteira por linha”.
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Lista branca de congelamento, com a dica de um endereço por linha"><figcaption><p>Lista branca de congelamento: um endereço de carteira por linha</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Lista branca de congelamento, com a dica de um endereço por linha"><figcaption><p>Lista branca de congelamento: um endereço de carteira por linha</p></figcaption></figure>
 
 **Escolha de DEX / rota do pool:** o padrão é PumpFun Swap e as opções atuais são Raydium CLMM e PumpFun Swap. Ao mesmo tempo, a “descrição” da página diz: “hoje é possível adicionar e rastrear o pool de liquidez USDC da Raydium CLMM; garanta que a carteira de rastreamento tenha SOL e tokens suficientes, além de um pouco de USDC” e “para adicionar tokens, desligue o rastreamento antes; se a operação não desligar, atualize a página”. O menu tem PumpFun Swap, mas a descrição só cita Raydium CLMM. Vale o pool que você realmente quer monitorar: escolha a DEX correspondente na página e observe os avisos da “descrição”.
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="Menu de escolha de DEX: Raydium CLMM e PumpFun Swap"><figcaption><p>A escolha de DEX hoje tem Raydium CLMM e PumpFun Swap, com PumpFun Swap como padrão</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="Menu de escolha de DEX: Raydium CLMM e PumpFun Swap"><figcaption><p>A escolha de DEX hoje tem Raydium CLMM e PumpFun Swap, com PumpFun Swap como padrão</p></figcaption></figure>
 
 ### 5. Adicione tokens à fila
 
@@ -65,7 +65,7 @@ A “fila de tokens” tem “Adicionar token”, “Excluir selecionados”, �
 
 Ao clicar em “Adicionar token” ou “+ Adicionar token”, a janela “adicionar monitoramento de token” é a mesma da página de follow-up: informe um endereço de token por linha, o rodapé mostra a quantidade sem duplicados e você pode “Limpar” ou “Confirmar”.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Janela de adição de monitoramento de token"><figcaption><p>Adicione tokens à fila, um endereço por linha</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Janela de adição de monitoramento de token"><figcaption><p>Adicione tokens à fila, um endereço por linha</p></figcaption></figure>
 
 Para adicionar tokens, desligue o rastreamento antes. Se a operação não desligar, atualize a página.
 
@@ -75,7 +75,7 @@ Em “carteira de execução do congelamento”, clique em “Importar carteira�
 
 No modo um-para-muitos, todos os tokens selecionados usam a mesma carteira de assinatura. No muitos-para-muitos, a 1ª carteira corresponde ao 1º token e o número de carteiras marcadas não pode passar do de tokens selecionados; ao remover um token, as carteiras acima do limite são desmarcadas automaticamente.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Carteiras de execução do congelamento vazias"><figcaption><p>Importe as carteiras de execução; sem importação, a lista fica vazia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Carteiras de execução do congelamento vazias"><figcaption><p>Importe as carteiras de execução; sem importação, a lista fica vazia</p></figcaption></figure>
 
 ### 7. Clique em “Executar selecionados” e mantenha a página aberta
 
@@ -83,7 +83,7 @@ Marque os tokens a monitorar e as carteiras correspondentes, confira as regras e
 
 Sem eventos, o log de execução avisa que, depois de iniciar, você acompanha as ordens capturadas e os resultados. Use “Limpar log” para apagar o registro. No rodapé do log aparece “taxa: 5%”.
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="Fila de tokens e log de execução, taxa de 5%"><figcaption><p>Na fila de tokens, clique em “Executar selecionados” e acompanhe os resultados no log. No rodapé, taxa de 5%</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="Fila de tokens e log de execução, taxa de 5%"><figcaption><p>Na fila de tokens, clique em “Executar selecionados” e acompanhe os resultados no log. No rodapé, taxa de 5%</p></figcaption></figure>
 
 Se a notificação do Telegram estiver ativada, o grupo também recebe o aviso. A imagem abaixo serve só para comparar o formato — não é o resultado desta operação.
 

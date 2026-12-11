@@ -24,25 +24,25 @@ Menu do Chrome → **Configurações** → **Privacidade e segurança**.
 
 Abra **Configurações do site** (ou “Cookies e dados do site”).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Veja permissões e dados por site
 
 Entre na lista “Ver permissões e dados armazenados em seu dispositivo por site”.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Busque e apague o site alvo
 
 Busque `gtokentool` ou o domínio exato → abra o site → **Apagar dados** / limpar.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Volte ao site e recarregue com força
 
 Abra o GTokenTool de novo e use `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) para forçar a atualização; depois conecte a carteira e tente outra vez.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Resultado e cuidados
 

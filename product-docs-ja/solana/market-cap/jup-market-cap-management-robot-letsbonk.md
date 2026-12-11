@@ -26,7 +26,7 @@ hidden: true
 
 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) を開きます。左ナビは「時価総額」、デフォルト DEX は PumpFun AMM です。[Raydium 入口](raydium-volume-bot.md) から入ることもできます。右上の **Connect** をクリックし、ネットワークが **Solana Mainnet** であることを確認します。本文のスクリーンショットはすべてウォレット未接続の空状態です。
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="時価総額管理ページ。デフォルト DEX は PumpFun AMM"><figcaption><p>時価総額管理ページに入る。Letsbonk 専用の画面ではありません</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="時価総額管理ページ。デフォルト DEX は PumpFun AMM"><figcaption><p>時価総額管理ページに入る。Letsbonk 専用の画面ではありません</p></figcaption></figure>
 
 ### 2. 「DEX 選択」で「Bonk」を選ぶ
 
@@ -34,7 +34,7 @@ hidden: true
 
 「Bonk」を選んだら、対象トークンと基軸トークンを選び、「ウォレット一覧」で「ウォレットをインポート」をクリックし、価格押し上げ、売り崩し、出来高生成、サンドイッチ対策出来高生成のいずれかを設定します。これらの手順はメインのチュートリアルと同じなので、ここでは繰り返しません。
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX 選択ドロップダウンに Bonk が見える"><figcaption><p>DEX 選択で「Bonk」を選ぶ。メニューに Letsbonk という名称はない</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX 選択ドロップダウンに Bonk が見える"><figcaption><p>DEX 選択で「Bonk」を選ぶ。メニューに Letsbonk という名称はない</p></figcaption></figure>
 
 ### 3. 時価総額管理の通常手順で開始
 

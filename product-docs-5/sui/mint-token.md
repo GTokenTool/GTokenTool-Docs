@@ -26,7 +26,7 @@ Gerenciar token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 No canto superior direito, confirme que a rede é a «Mainnet» e clique em «Conectar carteira». Recomendamos a Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar carteira no canto superior direito"><figcaption><p>Confirme a Mainnet no canto superior direito e clique em «Conectar carteira»</p></figcaption></figure>
 
 ### 2. Busque ou selecione o token
 
@@ -38,7 +38,7 @@ Em «Buscar token», cole o endereço do token e clique em «Buscar»; ou clique
 
 Com o token selecionado, clique na aba «Mintar token» no topo da página. Na área de edição, preencha «endereço,quantidade» uma linha por endereço; você também pode clicar em «Enviar arquivo» para importar a lista. Se quiser repetir o mesmo valor, clique em «Preencher quantidade automaticamente».
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Operações de gerenciamento de token"><figcaption><p>Gerenciamento de token: área de operação da aba selecionada</p></figcaption></figure>
 
 ### 4. Clique em «Mintar» e confirme na carteira
 

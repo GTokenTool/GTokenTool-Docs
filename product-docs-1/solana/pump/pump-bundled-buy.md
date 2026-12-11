@@ -25,19 +25,19 @@ description: '여러 가져온 지갑이 같은 Jito Bundle에서 라우트를 �
 
 페이지 제목은 '가져온 지갑 일괄 매수'입니다. **Connect**를 눌러 지갑을 연결합니다.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="가져온 지갑 일괄 매수 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 매수 토큰, 지갑 목록, 가속 팁</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="가져온 지갑 일괄 매수 미연결 전체 페이지"><figcaption><p>미연결 전체 화면: 매수 토큰, 지갑 목록, 가속 팁</p></figcaption></figure>
 
 ### 2. 매수 토큰 입력
 
 '01 매수 토큰'에서 '토큰 주소를 선택하거나 입력하세요'에 따라 토큰을 입력하거나 선택합니다.
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="매수 토큰 빈 입력"><figcaption><p>매수할 토큰 주소 선택 또는 입력</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="매수 토큰 빈 입력"><figcaption><p>매수할 토큰 주소 선택 또는 입력</p></figcaption></figure>
 
 ### 3. (선택) 지정 주소로 매수
 
 '지정 주소로 토큰 매수(선택)'의 안내: 매수한 TOKEN을 지정 주소로 보내며 비우면 해당 계정으로 매수합니다. '현재 지갑' 버튼을 사용할 수 있습니다(페이지 안내 기준).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="지정 주소로 매수 선택"><figcaption><p>수취 주소 선택 입력. 비우면 해당 가져온 계정으로 매수</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="지정 주소로 매수 선택"><figcaption><p>수취 주소 선택 입력. 비우면 해당 가져온 계정으로 매수</p></figcaption></figure>
 
 ### 4. 지갑 가져오기 및 구매 수량 입력
 
@@ -47,13 +47,13 @@ description: '여러 가져온 지갑이 같은 Jito Bundle에서 라우트를 �
 개인키는 로컬 서명에만 사용됩니다. 개인키를 타인에게 보내지 마세요. 가져온 뒤 '지갑 새로고침'으로 잔액을 확인하고 행별 구매 수량을 입력하세요.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="일괄 매수 지갑 목록 빈 상태"><figcaption><p>지갑을 가져온 뒤 행별 구매 수량 입력. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="일괄 매수 지갑 목록 빈 상태"><figcaption><p>지갑을 가져온 뒤 행별 구매 수량 입력. 미가져오기 시 목록 비어 있음</p></figcaption></figure>
 
 ### 5. 뇌물 팁 설정 후 제출
 
 '03 가속 팁'에서 기본 / 고속 / 초고속 또는 사용자 정의 팁을 선택합니다. 미연결 시 버튼은 **Connect**이고 연결 후 매수 총수량을 확인한 뒤 페이지 버튼으로 제출하고 지갑에서 승인합니다. Bundle이 온체인에 올라가지 않으면 안내대로 서비스 요금과 팁이 발생하지 않습니다(이 튜토리얼은 성공 해시 스크린샷을 싣지 않습니다).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="가속 팁과 요금 0.005 SOL"><figcaption><p>뇌물 팁 등급 선택, 요금 0.005 SOL 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="가속 팁과 요금 0.005 SOL"><figcaption><p>뇌물 팁 등급 선택, 요금 0.005 SOL 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

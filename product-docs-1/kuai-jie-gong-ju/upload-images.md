@@ -15,13 +15,13 @@ description: '이미지 일괄 업로드: 여러 이미지를 한 번에 올리�
 
 [이미지 일괄 업로드](https://gtokentool.com/tool/upload?chainId=56)를 열고 업로드를 눌러 로컬 이미지를 선택합니다. 일반적인 이미지 형식을 지원합니다.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>이미지 일괄 업로드 도구</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>이미지 일괄 업로드 도구</p></figcaption></figure>
 
 ### 2. 업로드 후 링크 복사
 
 업로드가 끝나면 컨트랙트에 바로 쓸 수 있는 링크가 반환되며 건별로 복사해 사용합니다.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>업로드 후 이미지 링크 복사</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>업로드 후 이미지 링크 복사</p></figcaption></figure>
 
 ## 결과와 주의사항
 

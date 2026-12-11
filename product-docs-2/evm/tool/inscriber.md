@@ -18,7 +18,7 @@ Inscription không gọi hợp đồng mint mà đặt nguyên một đoạn tex
 
 Góc phải thẻ 「Dữ liệu inscription」chuyển `Chế độ text` / `Hex`; trong `Mẫu inscription` chọn 「Text chung · Raw」「Mẫu BSC-20 Mint」「JSON tùy chỉnh」, nhấp `Điền mẫu` sẽ ghi vào ô nội dung rồi sửa theo nhu cầu. Dưới ô nhập hiển thị số byte theo thời gian thực, ví dụ `59 bytes · tối đa 64 KB/bản`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Điền mẫu hoặc viết tay, bên dưới hiển thị số byte</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Điền mẫu hoặc viết tay, bên dưới hiển thị số byte</p></figcaption></figure>
 
 Trang mã hóa nguyên UTF-8, không đổi thứ tự JSON, không tự thêm ký tự — nội dung thế nào thì lên chuỗi thế đó.
 
@@ -26,7 +26,7 @@ Trang mã hóa nguyên UTF-8, không đổi thứ tự JSON, không tự thêm k
 
 Bên phải 「Xem trước giao dịch」liệt kê mọi thông tin quan trọng trước khi ký: ví gửi, địa chỉ nhận (chính ví hiện tại), số tiền kèm `0 BNB`, số dư ví, Gas dự kiến và Gas dùng, cùng Calldata cuối và hash nội dung.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Kiểm tra calldata cuối và Gas dự kiến trước khi ký</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Kiểm tra calldata cuối và Gas dự kiến trước khi ký</p></figcaption></figure>
 
 Nhấp `Sao chép` góc phải Calldata để lưu trữ; hash nội dung phải khớp dữ liệu bạn đối chiếu ở nơi khác.
 
@@ -34,13 +34,13 @@ Nhấp `Sao chép` góc phải Calldata để lưu trữ; hash nội dung phải
 
 Trong 「Cài đặt nâng cao」điền được `Gas Price (Gwei)` (trống là tự động), `Gas Limit` (trống là ước lượng), `Số lần thực thi` (mỗi ví 1–50 lần), độ trễ min/max (giây); chế độ hàng loạt còn chọn `Số ví song song` (1–5, mặc định 1 là tuần tự).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Cài đặt nâng cao: Gas, số lần, độ trễ và song song</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Cài đặt nâng cao: Gas, số lần, độ trễ và song song</p></figcaption></figure>
 
 ### 4. Kiểm tra và inscription
 
 Nhấp `Kiểm tra và inscription`, cửa sổ 「Xác nhận giao dịch inscription」hiện: ví, chuỗi, địa chỉ nhận, số tiền kèm, kích thước dữ liệu và toàn bộ nội dung sẽ ghi. Kiểm tra đúng rồi nhấp `Ký và gửi`, xác nhận trong ví.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>Cửa sổ xác nhận liệt kê ví, chuỗi, kích thước và nội dung đầy đủ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>Cửa sổ xác nhận liệt kê ví, chuỗi, kích thước và nội dung đầy đủ</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

@@ -21,19 +21,19 @@ Uniswap V2는 자동 시장 조성(AMM) 방식입니다. 두 토큰을 비율에
 
 'Pools'를 누르고 지갑을 연결합니다.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>풀 페이지 열기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>풀 페이지 열기</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>지갑 연결</p></figcaption></figure>
 
 ### 2. V2 풀 선택
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>V2 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>V2 선택</p></figcaption></figure>
 
 ### 3. 풀 생성 또는 V2 유동성 추가
 
 V2 페이지를 열면 추가한 유동성이 보이고 없으면 '유동성을 찾을 수 없음'이 표시됩니다.
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>쌍 생성 또는 V2 유동성 추가</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>쌍 생성 또는 V2 유동성 추가</p></figcaption></figure>
 
 * **쌍 생성**: 새 거래 쌍을 만들며 처음 풀을 추가할 때 선택합니다.
 * **풀 가져오기**: 이미 있는 풀을 가져옵니다.
@@ -43,11 +43,11 @@ V2 페이지를 열면 추가한 유동성이 보이고 없으면 '유동성을 
 
 컨트랙트 주소로 토큰을 찾고 ETH(또는 다른 기본 풀 코인)와 짝을 짓습니다.
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>컨트랙트 주소로 토큰 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>컨트랙트 주소로 토큰 선택</p></figcaption></figure>
 
 양쪽 수량을 입력합니다. 비율이 초기 가격을 결정합니다.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>양쪽 수량 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>양쪽 수량 입력</p></figcaption></figure>
 
 ### 5. 승인 및 확인
 

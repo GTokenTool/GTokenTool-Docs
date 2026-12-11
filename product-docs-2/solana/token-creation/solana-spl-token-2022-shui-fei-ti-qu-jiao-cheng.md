@@ -21,7 +21,7 @@ Trước khi bắt đầu, hãy xác nhận hai điều:
 
 Mở 「Rút thuế」, chọn token Token-2022 từ danh sách token trong ví hoặc dán trực tiếp địa chỉ token. Trang sẽ đọc mint trên chuỗi và kiểm tra xem token có cấu hình thuế chuyển hay không.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Nhập token Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Nhập token Token-2022</p></figcaption></figure>
 
 ### 2. Kết nối ví đang giữ quyền rút
 

@@ -37,7 +37,7 @@ Abra a página do bot: [https://sol.gtokentool.com/zh-CN/market/followUpSell](ht
 
 Logo abaixo de “Regras de venda” fica “Notificações e infraestrutura”. É opcional: sem preencher, o monitoramento continua funcionando. A página já vem com “Notificação do Telegram” ativada. Cole em “ID do grupo” o valor copiado no passo anterior; o campo mostra a dica “informe o ID do seu grupo do Telegram”.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notificação do Telegram e ID do grupo em Notificações e infraestrutura"><figcaption><p>Preencha o ID do seu grupo do Telegram em “ID do grupo”</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notificação do Telegram e ID do grupo em Notificações e infraestrutura"><figcaption><p>Preencha o ID do seu grupo do Telegram em “ID do grupo”</p></figcaption></figure>
 
 Depois de preencher, inicie o monitoramento e mantenha a página aberta. Se a configuração estiver certa, as mensagens de venda chegam no grupo. A imagem abaixo é um exemplo do formato antigo de alerta, só para você comparar a estrutura da mensagem — não é o resultado desta operação.
 

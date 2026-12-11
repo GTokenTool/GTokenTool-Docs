@@ -28,9 +28,9 @@ Raydium 入口を開きます：[https://sol.gtokentool.com/zh-CN/market/jupMark
 
 左ナビが Raydium、右側バーが「本モジュール · Raydium 専用」、「DEX 選択」がデフォルトで Raydium AMM であることを確認します。右上の **Connect** をクリックし、ネットワークが **Solana Mainnet**、言語が中国語であることを確認します。本文のスクリーンショットはすべてウォレット未接続の空状態です。
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Raydium 入口から時価総額管理へ。デフォルト DEX は Raydium AMM"><figcaption><p>Raydium 入口でもページタイトルは時価総額管理、デフォルト DEX は Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Raydium 入口から時価総額管理へ。デフォルト DEX は Raydium AMM"><figcaption><p>Raydium 入口でもページタイトルは時価総額管理、デフォルト DEX は Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="トークンペア。DEX 選択はデフォルトで Raydium AMM"><figcaption><p>Jup 入口と同じトークンペア領域で、デフォルト DEX だけが Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="トークンペア。DEX 選択はデフォルトで Raydium AMM"><figcaption><p>Jup 入口と同じトークンペア領域で、デフォルト DEX だけが Raydium AMM</p></figcaption></figure>
 
 ページに RaydiumV2、RaydiumV3、独立した「プール種別」コントロールはありません。Raydium ファミリー内でプールを変える場合は、「DEX 選択」で Raydium AMM、Raydium CPMM、Raydium CLMM を選び直します。11 項目の完全なリスト、およびページ内説明の「Raydium Auto」とドロップダウンの不一致については [時価総額管理ボット](jup-volume-bot.md) を参照してください。
 
@@ -42,7 +42,7 @@ Raydium 入口を開きます：[https://sol.gtokentool.com/zh-CN/market/jupMark
 
 「実行ログ」のボタンも「開始」「停止」「ログをクリア」「流動性プールを確認」で、右側に「費用: 0.001 SOL」と表示されます。「開始」後は現在のページを開いたままにし、終了時は「停止」をクリックします。本文には実行結果のスクリーンショットはなく、「流動性プールを確認」や「すべて売却」もクリックしていません。
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>Raydium 入口の実行ログは Jup 入口と同じで、費用は 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="実行ログ：開始、停止、費用 0.001 SOL"><figcaption><p>Raydium 入口の実行ログは Jup 入口と同じで、費用は 0.001 SOL</p></figcaption></figure>
 
 ## 結果と注意点
 

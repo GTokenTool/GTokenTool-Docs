@@ -24,14 +24,14 @@ description: TON 一括送金の完全な手順
 
 一括送金ページ [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send) を開き、右上の「ウォレットを接続」をクリックし、Tonkeeper を選んで接続を確認します。
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>右上の「ウォレットを接続」をクリック</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>右上の「ウォレットを接続」をクリック</p></figcaption></figure>
 
 ### 2. 送信対象を選択
 
 * **TON ネイティブトークン**を送る：トークンアドレスを空欄にします。
 * **その他のトークン（Jetton）**を送る：トークンのメインコントラクトアドレスを入力します。名称、シンボル、精度は自動で読み込まれます。
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>トークンアドレスを空欄にすると TON ネイティブトークンを送信</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>トークンアドレスを空欄にすると TON ネイティブトークンを送信</p></figcaption></figure>
 
 ### 3. 受取アドレスを入力
 
@@ -52,7 +52,7 @@ description: TON 一括送金の完全な手順
 
 2 列の上部に有効件数が表示されます。形式が正しくないアドレスや金額未入力の行は赤字で表示されるので、修正してから進んでください。
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>アドレスと金額を 1 行ずつ対応。下部にペアのプレビューを表示</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>アドレスと金額を 1 行ずつ対応。下部にペアのプレビューを表示</p></figcaption></figure>
 
 ### 5. プレビューを確認して送信
 

@@ -21,7 +21,7 @@ A taxa da plataforma é de **2 TON por operação de carteira**, com o Gas da re
 
 Abra: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Criação de liquidez"><figcaption><p>Página de criação de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Criação de liquidez"><figcaption><p>Página de criação de liquidez</p></figcaption></figure>
 
 ### 2. Prepare a carteira
 
@@ -30,13 +30,13 @@ Abra: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fl
 
 Depois de importar, a página mostra o endereço da carteira e o saldo de TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Preparação da carteira"><figcaption><p>Conecte a carteira ou importe chave privada / frase de recuperação abaixo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Preparação da carteira"><figcaption><p>Conecte a carteira ou importe chave privada / frase de recuperação abaixo</p></figcaption></figure>
 
 ### 3. Escolha a DEX
 
 Em «Escolha da DEX», confirme **STON.fi**. Hoje só a STON.fi é suportada; outras DEX estão em integração.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Escolha da DEX"><figcaption><p>Em destaque: escolha a STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Escolha da DEX"><figcaption><p>Em destaque: escolha a STON.fi</p></figcaption></figure>
 
 ### 4. Configure o Token A e o Token B
 
@@ -46,7 +46,7 @@ Em «Escolha da DEX», confirme **STON.fi**. Hoje só a STON.fi é suportada; ou
 
 A proporção do primeiro depósito é o preço inicial da pool. Depositando 100 TON e 10.000 tokens, por exemplo, o preço inicial fica em 1 TON = 100 tokens.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Configuração do Token A/B"><figcaption><p>Em destaque: escolha o Token B e preencha as duas quantidades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Configuração do Token A/B"><figcaption><p>Em destaque: escolha o Token B e preencha as duas quantidades</p></figcaption></figure>
 
 ### 5. Confira slippage e taxas
 
@@ -54,13 +54,13 @@ A proporção do primeiro depósito é o preço inicial da pool. Depositando 100
 * **Taxa de serviço:** 2 TON por operação de carteira, mais o Gas da rede;
 * confirme que há saldo de TON e do Jetton na carteira.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage e taxas"><figcaption><p>Em destaque: slippage; abaixo, a explicação da taxa de serviço</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage e taxas"><figcaption><p>Em destaque: slippage; abaixo, a explicação da taxa de serviço</p></figcaption></figure>
 
 ### 6. Crie a liquidez
 
 Clique em «Criar liquidez» e confirme a transação na carteira. Depois da inclusão on-chain, a pool aparece na STON.fi e os LPs entram na sua carteira.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Botão de criação de liquidez"><figcaption><p>Em destaque: criar liquidez; o botão libera após conectar e preencher</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Botão de criação de liquidez"><figcaption><p>Em destaque: criar liquidez; o botão libera após conectar e preencher</p></figcaption></figure>
 
 ## Resultado e cuidados
 

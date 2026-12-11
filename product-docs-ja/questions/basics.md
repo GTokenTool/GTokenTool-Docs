@@ -70,9 +70,9 @@ description: トークン発行とは何か、どのチェーンを選ぶか、�
 * トークンによって権限があるものとないもの（標準トークンなど）があります。権限がある場合、既定では発行料金を支払ったウォレットアドレスが保持します。管理コンソールや権限管理ツールから、その権限を使うことも放棄することもできます。
 * [Solana のトークン管理](https://sol.gtokentool.com/)、[BSC マルチチェーンのトークンコンソール](https://www.gtokentool.com/managetokens)。
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. 発行にはどんなウォレットが必要ですか？
 

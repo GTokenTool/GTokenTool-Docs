@@ -25,13 +25,13 @@ Acesse: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.
 
 O título da página é «Venda em lote com várias carteiras». Clique em **Connect** para conectar a carteira e confirme **Solana Mainnet**. Esta página não tem seletor de DEX nem de tipo de pool; os rótulos PUMP / SEL na barra do topo são apenas indicativos.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Página inteira de venda em lote, sem carteira conectada"><figcaption><p>Tela completa sem conexão: endereço do token, lista de carteiras e gorjeta de aceleração; o botão é Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Página inteira de venda em lote, sem carteira conectada"><figcaption><p>Tela completa sem conexão: endereço do token, lista de carteiras e gorjeta de aceleração; o botão é Connect</p></figcaption></figure>
 
 ### 2. Informe o endereço do token
 
 Em «01 Endereço do token», siga o texto do campo, «selecione ou informe o endereço do token», e preencha o token que será vendido.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Campo de endereço do token vazio"><figcaption><p>Selecione ou informe o token que será vendido</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Campo de endereço do token vazio"><figcaption><p>Selecione ou informe o token que será vendido</p></figcaption></figure>
 
 ### 3. Importe as carteiras de venda
 
@@ -41,7 +41,7 @@ Em «02 Lista de carteiras», clique em «Importar carteiras». Também há «At
 Importe chaves privadas apenas pelo campo de importação da página oficial, e nunca as envie para outras pessoas nem cole em conversas. Depois de importar, clique em «Atualizar carteiras» para conferir o saldo antes de seguir.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Lista de carteiras vazia"><figcaption><p>Com a lista vazia, clique em «Importar carteiras» para adicionar; dá para atualizar, excluir todas, transferir e consolidar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Lista de carteiras vazia"><figcaption><p>Com a lista vazia, clique em «Importar carteiras» para adicionar; dá para atualizar, excluir todas, transferir e consolidar</p></figcaption></figure>
 
 ### 4. Confira os custos e defina a gorjeta
 
@@ -55,7 +55,7 @@ Em «03 Gorjeta de aceleração», escolha **padrão 0.0001** / **rápido 0.0003
 
 A introdução do topo e a linha «quem paga» do guia ainda dizem: o primeiro endereço paga a taxa de serviço e **o último endereço paga a gorjeta do Jito**. Isso diverge do texto do formulário, que diz que a gorjeta também sai da primeira carteira. Leia as duas versões e considere o que a página mostrar antes de enviar.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Explicação de custos e gorjeta de aceleração"><figcaption><p>Confira as explicações de taxa de serviço, gorjeta e taxa de rede, e escolha a faixa de gorjeta</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Explicação de custos e gorjeta de aceleração"><figcaption><p>Confira as explicações de taxa de serviço, gorjeta e taxa de rede, e escolha a faixa de gorjeta</p></figcaption></figure>
 
 ## Resultado e cuidados
 

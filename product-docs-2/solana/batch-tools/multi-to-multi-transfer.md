@@ -36,7 +36,7 @@ Chọn **Solana Mainnet** ở góc phải trên. Trong 「Chuẩn bị」điền
 
 Kiểm tra số dòng hai bên bằng nhau và địa chỉ không sai, rồi bấm 「Tiếp theo」. Cuối trang hiển thị mức phí khoảng **0.001 SOL** (tính theo cặp).
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Bước chuẩn bị chuyển nhiều-nhiều"><figcaption><p>Chuyển nhiều-nhiều · Bước 1 chuẩn bị</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Bước chuẩn bị chuyển nhiều-nhiều"><figcaption><p>Chuyển nhiều-nhiều · Bước 1 chuẩn bị</p></figcaption></figure>
 
 ### 2. 「Xác định」: đặt số lượng và khoảng cách
 

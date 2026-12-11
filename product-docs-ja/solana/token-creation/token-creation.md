@@ -28,13 +28,13 @@ GTokenTool のワンクリック発行ツールは、SPL トークンの作成�
 
 「ウォレットを接続」をクリックし、ウォレットで接続を確認して、ネットワークノードで **Main**（メインネット）を選択します。接続に成功すると右上にウォレットアドレスが表示されます。下図はテストネットでの例です。実際の発行では Main を選んでください。
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>ウォレットを接続</p></figcaption></figure>
 
 ### 2. 発行モードを選び、トークン情報を入力してロゴをアップロード
 
 まず「トークンモード」で発行モードを選び（このページでは標準 SPL トークンを作るため「標準トークン」）、以下の説明に従ってトークン情報を入力します。
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>トークン情報を入力</p></figcaption></figure>
 
 **トークン名**：トークンの名称（例 GTokenTool）。英語、中国語、または混在に対応し、最大 32 文字です。
 
@@ -54,7 +54,7 @@ GTokenTool のワンクリック発行ツールは、SPL トークンの作成�
 
 プロジェクトの SNS リンクを表示する場合は「`連絡先を追加`」をオンにし、必要な項目を入力します。不要な項目は空欄でかまいません。
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>連絡先を追加</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>連絡先を追加</p></figcaption></figure>
 
 **公式サイト**：プロジェクトの公式サイトリンク。
 
@@ -68,7 +68,7 @@ GTokenTool のワンクリック発行ツールは、SPL トークンの作成�
 
 **バニティコントラクト**：トークンのコントラクトアドレスの見た目をカスタマイズしたい場合、バニティコントラクト機能でアドレスを生成し、それを使ってトークンを作成できます。
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>バニティコントラクトの生成</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>バニティコントラクトの生成</p></figcaption></figure>
 
 **権限設定**：作成時に更新・凍結・追加発行の権限を放棄するか、またトークンを別のアドレスへミントするかを決めます。
 
@@ -77,7 +77,7 @@ GTokenTool のワンクリック発行ツールは、SPL トークンの作成�
 * **追加発行権限を放棄**：放棄後は新しいトークンをミントできず、総供給量が固定されます。追加発行権限の放棄は、投資家の安心につながることが多いです。
 * **指定アドレスへミント**：トークンは発行ウォレットではなく、入力したアドレスへミントされます。
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>詳細設定</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>詳細設定</p></figcaption></figure>
 
 {% hint style="warning" %}
 権限の放棄は取り消せません。後で Raydium に流動性を追加する予定がある場合は、凍結権限と追加発行（ミント）権限を放棄する必要があります。更新権限は任意ですが、放棄するとメタデータを変更できなくなります。
@@ -87,7 +87,7 @@ GTokenTool のワンクリック発行ツールは、SPL トークンの作成�
 
 すべての情報を確認し、「`Confirm`」をクリックします。ウォレットに取引確認が表示されるので、「`Confirm`」をクリックして費用を支払えば作成完了です。
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
 
 ### 6. トークン情報を確認
 

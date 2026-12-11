@@ -26,32 +26,32 @@ GTokenTool の流動性作成ツールは、Cetus 上でトークンの流動性
 
 右上でネットワークが「メインネット」であることを確認し、「ウォレットを接続」をクリック。Sui Wallet（Slush）を推奨します。
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="右上でウォレットを接続"><figcaption><p>右上でメインネットを確認し「ウォレットを接続」</p></figcaption></figure>
 
 ### 2. 基軸トークンと対象トークンを選択
 
 * **対象トークン**：発行またはプールに追加するトークンを選択（ウォレット接続後、ウォレットのトークンから選択）。
 * **基軸トークン**：基軸トークンのドロップダウンから SUI、USDC、USDT を選択。
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="トークンペアを選択"><figcaption><p>トークンペア：対象トークンと基軸トークン</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="トークンペアを選択"><figcaption><p>トークンペア：対象トークンと基軸トークン</p></figcaption></figure>
 
 ### 3. 初期価格を設定
 
 「開始価格」は、対象トークン 1 個が基軸トークンいくつに相当するかを表します。たとえば `0.001` と入力すると、対象トークン 1 個が基軸トークン 0.001 個の価格になります。
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="初期価格を設定"><figcaption><p>開始価格：対象トークン 1 個に対応する基軸トークン数量</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="初期価格を設定"><figcaption><p>開始価格：対象トークン 1 個に対応する基軸トークン数量</p></figcaption></figure>
 
 ### 4. 追加数量を入力
 
 基軸トークンの数量を入力すると、対象トークンの数量が初期価格から自動計算されます。20% / 50% / 80% / 100% のクイック比率も使えます。
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="追加数量を入力"><figcaption><p>追加数量：基軸トークン数量を入力すると対象トークンが自動計算</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="追加数量を入力"><figcaption><p>追加数量：基軸トークン数量を入力すると対象トークンが自動計算</p></figcaption></figure>
 
 ### 5. 「作成」をクリックして署名
 
 トークンペア、初期価格、数量、ページ表示の「費用 1 SUI」を確認し、作成ボタンをクリックしてウォレットで取引を確認し、プール作成費用を支払います。
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="作成と費用"><figcaption><p>費用 1 SUI を確認し、ボタンをクリックしてウォレットで署名</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="作成と費用"><figcaption><p>費用 1 SUI を確認し、ボタンをクリックしてウォレットで署名</p></figcaption></figure>
 
 ## 結果と注意点
 

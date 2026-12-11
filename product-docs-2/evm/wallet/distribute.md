@@ -21,11 +21,11 @@ Ba bước: tạo ví trung gian → chuyển tiền → xem tiến độ.
 
 Trong STEP 01 điền số trung gian, nhấp 「Tạo 1 trung gian」hoặc tạo theo số lượng. Ví trung gian sinh cục bộ, không cần chuẩn bị trước.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: điền số trung gian và tạo ví trung gian</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: điền số trung gian và tạo ví trung gian</p></figcaption></figure>
 
 Tạo xong trang hiển thị cụm từ khôi phục. Xác nhận đã lưu ngoại tuyến, chọn 「Tôi đã lưu cụm từ khôi phục」rồi nhấp tiếp.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Lưu cụm từ khôi phục sau khi tạo ví trung gian</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Lưu cụm từ khôi phục sau khi tạo ví trung gian</p></figcaption></figure>
 
 ### 2. Chuyển tiền
 
@@ -37,7 +37,7 @@ Vào STEP 02, điền:
 
 Trang hiển thị Gas trung gian, phí dịch vụ, Gas ví xuất tiền và số dự kiến đến.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: điền ví xuất tiền, số tiền và địa chỉ đến</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: điền ví xuất tiền, số tiền và địa chỉ đến</p></figcaption></figure>
 
 ### 3. Xem tiến độ
 

@@ -1,5 +1,4 @@
 ---
-icon: wallet
 ---
 
 # Cos'è un wallet Web3?

@@ -25,13 +25,13 @@ Toàn bộ quá trình diễn ra trên máy bạn, không đi qua máy chủ và
 
 Mở: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Trang tạo ví hàng loạt"><figcaption><p>Trang tạo ví hàng loạt: nhập số lượng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Trang tạo ví hàng loạt"><figcaption><p>Trang tạo ví hàng loạt: nhập số lượng</p></figcaption></figure>
 
 ### 2. Nhập số lượng và tạo ví
 
 Điền số ví cần tạo rồi nhấp 「Tạo ví」. Trình duyệt tạo địa chỉ và private key ngay trên máy và hiển thị trong bảng bên dưới.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Kết quả tạo ví"><figcaption><p>Tạo ví: danh sách địa chỉ và private key</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Kết quả tạo ví"><figcaption><p>Tạo ví: danh sách địa chỉ và private key</p></figcaption></figure>
 
 ### 3. Xuất Excel và sao lưu
 

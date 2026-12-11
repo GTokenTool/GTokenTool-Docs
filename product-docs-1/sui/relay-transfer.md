@@ -27,7 +27,7 @@ GTokenTool 일괄 분배의 '중계 전송'은 **여러 단계의 새 지갑 중
 
 오른쪽 위 네트워크가 '메인넷'인지 확인하거나 오른쪽 '이 모듈'에서 전환합니다. 페이지는 '생성 → 검토 → 중계' 세 단계입니다.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="오른쪽 위 지갑 연결"><figcaption><p>오른쪽 위 메인넷 확인 후 '지갑 연결' 클릭</p></figcaption></figure>
 
 ### 2. 소스와 토큰 선택
 
@@ -43,7 +43,7 @@ GTokenTool 일괄 분배의 '중계 전송'은 **여러 단계의 새 지갑 중
 
 최종 수취 주소(나머지 SUI를 받을 주소)를 입력하고 페이지 예상치를 확인합니다.
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="중계 설정과 예상"><figcaption><p>중계 설정: 소스, 금액, 횟수, 수취 주소, 예상</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="중계 설정과 예상"><figcaption><p>중계 설정: 소스, 금액, 횟수, 수취 주소, 예상</p></figcaption></figure>
 
 * **서비스 요금**: 중계 주소와 홉 수 기준;
 * **Gas 차감**: 온체인 실제 Gas 기준;

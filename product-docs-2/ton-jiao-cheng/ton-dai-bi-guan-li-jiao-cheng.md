@@ -21,7 +21,7 @@ Mở trang: [https://ton.gtokentool.com/management](https://ton.gtokentool.com/m
 
 Nhấp 「Kết nối ví」ở góc phải trên, chọn Tonkeeper và xác nhận. Kết nối xong, trang liệt kê các Jetton mà ví đang giữ hoặc quản lý.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Danh sách quản lý token"><figcaption><p>Quản lý token: danh sách, tìm kiếm và mở token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Danh sách quản lý token"><figcaption><p>Quản lý token: danh sách, tìm kiếm và mở token</p></figcaption></figure>
 
 ### 2. Tìm token
 
@@ -32,7 +32,7 @@ Nhấp 「Kết nối ví」ở góc phải trên, chọn Tonkeeper và xác nh�
 
 Trang chi tiết token hiển thị tên, ký hiệu, tổng cung, số địa chỉ nắm giữ, độ chính xác, địa chỉ quản trị viên và trạng thái metadata. Quản trị viên còn thấy các lối vào 「Mint thêm」, 「Sửa token」, 「Từ bỏ quyền sở hữu」; khối 「Ví của tôi」bên phải chuyển khoản được ngay.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Trang chi tiết token"><figcaption><p>Khung đỏ: mint thêm, sửa token, từ bỏ quyền sở hữu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Trang chi tiết token"><figcaption><p>Khung đỏ: mint thêm, sửa token, từ bỏ quyền sở hữu</p></figcaption></figure>
 
 ### 4. Chuyển khoản
 

@@ -27,7 +27,7 @@ Chuyển nhiều-nhiều: [https://sui.gtokentool.com/zh-CN/batchTool/batchTrans
 
 Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có thể chuyển sang từ khối 「Module này」bên phải. Trang đi theo ba bước 「Chuẩn bị → Xác nhận → Gửi hàng loạt」.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
 
 ### 2. Chọn token và chế độ số lượng
 
@@ -42,9 +42,9 @@ Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có t
 * **Ví gửi (private key)**: mỗi dòng dán một private key, hoặc tải tệp lên; chỉ hỗ trợ private key Sui Ed25519;
 * **Địa chỉ nhận**: mỗi dòng một địa chỉ, hoặc tải tệp lên; địa chỉ được tự động loại trùng.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Cài đặt nhiều-nhiều"><figcaption><p>Chế độ số lượng, ví gửi và địa chỉ nhận</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Cài đặt nhiều-nhiều"><figcaption><p>Chế độ số lượng, ví gửi và địa chỉ nhận</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Số lượng và gửi"><figcaption><p>Số lượng mỗi địa chỉ nhận, tra số dư và sơ đồ gửi-nhận</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Số lượng và gửi"><figcaption><p>Số lượng mỗi địa chỉ nhận, tra số dư và sơ đồ gửi-nhận</p></figcaption></figure>
 
 ### 4. Đặt số lượng cho từng địa chỉ nhận
 

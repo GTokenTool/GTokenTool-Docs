@@ -21,7 +21,7 @@ Apri la pagina: [https://ton.gtokentool.com/management](https://ton.gtokentool.c
 
 Clicca "Collega portafoglio" in alto a destra, scegli Tonkeeper e conferma. Dopo il collegamento la pagina elenca i Jetton posseduti o amministrati dal portafoglio.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Elenco dei token gestiti"><figcaption><p>Gestione token: elenco, ricerca e apertura del token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Elenco dei token gestiti"><figcaption><p>Gestione token: elenco, ricerca e apertura del token</p></figcaption></figure>
 
 ### 2. Trova il token
 
@@ -32,7 +32,7 @@ Clicca "Collega portafoglio" in alto a destra, scegli Tonkeeper e conferma. Dopo
 
 La pagina di dettaglio mostra nome, simbolo, supply totale, numero di indirizzi possessori, decimali, indirizzo dell'amministratore e stato dei metadati. L'amministratore vede anche le voci "Conia", "Modifica token" e "Rinuncia alla proprietà"; il riquadro "Il mio portafoglio" a destra permette di trasferire direttamente.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Pagina di dettaglio del token"><figcaption><p>Riquadro rosso: conia, modifica token, rinuncia alla proprietà</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Pagina di dettaglio del token"><figcaption><p>Riquadro rosso: conia, modifica token, rinuncia alla proprietà</p></figcaption></figure>
 
 ### 4. Trasferisci
 

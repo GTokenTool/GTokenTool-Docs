@@ -26,7 +26,7 @@ Các bước đầy đủ (chọn cặp token, import ví, bốn chế độ, ph
 
 Mở [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). Thanh điều hướng bên trái là 「Vốn hóa」, DEX mặc định là PumpFun AMM. Cũng có thể vào từ [lối Raydium](raydium-volume-bot.md). Nhấp **Connect** ở góc phải trên và xác nhận mạng là **Solana Mainnet**. Ảnh trong bài đều là trạng thái trống khi chưa kết nối ví.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Trang quản lý vốn hóa, DEX mặc định là PumpFun AMM"><figcaption><p>Vào trang quản lý vốn hóa. Đây không phải giao diện Letsbonk riêng</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Trang quản lý vốn hóa, DEX mặc định là PumpFun AMM"><figcaption><p>Vào trang quản lý vốn hóa. Đây không phải giao diện Letsbonk riêng</p></figcaption></figure>
 
 ### 2. Chọn 「Bonk」trong 「Chọn DEX」
 
@@ -34,7 +34,7 @@ Trong 「Cặp token」, mở 「Chọn DEX」. Menu thả xuống có 11 mục,
 
 Chọn 「Bonk」xong, chọn tiếp token mục tiêu và token cơ sở, nhấp 「Import ví」trong 「Danh sách ví」rồi cài đẩy giá, xả hàng, bơm khối lượng giao dịch hoặc volume chống kẹp. Các bước này giống bài chính nên không lặp lại ở đây.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Menu Chọn DEX có Bonk"><figcaption><p>Chọn 「Bonk」trong Chọn DEX. Menu không có tên Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Menu Chọn DEX có Bonk"><figcaption><p>Chọn 「Bonk」trong Chọn DEX. Menu không có tên Letsbonk</p></figcaption></figure>
 
 ### 3. Bắt đầu theo các bước thường lệ của quản lý vốn hóa
 

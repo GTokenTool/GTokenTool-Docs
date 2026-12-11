@@ -18,7 +18,7 @@ I blocchi token e i blocchi LP, una volta creati, finiscono tutti in "I miei blo
 
 Apri [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), connetti il portafoglio con cui hai creato i blocchi e scegli la rete corrispondente.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>I miei blocchi: token e LP sono elencati insieme</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>I miei blocchi: token e LP sono elencati insieme</p></figcaption></figure>
 
 L'elenco mostra sia i blocchi token sia quelli LP, con numero della voce, tipo, indirizzo del token o degli LP, nome del blocco, quantità bloccata, quantità sbloccata, data di sblocco e stato.
 
@@ -36,7 +36,7 @@ Prima della scadenza il pulsante di sblocco non compare e il contratto non perme
 
 ### 4. Proroga la durata
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Dopo "Proroga la durata" inserisci una data di sblocco successiva</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Dopo "Proroga la durata" inserisci una data di sblocco successiva</p></figcaption></figure>
 
 
 A destra della voce clicca `Proroga la durata` e scegli una data successiva a quella attuale. Dopo la conferma la quantità resta invariata e cambia solo la data di sblocco.

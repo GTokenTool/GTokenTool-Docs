@@ -1,5 +1,4 @@
 ---
-icon: water
 ---
 
 # Orca — creare pool stable
