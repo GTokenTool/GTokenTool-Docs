@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: Häufige Fragen von Einsteigern, gegliedert nach Grundlagen, Praxis, Launch und Tools
 ---
 
-# 100 Fragen für neue Token-Ersteller
+# Häufige Fragen für Einsteiger
 
-{% hint style="info" %}
-Lokalisierte Screenshots folgen. Drittanbieter-UIs ggf. nur auf Englisch — Caption setzen.
-{% endhint %}
+Bei der ersten Token-Ausgabe lies zuerst die [Funktionsübersicht](functions.md) und den [Standard-Token](chuang-jian-dai-bi/standard-token.md). Unten sind die Fragen nach Phase sortiert; jedes Kapitel verlinkt das passende Tutorial.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [Grundlagen](questions/basics.md): Was ist Token-Ausgabe, welche Chain, braucht man Code?
+- [Token erstellen in der Praxis](questions/practice.md): Wallet verbinden, Parameter ausfüllen, Gebühren bestätigen
+- [Launch und Handel](questions/launch.md): Logo, Liquidität, Sperren und Marktkapitalisierung
+- [Häufige Tools](questions/tools.md): Batch-Überweisungen, Wallet-Verwaltung und Alltagstools
