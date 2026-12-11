@@ -60,13 +60,7 @@ GTokenTool の Sui 発行ツールはコード不要です。ウォレットを�
 
 <figure><img src="../.gitbook/assets/token-step5.png" alt="発行ボタンと費用"><figcaption><p>発行エリア：デプロイ費用 10 SUI</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="ウォレットで取引を確認"><figcaption><p>ウォレットで取引を確認</p></figcaption></figure>
-
-署名に成功すると、ページに取引ハッシュが表示され、トークンがオンチェーンに発行されたことを示します。
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-47.png" alt="作成成功"><figcaption><p>発行成功。ページに取引ハッシュを表示</p></figcaption></figure>
-
-ハッシュをクリックすると、[Sui エクスプローラー](https://suiscan.xyz/) で取引とトークン情報を確認できます。
+デプロイに成功したら、[Sui エクスプローラー](https://suiscan.xyz/) で取引とトークン情報を確認できます。
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan のトークンページ</p></figcaption></figure>
 

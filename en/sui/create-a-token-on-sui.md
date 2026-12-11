@@ -60,13 +60,7 @@ Check **Deployment fee: 10 SUI** (network gas is extra), click **Issue**, and ap
 
 <figure><img src="../.gitbook/assets/token-step5.png" alt="Issue button and fee"><figcaption><p>Issue section: 10 SUI deployment fee</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="Confirm the transaction in your wallet"><figcaption><p>Confirm the transaction in your wallet</p></figcaption></figure>
-
-Once the signature goes through, the page shows a transaction hash, which means the token is live on-chain:
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-47.png" alt="Created"><figcaption><p>Launch succeeded, the page shows a transaction hash</p></figcaption></figure>
-
-Click the hash to view the transaction and the token on [Suiscan](https://suiscan.xyz/):
+After a successful launch, you can view the transaction and the token on [Suiscan](https://suiscan.xyz/):
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Token page on Suiscan</p></figcaption></figure>
 

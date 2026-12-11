@@ -60,13 +60,7 @@ GTokenTool 的 Sui 發幣工具無需寫程式碼：連線錢包、填寫名稱�
 
 <figure><img src="../.gitbook/assets/token-step5.png" alt="發行按鈕與費用"><figcaption><p>發行區：部署費用 10 SUI</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-18.png" alt="錢包確認交易"><figcaption><p>在錢包中確認交易</p></figcaption></figure>
-
-簽名成功後，頁面會顯示交易雜湊，說明代幣已經發行上鍊：
-
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-32-47.png" alt="建立成功"><figcaption><p>發行成功，頁面顯示交易雜湊</p></figcaption></figure>
-
-點選雜湊可以在 [Sui 瀏覽器](https://suiscan.xyz/) 檢視交易與代幣資訊：
+部署成功後，可以在 [Sui 瀏覽器](https://suiscan.xyz/) 檢視交易與代幣資訊：
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan 中的代幣頁面</p></figcaption></figure>
 
