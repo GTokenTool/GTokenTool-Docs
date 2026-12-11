@@ -143,6 +143,12 @@
   * [Orca 스테이블 풀 생성](solana/liquidity-management/orca-create-stable-liquidity.md)
 * [락](solana/lock/README.md)
   * [Solana 락 생성](solana/lock/create-lock.md)
+* [시가총액](solana/market-cap/README.md)
+  * [카피셀 알림 설정](solana/market-cap/set-up-follow-up-selling-broadcasts-tutorial.md)
+  * [자동 동결 알림 설정](solana/market-cap/set-up-auto-freeze-broadcasts-tutorial.md)
+  * [Solana 카피셀 봇](solana/market-cap/solana-follow-up-robot-tutorial.md)
+  * [Raydium 시가총액 봇](solana/market-cap/raydium-volume-bot.md)
+  * [시가총액 봇](solana/market-cap/jup-volume-bot.md)
 * [룬](solana/rune/pre-sale-creation.md)
   * [Solana 프리세일 생성](solana/rune/pre-sale-creation.md)
 
