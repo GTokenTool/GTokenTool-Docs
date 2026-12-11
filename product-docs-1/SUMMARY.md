@@ -117,6 +117,10 @@
   * [Pump 신규 주소 매수(↑Holders)](solana/pump/pump-new-address-buy-holders.md)
   * [Pump 매도 및 번들 매수](solana/pump/pump-sell-and-bundled-buy.md)
   * [Pump 마이그레이션 및 매수](solana/pump/pump-migrate-and-buy.md)
+* [일괄 도구](solana/batch-tools/README.md)
+  * [Solana 일괄 전송](solana/batch-tools/transfer-token.md)
+  * [Solana 다대다 전송](solana/batch-tools/multi-to-multi-transfer.md)
+  * [Solana 일괄 수거](solana/batch-tools/batch-collection.md)
 
 ## Legacy docs
 
