@@ -64,14 +64,11 @@
 * [시가총액 봇](evm/market/README.md)
 * [대표 상품](evm/advanced/README.md)
   * [공식 웹사이트 생성](evm/site/create-site.md)
+  * [토큰 로고 설정하기](dai-bi-zen-me-shang-tou-xiang-logo.md)
+  * [도메인 연결 가이드](yu-ming-jie-xi-jiao-cheng.md)
+  * [TokenPocket(모바일)에서 토큰 만들기](tp-shou-ji-fa-bi-jiao-cheng.md)
 
-## 보조 정보
-
-* [토큰 로고 설정하기](dai-bi-zen-me-shang-tou-xiang-logo.md)
-* [도메인 연결 가이드](yu-ming-jie-xi-jiao-cheng.md)
-* [TokenPocket(모바일)에서 토큰 만들기](tp-shou-ji-fa-bi-jiao-cheng.md)
-
-## 기존 문서
+## Legacy docs
 
 * [Solana (기존)](solana/undefined/README.md)
 * [TON](ton.md)
