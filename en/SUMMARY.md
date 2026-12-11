@@ -240,3 +240,9 @@
 * [Troubleshooting](fu-zhu-xin-xi/troubleshooting.md)
 * [Glossary](fu-zhu-xin-xi/glossary.md)
 * [Open-sourcing your contract](chuang-jian-dai-bi/open-sourcing-your-contract.md)
+
+## More
+
+* [News](xin-wen/news.md)
+* [Terms of service](xiang-guan-sheng-ming/terms-of-service.md)
+* [Disclaimer](xiang-guan-sheng-ming/disclaimer.md)
