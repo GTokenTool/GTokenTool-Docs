@@ -18,7 +18,7 @@ The vanity wallet tool keeps generating private keys, deriving addresses, and co
 
 Open the page and put the characters you want in **Suffix**. If you want a prefix, fill in **Prefix (optional)** as well. Leave out `0x`.
 
-<figure><img src="../../.gitbook/assets/en-wallet-vanity-form.png" alt=""><figcaption><p>Enter a prefix or suffix, then start the scan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Enter a prefix or suffix, then start the scan</p></figcaption></figure>
 
 ### 2. Start the scan
 
@@ -28,7 +28,7 @@ Click `Start scan` and your browser generates private keys and compares addresse
 
 The scan stops when an address matches your prefix or suffix, and the page shows the address and private key. Click `Copy private key` or `Download backup` and store it offline right away.
 
-<figure><img src="../../.gitbook/assets/en-wallet-vanity-result.png" alt=""><figcaption><p>The address and private key after a match</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>The address and private key after a match</p></figcaption></figure>
 
 ## Results and notes
 

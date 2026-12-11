@@ -21,11 +21,11 @@ Three steps: generate relay wallets, send the funds, then watch the progress.
 
 In STEP 01, set the number of relays, then click **Generate 1 relay** or generate the full count. Relay wallets are created locally, so you do not need to prepare anything else.
 
-<figure><img src="../../.gitbook/assets/en-wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: set the number of relays and generate them</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: set the number of relays and generate them</p></figcaption></figure>
 
 The page then shows a seed phrase. Once you have saved it offline, tick **I have saved the seed phrase** and continue.
 
-<figure><img src="../../.gitbook/assets/en-wallet-distribute-generated.png" alt=""><figcaption><p>Save the seed phrase after the relay wallets are generated</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Save the seed phrase after the relay wallets are generated</p></figcaption></figure>
 
 ### 2. Send the funds
 
