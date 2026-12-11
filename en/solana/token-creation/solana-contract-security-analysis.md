@@ -19,13 +19,13 @@ The feature is free and needs no wallet connection. Results are for reference on
 
 In the GTokenTool Solana tools, open **Contract security analysis** (labeled "contract security risk" in the token management menu on the right). Confirm the network in the top right corner is **Solana Mainnet** (mainnet). The feature works without a wallet.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Select the right network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>The contract audit page with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Enter the token address and click analyze
 
 Paste the contract address of the token you want to check into the **Token address** field and click **Analyze**.
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Enter a token and click analyze</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Paste the token address and click Analysis</p></figcaption></figure>
 
 ### 3. Review the basic details and the risk analysis
 
@@ -41,7 +41,7 @@ When the analysis finishes, the page shows the following in order:
 * **Metadata mutable**: while the metadata can still be changed, the name, ticker or icon may be edited later.
 * **Top 10 holder share**: the combined share held by the top 10 addresses. A high share means concentration, and a large holder selling can dump on the price.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Basic info and risk analysis</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Overview and Risk Analysis, each check marked Safe or Unsafe</p></figcaption></figure>
 
 ### 4. Review the liquidity pools and holder distribution
 
@@ -51,7 +51,7 @@ Keep scrolling down:
 
 **Holder distribution**: shows the number of holder addresses, the top 10 share, and the rank, address, share and balance of each of the top 10 holders.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Liquidity pools and holder distribution</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Liquidity Pools and the Holders list</p></figcaption></figure>
 
 ## How to read the results
 
