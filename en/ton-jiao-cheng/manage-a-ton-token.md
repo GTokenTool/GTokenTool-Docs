@@ -21,7 +21,7 @@ Open the page: [https://ton.gtokentool.com/management](https://ton.gtokentool.co
 
 Click **Connect wallet** in the top right, choose Tonkeeper and confirm. Once connected, the page lists the Jettons your wallet holds or manages.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Token management list"><figcaption><p>Manage token: the list, the search box, and opening a token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Token management list"><figcaption><p>Manage tokens: the Token list, the search box and the Open button</p></figcaption></figure>
 
 ### 2. Find the token
 
@@ -32,7 +32,7 @@ Click **Connect wallet** in the top right, choose Tonkeeper and confirm. Once co
 
 The token detail page shows the token name, symbol, total supply, holder count, decimals, admin address and metadata status. The admin also sees **Mint more**, **Edit token** and **Renounce ownership**; the **My wallet** panel on the right handles transfers directly.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Token detail page"><figcaption><p>Red boxes: Mint more, Edit token, Renounce ownership</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Token detail page"><figcaption><p>Token page: Total Supply, Holders, Decimals, Address, Admin, Metadata and the My wallet panel</p></figcaption></figure>
 
 ### 4. Transfer
 

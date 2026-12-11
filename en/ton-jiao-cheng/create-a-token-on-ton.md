@@ -28,7 +28,7 @@ Open the token creation page at [https://ton.gtokentool.com/create](https://ton.
 
 In the popup, choose **Wallets**, then **Tonkeeper**, and confirm the connection in your wallet.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Click Connect wallet in the top right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Click Connect wallet in the top right to open Connect your TON wallet</p></figcaption></figure>
 
 ### 2. Fill in the token details
 
@@ -44,7 +44,7 @@ In the popup, choose **Wallets**, then **Tonkeeper**, and confirm the connection
 
 **Description:** optional, one sentence about the project.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Fill in the token details</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Create token form with Upload Logo, Token name, Symbol, Decimals, Initial supply and Description filled in</p></figcaption></figure>
 
 ### 3. Check the fees and deploy
 
