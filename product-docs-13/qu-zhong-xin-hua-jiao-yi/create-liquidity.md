@@ -38,7 +38,7 @@ GTokenTool का V2 पूल टूल «पूल बनाना» और «
 * बेस टोकन दर्ज न हो तो पेज आपको ख़ुद बेस टोकन और रूट चुनने का संकेत देगा।
 * ट्रेडिंग जोड़ी पहले से हो तो उसका पता सीधे दिखता है; न हो तो लिक्विडिटी जोड़ते समय अनुपात के हिसाब से बन जाती है।
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>V2 लिक्विडिटी जोड़ें: टोकन पता, रूट, दोनों तरफ़ की मात्रा और प्लेटफ़ॉर्म शुल्क</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>V2 लिक्विडिटी जोड़ें: टोकन पता, रूट, दोनों तरफ़ की मात्रा और प्लेटफ़ॉर्म शुल्क</p></figcaption></figure>
 
 ### 3. बेस टोकन चुनें, मात्रा और स्लिपेज भरें
 
@@ -62,7 +62,7 @@ GTokenTool का V2 पूल टूल «पूल बनाना» और «
 
 नेटिव टोकन वाली तरफ़ को रूट BNB में बदलकर आपको लौटा देता है।
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>V2 लिक्विडिटी हटाएँ: LP पढ़ने के बाद अनुपात के हिसाब से दोनों तरफ़ की संपत्ति वापस</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>V2 लिक्विडिटी हटाएँ: LP पढ़ने के बाद अनुपात के हिसाब से दोनों तरफ़ की संपत्ति वापस</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

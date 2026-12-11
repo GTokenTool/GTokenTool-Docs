@@ -25,19 +25,19 @@ Ouvrez : [https://sol.gtokentool.com/zh-CN/pump/pumpBuy](https://sol.gtokentool.
 
 Le titre de la page est « Achat par lots avec des portefeuilles importés ». Cliquez sur **Connect** pour connecter le portefeuille.
 
-<figure><img src="../../.gitbook/assets/pump-buy-01-full.png" alt="Page Achat par lots avec des portefeuilles importés, non connectée"><figcaption><p>Page avant connexion : token à acheter, liste des portefeuilles et pourboire d’accélération</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-01-full.png" alt="Page Achat par lots avec des portefeuilles importés, non connectée"><figcaption><p>Page avant connexion : token à acheter, liste des portefeuilles et pourboire d’accélération</p></figcaption></figure>
 
 ### 2. Renseigner le token à acheter
 
 Dans « 01 Token à acheter », saisissez ou sélectionnez le token en suivant l’indication « Sélectionnez ou saisissez l’adresse du token ».
 
-<figure><img src="../../.gitbook/assets/pump-buy-02-token.png" alt="Champ du token à acheter vide"><figcaption><p>Sélectionner ou saisir l’adresse du token à acheter</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-02-token.png" alt="Champ du token à acheter vide"><figcaption><p>Sélectionner ou saisir l’adresse du token à acheter</p></figcaption></figure>
 
 ### 3. (Facultatif) Acheter vers une adresse spécifique
 
 « Acheter les tokens vers une adresse spécifique (facultatif) » précise : les TOKEN achetés vont vers l’adresse indiquée ; si le champ reste vide, ils sont achetés sur le compte correspondant. Le bouton « Portefeuille actuel » est disponible (selon les indications de la page).
 
-<figure><img src="../../.gitbook/assets/pump-buy-03-recv-optional.png" alt="Champ facultatif d’adresse de réception"><figcaption><p>Adresse de réception facultative ; si elle est vide, l’achat se fait sur le compte importé correspondant</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Champ facultatif d’adresse de réception"><figcaption><p>Adresse de réception facultative ; si elle est vide, l’achat se fait sur le compte importé correspondant</p></figcaption></figure>
 
 ### 4. Importer les portefeuilles et saisir les quantités
 
@@ -47,13 +47,13 @@ Dans « 02 Liste des portefeuilles », cliquez sur « Importer des portefeuilles
 Les clés privées sont utilisées localement, uniquement pour la signature. Ne les transmettez à personne. Après l’import, utilisez « Actualiser les portefeuilles » pour vérifier les soldes, puis saisissez la quantité d’achat de chaque ligne.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-buy-04-wallets-empty.png" alt="Liste des portefeuilles d’achat vide"><figcaption><p>Après l’import, saisissez la quantité de chaque ligne ; la liste est vide tant qu’aucun portefeuille n’est importé</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-04-wallets-empty.png" alt="Liste des portefeuilles d’achat vide"><figcaption><p>Après l’import, saisissez la quantité de chaque ligne ; la liste est vide tant qu’aucun portefeuille n’est importé</p></figcaption></figure>
 
 ### 5. Définir le pourboire et envoyer
 
 Dans « 03 Pourboire d’accélération », choisissez par défaut / rapide / ultra-rapide ou un pourboire personnalisé. Sans connexion, le bouton affiche **Connect** ; une fois connecté et la quantité totale vérifiée, envoyez avec le bouton de la page et confirmez dans le portefeuille. Si le bundle n’est pas inclus on-chain, aucun frais de service ni pourboire n’est facturé, selon le guide (ce tutoriel ne montre pas de capture de hash de réussite).
 
-<figure><img src="../../.gitbook/assets/pump-buy-05-tip-fee.png" alt="Pourboire d’accélération et frais de 0.005 SOL"><figcaption><p>Choisir le palier de pourboire ; les frais affichent 0.005 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-buy-05-tip-fee.png" alt="Pourboire d’accélération et frais de 0.005 SOL"><figcaption><p>Choisir le palier de pourboire ; les frais affichent 0.005 SOL</p></figcaption></figure>
 
 ## Résultat et points importants
 

@@ -33,15 +33,15 @@ Cliquez sur **Connect** en haut à droite pour connecter le portefeuille, puis v
 
 En haut de la page se trouvent deux onglets, « Gestion de la capitalisation » et « Historique d’exécution », ainsi que « Plein écran ». En dessous : « Rapports de données » (avec la mention « les données actuelles sont actualisées automatiquement toutes les 40 secondes ») et « Vérifier le solde ».
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Page de gestion de la capitalisation, Capitalisation à gauche, DEX par défaut PumpFun AMM"><figcaption><p>Entrez dans la gestion de la capitalisation par l’entrée « Capitalisation », connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Page de gestion de la capitalisation, Capitalisation à gauche, DEX par défaut PumpFun AMM"><figcaption><p>Entrez dans la gestion de la capitalisation par l’entrée « Capitalisation », connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
 
 ### 2. Choisir la paire et le DEX
 
 Dans « Paire » (01), cliquez sur « Choisir le token cible » pour renseigner le token cible. Le « Token de base (token de valeur) » est le SOL par défaut (l’adresse affichée sur la capture est So11...1112). Un clic ouvre la fenêtre « Choisir le token de base », avec la liste suivante : SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Paire : choix du token cible, token de base SOL, DEX PumpFun AMM"><figcaption><p>Choisissez le token cible et le token de base. L’entrée « Capitalisation » utilise PumpFun AMM par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Paire : choix du token cible, token de base SOL, DEX PumpFun AMM"><figcaption><p>Choisissez le token cible et le token de base. L’entrée « Capitalisation » utilise PumpFun AMM par défaut</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Fenêtre Choisir le token de base"><figcaption><p>Choix du token de base : SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Fenêtre Choisir le token de base"><figcaption><p>Choix du token de base : SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 Dans l’entrée « Capitalisation », « Choix du DEX » est sur PumpFun AMM par défaut. Le menu déroulant compte 11 entrées, dans cet ordre : Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Le menu ne contient ni Letsbonk ni LetsBonk, ni aucune option nommée Raydium Auto, RaydiumV2 ou RaydiumV3, et la page n’offre pas de contrôle « type de pool » séparé.
 
@@ -49,9 +49,9 @@ L’aide intégrée indique que Raydium Auto choisit automatiquement entre AMM v
 
 Sous la paire, l’avertissement « À lire avant usage » rappelle qu’il ne faut pas régler un slippage d’achat trop élevé ni acheter trop vite, sous peine d’être attaqué par un bot sandwich ; s’il existe plusieurs pools, choisissez le DEX correspondant. La plateforme décline toute responsabilité pour les pertes dues à un mauvais réglage ou à un mauvais choix de pool. La page fait foi.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Première partie du menu Choix du DEX"><figcaption><p>Première partie du choix du DEX : Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Première partie du menu Choix du DEX"><figcaption><p>Première partie du choix du DEX : Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Seconde partie du menu Choix du DEX"><figcaption><p>Seconde partie du choix du DEX : PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Seconde partie du menu Choix du DEX"><figcaption><p>Seconde partie du choix du DEX : PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Importer les portefeuilles
 
@@ -59,7 +59,7 @@ Dans la « Liste des portefeuilles » (06), les boutons sont « Importer un port
 
 « Tout vendre » sert à vendre le token cible détenu par les portefeuilles sélectionnés. Cet article décrit uniquement l’usage du bouton, sans exécuter « Tout vendre ». Cliquez sur « Actualiser les portefeuilles » avant chaque utilisation pour voir les soldes à jour. Ne collez jamais de clé privée dans un tutoriel ou une conversation.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Liste des portefeuilles, état vide"><figcaption><p>Cliquez sur « Importer un portefeuille » pour en ajouter. La liste reste vide tant que rien n’est importé</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Liste des portefeuilles, état vide"><figcaption><p>Cliquez sur « Importer un portefeuille » pour en ajouter. La liste reste vide tant que rien n’est importé</p></figcaption></figure>
 
 ### 4. Passer en revue les quatre modes, puis régler les paramètres en mode pump
 
@@ -74,13 +74,13 @@ L’aide des paramètres avancés indique : « Toutes les options facultatives s
 
 Cet article détaille le mode pump : vérifiez que le mode est bien « pump », contrôlez le montant, l’intervalle d’exécution, le slippage et le GAS, puis ouvrez les paramètres avancés si nécessaire.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Mode pump : montant par défaut, paramètres d’exécution et paramètres avancés"><figcaption><p>Exemple en mode pump : 0.01 SOL fixe par défaut, intervalle d’exécution de 0 à 1 seconde, slippage 10 %, GAS 500000 par défaut</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Mode pump : montant par défaut, paramètres d’exécution et paramètres avancés"><figcaption><p>Exemple en mode pump : 0.01 SOL fixe par défaut, intervalle d’exécution de 0 à 1 seconde, slippage 10 %, GAS 500000 par défaut</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Paramètres par défaut du mode dump"><figcaption><p>Aperçu du mode dump. Les étapes complètes sont dans le guide du dump rapide multi-thread</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Paramètres par défaut du mode dump"><figcaption><p>Aperçu du mode dump. Les étapes complètes sont dans le guide du dump rapide multi-thread</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Paramètres par défaut du mode volume"><figcaption><p>Aperçu du mode volume : probabilités d’achat et de vente, fourchette de montant d’achat, pourcentage du montant de vente</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Paramètres par défaut du mode volume"><figcaption><p>Aperçu du mode volume : probabilités d’achat et de vente, fourchette de montant d’achat, pourcentage du montant de vente</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Paramètres par défaut du mode volume anti-MEV"><figcaption><p>Aperçu du mode volume anti-MEV. Les étapes complètes sont dans le guide du bot de volume anti-MEV</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Paramètres par défaut du mode volume anti-MEV"><figcaption><p>Aperçu du mode volume anti-MEV. Les étapes complètes sont dans le guide du bot de volume anti-MEV</p></figcaption></figure>
 
 ### 5. Cliquer sur « Démarrer » et consulter le journal d’exécution
 
@@ -88,7 +88,7 @@ Dans le « Journal d’exécution » (07), les boutons sont « Démarrer » et �
 
 Après avoir cliqué sur « Démarrer », gardez la page ouverte et cliquez sur « Arrêter » pour terminer. Les résultats s’affichent dans le journal. Cet article ne contient aucune capture de résultat.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL. Sans token sélectionné, le prix actuel peut afficher $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Journal d’exécution : Démarrer, Arrêter, frais 0.001 SOL"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL. Sans token sélectionné, le prix actuel peut afficher $ NaN</p></figcaption></figure>
 
 ## Résultat et points importants
 

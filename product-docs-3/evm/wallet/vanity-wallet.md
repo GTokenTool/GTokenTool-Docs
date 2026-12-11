@@ -18,7 +18,7 @@ Dompet vanity terus membuat private key, menurunkan alamat, dan membandingkan sa
 
 Buka halaman, isi karakter yang diinginkan di "Akhiran"; jika perlu awalan, isi "Awalan (opsional)" tanpa `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Isi awalan / akhiran lalu mulai pemindaian</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Isi awalan / akhiran lalu mulai pemindaian</p></figcaption></figure>
 
 ### 2. Mulai pemindaian
 
@@ -28,7 +28,7 @@ Klik `Mulai pindai`; browser akan terus membuat private key dan membandingkan al
 
 Saat alamat yang cocok ditemukan, proses berhenti dan halaman menampilkan alamat serta private key. Klik `Salin private key` atau `Unduh cadangan` dan segera simpan secara offline.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Alamat dan private key ditampilkan setelah ditemukan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Alamat dan private key ditampilkan setelah ditemukan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

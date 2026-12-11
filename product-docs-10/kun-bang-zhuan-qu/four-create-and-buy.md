@@ -32,7 +32,7 @@ Bu yazıdaki ekran görüntülerinde yer alan token adları, adresler ve bakiyel
 
 Four alanı yalnızca BNB Chain ana ağında kullanılabilir; sayfanın üstünde «yalnızca BNB Chain» uyarısı görürseniz önce ağı değiştirin.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four alanı: Four.meme tokenı oluşturun ve birden fazla cüzdanla aynı blokta ilk alımı yapın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Four alanı: Four.meme tokenı oluşturun ve birden fazla cüzdanla aynı blokta ilk alımı yapın</p></figcaption></figure>
 
 ### 2. Token bilgilerini girin ve logo yükleyin
 
@@ -44,7 +44,7 @@ Four alanı yalnızca BNB Chain ana ağında kullanılabilir; sayfanın üstünd
 * **Açıklama**: Tokenı tek cümleyle tanıtın.
 * **Web sitesi / X / Telegram**: İsteğe bağlı; doldurursanız oluşturma parametrelerine eklenir.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Token bilgilerini girin, logoyu yükleyin; sosyal bağlantılar isteğe bağlıdır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Token bilgilerini girin, logoyu yükleyin; sosyal bağlantılar isteğe bağlıdır</p></figcaption></figure>
 
 ### 3. Havuz tokenını seçin
 
@@ -52,7 +52,7 @@ Four alanı yalnızca BNB Chain ana ağında kullanılabilir; sayfanın üstünd
 
 Sağ tarafta bu havuzun toplam toplama tutarı, ilk kademe tutarı ve fiyat kademeleri görünür; havuzların parametreleri farklıdır, sayfada gösterilen değerler geçerlidir.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Havuz tokenını seçin; sağ tarafta toplam toplama tutarı ve fiyat kademeleri görünür</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Havuz tokenını seçin; sağ tarafta toplam toplama tutarı ve fiyat kademeleri görünür</p></figcaption></figure>
 
 ### 4. Vergiyi ayarlayın (isteğe bağlı)
 
@@ -65,7 +65,7 @@ Vergiyi açmazsanız token standart olur, alım satımda vergi kesilmez. Vergili
 
 Sayfa «güncel toplam %x» değerini anlık gösterir; yalnızca 100% olduğunda gönderilebilir.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Vergi etkinleştirildiğinde dört kalemin toplamı 100% olmalıdır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Vergi etkinleştirildiğinde dört kalemin toplamı 100% olmalıdır</p></figcaption></figure>
 
 ### 5. Cüzdanları içe aktarın veya oluşturun
 
@@ -81,7 +81,7 @@ Dikkat edilmesi gerekenler:
 * Her cüzdan alım ağ ücreti için yaklaşık 0.001 BNB ayırmalıdır;
 * Özel anahtarlar yalnızca yerel olarak imzalanır, sunucuya yüklenmez ve diske yazılmaz; işlem bittikten sonra cüzdanları değiştirmeniz önerilir.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarın veya doğrudan yeni cüzdan oluşturun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarın veya doğrudan yeni cüzdan oluşturun</p></figcaption></figure>
 
 ### 6. Her cüzdanın alım tutarını ayarlayın
 
@@ -89,7 +89,7 @@ Tablodaki «Alım tutarı (BNB)» sütununu satır satır doldurun. Tutarlar ayn
 
 Sayfa «toplam alım» ve hizmet ücretini özetler. 3 cüzdan örneğinde **5 işlem** gönderilir: oluşturma + hizmet ücreti + 3 alım.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>3 cüzdan oluşturun, alım tutarlarını satır satır girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>3 cüzdan oluşturun, alım tutarlarını satır satır girin</p></figcaption></figure>
 
 ### 7. «Oluştur ve ilk alımı yap» düğmesine tıklayın
 
@@ -104,9 +104,9 @@ Hizmet ücretini ve toplam alım tutarını doğruladıktan sonra «Oluştur ve 
 
 Başarılı olduğunda altında bu oluşturmada çıkan **token sözleşme adresi** görünür; doğrudan kopyalayabilir veya «Piyasa değeri botuna git» düğmesiyle bu adresi taşıyarak işleme devam edebilirsiniz.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Hizmet ücretini ve toplam alımı doğrulayın, oluştur ve ilk alımı yap düğmesine tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Hizmet ücretini ve toplam alımı doğrulayın, oluştur ve ilk alımı yap düğmesine tıklayın</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Oluşturma başarılı: token adresi ve tamamlanan adımlar gösterilir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Oluşturma başarılı: token adresi ve tamamlanan adımlar gösterilir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

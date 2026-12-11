@@ -22,7 +22,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePoo
 
 Sağ üstte dilin Türkçe, ağın **Solana Mainnet** olduğunu doğrulayın ve “Connect” ile tokenları elinde tutan cüzdanı bağlayın.
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="CreatePool DAMM V2 boş ekranı"><figcaption><p>Likidite havuzu oluşturma · Meteora DAMM V2 (ücret: havuz açılışı başına 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="CreatePool DAMM V2 boş ekranı"><figcaption><p>Likidite havuzu oluşturma · Meteora DAMM V2 (ücret: havuz açılışı başına 0.08 SOL)</p></figcaption></figure>
 
 ### 2. Havuz türü olarak “DAMM V2” seçin
 

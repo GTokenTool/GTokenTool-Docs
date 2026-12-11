@@ -27,7 +27,7 @@ description: "Массовый перевод Solana: одна подпись �
 
 В правом верхнем углу выберите **Solana Mainnet** и нажмите «Connect», чтобы подключить кошелёк. После подключения в блоке подтверждения появятся баланс и другие данные.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Форма массового перевода"><figcaption><p>Форма массового перевода (актив / адрес получателя / подтверждение)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Форма массового перевода"><figcaption><p>Форма массового перевода (актив / адрес получателя / подтверждение)</p></figcaption></figure>
 
 ### 2. Выберите актив для отправки
 
@@ -58,9 +58,9 @@ description: "Массовый перевод Solana: одна подпись �
 * **Единая сумма**: одинаковая сумма для всех адресов
 * **Случайно в диапазоне**: каждому адресу назначается случайная сумма между минимумом и максимумом
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Автозаполнение единой суммы"><figcaption><p>Автозаполнение суммы: единая сумма</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Автозаполнение единой суммы"><figcaption><p>Автозаполнение суммы: единая сумма</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Автозаполнение со случайным диапазоном"><figcaption><p>Автозаполнение суммы: случайно в диапазоне</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Автозаполнение со случайным диапазоном"><figcaption><p>Автозаполнение суммы: случайно в диапазоне</p></figcaption></figure>
 
 ### 5. Проверьте данные и отправьте транзакцию
 

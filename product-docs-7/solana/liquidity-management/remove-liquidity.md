@@ -22,7 +22,7 @@ description: "اسحب السيولة من مجمعات Raydium / PumpSwap / Met
 
 افتح الصفحة: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="نموذج سحب السيولة فارغًا"><figcaption><p>سحب السيولة على Solana (قبل الربط / الرسوم 0.005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="نموذج سحب السيولة فارغًا"><figcaption><p>سحب السيولة على Solana (قبل الربط / الرسوم 0.005 SOL)</p></figcaption></figure>
 
 ### 2. أدخل العملة وعملة التسعير ونوع المجمع
 

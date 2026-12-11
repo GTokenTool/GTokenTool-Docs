@@ -18,7 +18,7 @@ La herramienta de propiedad lee primero `owner()` del contrato, te muestra quié
 
 En la tarjeta «Contrato del token», pega la dirección del token y pulsa «Leer propietario». Debajo aparecen el nombre, el símbolo y los decimales que el propio contrato declara, para confirmar que la dirección es correcta; la línea siguiente muestra «Propietario actual: 0x…». Si el contrato no tiene `owner()`, la página avisa de que no se puede leer.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Lee owner() y muestra los datos del token y el propietario actual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Lee owner() y muestra los datos del token y el propietario actual</p></figcaption></figure>
 
 Si el monedero conectado no es el propietario, debajo avisa de «El monedero 0x… no es el propietario de este contrato (0x…); cambia al monedero propietario para operar» y los dos botones siguen en gris.
 
@@ -26,13 +26,13 @@ Si el monedero conectado no es el propietario, debajo avisa de «El monedero 0x�
 
 En la tarjeta «Transferir propiedad», indica la dirección del nuevo propietario y pulsa «Transferir propiedad»; confirma en el monedero. El estado pasa de simulación a espera de firma y a confirmada. En la captura de ejemplo el monedero conectado no es el propietario, por eso el botón está en gris; con el monedero propietario se activa.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Indica el nuevo propietario y envía la transferencia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Indica el nuevo propietario y envía la transferencia</p></figcaption></figure>
 
 ### 3. Renunciar a la propiedad
 
 La tarjeta «Renunciar a la propiedad» explica primero las consecuencias: antes de renunciar, confirma que el monedero de marketing y los dividendos están al día; las comisiones se acumulan hasta el «umbral de ajuste» para convertirse automáticamente, y con poco volumen, poca liquidez o demasiadas quemaduras puede que nunca se alcance, y tras renunciar ya no podrás bajar el umbral. Marca «Entiendo que renunciar es irreversible y no se puede recuperar» y pulsa el botón rojo «Renunciar a la propiedad» (también solo disponible con el monedero propietario).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Marca la confirmación para poder enviar la renuncia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Marca la confirmación para poder enviar la renuncia</p></figcaption></figure>
 
 ## Resultado y avisos
 

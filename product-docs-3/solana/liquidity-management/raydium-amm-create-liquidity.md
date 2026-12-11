@@ -32,7 +32,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](
 
 Pastikan bahasa Mandarin dan jaringan **Solana Mainnet**, klik "Connect" untuk menghubungkan dompet yang memegang token.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 kosong"><figcaption><p>Buat pool likuiditas · Raydium AMM V4 (biaya: 0,08 SOL setiap pembuatan pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 kosong"><figcaption><p>Buat pool likuiditas · Raydium AMM V4 (biaya: 0,08 SOL setiap pembuatan pool)</p></figcaption></figure>
 
 ### 2. Pilih jenis pool "AMM V4"
 

@@ -27,7 +27,7 @@ Vele-naar-vele-transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransf
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat. Je kunt ook via «Deze module» rechts hiernaartoe schakelen. De pagina werkt in drie stappen: «Voorbereiden → Bevestigen → Bulk verzenden».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kies het token en de bedragsmodus
 
@@ -42,9 +42,9 @@ Controleer rechtsboven of het netwerk op «Mainnet» staat. Je kunt ook via «De
 * **Verzendwallets (privésleutel)**: plak per regel één privésleutel, of upload een bestand; alleen Ed25519 Sui-privésleutels worden ondersteund;
 * **Ontvangstadressen**: één adres per regel, of upload een bestand; duplicaten worden automatisch verwijderd.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Instellingen voor vele naar vele"><figcaption><p>Bedragsmodus, verzendwallets en ontvangstadressen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Instellingen voor vele naar vele"><figcaption><p>Bedragsmodus, verzendwallets en ontvangstadressen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Aantal en verzenden"><figcaption><p>Aantal per ontvangstadres, saldo opvragen en de koppeling tussen zenden en ontvangen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Aantal en verzenden"><figcaption><p>Aantal per ontvangstadres, saldo opvragen en de koppeling tussen zenden en ontvangen</p></figcaption></figure>
 
 ### 4. Stel het aantal per ontvangstadres in
 

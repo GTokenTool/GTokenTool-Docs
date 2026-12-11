@@ -19,19 +19,19 @@ Das **NFT-Batch-Tool** von **GTokenTool** nimmt dir die mühsame Handarbeit bei 
 
 Öffne [NFTs im Batch senden](https://gtokentool.com/sendernft?chainId=56), verbinde deine Wallet und trage die ERC-721-Vertragsadresse ein.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>NFT-Vertragsadresse eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>NFT-Vertragsadresse eintragen</p></figcaption></figure>
 
 ### 2. Freigeben und Empfängeradressen eintragen
 
 Zuerst dem Batch-Tool-Vertrag die Transferrechte für diesen NFT-Vertrag geben (nur einmal nötig), dann Zeile für Zeile „Empfängeradresse,TokenID“ eintragen – maximal 200 Einträge pro Batch.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Empfängeradresse und TokenID eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Empfängeradresse und TokenID eintragen</p></figcaption></figure>
 
 ### 3. Prüfen und senden
 
 Servicegebühr prüfen, senden und die Transaktion in der Wallet bestätigen.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Prüfen und senden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Prüfen und senden</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

@@ -23,7 +23,7 @@ Takip satış botu sayfasını açın: [https://sol.gtokentool.com/zh-CN/market/
 
 Sağ üst köşedeki **Connect** düğmesine tıklayarak cüzdanı bağlayın ve ağın **Solana Mainnet** olduğunu doğrulayın.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Takip satış botu sayfası, sağ üstte Connect ve Solana Mainnet"><figcaption><p>Takip satış botu sayfasını açın, cüzdanı bağlayın ve ağın Solana Mainnet olduğunu doğrulayın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Takip satış botu sayfası, sağ üstte Connect ve Solana Mainnet"><figcaption><p>Takip satış botu sayfasını açın, cüzdanı bağlayın ve ağın Solana Mainnet olduğunu doğrulayın</p></figcaption></figure>
 
 ### 2. İzleme modunu seçin ve token ekleyin
 
@@ -31,11 +31,11 @@ Sağ üst köşedeki **Connect** düğmesine tıklayarak cüzdanı bağlayın ve
 
 Henüz token yoksa liste şu mesajı gösterir: "Henüz token yok. Bir token adresi ekleyerek ilk izleme görevini oluşturun."
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="İzlenen tokenler: birden çoğa ve çoktan çoğa izleme, liste boş"><figcaption><p>"Birden çoğa izleme" veya "Çoktan çoğa izleme"yi seçin, ardından token ekleyin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="İzlenen tokenler: birden çoğa ve çoktan çoğa izleme, liste boş"><figcaption><p>"Birden çoğa izleme" veya "Çoktan çoğa izleme"yi seçin, ardından token ekleyin</p></figcaption></figure>
 
 "+ Token ekle" düğmesine tıklayın ve "Token izleme ekle" penceresinde "Lütfen token adresini girin, her satıra bir adet" kuralına göre doldurun. Pencerenin altında tekrarlar çıkarıldıktan sonraki adres sayısı görünür. "Temizle" ile silip yeniden doldurabilir veya "Tamam" ile ekleyebilirsiniz.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Token izleme ekleme penceresi"><figcaption><p>Token adresini her satıra bir adet olacak şekilde girin, onaylayınca eklenir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Token izleme ekleme penceresi"><figcaption><p>Token adresini her satıra bir adet olacak şekilde girin, onaylayınca eklenir</p></figcaption></figure>
 
 ### 3. Satış kurallarını ayarlayın
 
@@ -43,13 +43,13 @@ Henüz token yoksa liste şu mesajı gösterir: "Henüz token yok. Bir token adr
 
 "Alım emri büyüklüğüne göre filtrele" ve "Pozisyonu kapatıp takip satışına geç" seçenekleri isteğe göre açılabilir. "Alım emri büyüklüğüne göre filtrele" açıldığında "En az USDC tutarı" ve "En az token miktarı" alanlarını doldurabilirsiniz; boş bırakmak sınırlama olmadığı anlamına gelir. "Pozisyonu kapatıp takip satışına geç" açıldığında "USDC eşiği" girilebilir: belirlenen eşiğe ulaşıldığında önce tüm pozisyon bir kez satılır, ardından sonraki alım emirleri izlenmeye devam eder. Filtre açık değilken yakalanan her alım emri izlenir.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Satış kuralları: RAYDIUM CLMM, temel token USDC"><figcaption><p>Satış kuralları: likidite havuzu rotası RAYDIUM CLMM, temel token USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Satış kuralları: RAYDIUM CLMM, temel token USDC"><figcaption><p>Satış kuralları: likidite havuzu rotası RAYDIUM CLMM, temel token USDC</p></figcaption></figure>
 
 ### 4. Telegram bildirimini ayarlayın (isteğe bağlı)
 
 "Bildirimler ve altyapı" isteğe bağlıdır; doldurmasanız da izleme normal çalışır. Takip satış sayfasında "Telegram bildirimi" varsayılan olarak açıktır. "Grup ID" alanına Telegram grup ID’nizi girin; alanın ipucu metni "Telegram grup ID’nizi girin" şeklindedir. Grup ID’sini alma ve bildirim botunu davet etme yöntemi için [Takip satışı bildirimlerini ayarlama rehberi](set-up-follow-up-selling-broadcasts-tutorial.md) sayfasına bakın.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram bildirimi ve grup ID"><figcaption><p>Takip satış sayfasında Telegram bildirimi varsayılan olarak açıktır; "Grup ID" alanını doldurun</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram bildirimi ve grup ID"><figcaption><p>Takip satış sayfasında Telegram bildirimi varsayılan olarak açıktır; "Grup ID" alanını doldurun</p></figcaption></figure>
 
 ### 5. İşlem cüzdanını içe aktarın
 
@@ -59,7 +59,7 @@ Her kullanımdan önce güncel bakiyeleri görmek için "Cüzdanları yenile"ye 
 
 Birden çoğa modunda bir cüzdan seçilen tüm tokenleri izler. Çoktan çoğa modunda 1. cüzdan 1. tokeni izler; sayfanın sıkça sorulan sorular bölümü işaretlenen cüzdan sayısının seçilen token sayısıyla aynı olmasını şart koşar, kullanım açıklamasında ise işaretlenen sayının seçilen token sayısını aşamayacağı belirtilir.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="İşlem cüzdanı boş durumu"><figcaption><p>İşlem cüzdanını içe aktarın. İçe aktarılmadığında liste boştur</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="İşlem cüzdanı boş durumu"><figcaption><p>İşlem cüzdanını içe aktarın. İçe aktarılmadığında liste boştur</p></figcaption></figure>
 
 ### 6. Başlatma öncesi kontrolü doğrulayın ve "İzlenmeyen tokenleri başlat"a tıklayın
 
@@ -67,13 +67,13 @@ Birden çoğa modunda bir cüzdan seçilen tüm tokenleri izler. Çoktan çoğa 
 
 Token ve cüzdan hazırlığı tamamlanmadan "İzlenmeyen tokenleri başlat" kullanılamaz.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Başlatma öncesi kontrol, izlenmeyen tokenleri başlat, seçilenleri durdur"><figcaption><p>Başlatma öncesi kontrolü doğruladıktan sonra "İzlenmeyen tokenleri başlat"a tıklayın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Başlatma öncesi kontrol, izlenmeyen tokenleri başlat, seçilenleri durdur"><figcaption><p>Başlatma öncesi kontrolü doğruladıktan sonra "İzlenmeyen tokenleri başlat"a tıklayın</p></figcaption></figure>
 
 ### 7. Sayfayı açık tutun ve işlem günlüğünü izleyin
 
 Başlattıktan sonra sayfayı açık tutun. Olay olmadığında işlem günlüğü şunu gösterir: "Henüz olay yok. İzlemeyi başlattıktan sonra yakalanan alım emirleri, satış sonuçları ve işlem bağlantıları burada görünür." Kayıtları temizlemek için "Günlüğü temizle"yi kullanabilirsiniz. Günlüğün altında "Satış işlem ücreti · %5" ve "Yerel oturum · özel anahtarlar saklanmaz" yazar.
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Boş işlem günlüğü, altta satış işlem ücreti %5"><figcaption><p>İşlem günlüğü. Altta satış işlem ücreti %5 ile yerel oturum ve özel anahtarların saklanmadığı bilgisi görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Boş işlem günlüğü, altta satış işlem ücreti %5"><figcaption><p>İşlem günlüğü. Altta satış işlem ücreti %5 ile yerel oturum ve özel anahtarların saklanmadığı bilgisi görünür</p></figcaption></figure>
 
 Telegram bildirimini ayarladıysanız gruba satışla ilgili mesajlar da gelir. Aşağıdaki görsel yalnızca mesaj biçimini karşılaştırmak içindir, bu işlemin sonucu değildir.
 

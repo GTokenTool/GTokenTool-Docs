@@ -31,7 +31,7 @@ Pengumpulan massal tidak perlu menghubungkan dompet utama: aset berasal dari pri
 
 Saat mengumpulkan TRX, biaya layanan dan biaya bandwidth dipotong dari dompet sumber.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Atur tujuan pengumpulan"><figcaption><p>Isi alamat pengumpulan dan jumlah per dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Atur tujuan pengumpulan"><figcaption><p>Isi alamat pengumpulan dan jumlah per dompet</p></figcaption></figure>
 
 ### 3. Impor dompet sumber
 
@@ -39,7 +39,7 @@ Tempel private key dompet di kotak private key, satu per baris; bisa juga dipisa
 
 Private key hanya dipakai di memori halaman ini untuk tanda tangan lokal: tidak diunggah, tidak ditulis ke penyimpanan browser, tidak dikirim ke server mana pun. Isi hanya dompet sementara khusus pengumpulan, jangan private key dompet utama.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Impor dompet sumber"><figcaption><p>Satu private key per baris; private key hanya ditandatangani lokal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Impor dompet sumber"><figcaption><p>Satu private key per baris; private key hanya ditandatangani lokal</p></figcaption></figure>
 
 ### 4. Periksa biaya dan alamat anomali
 
@@ -48,7 +48,7 @@ Private key hanya dipakai di memori halaman ini untuk tanda tangan lokal: tidak 
 
 Alamat yang saldonya tidak cukup untuk biaya layanan dicantumkan sebagai anomali dan tidak langsung ditandatangani.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Periksa biaya"><figcaption><p>Periksa biaya 2 TRX / alamat lalu klik "Mulai kumpulkan"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Periksa biaya"><figcaption><p>Periksa biaya 2 TRX / alamat lalu klik "Mulai kumpulkan"</p></figcaption></figure>
 
 ### 5. Mulai pengumpulan
 

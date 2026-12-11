@@ -22,11 +22,11 @@ description: "انشر عقد بيع NFT مع سك مدفوع ومكافآت د�
 
 افتح [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56)، واربط المحفظة. وتتحقق الصفحة من وجود مصنع طرح NFT على الشبكة الحالية.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>إدخال معاملات طرح NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>إدخال معاملات طرح NFT</p></figcaption></figure>
 
 ### 2. أدخل المعلومات الأساسية
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>إدخال اسم الطرح وعقد NFT وعملة الدفع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>إدخال اسم الطرح وعقد NFT وعملة الدفع</p></figcaption></figure>
 
 * **اسم الطرح**: مثل `G Token Pass`.
 * **رمز الطرح**: مثل `GTP`.
@@ -34,14 +34,14 @@ description: "انشر عقد بيع NFT مع سك مدفوع ومكافآت د�
 
 ### 3. أدخل عناصر العرض
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>رفع الغلاف وعناصر العرض</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>رفع الغلاف وعناصر العرض</p></figcaption></figure>
 
 * **صورة NFT**: الصورة المعروضة في صفحة السك، ويمكن رفعها أو لصق رابطها.
 * **رابط المجموعة**: رابط مجموعة Telegram، مثل `https://t.me/gtoken`، ويُعرض للمشاركين.
 
 ### 4. اضبط قواعد الطرح
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>ضبط السعر وحدود الشراء والوقت</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>ضبط السعر وحدود الشراء والوقت</p></figcaption></figure>
 
 * **سعر السك**: كم يدفع المستخدم لسك NFT واحد.
 * **عملة الدفع**: يمكن اختيار عملة دفع شائعة على السلسلة، أو إدخال عنوان ERC-20 يدويًا.
@@ -62,7 +62,7 @@ description: "انشر عقد بيع NFT مع سك مدفوع ومكافآت د�
 
 بعد التأكد اضغط `إنشاء طرح NFT`، وادفع الرسوم والغاز في المحفظة. بعد نجاح الإنشاء تعرض الصفحة عنوان عقد الطرح.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>راجع الرسوم ثم أنشئ الطرح</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>راجع الرسوم ثم أنشئ الطرح</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

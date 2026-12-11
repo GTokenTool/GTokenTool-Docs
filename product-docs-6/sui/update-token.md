@@ -24,7 +24,7 @@ description: "Обновление данных токена в сети Sui: и
 
 В правом верхнем углу убедитесь, что выбрана сеть «Mainnet», нажмите «Подключить кошелёк». Рекомендуем Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
 
 ### 2. Найдите или выберите токен
 

@@ -23,13 +23,13 @@ Snapshots gebruik je vaak voor airdrops, het bepalen van stemrechten of een belo
 
 Open de pagina [Tokensnapshot](https://sol.gtokentool.com/zh-CN/Token/Snapshot) en kies bij de netwerknode **Main** (mainnet). Voor deze functie hoef je geen wallet te verbinden.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Snapshotpagina openen en mainnet kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Snapshotpagina openen en mainnet kiezen</p></figcaption></figure>
 
 ### 2. Het tokenadres invoeren
 
 Plak bij “Tokenadres” het adres van het token waarvan je een snapshot wilt. Zodra het adres herkend is, zie je eronder de naam en het logo van het token; controleer of dit het token is dat je zoekt.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Tokenadres invoeren; de tokeninfo verschijnt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Tokenadres invoeren; de tokeninfo verschijnt</p></figcaption></figure>
 
 ### 3. Filters instellen en op “Nu snapshot maken” klikken
 

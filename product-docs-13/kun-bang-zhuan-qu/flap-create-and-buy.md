@@ -38,9 +38,9 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 * **सिर्फ़ इनर पूल में बंडल**: सिर्फ़ टोकन बनाना + इनर पूल में खरीद, आउटर पूल पर नहीं जाता;
 * **बनाकर सीधे आउटर पूल में भेजें**: इनर पूल भर जाने के बाद PancakeSwap पर पहली खरीद भी होती है, कम से कम 3 वॉलेट चाहिए (1 टोकन बनाने के लिए, 1 इनर पूल के लिए, 1 आउटर पूल के लिए)।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Flap इनर पूल: पहले नेटवर्क जाँचें, फिर लॉन्च का तरीका चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Flap इनर पूल: पहले नेटवर्क जाँचें, फिर लॉन्च का तरीका चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>लॉन्च तरीका: सिर्फ़ इनर पूल में बंडल / बनाकर सीधे आउटर पूल में भेजें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>लॉन्च तरीका: सिर्फ़ इनर पूल में बंडल / बनाकर सीधे आउटर पूल में भेजें</p></figcaption></figure>
 
 ### 2. वॉलेट तैयार करें
 
@@ -51,7 +51,7 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 
 पहला वॉलेट टोकन बनाता है और पूरा सेवा शुल्क चुकाता है; हर वॉलेट में लगभग 0.001 BNB गैस के लिए छोड़ें। तैयार होने पर «अगला» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 वॉलेट तैयार करें: वॉलेट जनरेट करें या इम्पोर्ट करें, पहला टोकन बनाता है और भुगतान करता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 वॉलेट तैयार करें: वॉलेट जनरेट करें या इम्पोर्ट करें, पहला टोकन बनाता है और भुगतान करता है</p></figcaption></figure>
 
 ### 3. टोकन की जानकारी भरें
 
@@ -64,7 +64,7 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 
 भरने के बाद «अगला» क्लिक करने लायक हो जाता है; इमेज या नाम छूटा हो तो विज़ार्ड के ऊपर सीधे बताया जाता है कि क्या कम है।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 टोकन भरें: Logo, नाम, सिंबल, विवरण, बेस टोकन और सोशल लिंक</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 टोकन भरें: Logo, नाम, सिंबल, विवरण, बेस टोकन और सोशल लिंक</p></figcaption></figure>
 
 ### 4. टैक्स सेट करें (वैकल्पिक)
 
@@ -79,7 +79,7 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 
 पेज पर तुरंत «मौजूदा कुल x%» दिखता है; सिर्फ़ 100% होने पर ही आगे बढ़ सकते हैं।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>टैक्स के चारों हिस्सों का जोड़ 100% होना चाहिए</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>टैक्स के चारों हिस्सों का जोड़ 100% होना चाहिए</p></figcaption></figure>
 
 ### 5. वॉल्ट चालू करें (वैकल्पिक)
 
@@ -87,7 +87,7 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 
 क्रम: वॉल्ट फ़ैक्टरी चुनें (या पता पेस्ट करें) → «वॉल्ट पैरामीटर पढ़ें» पर क्लिक करें → वॉल्ट के माँगे फ़ील्ड भरें → अगले चरण पर बढ़ें। वॉल्ट नहीं चाहिए तो इसे बिना चुने रहने दें।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>वॉल्ट (Vault) एक वैकल्पिक फ़ीचर है, इसके लिए पहले टैक्स चालू करना और BNB बेस टोकन इस्तेमाल करना ज़रूरी है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>वॉल्ट (Vault) एक वैकल्पिक फ़ीचर है, इसके लिए पहले टैक्स चालू करना और BNB बेस टोकन इस्तेमाल करना ज़रूरी है</p></figcaption></figure>
 
 ### 6. खरीद सेट करें
 
@@ -101,7 +101,7 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 
 पहला वॉलेट टोकन बनाता है और पूरा सेवा शुल्क चुकाता है, साथ में खरीद में भी हिस्सा ले सकता है; बाकी वॉलेट को बारी-बारी इनर पूल और आउटर पूल की खरीद बाँटी जाती है।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 खरीद सेट करें: हर पंक्ति में खरीद राशि भरें, पेज शुल्क जोड़कर दिखाता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 खरीद सेट करें: हर पंक्ति में खरीद राशि भरें, पेज शुल्क जोड़कर दिखाता है</p></figcaption></figure>
 
 ### 7. जाँचें और बनाएँ
 
@@ -113,11 +113,11 @@ description: "Flap पर टोकन बनाएँ और कई वॉल�
 
 **बनाना पक्का करें** पर क्लिक करने के बाद पेज लोकल सिग्निंग करके सबमिट करता है: प्लेटफ़ॉर्म सेवा शुल्क, टोकन बनाना और हर वॉलेट की खरीद — सब एक बंडल में जाते हैं। सफल होने पर «x ट्रांज़ैक्शन सबमिट हुए» और इस बार बने टोकन का कॉन्ट्रैक्ट पता दिखता है।
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 जाँचें और बनाएँ: पहले कॉन्फ़िगरेशन जाँचें, फिर बनाना पक्का करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 जाँचें और बनाएँ: पहले कॉन्फ़िगरेशन जाँचें, फिर बनाना पक्का करें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>जाँच पास: कोई ट्रांज़ैक्शन नहीं भेजा गया और कोई शुल्क नहीं कटा</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>जाँच पास: कोई ट्रांज़ैक्शन नहीं भेजा गया और कोई शुल्क नहीं कटा</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>टोकन बन गया: पता और पूरे हुए चरण दिख रहे हैं</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>टोकन बन गया: पता और पूरे हुए चरण दिख रहे हैं</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

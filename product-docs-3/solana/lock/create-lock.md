@@ -29,7 +29,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gt
 
 Pastikan Mandarin dan **Solana Mainnet**, klik "Connect".
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Formulir buat kunci kosong"><figcaption><p>Buat kunci (belum terhubung / biaya: 0,02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Formulir buat kunci kosong"><figcaption><p>Buat kunci (belum terhubung / biaya: 0,02 SOL)</p></figcaption></figure>
 
 ### 2. Pilih token atau LP
 
@@ -55,7 +55,7 @@ Setelah memastikan baris biaya **Biaya: 0,02 SOL**, kirim dan bayar biaya layana
 
 Buka halaman: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Daftar manajemen kunci kosong"><figcaption><p>Manajemen kunci (hubungkan dompet / biaya: gratis)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Daftar manajemen kunci kosong"><figcaption><p>Manajemen kunci (hubungkan dompet / biaya: gratis)</p></figcaption></figure>
 
 Dompet lain tidak akan melihat catatan yang sama. Melihat dan memfilter **gratis**; status umumnya terkunci / bisa diambil / sudah diambil.
 

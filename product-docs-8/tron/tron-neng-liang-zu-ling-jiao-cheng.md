@@ -19,7 +19,7 @@ Ouvrez la page : [https://tron.gtokentool.com/energy](https://tron.gtokentool.co
 
 La page affiche le prix du marché de l’énergie, les quantités minimale et maximale par commande et les durées disponibles.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Commande de location d’énergie"><figcaption><p>Indiquez la quantité et la durée</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Commande de location d’énergie"><figcaption><p>Indiquez la quantité et la durée</p></figcaption></figure>
 
 ### 2. Connecter le portefeuille
 
@@ -39,7 +39,7 @@ Une fois le formulaire rempli, le panneau de droite affiche le récapitulatif de
 
 Exemple : 100,000 d’énergie pour 1 heure donne un devis d’environ **8.75 TRX**, soit environ 3 transferts TRC-20 ordinaires.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Devis d’énergie"><figcaption><p>Récapitulatif, montant à payer et nombre de transferts estimés</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Devis d’énergie"><figcaption><p>Récapitulatif, montant à payer et nombre de transferts estimés</p></figcaption></figure>
 
 ### 6. Payer et vérifier la réception
 

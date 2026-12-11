@@ -28,7 +28,7 @@ Ouvrez le Chrome Web Store, recherchez `Sui Wallet` ou `Slush`, choisissez la ve
 
 Une fois l’installation terminée, ouvrez le portefeuille depuis la barre d’extensions en haut à droite du navigateur :
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Page d’accueil du portefeuille Slush"><figcaption><p>Page d’accueil de Slush (anciennement Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Page d’accueil du portefeuille Slush"><figcaption><p>Page d’accueil de Slush (anciennement Sui Wallet)</p></figcaption></figure>
 
 ### 2. Créez ou importez un compte
 
@@ -39,7 +39,7 @@ Après avoir cliqué sur `Get started`, vous pouvez vous connecter avec un numé
 * **Private key** : importer un compte existant avec une clé privée
 * **Ledger** : connecter un portefeuille matériel
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Choix du mode de création de compte"><figcaption><p>Choix du mode de création : connexion sociale, phrase de 12 mots, clé privée ou Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Choix du mode de création de compte"><figcaption><p>Choix du mode de création : connexion sociale, phrase de 12 mots, clé privée ou Ledger</p></figcaption></figure>
 
 ### 3. Sauvegardez la phrase de récupération et définissez un mot de passe
 
@@ -73,9 +73,9 @@ Le portefeuille officiel s’appelle désormais **Slush** (anciennement Sui Wall
 * La création de compte sur mobile suit la même logique que l’extension : choisissez « Passphrase » pour créer ou importer un compte de 12 mots (la connexion sociale et l’import par clé privée sont aussi disponibles), enregistrez la phrase de récupération et définissez un mot de passe.
 * Les développeurs basculent entre mainnet, testnet et devnet dans « Profile → Network » ; le SUI de test s’obtient via le faucet officiel de Sui : [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Page d’accueil de Slush mobile"><figcaption><p>Slush mobile : page d’accueil</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Page d’accueil de Slush mobile"><figcaption><p>Slush mobile : page d’accueil</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Création de compte sur Slush mobile"><figcaption><p>Slush mobile : choix du mode de création de compte</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Création de compte sur Slush mobile"><figcaption><p>Slush mobile : choix du mode de création de compte</p></figcaption></figure>
 
 ## Résultat et points importants
 

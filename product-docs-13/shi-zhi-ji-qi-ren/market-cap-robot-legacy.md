@@ -32,7 +32,7 @@ description: "मार्केट कैप बॉट (पुराना स�
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>चेन चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>चेन चुनें</p></figcaption></figure>
 
 ### 2. बुनियादी सेटिंग
 
@@ -60,7 +60,7 @@ description: "मार्केट कैप बॉट (पुराना स�
 
 वॉलेट के साथ एक साथ ट्रेड करना है तो पहले «`अप्रूवल`» दबाएँ, फिर «`एक क्लिक में खरीदें`» दबाएँ।
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>प्राइस पंप मोड के पैरामीटर</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>प्राइस पंप मोड के पैरामीटर</p></figcaption></figure>
 
 #### प्राइस डंप मोड:
 
@@ -74,7 +74,7 @@ description: "मार्केट कैप बॉट (पुराना स�
 
 वॉलेट के साथ एक साथ ट्रेड करना है तो पहले «`अप्रूवल`» दबाएँ, फिर «`एक क्लिक में बेचें`» दबाएँ।
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>प्राइस डंप मोड के पैरामीटर</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>प्राइस डंप मोड के पैरामीटर</p></figcaption></figure>
 
 #### वॉल्यूम बढ़ाने का मोड:
 
@@ -89,7 +89,7 @@ description: "मार्केट कैप बॉट (पुराना स�
 * **वॉलेट इस्तेमाल करने का तरीका:** क्रम से, अनियमित
 * **gasLimit**_**gasPrice**_**सभी वॉलेट एक साथ ट्रेड करें:** कई वॉलेट एक साथ खरीदते-बेचते हैं (<mark style="color:purple;">वॉल्यूम बढ़ाने के मोड में समर्थित नहीं</mark>), निष्पादन की संख्या सेट की जा सकती है (डिफ़ॉल्ट एक बार)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>वॉल्यूम बढ़ाने के मोड के पैरामीटर</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>वॉल्यूम बढ़ाने के मोड के पैरामीटर</p></figcaption></figure>
 
 #### सस्ते में खरीद-महँगे में बेचने का मोड:
 
@@ -103,7 +103,7 @@ description: "मार्केट कैप बॉट (पुराना स�
 * **वॉलेट इस्तेमाल करने का तरीका:** क्रम से, अनियमित
 * **gasLimit**_**gasPrice**_**सभी वॉलेट एक साथ ट्रेड करें:** कई वॉलेट एक साथ खरीदते-बेचते हैं (<mark style="color:purple;">सस्ते में खरीद-महँगे में बेचने के मोड में समर्थित नहीं</mark>), निष्पादन की संख्या सेट की जा सकती है (डिफ़ॉल्ट एक बार)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>सस्ते में खरीद-महँगे में बेचने के मोड के पैरामीटर</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>सस्ते में खरीद-महँगे में बेचने के मोड के पैरामीटर</p></figcaption></figure>
 
 ### 4. वॉलेट इम्पोर्ट करें
 

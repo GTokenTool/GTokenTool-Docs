@@ -26,7 +26,7 @@ description: "أنشئ عملة على Pump.fun وضع الشراء الأول �
 
 عنوان الصفحة هو «فتح السوق والشراء على Pump». اضغط **Connect** أعلى اليمين لربط المحفظة، وتأكد أن الشبكة **Solana Mainnet**. مبدّل اللغة يظهر باسم اللغة الصينية.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="صفحة فتح السوق والشراء على Pump كاملة قبل الربط"><figcaption><p>الصفحة كاملة قبل الربط: تظهر بيانات العملة وشعارها وخيارات الميزات ومعاملات شراء المحافظ الأخرى وعقد العملة وقسم الإصدار؛ وزر الإصدار هو Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="صفحة فتح السوق والشراء على Pump كاملة قبل الربط"><figcaption><p>الصفحة كاملة قبل الربط: تظهر بيانات العملة وشعارها وخيارات الميزات ومعاملات شراء المحافظ الأخرى وعقد العملة وقسم الإصدار؛ وزر الإصدار هو Connect</p></figcaption></figure>
 
 ### 2. املأ بيانات العملة واختر عملة الجمع
 
@@ -38,13 +38,13 @@ description: "أنشئ عملة على Pump.fun وضع الشراء الأول �
 * **الوصف**
 * **عملة الجمع**: SOL أو USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="حقول بيانات العملة"><figcaption><p>املأ الاسم الكامل والرمز وكمية الشراء، واختر عملة الجمع SOL أو USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="حقول بيانات العملة"><figcaption><p>املأ الاسم الكامل والرمز وكمية الشراء، واختر عملة الجمع SOL أو USDC</p></figcaption></figure>
 
 ### 3. ارفع شعار العملة
 
 في «شعار العملة» اسحب الشعار أو اضغط لرفعه. المقاس المقترح 256×256 بكسل، والصيغ المدعومة png وjpg وjpeg وgif. إن تعذّر الرفع جرّب تغيير الشبكة.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="منطقة رفع شعار العملة وهي فارغة"><figcaption><p>منطقة رفع الشعار: اسحب الملف أو اضغط لرفعه، والمقترح 256×256</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="منطقة رفع شعار العملة وهي فارغة"><figcaption><p>منطقة رفع الشعار: اسحب الملف أو اضغط لرفعه، والمقترح 256×256</p></figcaption></figure>
 
 ### 4. فعّل خيارات الميزات حسب الحاجة
 
@@ -57,9 +57,9 @@ description: "أنشئ عملة على Pump.fun وضع الشراء الأول �
 
 في الاستخدام الأول يُنصح بإبقاء الخيارات الثلاثة الأخيرة متوقفة حتى تفهم الرسوم ومتطلبات الشراء الأول ثم تفعّلها. وبعد تفعيل «إضافة بيانات تواصل» يمكنك ملء الحقول الفارغة للموقع وTelegram وTwitter.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="مفاتيح خيارات الميزات كلها متوقفة"><figcaption><p>خيارات الميزات: إضافة بيانات تواصل، الوضع العشوائي، مكافآت الحائزين، فتح السوق والترحيل والشراء</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="مفاتيح خيارات الميزات كلها متوقفة"><figcaption><p>خيارات الميزات: إضافة بيانات تواصل، الوضع العشوائي، مكافآت الحائزين، فتح السوق والترحيل والشراء</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="حقول بيانات التواصل الفارغة بعد فتحها"><figcaption><p>بعد تفعيل «إضافة بيانات تواصل» يمكنك ملء الموقع وTelegram وTwitter (اختياري)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="حقول بيانات التواصل الفارغة بعد فتحها"><figcaption><p>بعد تفعيل «إضافة بيانات تواصل» يمكنك ملء الموقع وTelegram وTwitter (اختياري)</p></figcaption></figure>
 
 ### 5. (اختياري) استيراد محافظ فرعية للشراء أولًا
 
@@ -69,7 +69,7 @@ description: "أنشئ عملة على Pump.fun وضع الشراء الأول �
 المفتاح الخاص المستورد يُستخدم فقط للتوقيع محليًا داخل المتصفح. لا ترسل مفتاحك الخاص إلى أي شخص، ولا تكشفه في لقطات شاشة الدروس أو المحادثات. واحرص ألا يستهلك مبلغ الشراء في كل محفظة مستوردة كامل الرصيد، فتحتاج إلى رصيد احتياطي لرسوم الشبكة.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="مفتاح شراء المحافظ المستوردة أولًا متوقف"><figcaption><p>منطقة المعاملات عندما يكون «شراء المحافظ المستوردة للعملة أولًا» متوقفًا؛ فعّله عند الحاجة واستورد المحافظ حسب توجيهات الصفحة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="مفتاح شراء المحافظ المستوردة أولًا متوقف"><figcaption><p>منطقة المعاملات عندما يكون «شراء المحافظ المستوردة للعملة أولًا» متوقفًا؛ فعّله عند الحاجة واستورد المحافظ حسب توجيهات الصفحة</p></figcaption></figure>
 
 ### 6. راجع الرسوم وخيارات عقد العملة ثم أنشئ بعد الربط
 
@@ -79,7 +79,7 @@ description: "أنشئ عملة على Pump.fun وضع الشراء الأول �
 
 قد يختلف حد العناوين في دليل الصفحة نفسها عن «بحد أقصى 12 عنوانًا» في النموذج، فاعتمد النص المعروض فعليًا قبل الإرسال.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="رسوم قسم الإصدار والدليل داخل الصفحة"><figcaption><p>شرح رسوم قسم الإصدار، وحد العناوين ورسوم الخدمة كما وردت في دليل «كيف تشتري في حزمة على pump.fun» في الصفحة نفسها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="رسوم قسم الإصدار والدليل داخل الصفحة"><figcaption><p>شرح رسوم قسم الإصدار، وحد العناوين ورسوم الخدمة كما وردت في دليل «كيف تشتري في حزمة على pump.fun» في الصفحة نفسها</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

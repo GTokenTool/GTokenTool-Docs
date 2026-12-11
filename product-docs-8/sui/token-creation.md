@@ -27,7 +27,7 @@ Créer un token : [https://sui.gtokentool.com/zh-CN/Token/createToken](https://s
 
 Une fois sur la page, vérifiez en haut à droite que le réseau est bien **Mainnet**, cliquez sur « Connecter le wallet » et autorisez la connexion dans l’extension de portefeuille. Une fois connecté, votre adresse s’affiche en haut à droite.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Remplissez les informations de base
 
@@ -38,7 +38,7 @@ La section « Informations de base » comporte quatre champs :
 * **Précision du token :** 9 recommandé ; avec une précision de 9, l’offre totale maximale est de 10,000,000,000.
 * **Offre totale :** nombre entier uniquement ; la totalité est mintée sur le portefeuille connecté.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Saisie des informations de base"><figcaption><p>Informations de base : nom, symbole, précision et offre totale</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Saisie des informations de base"><figcaption><p>Informations de base : nom, symbole, précision et offre totale</p></figcaption></figure>
 
 ### 3. Importez le logo et la description (facultatif)
 
@@ -52,19 +52,19 @@ Les « options de fonctionnalités » modifient les capacités du contrat on-cha
 * **Activer la liste noire :** après l’émission, vous pourrez bloquer des adresses depuis « Gestion des tokens → Liste noire ».
 * **Suffixe personnalisé :** le suffixe fait partie du nom du module inscrit dans le contrat ; seules les minuscules sont acceptées.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Options de fonctionnalités"><figcaption><p>Options : liste noire et suffixe personnalisé</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Options de fonctionnalités"><figcaption><p>Options : liste noire et suffixe personnalisé</p></figcaption></figure>
 
 ### 5. Vérifiez puis signez l’émission
 
 Contrôlez le « Coût de déploiement : **10 SUI** » (gas réseau en plus), cliquez sur « Émettre », puis confirmez l’autorisation et le paiement dans le portefeuille :
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Bouton d’émission et frais"><figcaption><p>Zone d’émission : coût de déploiement 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Bouton d’émission et frais"><figcaption><p>Zone d’émission : coût de déploiement 10 SUI</p></figcaption></figure>
 
 Une fois le déploiement terminé, consultez la transaction et les informations du token dans l’[explorateur Sui](https://suiscan.xyz/) :
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Page du token sur Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Page du token sur Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Informations du token sur Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Informations du token sur Suiscan</p></figcaption></figure>
 
 ## Résultat et points importants
 

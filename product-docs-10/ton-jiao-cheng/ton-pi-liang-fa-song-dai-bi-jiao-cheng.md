@@ -24,14 +24,14 @@ Toplu gönderim aracıyla tek seferde birden fazla adrese TON ana parası veya J
 
 Toplu gönderim sayfasını açın [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), sağ üstteki "Cüzdanı bağla"ya tıklayın, Tonkeeper’ı seçip bağlantıyı onaylayın.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Sağ üstteki "Cüzdanı bağla" düğmesine tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Sağ üstteki "Cüzdanı bağla" düğmesine tıklayın</p></figcaption></figure>
 
 ### 2. Gönderim türünü seçin
 
 * **TON ana parası** göndermek için: Token adresini boş bırakın.
 * **Diğer tokenları (Jetton)** göndermek için: Tokenın ana sözleşme adresini girin; sayfa adı, kısaltmayı ve ondalığı otomatik okur.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Token adresi boş bırakılırsa TON ana parası gönderilir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Token adresi boş bırakılırsa TON ana parası gönderilir</p></figcaption></figure>
 
 ### 3. Alıcı adreslerini girin
 
@@ -52,7 +52,7 @@ Adresler ve tutarlar satır satır eşleşmeli, sayıları aynı olmalıdır:
 
 İki sütunun üstünde geçerli satır sayısı gösterilir; biçimi hatalı adresler ve tutarı boş satırlar kırmızı işaretlenir, düzeltip devam edin.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Adresler ve tutarlar satır satır eşleşir; altta eşleşme önizlemesi görünür</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Adresler ve tutarlar satır satır eşleşir; altta eşleşme önizlemesi görünür</p></figcaption></figure>
 
 ### 5. Önizlemeyi kontrol edin ve gönderin
 

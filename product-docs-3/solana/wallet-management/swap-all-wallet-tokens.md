@@ -23,17 +23,17 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllTo
 
 Mode default "Dompet": setelah menghubungkan dompet, klik "Muat ulang daftar".
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Mode dompet jual semua token"><figcaption><p>Dompet sumber: mode dompet / private key</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Mode dompet jual semua token"><figcaption><p>Dompet sumber: mode dompet / private key</p></figcaption></figure>
 
 Jika memakai mode "Private key", impor private key sesuai petunjuk (jangan beroperasi di lingkungan yang tidak dipercaya).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Mode private key jual semua token"><figcaption><p>Mode private key: impor private key lalu muat ulang daftar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Mode private key jual semua token"><figcaption><p>Mode private key: impor private key lalu muat ulang daftar</p></figcaption></figure>
 
 ### 2. Centang token yang akan dijual
 
 Daftar menampilkan simbol token, alamat, nilai, dan saldo. Centang manual, atau atur "Centang otomatis ≥ $" lalu klik "Centang" (nilai demo umum 1; ubah sesuai kebutuhan). Halaman merangkum jumlah token terpilih, nilai terpilih, total nilai dompet, dll.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Daftar token dan centang otomatis"><figcaption><p>Daftar token, ambang centang otomatis, dan ringkasan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Daftar token dan centang otomatis"><figcaption><p>Daftar token, ambang centang otomatis, dan ringkasan</p></figcaption></figure>
 
 {% hint style="warning" %}
 Jual semua berarti menjual; ada slippage dan kemungkinan gagal eksekusi. Pastikan daftar benar sebelum mengirim; untuk nominal besar, uji dengan nominal kecil dulu.
@@ -43,7 +43,7 @@ Jual semua berarti menjual; ada slippage dan kemungkinan gagal eksekusi. Pastika
 
 Periksa baris biaya (**Biaya: 1%**) lalu kirim transaksi dan konfirmasi di dompet. Swap yang gagal tidak dikenakan biaya layanan, tetapi biaya jaringan mungkin sudah terjadi.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Konfirmasi dan baris biaya"><figcaption><p>Ringkasan dan baris biaya: tanda tangan setelah Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Konfirmasi dan baris biaya"><figcaption><p>Ringkasan dan baris biaya: tanda tangan setelah Connect</p></figcaption></figure>
 
 ## Hasil dan catatan
 

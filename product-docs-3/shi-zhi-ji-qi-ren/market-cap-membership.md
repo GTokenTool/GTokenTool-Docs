@@ -21,19 +21,19 @@ Halaman ini hanya menangani pembukaan dan pengecekan; bot itu sendiri ada di hal
 
 Buka [Keanggotaan market cap](https://www.gtokentool.com/bot?chainId=56), hubungkan dompet di BNB Chain. Halaman menampilkan "Waktu kedaluwarsa" dan "Status transaksi"; alamat dompet default diisi dompet saat ini.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Setelah dompet terhubung, isi alamat yang akan diaktifkan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Setelah dompet terhubung, isi alamat yang akan diaktifkan</p></figcaption></figure>
 
 ### 2. Pilih jenis pembukaan
 
 Di "Jenis pembukaan" pilih keanggotaan bulanan; "Harga biaya" di kanan akan membaca biaya kali ini secara real-time dari kontrak.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Pilih jenis pembukaan; harga dibaca real-time</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Pilih jenis pembukaan; harga dibaca real-time</p></figcaption></figure>
 
 ### 3. Opsional: isi referrer atau pakai tautan undangan
 
 Jika mengisi alamat referrer yang valid, setelah aktif Anda dan referrer masing-masing mendapat bonus waktu 20%. "Tautan undangan saya" di bawah halaman otomatis dibuat setelah dompet terhubung; bagikan tautan tersebut, dan saat orang lain membukanya, alamat referrer otomatis terisi Anda.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Tautan undangan Anda dibuat setelah dompet terhubung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Tautan undangan Anda dibuat setelah dompet terhubung</p></figcaption></figure>
 
 ### 4. Periksa harga dan aktifkan
 

@@ -36,13 +36,13 @@ Die Seite empfiehlt, GAS bei Anti-Sandwich-Volumen niedriger zu setzen; wirst du
 
 Die erweiterten Einstellungen sind aus: Multithreading, mehrere Token gleichzeitig, Token als Gebühr, Flash Loan, Runden. „Token als Gebühr“ und „Flash Loan“ sind die Optionen, die Anti-Sandwich-Volumen gegenüber „Pump“ zusätzlich bietet. Der Text dazu lautet: „Alle optionalen Funktionen sind hier gesammelt, standardmäßig eingeklappt – nicht anfassen, wenn du sie nicht brauchst.“
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Modus Anti-Sandwich-Volumen: Betrag, Ausführungsparameter sowie Token als Gebühr und Flash Loan"><figcaption><p>„Anti-Sandwich-Volumen“ wählen. In den erweiterten Einstellungen erscheinen „Token als Gebühr“ und „Flash Loan“, standardmäßig aus</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Modus Anti-Sandwich-Volumen: Betrag, Ausführungsparameter sowie Token als Gebühr und Flash Loan"><figcaption><p>„Anti-Sandwich-Volumen“ wählen. In den erweiterten Einstellungen erscheinen „Token als Gebühr“ und „Flash Loan“, standardmäßig aus</p></figcaption></figure>
 
 ### 3. Auf „Start“ klicken und die Seite offen lassen
 
 Klicke im „Laufprotokoll“ auf „Start“, zum Beenden auf „Stop“. Ohne gewählten Token zeigt „Aktueller Preis“ unter Umständen $ NaN. Rechts steht „Gebühr: 0,001 SOL“. Während des Laufs bleibt die Seite offen. Screenshots von Ergebnissen gibt es hier nicht.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

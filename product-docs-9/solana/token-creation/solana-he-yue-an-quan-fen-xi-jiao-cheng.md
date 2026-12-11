@@ -19,13 +19,13 @@ Die Funktion ist kostenlos, ein Wallet musst du nicht verbinden. Das Ergebnis is
 
 Öffne in den Solana-Tools von GTokenTool die „Contract-Sicherheitsanalyse“ (im Token-Menü rechts unter „Contract-Sicherheitsrisiken“). Oben rechts muss **Solana Mainnet** stehen. Die Funktion läuft auch ohne verbundenes Wallet.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Richtiges Netzwerk wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Richtiges Netzwerk wählen</p></figcaption></figure>
 
 ### 2. Token-Adresse eingeben und auf „Analysieren“ klicken
 
 Füge unter „Token-Adresse“ die Contract-Adresse des Tokens ein und klicke auf „Analysieren“.
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Token eingeben und Analyse starten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Token eingeben und Analyse starten</p></figcaption></figure>
 
 ### 3. Basisdaten und Risikoanalyse ansehen
 
@@ -41,7 +41,7 @@ Nach der Analyse zeigt die Seite der Reihe nach:
 * **Metadaten änderbar**: Solange sie änderbar sind, können Name, Symbol oder Icon später geändert werden.
 * **Anteil der Top 10**: Summe der Anteile der zehn größten Holder. Ein hoher Wert heißt starke Konzentration – große Verkäufe drücken den Kurs leicht.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Basisdaten und Risikoanalyse</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Basisdaten und Risikoanalyse</p></figcaption></figure>
 
 ### 4. Liquiditätspools und Holder-Verteilung ansehen
 
@@ -51,7 +51,7 @@ Weiter unten:
 
 **Holder-Verteilung**: Zahl der Holder-Adressen, Anteil der Top 10 sowie Rang, Adresse, Anteil und Bestand der zehn größten Holder.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Liquiditätspools und Holder-Verteilung</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Liquiditätspools und Holder-Verteilung</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

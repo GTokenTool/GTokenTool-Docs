@@ -37,29 +37,29 @@ hidden: true
 
 ادخل إلى صفحة روبوت إدارة القيمة السوقية على Pump.fun: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket)، واضغط ربط المحفظة في أعلى اليمين واختر شبكة Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. أدخل العملة المراد التداول عليها جماعيًا
 
 ابحث عن العملة بإدخال عقدها، ثم اختر العملة المستهدفة.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. اطّلع على السعر الحالي لعملة مجمع التداول
 
 بعد اختيار العملة انتقل إلى السجل في أسفل الشاشة لعرض السعر الحالي لعملة مجمع التداول. والضغط على `مسح السجل` يحذف معلومات السجل؛ وبعد مسحه يمكنك الضغط على زر `استعلام المجمع` للتحقق من السعر الحالي مجددًا.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. استورد المحافظ
 
 استورد المحافظ واطّلع على أرصدتها؛ والضغط على `تحديث المحافظ` يحدّث الأرصدة. والضغط على `حذف الكل` يحذف جميع المحافظ. وبعد تحديد المحافظ يمكنك الضغط على `بيع الكل` لبيع كل العملة المستهدفة في المحافظ المحددة. وبالضغط على زر `حذف` تُحذف المحفظة منفردة. وبالضغط على `بيع` تُباع كل العملة المستهدفة في المحفظة المقابلة. وبالضغط على أيقونة التحديث بجانب العملة المستهدفة يُحدَّث رصيد العملة المستهدفة في المحفظة.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. اضبط معاملات الإعداد
 
@@ -105,15 +105,15 @@ hidden: true
 
 **عرض معاملات نمط رفع السعر:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **عرض معاملات نمط تصريف السوق:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **عرض معاملات نمط زيادة حجم التداول:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. ابدأ التداول الجماعي
 

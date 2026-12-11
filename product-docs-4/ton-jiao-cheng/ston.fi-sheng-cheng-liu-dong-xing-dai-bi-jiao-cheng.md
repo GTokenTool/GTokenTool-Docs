@@ -22,13 +22,13 @@ Este tutorial sigue el orden «conectar monedero → elegir token → indicar ca
 
 Abre la web de STON.fi: [https://app.ston.fi/pools](https://app.ston.fi/pools) y pulsa `Connect Wallet` arriba a la derecha.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Aparece una lista de monederos; elige Tonkeeper y confirma en la extensión.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ Aparece una lista de monederos; elige Tonkeeper y confirma en la extensión.
 
 Pulsa `Add liquidity` y elige el token al que vas a aportar.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Indica el contrato del token y la cantidad que vas a añadir.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Confirma la transacción
 

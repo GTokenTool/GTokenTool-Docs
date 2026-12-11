@@ -62,9 +62,9 @@ Kiểm tra 「Phí triển khai: **10 SUI**」(Gas on-chain trả riêng), nhấ
 
 Triển khai thành công, bạn có thể xem giao dịch và thông tin token trên [trình duyệt Sui](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Trang token trên Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Trang token trên Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Thông tin token trên Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Thông tin token trên Suiscan</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

@@ -26,13 +26,13 @@ Arriba puedes elegir el modo:
 * **Operación con monedero**: usa el conectado y firma en cada paso;
 * **Operación con clave privada**: importa clave o frase semilla y firma en local, útil para varios monederos.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Retirar liquidez"><figcaption><p>Página de retirada de liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Retirar liquidez"><figcaption><p>Página de retirada de liquidez</p></figcaption></figure>
 
 ### 2. Encuentra y elige la posición de LP
 
 Conecta o importa el monedero y pulsa «Refrescar»; en «Mi liquidez» aparece el pool, el saldo de LP, la participación y la valoración. Revisa el pool y pulsa «Elegir».
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="Posición de LP"><figcaption><p>Recuadro: elige la posición de LP a retirar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="Posición de LP"><figcaption><p>Recuadro: elige la posición de LP a retirar</p></figcaption></figure>
 
 ### 3. Fija el porcentaje
 

@@ -32,7 +32,7 @@ Oben rechts auf der Seite auf „Wallet verbinden“ klicken (MetaMask auswähle
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Chain auswählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Chain auswählen</p></figcaption></figure>
 
 ### 2. Grundeinstellungen
 
@@ -60,7 +60,7 @@ Zur Wahl stehen vier Modi: Pump (hochtreiben), Dump (abverkaufen), Volumen erzeu
 
 Für gleichzeitiges Handeln zuerst auf „`Freigeben`“ klicken, dann auf „`Ein-Klick-Kauf`“.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parameter im Pump-Modus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parameter im Pump-Modus</p></figcaption></figure>
 
 #### Dump-Modus:
 
@@ -74,7 +74,7 @@ Für gleichzeitiges Handeln zuerst auf „`Freigeben`“ klicken, dann auf „`E
 
 Für gleichzeitiges Handeln zuerst auf „`Freigeben`“ klicken, dann auf „`Ein-Klick-Verkauf`“.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parameter im Dump-Modus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parameter im Dump-Modus</p></figcaption></figure>
 
 #### Volumen-Modus:
 
@@ -89,7 +89,7 @@ Für gleichzeitiges Handeln zuerst auf „`Freigeben`“ klicken, dann auf „`E
 * **Wallet-Nutzung:** der Reihe nach, zufällig
 * **gasLimit / gasPrice / Wallets handeln gleichzeitig:** Mehrere Wallets kaufen und verkaufen zugleich (<mark style="color:purple;">wird im Volumen-Modus nicht unterstützt</mark>), Ausführungszahl einstellbar (Standard: einmal)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parameter im Volumen-Modus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parameter im Volumen-Modus</p></figcaption></figure>
 
 #### Swing-Modus:
 
@@ -103,7 +103,7 @@ Für gleichzeitiges Handeln zuerst auf „`Freigeben`“ klicken, dann auf „`E
 * **Wallet-Nutzung:** der Reihe nach, zufällig
 * **gasLimit / gasPrice / Wallets handeln gleichzeitig:** Mehrere Wallets kaufen und verkaufen zugleich (<mark style="color:purple;">wird im Swing-Modus nicht unterstützt</mark>), Ausführungszahl einstellbar (Standard: einmal)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parameter im Swing-Modus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parameter im Swing-Modus</p></figcaption></figure>
 
 ### 4. Wallets importieren
 

@@ -20,7 +20,7 @@ Karena itu, agar logo tampil, Anda harus mengajukan terpisah ke platform tersebu
 
 Logo, info koin, dan tautan media sosial Ave diajukan bersamaan; saat ini cukup dengan membayar.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Tampilan ikon Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Tampilan ikon Ave</p></figcaption></figure>
 
 | Item | Penjelasan |
 | --- | --- |
@@ -36,7 +36,7 @@ Logo, info koin, dan tautan media sosial Ave diajukan bersamaan; saat ini cukup 
 
 Logo token dompet TP diajukan melalui halaman GitHub resmi mereka sesuai alur; tidak cukup dengan membayar. Cara detailnya bisa dilihat di dokumen ini: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo dompet TP</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo dompet TP</p></figcaption></figure>
 
 | Item | Penjelasan |
 | --- | --- |
@@ -54,7 +54,7 @@ Logo token dompet Bitget (dulu dompet BK) umumnya diajukan lewat situs bisnis de
 
 Tautan pengajuan: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Logo BK</p></figcaption></figure>
 
 | Item | Penjelasan |
 | --- | --- |
@@ -98,7 +98,7 @@ Ikon di explorer berarti mengajukan ikon token di explorer chain terkait. Misaln
 
 CoinMarketCap (CMC) dan CoinGecko (CG) adalah platform agregasi data kripto terkenal. Jika token tercatat di CMC dan CG, biasanya proyek dianggap punya pengakuan tertentu dan membantu pemasaran.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Halaman token CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Halaman token CoinMarketCap</p></figcaption></figure>
 
 | Item | Penjelasan |
 | --- | --- |

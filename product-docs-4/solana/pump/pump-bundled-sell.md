@@ -25,13 +25,13 @@ Abre [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.com
 
 El título es «Venta en lote con varios monederos». Pulsa **Connect** y confirma **Solana Mainnet**. No hay desplegable de DEX/pool; PUMP / SEL arriba son etiquetas estáticas.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Página"><figcaption><p>Sin conectar: contrato, monederos y propina; el botón es Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Página"><figcaption><p>Sin conectar: contrato, monederos y propina; el botón es Connect</p></figcaption></figure>
 
 ### 2. Indica el token
 
 En «01 Contrato del token», con el marcador «Elige o introduce la dirección del token», indica el token a vender.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Token"><figcaption><p>Elige o introduce el token a vender</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Token"><figcaption><p>Elige o introduce el token a vender</p></figcaption></figure>
 
 ### 3. Importa los monederos
 
@@ -41,7 +41,7 @@ En «02 Lista de monederos» pulsa «Importar monedero». También hay «Refresc
 Importa solo en la página oficial; no envíes claves a nadie ni las pegues en chats. Después de importar, refresca para comprobar saldos.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Monederos"><figcaption><p>Lista vacía; pulsa «Importar monedero»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Monederos"><figcaption><p>Lista vacía; pulsa «Importar monedero»</p></figcaption></figure>
 
 ### 4. Revisa comisiones y elige la propina
 
@@ -55,7 +55,7 @@ En «03 Propina de aceleración» elige **por defecto 0,0001** / **rápida 0,000
 
 La introducción y la guía dicen además que el primer monedero paga la comisión y el **último** paga la propina de Jito; no coincide con la caja. Lee ambas y manda la página antes de enviar.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Comisiones y propina"><figcaption><p>Revisa comisión, propina y red, y elige el nivel de propina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Comisiones y propina"><figcaption><p>Revisa comisión, propina y red, y elige el nivel de propina</p></figcaption></figure>
 
 ## Resultado y avisos
 

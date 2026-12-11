@@ -28,13 +28,13 @@ Buka halaman penerbitan: [https://sol.gtokentool.com/zh-CN/Token/createToken](ht
 
 Klik "Hubungkan dompet", konfirmasi di dompet, dan pilih node jaringan **Main** (mainnet). Gambar di bawah memakai testnet; untuk pembuatan nyata pilih Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Hubungkan dompet dan pilih mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pilih mainnet</p></figcaption></figure>
 
 ### 2. Pilih mode NFT dan isi info NFT
 
 Pilih "NFT" di "Mode token"; halaman beralih ke kolom pengisian NFT. Setelah mengunggah gambar NFT, isi info berikut:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Pilih mode NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Pilih mode NFT</p></figcaption></figure>
 
 **Nama lengkap NFT**: nama NFT, maksimal 32 karakter.
 
@@ -46,7 +46,7 @@ Pilih "NFT" di "Mode token"; halaman beralih ke kolom pengisian NFT. Setelah men
 
 Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" dan isi yang diperlukan.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Tambah kontak</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Tambah kontak</p></figcaption></figure>
 
 **Situs**: tautan situs proyek.
 
@@ -60,7 +60,7 @@ Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" 
 
 Setelah opsi lanjutan dinyalakan, Anda bisa menentukan apakah saat pembuatan melepas otoritas berikut:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Pengaturan otoritas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Pengaturan otoritas</p></figcaption></figure>
 
 * **Lepas otoritas update**: setelah dilepas, metadata NFT (nama, simbol, gambar, dll.) tidak bisa diubah.
 * **Lepas otoritas freeze**: setelah dilepas, token di dompet pemegang tidak bisa dibekukan.
@@ -70,7 +70,7 @@ Setelah opsi lanjutan dinyalakan, Anda bisa menentukan apakah saat pembuatan mel
 
 Setelah memeriksa semua info, klik tombol "`Confirm`". Dompet menampilkan konfirmasi transaksi; klik "`Confirm`" di dompet dan bayar biaya untuk menyelesaikan pembuatan.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
 
 ### 6. Lihat info NFT
 

@@ -18,7 +18,7 @@ Tonkeeper من أكثر المحافظ استخدامًا في منظومة TON�
 
 افتح رابط المتجر أعلاه واضغط «إضافة إلى Chrome».
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 تظهر نافذة منبثقة، اضغط «إضافة إضافة».
 

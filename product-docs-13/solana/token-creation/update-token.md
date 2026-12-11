@@ -26,17 +26,17 @@ description: "अपडेट अधिकार बनाए रखते ह�
 
 वॉलेट कनेक्ट करें और नेटवर्क नोड में **Main** (मेननेट) चुनें।
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और मेननेट चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और मेननेट चुनें</p></figcaption></figure>
 
 ### 2. टोकन डालें और देखें कि अपडेट अधिकार है या नहीं
 
 टोकन का पता डालें; पेज लोड होकर उस टोकन की मौजूदा जानकारी दिखाएगा।
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>टोकन डालकर जानकारी लोड करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>टोकन डालकर जानकारी लोड करना</p></figcaption></figure>
 
 अगर अभी कनेक्ट वॉलेट के पास अपडेट अधिकार नहीं है, तो पेज के नीचे लिखा दिखेगा कि बदलाव नहीं किया जा सकता। तब ऐसे वॉलेट से कनेक्ट करें जिसके पास अपडेट अधिकार हो; और अगर अपडेट अधिकार छोड़ दिया गया है, तो उस टोकन की जानकारी अब कभी नहीं बदली जा सकेगी।
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>अधिकार न होने की स्थिति</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>अधिकार न होने की स्थिति</p></figcaption></figure>
 
 ### 3. टोकन की नई जानकारी भरें
 

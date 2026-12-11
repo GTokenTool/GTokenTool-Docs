@@ -26,13 +26,13 @@ Ouvrez [https://app.cetus.zone/pools](https://app.cetus.zone/pools) :
 
 Saisissez l’adresse du token concerné et cliquez sur « Tous les pools » :
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Le pool créé s’affiche ; cliquez sur la ligne pour ouvrir la page de détail du pool :
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Le pool créé s’affiche ; cliquez sur la ligne pour ouvrir la page de détail
 
 Le slippage par défaut suffit généralement. Choisissez le montant de liquidité à ajouter, cliquez sur l’ajout de liquidité, puis confirmez la transaction dans la fenêtre du portefeuille : l’ajout est terminé.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

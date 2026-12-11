@@ -21,19 +21,19 @@ Cette page ne traite que la souscription et la consultation ; le bot lui-même e
 
 Ouvrez [Abonnement capitalisation](https://www.gtokentool.com/bot?chainId=56) et connectez votre portefeuille sur BNB Chain. La page affiche la « Date d’expiration » et l’« État de la transaction » ; l’adresse du portefeuille courant est préremplie.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Saisie de l’adresse à abonner après connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Saisie de l’adresse à abonner après connexion du portefeuille</p></figcaption></figure>
 
 ### 2. Choisissez le type d’abonnement
 
 Dans « Type d’abonnement », sélectionnez l’abonnement mensuel : le « Tarif » à droite lit le montant de cette souscription directement sur le contrat.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Choix du type d’abonnement, avec le tarif lu en temps réel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Choix du type d’abonnement, avec le tarif lu en temps réel</p></figcaption></figure>
 
 ### 3. Facultatif : parrain ou lien d’invitation
 
 Avec une adresse de parrain valide, vous et votre parrain recevez chacun 20 % de durée bonus après la souscription. Le « Mon lien d’invitation » en bas de page est généré automatiquement une fois le portefeuille connecté : partagez-le, et l’adresse du parrain se remplira avec la vôtre pour la personne qui l’ouvre.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Génération de votre lien d’invitation après connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Génération de votre lien d’invitation après connexion du portefeuille</p></figcaption></figure>
 
 ### 4. Vérifiez le prix et activez l’abonnement
 

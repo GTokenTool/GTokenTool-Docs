@@ -37,7 +37,7 @@ Takip satış botu sayfasını açın: [https://sol.gtokentool.com/zh-CN/market/
 
 "Satış kuralları" bölümünün altında "Bildirimler ve altyapı" alanını bulun. Bu alan isteğe bağlıdır; doldurmasanız da izleme normal çalışır. Takip satış sayfasında "Telegram bildirimi" varsayılan olarak açıktır. "Grup ID" alanına bir önceki adımda kopyaladığınız grup ID’sini girin; alanın ipucu metni "Telegram grup ID’nizi girin" şeklindedir.
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Bildirimler ve altyapı bölümündeki Telegram bildirimi ve grup ID alanı"><figcaption><p>"Grup ID" alanına Telegram grup ID’nizi girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Bildirimler ve altyapı bölümündeki Telegram bildirimi ve grup ID alanı"><figcaption><p>"Grup ID" alanına Telegram grup ID’nizi girin</p></figcaption></figure>
 
 Girdikten sonra izlemeyi başlatın ve sayfayı açık tutun. Yapılandırma doğruysa gruba satışla ilgili mesajlar gelir. Aşağıdaki görsel eski bir bildirim biçiminden örnektir; yalnızca mesaj yapısını karşılaştırmak içindir, bu işlemin sonucu değildir.
 

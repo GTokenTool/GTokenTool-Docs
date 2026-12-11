@@ -26,14 +26,14 @@ La página de creación del sitio principal solo tiene las redes más habituales
 ### 1. Abre la página y conecta el monedero
 
 Abre [token.gtokentool.com](https://token.gtokentool.com/), pulsa «Conectar monedero» arriba a la derecha y cambia en el monedero a la red de destino. «Red actual» en la parte superior muestra la red del monedero.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Tras conectar, la dirección aparece arriba; FEE y red actual están sobre el área de creación</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Tras conectar, la dirección aparece arriba; FEE y red actual están sobre el área de creación</p></figcaption></figure>
 
 
 ### 2. Elige el modo de token
 
 - **Token estándar**: solo nombre, símbolo, decimales, suministro y propietario; contrato limpio.
 - **Token solo con impuesto**: añade impuesto de marketing, impuesto de quema y monedero de marketing al token estándar.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Al elegir «Token solo con impuesto» aparecen impuesto de marketing, impuesto de quema y monedero de marketing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Al elegir «Token solo con impuesto» aparecen impuesto de marketing, impuesto de quema y monedero de marketing</p></figcaption></figure>
 
 
 ### 3. Rellena los datos del token
@@ -41,13 +41,13 @@ Abre [token.gtokentool.com](https://token.gtokentool.com/), pulsa «Conectar mon
 Rellena el nombre, símbolo, decimales, suministro total y dirección del administrador. Si eliges token solo con impuesto, rellena también el impuesto de marketing, el impuesto de quema y el monedero de marketing que recibe los impuestos.
 
 «Parámetros open source» está plegado por defecto; ábrelo y rellénalo si quieres configurarlos a la vez.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Rellena nombre, símbolo, decimales, suministro y dirección del administrador</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Rellena nombre, símbolo, decimales, suministro y dirección del administrador</p></figcaption></figure>
 
 
 ### 4. Revisa las tarifas y despliega
 
 La página muestra el coste del despliegue en el área FEE; el gas on-chain se paga aparte. Cuando todo esté revisado, pulsa «Crear token», comprueba la red y el importe en la ventana del monedero y confirma.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Tras desplegar, puedes renunciar a la propiedad del contrato en «Herramientas de token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Tras desplegar, puedes renunciar a la propiedad del contrato en «Herramientas de token»</p></figcaption></figure>
 
 
 ## Después del despliegue

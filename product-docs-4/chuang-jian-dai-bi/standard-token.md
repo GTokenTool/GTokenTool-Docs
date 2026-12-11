@@ -28,9 +28,9 @@ Abre la [página de creación de tokens](https://www.gtokentool.com/tokenfactory
 
 Pulsa «Conectar monedero» arriba a la derecha, elige **Injected** (monedero de extensión como MetaMask) en la ventana y comprueba que la red del monedero coincide con la página.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige token estándar y rellena los datos
 
@@ -42,7 +42,7 @@ En «Seleccionar tipo de token» pulsa **Token estándar** y rellena:
 * **Suministro total**: cantidad que se acuña de una vez a la dirección del propietario al desplegar.
 * **Dirección del propietario**: por defecto el monedero conectado; puedes indicar otra.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
 
 ### 3. Revisa las tarifas y despliega
 
@@ -53,7 +53,7 @@ Baja hasta la zona «Desplegar»:
 
 Pulsa «Crear token», revisa en el monedero la red, la tarifa de plataforma y el gas, confirma la transacción y espera a que se registre on-chain. Si aún no has conectado el monedero, el botón avisará de que hay que conectarlo primero.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 4. Después del despliegue
 

@@ -23,13 +23,13 @@ description: Бесплатно выгружайте адреса и позиц�
 
 Откройте страницу [снимка токена](https://sol.gtokentool.com/zh-CN/Token/Snapshot) и выберите в списке сетей **Main** (мейннет). Для этой функции кошелёк не нужен.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Открытие страницы снимка токена и выбор мейннета</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Открытие страницы снимка токена и выбор мейннета</p></figcaption></figure>
 
 ### 2. Введите адрес токена
 
 Вставьте в поле «Адрес токена» адрес токена, по которому нужен снимок. После успешного распознавания ниже появятся название и иконка токена — убедитесь, что это тот самый токен.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Ввод адреса токена и отображение данных</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Ввод адреса токена и отображение данных</p></figcaption></figure>
 
 ### 3. Задайте условия фильтрации и нажмите «Сделать снимок»
 

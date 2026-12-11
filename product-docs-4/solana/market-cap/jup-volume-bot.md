@@ -33,15 +33,15 @@ Pulsa **Connect** y confirma **Solana Mainnet**. Las capturas están vacías.
 
 Arriba hay «Capitalización», «Historial de ejecución» y «Pantalla completa»; debajo, «Informe de datos» (se actualiza cada 40 s) y «Validar saldo».
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Capitalización"><figcaption><p>Entra por capitalización; conecta y confirma Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Capitalización"><figcaption><p>Entra por capitalización; conecta y confirma Solana Mainnet</p></figcaption></figure>
 
 ### 2. Elige el par y el DEX
 
 En «Par de tokens» (01) pulsa «Elegir token objetivo». «Moneda base (de valor)» es SOL por defecto; al pulsarla aparece una ventana con SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1 y ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Par"><figcaption><p>Elige token objetivo y moneda base; por defecto, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Par"><figcaption><p>Elige token objetivo y moneda base; por defecto, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Moneda base"><figcaption><p>Moneda base: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Moneda base"><figcaption><p>Moneda base: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 «Selección de DEX» es PumpFun AMM por defecto. El desplegable tiene 11 opciones: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca y Believe. No hay Letsbonk, Raydium Auto, RaydiumV2 ni RaydiumV3, ni un control de «tipo de pool».
 
@@ -49,9 +49,9 @@ La ayuda menciona que Raydium Auto elige entre AMM v4 / CPMM / CLMM, pero esa op
 
 Debajo del par está el aviso «Uso imprescindible»: no pongas el slippage de compra demasiado alto ni compres demasiado rápido, o te pueden atacar bots sándwich; si hay varios pools, elige el DEX correcto. La plataforma no responde de pérdidas por configuración o pool incorrectos. Manda la página.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX 1"><figcaption><p>Primera parte: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX 1"><figcaption><p>Primera parte: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="DEX 2"><figcaption><p>Segunda parte: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="DEX 2"><figcaption><p>Segunda parte: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Importa monederos
 
@@ -59,7 +59,7 @@ En «Lista de monederos» (06) hay «Importar monedero», «Refrescar monederos�
 
 «Vender todo» vende el token objetivo de los monederos elegidos. Conviene refrescar antes de usar. No pegues claves en tutoriales ni chats.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Monederos"><figcaption><p>Pulsa «Importar monedero». Sin importar, la lista está vacía</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Monederos"><figcaption><p>Pulsa «Importar monedero». Sin importar, la lista está vacía</p></figcaption></figure>
 
 ### 4. Los cuatro modos y los parámetros de «subida»
 
@@ -74,13 +74,13 @@ La ayuda de avanzados dice: «Las funciones opcionales están aquí, cerradas po
 
 Este artículo usa «subida»: confirma el modo, revisa importe, intervalo, slippage y GAS, y abre los avanzados si hace falta.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Subida"><figcaption><p>Subida: 0,01 SOL fijo, 0–1 s, slippage 10 %, GAS 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Subida"><figcaption><p>Subida: 0,01 SOL fijo, 0–1 s, slippage 10 %, GAS 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Bajada"><figcaption><p>Vista del modo bajada; pasos completos en su tutorial</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Bajada"><figcaption><p>Vista del modo bajada; pasos completos en su tutorial</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Volumen"><figcaption><p>Volumen: probabilidades, importe y porcentaje</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Volumen"><figcaption><p>Volumen: probabilidades, importe y porcentaje</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Anti-sándwich"><figcaption><p>Vista del modo anti-sándwich; pasos completos en su tutorial</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Anti-sándwich"><figcaption><p>Vista del modo anti-sándwich; pasos completos en su tutorial</p></figcaption></figure>
 
 ### 5. Pulsa «Iniciar» y consulta el registro
 
@@ -88,7 +88,7 @@ En «Registro de ejecución» (07) hay «Iniciar» y «Detener». Sin token, «p
 
 Tras iniciar, deja la página abierta; para parar, «Detener». Los resultados aparecen en el registro.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL. Sin token, el precio puede ser $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL. Sin token, el precio puede ser $ NaN</p></figcaption></figure>
 
 ## Resultado y avisos
 

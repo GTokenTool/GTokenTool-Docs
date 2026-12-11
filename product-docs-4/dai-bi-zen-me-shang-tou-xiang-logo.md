@@ -20,7 +20,7 @@ Por eso, para que el token muestre logo hay que solicitarlo a cada plataforma o 
 
 Ave solicita el logo junto con los datos de la moneda y las redes sociales; hoy en día basta con pagar.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Icono en Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Icono en Ave</p></figcaption></figure>
 
 | Concepto | Detalle |
 | --- | --- |
@@ -36,7 +36,7 @@ Ave solicita el logo junto con los datos de la moneda y las redes sociales; hoy 
 
 El logo de TP se solicita por su GitHub oficial siguiendo su procedimiento; no se consigue solo pagando. Consulta esta guía: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo en TP</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo en TP</p></figcaption></figure>
 
 | Concepto | Detalle |
 | --- | --- |
@@ -54,7 +54,7 @@ El logo de Bitget (antes BK) se solicita desde la web de escritorio y se espera 
 
 Solicitud: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo en BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Logo en BK</p></figcaption></figure>
 
 | Concepto | Detalle |
 | --- | --- |
@@ -98,7 +98,7 @@ El logo del explorador es el de la cadena del token; si ya emitiste en BNB Chain
 
 CoinMarketCap (CMC) y CoinGecko (CG) son agregadores muy conocidos. Si un token entra en CMC y CG, suele indicar cierto reconocimiento y ayuda al marketing.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Página del token en CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Página del token en CoinMarketCap</p></figcaption></figure>
 
 | Concepto | Detalle |
 | --- | --- |

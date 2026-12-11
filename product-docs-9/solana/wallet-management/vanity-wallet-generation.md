@@ -27,7 +27,7 @@ Die Servicegebühr der Plattform beträgt **keine**. Der Zeichensatz ist Base58 
 
 Prüfe oben rechts, dass Chinesisch und **Solana Mainnet** eingestellt sind.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Seite zur Erzeugung von Vanity-Adressen"><figcaption><p>Vanity-Adressen erzeugen (Base58, 58 Zeichen)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Seite zur Erzeugung von Vanity-Adressen"><figcaption><p>Vanity-Adressen erzeugen (Base58, 58 Zeichen)</p></figcaption></figure>
 
 ### 2. Präfix, Suffix und Optionen eintragen
 
@@ -35,9 +35,9 @@ Prüfe oben rechts, dass Chinesisch und **Solana Mainnet** eingestellt sind.
 * **Groß-/Kleinschreibung beachten**: standardmäßig „Nein“; für exakte Schreibweise auf „Ja“ umschalten.
 * **Threads**: wählbar 1 / 4 / 8 / 16, Standard 1. Bei ausreichender Rechenleistung erhöhen, um schneller zu treffen.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Präfix und Suffix"><figcaption><p>Vanity-Präfix und -Suffix eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Präfix und Suffix"><figcaption><p>Vanity-Präfix und -Suffix eintragen</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Groß-/Kleinschreibung aktiviert"><figcaption><p>„Groß-/Kleinschreibung beachten“ auf „Ja“ stellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Groß-/Kleinschreibung aktiviert"><figcaption><p>„Groß-/Kleinschreibung beachten“ auf „Ja“ stellen</p></figcaption></figure>
 
 {% hint style="warning" %}
 Verwende keine in Base58 verbotenen Zeichen: `0`, `O`, `I`, `l`. Zu lange eigene Zeichenfolgen führen eventuell lange zu keinem Treffer.
@@ -47,7 +47,7 @@ Verwende keine in Base58 verbotenen Zeichen: `0`, `O`, `I`, `l`. Zu lange eigene
 
 Klicke auf „Erzeugen“; die Seite zeigt erzeugte Anzahl, Geschwindigkeit, Schwierigkeit und geschätzte Dauer. Speichere den privaten Schlüssel **sofort nach dem Treffer** und importiere ihn dann in Phantom oder eine andere Wallet. Zum Abbrechen klickst du auf „Stopp“.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Erzeugen und Stoppen"><figcaption><p>Threads sowie „Erzeugen / Stopp“</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Erzeugen und Stoppen"><figcaption><p>Threads sowie „Erzeugen / Stopp“</p></figcaption></figure>
 
 {% hint style="danger" %}
 Der private Schlüssel bedeutet Kontrolle über die Assets. Sichere ihn offline und schicke keine Screenshots in Chats; bei Verlust ist er nicht wiederherstellbar. Vanity-Adressen fallen stärker auf und brauchen deshalb besonders sorgfältigen Schutz.

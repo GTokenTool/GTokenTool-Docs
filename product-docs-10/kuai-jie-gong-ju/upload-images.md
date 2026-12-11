@@ -15,13 +15,13 @@ description: "Toplu görsel yükleme: birden fazla görseli tek seferde yükleyi
 
 [Toplu görsel yükleme](https://gtokentool.com/tool/upload?chainId=56) sayfasını açın, yükle düğmesine tıklayıp yerel görselleri seçin; yaygın görsel biçimleri desteklenir.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Toplu görsel yükleme aracı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Toplu görsel yükleme aracı</p></figcaption></figure>
 
 ### 2. Yükleyin ve bağlantıları kopyalayın
 
 Yükleme tamamlandığında doğrudan sözleşmeye yazılabilecek bağlantılar döner; her birini kopyalayıp kullanın.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Yükleme bittikten sonra görsel bağlantılarını kopyalayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Yükleme bittikten sonra görsel bağlantılarını kopyalayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

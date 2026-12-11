@@ -21,7 +21,7 @@ Controleer twee dingen voordat je begint:
 
 Open “Overdrachtskosten ophalen” en kies een Token-2022-token uit de tokenlijst van je wallet, of plak direct het tokenadres. De pagina leest de mint on-chain en controleert of er een configuratie voor overdrachtskosten is.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Token-2022-token invoeren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Token-2022-token invoeren</p></figcaption></figure>
 
 ### 2. De wallet met het opneemrecht verbinden
 

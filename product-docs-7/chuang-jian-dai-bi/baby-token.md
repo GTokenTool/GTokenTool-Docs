@@ -22,15 +22,15 @@ description: "عملة أرباح الحائزين: ضريبة التداول ت
 
 افتح [صفحة الإصدار](https://www.gtokentool.com/tokenfactory?chainId=56)، اختر الشبكة ثم «ربط المحفظة» و**Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
 
 ### 2. اختر النوع واملأ الأساسيات
 
 في «اختيار نوع العملة» اضغط **أرباح الحائزين**، واملأ الاسم والرمز والفواصل والعرض ومحفظة التسويق.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح الحائزين واملأ الأساسيات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح الحائزين واملأ الأساسيات</p></figcaption></figure>
 
 ### 3. املأ الزوج وإعدادات الأرباح
 
@@ -38,13 +38,13 @@ description: "عملة أرباح الحائزين: ضريبة التداول ت
 
 في «خيارات الوظائف» افتح «رسوم البيع والشراء» واضبط ضريبة الشراء والبيع ونسبة الأرباح، واملأ تفاصيل حد الأرباح في الإعدادات الموسعة. في عملات الأرباح، بعد تفعيل الرسوم لا يمكن أن تكون ضريبتا الشراء والبيع صفرًا معًا وإلا لا تُنتج أرباحًا.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>اختر عملة الأرباح واضبط الرسوم</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>اختر عملة الأرباح واضبط الرسوم</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 تأكد أن رسوم النشر **0.05 BNB**، والغاز منفصل. اضغط «إنشاء العملة» وأكد.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 5. بعد النشر
 

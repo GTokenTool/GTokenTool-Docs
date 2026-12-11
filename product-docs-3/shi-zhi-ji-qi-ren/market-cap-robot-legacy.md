@@ -32,7 +32,7 @@ Masuk ke halaman bot kapitalisasi pasar, klik hubungkan dompet di kanan atas (pi
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Pilih chain publik</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Pilih chain publik</p></figcaption></figure>
 
 ### 2. Konfigurasi dasar
 
@@ -60,7 +60,7 @@ Ada empat mode: pump (tarik harga naik), dump (jatuhkan harga), volume trading, 
 
 Jika memakai transaksi dompet bersamaan, klik "`Otorisasi`" dulu, lalu "`Beli sekali klik`".
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Konfigurasi parameter mode pump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Konfigurasi parameter mode pump</p></figcaption></figure>
 
 #### Mode dump:
 
@@ -74,7 +74,7 @@ Jika memakai transaksi dompet bersamaan, klik "`Otorisasi`" dulu, lalu "`Beli se
 
 Jika memakai transaksi dompet bersamaan, klik "`Otorisasi`" dulu, lalu "`Jual sekali klik`".
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Konfigurasi parameter mode dump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Konfigurasi parameter mode dump</p></figcaption></figure>
 
 #### Mode volume trading:
 
@@ -89,7 +89,7 @@ Jika memakai transaksi dompet bersamaan, klik "`Otorisasi`" dulu, lalu "`Jual se
 * **Cara pakai dompet:** berurutan, acak
 * **gasLimit / gasPrice / transaksi dompet bersamaan:** banyak dompet beli/jual bersamaan (<mark style="color:purple;">tidak didukung mode volume</mark>), jumlah eksekusi bisa diatur (default sekali)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Konfigurasi parameter mode volume trading</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Konfigurasi parameter mode volume trading</p></figcaption></figure>
 
 #### Mode beli rendah jual tinggi:
 
@@ -103,7 +103,7 @@ Jika memakai transaksi dompet bersamaan, klik "`Otorisasi`" dulu, lalu "`Jual se
 * **Cara pakai dompet:** berurutan, acak
 * **gasLimit / gasPrice / transaksi dompet bersamaan:** banyak dompet beli/jual bersamaan (<mark style="color:purple;">tidak didukung mode beli rendah jual tinggi</mark>), jumlah eksekusi bisa diatur (default sekali)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Konfigurasi parameter mode beli rendah jual tinggi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Konfigurasi parameter mode beli rendah jual tinggi</p></figcaption></figure>
 
 ### 4. Impor dompet
 

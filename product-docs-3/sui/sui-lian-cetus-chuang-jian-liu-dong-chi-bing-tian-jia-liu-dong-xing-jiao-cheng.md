@@ -18,7 +18,7 @@ Catatan: Cetus tidak bisa membuat pool AMM; hanya pool CLMM.
 2. SUI cukup di dompet untuk gas.
 3. Siapkan dua token untuk pasangan dan pastikan saldo cukup untuk likuiditas awal.
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## Langkah operasi
 
@@ -26,49 +26,49 @@ Catatan: Cetus tidak bisa membuat pool AMM; hanya pool CLMM.
 
 Buka situs resmi Cetus: [https://app.cetus.zone/](https://app.cetus.zone/), klik "Hubungkan dompet" di kanan atas.
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 Pilih aplikasi dompet yang Anda pakai:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 Setelah terhubung, alamat dompet tampil di kanan atas. Klik **Earn** → **Pools** di kiri atas, atau langsung buka [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Masuk halaman buat pool
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Pilih pasangan token
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 Edit pasangan: klik token yang ingin diganti untuk memilih token lain; masukkan alamat token untuk mencari; contoh memilih SUI dan GToken (token buatan sendiri).
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 Setelah dipilih, klik continue untuk lanjut:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Pilih jumlah setoran dan masukkan token ke pool
 
 Tentukan jumlah setoran; token ini masuk ke pool saat pembuatan selesai:
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 Klik buat:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 Periksa info pool yang baru diatur; setelah yakin klik tombol:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 Setelah diklik, konfirmasi transaksi dompet muncul:
 
@@ -82,11 +82,11 @@ Setelah dikonfirmasi, pembuatan pool dan penambahan likuiditas selesai:
 
 Kembali ke halaman langkah pertama, masukkan alamat token dan klik "Semua pool". Frontend Cetus umumnya perlu sekitar 3 menit untuk menampilkan pool baru:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Info pool yang baru dibuat bisa ditemukan:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## Hasil dan catatan
 

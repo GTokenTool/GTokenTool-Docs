@@ -24,9 +24,9 @@ Ga naar [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentoo
 
 Na een geslaagde verbinding staat je walletadres rechtsboven.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>De pagina voor het aanmaken van een V3-stablepool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>De pagina voor het aanmaken van een V3-stablepool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Wallet verbinden: kies een browserwallet en schakel naar BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Wallet verbinden: kies een browserwallet en schakel naar BNB Chain</p></figcaption></figure>
 
 ### 2. Basisvaluta kiezen
 
@@ -34,7 +34,7 @@ Na een geslaagde verbinding staat je walletadres rechtsboven.
 
 De basisvaluta is de stablecoin aan de andere kant van de pool; de koers die je verder invult, rekent in die munt.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Beurs en basisvaluta kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Beurs en basisvaluta kiezen</p></figcaption></figure>
 
 ### 3. Het adres van het projecttoken invoeren
 
@@ -44,7 +44,7 @@ Vul het contractadres van het projecttoken in bij «Tokenadres». Zodra het cont
 De stablepool ondersteunt alleen standaardtokens. Voor tokens met belasting, kosten bij overdracht of een ander mechanisme maak je een V2-liquiditeitspool aan; gebruik daarvoor geen stablepool.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Voer het adres van het projecttoken in en controleer symbool, decimalen en saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Voer het adres van het projecttoken in en controleer symbool, decimalen en saldo</p></figcaption></figure>
 
 ### 4. Koers en aantal invullen
 
@@ -53,7 +53,7 @@ De stablepool ondersteunt alleen standaardtokens. Voor tokens met belasting, kos
 
 Met een fee van 0.01% plaatst de pagina de liquiditeit alleen aan de kant van het projecttoken: is dat token0, dan ligt het bereik boven de huidige prijs; is het token1, dan eronder. Controleer de volgorde van projecttoken en basisvaluta voordat je de koers invult, zodat het bereik niet de verkeerde kant op gaat.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Basisvaluta kiezen, tokenadres, koers en aantal invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Basisvaluta kiezen, tokenadres, koers en aantal invullen</p></figcaption></figure>
 
 ### 5. Op «Nu liquiditeit toevoegen» klikken
 
@@ -61,7 +61,7 @@ Controleer «Servicekosten: 0.02 BNB» en het aantal, en klik op «Nu liquiditei
 
 De eerste keer dat je dit token gebruikt, moet je het goedkeuren voor de poolroute; je wallet vraagt dan twee keer om bevestiging: **goedkeuren** en **pool aanmaken**. Na een geslaagde transactie toont de pagina «Pool aangemaakt» en de transactiehash.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Pool aangemaakt: de transactiehash wordt getoond</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Pool aangemaakt: de transactiehash wordt getoond</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

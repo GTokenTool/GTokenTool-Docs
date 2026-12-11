@@ -18,25 +18,25 @@ description: "Token holderlarını hızlıca filtreleyip snapshot alın; veriler
 
 [Token snapshot](https://gtokentool.com/tool/snapshot?chainId=56) sayfasını açın, cüzdanı bağlayın ve snapshot alınacak tokenın sözleşme adresini girin; geçmiş bir bloğa göre snapshot almak istiyorsanız blok numarasını da yazın.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Token adresini girin, blok numarası isteğe bağlı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Token adresini girin, blok numarası isteğe bağlı</p></figcaption></figure>
 
 ### 2. «Sorgula»ya tıklayın
 
 Sorgu, holder adreslerini ve bakiyelerini okur; sonuçlar aşağıdaki listede görünür.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Sorgu sonucu: holder adresleri ve bakiyeler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Sorgu sonucu: holder adresleri ve bakiyeler</p></figcaption></figure>
 
 ### 3. Listeyi filtreleyin
 
 Bakiye tutarı, adres gibi koşullara göre filtreleyip gereksiz adresleri çıkarın.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Holder listesini filtreleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Holder listesini filtreleyin</p></figcaption></figure>
 
 ### 4. Hemen snapshot alın ve dışa aktarın
 
 Listeyi onayladıktan sonra «Hemen snapshot al»a tıklayın; tablo olarak dışa aktarıp sonraki airdrop veya temettü işlemlerinde kullanabilirsiniz.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Hemen snapshot alın ve listeyi dışa aktarın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Hemen snapshot alın ve listeyi dışa aktarın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

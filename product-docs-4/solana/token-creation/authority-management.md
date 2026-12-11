@@ -32,13 +32,13 @@ Abre [https://sol.gtokentool.com/zh-CN/Token/management/actions/permission](http
 
 Conecta el monedero y elige el nodo **Main**.
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Conectar el monedero y elegir Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Conectar el monedero y elegir Main</p></figcaption></figure>
 
 ### 2. Indica el token y carga
 
 En «Dirección del token» pega la dirección y carga. La página muestra los datos (nombre, estándar, suministro) y, abajo, «Control de permisos» con las tres opciones: congelación, acuñación y actualización.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Introducir el token y cargar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Introducir el token y cargar</p></figcaption></figure>
 
 ### 3. Comprueba si tienes el permiso
 
@@ -48,7 +48,7 @@ Si una opción aparece con un interruptor operativo, el monedero tiene el permis
 
 Si aparece «Renunciado», el monedero no tiene ese permiso y no puede operar. Solo puedes operar con los permisos que tienes.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Ya renunciado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Ya renunciado</p></figcaption></figure>
 
 ### 4. Elige y confirma
 

@@ -21,13 +21,13 @@ description: "Продажа токенов из пула концентриро
 
 Откройте `https://www.gtokentool.com/FourSell?chainId=56` и убедитесь, что в правом верхнем углу выбрана **BNB Chain**. Подключать кошелёк не нужно.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Страница продажи в один клик: проверяем BNB Chain в правом верхнем углу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Страница продажи в один клик: проверяем BNB Chain в правом верхнем углу</p></figcaption></figure>
 
 ### 2. Введите адрес токена и выберите SWAP(V3)
 
 Вставьте адрес контракта токена, проверьте название, символ и точность, затем в блоке «Выбор DEX» нажмите **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>Выбираем SWAP(V3), базовый токен и Fee Tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>Выбираем SWAP(V3), базовый токен и Fee Tier</p></figcaption></figure>
 
 ### 3. Выберите базовый токен
 
@@ -56,13 +56,13 @@ description: "Продажа токенов из пула концентриро
 
 На каждом кошельке оставьте минимум 0.001 BNB на газ.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Управление кошельками: импортируем приватные ключи или генерируем новые</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Управление кошельками: импортируем приватные ключи или генерируем новые</p></figcaption></figure>
 
 ### 7. Заполните суммы продажи построчно
 
 В столбце «Сумма продажи (символ токена)» укажите количество для каждого кошелька; при одинаковых суммах используйте «Применить ко всем», а чтобы продать всё — «Макс.» в нужной строке. Заполнять нужно каждую строку.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Три кошелька со своими суммами продажи; комиссия суммируется по ступеням</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Три кошелька со своими суммами продажи; комиссия суммируется по ступеням</p></figcaption></figure>
 
 ### 8. Нажмите «Продать в один клик»
 
@@ -70,7 +70,7 @@ description: "Продажа токенов из пула концентриро
 
 После успеха «Статус» покажет **в сети**, а ниже появится список одобрений, продаж и комиссии, которую оплатил первый кошелёк.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Продажа выполнена: одобрения, продажи и комиссия упакованы в блок</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Продажа выполнена: одобрения, продажи и комиссия упакованы в блок</p></figcaption></figure>
 
 ## Результат и важные замечания
 

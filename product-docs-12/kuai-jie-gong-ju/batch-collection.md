@@ -18,19 +18,19 @@ De **bulkinzameling-tool** van **GTokenTool** is een krachtig hulpmiddel om geld
 
 Open [Bulkinzameling](https://gtokentool.com/collection?chainId=56). Laat het tokenadres leeg om de native munt te verzamelen. Vul bij «Inzamelen naar» het doeladres; laat je «Bedrag per wallet» leeg, dan wordt alles overgemaakt zodra er genoeg voor de gas is overgebleven.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Tokenadres, inzameldoel en het bedrag per wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Tokenadres, inzameldoel en het bedrag per wallet</p></figcaption></figure>
 
 ### 2. Importeer de bronwallets
 
 Eén privésleutel per regel, of gescheiden door komma's of spaties. De privésleutels bestaan alleen in het geheugen van de pagina om lokaal te ondertekenen; ze worden niet geüpload en niet op schijf opgeslagen. Na het importeren zie je de herkende wallets met hun saldo.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>Na het importeren zie je de herkende wallets en saldo's</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Na het importeren zie je de herkende wallets en saldo's</p></figcaption></figure>
 
 ### 3. Start de inzameling en bevestig in je wallet
 
 Controleer het doeladres en het aantal wallets en klik op «Inzameling starten». Elke wallet betaalt zijn eigen gas; wallets met te weinig saldo worden overgeslagen met vermelding van de reden.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Na controle start je de inzameling</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Na controle start je de inzameling</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

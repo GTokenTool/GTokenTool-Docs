@@ -27,7 +27,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https:/
 
 Pilih **Solana Mainnet** di kanan atas, klik "Connect" untuk menghubungkan dompet. Setelah berhasil, saldo dan info lain tampil di area konfirmasi.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formulir transfer massal"><figcaption><p>Formulir transfer massal (aset transfer / alamat penerima / konfirmasi)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Formulir transfer massal"><figcaption><p>Formulir transfer massal (aset transfer / alamat penerima / konfirmasi)</p></figcaption></figure>
 
 ### 2. Pilih aset yang akan dikirim
 
@@ -58,9 +58,9 @@ Klik "Isi jumlah otomatis", lalu pilih:
 * **Nominal seragam**: semua alamat memakai jumlah sama
 * **Acak sesuai rentang**: mengisi jumlah acak antara minimum / maksimum untuk setiap alamat
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Isi otomatis nominal seragam"><figcaption><p>Isi otomatis: nominal seragam</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Isi otomatis nominal seragam"><figcaption><p>Isi otomatis: nominal seragam</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Isi otomatis acak sesuai rentang"><figcaption><p>Isi otomatis: acak sesuai rentang</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Isi otomatis acak sesuai rentang"><figcaption><p>Isi otomatis: acak sesuai rentang</p></figcaption></figure>
 
 ### 5. Periksa dan kirim transaksi
 

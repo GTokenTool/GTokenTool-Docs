@@ -19,13 +19,13 @@ description: "دون ربط المحفظة، أدخل عنوان العملة ل
 
 افتح «تحليل أمان العقد» ضمن أدوات GTokenTool على Solana (خيار «مخاطر أمان العقد» في قائمة إدارة العملات على اليمين). وتأكد من أن الشبكة في أعلى يمين الصفحة هي **Solana Mainnet** (الشبكة الرئيسية). ويمكن استخدام الميزة الحالية دون ربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>اختر الشبكة الصحيحة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>اختر الشبكة الصحيحة</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة واضغط «تحليل»
 
 الصق عنوان عقد العملة المراد فحصها في حقل «عنوان العملة»، ثم اضغط «تحليل».
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>أدخل العملة واضغط تحليل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>أدخل العملة واضغط تحليل</p></figcaption></figure>
 
 ### 3. اطّلع على المعلومات الأساسية وتحليل المخاطر
 
@@ -41,7 +41,7 @@ description: "دون ربط المحفظة، أدخل عنوان العملة ل
 * **البيانات الوصفية قابلة للتعديل**: ما دامت البيانات الوصفية قابلة للتعديل، فقد يُغيَّر الاسم أو الرمز أو الأيقونة لاحقًا.
 * **نسبة أعلى 10 حائزين**: النسبة الإجمالية لأعلى 10 عناوين حائزة. وارتفاع النسبة يعني تركّزًا عاليًا، ويجعل ضغط البيع الكبير قادرًا على إسقاط السعر.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>المعلومات الأساسية وتحليل المخاطر</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>المعلومات الأساسية وتحليل المخاطر</p></figcaption></figure>
 
 ### 4. اطّلع على مجمعات السيولة وتوزيع الحيازات
 
@@ -51,7 +51,7 @@ description: "دون ربط المحفظة، أدخل عنوان العملة ل
 
 **توزيع الحيازات**: يعرض عدد عناوين الحائزين، ونسبة أعلى 10 حائزين، وترتيب أعلى 10 عناوين حائزة وعناوينها ونسبها وكميات حيازتها.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>مجمعات السيولة وتوزيع الحيازات</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>مجمعات السيولة وتوزيع الحيازات</p></figcaption></figure>
 
 ## كيف تقرأ النتيجة
 

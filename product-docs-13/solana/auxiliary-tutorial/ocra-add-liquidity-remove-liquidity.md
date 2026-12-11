@@ -23,19 +23,19 @@ Orca, Solana के प्रमुख DEX में से एक है। आ
 
 1. [https://www.orca.so](https://www.orca.so) पर लिक्विडिटी/पूल वाली एंट्री खोलें (पुराने डॉक्स में अक्सर `orca.so/create-pool` मिलता है), और वॉलेट कनेक्ट करें। टोकन की जानकारी भरें:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. टोकन जोड़ी और पूल प्रकार चुनें, और संख्या या कीमत की सीमा भरें।
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. ट्रांज़ैक्शन की पुष्टि करें; पोज़िशन की जानकारी सहेज लें। इसे लिक्विडिटी / Portfolio में देख सकते हैं:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. लिक्विडिटी हटाते समय पोज़िशन पेज पर लिक्विडिटी घटाएँ या पोज़िशन बंद करें, और वॉलेट में पुष्टि ही अंतिम मानी जाएगी।
 

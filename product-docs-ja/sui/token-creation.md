@@ -62,9 +62,9 @@ GTokenTool の Sui 発行ツールはコード不要です。ウォレットを�
 
 デプロイに成功したら、[Sui エクスプローラー](https://suiscan.xyz/) で取引とトークン情報を確認できます。
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan のトークンページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Suiscan のトークンページ</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Suiscan のトークン情報</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Suiscan のトークン情報</p></figcaption></figure>
 
 ## 結果と注意点
 

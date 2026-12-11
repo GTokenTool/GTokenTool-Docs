@@ -26,13 +26,13 @@ Di atas halaman pilih mode operasi:
 * **Operasi dompet**: memakai dompet terhubung; satu tanda tangan per langkah;
 * **Operasi private key**: impor private key atau seed phrase, tanda tangan lokal; cocok untuk penarikan massal banyak dompet.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Hapus likuiditas"><figcaption><p>Halaman hapus likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Hapus likuiditas"><figcaption><p>Halaman hapus likuiditas</p></figcaption></figure>
 
 ### 2. Temukan dan pilih posisi LP
 
 Setelah menghubungkan atau mengimpor dompet, klik "Refresh"; halaman menampilkan pool, saldo LP, porsi LP, dan valuasi yang dipegang alamat di "Likuiditas saya". Setelah memastikan pool, klik "Pilih".
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="Posisi LP"><figcaption><p>Kotak merah: pilih posisi LP yang akan ditarik</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="Posisi LP"><figcaption><p>Kotak merah: pilih posisi LP yang akan ditarik</p></figcaption></figure>
 
 ### 3. Atur proporsi penarikan
 

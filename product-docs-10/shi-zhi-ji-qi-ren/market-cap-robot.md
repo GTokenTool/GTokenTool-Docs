@@ -21,19 +21,19 @@ Bot kendi tarayıcı sekmenizde çalışır, sunucuya yüklenmez. Ağ, sayfanın
 
 [Piyasa değeri botu](https://www.gtokentool.com/bot/robot?chainId=56) sayfasını açın, üstteki ağ menüsünden ağı seçin, sağ üstteki «Cüzdanı bağla»ya tıklayın ve **Injected** seçeneğini seçin (MetaMask gibi tarayıcı eklentisi cüzdanları).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. Token adresini girip havuzu seçin
 
 «1 · İşlem varlığı» bölümüne token sözleşme adresini yapıştırın; panel işlem yapılabilecek havuzları otomatik okur. Düğüm varsayılan olarak platform düğümüdür (aboneler ortak düğümü ücretsiz kullanır). Havuz için «Likiditeye göre otomatik» veya «Elle belirle» seçilebilir.
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Token adresini girin, düğümü ve havuzu seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Token adresini girin, düğümü ve havuzu seçin</p></figcaption></figure>
 
 ### 3. Stratejiyi seçin ve parametreleri ayarlayın
 
 «2 · Çalıştırma stratejisi» bölümünde bir strateji seçin: alım, satım, hacim üretme, düşükten alıp yüksekten satma veya sandviç saldırısına karşı hacim üretme. Ardından işlem başına tutar aralığını, partiler arası bekleme süresini ve kaymayı ayarlayın; «Gelişmiş ayarlar» bölümünde hedef fiyat ve cüzdan dağılımı yapılandırılabilir.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Stratejiyi seçin, tutar, aralık ve kaymayı ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Stratejiyi seçin, tutar, aralık ve kaymayı ayarlayın</p></figcaption></figure>
 
 ### 4. Cüzdanları hazırlayın ve çalıştırmaya başlayın
 
@@ -41,9 +41,9 @@ Bot kendi tarayıcı sekmenizde çalışır, sunucuya yüklenmez. Ağ, sayfanın
 
 Çalıştırma biçimi olarak «Güvenli» veya «Hızlı»yı seçin ve tur başına cüzdan sayısını belirleyin. İlk çalıştırmada tur başına 1 cüzdan ve küçük tutarla deneme yapmanız, günlükteki işlemlerin ve hata nedenlerinin normal olduğunu doğruladıktan sonra artırmanız önerilir.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Bot cüzdanları: toplu cüzdan oluşturun veya içe aktarın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Bot cüzdanları: toplu cüzdan oluşturun veya içe aktarın</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Çalıştırma biçimini ve tur başına cüzdan sayısını ayarlayıp başlatın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Çalıştırma biçimini ve tur başına cüzdan sayısını ayarlayıp başlatın</p></figcaption></figure>
 
 ### 5. Çalıştırma kayıtlarını görün ve durdurun
 

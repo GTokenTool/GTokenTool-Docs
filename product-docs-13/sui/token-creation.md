@@ -27,7 +27,7 @@ GTokenTool के Sui टोकन टूल में कोड लिखने
 
 पेज खुलने पर ऊपर दाईं ओर नेटवर्क **मेननेट** होने की पुष्टि करें, «वॉलेट कनेक्ट करें» पर क्लिक करें और खुलने वाले वॉलेट एक्सटेंशन में अप्रूवल दें। कनेक्ट होने के बाद ऊपर दाईं ओर आपका वॉलेट पता दिखता है।
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="ऊपर दाईं ओर वॉलेट कनेक्ट करना"><figcaption><p>ऊपर दाईं ओर मेननेट की पुष्टि करें और «वॉलेट कनेक्ट करें» पर क्लिक करें</p></figcaption></figure>
 
 ### 2. बुनियादी जानकारी भरें
 
@@ -38,7 +38,7 @@ GTokenTool के Sui टोकन टूल में कोड लिखने
 * **टोकन दशमलव स्थान:** 9 सुझाया जाता है; दशमलव 9 पर कुल सप्लाई की सीमा 10,000,000,000 है।
 * **कुल सप्लाई:** सिर्फ़ पूर्णांक भरें; पूरी सप्लाई वर्तमान कनेक्टेड वॉलेट में मिंट होती है।
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="बुनियादी जानकारी भरना"><figcaption><p>बुनियादी जानकारी: नाम, सिंबल, दशमलव और कुल सप्लाई</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="बुनियादी जानकारी भरना"><figcaption><p>बुनियादी जानकारी: नाम, सिंबल, दशमलव और कुल सप्लाई</p></figcaption></figure>
 
 ### 3. Logo और परिचय अपलोड करें (वैकल्पिक)
 
@@ -52,19 +52,19 @@ GTokenTool के Sui टोकन टूल में कोड लिखने
 * **ब्लैकलिस्ट चालू करें:** जारी करने के बाद «टोकन प्रबंधन → ब्लैकलिस्ट» में तय पते को ब्लैकलिस्ट किया जा सकता है।
 * **कस्टम सफ़िक्स:** सफ़िक्स मॉड्यूल नाम के हिस्से के रूप में कॉन्ट्रैक्ट में दर्ज होता है; इसमें सिर्फ़ छोटे अक्षर चलेंगे।
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="फ़ंक्शन विकल्प"><figcaption><p>फ़ंक्शन विकल्प: ब्लैकलिस्ट और कस्टम सफ़िक्स</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="फ़ंक्शन विकल्प"><figcaption><p>फ़ंक्शन विकल्प: ब्लैकलिस्ट और कस्टम सफ़िक्स</p></figcaption></figure>
 
 ### 5. जारी करने की पुष्टि करें और साइन करें
 
 «डिप्लॉयमेंट शुल्क: **10 SUI**» (नेटवर्क गैस अलग) जाँचें, «जारी करें» पर क्लिक करें और वॉलेट में अप्रूवल देकर शुल्क चुकाएँ:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="जारी करने का बटन और शुल्क"><figcaption><p>जारी करने का सेक्शन: डिप्लॉयमेंट शुल्क 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="जारी करने का बटन और शुल्क"><figcaption><p>जारी करने का सेक्शन: डिप्लॉयमेंट शुल्क 10 SUI</p></figcaption></figure>
 
 डिप्लॉय सफल होने पर आप [Sui एक्सप्लोरर](https://suiscan.xyz/) पर ट्रांज़ैक्शन और टोकन की जानकारी देख सकते हैं:
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Suiscan पर टोकन का पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Suiscan पर टोकन का पेज</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Suiscan पर टोकन की जानकारी</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Suiscan पर टोकन की जानकारी</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

@@ -31,7 +31,7 @@
 
 При сборе TRX плата за услугу и комиссия за bandwidth списываются с кошелька-источника.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Параметры сбора"><figcaption><p>Укажите адрес получателя и сколько переводить с каждого кошелька</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Параметры сбора"><figcaption><p>Укажите адрес получателя и сколько переводить с каждого кошелька</p></figcaption></figure>
 
 ### 3. Импортируйте кошельки-источники
 
@@ -39,7 +39,7 @@
 
 Ключи используются только в памяти страницы для локальной подписи: они не загружаются на сервер, не сохраняются в браузере и никуда не отправляются. Указывайте только временные кошельки под сбор, не вставляйте ключ от основного кошелька.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Импорт кошельков-источников"><figcaption><p>По одному ключу в строке; подпись выполняется локально</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Импорт кошельков-источников"><figcaption><p>По одному ключу в строке; подпись выполняется локально</p></figcaption></figure>
 
 ### 4. Проверьте расходы и проблемные адреса
 
@@ -48,7 +48,7 @@
 
 Адреса, на которых не хватает средств на плату за услугу, попадут в список исключений и не будут подписаны.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Проверка расходов"><figcaption><p>Проверьте плату 2 TRX за адрес и нажмите «Начать сбор»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Проверка расходов"><figcaption><p>Проверьте плату 2 TRX за адрес и нажмите «Начать сбор»</p></figcaption></figure>
 
 ### 5. Запустите сбор
 

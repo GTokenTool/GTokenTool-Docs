@@ -22,13 +22,13 @@ STON.fi — одна из основных AMM-бирж с децентрали�
 
 Откройте официальный сайт STON.fi: [https://app.ston.fi/pools](https://app.ston.fi/pools) и нажмите `Connect Wallet` в правом верхнем углу, чтобы подключить кошелёк.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Появится список кошельков — выберите Tonkeeper, затем в открывшемся окне расширения нажмите «Подключить кошелёк».
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ STON.fi — одна из основных AMM-бирж с децентрали�
 
 Нажмите на странице `Add liquidity` и выберите токен, для которого хотите создать пул.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Укажите адрес контракта токена и определите количество токенов для добавления.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Подтвердите транзакцию
 

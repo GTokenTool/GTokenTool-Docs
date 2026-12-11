@@ -27,7 +27,7 @@ Transfert plusieurs vers plusieurs : [https://sui.gtokentool.com/zh-CN/batchTool
 
 En haut à droite, vérifiez que le réseau est « Mainnet » ; vous pouvez aussi passer par « Ce module » à droite. La page se déroule en trois étapes : « préparation → confirmation → envoi par lots ».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Choisissez le token et le mode de montant
 
@@ -42,9 +42,9 @@ En haut à droite, vérifiez que le réseau est « Mainnet » ; vous pouvez auss
 * **Portefeuilles d’envoi (clés privées)** : collez une clé privée par ligne ou importez un fichier ; seules les clés privées Sui Ed25519 sont acceptées ;
 * **Adresses de réception** : une adresse par ligne ou un fichier ; les doublons sont supprimés automatiquement.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Paramètres plusieurs vers plusieurs"><figcaption><p>Mode de montant, portefeuilles d’envoi et adresses de réception</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Paramètres plusieurs vers plusieurs"><figcaption><p>Mode de montant, portefeuilles d’envoi et adresses de réception</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Quantités et envoi"><figcaption><p>Quantité par adresse de réception, vérification des soldes et correspondance envois / réceptions</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Quantités et envoi"><figcaption><p>Quantité par adresse de réception, vérification des soldes et correspondance envois / réceptions</p></figcaption></figure>
 
 ### 4. Définissez la quantité par adresse de réception
 

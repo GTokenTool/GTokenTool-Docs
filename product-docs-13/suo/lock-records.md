@@ -18,7 +18,7 @@ description: "अपने वॉलेट से बनाए टोकन ल�
 
 [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56) खोलें, उसी वॉलेट को कनेक्ट करें जिससे लॉक बनाया था, और सही नेटवर्क चुनें।
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>मेरे लॉक रिकॉर्ड: टोकन लॉक और LP लॉक साथ सूचीबद्ध</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>मेरे लॉक रिकॉर्ड: टोकन लॉक और LP लॉक साथ सूचीबद्ध</p></figcaption></figure>
 
 सूची में टोकन लॉक और LP लॉक दोनों दिखते हैं, जिनमें रिकॉर्ड नंबर, प्रकार, टोकन या LP का पता, लॉक का नाम, लॉक मात्रा, अनलॉक हो चुकी मात्रा, अनलॉक समय और स्थिति शामिल है।
 
@@ -36,7 +36,7 @@ description: "अपने वॉलेट से बनाए टोकन ल�
 
 ### 4. लॉक की अवधि बढ़ाएँ
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>«लॉक की अवधि बढ़ाएँ» पर क्लिक करके बाद का अनलॉक समय भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>«लॉक की अवधि बढ़ाएँ» पर क्लिक करके बाद का अनलॉक समय भरें</p></figcaption></figure>
 
 
 रिकॉर्ड के दाईं ओर `लॉक की अवधि बढ़ाएँ` पर क्लिक करें और मौजूदा अनलॉक समय से बाद का समय चुनें। पुष्टि के बाद लॉक मात्रा वही रहती है, सिर्फ़ अनलॉक समय आगे बढ़ जाता है।

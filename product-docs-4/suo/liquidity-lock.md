@@ -26,9 +26,9 @@ Abre [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/l
 
 Si vienes desde la entrada de liquidez de la consola del token, la página rellena el LP token del pool actual y puedes saltar al paso 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Elige el par y resuelve la dirección del LP token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Elige el par y resuelve la dirección del LP token</p></figcaption></figure>
 
 ### 2. Resuelve la dirección del LP token
 
@@ -44,7 +44,7 @@ También puedes pasar a modo manual y pegar directamente el contrato del LP toke
 * **Fecha de desbloqueo**: debe ser futura.
 * **Nombre del bloqueo**: se escribe en el contrato; puedes dejarlo vacío. Por ejemplo, «Liquidez bloqueada 2 años».
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Elige el par, resuelve el LP y rellena los parámetros del bloqueo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Elige el par, resuelve el LP y rellena los parámetros del bloqueo</p></figcaption></figure>
 
 ### 4. Envía
 
@@ -52,7 +52,7 @@ La primera vez hay que aprobar los LP tokens al contrato de lock; si la aprobaci
 
 Pulsa «Confirmar bloqueo de liquidez» y completa la aprobación y el bloqueo en el monedero. Si todo va bien, verás este bloqueo de LP en [Mis bloqueos](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Revisa y pulsa «Enviar» para aprobar y bloquear en el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Revisa y pulsa «Enviar» para aprobar y bloquear en el monedero</p></figcaption></figure>
 
 ## Resultado y avisos
 
@@ -61,7 +61,7 @@ Pulsa «Confirmar bloqueo de liquidez» y completa la aprobación y el bloqueo e
 * Antes del vencimiento puedes «Ampliar el plazo» o «Añadir cantidad»; el contrato no permite reducir.
 * El bloqueo no afecta al trading: los usuarios pueden seguir comprando y vendiendo; solo la liquidez bloqueada no se puede retirar hasta el desbloqueo.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Tras crear el bloqueo, aparece en «Mis bloqueos»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tras crear el bloqueo, aparece en «Mis bloqueos»</p></figcaption></figure>
 
 ## Preguntas frecuentes
 

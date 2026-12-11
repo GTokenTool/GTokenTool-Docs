@@ -23,7 +23,7 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](https://s
 
 Elige **Solana Mainnet** y pulsa «Connect».
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Migración"><figcaption><p>Origen: un monedero / varios</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Migración"><figcaption><p>Origen: un monedero / varios</p></figcaption></figure>
 
 ### 2. Un monedero: marca activos e indica destino
 
@@ -31,7 +31,7 @@ El modo «un monedero» escanea el conectado. Pulsa «Refrescar lista», «Selec
 
 En «Introduce la dirección de destino» indica el destino. Abajo se resumen monederos seleccionados, tokens y coste estimado.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Lista"><figcaption><p>Refrescar, marcar activos e «Incluir SOL»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Lista"><figcaption><p>Refrescar, marcar activos e «Incluir SOL»</p></figcaption></figure>
 
 ### 3. Varios monederos: importa y migra (opcional)
 
@@ -42,11 +42,11 @@ Cambia a «varios monederos» y pulsa «Importar monedero»:
 
 En manual, pega claves por línea o sube un archivo; se deduplican. Puedes marcar «guardar también en el asistente local».
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Varios"><figcaption><p>Modo varios: importa y migra en lote</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Varios"><figcaption><p>Modo varios: importa y migra en lote</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Importar"><figcaption><p>Menú: asistente local / manual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Importar"><figcaption><p>Menú: asistente local / manual</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Importar"><figcaption><p>Manual: una clave por línea o archivo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Importar"><figcaption><p>Manual: una clave por línea o archivo</p></figcaption></figure>
 
 {% hint style="warning" %}
 La clave solo se usa para firmar en local. Tras operar con claves, cambia de monedero; no pegues claves en entornos no confiables.
@@ -56,7 +56,7 @@ La clave solo se usa para firmar en local. Tras operar con claves, cambia de mon
 
 Confirma el destino y los activos marcados, pulsa el botón de migración y firma. La red puede variar un poco; manda el resultado en cadena.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Destino y coste"><figcaption><p>Destino, resumen y coste; firma tras conectar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Destino y coste"><figcaption><p>Destino, resumen y coste; firma tras conectar</p></figcaption></figure>
 
 ## Resultado y avisos
 

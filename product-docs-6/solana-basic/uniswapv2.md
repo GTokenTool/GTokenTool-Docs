@@ -21,19 +21,19 @@ Uniswap V2 работает по модели автоматического м�
 
 Нажмите «Пулы», затем подключите кошелёк.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Открываем страницу пулов</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Открываем страницу пулов</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Подключаем кошелёк</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Подключаем кошелёк</p></figcaption></figure>
 
 ### 2. Выберите пул V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Выбираем V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Выбираем V2</p></figcaption></figure>
 
 ### 3. Создайте пул или добавьте ликвидность V2
 
 На странице V2 видны уже добавленные позиции; если их нет, появится сообщение «Ликвидность не найдена».
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Создаём пару или добавляем ликвидность V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Создаём пару или добавляем ликвидность V2</p></figcaption></figure>
 
 * **Создать пару**: новая торговая пара — выбирайте этот пункт при первом добавлении в пул.
 * **Импортировать пул**: подключение существующего пула.
@@ -43,11 +43,11 @@ Uniswap V2 работает по модели автоматического м�
 
 Найдите токен по адресу контракта и составьте пару с ETH (или другим базовым токеном).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Выбираем токен по адресу контракта</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Выбираем токен по адресу контракта</p></figcaption></figure>
 
 Введите суммы по обеим сторонам. Их соотношение определяет начальную цену.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Вводим суммы для обеих сторон</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Вводим суммы для обеих сторон</p></figcaption></figure>
 
 ### 5. Одобрите токены и подтвердите
 

@@ -26,7 +26,7 @@ description: "سك عملة على سلسلة Sui: سك إضافي لعملة ص
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة»، ويُفضّل استخدام Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. ابحث عن العملة أو اخترها
 
@@ -38,7 +38,7 @@ description: "سك عملة على سلسلة Sui: سك إضافي لعملة ص
 
 بعد اختيار العملة اضغط تبويب «سك عملة» أعلى الصفحة. في منطقة التحرير أدخل الأسطر بصيغة «العنوان,الكمية»، ويمكن الضغط على «رفع ملف» للاستيراد؛ ولإكمال الكميات دفعة واحدة اضغط «إضافة الكميات تلقائيًا».
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
 
 ### 4. اضغط «سك» وأكد في المحفظة
 

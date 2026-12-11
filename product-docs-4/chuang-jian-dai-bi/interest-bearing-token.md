@@ -22,15 +22,15 @@ Es ideal para proyectos con un incentivo claro de tenencia a largo plazo. Los pa
 
 Abre [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), elige la red, pulsa «Conectar monedero» y selecciona **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige interés para tenedores y rellena los datos básicos
 
 En «Seleccionar tipo de token» pulsa **Interés para tenedores (compuesto)** y rellena nombre, símbolo, decimales, suministro total y dirección del monedero de marketing.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Elige interés para tenedores y rellena los datos básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Elige interés para tenedores y rellena los datos básicos</p></figcaption></figure>
 
 ### 3. Configura el interés y las comisiones
 
@@ -38,13 +38,13 @@ En «Opciones de funciones» abre «Ajustes de interés compuesto»: tasa diaria
 
 Después configura el impuesto de compra/venta y la recompra de marketing según necesites. La lógica de transacción de los tokens con interés es más compleja y el gas es mayor que en un token estándar.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Configura los parámetros de interés y las comisiones</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Configura los parámetros de interés y las comisiones</p></figcaption></figure>
 
 ### 4. Revisa las tarifas y despliega
 
 Comprueba la tarifa de **0,05 BNB** y que la comisión de red se calcula aparte. Pulsa «Crear token», revisa red, tarifa y gas, confirma y espera.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 5. Después del despliegue
 

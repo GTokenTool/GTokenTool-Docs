@@ -21,7 +21,7 @@ Biaya layanan platform **2 TON/operasi dompet**, gas on-chain terpisah; mendukun
 
 Buka halaman: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Buat likuiditas"><figcaption><p>Halaman buat likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Buat likuiditas"><figcaption><p>Halaman buat likuiditas</p></figcaption></figure>
 
 ### 2. Siapkan dompet
 
@@ -30,13 +30,13 @@ Buka halaman: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentoo
 
 Setelah impor, halaman menampilkan alamat dompet dan saldo TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Siapkan dompet"><figcaption><p>Hubungkan dompet atau impor private key/seed phrase di bawah</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Siapkan dompet"><figcaption><p>Hubungkan dompet atau impor private key/seed phrase di bawah</p></figcaption></figure>
 
 ### 3. Pilih DEX
 
 Di "Pilih DEX" pastikan **STON.fi**. Saat ini hanya STON.fi yang didukung; DEX lain masih dalam proses integrasi.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Pilih DEX"><figcaption><p>Kotak merah: pilih STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Pilih DEX"><figcaption><p>Kotak merah: pilih STON.fi</p></figcaption></figure>
 
 ### 4. Atur Token A dan Token B
 
@@ -46,7 +46,7 @@ Di "Pilih DEX" pastikan **STON.fi**. Saat ini hanya STON.fi yang didukung; DEX l
 
 Rasio setoran pertama adalah harga awal pool. Contoh: memasukkan 100 TON dan 10.000 token berarti harga awal 1 TON = 100 token.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Atur Token A/B"><figcaption><p>Kotak merah: pilih Token B, lalu isi jumlah kedua sisi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Atur Token A/B"><figcaption><p>Kotak merah: pilih Token B, lalu isi jumlah kedua sisi</p></figcaption></figure>
 
 ### 5. Periksa slippage dan biaya
 
@@ -54,13 +54,13 @@ Rasio setoran pertama adalah harga awal pool. Contoh: memasukkan 100 TON dan 10.
 * **Biaya layanan**: 2 TON per operasi dompet, ditambah gas on-chain;
 * Pastikan saldo TON dan Jetton cukup.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage dan biaya"><figcaption><p>Kotak merah: slippage; di bawahnya penjelasan biaya layanan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage dan biaya"><figcaption><p>Kotak merah: slippage; di bawahnya penjelasan biaya layanan</p></figcaption></figure>
 
 ### 6. Buat likuiditas
 
 Klik "Buat likuiditas" dan konfirmasi transaksi di dompet. Setelah on-chain, pool muncul di STON.fi dan LP masuk ke dompet Anda.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Tombol buat likuiditas"><figcaption><p>Kotak merah: buat likuiditas; tombol aktif setelah dompet terhubung dan info diisi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Tombol buat likuiditas"><figcaption><p>Kotak merah: buat likuiditas; tombol aktif setelah dompet terhubung dan info diisi</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -28,19 +28,19 @@ Piyasa değeri botu: [https://sui.gtokentool.com/zh-CN/market](https://sui.gtoke
 
 Sayfaya girdikten sonra sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya tıklayın; Sui Wallet (Slush) kullanmanız önerilir.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. İşlem çiftini seçin
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="İşlem çifti"><figcaption><p>İşlem çifti: temel token ve hedef token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="İşlem çifti"><figcaption><p>İşlem çifti: temel token ve hedef token</p></figcaption></figure>
 
 **Temel token (değer tokenı):** Temel token alanına tıklayın ve açılan pencereden SUI, USDC veya USDT seçin:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Temel token seçimi"><figcaption><p>Temel token: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Temel token seçimi"><figcaption><p>Temel token: SUI / USDC / USDT</p></figcaption></figure>
 
 **Hedef token:** Hedef token alanına tıklayın ve açılan pencerede Sui token türünün tamamını girin (biçim `0x…::module::SYMBOL`, örneğin `0x0eab…369c::echo::ECHO`), arayıp seçin. Zincir üstü tokenları arayabilmek için önce cüzdanı bağlamanız gerekir.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Hedef token seçimi"><figcaption><p>Hedef token: tam token türünü girip arayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Hedef token seçimi"><figcaption><p>Hedef token: tam token türünü girip arayın</p></figcaption></figure>
 
 ### 3. Modu seçin ve parametreleri ayarlayın
 
@@ -48,9 +48,9 @@ Sayfaya girdikten sonra sağ üstte ağın **Ana ağ** olduğunu doğrulayın, *
 * **Satım (dump):** Hedef fiyat güncel fiyatın altında olmalıdır; tutar satılacak token miktarıdır.
 * **Hacim şişirme:** Rastgele alım ve satım yapar; alım/satım olasılığını, tutarları ve minimum eşiği ayarlayabilirsiniz.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Satım modu parametreleri"><figcaption><p>Satım (dump) modu parametreleri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Satım modu parametreleri"><figcaption><p>Satım (dump) modu parametreleri</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Hacim şişirme modu parametreleri"><figcaption><p>Hacim şişirme modu parametreleri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Hacim şişirme modu parametreleri"><figcaption><p>Hacim şişirme modu parametreleri</p></figcaption></figure>
 
 Çalıştırma parametreleri:
 
@@ -68,13 +68,13 @@ Sağdaki **Bot cüzdanları** sekmesine (veya **Cüzdan yönetimi** bölümüne)
 * İçe aktardıktan sonra **Cüzdanları yenile** ile bakiyeleri güncelleyebilir, **Tümünü sil** ile listeyi temizleyebilirsiniz;
 * Yalnızca işaretlediğiniz cüzdanlar işlemlere katılır.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Bot cüzdanları"><figcaption><p>Bot cüzdanları: cüzdanları içe aktarın ve işleme katılacakları işaretleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Bot cüzdanları"><figcaption><p>Bot cüzdanları: cüzdanları içe aktarın ve işleme katılacakları işaretleyin</p></figcaption></figure>
 
 ### 5. Çalıştırın
 
 **Piyasa değeri botu** sekmesine dönün, cüzdanları işaretleyin ve **Başlat**’a tıklayın; çalışma günlüğü canlı olarak akar. Durdurmak için **Durdur**’a tıklayın. Her çalıştırma için bir kayıt saklanır.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Çalışma günlüğü"><figcaption><p>Çalışma günlüğü: başlat / durdur, kayıtlar ve güncel fiyat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Çalışma günlüğü"><figcaption><p>Çalışma günlüğü: başlat / durdur, kayıtlar ve güncel fiyat</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

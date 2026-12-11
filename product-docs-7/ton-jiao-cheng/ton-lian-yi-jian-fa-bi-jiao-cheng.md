@@ -28,7 +28,7 @@ description: "شرح خطوات إنشاء عملة على TON بنقرة واح
 
 في النافذة المنبثقة اختر **Wallets** ثم **Tonkeeper**، وعُد إلى المحفظة لتأكيد الاتصال.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>اضغط «ربط المحفظة» أعلى اليمين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>اضغط «ربط المحفظة» أعلى اليمين</p></figcaption></figure>
 
 ### 2. املأ بيانات العملة
 
@@ -44,7 +44,7 @@ description: "شرح خطوات إنشاء عملة على TON بنقرة واح
 
 **الوصف:** اختياري، جملة واحدة تعرّف بالمشروع.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
 
 ### 3. راجع الرسوم وانشر
 
@@ -52,7 +52,7 @@ description: "شرح خطوات إنشاء عملة على TON بنقرة واح
 
 بعد التأكد من صحة البيانات اضغط «نشر»، وأكد المعاملة وادفع الرسوم في Tonkeeper، وانتظر اكتمال التأكيد على السلسلة. (قد يظهر عنوان نافذة المحفظة باسم Keeper، وهي المحفظة نفسها؛ وقبل ربط المحفظة يظهر الزر باسم «ربط المحفظة»، ويتحول إلى «نشر» بعد نجاح الربط.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>أكد المعاملة في المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>أكد المعاملة في المحفظة</p></figcaption></figure>
 
 ### 4. بعد اكتمال النشر
 

@@ -18,13 +18,13 @@ description: "أداة العناوين المميزة للعقود: امسح sa
 
 افتح [أداة العناوين المميزة للعقود](https://gtokentool.com/tool/vanity?chainId=56)، واربط المحفظة وتأكد من الشبكة.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>بعد ربط المحفظة ادخل أداة العناوين المميزة للعقود</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>بعد ربط المحفظة ادخل أداة العناوين المميزة للعقود</p></figcaption></figure>
 
 ### 2. اضبط البادئة أو اللاحقة وابدأ المسح
 
 أدخل البادئة أو اللاحقة المطلوبة للعنوان واضغط بدء المسح؛ والمسح يُحسب محليًا ولا يحمل رسومًا.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. انسخ Bytecode وانشر
 

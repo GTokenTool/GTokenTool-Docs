@@ -16,27 +16,27 @@ description: "موقع G TOKEN الرسمي: https://www.gtokentool.com"
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### ادخل إلى سلسلة CORE للتحقق من الكود وفتحه.
 
 #### أدخل عقدك واختر المعاملات كما في الصورة وفق الطريقة التالية.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### انسخ شيفرة لوحة معاملات الكود المفتوح ومعاملات المُنشئ (constructor) وأدخلها في الكود المصدري كما هي؛ وإن لم تُرد إعلان المنصة، فاحذف رابط الموقع أعلى كود العقد.
 
 #### ملاحظة: لا تحتاج المنصة إلى معاملات مُنشئ لفتح الكود، وإذا أنشأها مستكشف الكتل تلقائيًا فأفرغها.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### اختر `Optimization` على «yes» لتفعيل التحسين.
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### بعد إكمال الإعدادات اضغط `Verify and Publish` أسفل الصفحة ليُفتح الكود.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ## تواصل مع GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

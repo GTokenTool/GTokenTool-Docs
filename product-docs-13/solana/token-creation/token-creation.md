@@ -28,13 +28,13 @@ GTokenTool का एक-क्लिक टोकन टूल SPL टोकन
 
 «वॉलेट कनेक्ट करें» पर क्लिक करें, वॉलेट में कनेक्शन की पुष्टि करें और नेटवर्क नोड में **Main** (मेननेट) चुनें। कनेक्ट होने के बाद पेज के ऊपर दाईं ओर आपका वॉलेट पता दिखेगा। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली टोकन बनाते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>वॉलेट कनेक्ट करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करना</p></figcaption></figure>
 
 ### 2. टोकन मोड चुनें, जानकारी भरें और Logo अपलोड करें
 
 पहले «टोकन मोड» में मोड चुनें (इस पेज पर हम स्टैंडर्ड SPL टोकन बना रहे हैं, इसलिए «स्टैंडर्ड टोकन» चुनें), फिर नीचे दिए अनुसार टोकन की जानकारी भरें:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>टोकन की जानकारी भरना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>टोकन की जानकारी भरना</p></figcaption></figure>
 
 **टोकन का पूरा नाम**: टोकन का नाम (जैसे GTokenTool)। अंग्रेज़ी, चीनी या दोनों मिलाकर — अधिकतम 32 अक्षर।
 
@@ -54,7 +54,7 @@ GTokenTool का एक-क्लिक टोकन टूल SPL टोकन
 
 अगर आप प्रोजेक्ट के सोशल लिंक दिखाना चाहते हैं, तो «`संपर्क जानकारी जोड़ें`» स्विच चालू करें और जो चाहिए वही भरें; बाकी खाली छोड़ सकते हैं।
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
 
 **आधिकारिक वेबसाइट**: प्रोजेक्ट की वेबसाइट का लिंक।
 
@@ -68,7 +68,7 @@ GTokenTool का एक-क्लिक टोकन टूल SPL टोकन
 
 **vanity कॉन्ट्रैक्ट**: अगर आप टोकन कॉन्ट्रैक्ट पते का पैटर्न खुद तय करना चाहते हैं, तो vanity कॉन्ट्रैक्ट फ़ीचर से पता जनरेट करें और उसी से टोकन बनाएँ।
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>vanity कॉन्ट्रैक्ट जनरेट करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>vanity कॉन्ट्रैक्ट जनरेट करना</p></figcaption></figure>
 
 **अधिकार सेटिंग**: यहाँ तय करें कि बनाते समय टोकन के अपडेट, फ़्रीज़ और अतिरिक्त मिंट अधिकार छोड़ने हैं या नहीं, और टोकन किसी दूसरे पते पर मिंट करना है या नहीं।
 
@@ -77,7 +77,7 @@ GTokenTool का एक-क्लिक टोकन टूल SPL टोकन
 * **अतिरिक्त मिंट अधिकार छोड़ें**: छोड़ने के बाद नए टोकन मिंट नहीं हो सकेंगे और कुल सप्लाई इसी पर स्थिर हो जाएगी। अतिरिक्त मिंट का अधिकार छोड़ने से निवेशक आमतौर पर ज़्यादा निश्चिंत रहते हैं।
 * **तय पते पर मिंट करें**: टोकन आपके भरे गए पते पर मिंट होगा, टोकन बनाने वाले वॉलेट पते पर नहीं।
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>एडवांस सेटिंग</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>एडवांस सेटिंग</p></figcaption></figure>
 
 {% hint style="warning" %}
 अधिकार छोड़ने के बाद उसे वापस नहीं लिया जा सकता। अगर आगे Raydium पर लिक्विडिटी जोड़नी है, तो फ़्रीज़ अधिकार और अतिरिक्त मिंट (मिंट) अधिकार छोड़ने होंगे; अपडेट अधिकार आप खुद तय करें — छोड़ने के बाद मेटाडेटा बदला नहीं जा सकेगा।
@@ -87,7 +87,7 @@ GTokenTool का एक-क्लिक टोकन टूल SPL टोकन
 
 सारी जानकारी जाँच लें, फिर «`Confirm`» बटन पर क्लिक करें। वॉलेट में ट्रांज़ैक्शन की पुष्टि का पॉपअप आएगा; वॉलेट में «`Confirm`» पर क्लिक करके शुल्क दें और टोकन बन जाएगा।
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
 
 ### 6. टोकन की जानकारी देखें
 

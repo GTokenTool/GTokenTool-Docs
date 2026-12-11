@@ -20,47 +20,47 @@ PancakeSwap, BSC’de en çok kullanılan DEX’tir. Bu rehberde V2’nin standa
 
 PancakeSwap’ı açın: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc), sağ üstten cüzdanı bağlayın.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>PancakeSwap’ı açın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>PancakeSwap’ı açın</p></figcaption></figure>
 
 MetaMask’ı seçin ve cüzdanda onaylayın.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Cüzdan seçimi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Cüzdan seçimi</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Bağlantı kuruldu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Bağlantı kuruldu</p></figcaption></figure>
 
 ### 2. Likidite sayfasını açın ve V2’yi seçin
 
 Menüden «Kazan» → «Çiftlik / Likidite» yolunu izleyin veya doğrudan [likidite pozisyonları sayfasını](https://pancakeswap.finance/liquidity/positions) açın.
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Likidite bölümüne girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Likidite bölümüne girin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Likidite pozisyonları sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Likidite pozisyonları sayfası</p></figcaption></figure>
 
 «Likidite ekle» düğmesine tıklayın.
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Likidite ekle</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Likidite ekle</p></figcaption></figure>
 
 ### 3. İşlem çiftini seçin
 
 İki token seçin: genellikle solda BNB veya USDT, sağda kendi tokenınız yer alır.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>İşlem çiftini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>İşlem çiftini seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Kendi tokenınızı arayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Kendi tokenınızı arayın</p></figcaption></figure>
 
 Çifti seçtikten sonra mutlaka «V2 likidite ekle» seçeneğini işaretleyin. V3 yalnızca standart tokenlar için uygundur; mekanizmalı tokenlar V2’ye eklenmelidir.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>V2’yi seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>V2’yi seçin</p></figcaption></figure>
 
 ### 4. Miktarları girin, onay verin ve ekleyin
 
 Planınıza göre iki taraftaki token miktarlarını girin. İki miktarın oranı başlangıç fiyatını belirler: örneğin 1000 USDT + 1000 token, listeleme fiyatının 1 U olduğu anlamına gelir.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>İki tarafın miktarını girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>İki tarafın miktarını girin</p></figcaption></figure>
 
 Sırayla USDT ve kendi tokenınız için onay verin.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Token onayı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Token onayı</p></figcaption></figure>
 
 Onay tamamlandıktan sonra «Ekle» düğmesine tıklayın ve cüzdanda onaylayın. İşlem bitince likidite sayfasına döndüğünüzde havuz bilgilerini görürsünüz.
 
@@ -70,25 +70,25 @@ Onay tamamlandıktan sonra «Ekle» düğmesine tıklayın ve cüzdanda onaylay�
 
 Likidite sayfasında pozisyonunuzu bulun ve «Bu çifti yönet» düğmesine tıklayın.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Pozisyonu yönetin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Pozisyonu yönetin</p></figcaption></figure>
 
 «Kaldır» düğmesine tıklayın.
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Likiditeyi kaldır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Likiditeyi kaldır</p></figcaption></figure>
 
 Çekilecek oranı seçin: 50% ile yarısını, `Maks` ile 100%’ünü çekersiniz.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Çekim oranını seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Çekim oranını seçin</p></figcaption></figure>
 
 Onay düğmesine tıklayın ve cüzdanda onaylayın.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Onay</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Onay</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Cüzdan onayı</p></figcaption></figure>
 
 Ardından «Kaldır» düğmesine tekrar tıklayıp işlemi adım adım onaylayın; likidite çekilir. Likidite sayfasına döndüğünüzde pozisyon kaybolur.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Kaldırmayı onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Kaldırmayı onaylayın</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Zincire yazılması bekleniyor</p></figcaption></figure>
 

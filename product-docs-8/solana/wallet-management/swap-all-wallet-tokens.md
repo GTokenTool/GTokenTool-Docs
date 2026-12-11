@@ -23,17 +23,17 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAl
 
 Le mode « Portefeuille » est actif par défaut : connectez le portefeuille actuel, puis cliquez sur « Actualiser la liste ».
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Mode portefeuille de la liquidation en un clic"><figcaption><p>Portefeuille source : modes portefeuille / clé privée</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Mode portefeuille de la liquidation en un clic"><figcaption><p>Portefeuille source : modes portefeuille / clé privée</p></figcaption></figure>
 
 En mode « Clé privée », importez la clé privée en suivant les indications (n’opérez pas dans un environnement non fiable).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Mode clé privée de la liquidation en un clic"><figcaption><p>Mode clé privée : importer la clé privée puis actualiser la liste</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Mode clé privée de la liquidation en un clic"><figcaption><p>Mode clé privée : importer la clé privée puis actualiser la liste</p></figcaption></figure>
 
 ### 2. Cocher les tokens à vendre
 
 La liste affiche le symbole du token, l’adresse, la valeur et le solde. Cochez manuellement, ou définissez « Sélection automatique ≥ $ » puis cliquez sur « Sélectionner » (la valeur de démonstration est souvent 1, modifiable selon vos besoins). La page récapitule le nombre de tokens sélectionnés, la valeur sélectionnée et la valeur totale du portefeuille.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Liste des tokens et sélection automatique"><figcaption><p>Liste des tokens, seuil de sélection automatique et récapitulatif</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Liste des tokens et sélection automatique"><figcaption><p>Liste des tokens, seuil de sélection automatique et récapitulatif</p></figcaption></figure>
 
 {% hint style="warning" %}
 Solder signifie vendre : un slippage et un échec d’exécution restent possibles. Vérifiez la liste avant de soumettre ; pour un montant important, faites d’abord un essai avec un petit montant.
@@ -43,7 +43,7 @@ Solder signifie vendre : un slippage et un échec d’exécution restent possibl
 
 Vérifiez la ligne de frais (**Frais : 1 %**) puis lancez la transaction et confirmez dans le portefeuille. Un swap échoué n’entraîne pas de frais de service, mais des frais de réseau peuvent avoir été consommés.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Confirmation et ligne de frais"><figcaption><p>Récapitulatif et ligne de frais : signer et soumettre après « Connect »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Confirmation et ligne de frais"><figcaption><p>Récapitulatif et ligne de frais : signer et soumettre après « Connect »</p></figcaption></figure>
 
 ## Résultats et points importants
 

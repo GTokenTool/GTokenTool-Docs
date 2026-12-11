@@ -24,9 +24,9 @@ Der Stable-Pool unterstützt nur **Standard-Token**; Token mit Steuer oder ander
 
 Nach dem Verbinden steht deine Wallet-Adresse oben rechts.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>Seite für den V3-Stable-Pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>Seite für den V3-Stable-Pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Wallet verbinden: Browser-Wallet wählen und auf BNB Chain wechseln</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Wallet verbinden: Browser-Wallet wählen und auf BNB Chain wechseln</p></figcaption></figure>
 
 ### 2. Pool-Währung wählen
 
@@ -34,7 +34,7 @@ Nach dem Verbinden steht deine Wallet-Adresse oben rechts.
 
 Die Pool-Währung ist der Stablecoin auf der anderen Seite des Pools; alle Preise, die du danach einträgst, werden in dieser Währung gerechnet.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Exchange und Pool-Währung wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Exchange und Pool-Währung wählen</p></figcaption></figure>
 
 ### 3. Projekt-Token-Adresse eingeben
 
@@ -44,7 +44,7 @@ Trage die Contract-Adresse des Projekt-Tokens in „Token-Adresse“ ein. Nach d
 Der Stable-Pool unterstützt nur Standard-Token. Token mit Steuer, Abzügen bei Übertragungen oder anderen Mechanismen gehören in einen V2-Liquiditätspool, nicht in den Stable-Pool.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Projekt-Token-Adresse eingeben und Kürzel, Dezimalstellen und Guthaben prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Projekt-Token-Adresse eingeben und Kürzel, Dezimalstellen und Guthaben prüfen</p></figcaption></figure>
 
 ### 4. Handelspreis und Menge eintragen
 
@@ -53,7 +53,7 @@ Der Stable-Pool unterstützt nur Standard-Token. Token mit Steuer, Abzügen bei 
 
 Bei 0,01 % Gebührenstufe legt die Seite die Liquidität nur auf der Projekt-Token-Seite ab: Ist der Projekt-Token token0, liegt der Bereich über dem aktuellen Preis, bei token1 darunter. Prüfe vor dem Eintragen die Sortierung von Projekt-Token und Pool-Währung, damit der Bereich nicht auf der falschen Seite landet.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Pool-Währung wählen sowie Token-Adresse, Preis und Menge eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Pool-Währung wählen sowie Token-Adresse, Preis und Menge eintragen</p></figcaption></figure>
 
 ### 5. „Jetzt Liquidität hinzufügen“ klicken
 
@@ -61,7 +61,7 @@ Prüfe „Gebühr: 0,02 BNB“ und die Menge und klicke dann auf „Jetzt Liquid
 
 Beim ersten Mal mit diesem Token muss die Freigabe an die Pool-Route erfolgen; die Wallet fragt zweimal: **Freigabe** und **Pool anlegen**. Bei Erfolg zeigt die Seite „Pool angelegt“ und den Transaktions-Hash.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Pool angelegt: der Transaktions-Hash wird angezeigt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Pool angelegt: der Transaktions-Hash wird angezeigt</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

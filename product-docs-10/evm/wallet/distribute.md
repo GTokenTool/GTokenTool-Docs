@@ -21,11 +21,11 @@ Gizli transfer, fon sahibi bir adresten bir grup yeni cüzdana başlangıç serm
 
 STEP 01 bölümünde ara cüzdan sayısını girin ve «1 ara cüzdan oluştur»a ya da adet kadar oluştur düğmesine basın. Ara cüzdanlar yerel olarak oluşturulur, ayrıca hazırlamanız gerekmez.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: ara cüzdan sayısını girip ara cüzdanları oluşturun</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: ara cüzdan sayısını girip ara cüzdanları oluşturun</p></figcaption></figure>
 
 Oluşturduktan sonra sayfa kurtarma ifadesini gösterir. Çevrimdışı kaydettiğinizden emin olun, «Kurtarma ifadesini kaydettim» kutusunu işaretleyin ve sonraki adıma geçin.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Ara cüzdanlar oluşturulduktan sonra kurtarma ifadesini kaydedin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Ara cüzdanlar oluşturulduktan sonra kurtarma ifadesini kaydedin</p></figcaption></figure>
 
 ### 2. Parayı gönderin
 
@@ -37,7 +37,7 @@ STEP 02 bölümüne geçip şunları doldurun:
 
 Sayfa ara cüzdan gas ücretini, hizmet ücretini, ödeme cüzdanının gas ücretini ve tahmini ulaşacak tutarı gösterir.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: ödeme cüzdanını, tutarı ve alıcı adresi girin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: ödeme cüzdanını, tutarı ve alıcı adresi girin</p></figcaption></figure>
 
 ### 3. İlerlemeyi izleyin
 

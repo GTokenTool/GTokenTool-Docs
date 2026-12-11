@@ -30,7 +30,7 @@ Er is hier geen veld «Doelprijs», en ook geen RaydiumV2, RaydiumV3 of een apar
 
 Het uitvoeringsinterval (seconden) staat standaard op 0 tot 1, de slippage (%) op 10 en GAS op «Standaard» met de waarde 500000. De geavanceerde instellingen staan standaard uit: meerdere threads, meerdere tokens tegelijk en aantal rondes. De uitleg van de geavanceerde instellingen luidt: «Alle optionele functies staan hier bij elkaar, standaard ingeklapt; laat ze met rust als je ze niet nodig hebt.»
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Standaardparameters van de modus dumpen, meerdere threads uit"><figcaption><p>Kies «Dumpen». Het standaardbedrag is vast 1000; meerdere threads staan standaard uit</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Standaardparameters van de modus dumpen, meerdere threads uit"><figcaption><p>Kies «Dumpen». Het standaardbedrag is vast 1000; meerdere threads staan standaard uit</p></figcaption></figure>
 
 ### 3. Zet «meerdere threads» aan als je gelijktijdig meerdere transacties wilt sturen
 
@@ -38,13 +38,13 @@ Zet je «meerdere threads» aan, dan verschijnt in de geavanceerde instellingen 
 
 Heb je niet gelijktijdig meerdere transacties nodig, laat «meerdere threads» dan uit.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Meerdere threads aan in de modus dumpen, standaard 4, interval 3 tot 4 seconden"><figcaption><p>Na het aanzetten van «meerdere threads» staat er 1 item ingeschakeld, standaard 4 transacties tegelijk, met een interval van 3 tot 4 seconden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Meerdere threads aan in de modus dumpen, standaard 4, interval 3 tot 4 seconden"><figcaption><p>Na het aanzetten van «meerdere threads» staat er 1 item ingeschakeld, standaard 4 transacties tegelijk, met een interval van 3 tot 4 seconden</p></figcaption></figure>
 
 ### 4. Klik op «Start» en laat de pagina open staan
 
 Klik in «Uitvoeringslog» op «Start» en klik op «Stop» als je wilt stoppen. Zonder gekozen token kan «Huidige prijs» als $ NaN verschijnen. Rechts staat «Kosten: 0.001 SOL». Laat de pagina open staan zolang de bot draait. Dit artikel bevat geen screenshot van een resultaat.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

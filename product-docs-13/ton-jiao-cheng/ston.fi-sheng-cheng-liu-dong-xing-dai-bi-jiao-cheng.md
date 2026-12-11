@@ -22,13 +22,13 @@ STON.fi TON पर मुख्य AMM डिसेंट्रलाइज़�
 
 STON.fi की आधिकारिक वेबसाइट खोलें: [https://app.ston.fi/pools](https://app.ston.fi/pools), ऊपर दाईं ओर `Connect Wallet` पर क्लिक करके वॉलेट कनेक्ट करें।
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 वॉलेट चुनने की सूची खुलेगी; यह Tonkeeper वॉलेट चुनें, फिर वॉलेट प्लगइन खुलेगा — «वॉलेट कनेक्ट करें» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ STON.fi की आधिकारिक वेबसाइट खोलें: [
 
 पेज पर `Add liquidity` पर क्लिक करें और वह टोकन चुनें जिसमें पूल जोड़ना है।
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 टोकन का कॉन्ट्रैक्ट पता भरें और जोड़ने वाले टोकन की मात्रा तय करें।
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. ट्रांज़ैक्शन की पुष्टि करें
 

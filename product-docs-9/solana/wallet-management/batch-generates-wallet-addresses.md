@@ -26,7 +26,7 @@ Die Servicegebühr der Plattform beträgt **keine**. Die Erzeugung läuft vollst
 
 Prüfe oben rechts, dass die Sprache Chinesisch und das Netzwerk **Solana Mainnet** ist. Die Seite weist darauf hin, dass die Erzeugung vollständig auf deinem lokalen Rechner stattfindet.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Formular zum Erzeugen von Wallets im Batch"><figcaption><p>SOL-Wallet-Adressen im Batch erzeugen (Anzahl eingeben / Wallets erzeugen / Excel exportieren)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Formular zum Erzeugen von Wallets im Batch"><figcaption><p>SOL-Wallet-Adressen im Batch erzeugen (Anzahl eingeben / Wallets erzeugen / Excel exportieren)</p></figcaption></figure>
 
 ### 2. Anzahl eingeben und erzeugen
 

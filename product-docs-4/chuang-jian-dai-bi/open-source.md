@@ -15,27 +15,27 @@ description: "Web oficial de G TOKEN: https://www.gtokentool.com"
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Entra en la verificación de código de la cadena Core.
 
 #### Rellena tu contrato y elige los parámetros de la imagen.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Copia el código fuente del panel de parámetros y los argumentos del constructor; si no quieres el anuncio, borra la URL de la plataforma que aparece arriba del código.
 
 #### Nota: esta plataforma no necesita argumentos de constructor para abrir el código; si el explorador los genera solo, bórralos.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Optimization` elige «yes» para activar la optimización.
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Al terminar, pulsa `Verify and Publish` y la verificación queda hecha.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### Conecta con GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

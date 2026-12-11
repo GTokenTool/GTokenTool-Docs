@@ -36,13 +36,13 @@ De pagina adviseert om bij «Anti-MEV-volume» de GAS lager te zetten; ben je al
 
 De geavanceerde instellingen staan standaard uit: meerdere threads, meerdere tokens tegelijk, token als vergoeding, flash loan en aantal rondes. «Token als vergoeding» en «flash loan» zijn de opties die anti-MEV-volume extra heeft ten opzichte van pumpen. De uitleg van de geavanceerde instellingen luidt: «Alle optionele functies staan hier bij elkaar, standaard ingeklapt; laat ze met rust als je ze niet nodig hebt.»
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Modus anti-MEV-volume: bedrag, uitvoeringsparameters, token als vergoeding en flash loan"><figcaption><p>Kies «Anti-MEV-volume». In de geavanceerde instellingen staan «token als vergoeding» en «flash loan», standaard uit</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Modus anti-MEV-volume: bedrag, uitvoeringsparameters, token als vergoeding en flash loan"><figcaption><p>Kies «Anti-MEV-volume». In de geavanceerde instellingen staan «token als vergoeding» en «flash loan», standaard uit</p></figcaption></figure>
 
 ### 3. Klik op «Start» en laat de pagina open staan
 
 Klik in «Uitvoeringslog» op «Start» en klik op «Stop» als je wilt stoppen. Zonder gekozen token kan «Huidige prijs» als $ NaN verschijnen. Rechts staat «Kosten: 0.001 SOL». Laat de pagina open staan zolang de bot draait. Dit artikel bevat geen screenshot van een resultaat.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Uitvoeringslog: Start, Stop, kosten 0.001 SOL"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

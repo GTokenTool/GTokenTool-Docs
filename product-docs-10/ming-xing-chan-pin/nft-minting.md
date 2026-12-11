@@ -21,11 +21,11 @@ Bu sayfa yalnızca koleksiyon oluşturur; ücretli satış ve davet getirisi iç
 
 [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) sayfasını açın ve cüzdanı bağlayın. Geçerli ağda NFT koleksiyonu fabrikası dağıtılmış olmalıdır; sayfa desteklenip desteklenmediğini doğrudan bildirir.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>NFT koleksiyonu bilgilerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>NFT koleksiyonu bilgilerini girin</p></figcaption></figure>
 
 ### 2. Koleksiyon bilgilerini girin
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Ad, kısaltma, adet, sahiplik adresi ve kapak görselini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Ad, kısaltma, adet, sahiplik adresi ve kapak görselini girin</p></figcaption></figure>
 
 * **NFT adı**: koleksiyonun adı, örneğin `G Token Pass`.
 * **NFT kısaltması**: koleksiyonun sembolü, örneğin `GTP`.
@@ -40,7 +40,7 @@ Sayfa dağıtım sonrası sözleşme adresini önceden hesaplar; oluşturmadan �
 
 Dağıtım ücretini kontrol ettikten sonra `NFT oluştur`a tıklayın ve cüzdanda ücreti ve gas’ı ödeyin. Oluşturma başarılı olduğunda sayfa NFT sözleşme adresini gösterir.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Dağıtım ücretini kontrol edip «NFT oluştur»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Dağıtım ücretini kontrol edip «NFT oluştur»a tıklayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

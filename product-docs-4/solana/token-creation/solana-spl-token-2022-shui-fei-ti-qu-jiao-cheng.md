@@ -21,7 +21,7 @@ Confirma dos cosas:
 
 Abre «Retirar tasas», elige el Token-2022 de la lista del monedero o pega la dirección. La página lee el mint en la cadena y comprueba si tiene configuración de tasa de transferencia.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Introducir el Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Introducir el Token-2022</p></figcaption></figure>
 
 ### 2. Conecta el monedero con permiso de retirada
 

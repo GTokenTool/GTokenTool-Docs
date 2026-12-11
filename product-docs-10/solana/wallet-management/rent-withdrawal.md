@@ -27,7 +27,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery
 
 **Solana Mainnet** seçin ve “Connect”e tıklayın. Sayfa varsayılan olarak “Mevcut cüzdan” sekmesindedir.
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Kira geri alma: mevcut cüzdan"><figcaption><p>Hesap kapatma – Solana kirasını geri alma (mevcut cüzdan)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Kira geri alma: mevcut cüzdan"><figcaption><p>Hesap kapatma – Solana kirasını geri alma (mevcut cüzdan)</p></figcaption></figure>
 
 ### 2. Güvenlik notlarını okuyun ve hesapları filtreleyin
 
@@ -38,7 +38,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery
 3. Geri alınan tutar hesabın kapanmasından gelir, hesaptaki token miktarıyla ilgisi yoktur (1 adet veya 100.000 adet tutmak kirayı değiştirmez).
 4. Tahmini tutar gerçekleşen tutardan biraz farklı olabilir; geçerli olan işlem sonucudur.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Güvenlik notları"><figcaption><p>Güvenlik notları penceresi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Güvenlik notları"><figcaption><p>Güvenlik notları penceresi</p></figcaption></figure>
 
 “Tümü / Boş hesaplar” filtresini kullanıp “Tümünü seç” ile veya tek tek işaretleyebilirsiniz. Boş hesapları da kapatmak için “Boş hesapları geri al” seçeneğini açın.
 
@@ -46,7 +46,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery
 
 “Tahmini geri alınacak” tutarı ve kapatılacak hesap sayısını kontrol ettikten sonra sayfadaki düğmeyle geri almayı başlatın ve cüzdanınızda onaylayın. Ücret satırında bu işlemin hizmet ücretinin %5 olduğu belirtilir.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Token listesi ve boş hesapları geri alma"><figcaption><p>Token listesi ve “Boş hesapları geri al” anahtarı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Token listesi ve boş hesapları geri alma"><figcaption><p>Token listesi ve “Boş hesapları geri al” anahtarı</p></figcaption></figure>
 
 {% hint style="danger" %}
 Boş olmayan bir hesap yakıldıktan sonra işlem geri alınamaz. Listede değerli token veya NFT kalmadığını bir kez daha doğrulayın.
@@ -56,7 +56,7 @@ Boş olmayan bir hesap yakıldıktan sonra işlem geri alınamaz. Listede değer
 
 “Toplu cüzdan içe aktarma” sekmesine geçin (URL `rentRecovery?mode=batch` olur); süreç için toplu rehbere bakın. [Toplu giriş](https://sol.gtokentool.com/zh-CN/batchRentRecovery) adresinden de girebilirsiniz (aynı sayfanın toplu moduna yönlendirir).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Toplu cüzdan içe aktarma sekmesi"><figcaption><p>Aynı sayfadaki “Toplu cüzdan içe aktarma” modu</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Toplu cüzdan içe aktarma sekmesi"><figcaption><p>Aynı sayfadaki “Toplu cüzdan içe aktarma” modu</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

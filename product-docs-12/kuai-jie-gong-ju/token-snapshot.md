@@ -18,25 +18,25 @@ De **token-snapshot-tool** van **GTokenTool** is gemaakt voor projectteams, ontw
 
 Open [Token-snapshot](https://gtokentool.com/tool/snapshot?chainId=56), verbind je wallet en vul het contractadres van de token in. Wil je een snapshot op een eerder block, vul dan ook het blocknummer in.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Vul het tokenadres in; het blocknummer is optioneel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Vul het tokenadres in; het blocknummer is optioneel</p></figcaption></figure>
 
 ### 2. Klik op «Opvragen»
 
 De opvraag leest de houderadressen en saldo's en toont het resultaat in de lijst eronder.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Resultaat: houderadressen en saldo's</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Resultaat: houderadressen en saldo's</p></figcaption></figure>
 
 ### 3. De lijst filteren
 
 Filter op bezit, adres en andere voorwaarden om adressen die je niet nodig hebt eruit te halen.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filter de houderlijst</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Filter de houderlijst</p></figcaption></figure>
 
 ### 4. Direct een snapshot maken en exporteren
 
 Controleer de lijst en klik op «Nu snapshot maken»; je kunt het resultaat als spreadsheet exporteren voor een latere airdrop of dividenduitkering.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Maak direct een snapshot en exporteer de lijst</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Maak direct een snapshot en exporteer de lijst</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

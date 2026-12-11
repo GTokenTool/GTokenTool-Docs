@@ -18,7 +18,7 @@ De eigendomstool leest eerst `owner()` van het contract en zet de huidige eigena
 
 Vul in de kaart «Tokencontract» het tokenadres in en klik op `Eigenaar uitlezen`. Onder het veld verschijnen de naam, het symbool en de decimalen die het contract zelf opgeeft, zodat je zeker weet dat je geen verkeerd adres hebt gekopieerd; de regel eronder toont `Huidige eigenaar: 0x…`. Heeft dit contract geen `owner()`-methode, dan meldt de pagina dat het uitlezen is mislukt.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Leest owner() en toont onder het veld de tokeninfo en de huidige eigenaar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Leest owner() en toont onder het veld de tokeninfo en de huidige eigenaar</p></figcaption></figure>
 
 Is de verbonden wallet niet de eigenaar, dan staat onder de kaart: «De huidige wallet 0x… is niet de eigenaar van dit contract (0x…); schakel over naar de eigendomswallet en probeer opnieuw». Beide actieknoppen blijven dan grijs.
 
@@ -26,13 +26,13 @@ Is de verbonden wallet niet de eigenaar, dan staat onder de kaart: «De huidige 
 
 Vul in de kaart «Eigendom overdragen» het adres van de nieuwe eigenaar in, klik op `Eigendom overdragen` en bevestig in je wallet. De status van de transactie loopt van simuleren via wachten op handtekening naar bevestigd. In de voorbeeldscreenshot is niet de eigenaar van het contract verbonden, dus de knop is grijs; met de eigendomswallet wordt hij klikbaar.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Vul het adres van de nieuwe eigenaar in en dien de overdracht in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Vul het adres van de nieuwe eigenaar in en dien de overdracht in</p></figcaption></figure>
 
 ### 3. Eigendom opgeven
 
 De kaart «Eigendom opgeven» legt eerst de gevolgen uit: controleer voor het opgeven dat marketingwallet en dividenden zijn aangekomen, dat transactiekosten pas automatisch worden omgewisseld als ze de drempel uit «Drempel instellen» halen, en dat dat bij weinig handelsvolume, een kleine pool of te veel burns lang kan duren; na het opgeven kun je die drempel niet meer verlagen. Vink `Ik begrijp dat eigendom opgeven onomkeerbaar is en niet kan worden teruggedraaid` aan en klik dan op de rode knop `Eigendom opgeven` (die ook alleen met de eigendomswallet klikbaar is).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Pas na het aanvinken van de bevestiging kun je het opgeven indienen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Pas na het aanvinken van de bevestiging kun je het opgeven indienen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

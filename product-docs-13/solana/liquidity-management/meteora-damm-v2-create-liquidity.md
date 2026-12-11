@@ -22,7 +22,7 @@ GTokenTool का **लिक्विडिटी पूल बनाने** �
 
 ऊपर दाईं ओर भाषा चीनी और नेटवर्क **Solana Mainnet** है — देख लें, फिर «Connect» पर क्लिक करके उस वॉलेट को कनेक्ट करें जिसमें टोकन हैं।
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="CreatePool DAMM V2 का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Meteora DAMM V2 (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="CreatePool DAMM V2 का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Meteora DAMM V2 (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
 
 ### 2. पूल टाइप «DAMM V2» चुनें
 

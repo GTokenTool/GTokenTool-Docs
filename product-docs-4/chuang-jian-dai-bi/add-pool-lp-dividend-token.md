@@ -22,15 +22,15 @@ Los dividendos solo van a los LP, así que primero debe existir liquidez; el «i
 
 Abre [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), elige la red, pulsa «Conectar monedero» y selecciona **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige añadir liquidez (dividendos LP) y rellena los datos básicos
 
 En «Seleccionar tipo de token» pulsa **Añadir liquidez (token con dividendos LP)** y rellena nombre, símbolo, decimales, suministro total y dirección del monedero de marketing.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Elige añadir liquidez (dividendos LP) y rellena los datos básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Elige añadir liquidez (dividendos LP) y rellena los datos básicos</p></figcaption></figure>
 
 ### 3. Rellena el par de trading y los ajustes de dividendos
 
@@ -38,13 +38,13 @@ Rellena «Importe mínimo para añadir liquidez» según la cantidad real de mon
 
 Después elige exchange/ruta, moneda del pool base y moneda de dividendos. Tras abrir «Ajustes de comisión de compra/venta», configura el impuesto de compra/venta y la proporción de dividendos LP.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Rellena el importe mínimo y elige el par de trading</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Rellena el importe mínimo y elige el par de trading</p></figcaption></figure>
 
 ### 4. Revisa las tarifas y despliega
 
 Comprueba la tarifa de **0,05 BNB** y que la comisión de red se calcula aparte. Pulsa «Crear token», revisa red, tarifa y gas, confirma y espera.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 5. Después del despliegue
 

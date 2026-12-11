@@ -24,7 +24,7 @@ Gérer les tokens : [https://sui.gtokentool.com/zh-CN/Token/management](https://
 
 En haut à droite, vérifiez que le réseau est « Mainnet » et cliquez sur « Connecter le wallet ». Sui Wallet (Slush) est recommandé.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Recherchez ou sélectionnez le token
 

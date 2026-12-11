@@ -26,32 +26,32 @@ Liquidität anlegen: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/creat
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“; am besten mit Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Basis- und Quote-Token wählen
 
 * **Basis-Token**: deinen ausgegebenen Token bzw. den Token für den Pool wählen (nach dem Verbinden aus den Wallet-Token);
 * **Quote-Token**: im Dropdown SUI, USDC oder USDT wählen.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="Token-Paar wählen"><figcaption><p>Token-Paar: Basis-Token und Quote-Token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="Token-Paar wählen"><figcaption><p>Token-Paar: Basis-Token und Quote-Token</p></figcaption></figure>
 
 ### 3. Startpreis festlegen
 
 „Startpreis“ bedeutet: 1 Basis-Token entspricht wie vielen Quote-Token. `0.001` heißt zum Beispiel, 1 Basis-Token kostet 0,001 Quote-Token.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Startpreis festlegen"><figcaption><p>Startpreis: Quote-Menge pro Basis-Token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Startpreis festlegen"><figcaption><p>Startpreis: Quote-Menge pro Basis-Token</p></figcaption></figure>
 
 ### 4. Pool-Menge eintragen
 
 Trage die Menge des Quote-Tokens ein; die Menge des Basis-Tokens wird aus dem Startpreis berechnet. Die Schnellwahl 20 % / 50 % / 80 % / 100 % hilft dabei.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Pool-Menge eintragen"><figcaption><p>Pool-Menge: Quote-Menge eintragen, Basis-Token wird berechnet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Pool-Menge eintragen"><figcaption><p>Pool-Menge: Quote-Menge eintragen, Basis-Token wird berechnet</p></figcaption></figure>
 
 ### 5. Auf „Erstellen“ klicken und signieren
 
 Prüfe Token-Paar, Startpreis und Mengen sowie die angezeigten „Gebühr 1 SUI“, klicke auf die Erstellen-Schaltfläche und bestätige Transaktion und Pool-Gebühr in der Wallet.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Erstellen und Gebühr"><figcaption><p>Gebühr 1 SUI prüfen, Button klicken und in der Wallet signieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Erstellen und Gebühr"><figcaption><p>Gebühr 1 SUI prüfen, Button klicken und in der Wallet signieren</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

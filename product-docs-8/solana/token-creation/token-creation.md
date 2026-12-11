@@ -28,13 +28,13 @@ Ouvrez la page de création : [https://sol.gtokentool.com/zh-CN/Token/createToke
 
 Cliquez sur « Connecter le portefeuille », confirmez la connexion dans le portefeuille, puis sélectionnez le nœud **Main** (mainnet). Une fois connecté, votre adresse s’affiche en haut à droite. Les captures ci-dessous utilisent le testnet ; pour une émission réelle, choisissez Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Connecter le portefeuille</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connecter le portefeuille</p></figcaption></figure>
 
 ### 2. Choisir le mode de création, saisir les informations et importer le logo
 
 Dans « Mode de token », choisissez d’abord le mode de création (ici, un token SPL standard : sélectionnez « Token standard »), puis renseignez les champs suivants :
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Saisir les informations du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Saisir les informations du token</p></figcaption></figure>
 
 **Nom complet du token** : le nom du token (par exemple GTokenTool). Lettres latines, caractères chinois ou mélange des deux, 32 caractères maximum.
 
@@ -54,7 +54,7 @@ Dans « Mode de token », choisissez d’abord le mode de création (ici, un tok
 
 Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter des liens` » et remplissez uniquement les champs utiles ; les autres peuvent rester vides.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Ajouter des liens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Ajouter des liens</p></figcaption></figure>
 
 **Site officiel** : l’URL du site du projet.
 
@@ -68,7 +68,7 @@ Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter 
 
 **Contrat vanity** : pour personnaliser l’apparence de l’adresse du contrat, générez une adresse avec la fonction contrat vanity, puis créez le token avec cette adresse.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Génération d’un contrat vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Génération d’un contrat vanity</p></figcaption></figure>
 
 **Autorités** : choisissez ici si vous renoncez, dès la création, aux autorités de mise à jour, de gel et de mint, et si le token doit être minté vers une autre adresse.
 
@@ -77,7 +77,7 @@ Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter 
 * **Renoncer à l’autorité de mint** : une fois renoncé, aucun nouveau token ne pourra être créé et l’offre totale sera figée. Renoncer au mint rassure généralement les investisseurs.
 * **Minter vers une adresse spécifique** : le token est minté vers l’adresse indiquée, et non vers le portefeuille qui effectue la création.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Paramètres avancés</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Paramètres avancés</p></figcaption></figure>
 
 {% hint style="warning" %}
 Renoncer à une autorité est irréversible. Si vous prévoyez ensuite d’ajouter de la liquidité sur Raydium, vous devrez renoncer aux autorités de gel et de mint. L’autorité de mise à jour reste à votre convenance : une fois renoncé, les métadonnées ne pourront plus être modifiées.
@@ -87,7 +87,7 @@ Renoncer à une autorité est irréversible. Si vous prévoyez ensuite d’ajout
 
 Après vérification, cliquez sur le bouton « `Confirm` ». Le portefeuille affiche la transaction : cliquez sur « `Confirm` » dans le portefeuille pour payer les frais et finaliser la création.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
 
 ### 6. Consulter les informations du token
 

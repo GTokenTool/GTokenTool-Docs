@@ -18,7 +18,7 @@ Test ağı TON’u yalnızca TON test ağında token çıkarma, toplu gönderim 
 
 Test coinı alma adresine gidin: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot) ve "`Mesaj gönder`"e tıklayın.
 
-<figure><img src="../.gitbook/assets/image (333).png" alt="" width="563"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Telegram’da başlat’a tıklayın
 

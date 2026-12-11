@@ -25,13 +25,13 @@ Open: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.co
 
 De paginatitel is “Batchverkoop met meerdere wallets”. Klik op **Connect** om je wallet te verbinden en controleer of je op **Solana Mainnet** zit. Deze pagina heeft geen vervolgkeuzelijst voor DEX of pooltype; de labels PUMP en SEL bovenin zijn vaste aanduidingen.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Volledige pagina batchverkoop met meerdere wallets zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: tokenadres, walletlijst en versnellingstip; de knop is Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Volledige pagina batchverkoop met meerdere wallets zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: tokenadres, walletlijst en versnellingstip; de knop is Connect</p></figcaption></figure>
 
 ### 2. Het tokenadres invoeren
 
 Vul bij “01 Tokenadres” het token in dat je wilt verkopen, volgens de plaatsaanduiding “Kies of voer een tokenadres in”.
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Leeg invoerveld voor het tokenadres"><figcaption><p>Kies of voer in het tokenadres het token in dat je wilt verkopen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Leeg invoerveld voor het tokenadres"><figcaption><p>Kies of voer in het tokenadres het token in dat je wilt verkopen</p></figcaption></figure>
 
 ### 3. De verkoopwallets importeren
 
@@ -41,7 +41,7 @@ Klik in “02 Walletlijst” op “Wallets importeren”. Je kunt ook “Wallets
 Importeer alleen via de importfunctie op de officiële pagina en stuur je privésleutel nooit naar anderen of in een chat. Klik na het importeren eerst op “Wallets verversen” om de saldi te controleren en ga dan verder.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Lege walletlijst"><figcaption><p>Is de walletlijst leeg, klik dan op “Wallets importeren”; je kunt wallets verversen, alles verwijderen, overboeken en samenvoegen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Lege walletlijst"><figcaption><p>Is de walletlijst leeg, klik dan op “Wallets importeren”; je kunt wallets verversen, alles verwijderen, overboeken en samenvoegen</p></figcaption></figure>
 
 ### 4. De kosten controleren en de Jito-tip instellen
 
@@ -55,7 +55,7 @@ Kies bij “03 Versnellingstip” **Standaard 0.0001** / **Snel 0.0003** / **Ext
 
 De introductie en de regel “wie betaalt de kosten” in de gids melden daarnaast: het eerste adres betaalt de servicekosten en **het laatste adres betaalt de Jito-tip**. Dat strookt niet met de uitleg in het formulier dat de tip ook van de eerste wallet gaat. Lees beide uitlegblokken en ga uit van de tekst die de pagina toont vlak voordat je verstuurt.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Kostenuitleg en versnellingstip"><figcaption><p>Controleer de uitleg over servicekosten, Jito-tip en netwerkkosten en kies een tipniveau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Kostenuitleg en versnellingstip"><figcaption><p>Controleer de uitleg over servicekosten, Jito-tip en netwerkkosten en kies een tipniveau</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

@@ -19,19 +19,19 @@ description: "أرسل عملات من عنوان واحد إلى عدة مست�
 
 افتح [إرسال NFT مجمّع](https://gtokentool.com/sendernft?chainId=56)، واربط المحفظة، وأدخل عنوان عقد ERC-721 المراد الإرسال منه.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>إدخال عنوان عقد NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>إدخال عنوان عقد NFT</p></figcaption></figure>
 
 ### 2. وافق وأدخل عناوين الاستلام
 
 امنح عقد الأداة المجمّعة صلاحية التحويل على عقد NFT أولًا (مرة واحدة فقط)، ثم أدخل سطرًا لكل «عنوان استلام,TokenID»، بحد أقصى 200 سطر في الدفعة.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>إدخال عناوين الاستلام وTokenID</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>إدخال عناوين الاستلام وTokenID</p></figcaption></figure>
 
 ### 3. راجع وأرسل
 
 راجع رسوم الخدمة ثم اضغط إرسال، وأكّد المعاملة في المحفظة.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>المراجعة ثم الإرسال</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>المراجعة ثم الإرسال</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -28,7 +28,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol
 
 Sağ üstten **Solana Mainnet** seçin, gerekirse “Connect” ile cüzdanınızı bağlayın.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Toplu toplama sayfasının üst bölümü"><figcaption><p>Toplu toplama: alıcı ayarları ve cüzdan listesi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Toplu toplama sayfasının üst bölümü"><figcaption><p>Toplu toplama: alıcı ayarları ve cüzdan listesi</p></figcaption></figure>
 
 ### 2. Alıcı adresi ve toplanacak tokenı girin
 
@@ -42,15 +42,15 @@ Cüzdan listesinde “Cüzdan içe aktar”a tıklayın. Seçenekler:
 * **Yerel cüzdan asistanı**: bu cihazda kayıtlı cüzdanları kullanın
 * **Elle içe aktarma**: özel anahtarları yapıştırın veya dosya yükleyin (her satıra bir tane)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Cüzdan içe aktarma menüsü"><figcaption><p>Cüzdan içe aktarma girişi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Cüzdan içe aktarma menüsü"><figcaption><p>Cüzdan içe aktarma girişi</p></figcaption></figure>
 
 İlk elle içe aktarmada sayfa bir güvenlik uyarısı gösterir: özel anahtarlar yalnızca yerelde imzalama için kullanılır ve platform tarafından saklanmaz; Web3 ortamı yine de risklidir, bu yüzden yalnızca bu işe ayrılmış düşük bakiyeli bir cüzdan kullanın ve resmi siteye girdiğinizi doğrulayın.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="İçe aktarma güvenlik uyarısı"><figcaption><p>İçe aktarma öncesi güvenlik uyarısı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="İçe aktarma güvenlik uyarısı"><figcaption><p>İçe aktarma öncesi güvenlik uyarısı</p></figcaption></figure>
 
 İçe aktarma penceresinde özel anahtarları yapıştırın veya dosya yükleyin; isterseniz aynı anda yerel cüzdan asistanına kaydetmeyi seçip içe aktarmayı onaylayın.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Elle cüzdan içe aktarma penceresi"><figcaption><p>Elle cüzdan içe aktarma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Elle cüzdan içe aktarma penceresi"><figcaption><p>Elle cüzdan içe aktarma</p></figcaption></figure>
 
 İçe aktarmadan sonra listede adresler ve SOL bakiyeleri görünür. “Yenile” ile bakiyeleri güncelleyebilir, silme işlemiyle ihtiyaç duymadığınız cüzdanları çıkarabilirsiniz.
 
@@ -62,9 +62,9 @@ Cüzdan listesinde “Cüzdan içe aktar”a tıklayın. Seçenekler:
 * **Toplanacak miktar**: her cüzdandan sabit miktar gönderilir
 * **Bakiye bırak**: her cüzdanda belirtilen miktar kalır, geri kalanı gönderilir
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Toplama yöntemi: tümünü gönder"><figcaption><p>Toplama yöntemi: tümünü gönder</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Toplama yöntemi: tümünü gönder"><figcaption><p>Toplama yöntemi: tümünü gönder</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Toplama yöntemi: sabit miktar veya bakiye bırakma"><figcaption><p>Toplama yöntemi: toplanacak miktar / bakiye bırak (ücret 0.0005 SOL / adres)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Toplama yöntemi: sabit miktar veya bakiye bırakma"><figcaption><p>Toplama yöntemi: toplanacak miktar / bakiye bırak (ücret 0.0005 SOL / adres)</p></figcaption></figure>
 
 ### 5. Cüzdanları işaretleyin ve toplamayı çalıştırın
 

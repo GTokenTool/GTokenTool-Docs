@@ -26,7 +26,7 @@ Manajemen token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet"; disarankan Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Cari atau pilih token
 
@@ -38,7 +38,7 @@ Masukkan alamat token di "Cari token" lalu klik "Cari", atau langsung klik token
 
 Klik tab "Burn token" di atas halaman, lalu isi jumlah token yang akan dibakar di "Jumlah".
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
 
 ### 4. Klik "Burn" dan konfirmasi di dompet
 

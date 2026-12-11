@@ -26,13 +26,13 @@ En haut de page, choisissez le mode d’opération :
 * **Opération par portefeuille** : utilisez le portefeuille connecté, une signature par étape et par portefeuille ;
 * **Opération par clé privée** : importez une clé privée ou une phrase de récupération et signez localement, pratique pour retirer depuis plusieurs portefeuilles.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Retrait de liquidité"><figcaption><p>Page de retrait de liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Retrait de liquidité"><figcaption><p>Page de retrait de liquidité</p></figcaption></figure>
 
 ### 2. Trouver et sélectionner la position LP
 
 Après avoir connecté ou importé un portefeuille, cliquez sur « Actualiser » : la page liste dans « Ma liquidité » les pools détenus par l’adresse, le solde de LP, la part de LP et l’estimation. Vérifiez le pool, puis cliquez sur « Sélectionner ».
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="Position LP"><figcaption><p>Cadre rouge : sélectionnez la position LP à retirer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="Position LP"><figcaption><p>Cadre rouge : sélectionnez la position LP à retirer</p></figcaption></figure>
 
 ### 3. Définir la part à retirer
 

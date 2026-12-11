@@ -22,19 +22,19 @@ GTokenTool का **WSOL एक्सचेंज** टूल मूल SOL औ�
 
 डिफ़ॉल्ट दिशा **SOL → WSOL** है।
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL रैप करने का फ़ॉर्म"><figcaption><p>रैप की दिशा: ऊपर SOL, नीचे WSOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="WSOL रैप करने का फ़ॉर्म"><figcaption><p>रैप की दिशा: ऊपर SOL, नीचे WSOL</p></figcaption></figure>
 
 ### 2. राशि भरें और रैप की पुष्टि करें
 
 राशि भरें, या **25% / 50% / 75% / MAX** इस्तेमाल करें। रेट 1:1 है — जाँच लें, फिर कनेक्ट/पुष्टि पर क्लिक करें और वॉलेट में सिग्नेचर करें।
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="रैप की पुष्टि"><figcaption><p>1 SOL = 1 WSOL; पुष्टि के बाद सिग्नेचर करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="रैप की पुष्टि"><figcaption><p>1 SOL = 1 WSOL; पुष्टि के बाद सिग्नेचर करें</p></figcaption></figure>
 
 ### 3. अनरैप (WSOL → SOL) पर स्विच करें
 
 बीच के «एक्सचेंज» तीर पर क्लिक करके WSOL → SOL पर स्विच करें। प्रतिशत वाले बटन छिप जाएँगे; पेज हमेशा बताता है कि WSOL से SOL में सिर्फ़ पूरी राशि बदली जा सकती है।
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="WSOL अनरैप की दिशा"><figcaption><p>WSOL → SOL पर स्विच करें (सिर्फ़ पूरी राशि)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="WSOL अनरैप की दिशा"><figcaption><p>WSOL → SOL पर स्विच करें (सिर्फ़ पूरी राशि)</p></figcaption></figure>
 
 {% hint style="warning" %}
 अनरैप सिर्फ़ पूरी राशि का होता है। सिर्फ़ थोड़ा WSOL भेजना है तो पहले किसी दूसरे टूल में संभालें, या उतना ही रैप करें जितना चाहिए।

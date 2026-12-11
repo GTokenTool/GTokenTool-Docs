@@ -28,9 +28,9 @@ description: "Создание стандартного токена: выбор
 
 Нажмите «Подключить кошелёк» в правом верхнем углу, в окне выберите **Injected** (браузерное расширение, например MetaMask) и убедитесь, что сеть в кошельке совпадает с сетью на странице.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
 
 ### 2. Выберите стандартный токен и заполните данные
 
@@ -42,7 +42,7 @@ description: "Создание стандартного токена: выбор
 * **Общий объём выпуска**: количество, которое при деплое один раз начисляется на адрес владельца.
 * **Адрес владельца**: по умолчанию это подключённый кошелёк, можно указать и другой адрес.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Заполнение данных токена</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Заполнение данных токена</p></figcaption></figure>
 
 ### 3. Проверьте комиссию и выполните деплой
 
@@ -53,7 +53,7 @@ description: "Создание стандартного токена: выбор
 
 Нажмите «Создать токен», проверьте в кошельке сеть, комиссию платформы и газ, подтвердите транзакцию и дождитесь её включения в блок. Пока кошелёк не подключён, на месте кнопки будет подсказка подключить его.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
 
 ### 4. После деплоя
 

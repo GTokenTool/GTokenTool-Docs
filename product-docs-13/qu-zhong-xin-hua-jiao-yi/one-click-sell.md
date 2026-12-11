@@ -35,7 +35,7 @@ description: "एक क्लिक में बेचने का अवल�
 
 [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) खोलें और जाँचें कि ऊपर दाईं ओर नेटवर्क **BNB Chain** है। इस पेज पर वॉलेट कनेक्ट नहीं करना है।
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>एक क्लिक में बेचने का पेज: ऊपर दाईं ओर BNB Chain जाँचें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>एक क्लिक में बेचने का पेज: ऊपर दाईं ओर BNB Chain जाँचें</p></figcaption></figure>
 
 «DEX चुनें» में अपना विकल्प चुनें: FOUR.MEME, SWAP(V2) या SWAP(V3)।
 

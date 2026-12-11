@@ -32,13 +32,13 @@ Open de pagina voor rechtenbeheer: [https://sol.gtokentool.com/zh-CN/Token/manag
 
 Verbind je wallet en kies bij de netwerknode **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Wallet verbinden en mainnet kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Wallet verbinden en mainnet kiezen</p></figcaption></figure>
 
 ### 2. Het tokenadres invoeren en laden
 
 Vul bij “Tokenadres” het adres in en laad het token. De pagina toont de tokeninfo (naam, tokenstandaard, totale supply) en in het blok “Rechten” staan de drie opties: afstand doen van bevriesrecht, van mintrecht en van updaterecht.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Tokenadres invoeren en laden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Tokenadres invoeren en laden</p></figcaption></figure>
 
 ### 3. Controleren welk recht je hebt
 
@@ -48,7 +48,7 @@ Staat een recht als schakelaar die je kunt bedienen, dan heeft de huidige wallet
 
 Staat bij een recht “Opgegeven”, dan heeft de huidige wallet dat recht niet en kun je er niets mee. Je kunt alleen rechten opgeven die je zelf bezit.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Recht dat al is opgegeven</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Recht dat al is opgegeven</p></figcaption></figure>
 
 ### 4. Het recht kiezen dat je opgeeft en bevestigen
 

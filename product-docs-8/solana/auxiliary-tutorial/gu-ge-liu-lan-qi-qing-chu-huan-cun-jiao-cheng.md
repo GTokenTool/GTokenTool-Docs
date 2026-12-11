@@ -24,25 +24,25 @@ Menu Chrome → **Paramètres** → **Confidentialité et sécurité**.
 
 Ouvrez **Paramètres des sites** (ou « Cookies et données des sites »).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Consulter les autorisations et données par site
 
 Ouvrez la liste « Afficher les autorisations et les données stockées sur votre appareil pour les sites ».
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Rechercher puis supprimer le site concerné
 
 Recherchez `gtokentool` ou le domaine exact → ouvrez le site → **Supprimer les données** / effacer.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Revenir au site et forcer l’actualisation
 
 Rouvrez GTokenTool, forcez l’actualisation avec `Ctrl+Shift+R` (macOS : `Cmd+Shift+R`), puis reconnectez le portefeuille et réessayez.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Résultat et points importants
 

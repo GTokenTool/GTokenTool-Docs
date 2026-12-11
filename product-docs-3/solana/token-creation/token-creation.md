@@ -28,13 +28,13 @@ Buka halaman penerbitan: [https://sol.gtokentool.com/zh-CN/Token/createToken](ht
 
 Klik "Hubungkan dompet", konfirmasi di dompet, dan pilih node jaringan **Main** (mainnet). Setelah berhasil, alamat dompet tampil di kanan atas. Gambar di bawah memakai testnet untuk demo; untuk penerbitan nyata pilih Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Hubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih mode token, isi info token, dan unggah logo
 
 Pilih mode penerbitan di "Mode token" (artikel ini membuat token SPL standar, pilih "Token standar"), lalu isi info token sesuai penjelasan:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Isi info token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Isi info token</p></figcaption></figure>
 
 **Nama lengkap token**: nama token (misalnya GTokenTool), mendukung huruf Latin, Mandarin, atau campuran, maksimal 32 karakter.
 
@@ -54,7 +54,7 @@ Pilih mode penerbitan di "Mode token" (artikel ini membuat token SPL standar, pi
 
 Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" dan isi yang diperlukan; yang tidak perlu boleh dikosongkan.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>Tambah kontak</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Tambah kontak</p></figcaption></figure>
 
 **Situs**: tautan situs proyek.
 
@@ -68,7 +68,7 @@ Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" 
 
 **Kontrak vanity**: jika ingin menyesuaikan gaya alamat kontrak token, gunakan fitur kontrak vanity untuk menghasilkan alamat, lalu pakai alamat itu untuk membuat token.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Pembuatan kontrak vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Pembuatan kontrak vanity</p></figcaption></figure>
 
 **Pengaturan otoritas**: tentukan apakah saat pembuatan melepas otoritas update, freeze, dan mint, serta apakah token dicetak ke alamat lain.
 
@@ -77,7 +77,7 @@ Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" 
 * **Lepas otoritas mint**: setelah dilepas, token baru tidak bisa dicetak dan total supply tetap. Melepas otoritas mint umumnya membuat investor lebih tenang.
 * **Cetak ke alamat tertentu**: token dicetak ke alamat yang Anda isi, bukan ke dompet penerbit.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Pengaturan lanjutan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Pengaturan lanjutan</p></figcaption></figure>
 
 {% hint style="warning" %}
 Pelepasan otoritas tidak bisa dibatalkan. Jika nanti ingin menambah likuiditas di Raydium, otoritas freeze dan mint harus dilepas; otoritas update bisa diputuskan sendiri — setelah dilepas metadata tidak bisa diubah.
@@ -87,7 +87,7 @@ Pelepasan otoritas tidak bisa dibatalkan. Jika nanti ingin menambah likuiditas d
 
 Setelah memeriksa semua info, klik tombol "`Confirm`". Dompet menampilkan konfirmasi transaksi; klik "`Confirm`" di dompet dan bayar biaya untuk menyelesaikan pembuatan.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
 
 ### 6. Lihat info token
 

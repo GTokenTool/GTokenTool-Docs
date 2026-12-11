@@ -18,7 +18,7 @@ Hinweis: Cetus kann keine AMM-Pools anlegen, nur CLMM-Pools.
 2. Genug SUI in der Wallet für das Gas.
 3. Die beiden Token für das Paar, mit ausreichendem Guthaben für die Startliquidität.
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## Schritte
 
@@ -26,49 +26,49 @@ Hinweis: Cetus kann keine AMM-Pools anlegen, nur CLMM-Pools.
 
 Öffne die Cetus-Website: [https://app.cetus.zone/](https://app.cetus.zone/) und klicke oben rechts auf „Wallet verbinden“.
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 Wähle deine Wallet-App:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 Nach dem Verbinden erscheint deine Adresse oben rechts. Klicke oben links auf **Earn** → **Pools** oder öffne direkt [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Seite zum Anlegen des Pools öffnen
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Token-Paar wählen
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 Paar bearbeiten: Klicke auf den Token, den du ändern willst, und wähle einen anderen; über die Token-Adresse kannst du suchen. Im Beispiel SUI und GToken (ein eigener Token).
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 Weiter geht es mit `continue`:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Einzahlungsbetrag wählen und Token in den Pool geben
 
 Lege den Einzahlungsbetrag fest – diese Token gehen beim Anlegen in den Pool:
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 Klicke auf Erstellen:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 Prüfe die eben gesetzten Pool-Daten und klicke dann auf die Schaltfläche:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 Es öffnet sich die Transaktionsbestätigung der Wallet:
 
@@ -82,11 +82,11 @@ Nach der Bestätigung sind Pool und Liquidität angelegt:
 
 Kehre zur Seite aus Schritt 1 zurück, gib die Token-Adresse ein und klicke auf „Alle Pools“. Das Cetus-Frontend braucht meist rund 3 Minuten, bis der neue Pool erscheint:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Dann findest du die Daten des gerade angelegten Pools:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

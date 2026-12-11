@@ -18,25 +18,25 @@ description: "لقطة سريعة لحاملي العملة مع تصفية ال
 
 افتح [لقطة حاملي العملة](https://gtokentool.com/tool/snapshot?chainId=56)، واربط المحفظة، وأدخل عنوان عقد العملة المراد أخذ لقطة لها؛ وإذا احتجت لقطة عند كتلة تاريخية فأدخل رقم الكتلة أيضًا.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>إدخال عنوان العملة، ورقم الكتلة اختياري</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>إدخال عنوان العملة، ورقم الكتلة اختياري</p></figcaption></figure>
 
 ### 2. اضغط «استعلام»
 
 يقرأ الاستعلام عناوين الحاملين والأرصدة، وتظهر النتائج في القائمة أدناه.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>نتائج الاستعلام: عناوين الحاملين والأرصدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>نتائج الاستعلام: عناوين الحاملين والأرصدة</p></figcaption></figure>
 
 ### 3. صفِّ القائمة
 
 صفِّ حسب كمية الملكية أو العنوان وغيرها، وأزل العناوين غير المطلوبة.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>تصفية قائمة الحاملين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>تصفية قائمة الحاملين</p></figcaption></figure>
 
 ### 4. خذ اللقطة فورًا وصدّرها
 
 بعد تأكيد القائمة اضغط «لقطة فورية»، ويمكن تصدير الجدول لاستخدامه في الإيردروب أو توزيع الأرباح لاحقًا.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>خذ اللقطة فورًا وصدّر القائمة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>خذ اللقطة فورًا وصدّر القائمة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

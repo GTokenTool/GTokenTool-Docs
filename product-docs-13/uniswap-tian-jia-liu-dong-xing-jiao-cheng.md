@@ -21,9 +21,9 @@ Uniswap, Ethereum पर सबसे ज़्यादा इस्तेम�
 
 खुलने पर ऊपर दाईं ओर «Connect Wallet» पर क्लिक करें।
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Uniswap खोलें</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Uniswap खोलें</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
 
 ### 2. V2 चुनें
 
@@ -41,7 +41,7 @@ V2, Uniswap का पुराना वर्ज़न है; इसका �
 
 «Review» पर क्लिक करें, सब ठीक हो तो «Create» पर क्लिक करें और आख़िर में वॉलेट में ट्रांज़ैक्शन की पुष्टि करें।
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>मात्रा भरें</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>मात्रा भरें</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
 

@@ -26,15 +26,15 @@ description: "Токен с маркетинговым возвратом: то�
 
 Откройте страницу выпуска [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), выберите сеть в меню вверху, нажмите «Подключить кошелёк» в правом верхнем углу и выберите **Injected** (браузерное расширение, например MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
 
 ### 2. Выберите маркетинговый возврат и заполните основные данные
 
 В разделе «Выбрать тип токена» нажмите **Маркетинговый возврат** и заполните название токена, символ, точность, общий объём выпуска и адрес маркетингового кошелька.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Выбор маркетингового возврата и заполнение основных данных</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Выбор маркетингового возврата и заполнение основных данных</p></figcaption></figure>
 
 ### 3. Заполните торговую пару и опции
 
@@ -42,13 +42,13 @@ description: "Токен с маркетинговым возвратом: то�
 
 Блок «Опции» открывайте по необходимости: настройки открытия торгов, настройки комиссии покупки и продажи (доли маркетинга, возврата и сжигания), анти-бот, увеличение числа держателей, лимит покупки, комиссия за перевод, реферальные выплаты. Если не включить «Настройки комиссии покупки и продажи», налога на покупку и продажу нет, и остальные опции, например лимит покупки, тоже не работают.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Выберите торговую пару и настройте комиссии и опции по необходимости</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Выберите торговую пару и настройте комиссии и опции по необходимости</p></figcaption></figure>
 
 ### 4. Проверьте комиссию и выполните деплой
 
 Убедитесь, что «Комиссия платформы за деплой» — **0.05 BNB**; комиссия сети считается отдельно. Нажмите «Создать токен», проверьте в кошельке сеть, комиссию платформы и газ, подтвердите транзакцию и дождитесь включения в блок.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
 
 ### 5. После деплоя
 

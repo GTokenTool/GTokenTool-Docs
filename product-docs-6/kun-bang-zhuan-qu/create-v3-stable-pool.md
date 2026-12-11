@@ -24,9 +24,9 @@ description: "Создание пула пары токена со стейбл�
 
 После подключения адрес кошелька отобразится в правом верхнем углу.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>Страница создания стабильного пула V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>Страница создания стабильного пула V3</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Подключение кошелька: выбираем браузерный кошелёк и переключаемся на BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Подключение кошелька: выбираем браузерный кошелёк и переключаемся на BNB Chain</p></figcaption></figure>
 
 ### 2. Выберите базовый токен
 
@@ -34,7 +34,7 @@ description: "Создание пула пары токена со стейбл�
 
 Базовый токен — это стейблкоин на второй стороне пула; цена, которую вы указываете дальше, считается в нём.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Выбираем биржу и базовый токен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Выбираем биржу и базовый токен</p></figcaption></figure>
 
 ### 3. Введите адрес токена проекта
 
@@ -44,7 +44,7 @@ description: "Создание пула пары токена со стейбл�
 Стабильный пул поддерживает только стандартные токены. Для токенов с налогом, удержаниями при переводе или другими механиками создавайте пул ликвидности V2, а не стабильный пул.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Вводим адрес токена проекта и проверяем символ, точность и баланс</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Вводим адрес токена проекта и проверяем символ, точность и баланс</p></figcaption></figure>
 
 ### 4. Укажите цену сделки и сумму депозита
 
@@ -53,7 +53,7 @@ description: "Создание пула пары токена со стейбл�
 
 При ставке 0.01% страница размещает ликвидность только на стороне токена проекта: если токен проекта — token0, диапазон открывается выше текущей цены, если token1 — ниже. Перед вводом цены проверьте порядок токена проекта и базового токена, чтобы не открыть диапазон в обратную сторону.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Выбираем базовый токен, указываем адрес токена, цену и сумму депозита</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Выбираем базовый токен, указываем адрес токена, цену и сумму депозита</p></figcaption></figure>
 
 ### 5. Нажмите «Добавить в пул»
 
@@ -61,7 +61,7 @@ description: "Создание пула пары токена со стейбл�
 
 При первом использовании токена нужно дать одобрение маршрутизатору создания пула — кошелёк запросит подтверждение дважды: **одобрение** и **создание пула**. После успешной транзакции страница покажет «Пул создан» и хэш транзакции.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Пул создан: отображается хэш транзакции</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Пул создан: отображается хэш транзакции</p></figcaption></figure>
 
 ## Результат и важные замечания
 

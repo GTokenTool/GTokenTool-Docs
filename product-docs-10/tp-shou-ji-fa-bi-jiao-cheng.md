@@ -26,9 +26,9 @@ TP cüzdanını (veya OKX Web3 cüzdanını) açın, token çıkaracağınız a�
 
 «Keşfet» adres çubuğuna platformun resmi sitesini yazın: [www.gtokentool.com](https://www.gtokentool.com/), sayfa açıldıktan sonra «Cüzdanı bağla»ya dokunun.
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>GTokenTool resmi sitesini açın</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>GTokenTool resmi sitesini açın</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
 
 ### 3. Token oluşturma bölümüne girin
 

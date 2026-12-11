@@ -21,9 +21,9 @@ Uniswap هو DEX الأكثر استخدامًا على Ethereum. يتبع هذ�
 
 بعد فتحها اضغط أعلى اليمين لربط المحفظة.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>فتح Uniswap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>فتح Uniswap</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
 
 ### 2. اختر V2
 
@@ -41,7 +41,7 @@ V2 هو الإصدار الأقدم من Uniswap، وواجهته وخطواته
 
 اضغط «مراجعة»، وبعد التأكد اضغط «إنشاء»، ثم أكّد المعاملة في المحفظة.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>إدخال الكميات</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>إدخال الكميات</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
 

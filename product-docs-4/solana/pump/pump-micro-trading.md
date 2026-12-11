@@ -25,13 +25,13 @@ Abre [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokento
 
 El título es «Microvolumen». Pulsa **Connect**.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Página"><figcaption><p>Sin conectar: token, monederos, ajustes y registro vacío</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Página"><figcaption><p>Sin conectar: token, monederos, ajustes y registro vacío</p></figcaption></figure>
 
 ### 2. Elige el token y la plataforma
 
 En «01 Token» indica la dirección y confirma la plataforma (la captura usa **Pump**). El desplegable incluye Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora y Orca. Si el token ya salió de la curva, la página puede no continuar; elige la plataforma real.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Token"><figcaption><p>Indica el token y confirma la plataforma (ejemplo, Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Token"><figcaption><p>Indica el token y confirma la plataforma (ejemplo, Pump)</p></figcaption></figure>
 
 ### 3. Importa los monederos
 
@@ -41,7 +41,7 @@ En «02 Lista de monederos» pulsa «Importar monedero». Vacío avisa. La tabla
 No pegues claves en chats. Tras importar, refresca; si el saldo es menor que el importe más la reserva, el monedero puede omitirse.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Monederos"><figcaption><p>Importa los monederos para el volumen; vacío si no hay</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Monederos"><figcaption><p>Importa los monederos para el volumen; vacío si no hay</p></figcaption></figure>
 
 ### 4. Configura los parámetros
 
@@ -55,13 +55,13 @@ En «03 Ajustes» (con la tarea parada):
 
 Sin conectar, el botón es **Connect**; al conectar y marcar monederos, empieza. La comisión es **0,001 SOL por operación**. Para cambiar parámetros, detén y vuelve a empezar.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Ajustes"><figcaption><p>Importe, intervalo, orden, gas y rondas; 0,001 SOL por operación</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Ajustes"><figcaption><p>Importe, intervalo, orden, gas y rondas; 0,001 SOL por operación</p></figcaption></figure>
 
 ### 5. Consulta el registro
 
 El registro está en 0 sin ejecutar. Vacío indica que cada ejecución aparecerá con monedero, hora y hash.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Registro"><figcaption><p>Vacío al empezar; luego muestra hora, monedero y hash</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Registro"><figcaption><p>Vacío al empezar; luego muestra hora, monedero y hash</p></figcaption></figure>
 
 ## Resultado y avisos
 

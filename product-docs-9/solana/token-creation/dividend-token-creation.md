@@ -28,7 +28,7 @@ Willst du die Gebühr lieber selbst abheben, nimm [Token-2022 mit Transfergebüh
 
 Klicke auf „Wallet verbinden“, bestätige die Verbindung im Wallet und wähle als Netzwerk **Main** (Mainnet). Der Screenshot zeigt das Testnet – für echte Token bitte **Main** wählen.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
 
 ### 2. Modus wählen, Token-Daten und Gebühren eintragen
 
@@ -38,7 +38,7 @@ Wähle unter „Token-Modus“ zuerst „Holder-Dividende“ und fülle dann die
 Nach der Auswahl von „Holder-Dividende“ weist die Seite darauf hin: Dieser Token funktioniert nur auf der Raydium-V3-Börse, andere DApps unterstützen ihn nicht. Bitte nur mit Bedacht einsetzen.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>Basisdaten des Tokens eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>Basisdaten des Tokens eintragen</p></figcaption></figure>
 
 **Token-Name**: der vollständige Name (z. B. GTOKEN); Englisch, Chinesisch oder gemischt, maximal 32 Zeichen.
 
@@ -54,7 +54,7 @@ Nach der Auswahl von „Holder-Dividende“ weist die Seite darauf hin: Dieser T
 
 Danach die Gebühreneinstellungen:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Transfergebühr einstellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>Transfergebühr einstellen</p></figcaption></figure>
 
 **Transfergebühr**: der Anteil, der bei jeder Transaktion oder Übertragung einbehalten wird, in Prozent.
 
@@ -66,7 +66,7 @@ Danach die Gebühreneinstellungen:
 
 Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzufügen`“ ein und fülle die gewünschten Felder aus.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
 
 **Website**: Link zur Projektseite.
 
@@ -82,7 +82,7 @@ Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzuf
 Wenn dir die folgenden Funktionen nichts sagen, lass sie auf den Standardwerten und ändere nichts.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Erweiterte Einstellungen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>Erweiterte Einstellungen</p></figcaption></figure>
 
 **Rechte-Delegation**: überträgt die Token-Rechte an eine andere Adresse, die dann beliebig viele Token verbrennen oder übertragen kann.
 
@@ -94,7 +94,7 @@ Wenn dir die folgenden Funktionen nichts sagen, lass sie auf den Standardwerten 
 
 **Vanity-Contract**: Wenn dir das Aussehen der Contract-Adresse wichtig ist, generiere zuerst mit der Vanity-Funktion eine Adresse und erstelle den Token damit.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Vanity-Contract generieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>Vanity-Contract generieren</p></figcaption></figure>
 
 **Berechtigungen**: Hier entscheidest du, ob du beim Erstellen auf folgende Rechte verzichtest:
 
@@ -102,7 +102,7 @@ Wenn dir die folgenden Funktionen nichts sagen, lass sie auf den Standardwerten 
 * **Freeze-Recht aufgeben**: Danach kannst du Token in Holder-Wallets nicht mehr einfrieren.
 * **Mint-Recht aufgeben**: Danach können keine neuen Token mehr geprägt werden, das Gesamtangebot ist fix. Der Verzicht wirkt auf Investoren meist beruhigend.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Berechtigungen einstellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>Berechtigungen einstellen</p></figcaption></figure>
 
 ### 6. Auf „Confirm“ klicken und den Token erstellen
 

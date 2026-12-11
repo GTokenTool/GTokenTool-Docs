@@ -19,19 +19,19 @@ De bulkverzendingstool is bedoeld voor ontwikkelaars en projectteams die vaak en
 
 Open [bulk-airdrop](https://gtokentool.com/sendertoken?chainId=56), verbind je wallet en controleer het netwerk.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Wallet verbinden en netwerk controleren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Wallet verbinden en netwerk controleren</p></figcaption></figure>
 
 ### 2. Ontvangers en lijst invullen
 
 Laat je het tokenadres leeg, dan verstuur je de native coin; vul je een ERC-20-adres in, dan wordt eerst één keer goedkeuring gegeven voor het totaalbedrag. Adressen en bedragen kun je als CSV/TXT uploaden of direct plakken, één regel per adres.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Adressen en bedragen ingevuld; rechts zie je hoeveel regels geldig zijn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Adressen en bedragen ingevuld; rechts zie je hoeveel regels geldig zijn</p></figcaption></figure>
 
 ### 3. Servicekosten controleren en versturen
 
 Bij meer dan 200 adressen wordt er automatisch in batches gesplitst en worden de servicekosten per batch gerekend; controleer het bedrag, klik op versturen en bevestig elke batch in je wallet.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Servicekosten controleren en versturen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Servicekosten controleren en versturen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

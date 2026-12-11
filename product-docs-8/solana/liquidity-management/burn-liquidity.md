@@ -25,7 +25,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken
 
 Vérifiez la langue chinoise et le réseau **Solana Mainnet**, puis cliquez sur « Connect ».
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Formulaire de destruction de liquidité à l'état vide"><figcaption><p>Brûler la liquidité (non connecté / frais 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Formulaire de destruction de liquidité à l'état vide"><figcaption><p>Brûler la liquidité (non connecté / frais 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Renseigner le token et choisir le token de cotation et le type de pool
 

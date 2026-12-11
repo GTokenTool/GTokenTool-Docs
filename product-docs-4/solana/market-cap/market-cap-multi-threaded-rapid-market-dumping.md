@@ -30,7 +30,7 @@ No hay «precio objetivo», ni RaydiumV2, RaydiumV3 ni «tipo de pool».
 
 Intervalo 0–1 s, slippage 10 %, GAS «por defecto» 500.000. Avanzados cerrados: multihilo, varios tokens y rondas. La ayuda dice: «Las funciones opcionales están aquí, cerradas por defecto; si no las necesitas, no las toques».
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Bajada"><figcaption><p>Elige bajada; importe fijo 1000 por defecto y multihilo cerrado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Bajada"><figcaption><p>Elige bajada; importe fijo 1000 por defecto y multihilo cerrado</p></figcaption></figure>
 
 ### 3. Para varias transacciones a la vez, activa «multihilo»
 
@@ -38,13 +38,13 @@ Al abrirlo, avanzados muestra «1 activada». Aparecen «Multihilo (varias trans
 
 Si no necesitas varias a la vez, déjalo cerrado.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Multihilo"><figcaption><p>Multihilo activado: 4 a la vez, intervalo 3–4 s</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Multihilo"><figcaption><p>Multihilo activado: 4 a la vez, intervalo 3–4 s</p></figcaption></figure>
 
 ### 4. Pulsa «Iniciar» y mantén la página abierta
 
 En el registro pulsa «Iniciar» y, para parar, «Detener». Sin token, el precio puede ser $ NaN. A la derecha, «Comisión: 0,001 SOL». Mantén la página abierta.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL</p></figcaption></figure>
 
 ## Resultado y avisos
 

@@ -27,7 +27,7 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](https://so
 
 Elige **Solana Mainnet** y pulsa «Connect». Por defecto estás en «monedero actual».
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Alquiler"><figcaption><p>Cerrar cuentas y recuperar SOL (monedero actual)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Alquiler"><figcaption><p>Cerrar cuentas y recuperar SOL (monedero actual)</p></figcaption></figure>
 
 ### 2. Lee el aviso de seguridad y filtra
 
@@ -38,7 +38,7 @@ Abre «Aviso de seguridad, léelo primero»:
 3. El importe recuperado viene del cierre de la cuenta, no de la cantidad de tokens (1 o 100.000 dan el mismo alquiler).
 4. El importe estimado puede diferir un poco; manda el resultado.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Aviso"><figcaption><p>Aviso de seguridad</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Aviso"><figcaption><p>Aviso de seguridad</p></figcaption></figure>
 
 Filtra «todas / vacías» y marca «seleccionar todo» o una a una. Puedes activar «recuperar cuentas vacías» para cerrarlas también.
 
@@ -46,7 +46,7 @@ Filtra «todas / vacías» y marca «seleccionar todo» o una a una. Puedes acti
 
 Revisa «recuperación estimada» y el número de cuentas y lanza la recuperación; confirma en el monedero. La línea de coste indica 5 %.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Lista"><figcaption><p>Lista y «recuperar cuentas vacías»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Lista"><figcaption><p>Lista y «recuperar cuentas vacías»</p></figcaption></figure>
 
 {% hint style="danger" %}
 Quemar una cuenta no vacía es irreversible. Comprueba otra vez que no hay tokens ni NFT de valor.
@@ -56,7 +56,7 @@ Quemar una cuenta no vacía es irreversible. Comprueba otra vez que no hay token
 
 Cambia a «importar varios monederos» (la URL pasa a `rentRecovery?mode=batch`); el flujo está en el tutorial en lote. También puedes entrar por [la entrada en lote](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery), que redirige a la misma página en modo lote.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Lote"><figcaption><p>Modo «importar varios monederos» de la misma página</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Lote"><figcaption><p>Modo «importar varios monederos» de la misma página</p></figcaption></figure>
 
 ## Resultado y avisos
 

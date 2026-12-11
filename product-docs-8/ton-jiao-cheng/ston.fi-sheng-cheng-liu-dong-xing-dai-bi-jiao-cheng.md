@@ -22,13 +22,13 @@ Ce tutoriel suit l’ordre « connecter le portefeuille → choisir le token →
 
 Ouvrez le site officiel de STON.fi : [https://app.ston.fi/pools](https://app.ston.fi/pools) , puis cliquez sur `Connect Wallet` en haut à droite pour connecter le portefeuille.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Une liste de portefeuilles s’affiche : choisissez Tonkeeper (ou l’extension que vous avez installée), une fenêtre s’ouvre, puis cliquez pour connecter le portefeuille.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ Une liste de portefeuilles s’affiche : choisissez Tonkeeper (ou l’extension 
 
 Cliquez sur `Add liquidity` et choisissez le token à ajouter au pool.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Saisissez l’adresse du contrat du token et déterminez la quantité à ajouter.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Confirmer la transaction
 

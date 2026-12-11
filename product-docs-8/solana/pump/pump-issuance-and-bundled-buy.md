@@ -26,7 +26,7 @@ Ouvrez : [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.c
 
 Le titre de la page est « Pump : lancement et achat ». Cliquez sur **Connect** en haut à droite pour connecter le portefeuille et vérifiez que le réseau est **Solana Mainnet**. Le sélecteur de langue affiche « Chinois ».
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Page Pump : lancement et achat, non connectée"><figcaption><p>Page avant connexion : informations du token, icône, options, paramètres d’achat des autres portefeuilles, contrat du token et zone d’émission ; le bouton d’émission affiche Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Page Pump : lancement et achat, non connectée"><figcaption><p>Page avant connexion : informations du token, icône, options, paramètres d’achat des autres portefeuilles, contrat du token et zone d’émission ; le bouton d’émission affiche Connect</p></figcaption></figure>
 
 ### 2. Renseigner les informations du token et choisir la devise de levée
 
@@ -38,13 +38,13 @@ Dans « Informations du token », renseignez :
 * **Description**
 * **Devise de levée** : SOL ou USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Champs d’information du token"><figcaption><p>Renseigner le nom complet, le symbole, la quantité d’achat et choisir la devise de levée SOL ou USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Champs d’information du token"><figcaption><p>Renseigner le nom complet, le symbole, la quantité d’achat et choisir la devise de levée SOL ou USDC</p></figcaption></figure>
 
 ### 3. Importer l’icône du token
 
 Dans « Icône du token », glissez-déposez ou cliquez pour importer le logo. Taille conseillée : 256×256 pixels ; formats png, jpg, jpeg et gif. Si l’import échoue, essayez de changer de réseau.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Zone d’import de l’icône, état vide"><figcaption><p>Zone d’import de l’icône : glisser-déposer ou cliquer, 256×256 recommandé</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Zone d’import de l’icône, état vide"><figcaption><p>Zone d’import de l’icône : glisser-déposer ou cliquer, 256×256 recommandé</p></figcaption></figure>
 
 ### 4. Activer les options selon vos besoins
 
@@ -57,9 +57,9 @@ Dans « Options », les interrupteurs suivants sont disponibles (désactivés pa
 
 Pour une première utilisation, laissez les trois dernières désactivées et familiarisez-vous avec les frais et les exigences de premier achat avant de les activer. Une fois « Ajouter des liens » activé, vous pouvez renseigner le site officiel, Telegram, Twitter et les autres champs.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Options, tous les interrupteurs désactivés"><figcaption><p>Options : ajouter des liens, mode chaos, récompenses pour les détenteurs, lancer et acheter après migration</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Options, tous les interrupteurs désactivés"><figcaption><p>Options : ajouter des liens, mode chaos, récompenses pour les détenteurs, lancer et acheter après migration</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Champs vides après ouverture de « Ajouter des liens »"><figcaption><p>Après activation d’« Ajouter des liens » : site officiel, Telegram et Twitter (facultatifs)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Champs vides après ouverture de « Ajouter des liens »"><figcaption><p>Après activation d’« Ajouter des liens » : site officiel, Telegram et Twitter (facultatifs)</p></figcaption></figure>
 
 ### 5. (Facultatif) Importer des comptes secondaires pour acheter en priorité
 
@@ -69,7 +69,7 @@ Dans « Paramètres d’achat des autres portefeuilles », activez « Importer d
 Les clés privées importées servent uniquement à signer localement dans le navigateur. Ne transmettez jamais une clé privée à quiconque et ne l’exposez pas dans une capture de tutoriel ou un chat. Le montant d’achat de chaque portefeuille importé ne doit pas vider son solde : gardez de la marge pour les frais de réseau.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Interrupteur d’import de comptes secondaires désactivé"><figcaption><p>Zone de paramètres quand « Importer des comptes secondaires pour acheter en priorité » est désactivée ; activez-la si besoin et importez en suivant la page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Interrupteur d’import de comptes secondaires désactivé"><figcaption><p>Zone de paramètres quand « Importer des comptes secondaires pour acheter en priorité » est désactivée ; activez-la si besoin et importez en suivant la page</p></figcaption></figure>
 
 ### 6. Vérifier les frais et l’option de contrat, puis créer après connexion
 
@@ -79,7 +79,7 @@ Sans connexion, le bouton d’émission affiche **Connect**. Une fois le portefe
 
 La limite d’adresses du guide de la même page peut différer du « 12 adresses maximum » du formulaire : fiez-vous au texte réellement affiché avant l’envoi.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Frais de la zone d’émission et guide de la page"><figcaption><p>Frais indiqués dans la zone d’émission et limites d’adresses et frais de service du guide « Comment acheter en groupé (bundled buy) sur pump.fun » de la même page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Frais de la zone d’émission et guide de la page"><figcaption><p>Frais indiqués dans la zone d’émission et limites d’adresses et frais de service du guide « Comment acheter en groupé (bundled buy) sur pump.fun » de la même page</p></figcaption></figure>
 
 ## Résultat et points importants
 

@@ -24,9 +24,9 @@ Abre [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.c
 
 Cuando conectes, tu dirección aparecerá arriba a la derecha.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>Página de crear stable pool V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>Página de crear stable pool V3</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Conecta el monedero: elige uno de navegador y cambia a BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Conecta el monedero: elige uno de navegador y cambia a BNB Chain</p></figcaption></figure>
 
 ### 2. Elige la moneda base
 
@@ -34,7 +34,7 @@ Cuando conectes, tu dirección aparecerá arriba a la derecha.
 
 La moneda base es la stablecoin del otro lado del pool; los precios se calculan en esa moneda.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Elige exchange y moneda base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Elige exchange y moneda base</p></figcaption></figure>
 
 ### 3. Introduce la dirección del token del proyecto
 
@@ -44,7 +44,7 @@ Escribe la dirección del contrato en «Dirección del token». Cuando la lea, d
 El stable pool solo admite tokens estándar. Los tokens con impuesto, descuento por transferencia u otros mecanismos deben crear un pool de liquidez V2, no un stable pool.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Introduce la dirección del token y comprueba símbolo, decimales y saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Introduce la dirección del token y comprueba símbolo, decimales y saldo</p></figcaption></figure>
 
 ### 4. Rellena el precio y la cantidad
 
@@ -53,7 +53,7 @@ El stable pool solo admite tokens estándar. Los tokens con impuesto, descuento 
 
 Con la comisión del 0,01%, la página coloca la liquidez solo en el lado del token del proyecto: si el token es token0, el rango se abre por encima del precio actual; si es token1, por debajo. Antes de rellenar, comprueba el orden de los tokens para no invertir el rango.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Elige moneda base, introduce la dirección, el precio y la cantidad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Elige moneda base, introduce la dirección, el precio y la cantidad</p></figcaption></figure>
 
 ### 5. Pulsa «Añadir pool ahora»
 
@@ -61,7 +61,7 @@ Comprueba «Comisión: 0,02 BNB» y la cantidad, y pulsa «Añadir pool ahora».
 
 La primera vez con este token hay que autorizar la ruta de creación; el monedero pedirá dos confirmaciones: **autorización** y **creación del pool**. Cuando la transacción termine, la página muestra «Pool creado» y el hash.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Pool creado: se muestra el hash de la transacción</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Pool creado: se muestra el hash de la transacción</p></figcaption></figure>
 
 ## Resultado y avisos
 

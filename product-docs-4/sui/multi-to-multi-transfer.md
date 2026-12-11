@@ -27,7 +27,7 @@ Muchos a muchos: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyT
 
 Confirma que la red es «Mainnet»; también puedes cambiar desde «Este módulo». La página va en tres pasos: «preparar → confirmar → enviar en lote».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Elige el token y el modo de importe
 
@@ -42,9 +42,9 @@ Confirma que la red es «Mainnet»; también puedes cambiar desde «Este módulo
 * **Monederos emisores (claves privadas)**: una por línea o sube un archivo; solo Sui Ed25519;
 * **Direcciones de destino**: una por línea o sube un archivo; se eliminan duplicados.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Ajustes"><figcaption><p>Modo de importe, emisores y destinos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Ajustes"><figcaption><p>Modo de importe, emisores y destinos</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Cantidades"><figcaption><p>Cantidad por destino, consulta de saldos y mapa de envíos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Cantidades"><figcaption><p>Cantidad por destino, consulta de saldos y mapa de envíos</p></figcaption></figure>
 
 ### 4. Indica la cantidad por destino
 

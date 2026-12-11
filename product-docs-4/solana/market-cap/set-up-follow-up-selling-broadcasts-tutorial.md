@@ -37,7 +37,7 @@ Abre [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokento
 
 Debajo de «Reglas de venta» está «Notificaciones e infraestructura». Es opcional: si no lo rellenas, el seguimiento funciona igual. La página de seguimiento tiene «Notificación de Telegram» activada por defecto. Pega el ID en «ID del grupo», cuyo marcador es «Introduce el ID de tu grupo de Telegram».
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notificación de Telegram e ID del grupo"><figcaption><p>Pega el ID del grupo en «ID del grupo»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notificación de Telegram e ID del grupo"><figcaption><p>Pega el ID del grupo en «ID del grupo»</p></figcaption></figure>
 
 Después, inicia el seguimiento y deja la página abierta. Si está bien configurado, el grupo recibirá mensajes de venta. La imagen es un formato antiguo, solo para ver la estructura.
 

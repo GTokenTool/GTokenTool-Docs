@@ -23,7 +23,7 @@ Open de pagina van de copy-sellbot: [https://sol.gtokentool.com/zh-CN/market/fol
 
 Klik rechtsboven op **Connect** om je wallet te verbinden en controleer dat het netwerk **Solana Mainnet** is.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Copy-sellpagina met rechtsboven Connect en Solana Mainnet"><figcaption><p>Open de copy-sellpagina, verbind je wallet en controleer dat het netwerk Solana Mainnet is</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Copy-sellpagina met rechtsboven Connect en Solana Mainnet"><figcaption><p>Open de copy-sellpagina, verbind je wallet en controleer dat het netwerk Solana Mainnet is</p></figcaption></figure>
 
 ### 2. Kies de monitoringsmodus en voeg tokens toe
 
@@ -31,11 +31,11 @@ Kies onder «Tokens volgen» een modus. Standaard staat «Veel-op-veel-monitorin
 
 Zolang er nog geen tokens zijn, meldt de lijst: «Nog geen tokens. Voeg een tokenadres toe om de eerste monitoringtaak te maken.»
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Tokens volgen: één-op-veel en veel-op-veel, lege lijst"><figcaption><p>Kies «Eén-op-veel-monitoring» of «Veel-op-veel-monitoring» en voeg daarna tokens toe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Tokens volgen: één-op-veel en veel-op-veel, lege lijst"><figcaption><p>Kies «Eén-op-veel-monitoring» of «Veel-op-veel-monitoring» en voeg daarna tokens toe</p></figcaption></figure>
 
 Klik op «+ Token toevoegen» en vul in het venster «Tokenmonitoring toevoegen» de adressen in volgens «Voer een tokenadres in, één per regel». Onderaan het venster zie je het aantal adressen na ontdubbeling. Je kunt op «Wissen» klikken en opnieuw beginnen, of op «Bevestigen» klikken om toe te voegen.
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Venster Tokenmonitoring toevoegen"><figcaption><p>Voer een tokenadres in, één per regel, en bevestig</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Venster Tokenmonitoring toevoegen"><figcaption><p>Voer een tokenadres in, één per regel, en bevestig</p></figcaption></figure>
 
 ### 3. Stel de verkoopregels in
 
@@ -43,13 +43,13 @@ In «Verkoopregels» is de liquiditeitspool-route op dit moment RAYDIUM CLMM, me
 
 «Filteren op koopordergrootte» en «Volledige positie verkopen en daarna blijven volgen» kun je naar wens aanzetten. Zet je «Filteren op koopordergrootte» aan, dan kun je «Minimaal USDC-bedrag» en «Minimaal aantal tokens» invullen; leeg laten betekent geen limiet. Zet je «Volledige positie verkopen en daarna blijven volgen» aan, dan kun je een «USDC-drempel» invullen: bij het bereiken van die drempel verkoopt de bot eerst de hele positie in één keer en volgt daarna de volgende kooporders. Zonder filter volgt de bot elke opgevangen kooporder.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Verkoopregels: RAYDIUM CLMM, basistoken USDC"><figcaption><p>Verkoopregels: liquiditeitspool-route RAYDIUM CLMM, basistoken USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Verkoopregels: RAYDIUM CLMM, basistoken USDC"><figcaption><p>Verkoopregels: liquiditeitspool-route RAYDIUM CLMM, basistoken USDC</p></figcaption></figure>
 
 ### 4. Telegram-meldingen instellen (optioneel)
 
 «Meldingen en infrastructuur» is optioneel: zonder invulling werkt de monitoring gewoon. Op de copy-sellpagina staat «Telegram-meldingen» standaard aan. Vul bij «Groeps-ID» je Telegram-groeps-ID in; de placeholder is «Voer je Telegram-groeps-ID in». Hoe je het groeps-ID opvraagt en de meldingsbot uitnodigt, staat in [Copy-sellmeldingen instellen](set-up-follow-up-selling-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram-meldingen en groeps-ID"><figcaption><p>Op de copy-sellpagina staan Telegram-meldingen standaard aan; vul bij «Groeps-ID» je groeps-ID in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram-meldingen en groeps-ID"><figcaption><p>Op de copy-sellpagina staan Telegram-meldingen standaard aan; vul bij «Groeps-ID» je groeps-ID in</p></figcaption></figure>
 
 ### 5. Uitvoerende wallets importeren
 
@@ -59,7 +59,7 @@ Klik voor elk gebruik op «Wallets verversen» om de nieuwste saldi te zien. Pla
 
 In de één-op-veel-modus volgt één wallet alle gekozen tokens. In de veel-op-veel-modus hoort wallet 1 bij token 1; volgens de veelgestelde vragen op de pagina moet het aantal aangevinkte wallets gelijk zijn aan het aantal gekozen tokens, en de gebruiksaanwijzing voegt toe dat het aantal aangevinkte wallets niet groter mag zijn dan het aantal gekozen tokens.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Lege staat van uitvoerende wallets"><figcaption><p>Importeer de uitvoerende wallets. Zolang er niets is geïmporteerd, is de lijst leeg</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Lege staat van uitvoerende wallets"><figcaption><p>Importeer de uitvoerende wallets. Zolang er niets is geïmporteerd, is de lijst leeg</p></figcaption></figure>
 
 ### 6. Loop de controle voor het starten na en klik op «Niet-gevolgde tokens starten»
 
@@ -67,13 +67,13 @@ Bekijk onder «Monitoring starten» de «Controle voor het starten». Zolang er 
 
 Zolang tokens en wallets niet klaar zijn, is «Niet-gevolgde tokens starten» niet beschikbaar.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Controle voor het starten, Niet-gevolgde tokens starten, Selectie stoppen"><figcaption><p>Loop de controle voor het starten na en klik op «Niet-gevolgde tokens starten»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Controle voor het starten, Niet-gevolgde tokens starten, Selectie stoppen"><figcaption><p>Loop de controle voor het starten na en klik op «Niet-gevolgde tokens starten»</p></figcaption></figure>
 
 ### 7. Laat de pagina open staan en bekijk het uitvoeringslog
 
 Laat de pagina open staan zodra de bot draait. Zolang er niets gebeurt, staat in het uitvoeringslog: «Nog geen gebeurtenissen. Zodra de monitoring draait, verschijnen hier de opgevangen kooporders, verkoopresultaten en transactielinks.» Met «Log wissen» ruim je de geschiedenis op. Onder het log staan «Verkoopkosten · 5%» en «Lokale sessie · geen bewaring van privésleutels».
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Leeg uitvoeringslog met onderaan 5% verkoopkosten"><figcaption><p>Uitvoeringslog. Onderaan staan 5% verkoopkosten, een lokale sessie en geen bewaring van privésleutels</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Leeg uitvoeringslog met onderaan 5% verkoopkosten"><figcaption><p>Uitvoeringslog. Onderaan staan 5% verkoopkosten, een lokale sessie en geen bewaring van privésleutels</p></figcaption></figure>
 
 Heb je Telegram-meldingen ingesteld, dan verschijnen er ook verkoopberichten in de groep. De afbeelding hieronder dient alleen om het berichtformaat te vergelijken en is niet het resultaat van deze sessie.
 

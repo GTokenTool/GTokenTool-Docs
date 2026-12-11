@@ -38,7 +38,7 @@ Tempel alamat token ERC-20 Anda di "Alamat token", lalu klik `Baca base pool / r
 * Jika koin base pool tidak tercatat, halaman akan meminta Anda memilih koin base pool dan rute sendiri.
 * Pasangan trading yang sudah ada akan langsung menampilkan alamat pasangan; jika belum ada, pool dibuat sesuai rasio saat menambah.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Tambah likuiditas V2: alamat token, rute, jumlah kedua sisi, dan biaya platform</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Tambah likuiditas V2: alamat token, rute, jumlah kedua sisi, dan biaya platform</p></figcaption></figure>
 
 ### 3. Pilih koin base pool, isi jumlah dan slippage
 
@@ -62,7 +62,7 @@ Beralih ke tab "Tarik likuiditas":
 
 Sisi koin native akan diurai oleh rute menjadi BNB dan dikembalikan ke Anda.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Tarik likuiditas V2: setelah LP dibaca, kedua aset diambil sesuai rasio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Tarik likuiditas V2: setelah LP dibaca, kedua aset diambil sesuai rasio</p></figcaption></figure>
 
 ## Hasil dan catatan
 

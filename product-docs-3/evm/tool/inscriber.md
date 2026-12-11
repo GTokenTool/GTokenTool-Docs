@@ -18,7 +18,7 @@ Inscribe tidak memanggil kontrak mint; ia menempatkan sepotong teks UTF-8 atau d
 
 Di kanan atas kartu "Data inscription" beralih antara `Mode teks` / `Heksadesimal`; di `Templat inscription` pilih "Teks umum · Raw", "Templat BSC-20 Mint", atau "JSON kustom", klik `Isi templat` untuk menulis ke kotak konten, lalu ubah sesuai kebutuhan. Di bawah kotak input tampil jumlah byte real-time, misalnya `59 bytes · batas satu entri 64 KB`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Isi templat atau tulis manual; jumlah byte tampil di bawah</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Isi templat atau tulis manual; jumlah byte tampil di bawah</p></figcaption></figure>
 
 Halaman mengodekan apa adanya dalam UTF-8, tidak mengubah urutan JSON, dan tidak menambahkan karakter otomatis — konten on-chain sama persis dengan yang terlihat.
 
@@ -26,7 +26,7 @@ Halaman mengodekan apa adanya dalam UTF-8, tidak mengubah urutan JSON, dan tidak
 
 "Pratinjau transaksi" di kanan mencantumkan semua info penting sebelum tanda tangan: dompet pengirim, alamat penerima (dompet sendiri), nominal `0 BNB`, saldo dompet, perkiraan gas dan pemakaian gas, serta Calldata akhir dan hash konten.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Periksa calldata akhir dan perkiraan gas sebelum tanda tangan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Periksa calldata akhir dan perkiraan gas sebelum tanda tangan</p></figcaption></figure>
 
 Klik `Salin` di kanan atas Calldata untuk menyimpan arsip; hash konten harus sama dengan data yang Anda verifikasi di tempat lain.
 
@@ -34,13 +34,13 @@ Klik `Salin` di kanan atas Calldata untuk menyimpan arsip; hash konten harus sam
 
 Di "Pengaturan lanjutan" Anda bisa mengisi `Gas Price (Gwei)` (kosong = otomatis), `Gas Limit` (kosong = estimasi otomatis), `Jumlah eksekusi` (1–50 per dompet), delay minimum/maksimum (detik); mode massal juga bisa memilih `Jumlah dompet paralel` (1–5, default 1 = berurutan).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Pengaturan lanjutan: gas, jumlah eksekusi, delay, dan paralel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Pengaturan lanjutan: gas, jumlah eksekusi, delay, dan paralel</p></figcaption></figure>
 
 ### 4. Periksa dan inscribe
 
 Klik `Periksa dan inscribe`; muncul jendela "Konfirmasi transaksi inscription": dompet, chain, alamat penerima, nominal, ukuran data, dan data lengkap yang akan ditulis semuanya ada di sini. Setelah yakin, klik `Tanda tangan dan kirim` dan konfirmasi di dompet.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>Jendela konfirmasi mencantumkan dompet, chain, ukuran data, dan konten lengkap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>Jendela konfirmasi mencantumkan dompet, chain, ukuran data, dan konten lengkap</p></figcaption></figure>
 
 ## Hasil dan catatan
 

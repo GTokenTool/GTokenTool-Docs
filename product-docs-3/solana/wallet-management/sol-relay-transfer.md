@@ -23,7 +23,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](
 
 Dompet pembayar bisa "Dompet" atau "Private key". Setelah terhubung atau impor, klik "Refresh".
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Sumber pembayaran"><figcaption><p>Sumber pembayaran: dompet atau private key; jalur transfer di kanan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Sumber pembayaran"><figcaption><p>Sumber pembayaran: dompet atau private key; jalur transfer di kanan</p></figcaption></figure>
 
 ### 2. Isi jumlah, jumlah lompatan, dan alamat penerima akhir
 
@@ -33,13 +33,13 @@ Dompet pembayar bisa "Dompet" atau "Private key". Setelah terhubung atau impor, 
 
 Di bawah tampil perkiraan gas terpakai, perkiraan biaya layanan, dan perkiraan jumlah diterima. Pastikan jumlah diterima cukup (terlalu kecil bisa gagal).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Parameter transfer"><figcaption><p>Jumlah transfer, dompet penerima akhir, dan jumlah transfer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Parameter transfer"><figcaption><p>Jumlah transfer, dompet penerima akhir, dan jumlah transfer</p></figcaption></figure>
 
 ### 3. Atur tip Jito dan rollback transaksi (opsional)
 
 Tip bribe bisa default 0,0001, cepat 0,0003, sangat cepat 0,0008, atau kustom. "Rollback transaksi" default mati; jika dinyalakan, gagal tidak dikenakan gas tetapi perlu tip bundling Jito lebih tinggi (halaman menyebut pengukuran sekitar 0,0008 SOL atau lebih); umumnya disarankan tidak menyalakan.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Pengaturan lanjutan"><figcaption><p>Rollback transaksi dan tip bribe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Pengaturan lanjutan"><figcaption><p>Rollback transaksi dan tip bribe</p></figcaption></figure>
 
 ### 4. Buat dompet relay dan wajib simpan seed phrase
 
@@ -49,15 +49,15 @@ Klik "Buat dompet relay". Alat membuat jalur relay secara **lokal**.
 Setelah dibuat, segera unduh/simpan offline seed phrase dompet relay. Seed phrase setara private key. Jika belum disimpan lalu transfer berjalan dan terputus, dana bisa tertahan di alamat relay dan sulit dipulihkan. Anda juga bisa memakai "Punya seed phrase? Pulihkan tugas" untuk melanjutkan setelah terputus.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Buat dompet relay"><figcaption><p>Buat dompet relay; juga bisa memakai "Pulihkan tugas" untuk melanjutkan transfer yang terputus</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Buat dompet relay"><figcaption><p>Buat dompet relay; juga bisa memakai "Pulihkan tugas" untuk melanjutkan transfer yang terputus</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Pulihkan tugas yang terputus"><figcaption><p>Pulihkan tugas terputus: tempel 12/24 kata</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Pulihkan tugas yang terputus"><figcaption><p>Pulihkan tugas terputus: tempel 12/24 kata</p></figcaption></figure>
 
 ### 5. Konfirmasi jalur dan mulai transfer
 
 Skema jalur: titik awal → N alamat relay → titik akhir. Pastikan lagi seed phrase sudah disimpan dan alamat penerima benar, lalu mulai transfer dan tanda tangani di dompet. Baris biaya: **0,0001 SOL / alamat**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Jalur transfer dan perkiraan biaya"><figcaption><p>Jalur transfer dan perkiraan biaya</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Jalur transfer dan perkiraan biaya"><figcaption><p>Jalur transfer dan perkiraan biaya</p></figcaption></figure>
 
 {% hint style="info" %}
 Alat ini berjalan lokal. Simpan seed phrase relay secara offline; platform tidak menyimpannya untuk Anda.

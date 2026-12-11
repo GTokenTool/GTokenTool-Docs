@@ -28,19 +28,19 @@ description: "بوت إدارة القيمة السوقية على سلسلة Su
 
 بعد الدخول إلى الصفحة تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة»، ويُفضّل استخدام Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. اختر زوج العملات
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="زوج العملات"><figcaption><p>زوج العملات: العملة الأساسية والعملة المستهدفة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="زوج العملات"><figcaption><p>زوج العملات: العملة الأساسية والعملة المستهدفة</p></figcaption></figure>
 
 **العملة الأساسية (عملة القيمة):** اضغط منطقة العملة الأساسية واختر من النافذة SUI أو USDC أو USDT:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="اختيار العملة الأساسية"><figcaption><p>العملة الأساسية: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="اختيار العملة الأساسية"><figcaption><p>العملة الأساسية: SUI / USDC / USDT</p></figcaption></figure>
 
 **العملة المستهدفة:** اضغط منطقة العملة المستهدفة وأدخل نوع عملة Sui الكامل (الصيغة `0x…::module::SYMBOL`، مثل `0x0eab…369c::echo::ECHO`) في النافذة ثم ابحث واختر. ولا بد من ربط المحفظة أولًا للبحث عن العملات على السلسلة.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="اختيار العملة المستهدفة"><figcaption><p>العملة المستهدفة: أدخل نوع العملة الكامل ثم ابحث</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="اختيار العملة المستهدفة"><figcaption><p>العملة المستهدفة: أدخل نوع العملة الكامل ثم ابحث</p></figcaption></figure>
 
 ### 3. اختر الوضع واضبط المعاملات
 
@@ -48,9 +48,9 @@ description: "بوت إدارة القيمة السوقية على سلسلة Su
 * **بيع (دفع السعر للهبوط):** يجب أن يكون السعر المستهدف أقل من السعر الحالي؛ والمبلغ هو كمية العملات المراد بيعها.
 * **توليد حجم التداول:** شراء وبيع عشوائي، مع إمكانية ضبط احتمال الشراء/البيع والمبالغ والحد الأدنى.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="معاملات وضع البيع"><figcaption><p>معاملات وضع البيع (دفع السعر للهبوط)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="معاملات وضع البيع"><figcaption><p>معاملات وضع البيع (دفع السعر للهبوط)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="معاملات وضع توليد حجم التداول"><figcaption><p>معاملات وضع توليد حجم التداول</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="معاملات وضع توليد حجم التداول"><figcaption><p>معاملات وضع توليد حجم التداول</p></figcaption></figure>
 
 شرح معاملات التنفيذ:
 
@@ -68,13 +68,13 @@ description: "بوت إدارة القيمة السوقية على سلسلة Su
 * بعد الاستيراد يمكن «تحديث المحافظ» لتحديث الأرصدة و«حذف الكل» للتفريغ؛
 * لا تشارك في التداول إلا المحافظ المحددة.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="محافظ البوت"><figcaption><p>محافظ البوت: استورد المحافظ وحدد المشاركة في التداول</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="محافظ البوت"><figcaption><p>محافظ البوت: استورد المحافظ وحدد المشاركة في التداول</p></figcaption></figure>
 
 ### 5. ابدأ التشغيل
 
 عُد إلى تبويب «بوت القيمة السوقية»، وحدد المحافظ ثم اضغط «بدء»، ليظهر سجل التشغيل مباشرة؛ واضغط «إيقاف» عند الحاجة. ويُحفظ سجل تشغيل لكل جلسة.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="سجل التشغيل"><figcaption><p>سجل التشغيل: بدء / إيقاف والسجل والسعر الحالي</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="سجل التشغيل"><figcaption><p>سجل التشغيل: بدء / إيقاف والسجل والسعر الحالي</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

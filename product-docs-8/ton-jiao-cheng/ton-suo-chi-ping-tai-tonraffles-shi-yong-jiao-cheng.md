@@ -10,13 +10,13 @@ description: "Ton Raffles est le premier et le plus grand écosystème Grow Comm
 
 Rendez-vous sur le site officiel de Tonraffles : [https://tonraffles.app/lock](https://tonraffles.app/lock) , puis cliquez sur `Connect Wallet` en haut à droite pour connecter votre portefeuille.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Une page de sélection du portefeuille s’affiche : si vous avez installé Tonkeeper, choisissez Tonkeeper ; sinon, choisissez l’extension que vous utilisez.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Une fois le portefeuille connecté, votre adresse apparaît en haut à droite.
 
@@ -26,11 +26,11 @@ Une fois le portefeuille connecté, votre adresse apparaît en haut à droite.
 
 Cliquez sur `Add lock` au milieu de la page.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Renseigner les informations de verrouillage
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address :** l’adresse du contrat concerné par le verrouillage, token ou LP.
 

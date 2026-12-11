@@ -23,7 +23,7 @@ Die Servicegebühr beträgt **0,0001 SOL pro Zwischenadresse**. Dazu kommen eine
 
 Für das Zahler-Wallet stehen „Wallet“ oder „Privater Schlüssel“ zur Wahl. Nach Verbinden oder Import klickst du auf „Aktualisieren“.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Zahlungsquelle"><figcaption><p>Zahlungsquelle: Wallet oder privater Schlüssel; rechts der Übertragungsweg</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Zahlungsquelle"><figcaption><p>Zahlungsquelle: Wallet oder privater Schlüssel; rechts der Übertragungsweg</p></figcaption></figure>
 
 ### 2. Betrag, Anzahl der Sprünge und Endadresse eintragen
 
@@ -33,13 +33,13 @@ Für das Zahler-Wallet stehen „Wallet“ oder „Privater Schlüssel“ zur Wa
 
 Darunter zeigt die Seite geschätzten GAS-Verlust, geschätzte Servicegebühr und geschätzten ankommenden Betrag. Achte darauf, dass genug ankommt (zu kleine Beträge können scheitern).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Übertragungsparameter"><figcaption><p>Betrag, endgültige Empfangs-Wallet und Anzahl der Überweisungen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Übertragungsparameter"><figcaption><p>Betrag, endgültige Empfangs-Wallet und Anzahl der Überweisungen</p></figcaption></figure>
 
 ### 3. Jito-Trinkgeld und Transaktions-Rollback festlegen (optional)
 
 Für das Bribe-Trinkgeld stehen Standard 0,0001, schnell 0,0003, sehr schnell 0,0008 oder ein eigener Wert zur Wahl. „Transaktions-Rollback“ ist standardmäßig aus; aktiviert kostet ein Fehlschlag kein Gas, verlangt aber ein höheres Jito-Bundle-Trinkgeld (laut Seite praktisch ab etwa 0,0008 SOL). In der Regel besser ausgeschaltet lassen.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Erweiterte Einstellungen"><figcaption><p>Transaktions-Rollback und Bribe-Trinkgeld</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Erweiterte Einstellungen"><figcaption><p>Transaktions-Rollback und Bribe-Trinkgeld</p></figcaption></figure>
 
 ### 4. Zwischen-Wallets erzeugen und Seed-Phrase unbedingt sichern
 
@@ -49,15 +49,15 @@ Klicke auf „Zwischen-Wallets erzeugen“. Das Tool erzeugt den Zwischenweg **l
 Lade die Seed-Phrase der Zwischen-Wallets sofort herunter bzw. sichere sie offline. Die Seed-Phrase entspricht dem privaten Schlüssel. Wer ohne Sicherung weitermacht, riskiert bei einer Unterbrechung, dass SOL auf Zwischenadressen festsitzen und kaum zurückzuholen sind. Alternativ setzt du mit „Schon eine Seed-Phrase? Aufgabe wiederherstellen“ nach einer Unterbrechung fort.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Zwischen-Wallets erzeugen"><figcaption><p>Zwischen-Wallets erzeugen; mit „Aufgabe wiederherstellen“ lässt sich eine unterbrochene Übertragung fortsetzen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Zwischen-Wallets erzeugen"><figcaption><p>Zwischen-Wallets erzeugen; mit „Aufgabe wiederherstellen“ lässt sich eine unterbrochene Übertragung fortsetzen</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Unterbrochene Aufgabe wiederherstellen"><figcaption><p>Unterbrochene Aufgabe wiederherstellen: 12/24 Wörter einfügen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Unterbrochene Aufgabe wiederherstellen"><figcaption><p>Unterbrochene Aufgabe wiederherstellen: 12/24 Wörter einfügen</p></figcaption></figure>
 
 ### 5. Weg prüfen und Übertragung starten
 
 Der Weg sieht so aus: Start → N Zwischenadressen → Ziel. Wenn die Seed-Phrase gesichert und die Empfangsadresse geprüft ist, starte die Übertragung und signiere in der Wallet. Gebührenzeile: **0,0001 SOL pro Adresse**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Übertragungsweg und Gebührenschätzung"><figcaption><p>Übertragungsweg und Gebührenschätzung</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Übertragungsweg und Gebührenschätzung"><figcaption><p>Übertragungsweg und Gebührenschätzung</p></figcaption></figure>
 
 {% hint style="info" %}
 Dieses Tool läuft lokal. Bewahre die Seed-Phrase der Zwischen-Wallets offline auf; die Plattform verwahrt sie nicht für dich.

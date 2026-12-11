@@ -23,7 +23,7 @@ Ouvrez la page : [https://tron.gtokentool.com/createToken](https://tron.gtokento
 
 Vérifiez d’abord que le réseau sélectionné en haut à droite est « Mainnet », cliquez sur « Connecter le portefeuille », puis choisissez TronLink dans la fenêtre du portefeuille et autorisez la connexion. En haut de la page, la section « Énergie » affiche l’énergie et la bande passante de l’adresse courante : inutile de staker à l’avance, le complément manquant est loué automatiquement au prix du marché lorsque vous cliquez sur « Commencer la création ».
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Connecter le portefeuille"><figcaption><p>Vérifiez le réseau en haut à droite et connectez le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Connecter le portefeuille"><figcaption><p>Vérifiez le réseau en haut à droite et connectez le portefeuille</p></figcaption></figure>
 
 ### 2. Choisir le type de token
 
@@ -34,7 +34,7 @@ La page propose deux contrats TRC-20 :
 
 Si vous voulez un token classique, choisissez simplement le token standard.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Choisir le type de token"><figcaption><p>Choisissez le token standard ou le token avec taxe</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Choisir le type de token"><figcaption><p>Choisissez le token standard ou le token avec taxe</p></figcaption></figure>
 
 ### 3. Renseigner les informations du token
 
@@ -44,7 +44,7 @@ Si vous voulez un token classique, choisissez simplement le token standard.
 * **Offre totale** : la totalité est frappée en une fois vers l’adresse administrateur au déploiement ; le contrat n’a pas de fonction d’émission supplémentaire, l’offre ne changera donc plus.
 * **Adresse administrateur** : l’adresse du portefeuille qui détiendra les tokens, en général celui qui est connecté. Elle est enregistrée comme owner du contrat et ne conserve que deux droits : transferOwnership et renounceOwnership. Aucune fonction de pause, de liste noire ou de modification des taxes n’est prévue.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Renseigner les informations du token"><figcaption><p>Renseignez les informations du token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Renseigner les informations du token"><figcaption><p>Renseignez les informations du token</p></figcaption></figure>
 
 ### 4. Vérifier les frais et créer le token
 
@@ -56,7 +56,7 @@ Le bas du formulaire affiche en temps réel le coût de ce déploiement :
 
 Vérifiez que le total « Estimation nécessaire » tient dans le solde du portefeuille, cliquez sur « Commencer la création » et contrôlez la transaction dans la fenêtre TronLink avant de confirmer. Une fois la transaction confirmée on-chain, la page affiche l’adresse du contrat du nouveau token ainsi que le code source utilisé pour ce déploiement.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Vérifier les frais et créer le token"><figcaption><p>Après vérification des frais, cliquez sur « Commencer la création »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Vérifier les frais et créer le token"><figcaption><p>Après vérification des frais, cliquez sur « Commencer la création »</p></figcaption></figure>
 
 ### 5. Publier le code source (facultatif)
 

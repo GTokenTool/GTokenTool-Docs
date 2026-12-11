@@ -27,7 +27,7 @@ Transfer banyak ke banyak: [https://sui.gtokentool.com/zh-CN/batchTool/batchTran
 
 Pastikan jaringan "Mainnet" di kanan atas; bisa juga beralih dari "Modul ini" di kanan. Halaman berjalan dalam tiga langkah "Persiapan → Konfirmasi → Kirim massal".
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Pilih token dan mode nominal
 
@@ -42,9 +42,9 @@ Pastikan jaringan "Mainnet" di kanan atas; bisa juga beralih dari "Modul ini" di
 * **Dompet pengirim (private key)**: tempel satu private key per baris, atau unggah file; hanya private key Sui Ed25519;
 * **Alamat penerima**: satu alamat per baris, atau unggah file; alamat otomatis dihapus duplikatnya.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Pengaturan banyak ke banyak"><figcaption><p>Mode nominal, dompet pengirim, dan alamat penerima</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Pengaturan banyak ke banyak"><figcaption><p>Mode nominal, dompet pengirim, dan alamat penerima</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Jumlah dan kirim"><figcaption><p>Jumlah per alamat penerima, cek saldo, dan pemetaan kirim-terima</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Jumlah dan kirim"><figcaption><p>Jumlah per alamat penerima, cek saldo, dan pemetaan kirim-terima</p></figcaption></figure>
 
 ### 4. Atur jumlah setiap alamat penerima
 

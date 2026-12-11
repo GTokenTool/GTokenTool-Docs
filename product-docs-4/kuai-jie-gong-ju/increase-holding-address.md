@@ -19,19 +19,19 @@ La **herramienta de aumento de tenedores en lote** de **GTokenTool** está pensa
 
 Abre [Aumentar tenedores](https://gtokentool.com/increaseAddr?chainId=56), conecta el monedero y confirma la red.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Indica el token y las cantidades
 
 Rellena la dirección del token, la cantidad por dirección y el número de direcciones a generar; cada operación admite hasta 200 direcciones, y si hay más se divide en lotes.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Indica el token, la cantidad por dirección y el total de direcciones</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Indica el token, la cantidad por dirección y el total de direcciones</p></figcaption></figure>
 
 ### 3. Revisa la comisión y envía
 
 La comisión se cobra por lote; revísala, pulsa enviar y confirma en el monedero.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Revisa la comisión y envía</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Revisa la comisión y envía</p></figcaption></figure>
 
 ## Resultado y avisos
 

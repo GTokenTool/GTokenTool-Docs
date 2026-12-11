@@ -31,7 +31,7 @@ GTokenTool का बल्क कलेक्शन टूल कई वॉल�
 
 TRX इकट्ठा करते समय सेवा शुल्क और बैंडविड्थ शुल्क सोर्स वॉलेट से कटेंगे।
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="कलेक्शन का लक्ष्य सेट करें"><figcaption><p>कलेक्शन पता और हर वॉलेट से कितना भेजना है, भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="कलेक्शन का लक्ष्य सेट करें"><figcaption><p>कलेक्शन पता और हर वॉलेट से कितना भेजना है, भरें</p></figcaption></figure>
 
 ### 3. सोर्स वॉलेट इम्पोर्ट करें
 
@@ -39,7 +39,7 @@ TRX इकट्ठा करते समय सेवा शुल्क औ�
 
 प्राइवेट की सिर्फ़ इसी पेज की मेमोरी में लोकल सिग्नेचर के लिए रहती है: अपलोड नहीं होती, ब्राउज़र स्टोरेज में नहीं लिखी जाती और किसी सर्वर पर नहीं भेजी जाती। सिर्फ़ कलेक्शन के लिए बनाए अस्थायी वॉलेट भरें, मुख्य वॉलेट की प्राइवेट की न चिपकाएँ।
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="सोर्स वॉलेट इम्पोर्ट करें"><figcaption><p>एक पंक्ति में एक प्राइवेट की; सिग्नेचर सिर्फ़ लोकल होता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="सोर्स वॉलेट इम्पोर्ट करें"><figcaption><p>एक पंक्ति में एक प्राइवेट की; सिग्नेचर सिर्फ़ लोकल होता है</p></figcaption></figure>
 
 ### 4. शुल्क और गड़बड़ पते जाँचें
 
@@ -48,7 +48,7 @@ TRX इकट्ठा करते समय सेवा शुल्क औ�
 
 जिन पतों में सेवा शुल्क चुकाने लायक़ बैलेंस नहीं है, उन्हें पहले गड़बड़ के रूप में दिखाया जाता है और सीधे सिग्नेचर नहीं होता।
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="शुल्क जाँचें"><figcaption><p>2 TRX / पता सेवा शुल्क जाँचकर «इकट्ठा करना शुरू करें» दबाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="शुल्क जाँचें"><figcaption><p>2 TRX / पता सेवा शुल्क जाँचकर «इकट्ठा करना शुरू करें» दबाएँ</p></figcaption></figure>
 
 ### 5. इकट्ठा करना शुरू करें
 

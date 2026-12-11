@@ -32,7 +32,7 @@ Buka `https://www.gtokentool.com/bundle`, pastikan jaringan di kanan atas **BNB 
 
 Zona Four hanya tersedia di mainnet BNB Chain; jika muncul pemberitahuan "hanya BNB Chain" di atas halaman, ganti jaringan dulu.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Zona Four: buat token Four.meme dan lakukan pembelian pertama banyak dompet dalam blok yang sama</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Zona Four: buat token Four.meme dan lakukan pembelian pertama banyak dompet dalam blok yang sama</p></figcaption></figure>
 
 ### 2. Isi info token dan unggah logo
 
@@ -44,7 +44,7 @@ Di "Info token" isi:
 * **Deskripsi**: satu kalimat tentang token ini.
 * **Situs / X / Telegram**: opsional; jika diisi, akan ditulis ke parameter pembuatan.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Isi info token, unggah logo, tautan sosial opsional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Isi info token, unggah logo, tautan sosial opsional</p></figcaption></figure>
 
 ### 3. Pilih koin base pool
 
@@ -52,7 +52,7 @@ Di "Info token" isi:
 
 Di sisi kanan ditampilkan total penggalangan, nominal tier pertama, dan tangga harga pool tersebut; parameter berbeda per pool dan mengikuti tampilan halaman.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Pilih koin base pool; total penggalangan dan tangga harga tampil di kanan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Pilih koin base pool; total penggalangan dan tangga harga tampil di kanan</p></figcaption></figure>
 
 ### 4. Atur pajak (opsional)
 
@@ -65,7 +65,7 @@ Jika pajak tidak diaktifkan, token menjadi token standar tanpa potongan beli/jua
 
 Halaman menampilkan "total saat ini x%" secara real-time; hanya total 100% yang bisa dikirim.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Setelah pajak diaktifkan, total empat alokasi harus 100%</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Setelah pajak diaktifkan, total empat alokasi harus 100%</p></figcaption></figure>
 
 ### 5. Impor atau buat dompet
 
@@ -81,7 +81,7 @@ Catatan:
 * Setiap dompet menyisakan sekitar 0,001 BNB untuk gas pembelian;
 * Private key hanya ditandatangani lokal, tidak diunggah atau disimpan ke disk; ganti dompet setelah selesai.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Manajemen dompet: impor private key atau buat dompet baru</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Manajemen dompet: impor private key atau buat dompet baru</p></figcaption></figure>
 
 ### 6. Atur nominal pembelian setiap dompet
 
@@ -89,7 +89,7 @@ Isi baris demi baris di kolom "Nominal pembelian (BNB)". Jika nominalnya sama, g
 
 Halaman merangkum "total pembelian" dan biaya layanan. Contoh 3 dompet akan mengirim **5 transaksi**: pembuatan + biaya layanan + 3 pembelian.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>Buat 3 dompet dan isi nominal pembelian per baris</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Buat 3 dompet dan isi nominal pembelian per baris</p></figcaption></figure>
 
 ### 7. Klik "Buat dan beli pertama"
 
@@ -104,9 +104,9 @@ Setelah memastikan biaya layanan dan total pembelian, klik "Buat dan beli pertam
 
 Setelah berhasil, di bawah ditampilkan **alamat kontrak token** hasil pembuatan; Anda bisa menyalinnya atau klik "Ke bot kapitalisasi pasar" dengan alamat tersebut.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Pastikan biaya layanan dan total pembelian, lalu klik buat dan beli pertama</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Pastikan biaya layanan dan total pembelian, lalu klik buat dan beli pertama</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Pembuatan berhasil: alamat token dan langkah yang selesai ditampilkan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Pembuatan berhasil: alamat token dan langkah yang selesai ditampilkan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

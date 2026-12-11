@@ -25,13 +25,13 @@ La génération se fait entièrement dans le navigateur, sans passer par un serv
 
 Ouvrez : [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Page de création de portefeuilles par lots"><figcaption><p>Création par lots : saisissez le nombre de portefeuilles</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Page de création de portefeuilles par lots"><figcaption><p>Création par lots : saisissez le nombre de portefeuilles</p></figcaption></figure>
 
 ### 2. Saisissez le nombre et générez les portefeuilles
 
 Indiquez le nombre de portefeuilles à créer et cliquez sur « Générer les portefeuilles ». Le navigateur génère les adresses et les clés privées localement et les affiche dans le tableau ci-dessous.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Résultat de la génération"><figcaption><p>Génération : liste des adresses et des clés privées</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Résultat de la génération"><figcaption><p>Génération : liste des adresses et des clés privées</p></figcaption></figure>
 
 ### 3. Exportez le fichier Excel et sauvegardez-le
 

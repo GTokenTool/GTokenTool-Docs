@@ -22,7 +22,7 @@ Open de burnpagina van [GTokenTool](https://www.gtokentool.com): [https://sol.gt
 
 Klik rechtsboven op wallet verbinden, kies Phantom en selecteer bij de netwerknode **Main** (mainnet). De schermafbeelding hieronder is gemaakt op testnet; kies bij het echte werk Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Wallet verbinden en netwerk kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Wallet verbinden en netwerk kiezen</p></figcaption></figure>
 
 ### 2. Het token invoeren dat je wilt burnen
 

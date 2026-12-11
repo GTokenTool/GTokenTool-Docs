@@ -21,13 +21,13 @@ La différence avec le V2 : **une même paire peut avoir plusieurs paliers de fr
 
 Rendez-vous sur `https://www.gtokentool.com/FourSell?chainId=56` et vérifiez que le réseau affiché en haut à droite est **BNB Chain**. Cette page ne demande pas de connecter un portefeuille.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Page de vente en un clic : vérifier BNB Chain en haut à droite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Page de vente en un clic : vérifier BNB Chain en haut à droite</p></figcaption></figure>
 
 ### 2. Saisir l’adresse du token et choisir SWAP(V3)
 
 Collez l’adresse du contrat du token, vérifiez le nom, le symbole et la précision, puis cliquez sur **SWAP(V3)** dans « Choix du DEX ».
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>Choisir SWAP(V3), puis le token de base et le Fee Tier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>Choisir SWAP(V3), puis le token de base et le Fee Tier</p></figcaption></figure>
 
 ### 3. Choisir le token de base
 
@@ -56,13 +56,13 @@ Cliquez sur « Générer un portefeuille » ou « Importer un portefeuille » :
 
 Conservez au moins 0,001 BNB de gas dans chaque portefeuille.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Gestion des portefeuilles : importer une clé privée ou générer un nouveau portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Gestion des portefeuilles : importer une clé privée ou générer un nouveau portefeuille</p></figcaption></figure>
 
 ### 7. Saisir la quantité à vendre ligne par ligne
 
 Dans la colonne « Quantité à vendre (symbole) », renseignez la quantité de chaque portefeuille ; pour une quantité identique, utilisez « Appliquer à tous » ; pour tout vendre, cliquez sur « Max » sur la ligne. Chaque ligne doit être remplie.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Trois portefeuilles avec leur quantité de vente ; les frais de service sont totalisés par palier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Trois portefeuilles avec leur quantité de vente ; les frais de service sont totalisés par palier</p></figcaption></figure>
 
 ### 8. Cliquer sur « Vente en un clic »
 
@@ -70,7 +70,7 @@ La page enchaîne **récupération des cotations → récupération des nonces �
 
 En cas de succès, le « Statut » affiche **On-chain** et la page liste l’approbation et la vente de chaque portefeuille ainsi que les frais de service payés par le premier portefeuille.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Vente réussie : approbations, ventes et frais de service sont inclus on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Vente réussie : approbations, ventes et frais de service sont inclus on-chain</p></figcaption></figure>
 
 ## Résultat et points importants
 

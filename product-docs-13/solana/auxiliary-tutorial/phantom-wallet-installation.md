@@ -16,11 +16,11 @@ Phantom को चीनी में «भूत वॉलेट» कहा �
 
 1. सबसे पहले Phantom की आधिकारिक वेबसाइट खोलें: [https://phantom.app/download](https://phantom.app/download), फिर “`Chrome`” ब्राउज़र पर क्लिक करें।
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. नीचे दिखाए चित्र की तरह “`Chrome में जोड़ें`” पर क्लिक करें।
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. इसके बाद “`एक्सटेंशन जोड़ें`” का संदेश आएगा, जोड़ें पर क्लिक करें।
 

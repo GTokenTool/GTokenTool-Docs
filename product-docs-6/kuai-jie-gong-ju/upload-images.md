@@ -15,13 +15,13 @@ description: "Массовая загрузка изображений: загр
 
 Откройте [Массовая загрузка изображений](https://gtokentool.com/tool/upload?chainId=56) и нажмите «Загрузить», чтобы выбрать файлы с устройства; поддерживаются распространённые форматы.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Инструмент массовой загрузки изображений</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Инструмент массовой загрузки изображений</p></figcaption></figure>
 
 ### 2. Загрузите и скопируйте ссылки
 
 После загрузки страница вернёт ссылки, которые можно сразу вписать в контракт, — копируйте их по одной.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Скопируйте ссылки на изображения после загрузки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Скопируйте ссылки на изображения после загрузки</p></figcaption></figure>
 
 ## Результат и важные замечания
 

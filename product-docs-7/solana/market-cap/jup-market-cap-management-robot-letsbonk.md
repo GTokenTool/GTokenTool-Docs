@@ -26,7 +26,7 @@ hidden: true
 
 افتح [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). والتنقل الأيسر «القيمة السوقية»، والـ DEX الافتراضي PumpFun AMM. ويمكنك أيضًا الدخول من [مدخل Raydium](raydium-volume-bot.md). اضغط **Connect** في أعلى اليمين، وتأكد من أن الشبكة **Solana Mainnet**. جميع لقطات هذا الدرس لحالة فارغة قبل ربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="صفحة إدارة القيمة السوقية، والـ DEX الافتراضي PumpFun AMM"><figcaption><p>ادخل إلى صفحة إدارة القيمة السوقية. وهذه ليست واجهة Letsbonk مستقلة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="صفحة إدارة القيمة السوقية، والـ DEX الافتراضي PumpFun AMM"><figcaption><p>ادخل إلى صفحة إدارة القيمة السوقية. وهذه ليست واجهة Letsbonk مستقلة</p></figcaption></figure>
 
 ### 2. اختر «Bonk» في «اختيار DEX»
 
@@ -34,7 +34,7 @@ hidden: true
 
 بعد اختيار «Bonk» اختر العملة المستهدفة والعملة الأساسية، واضغط «استيراد محفظة» في «قائمة المحافظ»، ثم اضبط رفع السعر أو تصريف السوق أو زيادة حجم التداول أو الحجم المضاد للاعتراض. وهذه الخطوات مثل الدرس الرئيسي، ولن تُعاد هنا.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="يظهر Bonk في قائمة اختيار DEX المنسدلة"><figcaption><p>اختر «Bonk» في اختيار DEX. والقائمة لا تحتوي اسم Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="يظهر Bonk في قائمة اختيار DEX المنسدلة"><figcaption><p>اختر «Bonk» في اختيار DEX. والقائمة لا تحتوي اسم Letsbonk</p></figcaption></figure>
 
 ### 3. ابدأ وفق الخطوات المعتادة في إدارة القيمة السوقية
 

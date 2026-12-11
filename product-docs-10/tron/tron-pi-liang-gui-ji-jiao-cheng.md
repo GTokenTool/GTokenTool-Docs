@@ -31,7 +31,7 @@ Toplu toplama için ana cüzdanı bağlamanız gerekmez: varlıklar aşağıda y
 
 TRX toplarken hizmet ücreti ve bant genişliği ücreti kaynak cüzdandan düşülür.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Toplama hedefini ayarlama"><figcaption><p>Toplama adresini ve cüzdan başına tutarı girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Toplama hedefini ayarlama"><figcaption><p>Toplama adresini ve cüzdan başına tutarı girin</p></figcaption></figure>
 
 ### 3. Kaynak cüzdanları içe aktarın
 
@@ -39,7 +39,7 @@ TRX toplarken hizmet ücreti ve bant genişliği ücreti kaynak cüzdandan düş
 
 Özel anahtarlar yalnızca bu sayfanın belleğinde, yerel imzalama için kullanılır: yüklenmez, tarayıcı depolamasına yazılmaz, hiçbir sunucuya gönderilmez. Buraya yalnızca toplama için açtığınız geçici cüzdanları girin, ana cüzdanınızın özel anahtarını yapıştırmayın.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Kaynak cüzdanları içe aktarma"><figcaption><p>Her satıra bir özel anahtar; imzalama yalnızca yerelde yapılır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Kaynak cüzdanları içe aktarma"><figcaption><p>Her satıra bir özel anahtar; imzalama yalnızca yerelde yapılır</p></figcaption></figure>
 
 ### 4. Ücretleri ve hatalı adresleri kontrol edin
 
@@ -48,7 +48,7 @@ TRX toplarken hizmet ücreti ve bant genişliği ücreti kaynak cüzdandan düş
 
 Bakiyesi hizmet ücretini karşılamayan adresler önce hatalı olarak listelenir ve doğrudan imzalanmaz.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Ücretleri kontrol etme"><figcaption><p>Adres başına 2 TRX hizmet ücretini kontrol edip «Toplamayı başlat»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Ücretleri kontrol etme"><figcaption><p>Adres başına 2 TRX hizmet ücretini kontrol edip «Toplamayı başlat»a tıklayın</p></figcaption></figure>
 
 ### 5. Toplamayı başlatın
 

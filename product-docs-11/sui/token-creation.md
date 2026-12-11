@@ -62,9 +62,9 @@ Verifica che "Costo di deploy: **10 SUI**" sia corretto (il gas di rete è a par
 
 A deploy completato trovi transazione e informazioni del token su [Sui Explorer](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>La pagina del token su Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>La pagina del token su Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>I dati del token su Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>I dati del token su Suiscan</p></figcaption></figure>
 
 ## Risultato e cose da sapere
 

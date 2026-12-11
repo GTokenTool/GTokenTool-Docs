@@ -32,7 +32,7 @@ Entra en la página del bot, pulsa conectar monedero arriba a la derecha (elige 
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Conectar el monedero</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Elegir la cadena</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Elegir la cadena</p></figcaption></figure>
 
 ### 2. Configuración básica
 
@@ -60,7 +60,7 @@ Hay cuatro modos: subir el precio, bajarlo, generar volumen y compraventa por ba
 
 Para usar el trading simultáneo, pulsa primero «Autorizar» y luego «Comprar en un clic».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parámetros del modo subida</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parámetros del modo subida</p></figcaption></figure>
 
 #### Modo bajada:
 
@@ -74,7 +74,7 @@ Para usar el trading simultáneo, pulsa primero «Autorizar» y luego «Comprar 
 
 Para usar el trading simultáneo, pulsa primero «Autorizar» y luego «Vender en un clic».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parámetros del modo bajada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parámetros del modo bajada</p></figcaption></figure>
 
 #### Modo volumen:
 
@@ -89,7 +89,7 @@ Para usar el trading simultáneo, pulsa primero «Autorizar» y luego «Vender e
 * **Uso de monederos:** secuencial o aleatorio
 * **gasLimit**_**gasPrice**_**trading simultáneo:** varios monederos compran y venden a la vez (<mark style="color:purple;">el modo volumen no lo admite</mark>), con número de ejecuciones (1 por defecto)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parámetros del modo volumen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parámetros del modo volumen</p></figcaption></figure>
 
 #### Modo compraventa por bandas:
 
@@ -103,7 +103,7 @@ Para usar el trading simultáneo, pulsa primero «Autorizar» y luego «Vender e
 * **Uso de monederos:** secuencial o aleatorio
 * **gasLimit**_**gasPrice**_**trading simultáneo:** varios monederos compran y venden a la vez (<mark style="color:purple;">el modo compraventa por bandas no lo admite</mark>), con número de ejecuciones (1 por defecto)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parámetros del modo compraventa por bandas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parámetros del modo compraventa por bandas</p></figcaption></figure>
 
 ### 4. Importar monederos
 

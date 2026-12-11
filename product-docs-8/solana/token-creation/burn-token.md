@@ -22,7 +22,7 @@ Ouvrez la page de burn de [GTokenTool](https://www.gtokentool.com) : [https://so
 
 Cliquez sur la connexion en haut à droite, choisissez Phantom, puis sélectionnez le nœud **Main** (mainnet). Les captures ci-dessous utilisent le testnet ; pour une opération réelle, choisissez Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Connecter le portefeuille et choisir le réseau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le réseau</p></figcaption></figure>
 
 ### 2. Saisir le token à brûler
 

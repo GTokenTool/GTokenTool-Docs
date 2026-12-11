@@ -19,19 +19,19 @@ Alat tambah alamat pemegang massal GTokenTool dirancang untuk mengoptimalkan dat
 
 Buka [Tambah alamat pemegang](https://gtokentool.com/increaseAddr?chainId=56), hubungkan dompet, dan pastikan jaringan.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Isi token dan jumlah
 
 Isi alamat token, jumlah yang diberikan ke setiap alamat, dan jumlah alamat yang akan dibuat; satu kali maksimal 200 alamat, kelebihan otomatis dibagi per batch.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Isi token, jumlah per alamat, dan total alamat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Isi token, jumlah per alamat, dan total alamat</p></figcaption></figure>
 
 ### 3. Periksa biaya layanan lalu kirim
 
 Biaya layanan dipungut per batch; periksa lalu klik kirim dan konfirmasi di dompet.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Periksa biaya layanan lalu kirim</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Periksa biaya layanan lalu kirim</p></figcaption></figure>
 
 ## Hasil dan catatan
 

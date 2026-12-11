@@ -19,7 +19,7 @@ Die Anzahl pro Durchlauf ist nicht begrenzt; je mehr Wallets, desto länger daue
 
 Du musst keine Wallet verbinden – Anzahl eintragen und erzeugen.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Wallets im Batch erzeugen"><figcaption><p>Wallets im Batch erzeugen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Wallets im Batch erzeugen"><figcaption><p>Wallets im Batch erzeugen</p></figcaption></figure>
 
 ### 2. Anzahl eintragen
 
@@ -29,7 +29,7 @@ Trage unter „Anzahl der Wallets“ ein, wie viele Wallets erzeugt werden solle
 
 Klicke auf „Erzeugen“. Die Schlüsselpaare entstehen im Browser aus lokalen Zufallszahlen über denselben secp256k1-Pfad wie TronWeb und werden nicht an einen Server geschickt. Während der Erzeugung siehst du „Erzeuge … x / Gesamt“ und einen Fortschrittsbalken; bei großen Mengen kannst du jederzeit auf „Stoppen“ klicken – die bereits erzeugten Wallets bleiben erhalten. Danach listet die Tabelle Adresse und privaten Schlüssel jedes Wallets auf.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Ergebnis"><figcaption><p>Ergebnis (private Schlüssel im Screenshot unkenntlich gemacht)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Ergebnis"><figcaption><p>Ergebnis (private Schlüssel im Screenshot unkenntlich gemacht)</p></figcaption></figure>
 
 ### 4. Exportieren oder kopieren
 

@@ -23,17 +23,17 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAll
 
 Standaard staat de modus "Wallet" aan: verbind je wallet en klik op "Lijst vernieuwen".
 
-<figure><img src="../../.gitbook/assets/06-swap-source.png" alt="Leegverkopen in de walletmodus"><figcaption><p>Bronwallet: de modi wallet en privésleutel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Leegverkopen in de walletmodus"><figcaption><p>Bronwallet: de modi wallet en privésleutel</p></figcaption></figure>
 
 Gebruik je de modus "Privésleutel", importeer de privésleutel dan zoals op de pagina wordt gevraagd (werk niet in een omgeving die je niet vertrouwt).
 
-<figure><img src="../../.gitbook/assets/06-swap-all-tokens-private-key-mode.png" alt="Leegverkopen in de modus met privésleutel"><figcaption><p>Modus met privésleutel: importeer eerst de privésleutel en vernieuw dan de lijst</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Leegverkopen in de modus met privésleutel"><figcaption><p>Modus met privésleutel: importeer eerst de privésleutel en vernieuw dan de lijst</p></figcaption></figure>
 
 ### 2. Vink de tokens aan die je wilt verkopen
 
 De lijst toont de tokenafkorting, het adres, de waarde en het saldo. Je kunt handmatig aanvinken of "Automatisch aanvinken ≥ $" instellen en op "Aanvinken" klikken (in de voorbeelden staat vaak 1; pas dit aan indien nodig). De pagina vat het aantal geselecteerde tokens, de waarde daarvan en de totale waarde van de wallet samen.
 
-<figure><img src="../../.gitbook/assets/06-swap-list.png" alt="Tokenlijst en automatisch aanvinken"><figcaption><p>Tokenlijst, drempel voor automatisch aanvinken en samenvatting</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Tokenlijst en automatisch aanvinken"><figcaption><p>Tokenlijst, drempel voor automatisch aanvinken en samenvatting</p></figcaption></figure>
 
 {% hint style="warning" %}
 Leegverkopen is verkopen, dus er is kans op slippage en op een mislukte transactie. Controleer de lijst voordat je verstuurt; probeer bij grote bedragen eerst een kleine transactie.
@@ -43,7 +43,7 @@ Leegverkopen is verkopen, dus er is kans op slippage en op een mislukte transact
 
 Controleer de kostenregel (**Kosten: 1%**) en start de transactie; bevestig daarna in je wallet. Bij een mislukte omwisseling betaal je geen servicekosten, maar kunnen er wel netwerkkosten zijn gemaakt.
 
-<figure><img src="../../.gitbook/assets/06-swap-submit.png" alt="Bevestiging en kostenregel"><figcaption><p>Samenvatting en kostenregel: onderteken en verstuur na Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-swap-submit.png" alt="Bevestiging en kostenregel"><figcaption><p>Samenvatting en kostenregel: onderteken en verstuur na Connect</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

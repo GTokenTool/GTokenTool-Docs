@@ -27,7 +27,7 @@ Crear token: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://sui.gt
 
 Al entrar, confirma que la red de arriba a la derecha es **Mainnet** y pulsa «Conectar monedero»; autoriza en la extensión. Al conectar, arriba a la derecha aparece tu dirección.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero» arriba a la derecha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero» arriba a la derecha</p></figcaption></figure>
 
 ### 2. Rellena los datos básicos
 
@@ -38,7 +38,7 @@ En «Datos básicos» hay cuatro campos:
 * **Decimales:** se recomiendan 9; con 9 el suministro máximo es 10.000.000.000.
 * **Suministro total:** solo enteros; se acuña entero en el monedero conectado.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Datos básicos"><figcaption><p>Datos básicos: nombre, símbolo, decimales y suministro</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Datos básicos"><figcaption><p>Datos básicos: nombre, símbolo, decimales y suministro</p></figcaption></figure>
 
 ### 3. Sube el logo y la descripción (opcional)
 
@@ -52,19 +52,19 @@ Las «Opciones de función» cambian las capacidades del contrato y no se pueden
 * **Activar lista negra:** tras emitir, puedes añadir direcciones a la lista negra en «Gestión de tokens → Bloquear».
 * **Sufijo personalizado:** el sufijo forma parte del nombre del módulo en el contrato; solo letras minúsculas.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Opciones"><figcaption><p>Opciones: lista negra y sufijo personalizado</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Opciones"><figcaption><p>Opciones: lista negra y sufijo personalizado</p></figcaption></figure>
 
 ### 5. Confirma la emisión y firma
 
 Revisa «Comisión de despliegue: **10 SUI**» (el gas va aparte) y pulsa «Emitir»; confirma y paga en el monedero:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Botón y comisión"><figcaption><p>Emisión: comisión de despliegue de 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Botón y comisión"><figcaption><p>Emisión: comisión de despliegue de 10 SUI</p></figcaption></figure>
 
 Si sale bien, puedes ver la transacción y el token en el [explorador de Sui](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Página del token en Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Página del token en Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Datos del token en Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Datos del token en Suiscan</p></figcaption></figure>
 
 ## Resultado y avisos
 

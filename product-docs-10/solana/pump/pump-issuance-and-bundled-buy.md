@@ -26,7 +26,7 @@ description: "Pump.fun’da token oluşturun; oluşturan cüzdanın ilk alımı 
 
 Sayfa başlığı “Pump lansmanı ve alım”. Sağ üstteki **Connect** ile cüzdanı bağlayın ve ağın **Solana Mainnet** olduğunu doğrulayın. Dil değiştirici o anda Çince olarak görünür.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Pump lansman ve alım sayfası, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: token bilgileri, token simgesi, işlev seçenekleri, diğer cüzdanların alım parametreleri, token sözleşmesi ve ihraç bölümü görünür; ihraç düğmesi Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Pump lansman ve alım sayfası, bağlantı yokken tam sayfa"><figcaption><p>Bağlantı yokken tam sayfa: token bilgileri, token simgesi, işlev seçenekleri, diğer cüzdanların alım parametreleri, token sözleşmesi ve ihraç bölümü görünür; ihraç düğmesi Connect</p></figcaption></figure>
 
 ### 2. Token bilgilerini girip toplama para birimini seçin
 
@@ -38,13 +38,13 @@ Sayfa başlığı “Pump lansmanı ve alım”. Sağ üstteki **Connect** ile c
 * **Açıklama**
 * **Toplama para birimi**: SOL veya USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Token bilgileri alanları"><figcaption><p>Token adı, sembolü ve alım miktarını doldurup toplama para birimi olarak SOL veya USDC seçin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Token bilgileri alanları"><figcaption><p>Token adı, sembolü ve alım miktarını doldurup toplama para birimi olarak SOL veya USDC seçin</p></figcaption></figure>
 
 ### 3. Token simgesini yükleyin
 
 “Token simgesi” alanına logoyu sürükleyin veya tıklayarak yükleyin. Önerilen boyut 256×256 piksel; png, jpg, jpeg, gif desteklenir. Yüklenemiyorsa ağınızı değiştirmeyi deneyin.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Token simgesi yükleme alanı, boş durum"><figcaption><p>Token simgesi yükleme alanı: sürükleyin veya tıklayıp yükleyin, 256×256 önerilir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Token simgesi yükleme alanı, boş durum"><figcaption><p>Token simgesi yükleme alanı: sürükleyin veya tıklayıp yükleyin, 256×256 önerilir</p></figcaption></figure>
 
 ### 4. İhtiyaca göre işlev seçeneklerini açın
 
@@ -57,9 +57,9 @@ Sayfa başlığı “Pump lansmanı ve alım”. Sağ üstteki **Connect** ile c
 
 İlk kullanımda son üçünü kapalı tutup ücretleri ve ilk alım koşullarını anladıktan sonra açmanızı öneririz. “İletişim bilgileri ekle”yi açtığınızda resmi site, Telegram, Twitter gibi boş alanları doldurabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="İşlev seçenekleri anahtarları kapalı"><figcaption><p>İşlev seçenekleri: iletişim bilgileri ekle, kaos modu, sahip ödülleri, lansman ve taşıma alımı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="İşlev seçenekleri anahtarları kapalı"><figcaption><p>İşlev seçenekleri: iletişim bilgileri ekle, kaos modu, sahip ödülleri, lansman ve taşıma alımı</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="İletişim bilgileri açıldığında boş alanlar"><figcaption><p>“İletişim bilgileri ekle”yi açtığınızda resmi site, Telegram ve Twitter doldurulabilir (isteğe bağlı)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="İletişim bilgileri açıldığında boş alanlar"><figcaption><p>“İletişim bilgileri ekle”yi açtığınızda resmi site, Telegram ve Twitter doldurulabilir (isteğe bağlı)</p></figcaption></figure>
 
 ### 5. (İsteğe bağlı) İçe aktarılan hesaplarla öncelikli token alımı
 
@@ -69,7 +69,7 @@ Sayfa başlığı “Pump lansmanı ve alım”. Sağ üstteki **Connect** ile c
 İçe aktarılan özel anahtarlar yalnızca tarayıcıda yerel imzalama için kullanılır. Özel anahtarları kimseye göndermeyin, rehber ekran görüntülerinde veya sohbetlerde paylaşmayın. Her içe aktarılan cüzdanın alım tutarı bakiyenin tamamını kaplamamalı, ağ ücreti için pay bırakılmalıdır.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="İçe aktarılan hesaplarla öncelikli token alımı anahtarı kapalı"><figcaption><p>“İçe aktarılan hesaplarla öncelikli token alımı” kapalıyken parametre alanı; gerektiğinde açıp sayfadaki yönlendirmeyi izleyerek içe aktarın</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="İçe aktarılan hesaplarla öncelikli token alımı anahtarı kapalı"><figcaption><p>“İçe aktarılan hesaplarla öncelikli token alımı” kapalıyken parametre alanı; gerektiğinde açıp sayfadaki yönlendirmeyi izleyerek içe aktarın</p></figcaption></figure>
 
 ### 6. Ücretleri ve token sözleşmesi seçeneğini kontrol edin, bağlandıktan sonra oluşturun
 
@@ -79,7 +79,7 @@ Bağlantı yokken ihraç düğmesi **Connect** olur. Cüzdanı bağladıktan son
 
 Aynı sayfadaki kılavuzda yazan adres üst sınırı ile formdaki “en fazla 12 adres” farklı olabilir; göndermeden önce sayfada yazan metin geçerlidir.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="İhraç bölümü ücretleri ve sayfa içi kılavuz"><figcaption><p>İhraç bölümündeki ücret açıklaması ve aynı sayfadaki “pump.fun’da toplu alım nasıl yapılır” kılavuzundaki adres üst sınırı ile hizmet ücreti açıklaması</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="İhraç bölümü ücretleri ve sayfa içi kılavuz"><figcaption><p>İhraç bölümündeki ücret açıklaması ve aynı sayfadaki “pump.fun’da toplu alım nasıl yapılır” kılavuzundaki adres üst sınırı ile hizmet ücreti açıklaması</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

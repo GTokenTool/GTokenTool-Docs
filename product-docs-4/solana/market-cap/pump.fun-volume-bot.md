@@ -33,29 +33,29 @@ El bot de Pump.fun es un sistema que opera y hace lotes en el pool interno de pu
 
 Abre [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket), pulsa conectar arriba a la derecha y elige Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Indica el token
 
 Busca por el contrato y elige el token objetivo.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Consulta el precio actual del pool
 
 Baja al registro: verás el precio actual. «Vaciar registro» lo borra; para volver a consultar el precio, pulsa «Consultar pool».
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Importa los monederos
 
 Importa los monederos y consulta saldos; «Refrescar monederos» actualiza. «Eliminar todos» los borra. Marca monederos y pulsa «Vender todo» para vender todo el token objetivo de los seleccionados. «Eliminar» borra uno; «Vender» vende todo el token de ese monedero. El icono de refresco junto al token actualiza su saldo.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Ajusta los parámetros
 
@@ -99,15 +99,15 @@ Si al pulsar detener el hilo no para, pulsa varias veces; «vender todo» lo det
 
 Parámetros del modo subida:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 Modo bajada:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 Modo volumen:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Empieza el lote
 

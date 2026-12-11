@@ -19,13 +19,13 @@ description: "बिना वॉलेट कनेक्ट किए टो�
 
 GTokenTool Solana टूल में «कॉन्ट्रैक्ट सुरक्षा विश्लेषण» खोलें (दाईं ओर टोकन मैनेज मेनू में «कॉन्ट्रैक्ट सुरक्षा जोखिम»)। देखें कि पेज के ऊपर दाईं ओर नेटवर्क **Solana Mainnet** (मेननेट) है। यह फ़ीचर बिना वॉलेट कनेक्ट किए भी काम करता है।
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>सही नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>सही नेटवर्क चुनें</p></figcaption></figure>
 
 ### 2. टोकन पता डालें और «विश्लेषण» पर क्लिक करें
 
 «टोकन पता» इनपुट बॉक्स में जिस टोकन को जाँचना है उसका कॉन्ट्रैक्ट पता पेस्ट करें, फिर «विश्लेषण» पर क्लिक करें।
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>टोकन डालें और विश्लेषण पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>टोकन डालें और विश्लेषण पर क्लिक करें</p></figcaption></figure>
 
 ### 3. बुनियादी जानकारी और जोखिम विश्लेषण देखें
 
@@ -41,7 +41,7 @@ GTokenTool Solana टूल में «कॉन्ट्रैक्ट सु
 * **मेटाडेटा बदला जा सकता है**: जब तक मेटाडेटा बदला जा सकता है, नाम, सिंबल या आइकन आगे बदले जा सकते हैं।
 * **टॉप 10 की हिस्सेदारी**: टॉप 10 होल्डर पतों की कुल हिस्सेदारी। हिस्सा ज़्यादा होने का मतलब है होल्डिंग का फैलाव कम है, और बड़ी बिकवाली से कीमत आसानी से गिर सकती है।
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>बुनियादी जानकारी और जोखिम विश्लेषण</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>बुनियादी जानकारी और जोखिम विश्लेषण</p></figcaption></figure>
 
 ### 4. लिक्विडिटी पूल और होल्डिंग का फैलाव देखें
 
@@ -51,7 +51,7 @@ GTokenTool Solana टूल में «कॉन्ट्रैक्ट सु
 
 **होल्डिंग का फैलाव**: होल्डर पतों की संख्या, टॉप 10 की हिस्सेदारी, और टॉप 10 होल्डर पतों की रैंक, पता, हिस्सा और टोकन की मात्रा।
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>लिक्विडिटी पूल और होल्डिंग का फैलाव</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>लिक्विडिटी पूल और होल्डिंग का फैलाव</p></figcaption></figure>
 
 ## नतीजे को कैसे पढ़ें
 

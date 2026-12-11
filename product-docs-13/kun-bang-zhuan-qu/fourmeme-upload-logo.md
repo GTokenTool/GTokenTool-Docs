@@ -31,7 +31,7 @@ Four.meme का पेज बदल भी सकता है; बस एक �
 
 बाईं ओर प्रीव्यू इमेज ठीक दिख रही है यह जाँचने के बाद टोकन नाम, सिंबल और विवरण भरें, और फिर [FOUR टोकन बनाएँ और साथ में बंडल खरीद ट्यूटोरियल](four-create-and-buy.md) के हिसाब से टोकन बनाना पूरा करें।
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>static.four.meme इमेज लिंक Four ज़ोन के Logo URL में पेस्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>static.four.meme इमेज लिंक Four ज़ोन के Logo URL में पेस्ट करें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

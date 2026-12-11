@@ -25,13 +25,13 @@ description: "Sui चेन पर बल्क वॉलेट: लोकल �
 
 खोलें: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="बल्क वॉलेट बनाने का पेज"><figcaption><p>बल्क वॉलेट बनाने का पेज: संख्या भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="बल्क वॉलेट बनाने का पेज"><figcaption><p>बल्क वॉलेट बनाने का पेज: संख्या भरें</p></figcaption></figure>
 
 ### 2. संख्या भरें और वॉलेट बनाएँ
 
 जितने वॉलेट बनाने हैं उतनी संख्या भरें और «वॉलेट बनाएँ» पर क्लिक करें। ब्राउज़र लोकल में पते और प्राइवेट की बनाकर नीचे टेबल में दिखाता है।
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="वॉलेट बनाने का नतीजा"><figcaption><p>वॉलेट बनाएँ: पतों और प्राइवेट की की सूची</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="वॉलेट बनाने का नतीजा"><figcaption><p>वॉलेट बनाएँ: पतों और प्राइवेट की की सूची</p></figcaption></figure>
 
 ### 3. Excel एक्सपोर्ट करें और बैकअप रखें
 

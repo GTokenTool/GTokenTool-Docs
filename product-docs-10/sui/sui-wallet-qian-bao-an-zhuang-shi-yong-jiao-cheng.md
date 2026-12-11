@@ -28,7 +28,7 @@ Chrome Web Store’u açın, `Sui Wallet` veya `Slush` araması yapın, resmi s�
 
 Kurulum tamamlandıktan sonra cüzdanı tarayıcının sağ üstündeki uzantılar çubuğundan açın:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Slush cüzdanı karşılama sayfası"><figcaption><p>Slush (eski adıyla Sui Wallet) karşılama sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Slush cüzdanı karşılama sayfası"><figcaption><p>Slush (eski adıyla Sui Wallet) karşılama sayfası</p></figcaption></figure>
 
 ### 2. Hesap oluşturun veya içe aktarın
 
@@ -39,7 +39,7 @@ Kurulum tamamlandıktan sonra cüzdanı tarayıcının sağ üstündeki uzantıl
 * **Private key**: Mevcut hesabı özel anahtarla içe aktarma
 * **Ledger**: Donanım cüzdanı bağlama
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Hesap oluşturma yöntemi seçimi"><figcaption><p>Hesap oluşturma yöntemini seçin: sosyal giriş / 12 kelimelik ifade / özel anahtar / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Hesap oluşturma yöntemi seçimi"><figcaption><p>Hesap oluşturma yöntemini seçin: sosyal giriş / 12 kelimelik ifade / özel anahtar / Ledger</p></figcaption></figure>
 
 ### 3. Kurtarma ifadesini yedekleyin ve parola belirleyin
 
@@ -73,9 +73,9 @@ Resmi cüzdan tamamen **Slush** adını aldı (eski adı Sui Wallet):
 * Mobil uygulamada hesap oluşturma akışı eklentiyle aynıdır: "Passphrase" seçeneğiyle 12 kelimelik hesap oluşturun veya içe aktarın (sosyal giriş ya da özel anahtarla içe aktarma da yapabilirsiniz), kurtarma ifadesini kaydedin ve parola belirleyin.
 * Geliştiriciler "Profile → Network" ile ana ağ / test ağı / geliştirme ağı arasında geçiş yapabilir; test SUI’yi Sui’nin resmi faucet’inden alabilirsiniz: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Slush mobil karşılama sayfası"><figcaption><p>Slush mobil: karşılama sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Slush mobil karşılama sayfası"><figcaption><p>Slush mobil: karşılama sayfası</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush mobil hesap oluşturma"><figcaption><p>Slush mobil: hesap oluşturma yöntemini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Slush mobil hesap oluşturma"><figcaption><p>Slush mobil: hesap oluşturma yöntemini seçin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

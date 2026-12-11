@@ -22,7 +22,7 @@ La publication est actuellement gratuite ; un domaine personnalisé doit être a
 
 Ouvrez la page de publication et connectez le portefeuille. Une fois l’adresse affichée en haut à droite, le « Portefeuille propriétaire » reprend cette adresse, qui signera ensuite tous les enregistrements et publications.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Informations à gauche, aperçu en direct à droite</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Informations à gauche, aperçu en direct à droite</p></figcaption></figure>
 
 ### 2. Renseignez les informations du projet
 
@@ -32,7 +32,7 @@ Renseignez successivement le nom du projet, l’adresse du contrat (facultatif),
 
 Dans « Modèle », cliquez sur un modèle, puis choisissez les couleurs dans « Thème ». La liste de contrôle à droite vérifie au même moment le modèle, le texte, le nom du projet, la conformité et le SEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 modèles et 3 thèmes, changeables d’un clic</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 modèles et 3 thèmes, changeables d’un clic</p></figcaption></figure>
 
 ### 4. Ajustez le texte, le SEO et les contacts
 
@@ -44,7 +44,7 @@ Dans « Publication », confirmez le préfixe du sous-domaine ; pour utiliser vo
 
 Cliquez sur « Publier le site » (ou d’abord sur « Enregistrer le brouillon ») et signez dans le portefeuille. La publication n’est conseillée que lorsque tous les contrôles sont au vert ; l’adresse sera ensuite `{préfixe}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Sous-domaine, domaine personnalisé et bouton de publication</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Sous-domaine, domaine personnalisé et bouton de publication</p></figcaption></figure>
 
 ## Résultat et points importants
 

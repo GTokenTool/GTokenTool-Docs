@@ -25,7 +25,7 @@ GTokenTool का **लिक्विडिटी बर्न करने** �
 
 भाषा चीनी और नेटवर्क **Solana Mainnet** है — देख लें, फिर «Connect» पर क्लिक करें।
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="लिक्विडिटी बर्न का खाली फ़ॉर्म"><figcaption><p>लिक्विडिटी बर्न करना (कनेक्ट नहीं / शुल्क 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="लिक्विडिटी बर्न का खाली फ़ॉर्म"><figcaption><p>लिक्विडिटी बर्न करना (कनेक्ट नहीं / शुल्क 0.01 SOL)</p></figcaption></figure>
 
 ### 2. टोकन भरें और कोट टोकन व पूल टाइप चुनें
 

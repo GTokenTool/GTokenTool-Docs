@@ -32,7 +32,7 @@ Ga naar `https://www.gtokentool.com/bundle` en controleer of het netwerk rechtsb
 
 De Four-zone werkt alleen op het BNB Chain-mainnet; zie je boven aan de pagina de melding «alleen BNB Chain», schakel dan eerst van netwerk.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-01.png" alt=""><figcaption><p>Four-zone: een Four.meme-token aanmaken en met meerdere wallets in hetzelfde blok de eerste aankoop doen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Four-zone: een Four.meme-token aanmaken en met meerdere wallets in hetzelfde blok de eerste aankoop doen</p></figcaption></figure>
 
 ### 2. Tokeninformatie invullen en logo uploaden
 
@@ -44,7 +44,7 @@ Vul bij «Tokeninformatie» in:
 * **Beschrijving**: één zin die het token omschrijft.
 * **Website / X / Telegram**: optioneel; wat je invult, gaat mee in de aanmaakparameters.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-02.png" alt=""><figcaption><p>Tokeninformatie invullen, logo uploaden; sociale links zijn optioneel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-02.png" alt=""><figcaption><p>Tokeninformatie invullen, logo uploaden; sociale links zijn optioneel</p></figcaption></figure>
 
 ### 3. Basisvaluta kiezen
 
@@ -52,7 +52,7 @@ Vul bij «Tokeninformatie» in:
 
 Rechts zie je het totale inzamelbedrag, het bedrag van de eerste staffel en de prijstrap van deze pool; die parameters verschillen per basisvaluta, dus de pagina is leidend.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-03.png" alt=""><figcaption><p>Basisvaluta kiezen; rechts staan het totale inzamelbedrag en de prijstrap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-03.png" alt=""><figcaption><p>Basisvaluta kiezen; rechts staan het totale inzamelbedrag en de prijstrap</p></figcaption></figure>
 
 ### 4. Belasting instellen (optioneel)
 
@@ -65,7 +65,7 @@ Zonder belasting is het een standaardtokens en worden aankoop en verkoop niet be
 
 De pagina toont live «Huidig totaal x%»; je kunt pas versturen als dat 100% is.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-04.png" alt=""><figcaption><p>Met belasting moeten de vier delen samen precies 100% zijn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Met belasting moeten de vier delen samen precies 100% zijn</p></figcaption></figure>
 
 ### 5. Wallets importeren of genereren
 
@@ -81,7 +81,7 @@ Let op:
 * houd per wallet ongeveer 0.001 BNB aan gas voor de aankoop vrij;
 * de privésleutel wordt alleen lokaal gebruikt om te ondertekenen; die wordt niet geüpload en niet opgeslagen. Wissel de wallets na gebruik.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05a.png" alt=""><figcaption><p>Walletbeheer: privésleutels importeren of direct nieuwe wallets genereren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05a.png" alt=""><figcaption><p>Walletbeheer: privésleutels importeren of direct nieuwe wallets genereren</p></figcaption></figure>
 
 ### 6. Het aankoopbedrag per wallet instellen
 
@@ -89,7 +89,7 @@ Vul rij voor rij in de kolom «Aankoopbedrag (BNB)». Zijn de bedragen gelijk, g
 
 De pagina telt het «Totale aankoopbedrag» en de servicekosten op. Met drie wallets worden er **5 transacties** verstuurd: aanmaken + servicekosten + 3 aankopen.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-05.png" alt=""><figcaption><p>Drie wallets genereren en per rij het aankoopbedrag invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Drie wallets genereren en per rij het aankoopbedrag invullen</p></figcaption></figure>
 
 ### 7. Op «Aanmaken en eerste aankoop» klikken
 
@@ -104,9 +104,9 @@ Controleer de servicekosten en het totale aankoopbedrag en klik op «Aanmaken en
 
 Na succes zie je hieronder het **tokencontractadres** van deze aanmaak. Je kunt het kopiëren of op «Naar de marktkapitalisatie-bot» klikken om met dit adres verder te werken.
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-06.png" alt=""><figcaption><p>Controleer servicekosten en totale aankoop en klik op aanmaken en eerste aankoop</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Controleer servicekosten en totale aankoop en klik op aanmaken en eerste aankoop</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Aangemaakt: het tokenadres en de afgeronde stappen worden getoond</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Aangemaakt: het tokenadres en de afgeronde stappen worden getoond</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

@@ -11,13 +11,13 @@ description: >-
 
 Buka situs resmi Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock), klik `Connect Wallet` di kanan atas untuk menghubungkan dompet.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Muncul halaman pilihan dompet; jika memasang Tonkeeper, pilih Tonkeeper. Jika memasang ekstensi dompet lain, pilih ekstensi yang Anda pasang.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Setelah dompet terhubung, alamat dompet tampil di kanan atas.
 
@@ -27,11 +27,11 @@ Setelah dompet terhubung, alamat dompet tampil di kanan atas.
 
 Klik `Add lock` di tengah halaman.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Isi info kunci pool/token
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** alamat kontrak yang akan dikunci.
 

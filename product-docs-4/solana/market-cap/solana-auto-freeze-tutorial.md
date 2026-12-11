@@ -23,13 +23,13 @@ Abre [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentool
 
 Pulsa **Connect** y confirma **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/autofreeze-enter.png" alt="Congelación automática"><figcaption><p>Entra; conecta y confirma Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-enter.png" alt="Congelación automática"><figcaption><p>Entra; conecta y confirma Solana Mainnet</p></figcaption></figure>
 
 ### 2. Elige el modo de vigilancia
 
 En «Ajustes de monitoreo» elige el modo. Por defecto «uno a muchos»: basta un monedero para vigilar todos los tokens seleccionados. «Muchos a muchos» empareja monedero y token (el 1 con el 1, etc.). Usa «uno a muchos» si todos comparten un monedero de firma; «muchos a muchos» si cada token necesita el suyo.
 
-<figure><img src="../../.gitbook/assets/b2-autofreeze-monitor-settings.png" alt="Ajustes"><figcaption><p>Por defecto «uno a muchos». Congelación y enganche automáticos cerrados</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-monitor-settings.png" alt="Ajustes"><figcaption><p>Por defecto «uno a muchos». Congelación y enganche automáticos cerrados</p></figcaption></figure>
 
 ### 3. Activa «congelación automática» y «enganche automático» si hace falta
 
@@ -45,19 +45,19 @@ Marcados como opcionales y cerrados. Al abrirlos puedes configurar notificacione
 
 **Notificación de Telegram:** cerrada por defecto. Al activarla aparece «ID del grupo», con el marcador «Introduce el ID de tu grupo de Telegram». Cómo obtenerlo e invitar al bot: [Configurar avisos](set-up-auto-freeze-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram"><figcaption><p>La notificación está cerrada; actívala y rellena el ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram"><figcaption><p>La notificación está cerrada; actívala y rellena el ID</p></figcaption></figure>
 
 **Condiciones:** por defecto se dispara todo. «Filtrar por tamaño de compra» está cerrado; al abrirlo aparecen «SOL comprados ≥» y «TOKEN comprados ≥», con el marcador «déjalo vacío si no pones condición». No hay campo USDC.
 
-<figure><img src="../../.gitbook/assets/b4-autofreeze-trigger-fields.png" alt="Condiciones"><figcaption><p>Al filtrar, usa SOL o TOKEN comprados</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-order-size.png" alt="Condiciones"><figcaption><p>Al filtrar, usa SOL o TOKEN comprados</p></figcaption></figure>
 
 **Lista blanca de congelación:** las direcciones añadidas no se congelan. Una por línea.
 
-<figure><img src="../../.gitbook/assets/b5-autofreeze-whitelist-empty.png" alt="Lista blanca"><figcaption><p>Lista blanca: una dirección por línea</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-whitelist.png" alt="Lista blanca"><figcaption><p>Lista blanca: una dirección por línea</p></figcaption></figure>
 
 **Selección de DEX / ruta de liquidez:** por defecto PumpFun Swap; las opciones actuales son Raydium CLMM y PumpFun Swap. La ayuda, a la vez, dice: «Ahora se admite añadir y seguir el pool de liquidez USDC de Raydium CLMM; asegúrate de que el monedero de seguimiento tiene SOL, tokens y algo de USDC», y «para añadir tokens, cierra primero el seguimiento; si falla, refresca». El desplegable incluye PumpFun Swap y la ayuda solo menciona Raydium CLMM: elige el DEX del pool real y lee la ayuda.
 
-<figure><img src="../../.gitbook/assets/b6-autofreeze-dex-dropdown.png" alt="DEX"><figcaption><p>Opciones Raydium CLMM y PumpFun Swap; por defecto PumpFun Swap</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-dex-dropdown.png" alt="DEX"><figcaption><p>Opciones Raydium CLMM y PumpFun Swap; por defecto PumpFun Swap</p></figcaption></figure>
 
 ### 5. Añade tokens a la cola
 
@@ -65,7 +65,7 @@ Marcados como opcionales y cerrados. Al abrirlos puedes configurar notificacione
 
 Al pulsar «Añadir token», la ventana «Añadir vigilancia de token» es igual que en seguimiento: direcciones una por línea, número sin duplicados y «Vaciar» o «Aceptar».
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Añadir tokens"><figcaption><p>Añade tokens a la cola, una dirección por línea</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Añadir tokens"><figcaption><p>Añade tokens a la cola, una dirección por línea</p></figcaption></figure>
 
 Para añadir tokens, cierra antes el seguimiento; si falla, refresca.
 
@@ -75,7 +75,7 @@ En «Monederos de ejecución de congelación» pulsa «Importar monedero». Tamb
 
 En «uno a muchos», todos los tokens usan un monedero de firma. En «muchos a muchos», el 1 corresponde al 1 y el número de marcados no puede superar el de tokens; al quitar tokens, los monederos sobrantes se desmarcan.
 
-<figure><img src="../../.gitbook/assets/b8-autofreeze-wallets-empty.png" alt="Monederos"><figcaption><p>Importa los monederos de congelación; si no hay, la lista está vacía</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-wallets-empty.png" alt="Monederos"><figcaption><p>Importa los monederos de congelación; si no hay, la lista está vacía</p></figcaption></figure>
 
 ### 7. Pulsa «Ejecutar seleccionados» y mantén la página abierta
 
@@ -83,7 +83,7 @@ Marca los tokens y sus monederos, revisa las reglas y pulsa «Ejecutar seleccion
 
 El registro vacío indica que tras iniciar se verán compras y resultados; «Vaciar registro» borra. Abajo se marca «Comisión: 5 %».
 
-<figure><img src="../../.gitbook/assets/b9-autofreeze-run-and-logs.png" alt="Registro"><figcaption><p>Ejecuta en la cola y mira el registro. Abajo, comisión 5 %</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-run-log.png" alt="Registro"><figcaption><p>Ejecuta en la cola y mira el registro. Abajo, comisión 5 %</p></figcaption></figure>
 
 Si activaste la notificación, el grupo recibe los avisos. La imagen solo muestra el formato.
 

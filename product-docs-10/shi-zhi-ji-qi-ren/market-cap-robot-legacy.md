@@ -32,7 +32,7 @@ Piyasa değeri botu sayfasına girin, sağ üstteki cüzdan bağlama düğmesine
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Ağı seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Ağı seçin</p></figcaption></figure>
 
 ### 2. Temel ayarlar
 
@@ -60,7 +60,7 @@ Dört mod arasından seçim yapabilirsiniz: fiyat yükseltme, fiyat düşürme, 
 
 Cüzdanların eşzamanlı işlem yapmasını kullanacaksanız önce `Onayla`ya, sonra `Tek tıkla al`a tıklayın.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Fiyat yükseltme modu parametreleri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Fiyat yükseltme modu parametreleri</p></figcaption></figure>
 
 #### Fiyat düşürme modu:
 
@@ -74,7 +74,7 @@ Cüzdanların eşzamanlı işlem yapmasını kullanacaksanız önce `Onayla`ya, 
 
 Cüzdanların eşzamanlı işlem yapmasını kullanacaksanız önce `Onayla`ya, sonra `Tek tıkla sat`a tıklayın.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Fiyat düşürme modu parametreleri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Fiyat düşürme modu parametreleri</p></figcaption></figure>
 
 #### Hacim üretme modu:
 
@@ -89,7 +89,7 @@ Cüzdanların eşzamanlı işlem yapmasını kullanacaksanız önce `Onayla`ya, 
 * **Cüzdan kullanım sırası:** sıralı, rastgele
 * **gasLimit / gasPrice / cüzdanların eşzamanlı işlemi:** çok cüzdanla aynı anda alım satım (<mark style="color:purple;">hacim üretme modu desteklemez</mark>), yürütme sayısı ayarlanabilir (varsayılan bir kez)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Hacim üretme modu parametreleri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Hacim üretme modu parametreleri</p></figcaption></figure>
 
 #### Düşükten alıp yüksekten satma modu:
 
@@ -103,7 +103,7 @@ Cüzdanların eşzamanlı işlem yapmasını kullanacaksanız önce `Onayla`ya, 
 * **Cüzdan kullanım sırası:** sıralı, rastgele
 * **gasLimit / gasPrice / cüzdanların eşzamanlı işlemi:** çok cüzdanla aynı anda alım satım (<mark style="color:purple;">düşükten alıp yüksekten satma modu desteklemez</mark>), yürütme sayısı ayarlanabilir (varsayılan bir kez)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Düşükten alıp yüksekten satma modu parametreleri</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Düşükten alıp yüksekten satma modu parametreleri</p></figcaption></figure>
 
 ### 4. Cüzdanları içe aktarın
 

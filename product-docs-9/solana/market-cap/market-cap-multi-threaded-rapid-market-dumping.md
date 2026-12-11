@@ -30,7 +30,7 @@ Ein Feld „Zielpreis“ gibt es hier nicht, ebenso wenig RaydiumV2, RaydiumV3 o
 
 Das Ausführungsintervall (Sekunden) liegt standardmäßig bei 0 bis 1, die Slippage (%) bei 10, GAS steht auf „Standard“ mit 500000. Die erweiterten Einstellungen sind aus: Multithreading, mehrere Token gleichzeitig, Runden. Der Text dazu lautet: „Alle optionalen Funktionen sind hier gesammelt, standardmäßig eingeklappt – nicht anfassen, wenn du sie nicht brauchst.“
 
-<figure><img src="../../.gitbook/assets/e6-raydium-dump.png" alt="Standardparameter im Modus Dump, Multithreading aus"><figcaption><p>„Dump“ wählen. Standardbetrag fest 1000, Multithreading standardmäßig aus</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-dump.png" alt="Standardparameter im Modus Dump, Multithreading aus"><figcaption><p>„Dump“ wählen. Standardbetrag fest 1000, Multithreading standardmäßig aus</p></figcaption></figure>
 
 ### 3. Für parallele Transaktionen „Multithreading“ einschalten
 
@@ -38,13 +38,13 @@ Nach dem Einschalten zeigt der Bereich „1 aktiv“. Es erscheinen „Multithre
 
 Brauchst du keine parallelen Transaktionen, lass „Multithreading“ aus.
 
-<figure><img src="../../.gitbook/assets/e8-raydium-multithread.png" alt="Multithreading im Modus Dump aktiviert, Standard 4, Abstand 3 bis 4 Sekunden"><figcaption><p>Nach dem Einschalten von „Multithreading“ steht dort 1 aktiv, standardmäßig 4 parallel, Abstand 3 bis 4 Sekunden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-multithread.png" alt="Multithreading im Modus Dump aktiviert, Standard 4, Abstand 3 bis 4 Sekunden"><figcaption><p>Nach dem Einschalten von „Multithreading“ steht dort 1 aktiv, standardmäßig 4 parallel, Abstand 3 bis 4 Sekunden</p></figcaption></figure>
 
 ### 4. Auf „Start“ klicken und die Seite offen lassen
 
 Klicke im „Laufprotokoll“ auf „Start“, zum Beenden auf „Stop“. Ohne gewählten Token zeigt „Aktueller Preis“ unter Umständen $ NaN. Rechts steht „Gebühr: 0,001 SOL“. Während des Laufs bleibt die Seite offen. Screenshots von Ergebnissen gibt es hier nicht.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>„Start“ klicken. Gebühr 0,001 SOL</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

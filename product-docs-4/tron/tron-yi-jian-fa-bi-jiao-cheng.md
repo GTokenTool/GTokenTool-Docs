@@ -27,7 +27,7 @@ Abre [https://tron.gtokentool.com/createToken](https://tron.gtokentool.com/creat
 
 Confirma que la red de arriba a la derecha es «Red principal» y pulsa «Conectar monedero»; elige TronLink y autoriza. El «Plan de energía» de la parte superior muestra la energía y el ancho de banda de la dirección actual; no hace falta hacer staking: al pulsar «Empezar a crear» se alquila lo que falte a precio de mercado.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Conectar el monedero"><figcaption><p>Confirma la red y conecta el monedero arriba a la derecha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Conectar el monedero"><figcaption><p>Confirma la red y conecta el monedero arriba a la derecha</p></figcaption></figure>
 
 ### 2. Elige el tipo de token
 
@@ -38,7 +38,7 @@ La página ofrece dos contratos TRC-20:
 
 Si solo quieres un token normal, elige el estándar.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Elegir el tipo de token"><figcaption><p>Elige token estándar o con impuestos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Elegir el tipo de token"><figcaption><p>Elige token estándar o con impuestos</p></figcaption></figure>
 
 ### 3. Rellena los datos del token
 
@@ -48,7 +48,7 @@ Si solo quieres un token normal, elige el estándar.
 * **Suministro total**: se acuña entero al desplegar a la dirección administradora; el contrato no tiene método de acuñación y el total no cambia después.
 * **Dirección administradora**: el monedero que tendrá los tokens, normalmente el conectado. Se registra como owner y solo conserva los permisos de transferencia (transferOwnership) y renuncia (renounceOwnership); no hay pausa, lista negra ni cambio de tasas.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Rellenar los datos del token"><figcaption><p>Rellena los datos del token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Rellenar los datos del token"><figcaption><p>Rellena los datos del token</p></figcaption></figure>
 
 ### 4. Revisa las comisiones y crea
 
@@ -60,7 +60,7 @@ Al pie del formulario aparece el coste del despliegue:
 
 Confirma que el total «estimado» cabe en el saldo y pulsa «Empezar a crear»; revisa la transacción en TronLink y confirma. Cuando se confirme en la cadena, la página muestra la dirección del contrato del nuevo token y el código fuente usado en el despliegue.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Revisar las comisiones y crear"><figcaption><p>Revisa las comisiones y pulsa «Empezar a crear»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Revisar las comisiones y crear"><figcaption><p>Revisa las comisiones y pulsa «Empezar a crear»</p></figcaption></figure>
 
 ### 5. Si necesitas abrirlo (opcional)
 

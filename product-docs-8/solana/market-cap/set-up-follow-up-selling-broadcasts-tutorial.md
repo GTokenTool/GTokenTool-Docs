@@ -37,7 +37,7 @@ Ouvrez la page du bot de copy-sell : [https://sol.gtokentool.com/zh-CN/market/fo
 
 Sous « Règles de vente », trouvez « Notifications et infrastructure ». C’est une option : le suivi fonctionne même sans la remplir. Sur la page de copy-sell, « Notification Telegram » est activée par défaut. Saisissez dans « ID du groupe » l’ID copié à l’étape précédente ; le texte indicatif est « Saisissez l’ID de votre groupe Telegram ».
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notification Telegram et ID du groupe dans Notifications et infrastructure"><figcaption><p>Renseignez l’ID de votre groupe Telegram dans « ID du groupe »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notification Telegram et ID du groupe dans Notifications et infrastructure"><figcaption><p>Renseignez l’ID de votre groupe Telegram dans « ID du groupe »</p></figcaption></figure>
 
 Après la saisie, lancez le suivi et gardez la page ouverte. Si la configuration est correcte, le groupe reçoit les messages de vente. La capture ci-dessous montre un ancien format d’alerte : elle sert seulement à illustrer la structure du message, pas le résultat de cette procédure.
 

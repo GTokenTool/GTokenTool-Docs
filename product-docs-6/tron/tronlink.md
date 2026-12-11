@@ -19,13 +19,13 @@ TronLink (в китайской версии — Bobo Wallet) — кошелёк
 
 Откройте официальный сайт TronLink: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/) и нажмите на значок Google Chrome — откроется страница установки расширения.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Нажмите на значок Google Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Нажмите на значок Google Chrome</p></figcaption></figure>
 
 Можно также перейти на страницу установки расширения по прямой ссылке:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) — и нажать Add To Chrome (добавить в Chrome).
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Добавить в Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Добавить в Chrome</p></figcaption></figure>
 
 В появившемся окне нажмите «Добавить расширение».
 

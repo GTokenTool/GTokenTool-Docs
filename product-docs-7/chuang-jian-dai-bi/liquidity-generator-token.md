@@ -26,15 +26,15 @@ description: "عملة التسويق وإعادة التغذية: ضريبة ا
 
 افتح [صفحة الإصدار](https://www.gtokentool.com/tokenfactory?chainId=56)، اختر الشبكة ثم «ربط المحفظة» و**Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة من القائمة العلوية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة من القائمة العلوية</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند الربط</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected عند الربط</p></figcaption></figure>
 
 ### 2. اختر النوع واملأ الأساسيات
 
 في «اختيار نوع العملة» اضغط **عملة التسويق وإعادة التغذية**، واملأ الاسم والرمز والفواصل والعرض ومحفظة التسويق.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>اختر عملة التسويق واملأ الأساسيات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>اختر عملة التسويق واملأ الأساسيات</p></figcaption></figure>
 
 ### 3. املأ الزوج والخيارات
 
@@ -42,13 +42,13 @@ description: "عملة التسويق وإعادة التغذية: ضريبة ا
 
 افتح «خيارات الوظائف» حسب الحاجة: الافتتاح، رسوم البيع والشراء (نسب التسويق/إعادة التغذية/الحرق)، قتل البوتات، زيادة الحائزين، تحديد الشراء، رسوم التحويل، عمولة الإحالة. بدون «رسوم البيع والشراء» لا تُفرض ضريبة ولا تعمل خيارات مثل التحديد.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>اختر الزوج واضبط الرسوم والوظائف</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>اختر الزوج واضبط الرسوم والوظائف</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 تأكد أن رسوم النشر **0.05 BNB**، وغاز المحفظة منفصل. اضغط «إنشاء العملة» وأكد.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 5. بعد النشر
 

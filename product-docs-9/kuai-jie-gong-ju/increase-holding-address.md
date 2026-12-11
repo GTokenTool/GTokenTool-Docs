@@ -19,19 +19,19 @@ Das **Tool zum Erhöhen der Holder-Adressen** von **GTokenTool** ist auf die On-
 
 Öffne [Holder-Adressen erhöhen](https://gtokentool.com/increaseAddr?chainId=56), verbinde deine Wallet und prüfe das Netzwerk.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Token und Mengen eintragen
 
 Token-Adresse, Betrag pro Adresse und gewünschte Anzahl Adressen eintragen; maximal 200 Adressen pro Durchgang, darüber wird automatisch aufgeteilt.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Token, Betrag pro Adresse und Gesamtzahl eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Token, Betrag pro Adresse und Gesamtzahl eintragen</p></figcaption></figure>
 
 ### 3. Servicegebühr prüfen und senden
 
 Die Gebühr fällt pro Batch an; prüfen, senden und in der Wallet bestätigen.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Servicegebühr prüfen und senden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Servicegebühr prüfen und senden</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

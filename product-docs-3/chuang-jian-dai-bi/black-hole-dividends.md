@@ -26,15 +26,15 @@ Dividen bergantung pada volume transaksi nyata dan tindakan pembakaran pengguna 
 
 Buka halaman penerbitan [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pilih jaringan di menu atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih dividen black hole dan isi informasi dasar
 
 Di "Pilih jenis token" klik **Dividen black hole**, lalu isi nama token, simbol, desimal, total supply, dan alamat dompet marketing.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Pilih dividen black hole dan isi informasi dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Pilih dividen black hole dan isi informasi dasar</p></figcaption></figure>
 
 ### 3. Isi pasangan trading dan dividen
 
@@ -50,13 +50,13 @@ Buka "Opsi fitur" sesuai kebutuhan; setiap tombol membuka pengaturannya sendiri:
 * **Biaya transfer**: transfer antar-dompet juga dikenai pajak (default hanya transaksi DEX).
 * **Bonus referral**: pengguna mentransfer 1 token ini untuk mengikat atasan dan mendapat bonus per level.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Pilih pasangan trading dan koin dividen, buka opsi fitur sesuai kebutuhan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Pilih pasangan trading dan koin dividen, buka opsi fitur sesuai kebutuhan</p></figcaption></figure>
 
 ### 4. Periksa biaya lalu deploy
 
 Gulir ke area "Deploy", pastikan biaya layanan deploy platform **0,01 BNB**, dan biaya jaringan dompet dihitung terpisah. Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu on-chain.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 5. Setelah deploy selesai
 

@@ -20,47 +20,47 @@ PancakeSwap adalah DEX yang paling umum dipakai di BSC. Artikel ini mengikuti al
 
 Buka PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc), lalu klik hubungkan dompet di kanan atas.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>Buka PancakeSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>Buka PancakeSwap</p></figcaption></figure>
 
 Pilih MetaMask dan konfirmasi di dompet.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Pilih dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Pilih dompet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Berhasil terhubung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Berhasil terhubung</p></figcaption></figure>
 
 ### 2. Buka halaman likuiditas dan pilih V2
 
 Di menu, cari "Earn" → "Farms / Liquidity", atau langsung buka [halaman posisi likuiditas](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Masuk ke likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Masuk ke likuiditas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Halaman posisi likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Halaman posisi likuiditas</p></figcaption></figure>
 
 Klik "Tambah likuiditas".
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Tambah likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Tambah likuiditas</p></figcaption></figure>
 
 ### 3. Pilih pasangan trading
 
 Pilih dua token: umumnya BNB atau USDT di sisi kiri, dan token Anda sendiri di sisi kanan.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Pilih pasangan trading</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Pilih pasangan trading</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Cari token Anda</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Cari token Anda</p></figcaption></figure>
 
 Setelah memilih pasangan, pastikan memilih "Tambah likuiditas V2". V3 hanya cocok untuk token standar; token berfitur wajib memakai V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>Pilih V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Pilih V2</p></figcaption></figure>
 
 ### 4. Masukkan jumlah, otorisasi, lalu tambah
 
 Isi jumlah kedua token sesuai rencana Anda. Rasio kedua jumlah adalah harga awal: misalnya 1000 USDT + 1000 token berarti harga pembukaan 1U.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Masukkan jumlah kedua sisi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Masukkan jumlah kedua sisi</p></figcaption></figure>
 
 Otorisasi USDT dan token Anda satu per satu.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Otorisasi token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Otorisasi token</p></figcaption></figure>
 
 Setelah otorisasi berhasil, klik "Tambah" dan konfirmasi di dompet. Setelah selesai, kembali ke halaman likuiditas untuk melihat info pool.
 
@@ -70,25 +70,25 @@ Setelah otorisasi berhasil, klik "Tambah" dan konfirmasi di dompet. Setelah sele
 
 Di halaman likuiditas, temukan posisi Anda dan klik "Kelola pasangan ini".
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Kelola posisi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Kelola posisi</p></figcaption></figure>
 
 Klik "Hapus".
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Hapus likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Hapus likuiditas</p></figcaption></figure>
 
 Pilih persentase penarikan: 50% menarik setengah, `Maks` menarik 100%.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Pilih persentase penarikan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Pilih persentase penarikan</p></figcaption></figure>
 
 Klik otorisasi dan setujui di dompet.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Otorisasi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Otorisasi</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
 
 Klik "Hapus" lagi dan konfirmasi transaksi bertahap untuk menarik likuiditas. Setelah kembali ke halaman likuiditas, posisi akan hilang.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Konfirmasi penarikan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Konfirmasi penarikan</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Menunggu on-chain</p></figcaption></figure>
 

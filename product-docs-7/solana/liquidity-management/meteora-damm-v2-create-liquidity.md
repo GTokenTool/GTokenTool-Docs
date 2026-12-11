@@ -22,7 +22,7 @@ description: "اختر Meteora DAMM V2 في صفحة إنشاء السيولة �
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="صفحة CreatePool لنوع DAMM V2 فارغة"><figcaption><p>إنشاء مجمع سيولة · Meteora DAMM V2 (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="صفحة CreatePool لنوع DAMM V2 فارغة"><figcaption><p>إنشاء مجمع سيولة · Meteora DAMM V2 (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر نوع المجمع «DAMM V2»
 

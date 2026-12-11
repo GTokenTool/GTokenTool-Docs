@@ -18,7 +18,7 @@ Setelah dibuat, kunci token dan kunci LP masuk ke "Riwayat kunci saya". Halaman 
 
 Buka [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), hubungkan dompet yang dipakai saat membuat kunci, dan pilih jaringan terkait.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Riwayat kunci saya: kunci token dan kunci LP tercantum bersama</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Riwayat kunci saya: kunci token dan kunci LP tercantum bersama</p></figcaption></figure>
 
 Daftar menampilkan kunci token dan kunci LP sekaligus, termasuk nomor catatan, jenis, alamat token atau LP, nama kunci, jumlah kunci, jumlah yang sudah dibuka, waktu buka, dan status.
 
@@ -36,7 +36,7 @@ Sebelum jatuh tempo, pintu masuk buka tidak muncul, dan kontrak tidak mendukung 
 
 ### 4. Perpanjang durasi
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Klik "Tambah durasi kunci" lalu isi waktu buka yang lebih lambat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Klik "Tambah durasi kunci" lalu isi waktu buka yang lebih lambat</p></figcaption></figure>
 
 Klik `Tambah durasi kunci` di sisi kanan catatan, lalu pilih waktu yang lebih lambat dari waktu buka saat ini. Setelah dikonfirmasi, jumlah kunci tetap dan hanya waktu buka yang dimundurkan.
 

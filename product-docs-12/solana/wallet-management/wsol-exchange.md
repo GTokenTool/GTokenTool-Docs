@@ -22,19 +22,19 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https:/
 
 De standaardrichting is **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Formulier voor het inpakken van SOL"><figcaption><p>Richting inpakken: SOL boven, WSOL onder</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Formulier voor het inpakken van SOL"><figcaption><p>Richting inpakken: SOL boven, WSOL onder</p></figcaption></figure>
 
 ### 2. Voer een bedrag in en bevestig het inpakken
 
 Voer een bedrag in of gebruik **25% / 50% / 75% / MAX**. Controleer dat de koers 1:1 is, klik op verbinden/bevestigen en onderteken in je wallet.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Inpakken bevestigen"><figcaption><p>1 SOL = 1 WSOL; onderteken na bevestiging</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Inpakken bevestigen"><figcaption><p>1 SOL = 1 WSOL; onderteken na bevestiging</p></figcaption></figure>
 
 ### 3. Schakel om naar uitpakken (WSOL → SOL)
 
 Klik op de pijl "Omwisselen" in het midden om naar WSOL → SOL te gaan. De percentageknoppen verdwijnen; de pagina meldt altijd dat je WSOL alleen volledig naar SOL kunt omwisselen.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Richting uitpakken van WSOL"><figcaption><p>Omschakelen naar WSOL → SOL (alleen volledig)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Richting uitpakken van WSOL"><figcaption><p>Omschakelen naar WSOL → SOL (alleen volledig)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Uitpakken kan alleen volledig. Wil je maar een deel van je WSOL omzetten, gebruik dan eerst een andere tool, of pak alleen het bedrag in dat je nodig hebt.

@@ -27,7 +27,7 @@ description: "توليد عنوان محفظة Solana مميز ببادئة أو
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="صفحة توليد العنوان المميز"><figcaption><p>توليد العنوان المميز (Base58، 58 حرفًا)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="صفحة توليد العنوان المميز"><figcaption><p>توليد العنوان المميز (Base58، 58 حرفًا)</p></figcaption></figure>
 
 ### 2. أدخل البادئة واللاحقة والخيارات
 
@@ -35,9 +35,9 @@ description: "توليد عنوان محفظة Solana مميز ببادئة أو
 * **حساسية حالة الأحرف**: الافتراضي «لا»؛ وحين تحتاج تطابقًا دقيقًا لحالة الأحرف بدّلها إلى «نعم».
 * **عدد الخيوط**: يمكن اختيار 1 / 4 / 8 / 16، والافتراضي 1. ويمكن رفعه لتسريع التوليد إن كانت قدرة الجهاز تسمح.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="البادئة واللاحقة"><figcaption><p>إدخال بادئة ولاحقة العنوان المميز</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="البادئة واللاحقة"><figcaption><p>إدخال بادئة ولاحقة العنوان المميز</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="تفعيل حساسية حالة الأحرف"><figcaption><p>ضبط «حساسية حالة الأحرف» على «نعم»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="تفعيل حساسية حالة الأحرف"><figcaption><p>ضبط «حساسية حالة الأحرف» على «نعم»</p></figcaption></figure>
 
 {% hint style="warning" %}
 لا تستخدم الأحرف المحظورة في Base58: `0` و`O` و`I` و`l`. وطول مخصص مفرط قد يعني عدم الوصول إلى نتيجة لمدة طويلة.
@@ -47,7 +47,7 @@ description: "توليد عنوان محفظة Solana مميز ببادئة أو
 
 اضغط «توليد»، وستعرض الصفحة العدد المولّد والسرعة وصعوبة المطابقة والوقت المتوقع. وعند العثور على مطابقة **احفظ المفتاح الخاص فورًا**، ثم استورده في Phantom أو غيره من المحافظ. وإذا احتجت الإيقاف اضغط «إيقاف».
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="التوليد والإيقاف"><figcaption><p>عدد الخيوط وزر «توليد / إيقاف»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="التوليد والإيقاف"><figcaption><p>عدد الخيوط وزر «توليد / إيقاف»</p></figcaption></figure>
 
 {% hint style="danger" %}
 المفتاح الخاص يعني التحكم الكامل في الأصول. احتفظ بنسخة احتياطية غير متصلة، ولا تأخذ لقطات شاشة وترسلها في تطبيقات المحادثة؛ وفقدانه يعني عدم استعادته. والعنوان المميز أكثر لفتًا للانتباه، فيحتاج حرصًا أكبر على الحفظ.

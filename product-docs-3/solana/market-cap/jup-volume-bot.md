@@ -33,15 +33,15 @@ Klik **Connect** di kanan atas untuk menghubungkan dompet, pastikan jaringan **S
 
 Di atas halaman ada dua tab "Manajemen kapitalisasi pasar" dan "Riwayat berjalan", serta "Layar penuh". Di bawahnya "Laporan data" (bertanda "data diperbarui otomatis setiap 40 detik") dan "Verifikasi saldo".
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Halaman manajemen kapitalisasi pasar, kiri kapitalisasi pasar, DEX default PumpFun AMM"><figcaption><p>Masuk manajemen kapitalisasi pasar dari pintu "Kapitalisasi pasar", hubungkan dompet dan pastikan jaringan Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Halaman manajemen kapitalisasi pasar, kiri kapitalisasi pasar, DEX default PumpFun AMM"><figcaption><p>Masuk manajemen kapitalisasi pasar dari pintu "Kapitalisasi pasar", hubungkan dompet dan pastikan jaringan Solana Mainnet</p></figcaption></figure>
 
 ### 2. Pilih pasangan token dan DEX
 
 Di "Pasangan token" (01), klik "Pilih token tujuan" dan isi token tujuan. "Koin dasar (koin nilai)" default SOL (alamat pada tangkapan layar tampil So11...1112). Setelah diklik muncul jendela "Pilih koin dasar" dengan daftar: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Pasangan token: pilih token tujuan, koin dasar SOL, DEX PumpFun AMM"><figcaption><p>Pilih token tujuan dan koin dasar. Pintu "Kapitalisasi pasar" default DEX PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Pasangan token: pilih token tujuan, koin dasar SOL, DEX PumpFun AMM"><figcaption><p>Pilih token tujuan dan koin dasar. Pintu "Kapitalisasi pasar" default DEX PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Jendela pilih koin dasar"><figcaption><p>Pilih koin dasar: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Jendela pilih koin dasar"><figcaption><p>Pilih koin dasar: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 "Pilih DEX" di pintu "Kapitalisasi pasar" default PumpFun AMM. Dropdown berisi 11 item, label berurutan: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. Menu tidak memuat nama Letsbonk atau LetsBonk, juga tidak ada opsi bernama Raydium Auto, RaydiumV2, RaydiumV3, dan halaman tidak memiliki kontrol "jenis pool" terpisah.
 
@@ -49,9 +49,9 @@ Penjelasan halaman menyebut Raydium Auto akan memilih pool secara otomatis di AM
 
 Di bawah pasangan token ada peringatan "Wajib dibaca": slippage beli jangan terlalu tinggi, pembelian jangan terlalu cepat agar tidak diserang bot sandwich; jika ada beberapa base pool, pilih DEX yang sesuai. Kerugian ekonomi akibat pengaturan atau pemilihan pool yang salah bukan tanggung jawab platform. Ikuti petunjuk halaman.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Bagian awal dropdown pilih DEX"><figcaption><p>Bagian awal pilihan DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Bagian awal dropdown pilih DEX"><figcaption><p>Bagian awal pilihan DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Bagian akhir dropdown pilih DEX"><figcaption><p>Bagian akhir pilihan DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Bagian akhir dropdown pilih DEX"><figcaption><p>Bagian akhir pilihan DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Impor dompet
 
@@ -59,7 +59,7 @@ Di "Daftar dompet" (06), tombolnya "Impor dompet", "Muat ulang dompet", "Hapus s
 
 "Jual semua" dipakai untuk menjual token tujuan di dompet terpilih. Artikel ini hanya menjelaskan fungsi tombol; "Jual semua" tidak dijalankan. Disarankan klik "Muat ulang dompet" sebelum setiap penggunaan. Jangan menempel private key di tutorial atau chat.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Status kosong daftar dompet"><figcaption><p>Klik "Impor dompet" untuk menambah. Daftar kosong jika belum diimpor</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Status kosong daftar dompet"><figcaption><p>Klik "Impor dompet" untuk menambah. Daftar kosong jika belum diimpor</p></figcaption></figure>
 
 ### 4. Lihat empat mode, lalu atur parameter dengan contoh "Pump"
 
@@ -74,13 +74,13 @@ Penjelasan pengaturan lanjutan: "Semua fitur opsional dikumpulkan di sini, defau
 
 Artikel ini memakai "Pump" sebagai contoh: pastikan mode "Pump", periksa nominal, interval eksekusi, slippage, dan GAS, lalu buka pengaturan lanjutan sesuai kebutuhan.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Nominal default, parameter eksekusi, dan pengaturan lanjutan mode pump"><figcaption><p>Contoh "Pump": default tetap 0,01 SOL, interval 0–1 detik, slippage 10%, GAS default 500.000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Nominal default, parameter eksekusi, dan pengaturan lanjutan mode pump"><figcaption><p>Contoh "Pump": default tetap 0,01 SOL, interval 0–1 detik, slippage 10%, GAS default 500.000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Parameter default mode dump"><figcaption><p>Ringkasan mode dump. Langkah lengkap ada di tutorial dump cepat multi-thread</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Parameter default mode dump"><figcaption><p>Ringkasan mode dump. Langkah lengkap ada di tutorial dump cepat multi-thread</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Parameter default mode volume trading"><figcaption><p>Ringkasan mode volume: probabilitas beli/jual, rentang nominal beli, persentase nominal jual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Parameter default mode volume trading"><figcaption><p>Ringkasan mode volume: probabilitas beli/jual, rentang nominal beli, persentase nominal jual</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Parameter default mode volume anti-MEV"><figcaption><p>Ringkasan mode volume anti-MEV. Langkah lengkap ada di tutorial volume anti-MEV</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Parameter default mode volume anti-MEV"><figcaption><p>Ringkasan mode volume anti-MEV. Langkah lengkap ada di tutorial volume anti-MEV</p></figcaption></figure>
 
 ### 5. Klik "Mulai", lihat log berjalan
 
@@ -88,7 +88,7 @@ Di "Log berjalan" (07), tombolnya "Mulai" dan "Berhenti". Jika token belum dipil
 
 Setelah klik "Mulai", biarkan halaman ini terbuka; klik "Berhenti" untuk mengakhiri. Hasil berjalan muncul di log. Artikel ini tidak menyertakan tangkapan hasil eksekusi.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL. Jika token belum dipilih, harga saat ini bisa tampil $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Log berjalan: mulai, berhenti, biaya 0,001 SOL"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL. Jika token belum dipilih, harga saat ini bisa tampil $ NaN</p></figcaption></figure>
 
 ## Hasil dan catatan
 

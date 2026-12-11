@@ -26,7 +26,7 @@ Token yönetimi: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya tıklayın; Sui Wallet (Slush) kullanmanız önerilir.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Tokenı arayın veya seçin
 
@@ -42,7 +42,7 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya t
 * **Global engelle**: Tokenın tüm transferlerini tek seferde kısıtlar; acil durumlarda zararı durdurmak için uygundur
 * **Global engeli kaldır**: Global transferleri yeniden açar
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Token yönetimi işlemleri"><figcaption><p>Token yönetimi: ilgili sekmenin işlem alanı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Token yönetimi işlemleri"><figcaption><p>Token yönetimi: ilgili sekmenin işlem alanı</p></figcaption></figure>
 
 Adresi doğruladıktan sonra ilgili düğmeye tıklayın ve açılan cüzdan penceresinde işlemi onaylayın (ücret 1 SUI).
 
@@ -50,7 +50,7 @@ Adresi doğruladıktan sonra ilgili düğmeye tıklayın ve açılan cüzdan pen
 
 **Hesabın dondurmasını kaldır** sekmesine tıklayın, engeli kaldırılacak adresi girin, **Engeli kaldır**’a tıklayın ve cüzdanda onaylayın.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Token yönetimi işlemleri"><figcaption><p>Token yönetimi: ilgili sekmenin işlem alanı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Token yönetimi işlemleri"><figcaption><p>Token yönetimi: ilgili sekmenin işlem alanı</p></figcaption></figure>
 
 ### 5. Sonucu kontrol edin
 

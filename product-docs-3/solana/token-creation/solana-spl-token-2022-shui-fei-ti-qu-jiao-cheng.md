@@ -21,7 +21,7 @@ Pastikan dua hal sebelum mulai:
 
 Buka "Tarik pajak", pilih token Token-2022 dari daftar token dompet, atau tempel alamat token langsung. Halaman membaca mint on-chain dan memeriksa apakah token memiliki konfigurasi pajak transfer.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Masukkan token Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Masukkan token Token-2022</p></figcaption></figure>
 
 ### 2. Hubungkan dompet pemegang otoritas withdraw
 

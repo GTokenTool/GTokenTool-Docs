@@ -26,17 +26,17 @@ description: 更新権限を保持している場合に、トークンの名称�
 
 ウォレットを接続し、ネットワークノードで **Main**（メインネット）を選択します。
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>ウォレットを接続してメインネットを選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>ウォレットを接続してメインネットを選択</p></figcaption></figure>
 
 ### 2. トークンを入力して更新権限の有無を確認
 
 トークンアドレスを入力すると、ページがそのトークンの現在の情報を読み込んで表示します。
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>トークンを入力して情報を読み込む</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>トークンを入力して情報を読み込む</p></figcaption></figure>
 
 現在のウォレットに更新権限がない場合、ページ下部に変更できない旨が表示されます。その場合は更新権限を持つウォレットに切り替えてください。更新権限がすでに放棄されている場合、そのトークンの情報は変更できません。
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>権限がない場合の表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>権限がない場合の表示</p></figcaption></figure>
 
 ### 3. 新しいトークン資料を入力
 

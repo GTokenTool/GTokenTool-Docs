@@ -28,13 +28,13 @@ Token klonlama sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/clone
 
 Sayfanın sağ üstünden dili değiştirebilirsiniz. **Main** ağ düğümünü seçin, ardından cüzdanı bağla’ya tıklayıp cüzdanda onaylayın. Aşağıdaki ekran görüntüsü test ağıyla alınmıştır; gerçek işlemde Main’i seçin.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Cüzdanı bağlama ve ağ seçimi</p></figcaption></figure>
 
 ### 2. Klonlanacak tokenın sözleşme adresini girin
 
 Giriş kutusuna klonlanacak tokenın sözleşme adresini yapıştırın.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Token adresi girme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Token adresi girme</p></figcaption></figure>
 
 Sözleşme adresini henüz bilmiyorsanız üçüncü taraf piyasa platformlarında veya zincir üzerinde bulabilirsiniz. Aşağıda birkaç yaygın platformda sözleşme adresinin yerini gösteriyoruz:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Adresi girdikten sonra araç orijinal tokenın bilgilerini okur ve forma otomatik doldurur: token adı, token sembolü, ondalık basamak, toplam arz, açıklama ve logo. Önce okunan sonucu kontrol edip klonlamak istediğiniz token olduğunu doğrulayın.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Token bilgilerini görüntüleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Token bilgilerini görüntüleme</p></figcaption></figure>
 
 ### 4. Klon bilgilerini ve yetki ayarlarını düzenleyin
 
@@ -66,7 +66,7 @@ Bilgileri gerektiği gibi değiştirin; örneğin token adını değiştirin vey
 
 Ardından yetki ayarlarında güncelleme, dondurma, mint gibi yetkilerden vazgeçip vazgeçmeyeceğinize karar verin. Yetkilerin anlamı normal token oluşturmadakiyle aynıdır; [Solana’da tek tıkla token oluşturma rehberi](token-creation.md) sayfasındaki “Gelişmiş ayarlar” bölümüne bakabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Token bilgilerini düzenleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Token bilgilerini düzenleme</p></figcaption></figure>
 
 ### 5. Gönderin, klonlamayı tamamlayın
 

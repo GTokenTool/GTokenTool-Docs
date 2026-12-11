@@ -21,7 +21,7 @@ description: "कई पतों से अपने FOUR.MEME इनर पू
 
 इस पेज पर **वॉलेट कनेक्ट नहीं करना है**: आगे के वॉलेट प्राइवेट की इम्पोर्ट करके या सीधे जनरेट करके जोड़े जाते हैं, और प्राइवेट की सिर्फ़ इसी मशीन पर इस्तेमाल होती है।
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>एक क्लिक में बेचने का पेज: ऊपर दाईं ओर BNB Chain जाँचें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>एक क्लिक में बेचने का पेज: ऊपर दाईं ओर BNB Chain जाँचें</p></figcaption></figure>
 
 ### 2. टोकन पता भरें और FOUR.MEME चुनें
 
@@ -31,7 +31,7 @@ description: "कई पतों से अपने FOUR.MEME इनर पू
 
 अगर «यह टोकन FOUR.MEME से ग्रेजुएट हो चुका है» का संदेश आए, तो इनर पूल बंद हो चुका है; **SWAP(V2)** या **SWAP(V3)** चुनें।
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>टोकन पता भरें, FOUR.MEME चुनें और पूल उपलब्ध है यह जाँचें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>टोकन पता भरें, FOUR.MEME चुनें और पूल उपलब्ध है यह जाँचें</p></figcaption></figure>
 
 ### 3. स्लिपेज सेट करें
 
@@ -48,7 +48,7 @@ Meme टोकन की कीमत बहुत बदलती है, इ�
 
 इम्पोर्ट पूरा होने पर पॉपअप बंद कर दें, वॉलेट नीचे टेबल में दिखने लगेंगे। हर वॉलेट में गैस के लिए थोड़ा BNB छोड़ें, कम से कम 0.001 BNB रखने की सलाह है।
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>वॉलेट मैनेज: प्राइवेट की इम्पोर्ट कर सकते हैं, या सीधे नया वॉलेट जनरेट कर सकते हैं</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>वॉलेट मैनेज: प्राइवेट की इम्पोर्ट कर सकते हैं, या सीधे नया वॉलेट जनरेट कर सकते हैं</p></figcaption></figure>
 
 ### 5. हर पंक्ति में बिक्री मात्रा भरें
 
@@ -60,7 +60,7 @@ Meme टोकन की कीमत बहुत बदलती है, इ�
 
 टेबल के ऊपर «कुल बिक्री» सभी वॉलेट की मात्रा जोड़कर दिखाता है, जिससे पक्का हो जाए कि कुल मात्रा सही भरी है।
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>तीन वॉलेट की बिक्री मात्रा अलग-अलग भरें, सेवा शुल्क स्तर के हिसाब से जुड़ता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>तीन वॉलेट की बिक्री मात्रा अलग-अलग भरें, सेवा शुल्क स्तर के हिसाब से जुड़ता है</p></figcaption></figure>
 
 ### 6. «एक क्लिक में बेचें» पर क्लिक करें
 
@@ -74,7 +74,7 @@ Meme टोकन की कीमत बहुत बदलती है, इ�
 
 सफल होने पर «स्थिति» **ऑन-चेन** हो जाती है और नीचे इस बंडल का हर ट्रांज़ैक्शन सूचीबद्ध होता है (हर वॉलेट का अप्रूवल, बिक्री, और पहले वॉलेट द्वारा चुकाया गया सेवा शुल्क); हर हैश पर क्लिक करके «ब्लॉक एक्सप्लोरर» में देखा जा सकता है।
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>बिक्री सफल: अप्रूवल, बिक्री और सेवा शुल्क सब ब्लॉक में पैक हो गए</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>बिक्री सफल: अप्रूवल, बिक्री और सेवा शुल्क सब ब्लॉक में पैक हो गए</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

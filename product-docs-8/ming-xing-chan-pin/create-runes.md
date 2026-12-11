@@ -29,15 +29,15 @@ Deux modes de participation sont disponibles : le **lancement standard**, ouvert
 
 Ouvrez [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) et connectez votre portefeuille en haut à droite. Le réseau affiché en haut de page est celui du déploiement ; en changer modifie les frais de service et les fonctionnalités disponibles.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Saisie des paramètres du lancement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Saisie des paramètres du lancement</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Sélection du mode Binance AI exclusif</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Sélection du mode Binance AI exclusif</p></figcaption></figure>
 
 ### 2. Renseignez les paramètres du lancement
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Saisie de l’adresse du token, du prix unitaire, de la quantité par part et de l’adresse de réception</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Saisie de l’adresse du token, du prix unitaire, de la quantité par part et de l’adresse de réception</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Lancement standard ou Binance AI exclusif</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Lancement standard ou Binance AI exclusif</p></figcaption></figure>
 
 Sur BNB Chain, par exemple, renseignez :
 
@@ -53,7 +53,7 @@ En activant « Avancé : plafond total de parts et plafond par adresse », vous 
 * **Nombre total de parts à frapper** : le nombre total de parts disponibles.
 * **Plafond par adresse (parts)** : le nombre maximal de parts par adresse, pour éviter qu’une seule adresse rafle tout.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Réglage du total et du plafond par adresse</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Réglage du total et du plafond par adresse</p></figcaption></figure>
 
 ### 4. Vérifiez les frais et créez
 
@@ -65,7 +65,7 @@ Le bas de page affiche :
 
 Après vérification, cliquez sur `Confirmer la création` et payez les frais de déploiement et le gas dans le portefeuille. Une fois le déploiement réussi, le mint est immédiatement ouvert.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Vérification des frais de déploiement avant l’envoi et la confirmation dans le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Vérification des frais de déploiement avant l’envoi et la confirmation dans le portefeuille</p></figcaption></figure>
 
 ## Résultat et points importants
 
@@ -73,11 +73,11 @@ Après vérification, cliquez sur `Confirmer la création` et payez les frais de
 * Dans [Mes lancements](https://www.gtokentool.com/createInscription/list?chainId=56), vous suivez la progression des ventes et pouvez à tout moment `Fermer le mint` ou `Ouvrir le mint`. Fermé, il n’accepte plus de nouvelles parts ; les tokens déjà distribués ne sont pas affectés.
 * Tous les projets apparaissent dans la [liste des lancements](https://www.gtokentool.com/fwlist), où les utilisateurs peuvent chercher par adresse de token.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Gestion de l’état du mint dans « Mes lancements »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Gestion de l’état du mint dans « Mes lancements »</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Liste des lancements</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Liste des lancements</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>La page de détail telle que la voit l’utilisateur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>La page de détail telle que la voit l’utilisateur</p></figcaption></figure>
 
 ## Questions fréquentes
 

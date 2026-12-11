@@ -27,7 +27,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](htt
 
 Controleer of rechtsboven Chinees en **Solana Mainnet** staan.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Pagina voor vanity-adressen"><figcaption><p>Vanity-adressen genereren (Base58, 58 tekens)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Pagina voor vanity-adressen"><figcaption><p>Vanity-adressen genereren (Base58, 58 tekens)</p></figcaption></figure>
 
 ### 2. Vul prefix, suffix en opties in
 
@@ -35,9 +35,9 @@ Controleer of rechtsboven Chinees en **Solana Mainnet** staan.
 * **Hoofdlettergevoelig**: standaard "Nee"; zet op "Ja" als de exacte schrijfwijze moet kloppen.
 * **Aantal threads**: kies 1 / 4 / 8 / 16, standaard 1. Heb je een krachtige machine, verhoog dan het aantal om sneller te zoeken.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Prefix en suffix"><figcaption><p>Vul de vanity-prefix en -suffix in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Prefix en suffix"><figcaption><p>Vul de vanity-prefix en -suffix in</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Hoofdlettergevoeligheid aanzetten"><figcaption><p>Zet "Hoofdlettergevoelig" op "Ja"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Hoofdlettergevoeligheid aanzetten"><figcaption><p>Zet "Hoofdlettergevoelig" op "Ja"</p></figcaption></figure>
 
 {% hint style="warning" %}
 Gebruik geen tekens die Base58 niet kent: `0`, `O`, `I` en `l`. Een te lange zelfgekozen reeks kan betekenen dat je heel lang moet wachten op een match.
@@ -47,7 +47,7 @@ Gebruik geen tekens die Base58 niet kent: `0`, `O`, `I` en `l`. Een te lange zel
 
 Klik op "Genereren"; de pagina toont hoeveel er al zijn gevonden, de snelheid, de moeilijkheidsgraad en een schatting van de tijd. **Sla de privésleutel meteen op** zodra er een match is en importeer hem daarna in Phantom of een andere wallet. Wil je stoppen, klik dan op "Stoppen".
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Genereren en stoppen"><figcaption><p>Aantal threads en "Genereren / Stoppen"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Genereren en stoppen"><figcaption><p>Aantal threads en "Genereren / Stoppen"</p></figcaption></figure>
 
 {% hint style="danger" %}
 Een privésleutel geeft volledige controle over je tegoed. Bewaar hem offline en stuur geen schermafbeeldingen naar chat-apps; raak je hem kwijt, dan is hij niet terug te halen. Een vanity-adres valt extra op, dus wees er nog zorgvuldiger mee.

@@ -21,7 +21,7 @@ description: "بِع عملات FOUR.MEME الداخلية من عدة عناو�
 
 هذه الصفحة **لا تحتاج ربط محفظة**: تُضاف المحافظ لاحقًا باستيراد المفاتيح الخاصة أو بتوليدها مباشرة، والمفتاح الخاص يُستخدم على جهازك فقط.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
 
 ### 2. أدخل عنوان العملة واختر FOUR.MEME
 
@@ -31,7 +31,7 @@ description: "بِع عملات FOUR.MEME الداخلية من عدة عناو�
 
 وإذا ظهر تنبيه «هذه العملة تخرّجت من FOUR.MEME» فالسوق الداخلي مغلق، فاختر **SWAP(V2)** أو **SWAP(V3)** بدلًا منه.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>إدخال عنوان العملة واختيار FOUR.MEME والتأكد من توفر المجمع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>إدخال عنوان العملة واختيار FOUR.MEME والتأكد من توفر المجمع</p></figcaption></figure>
 
 ### 3. اضبط الانزلاق
 
@@ -48,7 +48,7 @@ description: "بِع عملات FOUR.MEME الداخلية من عدة عناو�
 
 بعد الاستيراد أغلق النافذة، فتظهر المحافظ في الجدول أدناه. ويجب أن يحتفظ كل محفظة بقليل من BNB للغاز، ويُفضّل 0.001 BNB على الأقل.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>إدارة المحافظ: يمكن استيراد مفاتيح خاصة أو توليد محافظ جديدة مباشرة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>إدارة المحافظ: يمكن استيراد مفاتيح خاصة أو توليد محافظ جديدة مباشرة</p></figcaption></figure>
 
 ### 5. أدخل كمية البيع في كل صف
 
@@ -60,7 +60,7 @@ description: "بِع عملات FOUR.MEME الداخلية من عدة عناو�
 
 «إجمالي البيع» أعلى الجدول يجمع كميات كل المحافظ، فتأكد من صحة الإجمالي.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>ثلاث محافظ بكميات بيع مستقلة، ورسوم الخدمة مجمّعة بالسعر المتدرج</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>ثلاث محافظ بكميات بيع مستقلة، ورسوم الخدمة مجمّعة بالسعر المتدرج</p></figcaption></figure>
 
 ### 6. اضغط «بيع بنقرة»
 
@@ -74,7 +74,7 @@ description: "بِع عملات FOUR.MEME الداخلية من عدة عناو�
 
 بعد النجاح تتحول «الحالة» إلى **تم التأكيد على السلسلة**، وتُعرض كل معاملات الحزمة (الموافقة والبيع لكل محفظة، ورسوم الخدمة التي تدفعها المحفظة الأولى)، ويمكن الضغط على «مستكشف الكتل» لعرض كل هاش.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>نجاح البيع: الموافقة والبيع ورسوم الخدمة كلها مؤكدة على السلسلة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>نجاح البيع: الموافقة والبيع ورسوم الخدمة كلها مؤكدة على السلسلة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

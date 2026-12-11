@@ -28,13 +28,13 @@ Geeignet für Künstler, die Arbeiten veröffentlichen, für Teams, die NFT-Tick
 
 Klicke auf „Wallet verbinden“, bestätige die Verbindung im Wallet und wähle als Netzwerk **Main** (Mainnet). Der Screenshot zeigt das Testnet – für echte NFT bitte **Main** wählen.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Wallet verbinden und Mainnet wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Wallet verbinden und Mainnet wählen</p></figcaption></figure>
 
 ### 2. NFT-Modus wählen und NFT-Angaben machen
 
 Wähle unter „Token-Modus“ den Eintrag „NFT“; die Seite zeigt dann die NFT-Felder. Lade das NFT-Bild hoch und fülle aus:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>NFT-Modus wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>NFT-Modus wählen</p></figcaption></figure>
 
 **NFT-Name**: der Name des NFTs, maximal 32 Zeichen.
 
@@ -46,7 +46,7 @@ Wähle unter „Token-Modus“ den Eintrag „NFT“; die Seite zeigt dann die N
 
 Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzufügen`“ ein und fülle die gewünschten Felder aus.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
 
 **Website**: Link zur Projektseite.
 
@@ -60,7 +60,7 @@ Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzuf
 
 Nach dem Einschalten der erweiterten Optionen entscheidest du, ob du beim Erstellen auf folgende Rechte verzichtest:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Berechtigungen einstellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Berechtigungen einstellen</p></figcaption></figure>
 
 * **Update-Recht aufgeben**: Danach lassen sich die Metadaten des NFTs (Name, Symbol, Bild) nicht mehr ändern.
 * **Freeze-Recht aufgeben**: Danach kannst du Token in Holder-Wallets nicht mehr einfrieren.
@@ -70,7 +70,7 @@ Nach dem Einschalten der erweiterten Optionen entscheidest du, ob du beim Erstel
 
 Prüfe alle Angaben und klicke auf `Confirm`. Das Wallet fragt die Transaktion ab; bestätige dort mit `Confirm` und bezahle die Gebühr – damit ist das NFT angelegt.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Bestätigung im Wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Bestätigung im Wallet</p></figcaption></figure>
 
 ### 6. NFT-Daten prüfen
 

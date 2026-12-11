@@ -26,7 +26,7 @@ Manajemen token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet"; disarankan Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Cari atau pilih token
 
@@ -43,7 +43,7 @@ Klik tab "Lepas otoritas" di atas halaman; halaman menampilkan alamat token saat
 
 Centang sesuai kebutuhan, periksa lalu klik "Lepas otoritas terpilih". Halaman mengingatkan "operasi ini tidak dapat dibatalkan; lepas hanya otoritas yang benar-benar tidak diperlukan lagi".
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
 
 ### 4. Konfirmasi di dompet
 

@@ -15,13 +15,13 @@ description: >-
 
 افتح الموقع الرسمي لـ Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock) ، واضغط `Connect Wallet` أعلى اليمين لربط المحفظة.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 تظهر صفحة اختيار المحفظة؛ فإن كانت المثبتة Tonkeeper فاختر Tonkeeper، وإن كانت إضافة محفظة أخرى فاختر الإضافة التي ثبّتها.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 بعد اكتمال ربط المحفظة يظهر عنوان محفظتك أعلى اليمين.
 
@@ -31,11 +31,11 @@ description: >-
 
 اضغط `Add lock` في منتصف الصفحة.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. املأ بيانات قفل المجمع/قفل العملات
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** عنوان العقد الذي تريد قفل عملاته أو قفل مجمعه.
 

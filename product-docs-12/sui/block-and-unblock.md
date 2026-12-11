@@ -26,7 +26,7 @@ Tokenbeheer: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gto
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Zoek of kies het token
 
@@ -42,7 +42,7 @@ Klik op het tabblad «Account bevriezen» en vul bij «Adres» het adres in dat 
 * **Globaal blokkeren**: blokkeer in één keer alle transacties met dit token, handig in een noodsituatie
 * **Globale blokkade opheffen**: herstel alle transacties
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
 
 Controleer het adres, klik op de juiste knop en bevestig de transactie in het walletvenster (kosten 1 SUI).
 
@@ -50,7 +50,7 @@ Controleer het adres, klik op de juiste knop en bevestig de transactie in het wa
 
 Klik op het tabblad «Account deblokkeren», vul het adres in dat je wilt deblokkeren, klik op «Deblokkeren» en bevestig in je wallet.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
 
 ### 5. Bekijk het resultaat
 

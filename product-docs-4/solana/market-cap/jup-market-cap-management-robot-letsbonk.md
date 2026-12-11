@@ -26,7 +26,7 @@ Los pasos completos (par, monederos, cuatro modos, comisiones y registro) están
 
 Abre [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). La navegación izquierda es «capitalización» y el DEX por defecto PumpFun AMM. También puedes entrar por [Raydium](raydium-volume-bot.md). Pulsa **Connect** y confirma **Solana Mainnet**. Las capturas están vacías.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Capitalización"><figcaption><p>Entra en capitalización; no es una interfaz Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Capitalización"><figcaption><p>Entra en capitalización; no es una interfaz Letsbonk</p></figcaption></figure>
 
 ### 2. Elige «Bonk» en la selección de DEX
 
@@ -34,7 +34,7 @@ Abajo en «Par de tokens» abre «Selección de DEX». Hay 11 opciones, incluida
 
 Con Bonk elegido, selecciona token y moneda base, importa monederos y configura subida, bajada, volumen o anti-sándwich. Los pasos son los del tutorial principal.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="DEX"><figcaption><p>Elige «Bonk». El menú no tiene Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="DEX"><figcaption><p>Elige «Bonk». El menú no tiene Letsbonk</p></figcaption></figure>
 
 ### 3. Sigue el flujo normal
 

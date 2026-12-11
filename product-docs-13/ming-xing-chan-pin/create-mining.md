@@ -23,11 +23,11 @@ GTokenTool का स्टेकिंग माइनिंग टूल ए�
 
 [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क चुनें। डिप्लॉयमेंट शुल्क मौजूदा नेटवर्क के हिसाब से दिखता है।
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>माइनिंग के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>माइनिंग के पैरामीटर भरें</p></figcaption></figure>
 
 ### 2. माइनिंग के पैरामीटर भरें
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>स्टेकिंग टोकन, रिवॉर्ड टोकन और रोज़ाना रिवॉर्ड भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>स्टेकिंग टोकन, रिवॉर्ड टोकन और रोज़ाना रिवॉर्ड भरें</p></figcaption></figure>
 
 * **शुरू होने का समय**: इस समय से ही ब्याज गिना जाता है, भविष्य का समय भी रखा जा सकता है।
 * **माइनिंग की अवधि (दिन)**: पूल कितने दिन चलेगा।
@@ -38,7 +38,7 @@ GTokenTool का स्टेकिंग माइनिंग टूल ए�
 
 ### 3. वैकल्पिक सीमाएँ
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>लॉक अवधि और प्रति पता ऊपरी सीमा जैसी वैकल्पिक सीमाएँ सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>लॉक अवधि और प्रति पता ऊपरी सीमा जैसी वैकल्पिक सीमाएँ सेट करें</p></figcaption></figure>
 
 * **सबसे ज़्यादा स्टेक**: हर पता ज़्यादा से ज़्यादा कितना स्टेक कर सकता है।
 * **सबसे कम स्टेक**: हर पता कम से कम कितना स्टेक कर सकता है।
@@ -51,16 +51,16 @@ GTokenTool का स्टेकिंग माइनिंग टूल ए�
 
 पेज के नीचे डिप्लॉयमेंट सेवा शुल्क दिखता है। पैरामीटर पक्के करके `स्टेकिंग माइनिंग बनाना पक्का करें` दबाएँ, और वॉलेट में रिवॉर्ड टोकन का अप्रूवल पूरा करके डिप्लॉयमेंट शुल्क व गैस चुकाएँ। अप्रूवल की लिमिट पर्याप्त हो तो अप्रूवल छोड़कर सीधे डिप्लॉय हो जाता है।
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>डिप्लॉयमेंट शुल्क मिलाकर पूल बनाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>डिप्लॉयमेंट शुल्क मिलाकर पूल बनाएँ</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 
 * पूल [स्टेकिंग माइनिंग सूची](https://www.gtokentool.com/miningList) में दिखेगा, उपयोगकर्ता स्टेकिंग टोकन के पते से खोजकर स्टेकिंग पेज पर जा सकते हैं।
 * पूल पेज पर भाग लेने वालों की संख्या, कुल स्टेक, शुरू-ख़त्म समय, कुल वितरण, लॉक अवधि और स्टेकिंग/रिवॉर्ड टोकन दिखते हैं। उपयोगकर्ता यहीं स्टेक, अनस्टेक और रिवॉर्ड लेते हैं।
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>पूल पेज पर दिखने वाला ऑन-चेन डेटा</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>पूल पेज पर दिखने वाला ऑन-चेन डेटा</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>उपयोगकर्ता का स्टेक और रिवॉर्ड लेना</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>उपयोगकर्ता का स्टेक और रिवॉर्ड लेना</p></figcaption></figure>
 
 * मालिक [पूल मैनेजमेंट](https://www.gtokentool.com/mining/info?chainId=56) में ये काम कर सकता है:
   * प्रोजेक्ट का नाम, परिचय, आधिकारिक वेबसाइट, Telegram, Twitter, YouTube बदलना — ये जानकारी स्टेकिंग पेज पर दिखती है;
@@ -68,7 +68,7 @@ GTokenTool का स्टेकिंग माइनिंग टूल ए�
   * स्टेक की मात्रा, रिवॉर्ड का बैलेंस जैसी ऑन-चेन जानकारी देखना।
 * प्रोजेक्ट की जानकारी और लॉक अवधि के अलावा, रिवॉर्ड, अवधि, कोटा जैसे पैरामीटर बनाने के बाद बदले नहीं जा सकते।
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>पूल मैनेजमेंट पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>पूल मैनेजमेंट पेज</p></figcaption></figure>
 
 ## अक्सर पूछे जाने वाले प्रश्न (FAQ)
 

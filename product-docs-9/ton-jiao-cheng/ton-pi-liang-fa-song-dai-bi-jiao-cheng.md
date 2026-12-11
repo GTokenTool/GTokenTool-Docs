@@ -24,14 +24,14 @@ Mit dem Batch-Tool schickst du TON oder Jetton in einem Durchgang an viele Adres
 
 Öffne die Batch-Seite [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), klicke oben rechts auf „Wallet verbinden“, wähle Tonkeeper und bestätige.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Oben rechts auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Oben rechts auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Sendeobjekt wählen
 
 * **TON senden**: Token-Adresse leer lassen.
 * **Andere Token (Jetton) senden**: Hauptvertragsadresse des Tokens eintragen – Name, Kürzel und Dezimalstellen liest die Seite automatisch aus.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Leere Token-Adresse bedeutet: TON senden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Leere Token-Adresse bedeutet: TON senden</p></figcaption></figure>
 
 ### 3. Empfängeradressen eintragen
 
@@ -52,7 +52,7 @@ Adressen und Beträge entsprechen sich Zeile für Zeile und müssen gleich viele
 
 Oben in beiden Spalten steht die Zahl der gültigen Zeilen; falsch formatierte Adressen und Zeilen ohne Betrag werden rot markiert – korrigiere sie, bevor du weitermachst.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Adressen und Beträge Zeile für Zeile, darunter die Vorschau der Paare</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Adressen und Beträge Zeile für Zeile, darunter die Vorschau der Paare</p></figcaption></figure>
 
 ### 5. Vorschau prüfen und senden
 

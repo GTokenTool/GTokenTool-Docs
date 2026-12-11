@@ -18,19 +18,19 @@ La **herramienta de recolección en lote** de **GTokenTool** integra de una vez 
 
 Abre [Recolección en lote](https://gtokentool.com/collection?chainId=56). Si dejas vacía la dirección del token, se recolecta la moneda nativa; indica la dirección de destino en «Recolectar en» y deja vacío «Cuánto enviar por monedero» para llevar todo dejando el gas necesario.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Dirección del token, destino y cantidad por monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Dirección del token, destino y cantidad por monedero</p></figcaption></figure>
 
 ### 2. Importa los monederos de origen
 
 Una clave privada por línea, o separadas por comas/espacios. Las claves solo están en la memoria de la página para firmar en local; no se suben ni se guardan. Al importarlas, aparecen los monederos reconocidos y sus saldos.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>Tras importar, aparecen los monederos reconocidos y sus saldos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Tras importar, aparecen los monederos reconocidos y sus saldos</p></figcaption></figure>
 
 ### 3. Inicia la recolección y confirma
 
 Revisa la dirección de destino y el número de monederos y pulsa «Iniciar recolección»; cada monedero paga su gas y los que no tengan saldo suficiente se omiten con el motivo indicado.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Revisa y empieza la recolección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Revisa y empieza la recolección</p></figcaption></figure>
 
 ## Resultado y avisos
 

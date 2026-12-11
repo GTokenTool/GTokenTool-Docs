@@ -32,13 +32,13 @@ GTokenTool से जारी किए गए और Logo अपलोड क�
 
 वॉलेट कनेक्ट करें और नेटवर्क नोड में **Main** (मेननेट) चुनें।
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और मेननेट चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और मेननेट चुनें</p></figcaption></figure>
 
 ### 2. टोकन का पता डालें और लोड करें
 
 «टोकन पता» में टोकन का पता डालकर लोड करें। पेज टोकन की जानकारी (नाम, टोकन स्टैंडर्ड, कुल सप्लाई) दिखाएगा, और नीचे «अधिकार नियंत्रण» में तीन विकल्प होंगे: फ़्रीज़ अधिकार छोड़ें, अतिरिक्त मिंट अधिकार छोड़ें, अपडेट अधिकार छोड़ें।
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>टोकन डालकर जानकारी लोड करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>टोकन डालकर जानकारी लोड करना</p></figcaption></figure>
 
 ### 3. देखें कि संबंधित अधिकार आपके पास है या नहीं
 
@@ -48,7 +48,7 @@ GTokenTool से जारी किए गए और Logo अपलोड क�
 
 अगर किसी अधिकार के आगे «छोड़ दिया गया» लिखा हो, तो मतलब अभी कनेक्ट वॉलेट के पास वह अधिकार नहीं है और आप उस पर काम नहीं कर सकते। आप सिर्फ़ अपने पास मौजूद अधिकारों पर काम कर सकते हैं।
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>अधिकार छोड़े जा चुकने की स्थिति</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>अधिकार छोड़े जा चुकने की स्थिति</p></figcaption></figure>
 
 ### 4. जो अधिकार छोड़ने हैं उन्हें चुनें और पुष्टि करें
 

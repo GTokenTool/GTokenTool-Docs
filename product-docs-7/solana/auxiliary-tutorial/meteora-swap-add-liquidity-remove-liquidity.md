@@ -22,19 +22,19 @@ description: "درس مساعد لإنشاء سيولة DLMM / DAMM في واج�
 
 1. افتح تطبيق Meteora: [https://app.meteora.ag](https://app.meteora.ag) (ومداخل أنواع المجمعات حسب تنقّل الموقع). واعثر على Create Pool / إنشاء مجمع:
 
-<figure><img src="../../.gitbook/assets/image (405).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pools-page.png" alt=""><figcaption></figcaption></figure>
 
 2. اختر Create Pool / إنشاء مجمع، ثم اختر نوع المجمع بحسب المشروع (مجمع متقلب / مجمع مستقر وغيرها؛ وبعض خيارات الميم قد تقفل السيولة نهائيًا، فاقرأ الشرح بدقة).
 
-<figure><img src="../../.gitbook/assets/image (406).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-choose-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. اختر Base (عملتك) وQuote (SOL/USDC وغيرها)، وأدخل الكميات الابتدائية لتحديد السعر.
 
-<figure><img src="../../.gitbook/assets/image (407).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-create-pool-form.png" alt=""><figcaption></figcaption></figure>
 
 4. بعد التأكيد في المحفظة انتقل إلى صفحة المجمع، ويمكنك الإدارة بـ Deposit / Withdraw / Swap.
 
-<figure><img src="../../.gitbook/assets/image (311).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-meteora-pool-page.png" alt=""><figcaption></figcaption></figure>
 
 ### سحب المجمع
 

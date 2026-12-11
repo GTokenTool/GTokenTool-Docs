@@ -15,27 +15,27 @@ description: "G-TOKEN-Website: https://www.gtokentool.com"
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Im CORE-Explorer die Verifizierung starten.
 
 #### Den eigenen Vertrag wie beschrieben eintragen und die Optionen aus dem Bild wählen.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Quellcode aus dem Verifizierungs-Panel samt Constructor-Argumenten in die passenden Felder einfügen. Wer die Werbezeile nicht will, löscht oben im Vertragscode einfach die Plattform-URL.
 
 #### Hinweis: Bei dieser Plattform braucht es keine Constructor-Argumente zur Verifizierung. Hat der Explorer welche automatisch eingetragen, einfach leeren.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Optimization` auf „yes“ stellen, also optimieren.
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Danach unten auf `Verify and Publish` klicken – damit ist der Code veröffentlicht.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ## Verbinde dich mit GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -37,7 +37,7 @@ Lade in derselben Gruppe <mark style="color:purple;">@OfflineTxBot</mark> ein. D
 
 Öffne unter „Überwachungseinstellungen“ die „Erweiterten Einstellungen“ (optional, standardmäßig eingeklappt). Auf dieser Seite ist „Telegram-Benachrichtigung“ standardmäßig aus und muss erst eingeschaltet werden. Trage dann unter „Gruppen-ID“ die kopierte ID ein; der Platzhalter lautet „Deine Telegram-Gruppen-ID eingeben“.
 
-<figure><img src="../../.gitbook/assets/b3-autofreeze-telegram.png" alt="Telegram-Benachrichtigung einschalten und Gruppen-ID eintragen"><figcaption><p>Auf der Auto-Freeze-Seite ist die Telegram-Benachrichtigung standardmäßig aus; einschalten und „Gruppen-ID“ eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Telegram-Benachrichtigung einschalten und Gruppen-ID eintragen"><figcaption><p>Auf der Auto-Freeze-Seite ist die Telegram-Benachrichtigung standardmäßig aus; einschalten und „Gruppen-ID“ eintragen</p></figcaption></figure>
 
 Automatisches Einfrieren und Telegram-Hinweise sind zwei getrennte Schalter: Du kannst nur Hinweise senden, nur automatisch einfrieren oder beides. Lass die Seite nach dem Ausfüllen offen. Der Screenshot unten zeigt ein älteres Broadcast-Format – nur zum Abgleich des Aufbaus, nicht das Ergebnis dieses Durchlaufs.
 

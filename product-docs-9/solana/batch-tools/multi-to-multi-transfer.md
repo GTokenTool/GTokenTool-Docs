@@ -36,7 +36,7 @@ Wähle oben rechts **Solana Mainnet**. Fülle unter „Vorbereiten“ aus:
 
 Prüfe, dass beide Seiten gleich viele Zeilen haben und die Adressen stimmen, und klicke auf „Weiter“. Unten auf der Seite wird die Gebühr mit etwa **0,001 SOL** angezeigt (pro Paar).
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Vorbereitungsschritt der Viele-zu-viele-Überweisung"><figcaption><p>Viele-zu-viele-Überweisung · Schritt 1: Vorbereiten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Vorbereitungsschritt der Viele-zu-viele-Überweisung"><figcaption><p>Viele-zu-viele-Überweisung · Schritt 1: Vorbereiten</p></figcaption></figure>
 
 ### 2. „Bestätigen“: Mengen und Abstände festlegen
 

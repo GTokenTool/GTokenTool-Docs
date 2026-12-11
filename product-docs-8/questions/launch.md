@@ -22,7 +22,7 @@ Un token n’a de valeur qu’une fois mis en circulation : « créé » ne sign
 
 * Certains portefeuilles n’affichent pas les tokens par défaut : il faut les ajouter manuellement via l’import d’un token personnalisé.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Après l’émission, comment publier le contrat en open source et le vérifier ?
 
@@ -60,7 +60,7 @@ Un token n’a de valeur qu’une fois mis en circulation : « créé » ne sign
 * **Données tierces :** certaines plateformes (PancakeSwap, portefeuille Trust) reprennent les données de CMC et de CG.
 * Pour faire apparaître un avatar, contactez l’administrateur du groupe [@xuxugege](https://t.me/xuxugege)
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. Pourquoi mon token n’a-t-il pas de prix ?
 

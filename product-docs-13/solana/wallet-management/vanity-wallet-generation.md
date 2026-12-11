@@ -27,7 +27,7 @@ GTokenTool का **vanity पता जनरेटर** लोकल में
 
 ऊपर दाईं ओर भाषा चीनी और नेटवर्क **Solana Mainnet** है — जाँच लें।
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Vanity पता जनरेट करने का पेज"><figcaption><p>Vanity पता जनरेट करना (Base58, 58 कैरेक्टर)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Vanity पता जनरेट करने का पेज"><figcaption><p>Vanity पता जनरेट करना (Base58, 58 कैरेक्टर)</p></figcaption></figure>
 
 ### 2. Prefix, suffix और विकल्प भरें
 
@@ -35,9 +35,9 @@ GTokenTool का **vanity पता जनरेटर** लोकल में
 * **केस का फ़र्क़ मानें या नहीं**: डिफ़ॉल्ट «नहीं»; ऊपरी-निचले अक्षरों का सटीक मिलान चाहिए तो «हाँ» कर दें।
 * **थ्रेड की संख्या**: 1 / 4 / 8 / 16 में से चुनें, डिफ़ॉल्ट 1। मशीन में दम हो तो बढ़ाकर टकराव तेज़ कर सकते हैं।
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Prefix और suffix"><figcaption><p>Vanity prefix और suffix भरें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Prefix और suffix"><figcaption><p>Vanity prefix और suffix भरें</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="केस का फ़र्क़ मानना चालू करें"><figcaption><p>«केस का फ़र्क़ मानें या नहीं» को «हाँ» करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="केस का फ़र्क़ मानना चालू करें"><figcaption><p>«केस का फ़र्क़ मानें या नहीं» को «हाँ» करें</p></figcaption></figure>
 
 {% hint style="warning" %}
 Base58 में न मिलने वाले कैरेक्टर `0`, `O`, `I`, `l` इस्तेमाल न करें। अपने चुने हुए कैरेक्टर बहुत ज़्यादा हों तो लंबे समय तक कोई पता नहीं मिल सकता।
@@ -47,7 +47,7 @@ Base58 में न मिलने वाले कैरेक्टर `0`, 
 
 «जनरेट करें» पर क्लिक करें; पेज बने हुए पतों की संख्या, स्पीड, कठिनाई और अनुमानित समय दिखाएगा। पता मिलते ही **प्राइवेट की तुरंत सहेजें**, फिर उसे Phantom जैसे वॉलेट में इम्पोर्ट करें। रोकना हो तो «रोकें» पर क्लिक करें।
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="जनरेट और रोकें"><figcaption><p>थ्रेड की संख्या और «जनरेट करें / रोकें»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="जनरेट और रोकें"><figcaption><p>थ्रेड की संख्या और «जनरेट करें / रोकें»</p></figcaption></figure>
 
 {% hint style="danger" %}
 प्राइवेट की का मतलब एसेट पर पूरा नियंत्रण है। इसे ऑफ़लाइन बैकअप रखें, स्क्रीनशॉट लेकर चैट ऐप में न भेजें; खो जाए तो वापस नहीं मिलेगी। Vanity पता ज़्यादा नज़र आता है, इसलिए उसकी सुरक्षा और भी कड़ी रखें।

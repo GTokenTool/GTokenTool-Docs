@@ -22,7 +22,7 @@ description: Сжигайте указанное количество токен
 
 Нажмите в правом верхнем углу «Подключить кошелёк», выберите Phantom и укажите в списке сетей **Main** (мейннет). На скриншоте ниже показан тестнет — для реальной операции выбирайте Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
 
 ### 2. Укажите токен для сжигания
 

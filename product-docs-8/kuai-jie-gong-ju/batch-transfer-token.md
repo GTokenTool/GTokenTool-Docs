@@ -19,19 +19,19 @@ L’outil d’envoi par lots est conçu pour les développeurs et les équipes p
 
 Ouvrez [Envoi par lots](https://gtokentool.com/sendertoken?chainId=56), connectez le portefeuille et vérifiez le réseau.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Connecter le portefeuille et vérifier le réseau</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Connecter le portefeuille et vérifier le réseau</p></figcaption></figure>
 
 ### 2. Renseigner les destinataires et la liste
 
 Si l’adresse du token est vide, vous envoyez le token natif ; si vous indiquez une adresse ERC-20, une approbation du montant total est demandée une fois. Les adresses et les montants peuvent être importés depuis un fichier CSV/TXT ou collés directement, une ligne par entrée.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Une fois les adresses et les montants saisis, le nombre de lignes valides s’affiche à droite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Une fois les adresses et les montants saisis, le nombre de lignes valides s’affiche à droite</p></figcaption></figure>
 
 ### 3. Vérifier les frais de service et envoyer
 
 Au-delà de 200 adresses, l’envoi est automatiquement découpé en lots, et les frais de service sont facturés au lot ; vérifiez les montants, cliquez sur envoyer et confirmez lot par lot dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Vérifier les frais de service puis envoyer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Vérifier les frais de service puis envoyer</p></figcaption></figure>
 
 ## Résultat et points importants
 

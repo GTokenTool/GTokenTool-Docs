@@ -18,7 +18,7 @@ Tonkeeper is een van de meest gebruikte wallets in het TON-ecosysteem en werkt a
 
 Open de link naar de Web Store hierboven en klik op «Toevoegen aan Chrome».
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Er verschijnt een venster; klik op «Extensie toevoegen».
 

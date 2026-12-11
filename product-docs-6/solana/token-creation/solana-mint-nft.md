@@ -23,31 +23,31 @@ hidden: true
 
 Откройте страницу создания токена: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), нажмите «Подключить кошелёк» и выберите в списке сетей **Main** (мейннет). На скриншоте ниже показан тестнет — для реального создания выбирайте Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Подключение кошелька и выбор сети</p></figcaption></figure>
 
 После нажатия «Подключить кошелёк» появится окно выбора кошелька: выберите Phantom и подтвердите подключение в кошельке. На кошельке должно быть достаточно SOL для оплаты услуги 0,05 SOL, аренды аккаунта, комиссии сети и прочих мелочей — точную сумму смотрите на странице перед отправкой.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Выбор кошелька Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Выбор кошелька Phantom</p></figcaption></figure>
 
 После подключения в правом верхнем углу страницы появится адрес вашего кошелька.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Адрес кошелька в правом верхнем углу</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>Адрес кошелька в правом верхнем углу</p></figcaption></figure>
 
 ### 2. Выберите режим NFT
 
 Откройте выпадающий список «Режим токена» и выберите «NFT». Страница переключится на поля для NFT.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Выбор режима NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Выбор режима NFT</p></figcaption></figure>
 
 ### 3. Загрузите изображение NFT
 
 Нажмите на область логотипа и выберите изображение, которое станет NFT. Страница рекомендует размер 1000×1000 пикселей и поддерживает форматы png, jpg, gif. Если изображение не загружается, смените сеть и попробуйте снова. После успешной загрузки изображение и имя файла отобразятся в области загрузки.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Загрузка изображения NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Загрузка изображения NFT</p></figcaption></figure>
 
 ### 4. Заполните данные NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Заполнение данных NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Заполнение данных NFT</p></figcaption></figure>
 
 **Полное название NFT**: название NFT, максимум 32 символа.
 
@@ -59,7 +59,7 @@ hidden: true
 
 Все поля ниже необязательны — ненужные можно оставить пустыми:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Заполнение необязательных полей</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Заполнение необязательных полей</p></figcaption></figure>
 
 **Официальный сайт**: ссылка на сайт проекта.
 
@@ -75,7 +75,7 @@ hidden: true
 
 После включения переключателя «Дополнительные параметры» можно решить, отказываться ли при создании от перечисленных прав:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Дополнительные параметры</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Дополнительные параметры</p></figcaption></figure>
 
 **Отказ от права на обновление**: после отказа изменить метаданные NFT (название, тикер, изображение и т. д.) будет нельзя.
 

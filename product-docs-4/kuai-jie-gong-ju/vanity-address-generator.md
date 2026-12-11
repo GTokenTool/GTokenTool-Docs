@@ -18,13 +18,13 @@ Nota: instala antes la extensión de MetaMask; tutorial: [https://docs.gtokentoo
 
 Abre [Direcciones vanity de contratos](https://gtokentool.com/tool/vanity?chainId=56), conecta el monedero y confirma la red.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Conecta el monedero y entra en la herramienta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Conecta el monedero y entra en la herramienta</p></figcaption></figure>
 
 ### 2. Configura el prefijo o sufijo y escanea
 
 Indica el prefijo o sufijo que quieres y pulsa empezar a escanear; el cálculo es local y gratuito.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>Escanear prefijo o sufijo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>Escanear prefijo o sufijo</p></figcaption></figure>
 
 ### 3. Copia el bytecode y despliega
 

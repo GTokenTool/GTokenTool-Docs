@@ -16,11 +16,11 @@ Phantom — один из самых распространённых кошел
 
 1. Сначала откройте официальный сайт Phantom: [https://phantom.app/download](https://phantom.app/download) и выберите браузер «`Chrome`».
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Как показано на скриншоте ниже, нажмите «`Добавить в Chrome`».
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Затем появится запрос «`Добавить расширение`» — нажмите «Добавить».
 

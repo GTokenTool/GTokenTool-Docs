@@ -36,7 +36,7 @@ Kies rechtsboven **Solana Mainnet**. Vul bij "Voorbereiden" in:
 
 Controleer of het aantal regels aan beide kanten gelijk is en of de adressen kloppen, en klik dan op "Volgende". Onderaan de pagina staat dat de kosten ongeveer **0.001 SOL** bedragen (per paar).
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Voorbereidingsstap van de vele-naar-vele-transfer"><figcaption><p>Vele-naar-vele-transfer · stap 1 Voorbereiden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Voorbereidingsstap van de vele-naar-vele-transfer"><figcaption><p>Vele-naar-vele-transfer · stap 1 Voorbereiden</p></figcaption></figure>
 
 ### 2. "Bevestigen": bedrag en interval instellen
 

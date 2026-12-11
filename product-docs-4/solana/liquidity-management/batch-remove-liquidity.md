@@ -20,7 +20,7 @@ La comisión es de **0,001 SOL por cada posición seleccionada** (resumen: `comi
 
 Abre [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Lote"><figcaption><p>Retirada en lote (posiciones 0 / 0,001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Lote"><figcaption><p>Retirada en lote (posiciones 0 / 0,001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Consulta las posiciones
 

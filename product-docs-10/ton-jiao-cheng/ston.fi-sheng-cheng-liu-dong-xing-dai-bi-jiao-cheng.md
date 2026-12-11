@@ -22,13 +22,13 @@ Bu rehber, "cüzdanı bağla → tokenı seç → miktarı gir → onayla" sıra
 
 STON.fi resmi sitesini açın: [https://app.ston.fi/pools](https://app.ston.fi/pools) ve sağ üstteki `Connect Wallet` düğmesine tıklayarak cüzdanı bağlayın.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Karşınıza seçim yapabileceğiniz bir cüzdan listesi çıkar; bu Tonkeeper cüzdanını seçin, ardından cüzdan eklentisi açılır, cüzdanı bağla seçeneğine tıklayın.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ Karşınıza seçim yapabileceğiniz bir cüzdan listesi çıkar; bu Tonkeeper c
 
 Sayfadaki `Add liquidity` seçeneğine tıklayın ve havuza ekleyeceğiniz tokenı seçin.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Token sözleşme adresini girin ve eklemek istediğiniz token miktarını belirleyin.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. İşlemi onaylayın
 

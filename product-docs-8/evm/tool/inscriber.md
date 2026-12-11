@@ -18,7 +18,7 @@ Une inscription n’appelle aucun contrat de mint : elle place un texte UTF-8 ou
 
 Dans le coin supérieur droit de la carte « Données d’inscription », basculez entre `Mode texte` et `Hexadécimal`. Le champ `Modèle d’inscription` propose « Texte générique · Raw », « Modèle BSC-20 Mint » et « JSON personnalisé » ; `Insérer le modèle` remplit la zone de contenu, à ajuster ensuite. Le nombre d’octets s’affiche en direct sous le champ, par exemple `59 octets · limite de 64 KB par inscription`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Insertion d’un modèle ou saisie manuelle, avec le nombre d’octets affiché en dessous</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Insertion d’un modèle ou saisie manuelle, avec le nombre d’octets affiché en dessous</p></figcaption></figure>
 
 La page encode en UTF-8 sans rien réécrire : l’ordre du JSON n’est pas modifié et aucun caractère n’est ajouté. Ce que vous voyez est exactement ce qui part on-chain.
 
@@ -26,7 +26,7 @@ La page encode en UTF-8 sans rien réécrire : l’ordre du JSON n’est pas mod
 
 L’« Aperçu de la transaction », à droite, rassemble tout ce qui compte avant la signature : portefeuille émetteur, adresse de réception (votre propre portefeuille), montant joint `0 BNB`, solde du portefeuille, gas estimé et consommation de gas, ainsi que le calldata final et le hash du contenu.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>Vérification du calldata final et du gas estimé avant la signature</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>Vérification du calldata final et du gas estimé avant la signature</p></figcaption></figure>
 
 Le bouton `Copier` en haut à droite du calldata permet d’en garder une copie d’archive ; le hash du contenu doit correspondre aux données que vous vérifiez par ailleurs.
 
@@ -34,13 +34,13 @@ Le bouton `Copier` en haut à droite du calldata permet d’en garder une copie 
 
 Dans « Réglages avancés », vous pouvez renseigner `Gas Price (Gwei)` (vide pour automatique), `Gas Limit` (vide pour estimation automatique), `Nombre d’exécutions` (1 à 50 par portefeuille) et les délais minimum et maximum (en secondes). En mode lot, `Portefeuilles en parallèle` est également réglable (de 1 à 5, la valeur 1 par défaut lançant les opérations en séquence).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Réglages avancés : gas, nombre d’exécutions, délais et parallélisme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Réglages avancés : gas, nombre d’exécutions, délais et parallélisme</p></figcaption></figure>
 
 ### 4. Vérifiez puis inscrivez
 
 Cliquez sur `Vérifier et inscrire` : une fenêtre « Confirmer la transaction d’inscription » s’ouvre et récapitule les portefeuilles, la chaîne, l’adresse de réception, le montant joint, la taille des données et l’intégralité du contenu à écrire. Après vérification, cliquez sur `Signer et envoyer` et confirmez dans le portefeuille.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>La fenêtre de confirmation récapitule les portefeuilles, la chaîne, la taille des données et le contenu complet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>La fenêtre de confirmation récapitule les portefeuilles, la chaîne, la taille des données et le contenu complet</p></figcaption></figure>
 
 ## Résultat et points importants
 

@@ -24,11 +24,11 @@ Beim Anlegen setzt du Zeitraum, Limits, Kurs und Empfehlungsprämien; Projektnam
 
 Öffne [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), verbinde die Wallet und wähle das Netzwerk. Deployment-Gebühr und Plattformgebühr richten sich nach dem aktuellen Netzwerk.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>IDO-Parameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>IDO-Parameter eintragen</p></figcaption></figure>
 
 ### 2. Zeitraum setzen
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Start und Ende der Zeichnung setzen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Start und Ende der Zeichnung setzen</p></figcaption></figure>
 
 * **Startzeit**: ab dann können Nutzer zeichnen.
 * **Endzeit**: muss nach der Startzeit liegen.
@@ -37,7 +37,7 @@ Beide Zeiten lassen sich nach dem Anlegen im Dashboard noch ändern.
 
 ### 3. Zahlungswährung und Kurs
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Zahlungswährung und Kurs wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Zahlungswährung und Kurs wählen</p></figcaption></figure>
 
 * **Zahlungswährung (Zeichnungswährung)**: womit Nutzer kaufen – BNB oder eine beliebige ERC-20-Adresse. Das ist nicht der Projekt-Token, den sie am Ende erhalten.
 * **Mindest- / Höchstkauf**: kleinster und größter Betrag pro Adresse. Leer heißt unbegrenzt.
@@ -53,7 +53,7 @@ Auszahlung in einer von zwei Varianten:
 * **Sofort in der Zahlungswährung**: Die Prämie geht beim Zeichnen direkt in der Zeichnungswährung an den Einlader.
 * **In Projekt-Token**: Die Prämie wird in Projekt-Token umgerechnet und zusammen mit dem eigenen Anteil abgeholt. Dafür musst du im Dashboard zuerst den Projekt-Token verknüpfen und Token einzahlen.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Empfehlungsstufen einrichten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Empfehlungsstufen einrichten</p></figcaption></figure>
 
 ### 5. Vanity-Adresse (optional)
 
@@ -61,7 +61,7 @@ Unter „Vanity-Adresse“ eine Hex-Endung eintragen und `Suche starten` klicken
 
 ### 6. Website-Vorlage wählen
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Website-Vorlage wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Website-Vorlage wählen</p></figcaption></figure>
 
 Beim Anlegen wählst du eine Website-Vorlage für diese IDO-Runde; das Dashboard übernimmt sie anschließend als Standard:
 
@@ -71,7 +71,7 @@ Beim Anlegen wählst du eine Website-Vorlage für diese IDO-Runde; das Dashboard
 * **#4 Stille Ordnung**: Reispapier-Zen, ganzflächiges Poster mit Zeichnungskarte rechts.
 * **#5 Sichtfeld**: cremige Papiertönung, beim Scrollen aufklappende Motive mit Zeichnungspanel rechts.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Website-Vorlage wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Website-Vorlage wählen</p></figcaption></figure>
 
 ### 7. Gebühren prüfen und erstellen
 
@@ -79,7 +79,7 @@ Unten auf der Seite stehen die Deployment-Servicegebühr und „2 % Plattformgeb
 
 Nach dem Erstellen bekommt die Runde eine temporäre Domain; darüber kannst du die Projekt-Website direkt öffnen.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Gebühren prüfen und die IDO erstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Gebühren prüfen und die IDO erstellen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

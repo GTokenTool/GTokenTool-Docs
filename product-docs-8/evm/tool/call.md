@@ -18,19 +18,19 @@ Collez l’adresse du contrat et son ABI : la page liste automatiquement toutes 
 
 Dans la carte « Contrat et ABI », saisissez l’adresse, collez l’ABI et cliquez sur `Analyser l’ABI`. En cas de succès, la page affiche `X méthodes en lecture · Y méthodes en écriture`. Les contrats analysés sont enregistrés dans la liste « Contrats enregistrés » du navigateur pour être réutilisés ensuite.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>L’analyse de l’ABI affiche le nombre de méthodes en lecture et en écriture</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>L’analyse de l’ABI affiche le nombre de méthodes en lecture et en écriture</p></figcaption></figure>
 
 ### 2. Choisissez la méthode à appeler
 
 La carte « Choisir une méthode » répartit les méthodes en deux groupes, lecture et écriture ; chaque bouton porte la signature complète, par exemple `balanceOf(address)` ou `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Les méthodes de lecture et d’écriture sont listées en deux groupes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Les méthodes de lecture et d’écriture sont listées en deux groupes</p></figcaption></figure>
 
 ### 3. Saisissez les paramètres et lisez
 
 Une fois une méthode de lecture sélectionnée, renseignez les paramètres en suivant les champs (les tableaux se séparent par des virgules) et cliquez sur `Lire`. Le résultat apparaît dans la carte « Résultat d’exécution » : `1 appel : 1 réussi · 0 échec`, suivi du numéro d’appel, du statut et de la valeur de retour.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Lecture de balanceOf : la valeur brute uint256 renvoyée</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Lecture de balanceOf : la valeur brute uint256 renvoyée</p></figcaption></figure>
 
 La valeur de retour est la valeur brute on-chain, sans conversion selon les décimales : pour un solde ERC-20, divisez-la vous-même par `10^decimals`. Dans l’exemple ci-dessus, il faut diviser par 10^18 pour obtenir la quantité de tokens.
 
@@ -38,7 +38,7 @@ La valeur de retour est la valeur brute on-chain, sans conversion selon les déc
 
 Une fois une méthode d’écriture sélectionnée, une carte « Mode d’appel » apparaît : `Nombre d’appels` à 1 pour un appel unique, 50 au maximum ; `Intervalle entre les appels (ms)` à 0 pour enchaîner immédiatement, 60000 ms au maximum. Deux modes de signature au choix : `Portefeuille connecté (confirmation à chaque transaction)` ou `Clé privée locale (sans confirmation unitaire)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Les méthodes d’écriture permettent de régler le nombre d’appels, l’intervalle et le mode de signature</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Les méthodes d’écriture permettent de régler le nombre d’appels, l’intervalle et le mode de signature</p></figcaption></figure>
 
 Avant d’écrire, vous pouvez lancer un `Appel statique (sans gas)` pour récupérer la valeur de retour ou le motif exact de l’échec ; une fois rassuré, cliquez sur `Envoyer la transaction` ou `Répéter la transaction N fois`. Un clic sur `Arrêter` en cours de boucle n’affecte que les tours suivants : les transactions déjà envoyées ne peuvent pas être annulées.
 

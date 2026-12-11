@@ -18,7 +18,7 @@ description: "امسح المفاتيح الخاصة محليًا في المت�
 
 افتح الصفحة وأدخل الأحرف المطلوبة في «اللاحقة»؛ وإن احتجت بادئة فأدخلها في «البادئة (اختياري)» دون `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>أدخل البادئة / اللاحقة ثم ابدأ المسح</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>أدخل البادئة / اللاحقة ثم ابدأ المسح</p></figcaption></figure>
 
 ### 2. ابدأ المسح
 
@@ -28,7 +28,7 @@ description: "امسح المفاتيح الخاصة محليًا في المت�
 
 يتوقف المسح عند الوصول إلى عنوان يحمل البادئة/اللاحقة، وتعرض الصفحة العنوان والمفتاح الخاص. اضغط `نسخ المفتاح الخاص` أو `تنزيل النسخة الاحتياطية` واحفظه دون اتصال فورًا.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>بعد المطابقة يظهر العنوان والمفتاح الخاص</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>بعد المطابقة يظهر العنوان والمفتاح الخاص</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

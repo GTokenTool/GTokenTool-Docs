@@ -32,13 +32,13 @@ Buka halaman manajemen otoritas: [https://sol.gtokentool.com/zh-CN/Token/managem
 
 Hubungkan dompet dan pilih node jaringan **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Hubungkan dompet dan pilih mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pilih mainnet</p></figcaption></figure>
 
 ### 2. Masukkan alamat token dan muat
 
 Isi alamat token di "Alamat token" dan muat. Halaman menampilkan info token (nama, standar token, total supply), dan area "Kontrol otoritas" di bawah menampilkan tiga item: lepas otoritas freeze, lepas otoritas mint, lepas otoritas update.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Masukkan info token dan muat</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Masukkan info token dan muat</p></figcaption></figure>
 
 ### 3. Tentukan apakah punya otoritas terkait
 
@@ -48,7 +48,7 @@ Jika suatu otoritas tampil sebagai sakelar yang bisa dioperasikan, dompet saat i
 
 Jika suatu otoritas menampilkan "sudah dilepas", dompet saat ini tidak memilikinya dan tidak bisa dioperasikan. Anda hanya bisa mengoperasikan otoritas milik Anda.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Tampilan sudah dilepas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Tampilan sudah dilepas</p></figcaption></figure>
 
 ### 4. Pilih otoritas yang akan dilepas dan konfirmasi
 

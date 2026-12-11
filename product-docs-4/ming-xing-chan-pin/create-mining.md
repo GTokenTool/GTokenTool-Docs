@@ -23,11 +23,11 @@ La herramienta de GTokenTool despliega el pool con un clic: indicas el inicio, l
 
 Abre [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), conecta el monedero y elige la red. La comisión de despliegue se muestra según la red.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Rellena los parámetros del mining</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Rellena los parámetros del mining</p></figcaption></figure>
 
 ### 2. Rellena los parámetros del mining
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Indica token de staking, token de recompensa y recompensa diaria</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Indica token de staking, token de recompensa y recompensa diaria</p></figcaption></figure>
 
 * **Inicio**: hasta esa fecha no empieza a generar intereses; puede ser futura.
 * **Duración del mining (días)**: cuántos días funciona el pool.
@@ -38,7 +38,7 @@ Abre [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 
 ### 3. Límites opcionales
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Configura el bloqueo y los límites por dirección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Configura el bloqueo y los límites por dirección</p></figcaption></figure>
 
 * **Staking máximo**: cuánto puede depositar como máximo cada dirección.
 * **Staking mínimo**: cuánto debe depositar como mínimo cada dirección.
@@ -51,16 +51,16 @@ La página calcula en tiempo real el «Total de recompensas»; antes de enviar, 
 
 Al pie aparece la comisión de despliegue. Revisa los parámetros y pulsa «Confirmar creación del staking mining»; completa en el monedero la aprobación del token de recompensa y paga la comisión y el gas. Si la aprobación ya es suficiente, se omite y se despliega directamente.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Revisa la comisión y crea el pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Revisa la comisión y crea el pool</p></figcaption></figure>
 
 ## Resultado y avisos
 
 * El pool aparece en la [lista de staking mining](https://www.gtokentool.com/miningList); los usuarios pueden buscarlo por el token de staking y entrar.
 * La página del pool muestra participantes, staking total, fechas, total emitido, bloqueo y los tokens de staking/recompensa. Ahí se hace staking, se retira y se reclaman recompensas.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Datos en cadena que muestra la página del pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Datos en cadena que muestra la página del pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>El usuario hace staking y reclama recompensas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>El usuario hace staking y reclama recompensas</p></figcaption></figure>
 
 * El propietario, en [Gestión del pool](https://www.gtokentool.com/mining/info?chainId=56), puede:
   * Cambiar nombre, descripción, web, Telegram, Twitter y YouTube del proyecto; la página de staking los muestra;
@@ -68,7 +68,7 @@ Al pie aparece la comisión de despliegue. Revisa los parámetros y pulsa «Conf
   * Ver el staking, el saldo de recompensas y otros datos en cadena.
 * Aparte de los datos del proyecto y el bloqueo, la recompensa, la duración y los límites no se pueden cambiar tras crear.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Página de gestión del pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Página de gestión del pool</p></figcaption></figure>
 
 ## Preguntas frecuentes
 

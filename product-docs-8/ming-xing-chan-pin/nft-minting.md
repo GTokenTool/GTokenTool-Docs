@@ -23,11 +23,11 @@ Cette page ne sert qu’à créer la collection : ni vente payante, ni commissio
 
 Ouvrez [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) et connectez le portefeuille. Le réseau courant doit disposer de la factory de collections NFT : la page indique directement s’il est pris en charge.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Saisie des informations de la collection NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Saisie des informations de la collection NFT</p></figcaption></figure>
 
 ### 2. Renseignez les informations de la collection
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Saisie du nom, du symbole, de la quantité, de l’adresse propriétaire et du visuel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Saisie du nom, du symbole, de la quantité, de l’adresse propriétaire et du visuel</p></figcaption></figure>
 
 * **Nom du NFT** : le nom de la collection, par exemple `G Token Pass`.
 * **Symbole du NFT** : le symbole de la collection, par exemple `GTP`.
@@ -42,7 +42,7 @@ La page calcule à l’avance l’adresse du contrat après déploiement, ce qui
 
 Après vérification des frais de déploiement, cliquez sur `Créer le NFT` et payez les frais et le gas dans le portefeuille. Une fois la création réussie, la page affiche l’adresse du contrat NFT.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Vérification des frais de déploiement avant de cliquer sur « Créer le NFT »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Vérification des frais de déploiement avant de cliquer sur « Créer le NFT »</p></figcaption></figure>
 
 ## Résultat et points importants
 

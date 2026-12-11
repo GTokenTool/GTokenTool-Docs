@@ -26,13 +26,13 @@ Bovenin kies je de werkmodus:
 * **Met wallet**: gebruik de verbonden wallet; elke stap onderteken je één keer;
 * **Met privésleutel**: importeer privésleutels of herstelzinnen en onderteken lokaal.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Liquiditeit burnen"><figcaption><p>De pagina om liquiditeit te burnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Liquiditeit burnen"><figcaption><p>De pagina om liquiditeit te burnen</p></figcaption></figure>
 
 ### 2. De LP-positie vinden en kiezen
 
 Klik na het verbinden of importeren op «Vernieuwen»; onder «Mijn liquiditeit» staan de pools van het adres met LP-saldo en aandeel. Controleer de pool en klik op «Kiezen».
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP-positie"><figcaption><p>Rood kader: kies de LP-positie die je wilt burnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="LP-positie"><figcaption><p>Rood kader: kies de LP-positie die je wilt burnen</p></figcaption></figure>
 
 ### 3. Het aantal invoeren en de onomkeerbaarheid bevestigen
 

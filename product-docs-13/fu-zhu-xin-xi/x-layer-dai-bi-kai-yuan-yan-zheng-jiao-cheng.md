@@ -16,7 +16,7 @@ description: "OKLink एक्सप्लोरर पर X Layer टोकन 
 
 पेज खुलने पर X Layer चेन चुनें और वॉलेट कनेक्ट करें।
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और X Layer चेन चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और X Layer चेन चुनें</p></figcaption></figure>
 
 ### **2. टोकन चुनकर कंसोल में जाएँ**
 
@@ -36,7 +36,7 @@ description: "OKLink एक्सप्लोरर पर X Layer टोकन 
 
 भरने के बाद "`अगला`" पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>संबंधित पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>संबंधित पैरामीटर भरें</p></figcaption></figure>
 
 ### 7. संबंधित पैरामीटर चुनें
 
@@ -50,7 +50,7 @@ description: "OKLink एक्सप्लोरर पर X Layer टोकन 
 
 **EVM वर्ज़न:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>संबंधित पैरामीटर चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>संबंधित पैरामीटर चुनें</p></figcaption></figure>
 
 ### 8. सोर्स कोड कॉपी करें
 
@@ -60,11 +60,11 @@ description: "OKLink एक्सप्लोरर पर X Layer टोकन 
 
 कॉपी करने के बाद ओपन-सोर्स वाले पेज पर पेस्ट करें।
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>कॉन्ट्रैक्ट का सोर्स कोड पेस्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>कॉन्ट्रैक्ट का सोर्स कोड पेस्ट करें</p></figcaption></figure>
 
 ### 9. "सबमिट करें" पर क्लिक करें
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>"सबमिट करें" पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>"सबमिट करें" पर क्लिक करें</p></figcaption></figure>
 
 थोड़ी देर बाद ओपन-सोर्स पूरा हो जाएगा।
 
@@ -72,7 +72,7 @@ description: "OKLink एक्सप्लोरर पर X Layer टोकन 
 
 कॉन्ट्रैक्ट पते पर क्लिक करें, फिर "`कॉन्ट्रैक्ट`" पर क्लिक करें — कॉन्ट्रैक्ट ओपन-सोर्स दिखेगा।
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>कॉन्ट्रैक्ट का सोर्स कोड वेरिफ़ाई हो गया</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>कॉन्ट्रैक्ट का सोर्स कोड वेरिफ़ाई हो गया</p></figcaption></figure>
 
 ### GTokenTool से जुड़ें <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

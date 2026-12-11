@@ -38,9 +38,9 @@ En «Modo de lanzamiento» elige:
 * **Solo bundle del pool interno**: solo creación + compras internas, sin pasar al pool externo;
 * **Crear y salir directo al pool externo**: tras llenar el pool interno, se sigue comprando en PancakeSwap; requiere al menos 3 monederos (1 crea, 1 compra interna, 1 compra externa).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Zona Flap: confirma la red y elige el modo de lanzamiento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Zona Flap: confirma la red y elige el modo de lanzamiento</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Modos: solo pool interno o creación con salida al pool externo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Modos: solo pool interno o creación con salida al pool externo</p></figcaption></figure>
 
 ### 2. Prepara los monederos
 
@@ -51,7 +51,7 @@ En «Monederos en lote» pulsa «Generar monederos» o «Importar monederos»:
 
 El primero crea el token y paga todas las comisiones; reserva unos 0,001 BNB de gas en cada monedero. Cuando esté listo, pulsa «Siguiente».
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Preparar monederos: genera o importa; el primero crea y paga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Preparar monederos: genera o importa; el primero crea y paga</p></figcaption></figure>
 
 ### 3. Rellena los datos del token
 
@@ -64,7 +64,7 @@ En «Datos del token» rellena:
 
 Cuando esté completo, «Siguiente» se activa; si falta la imagen o el nombre, el asistente lo indica arriba.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Datos del token: logo, nombre, símbolo, descripción, moneda del pool y redes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Datos del token: logo, nombre, símbolo, descripción, moneda del pool y redes</p></figcaption></figure>
 
 ### 4. Configura los impuestos (opcional)
 
@@ -79,7 +79,7 @@ Si no quieres impuesto de transacción, puedes saltarte este paso. Para un token
 
 La página muestra en tiempo real «total actual: x %»; solo puedes continuar si suma 100 %.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Las cuatro partidas del impuesto deben sumar el 100 %</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Las cuatro partidas del impuesto deben sumar el 100 %</p></figcaption></figure>
 
 ### 5. Activa el vault (opcional)
 
@@ -87,7 +87,7 @@ Si necesitas configurar los impuestos según las reglas de un vault, marca «Act
 
 Orden: elige la fábrica de vaults (o pega la dirección) → pulsa «Leer parámetros del vault» → rellena los campos que pida → continúa. Si no lo necesitas, déjalo sin marcar.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>El vault (Vault) es opcional; requiere impuestos activos y BNB como moneda del pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>El vault (Vault) es opcional; requiere impuestos activos y BNB como moneda del pool</p></figcaption></figure>
 
 ### 6. Configura las compras
 
@@ -101,7 +101,7 @@ En «Configurar compras» la página divide los monederos en dos grupos, interno
 
 El primer monedero crea y paga todas las comisiones, y también puede comprar; los demás se reparten entre compras internas y externas.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Configurar compras: importe por fila y resumen de comisiones</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Configurar compras: importe por fila y resumen de comisiones</p></figcaption></figure>
 
 ### 7. Revisa y crea
 
@@ -113,11 +113,11 @@ En «Revisar y crear», pulsa primero **Revisar configuración**:
 
 Al pulsar **Confirmar creación**, la página firma en local y envía en un bundle la comisión de la plataforma, la creación del token y las compras de cada monedero. Si todo va bien, muestra «x transacciones enviadas» y la dirección del contrato del token.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Revisar y crear: primero revisa la configuración y luego confirma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Revisar y crear: primero revisa la configuración y luego confirma</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Revisión superada: no se envió nada ni se cobró</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Revisión superada: no se envió nada ni se cobró</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Creación completada: se muestran la dirección del token y los pasos realizados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Creación completada: se muestran la dirección del token y los pasos realizados</p></figcaption></figure>
 
 ## Resultado y avisos
 

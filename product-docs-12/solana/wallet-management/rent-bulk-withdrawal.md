@@ -31,7 +31,7 @@ Open: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](http
 
 Controleer of je op het tabblad "Wallets in bulk importeren" staat; de titel is nog steeds "Accounts sluiten en Solana-rente terugvorderen" en de ondertitel gaat over het in bulk sluiten van ongebruikte accounts en het terugvorderen van rente.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Formulier voor rente in bulk terugvorderen"><figcaption><p>Wallets in bulk importeren: servicekosten, wallets importeren en alle accounts sluiten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Formulier voor rente in bulk terugvorderen"><figcaption><p>Wallets in bulk importeren: servicekosten, wallets importeren en alle accounts sluiten</p></figcaption></figure>
 
 Je kunt ook via de pagina [rente terugvorderen](rent-withdrawal.md) van tabblad wisselen.
 
@@ -39,7 +39,7 @@ Je kunt ook via de pagina [rente terugvorderen](rent-withdrawal.md) van tabblad 
 
 Klik op "Wallet importeren" en kies "Lokale wallet-assistent" of "Handmatig wallets importeren". Bij handmatig importeren plak je de privésleutels regel voor regel of upload je een bestand; dubbele regels worden verwijderd. Je kunt "Ook opslaan in de lokale wallet-assistent" aanvinken.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Venster voor bulkimport"><figcaption><p>Venster voor het importeren van wallets (één privésleutel per regel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Venster voor bulkimport"><figcaption><p>Venster voor het importeren van wallets (één privésleutel per regel)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Privésleutels worden alleen lokaal gebruikt om te ondertekenen. Wissel na het gebruik van functies waarbij privésleutels nodig zijn je wallet bij voorkeur meteen; laat veiligheid niet versloffen omdat het gedoe is.
@@ -61,7 +61,7 @@ Met "Ontvangstadres" stuur je de teruggehaalde SOL naar een opgegeven adres; laa
 
 Controleer de samenvatting (aantal accounts in totaal, terug te halen SOL, aantal geselecteerd enzovoort), klik op "Terugvorderen" en rond de handtekening af. Klik daarna op "Wallets vernieuwen" om de status te controleren.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Walletlijst in bulk"><figcaption><p>Walletlijst: adres, aantal accounts, terug te halen SOL en status</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Walletlijst in bulk"><figcaption><p>Walletlijst: adres, aantal accounts, terug te halen SOL en status</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Het sluiten van niet-lege accounts burnt tokens of NFT's en is onomkeerbaar.

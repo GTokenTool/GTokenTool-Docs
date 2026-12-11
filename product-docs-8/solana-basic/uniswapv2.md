@@ -21,19 +21,19 @@ Ouvrez : [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Cliquez sur « Pools », puis connectez le portefeuille.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Ouvrir la page des pools</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Ouvrir la page des pools</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Connecter le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Connecter le portefeuille</p></figcaption></figure>
 
 ### 2. Choisir un pool V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Choisir V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Choisir V2</p></figcaption></figure>
 
 ### 3. Créer un pool ou ajouter de la liquidité V2
 
 Une fois la page V2 ouverte, vous voyez les liquidités déjà ajoutées ; s’il n’y en a aucune, le message « Aucune liquidité trouvée » s’affiche.
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Créer une paire ou ajouter de la liquidité V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Créer une paire ou ajouter de la liquidité V2</p></figcaption></figure>
 
 * **Créer une paire** : crée une nouvelle paire, à choisir pour un premier ajout de liquidité.
 * **Importer un pool** : importe un pool existant.
@@ -43,11 +43,11 @@ Une fois la page V2 ouverte, vous voyez les liquidités déjà ajoutées ; s’i
 
 Recherchez le token par son adresse de contrat et associez-le à l’ETH (ou à un autre token de base).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Choisir un token par son adresse de contrat</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Choisir un token par son adresse de contrat</p></figcaption></figure>
 
 Saisissez les quantités des deux côtés. Leur ratio détermine le prix initial.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Saisir les quantités des deux côtés</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Saisir les quantités des deux côtés</p></figcaption></figure>
 
 ### 5. Approuver et confirmer
 

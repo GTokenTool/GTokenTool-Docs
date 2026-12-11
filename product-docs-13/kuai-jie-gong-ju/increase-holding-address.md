@@ -19,19 +19,19 @@ description: "प्रोजेक्ट का इकोसिस्टम ल
 
 [होल्डर पते बढ़ाएँ](https://gtokentool.com/increaseAddr?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क जाँचें।
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. टोकन और मात्रा भरें
 
 टोकन का पता, हर पते को भेजने वाली मात्रा और जनरेट करने वाले पतों की संख्या भरें; एक बार में अधिकतम 200 पते, इससे ज़्यादा होने पर अपने आप बैच बन जाते हैं।
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>टोकन, प्रति पता मात्रा और कुल पतों की संख्या भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>टोकन, प्रति पता मात्रा और कुल पतों की संख्या भरें</p></figcaption></figure>
 
 ### 3. सेवा शुल्क जाँचें और भेजें
 
 सेवा शुल्क बैच के हिसाब से लिया जाता है; जाँचने के बाद भेजें पर क्लिक करें और वॉलेट में पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>सेवा शुल्क जाँचकर भेजें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>सेवा शुल्क जाँचकर भेजें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

@@ -28,7 +28,7 @@ hidden: true
 
 «वॉलेट कनेक्ट करें» पर क्लिक करें, वॉलेट में कनेक्शन की पुष्टि करें और नेटवर्क नोड में **Main** (मेननेट) चुनें। नीचे की तस्वीर टेस्टनेट पर ली गई है; असली टोकन बनाते समय Main चुनें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
 
 ### 2. टोकन मोड चुनें, जानकारी भरें और फ़ीस सेट करें
 
@@ -38,7 +38,7 @@ hidden: true
 «होल्डर डिविडेंड» चुनने पर पेज चेतावनी दिखाता है: यह टोकन सिर्फ़ Raydium V3 एक्सचेंज पर सपोर्टेड है, दूसरे DApp सपोर्ट नहीं करते — सावधानी से इस्तेमाल करें।
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>टोकन की बुनियादी जानकारी भरना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>टोकन की बुनियादी जानकारी भरना</p></figcaption></figure>
 
 **टोकन का नाम**: टोकन का नाम (जैसे GTOKEN)। अंग्रेज़ी, चीनी या दोनों मिलाकर — अधिकतम 32 अक्षर।
 
@@ -54,7 +54,7 @@ hidden: true
 
 इसके बाद फ़ीस से जुड़ी सेटिंग भरें:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>ट्रांसफ़र दर सेट करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>ट्रांसफ़र दर सेट करना</p></figcaption></figure>
 
 **ट्रांसफ़र दर**: हर ट्रांज़ैक्शन या ट्रांसफ़र पर लिया जाने वाला फ़ीस प्रतिशत में।
 
@@ -66,7 +66,7 @@ hidden: true
 
 अगर आप प्रोजेक्ट के सोशल लिंक दिखाना चाहते हैं, तो «`संपर्क जानकारी जोड़ें`» स्विच चालू करें और जो चाहिए वही भरें।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>संपर्क जानकारी जोड़ना</p></figcaption></figure>
 
 **आधिकारिक वेबसाइट**: प्रोजेक्ट की वेबसाइट का लिंक।
 
@@ -82,7 +82,7 @@ hidden: true
 अगर नीचे दिए एडवांस फ़ीचर समझ में न आएँ, तो उन्हें भरें या बदलें नहीं — डिफ़ॉल्ट पर ही रहने दें।
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>एडवांस सेटिंग</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>एडवांस सेटिंग</p></figcaption></figure>
 
 **अधिकार सौंपना (delegate)**: टोकन के अधिकार किसी दूसरे पते को सौंपें; वह पता कितने भी टोकन बर्न या ट्रांसफ़र कर सकेगा।
 
@@ -94,7 +94,7 @@ hidden: true
 
 **vanity कॉन्ट्रैक्ट**: अगर आप टोकन कॉन्ट्रैक्ट पते का पैटर्न खुद तय करना चाहते हैं, तो vanity कॉन्ट्रैक्ट फ़ीचर से पता जनरेट करें और उसी से टोकन बनाएँ।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>vanity कॉन्ट्रैक्ट जनरेट करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>vanity कॉन्ट्रैक्ट जनरेट करना</p></figcaption></figure>
 
 **अधिकार सेटिंग**: तय करें कि बनाते समय ये अधिकार छोड़ने हैं या नहीं:
 
@@ -102,7 +102,7 @@ hidden: true
 * **फ़्रीज़ अधिकार छोड़ें**: छोड़ने के बाद धारकों के वॉलेट में मौजूद टोकन फ़्रीज़ नहीं किए जा सकेंगे।
 * **अतिरिक्त मिंट अधिकार छोड़ें**: छोड़ने के बाद नए टोकन मिंट नहीं हो सकेंगे और कुल सप्लाई इसी पर स्थिर हो जाएगी। अतिरिक्त मिंट का अधिकार छोड़ने से निवेशक आमतौर पर ज़्यादा निश्चिंत रहते हैं।
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>अधिकार सेटिंग</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>अधिकार सेटिंग</p></figcaption></figure>
 
 ### 6. «Confirm» पर क्लिक करके टोकन बनाएँ
 

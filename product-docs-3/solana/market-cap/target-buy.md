@@ -22,7 +22,7 @@ Buka halaman targeted buy: [https://sol.gtokentool.com/zh-CN/market/buyToDesigna
 
 Klik **Connect** di kanan atas untuk menghubungkan dompet, pastikan jaringan **Solana Mainnet** dan bahasa Mandarin. Tangkapan layar artikel ini adalah status kosong sebelum dompet terhubung.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Halaman targeted buy, kanan atas Connect dan Solana Mainnet"><figcaption><p>Masuk halaman targeted buy, hubungkan dompet dan pastikan jaringan Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Halaman targeted buy, kanan atas Connect dan Solana Mainnet"><figcaption><p>Masuk halaman targeted buy, hubungkan dompet dan pastikan jaringan Solana Mainnet</p></figcaption></figure>
 
 ### 2. Isi "Token beli", pilih koin pembayaran dan DEX
 
@@ -34,9 +34,9 @@ Koin pembayaran: SOL (koin native, default saat halaman dibuka), USDC (stablecoi
 
 Penjelasan halaman: slippage tetap 10% (1000 bps). Halaman ini tidak punya kotak input slippage yang bisa diubah.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Koin pembayaran dan pilih DEX, bagian awal dropdown"><figcaption><p>Koin pembayaran default SOL; DEX default Raydium CLMM. Bagian awal dropdown: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump resmi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Koin pembayaran dan pilih DEX, bagian awal dropdown"><figcaption><p>Koin pembayaran default SOL; DEX default Raydium CLMM. Bagian awal dropdown: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, Pump resmi</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Bagian akhir dropdown pilih DEX"><figcaption><p>Bagian akhir dropdown juga memuat PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Bagian akhir dropdown pilih DEX"><figcaption><p>Bagian akhir dropdown juga memuat PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
 
 ### 3. Impor dompet dana
 
@@ -46,23 +46,23 @@ Isi private key hanya di halaman resmi, jangan kirim ke siapa pun. Tangkapan lay
 
 Semua biaya dibayar dompet dana: biaya layanan 0,001 SOL per pembelian, biaya jaringan, dan sewa jika alamat penerima belum punya akun token.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Dompet dana: private key, belum diimpor, baca dompet"><figcaption><p>Dompet dana diimpor dengan "private key". Sebelum impor tampil "belum diimpor" dan "Baca dompet" tidak aktif</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Dompet dana: private key, belum diimpor, baca dompet"><figcaption><p>Dompet dana diimpor dengan "private key". Sebelum impor tampil "belum diimpor" dan "Baca dompet" tidak aktif</p></figcaption></figure>
 
 ### 4. Isi alamat dompet yang akan menerima token
 
 Di "03 Parameter beli", isi alamat penerima di "Alamat dompet yang akan menerima token"; placeholder "Satu alamat dompet per baris". Di bawah tampil "Satu alamat dompet per baris · jumlah alamat setelah duplikat dihapus"; status kosong 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Alamat dompet penerima, status kosong"><figcaption><p>Isi satu alamat penerima per baris; jumlah setelah duplikat dihapus tampil di bawah</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Alamat dompet penerima, status kosong"><figcaption><p>Isi satu alamat penerima per baris; jumlah setelah duplikat dihapus tampil di bawah</p></figcaption></figure>
 
 ### 5. Atur nominal pembelian
 
 Secara default, "Nominal beli · acak" mati, dan kolom tunggal "Nominal beli" bernilai 0,00001 SOL (nilai tetap). Ubah nominal sesuai kebutuhan; jangan langsung memakai nilai default halaman kecuali memang ingin membeli sejumlah itu.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Nominal beli tetap default 0,00001 SOL"><figcaption><p>Default "Nominal beli · acak" mati, "Nominal beli" 0,00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Nominal beli tetap default 0,00001 SOL"><figcaption><p>Default "Nominal beli · acak" mati, "Nominal beli" 0,00001 SOL</p></figcaption></figure>
 
 Jika perlu nominal acak, nyalakan "Nominal beli · acak", lalu isi "Minimum" dan "Maksimum". Penjelasan halaman: nominal acak hanya diundi sekali, semua alamat pada putaran ini memakai angka yang sama; untuk jumlah presisi gunakan nominal tetap.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Minimum dan maksimum setelah nominal beli · acak dinyalakan"><figcaption><p>Setelah "Nominal beli · acak" dinyalakan, isi minimum dan maksimum</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Minimum dan maksimum setelah nominal beli · acak dinyalakan"><figcaption><p>Setelah "Nominal beli · acak" dinyalakan, isi minimum dan maksimum</p></figcaption></figure>
 
 ### 6. Klik "Mulai", lihat log eksekusi
 
@@ -70,7 +70,7 @@ Di "04 Parameter eksekusi", saat idle tombolnya "Mulai", dengan "Biaya 0,001 SOL
 
 Setelah klik "Mulai", alamat dibeli satu per satu sesuai urutan. Proses berhenti otomatis setelah alamat terakhir; penjelasan halaman menyebut bisa berhenti di tengah. Jika satu baris gagal, dicatat di log lalu lanjut ke alamat berikutnya. Biarkan halaman terbuka sampai tugas selesai. Artikel ini tidak menyertakan tangkapan hasil eksekusi.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Parameter eksekusi: mulai, biaya 0,001 SOL, log eksekusi kosong"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL; log eksekusi menampilkan teks penjelasan saat kosong</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Parameter eksekusi: mulai, biaya 0,001 SOL, log eksekusi kosong"><figcaption><p>Klik "Mulai". Biaya 0,001 SOL; log eksekusi menampilkan teks penjelasan saat kosong</p></figcaption></figure>
 
 ## Hasil dan catatan
 

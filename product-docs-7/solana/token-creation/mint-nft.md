@@ -28,13 +28,13 @@ description: "أنشئ NFT على Solana: اختر نمط NFT، وارفع ال�
 
 اضغط «ربط المحفظة»، وأكّد الاتصال داخل المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند الإنشاء الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة الرئيسية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة الرئيسية</p></figcaption></figure>
 
 ### 2. اختر نمط NFT واملأ بياناته
 
 اختر «NFT» في «نمط العملة»، فتتحول الصفحة إلى حقول NFT. وبعد رفع صورة NFT املأ البيانات التالية:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>اختر نمط NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>اختر نمط NFT</p></figcaption></figure>
 
 **الاسم الكامل لـ NFT**: اسم NFT، بحد أقصى 32 حرفًا.
 
@@ -46,7 +46,7 @@ description: "أنشئ NFT على Solana: اختر نمط NFT، وارفع ال�
 
 إن أردت عرض روابط المشروع الاجتماعية، افتح مفتاح «`إضافة معلومات التواصل`» واملأ ما تحتاجه فقط.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
 
 **الموقع الرسمي**: رابط الموقع الرسمي للمشروع.
 
@@ -60,7 +60,7 @@ description: "أنشئ NFT على Solana: اختر نمط NFT، وارفع ال�
 
 بعد تشغيل الخيارات المتقدمة، يمكنك تحديد ما إذا كنت ستتنازل عند الإنشاء عن الصلاحيات التالية:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>إعدادات الصلاحيات</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>إعدادات الصلاحيات</p></figcaption></figure>
 
 * **التنازل عن صلاحية التحديث**: بعد التنازل لن تتمكن من تعديل بيانات NFT الوصفية (الاسم والرمز والصورة وغيرها).
 * **التنازل عن صلاحية التجميد**: بعد التنازل لن تتمكن من تجميد العملات في محافظ الحائزين.
@@ -70,7 +70,7 @@ description: "أنشئ NFT على Solana: اختر نمط NFT، وارفع ال�
 
 بعد مراجعة جميع البيانات، اضغط زر «`Confirm`». ستظهر نافذة تأكيد المعاملة في المحفظة، فاضغط «`Confirm`» لدفع الرسوم وإتمام الإنشاء.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
 
 ### 6. اطّلع على بيانات NFT
 

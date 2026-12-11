@@ -26,15 +26,15 @@ Alım ve satım vergisi ayrı ayrı ayarlanabilir; geri dönen kısım havuza ek
 
 Token çıkarma sayfasını [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) açın, üst kısımdaki ağ menüsünden ağı seçin, sağ üstteki «Cüzdanı bağla»ya tıklayıp **Injected** seçeneğini (MetaMask gibi tarayıcı eklentisi cüzdanları) seçin.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. Pazarlama geri dönüşlü tokenı seçin ve temel bilgileri girin
 
 «Token türünü seç» bölümünde **Pazarlama geri dönüşlü token** seçeneğine tıklayın, token adını, sembolünü, ondalık basamağını, toplam arzı ve pazarlama cüzdanı adresini doldurun.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Pazarlama geri dönüşlü tokenı seçin ve temel bilgileri doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Pazarlama geri dönüşlü tokenı seçin ve temel bilgileri doldurun</p></figcaption></figure>
 
 ### 3. İşlem çiftini ve özellik seçeneklerini girin
 
@@ -42,13 +42,13 @@ Token çıkarma sayfasını [https://www.gtokentool.com/tokenfactory?chainId=56]
 
 «Özellik seçenekleri»ni ihtiyacınıza göre açın: açılış ayarları, alım/satım işlem ücreti ayarları (pazarlama/geri dönüş/yakma oranları), bot engelleme, token sahibi adresi ekleme, alım limiti, transfer işlem ücreti, referans iadeleri. «Alım/satım işlem ücreti ayarları» açılmazsa alım satım vergisi alınmaz ve alım limiti gibi yukarıdaki seçenekler de devreye girmez.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>İşlem çiftini seçin, işlem ücretlerini ve özellikleri ihtiyaca göre yapılandırın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>İşlem çiftini seçin, işlem ücretlerini ve özellikleri ihtiyaca göre yapılandırın</p></figcaption></figure>
 
 ### 4. Ücreti kontrol edin ve dağıtın
 
 «Bu dağıtımın platform hizmet ücreti»nin **0.05 BNB** olduğunu doğrulayın; cüzdanın ağ ücreti ayrıca hesaplanır. «Token oluştur»a tıklayın, cüzdanınızda ağı, platform ücretini ve gas’ı kontrol edip işlemi onaylayın ve zincire yazılmasını bekleyin.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
 
 ### 5. Dağıtım tamamlandıktan sonra
 

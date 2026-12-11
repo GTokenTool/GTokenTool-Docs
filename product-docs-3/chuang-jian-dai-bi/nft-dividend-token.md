@@ -22,15 +22,15 @@ Kontrak NFT harus berupa koleksi terbitan platform yang tidak bisa dibakar; mema
 
 Buka halaman penerbitan [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pilih jaringan di menu atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih dividen NFT + LP dan isi informasi dasar
 
 Di "Pilih jenis token" klik **Dividen NFT + dividen LP**, lalu isi nama token, simbol, desimal, total supply, dan alamat dompet marketing.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>Pilih dividen NFT + LP dan isi informasi dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>Pilih dividen NFT + LP dan isi informasi dasar</p></figcaption></figure>
 
 ### 3. Isi NFT, pasangan trading, dan pengaturan dividen
 
@@ -41,13 +41,13 @@ Isi secara berurutan:
 * **Jumlah tambah pool minimum**: diisi sesuai jumlah koin pasangan yang benar-benar masuk ke Pair; transaksi tambah pool di bawah jumlah itu akan di-revert.
 * **Bursa/rute, koin base pool, koin dividen**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>Isi kontrak NFT, nominal dividen, dan pasangan trading</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>Isi kontrak NFT, nominal dividen, dan pasangan trading</p></figcaption></figure>
 
 ### 4. Periksa biaya lalu deploy
 
 Pastikan "Biaya layanan deploy platform kali ini" **0,05 BNB**, dan biaya jaringan dompet dihitung terpisah. Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu on-chain.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 5. Setelah deploy selesai
 

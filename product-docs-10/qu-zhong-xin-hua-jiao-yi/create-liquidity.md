@@ -38,7 +38,7 @@ Sağ üstten cüzdanı bağlayın ve ağın likidite ekleyeceğiniz zincir oldu�
 * Havuz tokenı kayıtlı değilse sayfa, havuz tokenını ve rotayı kendiniz seçmeniz gerektiğini bildirir.
 * Var olan işlem çifti doğrudan gösterilir; yoksa likidite eklerken orana göre oluşturulur.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>V2 likidite ekleme: token adresi, rota, iki tarafın miktarı ve platform ücreti</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>V2 likidite ekleme: token adresi, rota, iki tarafın miktarı ve platform ücreti</p></figcaption></figure>
 
 ### 3. Havuz tokenını seçin, miktarları ve kaymayı girin
 
@@ -62,7 +62,7 @@ Bir ERC-20 için ilk kez havuza eklerken önce onay vermeniz gerekir; yerel coin
 
 Yerel coin tarafı rota üzerinden BNB olarak size iade edilir.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>V2 likidite çekme: LP okunduktan sonra iki varlık oranlı olarak geri alınır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>V2 likidite çekme: LP okunduktan sonra iki varlık oranlı olarak geri alınır</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

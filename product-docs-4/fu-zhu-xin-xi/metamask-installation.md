@@ -30,9 +30,9 @@ Abre la [página de descarga de MetaMask](https://metamask.io/download/) y elige
 
 Comprueba el icono del zorro y el editor `metamask.io`, pulsa «Add to Chrome» → «Añadir extensión». Cuando termine, fija el icono en la barra del navegador para abrirlo más fácilmente.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Busca MetaMask en Chrome Web Store y comprueba que el editor es metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Busca MetaMask en Chrome Web Store y comprueba que el editor es metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Pulsa «Add to Chrome» para instalar la extensión</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Pulsa «Add to Chrome» para instalar la extensión</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Pulsa «Añadir extensión» en la ventana del navegador</p></figcaption></figure>
 

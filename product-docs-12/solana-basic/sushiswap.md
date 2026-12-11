@@ -19,51 +19,51 @@ SushiSwap is een gedecentraliseerde beurs op basis van een automatische market m
 
 Ga naar [https://www.sushi.com/pools](https://www.sushi.com/pools), klik op `Create Position` en verbind je wallet.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>De poolpagina van SushiSwap openen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>De poolpagina van SushiSwap openen</p></figcaption></figure>
 
 ### 2. Netwerk en handelspaar kiezen
 
 Controleer of het netwerk rechtsboven klopt en kies daarna de twee tokens waarvoor je liquiditeit wilt toevoegen.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Netwerk en handelspaar kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Netwerk en handelspaar kiezen</p></figcaption></figure>
 
 ### 3. Fee en prijsbereik kiezen
 
 Kies de fee op basis van het type asset en stel het prijsbereik in.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Fee en bereik kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Fee en bereik kiezen</p></figcaption></figure>
 
 ### 4. Liquiditeit invoeren en goedkeuren
 
 Vul de aantallen aan beide kanten in en rond de goedkeuring af volgens de aanwijzingen op de pagina.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Aantallen invoeren en goedkeuren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Aantallen invoeren en goedkeuren</p></figcaption></figure>
 
 ### 5. Voorbeeld bekijken en bevestigen
 
 Klik op `Preview` om de details te zien.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Voorbeeld</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Voorbeeld</p></figcaption></figure>
 
 Klik na controle op `Add Liquidity` en bevestig de transactie in je wallet. Daarna staan de LP-tokens in je wallet.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Liquiditeit toevoegen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Liquiditeit toevoegen</p></figcaption></figure>
 
 ### 6. Liquiditeit verwijderen
 
 Klik op `Pools` → `My Positions`, zoek je positie en open die.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Mijn posities</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Mijn posities</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Details van de positie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Details van de positie</p></figcaption></figure>
 
 Klik op `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Liquiditeit verminderen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Liquiditeit verminderen</p></figcaption></figure>
 
 Vul in hoeveel je terugtrekt, klik op `Remove` en bevestig in je wallet.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Terugtrekken bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Terugtrekken bevestigen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

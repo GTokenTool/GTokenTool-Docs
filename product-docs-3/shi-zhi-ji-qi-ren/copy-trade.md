@@ -23,7 +23,7 @@ Dompet eksekusi memakai langsung kumpulan dompet yang diimpor di [Bot kapitalisa
 
 Buka [Copy trading](https://www.gtokentool.com/bot/follow?chainId=56), pastikan BNB Chain di menu jaringan atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask). Setelah terhubung, dompet eksekusi dan pengiriman transaksi baru bisa dilakukan.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih DEX, isi alamat token, pilih tingkat fee
 
@@ -31,7 +31,7 @@ Di "Pengaturan copy trading" pilih DEX (di BNB Chain ada PancakeSwap V2/V3, Unis
 
 Jika memilih DEX V3, pilih juga tingkat fee: PancakeSwap V3 0,01% / 0,05% / 0,25% / 1%, Uniswap V3 0,01% / 0,05% / 0,3% / 1%; tingkat yang tidak punya pool di DEX tersebut akan abu-abu. Harga berbeda per tingkat, pilihan ada di Anda. "Koin acuan (base pool)" kosong berarti pool koin native (BNB); Anda juga bisa memilih USDT dan sejenisnya.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Pilih DEX dan isi alamat token; panel otomatis menemukan pasangan dan pool yang dipantau</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Pilih DEX dan isi alamat token; panel otomatis menemukan pasangan dan pool yang dipantau</p></figcaption></figure>
 
 ### 3. Atur whitelist, rentang nominal, dan arah
 
@@ -41,7 +41,7 @@ Jika memilih DEX V3, pilih juga tingkat fee: PancakeSwap V3 0,01% / 0,05% / 0,25
 
 Terakhir centang arah: order beli bisa "Ikut beli" atau "Balik jual"; order jual bisa "Ikut jual" atau "Balik beli"; kedua sakelar bisa dinyalakan salah satu saja. Perhatikan fakta penting di bawah bagian ini: setelah aturan cocok, transaksi langsung dikirim tanpa konfirmasi kedua, dan setiap transaksi dikenakan biaya layanan 5% dari nilai transaksi.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, rentang nominal, rasio, slippage, dan arah beli/jual</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, rentang nominal, rasio, slippage, dan arah beli/jual</p></figcaption></figure>
 
 ### 4. Siapkan dompet eksekusi
 
@@ -49,19 +49,19 @@ Buka kartu "Dompet eksekusi"; di sini tercantum kumpulan dompet yang sama dengan
 
 Jika dompet kurang atau ingin mengganti kumpulan, klik "Kelola dompet" di kanan kartu untuk membuka "Dompet bot", lalu impor private key atau buat dompet baru; kumpulan dompet tidak bisa diubah saat copy trading berjalan — hentikan dulu.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Dompet eksekusi: alamat, saldo, dan urutan copy</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Dompet eksekusi: alamat, saldo, dan urutan copy</p></figcaption></figure>
 
 ### 5. Mulai copy trading
 
 Klik "Mulai copy trading" untuk memulai pemantauan. Selama berjalan, di atas panel muncul bilah merah "Copy trading berjalan" dengan empat penghitung: pindai / cocok / eksekusi / lewati; pengaturan terkunci, dan untuk mengubah konfigurasi klik "Hentikan copy trading" dulu. Pindah ke halaman lain di situs tidak menghentikannya; menutup atau refresh halaman, atau berganti chain, akan menghentikannya.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Klik "Mulai copy trading" untuk memantau transaksi pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Klik "Mulai copy trading" untuk memantau transaksi pool</p></figcaption></figure>
 
 ## Hasil dan catatan
 
 Setelah berjalan, log ditulis baris demi baris: pasangan trading dan jumlah pool yang dipantau, pengaturan yang benar-benar berlaku, dan alasan setiap copy atau lewati.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Log: pool yang dipantau, pengaturan berlaku, dan transaksi yang difilter</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Log: pool yang dipantau, pengaturan berlaku, dan transaksi yang difilter</p></figcaption></figure>
 
 * Hash yang ditandai "order sumber" adalah transaksi orang lain yang memicu copy; yang ditandai "transaksi" adalah transaksi yang Anda kirim. Hash bisa diklik untuk membuka block explorer.
 * Lewat ada dua penulisan: filter seperti tidak ada di whitelist, kena alamat pengecualian, arah tidak dinyalakan digabung menjadi satu baris "filter 1 menit terakhir" beserta jumlahnya; nominal di luar rentang, saldo dompet kurang, cadangan gas tidak cukup langsung ditulis satu baris lewat. "Sembunyikan yang dilewati" bisa menyembunyikan baris lewat.

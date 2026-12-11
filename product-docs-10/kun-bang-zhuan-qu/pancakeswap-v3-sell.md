@@ -21,13 +21,13 @@ V3’ün V2’den farkı, **aynı token çiftinin birden fazla ücret kademesind
 
 `https://www.gtokentool.com/FourSell?chainId=56` adresine gidin ve sağ üstteki ağın **BNB Chain** olduğunu doğrulayın. Bu sayfa cüzdan bağlantısı istemez.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
 
 ### 2. Token adresini girin, SWAP(V3) seçin
 
 Token sözleşme adresini girin, token adını, kısaltmayı ve ondalığı doğrulayın; «DEX seçimi» bölümünde **SWAP(V3)** seçeneğine tıklayın.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) seçin, havuz tokenını ve Fee Tier’ı belirleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) seçin, havuz tokenını ve Fee Tier’ı belirleyin</p></figcaption></figure>
 
 ### 3. Havuz tokenını seçin
 
@@ -56,13 +56,13 @@ Aynı token çiftinin farklı ücret kademelerinde havuzları olabilir, ancak li
 
 Her cüzdanda ağ ücreti için en az 0.001 BNB bırakın.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarın veya yeni cüzdan oluşturun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarın veya yeni cüzdan oluşturun</p></figcaption></figure>
 
 ### 7. Satış miktarlarını satır satır girin
 
 «Satış miktarı (token kısaltması)» sütununda her cüzdan için miktarı girin; miktarlar aynıysa «Tümüne uygula» düğmesini, tamamını satmak için ilgili satırdaki «Maks» düğmesini kullanabilirsiniz. Her satır doldurulmalıdır.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Üç cüzdan için satış miktarlarını girin; hizmet ücreti kademeli olarak özetlenir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Üç cüzdan için satış miktarlarını girin; hizmet ücreti kademeli olarak özetlenir</p></figcaption></figure>
 
 ### 8. «Tek tıkla sat» düğmesine tıklayın
 
@@ -70,7 +70,7 @@ Tıkladıktan sonra sayfa sırasıyla **teklif alır → nonce alır → tüm i�
 
 Başarılı olduğunda «Durum» alanı **Zincire yazıldı** gösterir; altında her cüzdanın onayı, satışı ve 1. cüzdanın ödediği hizmet ücreti listelenir.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Satış başarılı: onay, satış ve hizmet ücreti zincire paketlendi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Satış başarılı: onay, satış ve hizmet ücreti zincire paketlendi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

@@ -16,11 +16,11 @@ Phantom هي إحدى المحافظ الأكثر انتشارًا في منظو
 
 1. افتح أولًا الموقع الرسمي لمحفظة Phantom: [https://phantom.app/download](https://phantom.app/download)، ثم اضغط على متصفح «`Chrome`».
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. كما في الصورة أدناه، اضغط «`إضافة إلى Chrome`».
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. ثم تظهر رسالة «`إضافة إضافة`» (إضافة الإضافة)، اضغط إضافة.
 

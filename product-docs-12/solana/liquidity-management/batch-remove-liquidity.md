@@ -20,7 +20,7 @@ De servicekosten van het platform bedragen **0.001 SOL per gekozen positie** (sa
 
 Open de pagina: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Leeg formulier voor liquiditeit in bulk verwijderen"><figcaption><p>Liquiditeit in bulk verwijderen (posities 0 / servicekosten 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Leeg formulier voor liquiditeit in bulk verwijderen"><figcaption><p>Liquiditeit in bulk verwijderen (posities 0 / servicekosten 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Bekijk het overzicht en de lijst met posities
 

@@ -19,7 +19,7 @@
 
 Страница покажет текущую рыночную цену энергии, минимальный и максимальный объём заказа и доступные сроки.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Заказ аренды энергии"><figcaption><p>Укажите объём и срок аренды</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Заказ аренды энергии"><figcaption><p>Укажите объём и срок аренды</p></figcaption></figure>
 
 ### 2. Подключите кошелёк
 
@@ -39,7 +39,7 @@
 
 Например: 100,000 энергии на 1 час стоят около **8.75 TRX**, этого хватит примерно на 3 обычных перевода TRC-20.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Котировка энергии"><figcaption><p>Данные заказа, сумма к оплате и ожидаемое число переводов</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Котировка энергии"><figcaption><p>Данные заказа, сумма к оплате и ожидаемое число переводов</p></figcaption></figure>
 
 ### 6. Оплатите и дождитесь зачисления
 

@@ -19,13 +19,13 @@ La generación en lote te da de una vez un grupo de direcciones nuevas, cada una
 
 Abre la página y escribe la «Cantidad a generar» en la tarjeta «Generar monederos en lote». El campo solo admite enteros, mínimo 1; si lo dejas vacío o pones 0, aparece un aviso en rojo y «Generar» queda bloqueado.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Indica la cantidad; antes de generar, «Copiar todo» y «Descargar tabla de claves» están en gris</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Indica la cantidad; antes de generar, «Copiar todo» y «Descargar tabla de claves» están en gris</p></figcaption></figure>
 
 ### 2. Pulsa generar y obtén direcciones y claves
 
 Pulsa «Generar» y el navegador crea esa cantidad de monederos en local; cada fila muestra la dirección y la clave privada, con «Copiar clave privada» a la derecha. La clave no pasa por el servidor, así que la velocidad depende solo de este equipo.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Resultado: un monedero por fila, dirección arriba y clave abajo (las claves están ocultas)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Resultado: un monedero por fila, dirección arriba y clave abajo (las claves están ocultas)</p></figcaption></figure>
 
 ### 3. Exporta la copia de seguridad
 
@@ -36,11 +36,11 @@ Exporta justo después de generar. Hay dos formas:
 
 Tras pulsar, la página avisa de que se ha copiado o descargado. El resultado solo existe en la página actual: si la refrescas o la cierras, la lista se vacía, así que exporta antes de hacer otra cosa.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Aviso tras pulsar «Copiar todo»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Aviso tras pulsar «Copiar todo»</p></figcaption></figure>
 
 Al pie hay un recordatorio de seguridad que dice justo esto: las claves se generan solo en local y no se suben, pero siguen existiendo en este equipo.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Recordatorio de seguridad al pie de la página</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Recordatorio de seguridad al pie de la página</p></figcaption></figure>
 
 ## Resultado y avisos
 

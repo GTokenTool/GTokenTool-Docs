@@ -20,7 +20,7 @@ Om een logo te laten verschijnen moet je het dus apart bij die platforms aanvrag
 
 Bij Ave vraag je het tokenlogo samen met de tokeninfo en de social links aan; op dit moment is het vooral een kwestie van betalen.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Weergave van het Ave-icoon</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Weergave van het Ave-icoon</p></figcaption></figure>
 
 | Onderdeel | Toelichting |
 | --- | --- |
@@ -36,7 +36,7 @@ Bij Ave vraag je het tokenlogo samen met de tokeninfo en de social links aan; op
 
 Het tokenlogo in TP Wallet vraag je aan via hun officiële GitHub-pagina, volgens hun eigen procedure; dat lukt niet door alleen te betalen. De exacte werkwijze staat in deze documentatie: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Logo in TP Wallet</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Logo in TP Wallet</p></figcaption></figure>
 
 | Onderdeel | Toelichting |
 | --- | --- |
@@ -54,7 +54,7 @@ Het tokenlogo in Bitget Wallet (voorheen BK Wallet) vraag je meestal aan via de 
 
 Aanvraaglink: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Logo in BK Wallet</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Logo in BK Wallet</p></figcaption></figure>
 
 | Onderdeel | Toelichting |
 | --- | --- |
@@ -98,7 +98,7 @@ Met explorer-logo's bedoelen we dat je het icoon van een token aanvraagt in de b
 
 CoinMarketCap (CMC) en CoinGecko (CG) zijn wereldwijd bekende dataplatforms in de cryptowereld. Wordt een token door CMC en CG opgenomen, dan zegt dat meestal iets over de erkenning van het project en dat helpt bij de marketing.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Tokenpagina op CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Tokenpagina op CoinMarketCap</p></figcaption></figure>
 
 | Onderdeel | Toelichting |
 | --- | --- |

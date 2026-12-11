@@ -28,19 +28,19 @@ Bot volume: [https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool.com
 
 Setelah masuk, pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet"; disarankan Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Pilih pasangan token
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Pasangan token"><figcaption><p>Pasangan token: koin dasar dan token tujuan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Pasangan token"><figcaption><p>Pasangan token: koin dasar dan token tujuan</p></figcaption></figure>
 
 **Koin dasar (koin nilai):** klik area koin dasar dan pilih SUI, USDC, atau USDT di popup:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Pilih koin dasar"><figcaption><p>Koin dasar: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Pilih koin dasar"><figcaption><p>Koin dasar: SUI / USDC / USDT</p></figcaption></figure>
 
 **Token tujuan:** klik area token tujuan, masukkan tipe token Sui lengkap di popup (format `0x…::module::SYMBOL`, misalnya `0x0eab…369c::echo::ECHO`), cari lalu pilih. Dompet harus terhubung untuk mencari token on-chain.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Pilih token tujuan"><figcaption><p>Token tujuan: masukkan tipe token lengkap lalu cari</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Pilih token tujuan"><figcaption><p>Token tujuan: masukkan tipe token lengkap lalu cari</p></figcaption></figure>
 
 ### 3. Pilih mode dan atur parameter
 
@@ -48,9 +48,9 @@ Setelah masuk, pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet
 * **Jual (dump):** harga target harus lebih rendah dari harga saat ini; nominal adalah jumlah token yang dijual.
 * **Volume trading:** beli dan jual acak, bisa mengatur probabilitas beli/jual, nominal, dan ambang minimum.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Parameter mode jual"><figcaption><p>Parameter mode jual (dump)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Parameter mode jual"><figcaption><p>Parameter mode jual (dump)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Parameter mode volume"><figcaption><p>Parameter mode volume trading</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Parameter mode volume"><figcaption><p>Parameter mode volume trading</p></figcaption></figure>
 
 Penjelasan parameter eksekusi:
 
@@ -68,13 +68,13 @@ Klik tab "Dompet bot" di kanan (atau "Kelola dompet"), lalu "Impor dompet":
 * Setelah impor bisa "Muat ulang dompet" untuk memperbarui saldo, "Hapus semua" untuk mengosongkan;
 * Hanya dompet yang dicentang yang ikut bertransaksi.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Dompet bot"><figcaption><p>Dompet bot: impor dan centang dompet yang ikut bertransaksi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Dompet bot"><figcaption><p>Dompet bot: impor dan centang dompet yang ikut bertransaksi</p></figcaption></figure>
 
 ### 5. Mulai berjalan
 
 Kembali ke tab "Bot volume", centang dompet lalu klik "Mulai"; log berjalan ditampilkan real-time; klik "Berhenti" untuk menghentikan. Setiap kali berjalan menyimpan satu catatan.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Log berjalan"><figcaption><p>Log berjalan: mulai / berhenti, log, dan harga saat ini</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Log berjalan"><figcaption><p>Log berjalan: mulai / berhenti, log, dan harga saat ini</p></figcaption></figure>
 
 ## Hasil dan catatan
 

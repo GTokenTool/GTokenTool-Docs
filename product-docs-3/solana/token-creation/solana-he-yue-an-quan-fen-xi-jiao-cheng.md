@@ -19,13 +19,13 @@ Fitur ini gratis dan tidak perlu menghubungkan dompet. Hasil analisis hanya untu
 
 Di alat Solana GTokenTool, buka "Analisis keamanan kontrak" (menu "Risiko keamanan kontrak" di manajemen token kanan). Pastikan jaringan di kanan atas adalah **Solana Mainnet**. Fitur ini bisa dipakai tanpa menghubungkan dompet.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Pilih jaringan yang benar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Pilih jaringan yang benar</p></figcaption></figure>
 
 ### 2. Masukkan alamat token, klik "Analisis"
 
 Tempel alamat kontrak token yang akan diperiksa di kotak "Alamat token", lalu klik "Analisis".
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Masukkan token, klik analisis</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Masukkan token, klik analisis</p></figcaption></figure>
 
 ### 3. Lihat info dasar dan analisis risiko
 
@@ -41,7 +41,7 @@ Setelah analisis selesai, halaman menampilkan berurutan:
 * **Metadata dapat diubah**: selama metadata masih bisa diubah, nama, simbol, atau ikon bisa diganti nanti.
 * **Porsi 10 pemegang teratas**: total proporsi 10 alamat pemegang teratas. Proporsi tinggi berarti konsentrasi tinggi dan penjualan besar mudah menekan harga.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Info dasar dan analisis risiko</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Info dasar dan analisis risiko</p></figcaption></figure>
 
 ### 4. Lihat pool likuiditas dan distribusi kepemilikan
 
@@ -51,7 +51,7 @@ Lanjutkan ke bawah:
 
 **Distribusi kepemilikan**: menampilkan jumlah alamat pemegang, porsi 10 teratas, serta peringkat, alamat, proporsi, dan jumlah kepemilikan 10 alamat teratas.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Pool likuiditas dan distribusi kepemilikan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Pool likuiditas dan distribusi kepemilikan</p></figcaption></figure>
 
 ## Cara membaca hasil
 

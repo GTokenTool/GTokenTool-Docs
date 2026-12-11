@@ -19,19 +19,19 @@ Toplu transfer aracı, token dağıtımını yüksek sıklıkta ve büyük hacim
 
 [Toplu airdrop](https://gtokentool.com/sendertoken?chainId=56) sayfasını açın, cüzdanı bağlayın ve ağı doğrulayın.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Cüzdanı bağlayın ve ağı doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Cüzdanı bağlayın ve ağı doğrulayın</p></figcaption></figure>
 
 ### 2. Airdrop hedeflerini ve listeyi girin
 
 Token adresini boş bırakırsanız yerel coin airdropu yapılır; ERC-20 adresi girerseniz önce toplam tutar kadar tek seferlik onay alınır. Adresler ve tutarlar CSV/TXT olarak yüklenebilir veya doğrudan satır satır yapıştırılabilir.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Adresleri ve tutarları girdiğinizde sağ tarafta geçerli satır sayısı görünür</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Adresleri ve tutarları girdiğinizde sağ tarafta geçerli satır sayısı görünür</p></figcaption></figure>
 
 ### 3. Hizmet ücretini kontrol edin ve gönderin
 
 200 adresi aşan listeler otomatik olarak partilere bölünür ve hizmet ücreti parti bazında alınır; tutarı kontrol ettikten sonra gönder düğmesine tıklayın ve cüzdanda her partiyi onaylayın.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Hizmet ücretini kontrol ettikten sonra gönderin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Hizmet ücretini kontrol ettikten sonra gönderin</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

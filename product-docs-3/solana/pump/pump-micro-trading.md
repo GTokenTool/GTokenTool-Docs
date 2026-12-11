@@ -25,13 +25,13 @@ Buka: [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokent
 
 Judul halaman "Micro volume trading". Klik **Connect** untuk menghubungkan dompet.
 
-<figure><img src="../../.gitbook/assets/pump-micro-01-full.png" alt="Halaman micro volume trading sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: token volume, daftar dompet, pengaturan volume, dan log eksekusi kosong</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Halaman micro volume trading sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: token volume, daftar dompet, pengaturan volume, dan log eksekusi kosong</p></figcaption></figure>
 
 ### 2. Pilih token dan platform trading
 
 Di "01 Token volume" isi token sesuai "Pilih atau masukkan alamat token", dan pastikan platform trading (pada tangkapan layar **Pump**). Opsi dropdown meliputi Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca, dll. Jika token sudah keluar dari kurva bonding, halaman mungkin tidak bisa lanjut; pilih platform tempat token sebenarnya berada.
 
-<figure><img src="../../.gitbook/assets/pump-micro-02-token.png" alt="Input token volume kosong dan platform"><figcaption><p>Isi alamat token volume dan pastikan platform trading (contoh Pump)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Input token volume kosong dan platform"><figcaption><p>Isi alamat token volume dan pastikan platform trading (contoh Pump)</p></figcaption></figure>
 
 ### 3. Impor dompet volume
 
@@ -41,7 +41,7 @@ Di "02 Daftar dompet" klik "Impor dompet". Status kosong: belum ada dompet diimp
 Jangan menempel private key di chat. Setelah impor, gunakan muat ulang untuk memeriksa saldo; jika saldo di bawah nominal sekali transaksi ditambah cadangan biaya, dompet tersebut bisa dilewati.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-micro-03-wallets-empty.png" alt="Status kosong daftar dompet micro volume"><figcaption><p>Impor dompet untuk volume trading; daftar kosong jika belum diimpor</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-03-wallets-empty.png" alt="Status kosong daftar dompet micro volume"><figcaption><p>Impor dompet untuk volume trading; daftar kosong jika belum diimpor</p></figcaption></figure>
 
 ### 4. Atur parameter volume trading
 
@@ -55,13 +55,13 @@ Di "03 Pengaturan volume" konfigurasikan (tugas belum dimulai):
 
 Sebelum terhubung tombol **Connect**; setelah terhubung dan mencentang dompet, mulai sesuai tombol halaman. Biaya tampil **0,001 SOL / transaksi**. Untuk mengubah parameter, hentikan dulu lalu mulai lagi.
 
-<figure><img src="../../.gitbook/assets/pump-micro-04-settings.png" alt="Pengaturan volume dan biaya"><figcaption><p>Atur nominal beli per transaksi, interval, urutan dompet, gas, dan jumlah putaran; biaya 0,001 SOL / transaksi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-04-settings.png" alt="Pengaturan volume dan biaya"><figcaption><p>Atur nominal beli per transaksi, interval, urutan dompet, gas, dan jumlah putaran; biaya 0,001 SOL / transaksi</p></figcaption></figure>
 
 ### 5. Lihat log eksekusi
 
 "Log eksekusi" bernilai 0 saat belum berjalan. Tabel kosong: setiap eksekusi akan muncul di sini dengan dompet, waktu, dan hash transaksi. Tutorial ini hanya menampilkan log kosong, tidak menangkap hash nyata.
 
-<figure><img src="../../.gitbook/assets/pump-micro-05-log-empty.png" alt="Log eksekusi kosong"><figcaption><p>Log eksekusi kosong sebelum mulai; setelah mulai menampilkan waktu, dompet, dan hash per transaksi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Log eksekusi kosong"><figcaption><p>Log eksekusi kosong sebelum mulai; setelah mulai menampilkan waktu, dompet, dan hash per transaksi</p></figcaption></figure>
 
 ## Hasil dan catatan
 

@@ -22,15 +22,15 @@ description: "Токен с LP-дивидендами (добавление в �
 
 Откройте страницу выпуска [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), выберите сеть в меню вверху, нажмите «Подключить кошелёк» в правом верхнем углу и выберите **Injected** (браузерное расширение, например MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
 
 ### 2. Выберите добавление в пул (LP-дивиденды) и заполните основные данные
 
 В разделе «Выбрать тип токена» нажмите **Добавление в пул (LP-дивиденды)** и заполните название токена, символ, точность, общий объём выпуска и адрес маркетингового кошелька.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>Выбор добавления в пул (LP-дивиденды) и заполнение основных данных</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Выбор добавления в пул (LP-дивиденды) и заполнение основных данных</p></figcaption></figure>
 
 ### 3. Заполните торговую пару и настройки дивидендов
 
@@ -38,13 +38,13 @@ description: "Токен с LP-дивидендами (добавление в �
 
 Затем выберите биржу/роутер, монету пула и монету дивидендов. Включите «Настройки комиссии покупки и продажи» и задайте налог на покупку и продажу и долю LP-дивидендов.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>Укажите минимальную сумму добавления в пул и выберите торговую пару</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Укажите минимальную сумму добавления в пул и выберите торговую пару</p></figcaption></figure>
 
 ### 4. Проверьте комиссию и выполните деплой
 
 Убедитесь, что «Комиссия платформы за деплой» — **0.05 BNB**; комиссия сети считается отдельно. Нажмите «Создать токен», проверьте в кошельке сеть, комиссию платформы и газ, подтвердите транзакцию и дождитесь включения в блок.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
 
 ### 5. После деплоя
 

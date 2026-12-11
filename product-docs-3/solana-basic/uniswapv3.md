@@ -19,7 +19,7 @@ Uniswap V3 memakai "likuiditas terpusat": Anda bisa menyediakan likuiditas hanya
 
 Klik "Pools" → "+ New Position", lalu pilih dua token.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Buat posisi V3 baru</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Buat posisi V3 baru</p></figcaption></figure>
 
 ### 2. Pilih tingkat fee
 
@@ -29,35 +29,35 @@ Klik "Pools" → "+ New Position", lalu pilih dua token.
 
 Min Price adalah harga terendah, Max Price harga tertinggi, dan Current Price harga saat ini. Semakin sempit rentang, semakin tinggi efisiensi modal, tetapi semakin mudah harga keluar dari rentang dan berhenti menghasilkan fee.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Atur rentang harga</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Atur rentang harga</p></figcaption></figure>
 
 ### 4. Masukkan jumlah dan otorisasi
 
 Penyediaan likuiditas pertama untuk suatu token memerlukan otorisasi. Contoh USDT: klik "Approve USDT", lalu setelah berhasil klik "Add".
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Otorisasi dan masukkan jumlah</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Otorisasi dan masukkan jumlah</p></figcaption></figure>
 
 ### 5. Konfirmasi penambahan
 
 Klik "Add" lagi untuk konfirmasi dan tunggu transaksi on-chain. Setelah berhasil, posisi terlihat di halaman Pools.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Konfirmasi penambahan likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Konfirmasi penambahan likuiditas</p></figcaption></figure>
 
 ### 6. Lihat bukti posisi
 
 Klik "In range" untuk melihat NFT yang mewakili posisi tersebut. NFT menampilkan pasangan, fee, ID, dan rentang harga.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>NFT posisi V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>NFT posisi V3</p></figcaption></figure>
 
 ### 7. Hapus likuiditas
 
 Di halaman Pools klik "Remove Liquidity", masukkan jumlah yang ingin ditarik; untuk menarik semua klik `Max`, lalu klik "Remove".
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Hapus likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Hapus likuiditas</p></figcaption></figure>
 
 Konfirmasi sekali lagi dan tunggu on-chain. Setelah ditarik, NFT posisi masih tersimpan, tetapi di Uniswap ditampilkan sebagai Inactive (tidak aktif).
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Konfirmasi penarikan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Konfirmasi penarikan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

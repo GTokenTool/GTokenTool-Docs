@@ -21,7 +21,7 @@ Avant de commencer, vérifiez deux points :
 
 Ouvrez « Retrait des frais », puis choisissez un token Token-2022 dans la liste des tokens du portefeuille, ou collez directement son adresse. La page lit le mint on-chain et vérifie s’il possède une configuration de taxe de transfert.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Saisir un token Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Saisir un token Token-2022</p></figcaption></figure>
 
 ### 2. Connecter le portefeuille qui détient l’autorité de retrait
 

@@ -27,7 +27,7 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https://sol.gt
 
 Confirma el idioma y **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/02-vanity-header.png" alt="Vanity"><figcaption><p>Generación de direcciones vanity (Base58, 58 caracteres)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-header.png" alt="Vanity"><figcaption><p>Generación de direcciones vanity (Base58, 58 caracteres)</p></figcaption></figure>
 
 ### 2. Rellena prefijo, sufijo y opciones
 
@@ -35,9 +35,9 @@ Confirma el idioma y **Solana Mainnet**.
 * **Distinguir mayúsculas**: por defecto «No»; cambia a «Sí» si necesitas exactitud.
 * **Hilos**: 1 / 4 / 8 / 16, por defecto 1. Súbelo si el equipo aguanta.
 
-<figure><img src="../../.gitbook/assets/02-vanity-pattern.png" alt="Patrón"><figcaption><p>Rellena prefijo y sufijo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Patrón"><figcaption><p>Rellena prefijo y sufijo</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-vanity-wallet-case-sensitive.png" alt="Mayúsculas"><figcaption><p>Activa «distinguir mayúsculas»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Mayúsculas"><figcaption><p>Activa «distinguir mayúsculas»</p></figcaption></figure>
 
 {% hint style="warning" %}
 No uses caracteres prohibidos en Base58: `0`, `O`, `I`, `l`. Un patrón largo puede tardar muchísimo.
@@ -47,7 +47,7 @@ No uses caracteres prohibidos en Base58: `0`, `O`, `I`, `l`. Un patrón largo pu
 
 Pulsa «Generar»; la página muestra cantidad, velocidad, dificultad y tiempo estimado. Al encontrar, **guarda la clave al momento** e impórtala en Phantom. «Detener» para parar.
 
-<figure><img src="../../.gitbook/assets/02-vanity-generate.png" alt="Generar"><figcaption><p>Hilos y «Generar / Detener»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Generar"><figcaption><p>Hilos y «Generar / Detener»</p></figcaption></figure>
 
 {% hint style="danger" %}
 La clave equivale al control de los activos. Haz copia offline, no la envíes por mensajería y no la pierdas. Una dirección vanity es más visible y exige más cuidado.

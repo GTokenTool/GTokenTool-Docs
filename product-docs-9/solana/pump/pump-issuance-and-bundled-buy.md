@@ -26,7 +26,7 @@ Auf der Seite „Pump: Launch und Kauf“ trägst du die Token-Daten ein und lä
 
 Der Seitentitel lautet „Pump: Launch und Kauf“. Klicke oben rechts auf **Connect**, verbinde deine Wallet und prüfe, dass das Netzwerk **Solana Mainnet** ist. Die Sprachumschaltung zeigt die chinesische Oberfläche.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Ganze Seite „Pump: Launch und Kauf“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Token-Daten, Token-Icon, Funktionsoptionen, Kaufparameter anderer Wallets, Token-Vertrag und Ausgabebereich; der Ausgabe-Button ist Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Ganze Seite „Pump: Launch und Kauf“ ohne verbundene Wallet"><figcaption><p>Ganze Seite ohne Verbindung: Token-Daten, Token-Icon, Funktionsoptionen, Kaufparameter anderer Wallets, Token-Vertrag und Ausgabebereich; der Ausgabe-Button ist Connect</p></figcaption></figure>
 
 ### 2. Token-Daten eintragen und Währung wählen
 
@@ -38,13 +38,13 @@ Trage unter „Token-Daten“ ein:
 * **Beschreibung**
 * **Währung für den Verkauf**: SOL oder USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Felder für Token-Daten"><figcaption><p>Vollständigen Namen, Kürzel und Kaufmenge eintragen und SOL oder USDC als Währung wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Felder für Token-Daten"><figcaption><p>Vollständigen Namen, Kürzel und Kaufmenge eintragen und SOL oder USDC als Währung wählen</p></figcaption></figure>
 
 ### 3. Token-Icon hochladen
 
 Ziehe das Logo unter „Token-Icon“ hinein oder klicke zum Hochladen. Empfohlen sind 256×256 Pixel; unterstützt werden png, jpg, jpeg und gif. Falls der Upload scheitert, versuche es mit einem anderen Netzwerk.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Leerer Upload-Bereich für das Token-Icon"><figcaption><p>Upload-Bereich für das Token-Icon: hineinziehen oder klicken, empfohlen 256×256</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Leerer Upload-Bereich für das Token-Icon"><figcaption><p>Upload-Bereich für das Token-Icon: hineinziehen oder klicken, empfohlen 256×256</p></figcaption></figure>
 
 ### 4. Funktionsoptionen nach Bedarf aktivieren
 
@@ -57,9 +57,9 @@ Unter „Funktionsoptionen“ kannst du umschalten (standardmäßig aus):
 
 Beim ersten Einsatz lass die letzten drei Optionen besser aus, bis du Gebühren und Erstkauf-Anforderungen verstanden hast. Nach dem Aktivieren von „Kontaktangaben hinzufügen“ kannst du Website, Telegram, Twitter und weitere Felder ausfüllen.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Funktionsoptionen, alle Schalter aus"><figcaption><p>Funktionsoptionen: Kontaktangaben hinzufügen, Chaos-Modus, Belohnungen für Holder, Launch und Migration mit Kauf</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Funktionsoptionen, alle Schalter aus"><figcaption><p>Funktionsoptionen: Kontaktangaben hinzufügen, Chaos-Modus, Belohnungen für Holder, Launch und Migration mit Kauf</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Leere Felder nach dem Aufklappen von „Kontaktangaben hinzufügen“"><figcaption><p>Nach dem Aktivieren von „Kontaktangaben hinzufügen“ kannst du Website, Telegram und Twitter ausfüllen (optional)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Leere Felder nach dem Aufklappen von „Kontaktangaben hinzufügen“"><figcaption><p>Nach dem Aktivieren von „Kontaktangaben hinzufügen“ kannst du Website, Telegram und Twitter ausfüllen (optional)</p></figcaption></figure>
 
 ### 5. (Optional) Importierte Wallets bevorzugt kaufen lassen
 
@@ -69,7 +69,7 @@ Aktiviere unter „Kaufparameter für andere Wallets“ die Option „Importiert
 Importierte private Schlüssel werden nur lokal im Browser zum Signieren verwendet. Gib private Schlüssel niemals weiter und zeige sie nicht in Tutorial-Screenshots oder Chats. Fülle bei jedem importierten Wallet den Kaufbetrag nicht bis zum letzten SOL aus, sondern lass Netzwerkgebühren frei.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Schalter „Importierte Wallets bevorzugt kaufen lassen“ aus"><figcaption><p>Parameterbereich bei ausgeschalteter Option „Importierte Wallets bevorzugt kaufen lassen“; bei Bedarf einschalten und wie angezeigt importieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Schalter „Importierte Wallets bevorzugt kaufen lassen“ aus"><figcaption><p>Parameterbereich bei ausgeschalteter Option „Importierte Wallets bevorzugt kaufen lassen“; bei Bedarf einschalten und wie angezeigt importieren</p></figcaption></figure>
 
 ### 6. Gebühren und Token-Vertrag prüfen, dann erstellen
 
@@ -79,7 +79,7 @@ Ohne Verbindung zeigt der Ausgabe-Button **Connect**. Nach dem Verbinden wählst
 
 Das Adresslimit im Leitfaden derselben Seite kann von „maximal 12 Adressen“ im Formular abweichen; maßgeblich ist der Text, den die Seite vor dem Absenden tatsächlich anzeigt.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Gebühren im Ausgabebereich und Leitfaden auf der Seite"><figcaption><p>Gebührenhinweise im Ausgabebereich und Angaben zu Adresslimit und Servicegebühr im Leitfaden „So kaufst du auf pump.fun im Bundle“ auf derselben Seite</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Gebühren im Ausgabebereich und Leitfaden auf der Seite"><figcaption><p>Gebührenhinweise im Ausgabebereich und Angaben zu Adresslimit und Servicegebühr im Leitfaden „So kaufst du auf pump.fun im Bundle“ auf derselben Seite</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

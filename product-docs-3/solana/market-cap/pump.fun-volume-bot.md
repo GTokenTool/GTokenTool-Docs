@@ -35,29 +35,29 @@ Dengan alat transaksi batch bot volume Pump.fun, kelola banyak akun dengan mudah
 
 Masuk ke halaman bot volume Pump.fun: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket), klik hubungkan dompet di kanan atas dan pilih jaringan Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Masukkan token yang akan ditransaksikan batch
 
 Cari token dengan memasukkan kontrak token, lalu pilih token tujuan.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Lihat harga token pool saat ini
 
 Setelah memilih token, gulir ke log paling bawah untuk melihat harga token pool saat ini. Klik `Kosongkan log` untuk menghapus info log; jika ingin memastikan harga pool lagi setelah log dihapus, klik tombol `Cari pool`.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Impor dompet batch
 
 Impor dompet batch, cek saldo dompet, klik `Muat ulang dompet` untuk menyegarkan saldo. Klik `Hapus semua` untuk menghapus semua dompet. Setelah mencentang dompet, klik `Jual semua` untuk menjual semua token tujuan di dompet terpilih. Klik tombol `Hapus` untuk menghapus dompet satu per satu. Klik `Jual` untuk menjual semua token tujuan di dompet terkait. Klik ikon muat ulang di samping token tujuan untuk menyegarkan saldo token di dompet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Atur parameter konfigurasi
 
@@ -103,15 +103,15 @@ Jika klik berhenti thread tidak berhenti, klik berhenti beberapa kali; memilih s
 
 **Tampilan parameter mode pump:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **Tampilan parameter mode dump:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **Tampilan parameter mode volume trading:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Mulai transaksi batch
 

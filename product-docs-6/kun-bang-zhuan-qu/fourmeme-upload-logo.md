@@ -31,7 +31,7 @@ description: "Загрузите логотип туда, где он будет
 
 Убедитесь, что превью слева отображается корректно, заполните название, символ и описание токена, а затем завершите создание по [инструкции по созданию токена FOUR с бандл-покупкой](four-create-and-buy.md).
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Вставляем ссылку на изображение static.four.meme в поле Logo URL раздела Four</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Вставляем ссылку на изображение static.four.meme в поле Logo URL раздела Four</p></figcaption></figure>
 
 ## Результат и важные замечания
 

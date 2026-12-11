@@ -28,7 +28,7 @@ description: "Выберите Raydium AMM V4 на общей странице �
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-06-createpool-amm-v4.png" alt="CreatePool AMM V4 без подключения"><figcaption><p>Создание пула ликвидности · Raydium AMM V4 (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 без подключения"><figcaption><p>Создание пула ликвидности · Raydium AMM V4 (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите тип пула «AMM V4»
 

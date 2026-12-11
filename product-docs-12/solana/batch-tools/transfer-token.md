@@ -27,7 +27,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https
 
 Kies rechtsboven **Solana Mainnet** en klik op "Connect" om je wallet te verbinden. Zodra de verbinding staat, zie je in het bevestigingspaneel onder meer je saldo.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formulier voor bulkverzending"><figcaption><p>Formulier voor bulkverzending (asset / ontvangstadressen / bevestiging)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Formulier voor bulkverzending"><figcaption><p>Formulier voor bulkverzending (asset / ontvangstadressen / bevestiging)</p></figcaption></figure>
 
 ### 2. Kies het asset dat je wilt versturen
 
@@ -58,9 +58,9 @@ Klik op "Bedrag automatisch invullen" en kies:
 * **Gelijk bedrag**: elk adres krijgt hetzelfde bedrag
 * **Willekeurig binnen bereik**: elk adres krijgt een willekeurig bedrag tussen minimum en maximum
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Automatisch invullen met gelijk bedrag"><figcaption><p>Bedrag automatisch invullen: gelijk bedrag</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Automatisch invullen met gelijk bedrag"><figcaption><p>Bedrag automatisch invullen: gelijk bedrag</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Automatisch invullen binnen bereik"><figcaption><p>Bedrag automatisch invullen: willekeurig binnen bereik</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Automatisch invullen binnen bereik"><figcaption><p>Bedrag automatisch invullen: willekeurig binnen bereik</p></figcaption></figure>
 
 ### 5. Controleer en verstuur de transactie
 

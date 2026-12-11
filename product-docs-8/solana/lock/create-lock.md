@@ -29,7 +29,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol
 
 En haut à droite, vérifiez que la langue est bien le chinois et le réseau **Solana Mainnet**, puis cliquez sur « Connect ».
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Formulaire de création de verrou, état vide"><figcaption><p>Créer un verrou (non connecté / Frais : 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Formulaire de création de verrou, état vide"><figcaption><p>Créer un verrou (non connecté / Frais : 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Choisir un token ou un LP
 
@@ -55,7 +55,7 @@ Après avoir vérifié la ligne **Frais : 0.02 SOL**, validez et payez dans le p
 
 Ouvrez la page : [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Liste de gestion des verrous, état vide"><figcaption><p>Gérer les verrous (connectez le portefeuille / Frais : gratuit)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Liste de gestion des verrous, état vide"><figcaption><p>Gérer les verrous (connectez le portefeuille / Frais : gratuit)</p></figcaption></figure>
 
 Un autre portefeuille ne voit pas les mêmes enregistrements. La consultation et le filtrage sont **gratuits** ; les statuts sont généralement verrouillé / réclamable / réclamé.
 

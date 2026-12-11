@@ -19,7 +19,7 @@ Uniswap V3 werkt met geconcentreerde liquiditeit: je levert alleen binnen een be
 
 Klik op «Pool» → «+ New Position» en kies twee tokens.
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>Nieuwe V3-positie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>Nieuwe V3-positie</p></figcaption></figure>
 
 ### 2. Kies de fee tier
 
@@ -29,35 +29,35 @@ Klik op «Pool» → «+ New Position» en kies twee tokens.
 
 Min Price is de laagste prijs, Max Price de hoogste en Current Price de huidige koers. Hoe smaller het bereik, hoe efficiënter je kapitaal, maar hoe sneller de prijs eruit loopt en je stopt met verdienen.
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>Prijsbereik instellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>Prijsbereik instellen</p></figcaption></figure>
 
 ### 4. Voer de aantallen in en keur goed
 
 De eerste keer dat je voor een token liquiditeit levert, moet je goedkeuren. Bij USDT klik je bijvoorbeeld op «Approve USDT» en daarna, zodra de goedkeuring gelukt is, op «Add».
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>Goedkeuren en aantallen invoeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>Goedkeuren en aantallen invoeren</p></figcaption></figure>
 
 ### 5. Bevestig het toevoegen
 
 Klik nogmaals op «Add» om te bevestigen en wacht tot de transactie on-chain staat. Daarna zie je de positie op de poolpagina.
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>Liquiditeit toevoegen bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>Liquiditeit toevoegen bevestigen</p></figcaption></figure>
 
 ### 6. Bekijk het bewijs van je positie
 
 Klik op «In range» om de NFT te zien die je positie vertegenwoordigt. Die toont het handelspaar, de fee, het ID en het prijsbereik.
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>NFT van je V3-positie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>NFT van je V3-positie</p></figcaption></figure>
 
 ### 7. Liquiditeit verwijderen
 
 Klik op de poolpagina op «Remove Liquidity» en voer in hoeveel je wilt terugtrekken; voor alles klik je op `Max` en daarna op «Remove».
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>Liquiditeit verwijderen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>Liquiditeit verwijderen</p></figcaption></figure>
 
 Bevestig nog een keer en wacht tot de transactie on-chain staat. Na het terugtrekken blijft de NFT van de positie bestaan, maar staat die in Uniswap op Inactive (niet actief).
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>Verwijderen bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>Verwijderen bevestigen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

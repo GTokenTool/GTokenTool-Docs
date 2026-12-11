@@ -22,15 +22,15 @@ El contrato NFT debe ser una colección emitida por la plataforma y no quemable;
 
 Abre [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), elige la red, pulsa «Conectar monedero» y selecciona **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige dividendos NFT + LP y rellena los datos básicos
 
 En «Seleccionar tipo de token» pulsa **Dividendos NFT + dividendos LP** y rellena nombre, símbolo, decimales, suministro total y dirección del monedero de marketing.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>Elige dividendos NFT + LP y rellena los datos básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>Elige dividendos NFT + LP y rellena los datos básicos</p></figcaption></figure>
 
 ### 3. Rellena NFT, par de trading y ajustes de dividendos
 
@@ -41,13 +41,13 @@ Rellena en orden:
 * **Importe mínimo para añadir liquidez**: según la cantidad real de moneda par que entra en el Pair; por debajo de ese importe la operación se revierte.
 * **Exchange/ruta, moneda del pool base y moneda de dividendos**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>Rellena el contrato NFT, el importe de dividendos y el par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>Rellena el contrato NFT, el importe de dividendos y el par</p></figcaption></figure>
 
 ### 4. Revisa las tarifas y despliega
 
 Comprueba la tarifa de **0,05 BNB** y que la comisión de red se calcula aparte. Pulsa «Crear token», revisa red, tarifa y gas, confirma y espera.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 5. Después del despliegue
 

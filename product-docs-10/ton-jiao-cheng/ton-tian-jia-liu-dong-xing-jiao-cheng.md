@@ -21,13 +21,13 @@ Platform hizmet ücreti **cüzdan işlemi başına 2 TON**'dur, zincir üstü ga
 
 Sayfayı açın: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Likidite ekleme"><figcaption><p>Likidite ekleme sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Likidite ekleme"><figcaption><p>Likidite ekleme sayfası</p></figcaption></figure>
 
 ### 2. İşlem çiftini seçin
 
 "İşlem çifti seç" bölümünde baz tokenı ve kotasyon tokenını onaylayın, ardından ilgili STON.fi havuzunu seçin.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="İşlem çifti seçimi"><figcaption><p>Kırmızı kutu: TON / USD₮ gibi işlem çiftini onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="İşlem çifti seçimi"><figcaption><p>Kırmızı kutu: TON / USD₮ gibi işlem çiftini onaylayın</p></figcaption></figure>
 
 ### 3. Yatırım miktarını ayarlayın
 
@@ -38,19 +38,19 @@ Sayfayı açın: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentoo
 
 Katkıdan sonra LP payınıza göre LP tokenı alırsınız.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Yatırım miktarını ayarlama"><figcaption><p>Kırmızı kutu: TON veya USD₮ tarafına miktarı girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Yatırım miktarını ayarlama"><figcaption><p>Kırmızı kutu: TON veya USD₮ tarafına miktarı girin</p></figcaption></figure>
 
 ### 4. İşlem önizlemesini kontrol edin
 
 Sağdaki "İşlem önizlemesi" bu katkıda iki tarafa girecek miktarları, tahmini LP’yi, katkı sonrası LP payını, kaymayı, hizmet ücretini ve ağ gas’ını gösterir.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="İşlem önizlemesi"><figcaption><p>İşlem önizlemesi: yatırım miktarı, tahmini LP, kayma ve hizmet ücreti</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="İşlem önizlemesi"><figcaption><p>İşlem önizlemesi: yatırım miktarı, tahmini LP, kayma ve hizmet ücreti</p></figcaption></figure>
 
 ### 5. Likiditeyi ekleyin
 
 "Likidite ekle"ye tıklayın ve işlemi cüzdanda onaylayın. Zincire yazılması tamamlandığında LP cüzdanınıza gelir ve havuzun iki tarafındaki rezervler birlikte artar.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Likidite ekleme düğmesi"><figcaption><p>Kırmızı kutu: cüzdanı bağladıktan sonra "Likidite ekle"ye tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Likidite ekleme düğmesi"><figcaption><p>Kırmızı kutu: cüzdanı bağladıktan sonra "Likidite ekle"ye tıklayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

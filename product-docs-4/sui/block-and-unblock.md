@@ -26,7 +26,7 @@ Gestionar tokens: [https://sui.gtokentool.com/zh-CN/Token/management](https://su
 
 Confirma que la red es «Mainnet» y pulsa «Conectar monedero»; se recomienda Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Busca o elige el token
 
@@ -42,7 +42,7 @@ Pulsa «Congelar cuenta» e indica en «Dirección» la que vas a bloquear:
 * **Bloqueo global**: limita todas las transferencias del token; útil para frenar una emergencia.
 * **Deshacer bloqueo global**: restaura las transferencias.
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Congelar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Congelar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
 
 Revisa la dirección y pulsa el botón; confirma la transacción en el monedero (1 SUI).
 
@@ -50,7 +50,7 @@ Revisa la dirección y pulsa el botón; confirma la transacción en el monedero 
 
 Pulsa «Descongelar cuenta», indica la dirección a desbloquear, pulsa «Desbloquear» y confirma.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Descongelar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Descongelar"><figcaption><p>Gestión de tokens: zona de la pestaña correspondiente</p></figcaption></figure>
 
 ### 5. Consulta el resultado
 

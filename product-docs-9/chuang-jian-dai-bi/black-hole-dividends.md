@@ -26,15 +26,15 @@ Dividenden entstehen nur aus echtem Handelsvolumen und tatsächlichen Burns – 
 
 Öffne die Ausgabeseite [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), wähle das Netzwerk im Menü oben und klicke oben rechts auf „Wallet verbinden“; wähle **Injected** (Browser-Wallet wie MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Blackhole-Dividende wählen und Basisdaten eintragen
 
 Klicke bei „Token-Typ wählen“ auf **Blackhole-Dividende** und trage Token-Name, Symbol, Dezimalstellen, Gesamtangebot und die Marketing-Wallet ein.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Blackhole-Dividende wählen und Basisdaten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Blackhole-Dividende wählen und Basisdaten eintragen</p></figcaption></figure>
 
 ### 3. Handelspaar und Dividende einstellen
 
@@ -50,13 +50,13 @@ Die „Funktionsoptionen“ darunter öffnest du nach Bedarf – jeder Schalter 
 * **Transfergebühr**: auch Übertragungen zwischen Wallets werden besteuert (standardmäßig nur DEX-Käufe und -Verkäufe).
 * **Empfehlungsbonus**: Nutzer binden mit 1 Token dieses Typs eine Upline und erhalten je Ebene eine Provision.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Handelspaar und Dividenden-Währung wählen, Funktionsoptionen nach Bedarf öffnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Handelspaar und Dividenden-Währung wählen, Funktionsoptionen nach Bedarf öffnen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und deployen
 
 Scrolle zum Bereich „Deployment“ und prüfe, dass die Servicegebühr **0,01 BNB** beträgt; die Netzwerkgebühr der Wallet kommt dazu. Klicke „Token erstellen“, prüfe Netzwerk, Plattformgebühr und Gas in der Wallet und warte nach dem Bestätigen auf die Chain.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
 
 ### 5. Nach dem Deployment
 

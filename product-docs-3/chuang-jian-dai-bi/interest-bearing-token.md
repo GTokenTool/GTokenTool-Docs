@@ -22,15 +22,15 @@ Jenis ini cocok untuk proyek dengan insentif kepemilikan jangka panjang yang jel
 
 Buka halaman penerbitan [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pilih jaringan di menu atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih bunga pemegang dan isi informasi dasar
 
 Di "Pilih jenis token" klik **Bunga pemegang (majemuk)**, lalu isi nama token, simbol, desimal, total supply, dan alamat dompet marketing.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Pilih bunga pemegang dan isi informasi dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Pilih bunga pemegang dan isi informasi dasar</p></figcaption></figure>
 
 ### 3. Atur bunga dan biaya
 
@@ -38,13 +38,13 @@ Di "Opsi fitur", buka "Pengaturan bunga majemuk": isi bunga majemuk harian, wakt
 
 Selanjutnya atur pajak beli/jual dan buyback marketing sesuai kebutuhan. Logika transaksi token berbunga lebih kompleks dan gas-nya lebih tinggi daripada token standar.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Atur parameter bunga dan biaya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Atur parameter bunga dan biaya</p></figcaption></figure>
 
 ### 4. Periksa biaya lalu deploy
 
 Pastikan "Biaya layanan deploy platform kali ini" **0,05 BNB**, dan biaya jaringan dompet dihitung terpisah. Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu on-chain.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 5. Setelah deploy selesai
 

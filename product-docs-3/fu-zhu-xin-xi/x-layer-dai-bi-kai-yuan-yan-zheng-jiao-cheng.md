@@ -16,7 +16,7 @@ Open source berarti menampilkan kode kontrak token secara utuh sehingga siapa pu
 
 Setelah masuk, pilih chain X Layer dan hubungkan dompet.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Hubungkan dompet dan pilih chain X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Hubungkan dompet dan pilih chain X Layer</p></figcaption></figure>
 
 ### **2. Pilih token dan masuk konsol**
 
@@ -36,7 +36,7 @@ Setelah masuk, pilih chain X Layer dan hubungkan dompet.
 
 Setelah diisi, klik "`Berikutnya`".
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Isi parameter</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Isi parameter</p></figcaption></figure>
 
 ### 7. Pilih parameter
 
@@ -50,7 +50,7 @@ Setelah diisi, klik "`Berikutnya`".
 
 **Versi mesin virtual:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Pilih parameter</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Pilih parameter</p></figcaption></figure>
 
 ### 8. Salin kode sumber
 
@@ -60,11 +60,11 @@ Kembali ke halaman konsol, klik "`Salin kode sumber`".
 
 Setelah disalin, tempel di halaman open source.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Tempel kode sumber kontrak</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Tempel kode sumber kontrak</p></figcaption></figure>
 
 ### 9. Klik "Kirim"
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Klik "Kirim"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Klik "Kirim"</p></figcaption></figure>
 
 Tunggu sebentar, open source berhasil.
 
@@ -72,7 +72,7 @@ Tunggu sebentar, open source berhasil.
 
 Klik alamat kontrak, lalu "`Kontrak`"; kode kontrak sudah open source.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Kode kontrak terverifikasi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Kode kontrak terverifikasi</p></figcaption></figure>
 
 ### Terhubung dengan GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

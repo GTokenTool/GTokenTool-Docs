@@ -23,7 +23,7 @@ GTokenTool का **वॉलेट एसेट माइग्रेशन** �
 
 ऊपर दाईं ओर **Solana Mainnet** चुनें और «Connect» पर क्लिक करके वॉलेट कनेक्ट करें।
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="एक वॉलेट से एसेट माइग्रेट करना"><figcaption><p>स्रोत वॉलेट: एक वॉलेट / कई वॉलेट</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="एक वॉलेट से एसेट माइग्रेट करना"><figcaption><p>स्रोत वॉलेट: एक वॉलेट / कई वॉलेट</p></figcaption></figure>
 
 ### 2. एक वॉलेट: एसेट चुनें और प्राप्तकर्ता पता भरें
 
@@ -31,7 +31,7 @@ GTokenTool का **वॉलेट एसेट माइग्रेशन** �
 
 «प्राप्तकर्ता पता भरें» में लक्ष्य पता डालें। नीचे चुने हुए वॉलेट की संख्या, टोकन की संख्या और अनुमानित शुल्क का सारांश दिखेगा।
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="टोकन सूची"><figcaption><p>सूची रीफ़्रेश करें, एसेट टिक करें और «SOL भी भेजें»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="टोकन सूची"><figcaption><p>सूची रीफ़्रेश करें, एसेट टिक करें और «SOL भी भेजें»</p></figcaption></figure>
 
 ### 3. कई वॉलेट: पहले इम्पोर्ट, फिर माइग्रेट (वैकल्पिक)
 
@@ -42,11 +42,11 @@ GTokenTool का **वॉलेट एसेट माइग्रेशन** �
 
 हाथ से इम्पोर्ट करते समय पंक्ति-दर-पंक्ति प्राइवेट की पेस्ट करें या फ़ाइल अपलोड करें; सिस्टम डुप्लीकेट हटा देता है। «साथ ही लोकल वॉलेट सहायक में सेव करें» भी टिक कर सकते हैं।
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="कई वॉलेट मोड"><figcaption><p>कई वॉलेट मोड: वॉलेट इम्पोर्ट करके बैच में माइग्रेट करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="कई वॉलेट मोड"><figcaption><p>कई वॉलेट मोड: वॉलेट इम्पोर्ट करके बैच में माइग्रेट करें</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="वॉलेट इम्पोर्ट का मेन्यू"><figcaption><p>इम्पोर्ट मेन्यू: लोकल वॉलेट सहायक / हाथ से इम्पोर्ट</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="वॉलेट इम्पोर्ट का मेन्यू"><figcaption><p>इम्पोर्ट मेन्यू: लोकल वॉलेट सहायक / हाथ से इम्पोर्ट</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="वॉलेट इम्पोर्ट करने की विंडो"><figcaption><p>हाथ से इम्पोर्ट: हर पंक्ति में एक प्राइवेट की, फ़ाइल भी अपलोड कर सकते हैं</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="वॉलेट इम्पोर्ट करने की विंडो"><figcaption><p>हाथ से इम्पोर्ट: हर पंक्ति में एक प्राइवेट की, फ़ाइल भी अपलोड कर सकते हैं</p></figcaption></figure>
 
 {% hint style="warning" %}
 प्राइवेट की सिर्फ़ लोकल सिग्नेचर के लिए इस्तेमाल होती है। प्राइवेट की वाला काम पूरा होने के बाद वॉलेट बदल लें; भरोसेमंद न हो ऐसे माहौल में प्राइवेट की कभी पेस्ट न करें।
@@ -56,7 +56,7 @@ GTokenTool का **वॉलेट एसेट माइग्रेशन** �
 
 प्राप्तकर्ता पता और चुने हुए एसेट सही हैं — देख लेने के बाद माइग्रेशन वाले बटन पर क्लिक करें और वॉलेट में सिग्नेचर की पुष्टि करें। असली नेटवर्क शुल्क थोड़ा घट-बढ़ सकता है; चेन पर जो हुआ वही अंतिम मानें।
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="प्राप्तकर्ता पता और शुल्क"><figcaption><p>प्राप्तकर्ता पता, सारांश और शुल्क; Connect के बाद सिग्नेचर</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="प्राप्तकर्ता पता और शुल्क"><figcaption><p>प्राप्तकर्ता पता, सारांश और शुल्क; Connect के बाद सिग्नेचर</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

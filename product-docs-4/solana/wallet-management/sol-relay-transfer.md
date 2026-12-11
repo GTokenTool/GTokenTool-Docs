@@ -23,7 +23,7 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer](https://s
 
 El pagador puede ser «monedero» o «clave privada». Conecta o importa y pulsa «Refrescar».
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Origen"><figcaption><p>Origen: monedero o clave; a la derecha, la ruta</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Origen"><figcaption><p>Origen: monedero o clave; a la derecha, la ruta</p></figcaption></figure>
 
 ### 2. Indica importe, saltos y destino
 
@@ -33,13 +33,13 @@ El pagador puede ser «monedero» o «clave privada». Conecta o importa y pulsa
 
 Abajo se muestra el gas estimado, la comisión y lo que llegará. Asegúrate de que lo que llega es suficiente (un importe muy pequeño puede fallar).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Parámetros"><figcaption><p>Importe, destino y saltos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Parámetros"><figcaption><p>Importe, destino y saltos</p></figcaption></figure>
 
 ### 3. Propina de Jito y reversión (opcional)
 
 Propina: 0,0001 por defecto, 0,0003 rápida, 0,0008 máxima o personalizada. «Reversión de transacción» está cerrada; si se abre, un fallo no cobra gas pero exige una propina de Jito mayor (la página menciona más de 0,0008 SOL); normalmente no conviene abrirla.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Avanzado"><figcaption><p>Reversión y propina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Avanzado"><figcaption><p>Reversión y propina</p></figcaption></figure>
 
 ### 4. Genera los intermediarios y guarda la frase semilla
 
@@ -49,15 +49,15 @@ Pulsa «Generar monederos intermediarios»; la ruta se genera en **local**.
 Guarda al momento la frase semilla de los intermediarios, offline. Equivale a la clave. Si no la guardas y sigues, una interrupción puede dejar fondos atrapados en los intermediarios y difíciles de recuperar. También puedes usar «¿Ya tienes frase semilla? Restaurar tarea» para continuar tras una interrupción.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Generar"><figcaption><p>Genera intermediarios; o restaura una tarea interrumpida</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Generar"><figcaption><p>Genera intermediarios; o restaura una tarea interrumpida</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Restaurar"><figcaption><p>Restaurar: pega 12/24 palabras</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Restaurar"><figcaption><p>Restaurar: pega 12/24 palabras</p></figcaption></figure>
 
 ### 5. Confirma la ruta y empieza
 
 Ruta: inicio → N intermediarios → destino. Confirma que guardaste la semilla y que el destino es correcto, lanza y firma. Coste: **0,0001 SOL por dirección**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Ruta"><figcaption><p>Ruta y estimación de costes</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Ruta"><figcaption><p>Ruta y estimación de costes</p></figcaption></figure>
 
 {% hint style="info" %}
 La herramienta se ejecuta en local. Guarda la semilla offline; la plataforma no la custodia.

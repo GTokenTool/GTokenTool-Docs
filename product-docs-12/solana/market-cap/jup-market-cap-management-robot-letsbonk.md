@@ -26,7 +26,7 @@ De volledige stappen (handelspaar kiezen, wallets importeren, de vier modi, kost
 
 Open [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). Links in de navigatie staat «Marktkapitalisatie» en de standaard DEX is PumpFun AMM. Je kunt ook via de [Raydium-ingang](raydium-volume-bot.md) binnenkomen. Klik rechtsboven op **Connect** en controleer dat het netwerk **Solana Mainnet** is. Alle screenshots in dit artikel tonen de lege staat zonder verbonden wallet.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Pagina marktkapitalisatiebeheer, standaard DEX PumpFun AMM"><figcaption><p>Open de pagina marktkapitalisatiebeheer. Dit is geen aparte Letsbonk-interface</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Pagina marktkapitalisatiebeheer, standaard DEX PumpFun AMM"><figcaption><p>Open de pagina marktkapitalisatiebeheer. Dit is geen aparte Letsbonk-interface</p></figcaption></figure>
 
 ### 2. Kies «Bonk» in «DEX-keuze»
 
@@ -34,7 +34,7 @@ Open in «Handelspaar» de «DEX-keuze». Het dropdownmenu heeft 11 opties, met 
 
 Heb je «Bonk» gekozen, kies dan de doeltoken en de basistoken, klik in «Walletlijst» op «Wallet importeren» en stel pumpen, dumpen, volume draaien of anti-MEV-volume in. Deze stappen zijn gelijk aan de hoofdtutorial en worden hier niet herhaald.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Bonk staat in het DEX-dropdownmenu"><figcaption><p>Kies «Bonk» in de DEX-keuze. De naam Letsbonk staat niet in het menu</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Bonk staat in het DEX-dropdownmenu"><figcaption><p>Kies «Bonk» in de DEX-keuze. De naam Letsbonk staat niet in het menu</p></figcaption></figure>
 
 ### 3. Start met de gebruikelijke stappen van marktkapitalisatiebeheer
 

@@ -33,15 +33,15 @@ description: "На странице управления капитализац�
 
 В верхней части страницы есть вкладки «Управление капитализацией» и «История запусков», а также «Полный экран». Ниже расположены «Отчёты» (с пометкой «данные обновляются каждые 40 секунд») и «Проверить балансы».
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Страница управления капитализацией, слева «Капитализация», DEX по умолчанию PumpFun AMM"><figcaption><p>Вход в управление капитализацией через «Капитализацию»: подключите кошелёк и убедитесь, что выбрана сеть Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Страница управления капитализацией, слева «Капитализация», DEX по умолчанию PumpFun AMM"><figcaption><p>Вход в управление капитализацией через «Капитализацию»: подключите кошелёк и убедитесь, что выбрана сеть Solana Mainnet</p></figcaption></figure>
 
 ### 2. Выберите торговую пару и DEX
 
 В блоке «Торговая пара» (01) нажмите «Выбрать целевой токен» и укажите целевой токен. «Базовый токен (quote-токен)» по умолчанию — SOL (на скриншоте адрес показан как So11...1112). При нажатии открывается окно «Выбрать базовый токен» со списком: SOL / Wrapped SOL, USDC / USD Coin, USDT / USDT, USD1 / USD1, ANTFUN / ANTFUN.
 
-<figure><img src="../../.gitbook/assets/d2-jup-token.png" alt="Торговая пара: выбор целевого токена, базовый токен SOL, DEX PumpFun AMM"><figcaption><p>Выберите целевой и базовый токены. На входе через «Капитализацию» DEX по умолчанию — PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-token-pair.png" alt="Торговая пара: выбор целевого токена, базовый токен SOL, DEX PumpFun AMM"><figcaption><p>Выберите целевой и базовый токены. На входе через «Капитализацию» DEX по умолчанию — PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d3-jup-base.png" alt="Окно выбора базового токена"><figcaption><p>Выбор базового токена: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-base-token.png" alt="Окно выбора базового токена"><figcaption><p>Выбор базового токена: SOL, USDC, USDT, USD1, ANTFUN</p></figcaption></figure>
 
 В «Выборе DEX» на входе через «Капитализацию» по умолчанию стоит PumpFun AMM. В выпадающем меню 11 пунктов, по порядку: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe. В меню нет названия Letsbonk или LetsBonk, нет пунктов Raydium Auto, RaydiumV2 и RaydiumV3, а на странице нет отдельного переключателя «Тип пула».
 
@@ -49,9 +49,9 @@ description: "На странице управления капитализац�
 
 Под торговой парой есть подсказка «Обязательно к прочтению»: не стоит задавать слишком высокое проскальзывание при покупке и покупать слишком быстро, иначе есть риск атаки бота-сэндвичера; если у токена несколько пулов, выберите соответствующий DEX. Платформа не несёт ответственности за убытки из-за неверных настроек или выбора пула. Ориентируйтесь на подсказки на странице.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Первая часть выпадающего меню выбора DEX"><figcaption><p>Первая часть выбора DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Первая часть выпадающего меню выбора DEX"><figcaption><p>Первая часть выбора DEX: Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, PumpFun AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d9b-jup-dex.png" alt="Вторая часть выпадающего меню выбора DEX"><figcaption><p>Вторая часть выбора DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-b.png" alt="Вторая часть выпадающего меню выбора DEX"><figcaption><p>Вторая часть выбора DEX: PumpFun AMM, BoopFun, Moonit, Meteora, Orca, Believe</p></figcaption></figure>
 
 ### 3. Импортируйте кошельки
 
@@ -59,7 +59,7 @@ description: "На странице управления капитализац�
 
 «Продать всё» продаёт целевой токен из выбранных кошельков. В этой статье описано только назначение кнопки, «Продать всё» мы не нажимали. Перед каждым использованием рекомендуется нажимать «Обновить кошельки», чтобы увидеть актуальные балансы. Не вставляйте приватные ключи в руководствах и чатах.
 
-<figure><img src="../../.gitbook/assets/d4-jup-wallets.png" alt="Пустое состояние списка кошельков"><figcaption><p>Нажмите «Импортировать кошелёк», чтобы добавить. Пока кошельки не импортированы, список пуст</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-wallet-list.png" alt="Пустое состояние списка кошельков"><figcaption><p>Нажмите «Импортировать кошелёк», чтобы добавить. Пока кошельки не импортированы, список пуст</p></figcaption></figure>
 
 ### 4. Сначала изучите четыре режима, затем настройте параметры на примере «Пампа»
 
@@ -74,13 +74,13 @@ description: "На странице управления капитализац�
 
 В этой статье в качестве примера взят «Памп»: убедитесь, что выбран режим «Памп», сверьте сумму, интервал выполнения, проскальзывание и GAS, а затем при необходимости откройте дополнительные настройки.
 
-<figure><img src="../../.gitbook/assets/d5-jup-pump.png" alt="Режим пампа: сумма по умолчанию, параметры выполнения и дополнительные настройки"><figcaption><p>На примере «Пампа»: по умолчанию фиксированные 0.01 SOL, интервал выполнения от 0 до 1 секунды, проскальзывание 10%, GAS по умолчанию 500000</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-buy.png" alt="Режим пампа: сумма по умолчанию, параметры выполнения и дополнительные настройки"><figcaption><p>На примере «Пампа»: по умолчанию фиксированные 0.01 SOL, интервал выполнения от 0 до 1 секунды, проскальзывание 10%, GAS по умолчанию 500000</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d6-jup-dump.png" alt="Параметры режима дампа по умолчанию"><figcaption><p>Обзор режима дампа. Полные шаги см. в руководстве по быстрому многопоточному дампу</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-sell.png" alt="Параметры режима дампа по умолчанию"><figcaption><p>Обзор режима дампа. Полные шаги см. в руководстве по быстрому многопоточному дампу</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d7-jup-volume.png" alt="Параметры режима накрутки объёма по умолчанию"><figcaption><p>Обзор режима накрутки объёма: вероятности покупки и продажи, диапазон суммы покупки, процент суммы продажи</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-wash.png" alt="Параметры режима накрутки объёма по умолчанию"><figcaption><p>Обзор режима накрутки объёма: вероятности покупки и продажи, диапазон суммы покупки, процент суммы продажи</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/d8-jup-anti.png" alt="Параметры режима анти-MEV накрутки по умолчанию"><figcaption><p>Обзор режима анти-MEV накрутки. Полные шаги см. в руководстве по анти-MEV накрутке</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-mode-snipe.png" alt="Параметры режима анти-MEV накрутки по умолчанию"><figcaption><p>Обзор режима анти-MEV накрутки. Полные шаги см. в руководстве по анти-MEV накрутке</p></figcaption></figure>
 
 ### 5. Нажмите «Старт» и следите за журналом выполнения
 
@@ -88,7 +88,7 @@ description: "На странице управления капитализац�
 
 После нажатия «Старт» держите текущую страницу открытой, а для завершения нажмите «Стоп». Результаты выполнения появятся в журнале. Скриншотов результатов выполнения в этой статье нет.
 
-<figure><img src="../../.gitbook/assets/d10-jup-logs.png" alt="Журнал выполнения: «Старт», «Стоп», комиссия 0.001 SOL"><figcaption><p>Нажмите «Старт». Комиссия — 0.001 SOL. Если токен не выбран, текущая цена может отображаться как $ NaN</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-run-log-pool-check.png" alt="Журнал выполнения: «Старт», «Стоп», комиссия 0.001 SOL"><figcaption><p>Нажмите «Старт». Комиссия — 0.001 SOL. Если токен не выбран, текущая цена может отображаться как $ NaN</p></figcaption></figure>
 
 ## Результат и важные замечания
 

@@ -27,7 +27,7 @@ Die Servicegebühr beträgt **5 %** des zurückgeholten Betrags (etwa **0,0001 S
 
 Wähle **Solana Mainnet** und klicke auf „Connect“. Standardmäßig ist der Tab „Aktuelles Wallet“ aktiv.
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Miete zurückholen im aktuellen Wallet"><figcaption><p>Konten schließen und Solana-Miete zurückholen (aktuelles Wallet)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Miete zurückholen im aktuellen Wallet"><figcaption><p>Konten schließen und Solana-Miete zurückholen (aktuelles Wallet)</p></figcaption></figure>
 
 ### 2. Sicherheitshinweise lesen und Konten filtern
 
@@ -38,7 +38,7 @@ Wähle **Solana Mainnet** und klicke auf „Connect“. Standardmäßig ist der 
 3. Der zurückgeholte Betrag stammt aus dem geschlossenen Konto selbst und hängt nicht von der Zahl der Token darin ab (bei 1 oder 100.000 Token ist die Miete gleich).
 4. Die geschätzte Summe kann leicht von der tatsächlichen abweichen; maßgeblich ist die Ausführung.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Sicherheitshinweise"><figcaption><p>Overlay mit den Sicherheitshinweisen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Sicherheitshinweise"><figcaption><p>Overlay mit den Sicherheitshinweisen</p></figcaption></figure>
 
 Nutze den Filter „Alle / Leere Konten“ und dann „Alles auswählen“ oder einzelne Haken. Mit „Leere Konten zurückholen“ schließt du leere Konten gleich mit.
 
@@ -46,7 +46,7 @@ Nutze den Filter „Alle / Leere Konten“ und dann „Alles auswählen“ oder 
 
 Prüfe „Voraussichtlich zurückholbar“ und die Zahl der zu schließenden Konten, starte das Zurückholen über den Button auf der Seite und bestätige in der Wallet. Die Gebührenzeile weist darauf hin, dass die Servicegebühr 5 % beträgt.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Token-Liste und Schalter für leere Konten"><figcaption><p>Token-Liste und Schalter „Leere Konten zurückholen“</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Token-Liste und Schalter für leere Konten"><figcaption><p>Token-Liste und Schalter „Leere Konten zurückholen“</p></figcaption></figure>
 
 {% hint style="danger" %}
 Sind nicht leere Konten einmal verbrannt, lässt sich das nicht rückgängig machen. Prüfe noch einmal, dass in der Liste keine Token oder NFTs mit Wert stehen.
@@ -56,7 +56,7 @@ Sind nicht leere Konten einmal verbrannt, lässt sich das nicht rückgängig mac
 
 Wechsle zum Tab „Wallets im Batch importieren“ (die URL wird zu `rentRecovery?mode=batch`); den Ablauf beschreibt das Batch-Tutorial. Du kannst auch über den [Batch-Einstieg](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) hineingehen (leitet in den Batch-Modus derselben Seite um).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Tab „Wallets im Batch importieren“"><figcaption><p>Modus „Wallets im Batch importieren“ derselben Seite</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Tab „Wallets im Batch importieren“"><figcaption><p>Modus „Wallets im Batch importieren“ derselben Seite</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

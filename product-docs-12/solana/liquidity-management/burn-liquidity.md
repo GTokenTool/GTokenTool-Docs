@@ -25,7 +25,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken]
 
 Controleer of de taal op Chinees staat en het netwerk op **Solana Mainnet**, en klik op "Connect".
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Leeg formulier voor liquiditeit burnen"><figcaption><p>Liquiditeit burnen (niet verbonden / kosten 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Leeg formulier voor liquiditeit burnen"><figcaption><p>Liquiditeit burnen (niet verbonden / kosten 0.01 SOL)</p></figcaption></figure>
 
 ### 2. Vul het token in en kies quote-token en pooltype
 

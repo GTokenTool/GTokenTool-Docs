@@ -21,11 +21,11 @@ NFT स्टेकिंग माइनिंग में NFT को पू�
 
 [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क चुनें।
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT स्टेकिंग माइनिंग के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>NFT स्टेकिंग माइनिंग के पैरामीटर भरें</p></figcaption></figure>
 
 ### 2. माइनिंग के पैरामीटर भरें
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>NFT कॉन्ट्रैक्ट, रिवॉर्ड टोकन और रोज़ाना रिवॉर्ड भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>NFT कॉन्ट्रैक्ट, रिवॉर्ड टोकन और रोज़ाना रिवॉर्ड भरें</p></figcaption></figure>
 
 * **शुरू होने का समय**: इस समय से ही ब्याज गिना जाता है।
 * **माइनिंग की अवधि (दिन)**: पूल कितने दिन चलेगा।
@@ -36,7 +36,7 @@ NFT स्टेकिंग माइनिंग में NFT को पू�
 
 ### 3. वैकल्पिक सीमाएँ
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>लॉक अवधि और प्रति पता ऊपरी सीमा जैसी वैकल्पिक सीमाएँ सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>लॉक अवधि और प्रति पता ऊपरी सीमा जैसी वैकल्पिक सीमाएँ सेट करें</p></figcaption></figure>
 
 संबंधित स्विच चालू करने के बाद ये सेट किए जा सकते हैं:
 
@@ -50,7 +50,7 @@ NFT स्टेकिंग माइनिंग में NFT को पू�
 
 पैरामीटर पक्के करके `NFT स्टेकिंग बनाना पक्का करें` दबाएँ, वॉलेट में रिवॉर्ड टोकन का अप्रूवल पूरा करके डिप्लॉयमेंट शुल्क व गैस चुकाएँ। डिप्लॉय सफल होते ही पूल [NFT स्टेकिंग सूची](https://www.gtokentool.com/miningListnft) में दिखने लगता है।
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>शुल्क मिलाकर NFT स्टेकिंग बनाना पक्का करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>शुल्क मिलाकर NFT स्टेकिंग बनाना पक्का करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

@@ -26,15 +26,15 @@ Tarif beli dan jual bisa diatur terpisah; bagian buyback terus menambah isi pool
 
 Buka halaman penerbitan [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), pilih jaringan di menu atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih buyback marketing dan isi informasi dasar
 
 Di "Pilih jenis token" klik **Token buyback marketing**, lalu isi nama token, simbol, desimal, total supply, dan alamat dompet marketing.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Pilih buyback marketing dan isi informasi dasar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Pilih buyback marketing dan isi informasi dasar</p></figcaption></figure>
 
 ### 3. Isi pasangan trading dan opsi fitur
 
@@ -42,13 +42,13 @@ Di "Pasangan trading dan dividen", pilih bursa/rute dan koin base pool, misalnya
 
 Buka "Opsi fitur" sesuai kebutuhan: pengaturan pembukaan, pengaturan biaya beli/jual (rasio marketing/buyback/burn), anti-bot, tambah alamat pemegang, batas pembelian, biaya transfer, dan bonus referral. Jika "Pengaturan biaya beli/jual" tidak dibuka, tidak ada pajak beli/jual dan opsi batas pembelian juga tidak berlaku.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Pilih pasangan trading dan atur biaya serta fitur sesuai kebutuhan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Pilih pasangan trading dan atur biaya serta fitur sesuai kebutuhan</p></figcaption></figure>
 
 ### 4. Periksa biaya lalu deploy
 
 Pastikan "Biaya layanan deploy platform kali ini" **0,05 BNB**, dan biaya jaringan dompet dihitung terpisah. Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu on-chain.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 5. Setelah deploy selesai
 

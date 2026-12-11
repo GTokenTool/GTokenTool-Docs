@@ -26,15 +26,15 @@ description: "Токен с дивидендами «чёрной дыры»: ч
 
 Откройте страницу выпуска [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), выберите сеть в меню вверху, нажмите «Подключить кошелёк» в правом верхнем углу и выберите **Injected** (браузерное расширение, например MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Выберите сеть в меню вверху страницы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выберите Injected</p></figcaption></figure>
 
 ### 2. Выберите дивиденды «чёрной дыры» и заполните основные данные
 
 В разделе «Выбрать тип токена» нажмите **Дивиденды «чёрной дыры»** и заполните название токена, символ, точность, общий объём выпуска и адрес маркетингового кошелька.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Выбор дивидендов «чёрной дыры» и заполнение основных данных</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Выбор дивидендов «чёрной дыры» и заполнение основных данных</p></figcaption></figure>
 
 ### 3. Заполните торговую пару и дивиденды
 
@@ -50,13 +50,13 @@ description: "Токен с дивидендами «чёрной дыры»: ч
 * **Комиссия за перевод**: налог списывается и при переводе между кошельками (по умолчанию налог только на сделки в DEX).
 * **Реферальные выплаты**: пользователь переводит 1 токен, чтобы привязать реферера, и получает выплаты по уровням.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Выберите торговую пару и монету дивидендов, опции включайте по необходимости</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Выберите торговую пару и монету дивидендов, опции включайте по необходимости</p></figcaption></figure>
 
 ### 4. Проверьте комиссию и выполните деплой
 
 Прокрутите страницу до блока «Деплой» и убедитесь, что комиссия платформы за деплой — **0.01 BNB**; комиссия сети считается отдельно. Нажмите «Создать токен», проверьте в кошельке сеть, комиссию платформы и газ, подтвердите транзакцию и дождитесь включения в блок.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Проверьте комиссию платформы и нажмите «Создать токен»</p></figcaption></figure>
 
 ### 5. После деплоя
 

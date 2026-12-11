@@ -19,7 +19,7 @@ Eine Bestellung startet bei **65.000** Energie und reicht bis **2.000.000.000**;
 
 Die Seite zeigt den aktuellen Marktpreis für Energie, die minimale und maximale Bestellmenge sowie die verfügbaren Laufzeiten.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Energie-Bestellung"><figcaption><p>Menge und Laufzeit eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Energie-Bestellung"><figcaption><p>Menge und Laufzeit eintragen</p></figcaption></figure>
 
 ### 2. Wallet verbinden
 
@@ -39,7 +39,7 @@ Nach der Eingabe siehst du rechts die Bestelldaten, den zu zahlenden Betrag und 
 
 Beispiel: 100.000 Energie für 1 Stunde kosten laut Seite etwa **8,75 TRX** – genug für rund 3 normale TRC-20-Überweisungen.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Energie-Angebot"><figcaption><p>Bestelldaten, Betrag und geschätzte Überweisungen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Energie-Angebot"><figcaption><p>Bestelldaten, Betrag und geschätzte Überweisungen</p></figcaption></figure>
 
 ### 6. Bezahlen und Eingang prüfen
 

@@ -18,25 +18,25 @@ description: Быстрый снимок держателей токена — �
 
 Откройте [Снимок токена](https://gtokentool.com/tool/snapshot?chainId=56), подключите кошелёк и укажите адрес контракта токена для снимка; если нужен снимок по историческому блоку, заполните и номер блока.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Укажите адрес токена; номер блока необязателен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Укажите адрес токена; номер блока необязателен</p></figcaption></figure>
 
 ### 2. Нажмите «Запросить»
 
 Запрос читает адреса держателей и балансы, результат появляется в списке ниже.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Результат запроса: адреса держателей и балансы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Результат запроса: адреса держателей и балансы</p></figcaption></figure>
 
 ### 3. Отфильтруйте список
 
 Фильтруйте по количеству в холдинге, адресу и другим условиям, убирая ненужные адреса.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Отфильтруйте список держателей</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Отфильтруйте список держателей</p></figcaption></figure>
 
 ### 4. Сделайте снимок и выгрузите его
 
 Проверьте список и нажмите «Сделать снимок сейчас»: таблицу можно выгрузить для эйрдропа или выплаты дивидендов.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Сделайте снимок и выгрузите список</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Сделайте снимок и выгрузите список</p></figcaption></figure>
 
 ## Результат и важные замечания
 

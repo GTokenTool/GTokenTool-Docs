@@ -24,7 +24,7 @@ Abre [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 Confirma el idioma y **Solana Mainnet** y pulsa «Connect».
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="DAMM V2"><figcaption><p>Crear pool · Meteora DAMM V2 (0,08 SOL por pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="DAMM V2"><figcaption><p>Crear pool · Meteora DAMM V2 (0,08 SOL por pool)</p></figcaption></figure>
 
 ### 2. Elige «DAMM V2»
 

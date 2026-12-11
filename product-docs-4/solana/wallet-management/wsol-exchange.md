@@ -22,19 +22,19 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/WSOL](https://sol.gtoken
 
 La dirección por defecto es **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="WSOL"><figcaption><p>Envolver: SOL arriba, WSOL abajo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="WSOL"><figcaption><p>Envolver: SOL arriba, WSOL abajo</p></figcaption></figure>
 
 ### 2. Indica la cantidad y confirma
 
 Escribe el importe o usa **25 % / 50 % / 75 % / MAX**. Confirma el 1:1 y firma en el monedero.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Confirmar"><figcaption><p>1 SOL = 1 WSOL; confirma y firma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Confirmar"><figcaption><p>1 SOL = 1 WSOL; confirma y firma</p></figcaption></figure>
 
 ### 3. Cambia a desenvolver (WSOL → SOL)
 
 Pulsa la flecha central para cambiar a WSOL → SOL. Los botones de porcentaje desaparecen; la página recuerda que solo se puede cambiar el total.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Desenvolver"><figcaption><p>Cambia a WSOL → SOL (solo total)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Desenvolver"><figcaption><p>Cambia a WSOL → SOL (solo total)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Desenvolver solo admite el total. Si solo quieres sacar una parte de WSOL, hazlo en otra herramienta o envuelve solo lo necesario.

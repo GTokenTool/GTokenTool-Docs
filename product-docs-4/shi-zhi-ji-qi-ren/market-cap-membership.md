@@ -21,19 +21,19 @@ Esta página solo cubre la activación y la consulta; el bot está en «Bot de c
 
 Abre [Membresía de capitalización](https://www.gtokentool.com/bot?chainId=56) y conecta el monedero en BNB Chain. La página muestra la «Fecha de vencimiento» y el «Estado de la transacción», y la dirección del monedero se rellena por defecto.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Tras conectar el monedero, indica la dirección a activar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Tras conectar el monedero, indica la dirección a activar</p></figcaption></figure>
 
 ### 2. Elige el tipo de activación
 
 En «Tipo de activación» elige la mensualidad y, a la derecha, «Precio» se lee en tiempo real del contrato.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Elige el tipo de activación; el precio se lee en tiempo real</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Elige el tipo de activación; el precio se lee en tiempo real</p></figcaption></figure>
 
 ### 3. Opcional: recomendador o enlace de invitación
 
 Si indicas una dirección de recomendador válida, tras la activación tú y el recomendador recibís un 20 % de tiempo extra. El «Mi enlace de invitación» de abajo se genera al conectar el monedero; compártelo y, cuando alguien lo abra, la dirección del recomendador se rellena automáticamente con la tuya.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Al conectar el monedero se genera tu enlace de invitación</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Al conectar el monedero se genera tu enlace de invitación</p></figcaption></figure>
 
 ### 4. Revisa el precio y activa
 

@@ -20,7 +20,7 @@ description: "Массовый вывод позиций PumpSwap LP из кош
 
 Откройте страницу: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Пустая форма массового вывода ликвидности"><figcaption><p>Массовый вывод ликвидности (позиций 0 / комиссия платформы 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Пустая форма массового вывода ликвидности"><figcaption><p>Массовый вывод ликвидности (позиций 0 / комиссия платформы 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Посмотрите обзор и список позиций
 

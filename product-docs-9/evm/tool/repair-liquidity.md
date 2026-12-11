@@ -20,19 +20,19 @@ Zuerst `V2-Factory` und `Währung (die andere Seite des Pools)` wählen, dann un
 
 In den beiden Feldern `Zielreserve` steht die **Endsumme** des Pools, nicht der Betrag, den du jetzt nachlegst; darunter zeigt „Aktuell …“ die aktuelle On-Chain-Reserve. Danach `Pool lesen und Differenz berechnen` klicken – dieser Klick ist nötig, damit die „Berechnungsdetails“ auf das neue Ziel aktualisiert werden.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Factory und Währung wählen, Zielreserve eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Factory und Währung wählen, Zielreserve eintragen</p></figcaption></figure>
 
 ### 2. Berechnungsdetails prüfen
 
 Die „Berechnungsdetails“ legen die Differenz fest: Paaradresse, aktuelle Reserve, Zielreserve, jetzt nachzulegender Betrag, geschätzte LP und der Preis (bleibt gleich, wenn das Zielverhältnis dem aktuellen entspricht). Die Differenz kommt on-chain aus `calculateTokenAmount`; die Seite rechnet lokal gegen und warnt, wenn beide Werte abweichen – dann erst prüfen und nicht weitermachen.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Aktuelle Reserve, Zielreserve und der nötige Zusatz auf einen Blick</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Aktuelle Reserve, Zielreserve und der nötige Zusatz auf einen Blick</p></figcaption></figure>
 
 ### 3. Reparatur ausführen
 
 Die Karte „Ausführen“ zeigt zuerst beide Guthaben, zu knappe Zeilen werden rot markiert. Auf `Liquidität reparieren` klicken, dann läuft es der Reihe nach: Schritt 1 Freigabe des Tokens an den Reparaturvertrag, bei einer Token-Gegenwährung Schritt 2 die Freigabe der Währung, zuletzt die Reparaturtransaktion. Die native Seite wird per `msg.value` bezahlt und braucht keine Freigabe.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Zu wenig Guthaben wird rot markiert, damit es nicht erst beim Klick scheitert</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Zu wenig Guthaben wird rot markiert, damit es nicht erst beim Klick scheitert</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

@@ -23,19 +23,19 @@ description: Массовая генерация адресов и приват�
 
 Кошелёк подключать не нужно: достаточно указать количество и запустить генерацию.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Генератор кошельков"><figcaption><p>Вход в генератор кошельков</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Генератор кошельков"><figcaption><p>Вход в генератор кошельков</p></figcaption></figure>
 
 ### 2. Укажите количество
 
 В поле «Введите количество» укажите, сколько кошельков нужно создать. Предела в 500 нет; чем больше число, тем дольше генерация.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Ввод количества"><figcaption><p>Укажите количество в поле (красная рамка)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Ввод количества"><figcaption><p>Укажите количество в поле (красная рамка)</p></figcaption></figure>
 
 ### 3. Нажмите «Сгенерировать кошельки»
 
 После нажатия на странице появится «Генерация x / всего» и полоса прогресса, таблица обновляется каждые 25 кошельков. Процесс можно остановить кнопкой «Стоп» — уже созданные кошельки сохранятся.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Прогресс генерации"><figcaption><p>В красной рамке: прогресс и кнопка «Стоп»; ниже — уже созданные кошельки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Прогресс генерации"><figcaption><p>В красной рамке: прогресс и кнопка «Стоп»; ниже — уже созданные кошельки</p></figcaption></figure>
 
 Когда генерация завершится, в таблице будут адреса и приватные ключи (сид-фразы) каждого кошелька — дальше выгружаем Excel.
 
@@ -45,7 +45,7 @@ description: Массовая генерация адресов и приват�
 
 Если планируете следующую партию, сначала выгрузите текущую: новая партия заменит таблицу, а не добавится к ней.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Экспорт в Excel"><figcaption><p>В красной рамке: после генерации нажмите «Экспорт в Excel»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Экспорт в Excel"><figcaption><p>В красной рамке: после генерации нажмите «Экспорт в Excel»</p></figcaption></figure>
 
 ## Результат и важные замечания
 

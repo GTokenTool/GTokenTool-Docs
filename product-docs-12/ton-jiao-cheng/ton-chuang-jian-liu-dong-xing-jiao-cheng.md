@@ -21,7 +21,7 @@ De servicekosten zijn **2 TON per walletactie**, netwerkkosten apart; je kunt ee
 
 Open de pagina: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Liquiditeit aanmaken"><figcaption><p>De pagina om liquiditeit aan te maken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Liquiditeit aanmaken"><figcaption><p>De pagina om liquiditeit aan te maken</p></figcaption></figure>
 
 ### 2. De wallet klaarzetten
 
@@ -30,13 +30,13 @@ Open de pagina: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokent
 
 Na het importeren toont de pagina het walletadres en het TON-saldo.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Wallet klaarzetten"><figcaption><p>Verbind een wallet of importeer hieronder een privésleutel/herstelzin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Wallet klaarzetten"><figcaption><p>Verbind een wallet of importeer hieronder een privésleutel/herstelzin</p></figcaption></figure>
 
 ### 3. De DEX kiezen
 
 Controleer bij «DEX-keuze» dat **STON.fi** geselecteerd is. Op dit moment is alleen STON.fi beschikbaar; andere DEX'en worden nog toegevoegd.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="DEX kiezen"><figcaption><p>Rood kader: kies STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="DEX kiezen"><figcaption><p>Rood kader: kies STON.fi</p></figcaption></figure>
 
 ### 4. Token A en Token B instellen
 
@@ -46,7 +46,7 @@ Controleer bij «DEX-keuze» dat **STON.fi** geselecteerd is. Op dit moment is a
 
 De verhouding van de eerste storting is de startprijs van de pool. Stop je er 100 TON en 10,000 tokens in, dan is de startprijs 1 TON = 100 tokens.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B instellen"><figcaption><p>Rood kader: kies Token B en vul daarna beide hoeveelheden in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B instellen"><figcaption><p>Rood kader: kies Token B en vul daarna beide hoeveelheden in</p></figcaption></figure>
 
 ### 5. Slippage en kosten controleren
 
@@ -54,13 +54,13 @@ De verhouding van de eerste storting is de startprijs van de pool. Stop je er 10
 * **Servicekosten**: 2 TON per walletactie, plus netwerkkosten;
 * Controleer of er genoeg TON en Jetton in de wallet staat.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage en kosten"><figcaption><p>Rood kader: slippage; daaronder de uitleg over de servicekosten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage en kosten"><figcaption><p>Rood kader: slippage; daaronder de uitleg over de servicekosten</p></figcaption></figure>
 
 ### 6. Liquiditeit aanmaken
 
 Klik op «Liquiditeit aanmaken» en bevestig de transactie in je wallet. Zodra de transactie on-chain is, verschijnt de pool op STON.fi en staat de LP in je wallet.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Knop liquiditeit aanmaken"><figcaption><p>Rood kader: liquiditeit aanmaken; de knop wordt actief zodra je wallet verbonden is en alles is ingevuld</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Knop liquiditeit aanmaken"><figcaption><p>Rood kader: liquiditeit aanmaken; de knop wordt actief zodra je wallet verbonden is en alles is ingevuld</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

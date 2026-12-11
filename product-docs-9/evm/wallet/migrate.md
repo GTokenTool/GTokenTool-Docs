@@ -20,7 +20,7 @@ Die Migration zieht Token und Hauptwährung aus alten Wallets auf eine neue Adre
 
 Unter „Private Schlüssel der Quell-Wallets“ einen Schlüssel pro Zeile eintragen, unter „Zieladresse“ die neue Wallet. Eine Adresse, die du aus der Binance-Auszahlungsseite kopierst, funktioniert auch ohne `0x` beim Einfügen.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Private Schlüssel der Quell-Wallets und Zieladresse eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Private Schlüssel der Quell-Wallets und Zieladresse eintragen</p></figcaption></figure>
 
 ### 2. Bei Bedarf Gas vorstrecken lassen
 
@@ -35,7 +35,7 @@ Haben die Quell-Wallets nur noch Token und keine Hauptwährung für Gas, „Gas 
 
 Auf „Assets scannen“ klicken; die Seite listet Token, Guthaben, Dezimalstellen und Servicegebühr.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Nach dem Scan die Asset-Liste prüfen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Nach dem Scan die Asset-Liste prüfen</p></figcaption></figure>
 
 ### 4. Liste prüfen und migrieren
 

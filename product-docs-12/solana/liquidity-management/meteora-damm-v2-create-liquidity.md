@@ -22,7 +22,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool
 
 Controleer rechtsboven of de taal op Chinees staat en het netwerk op **Solana Mainnet**, en klik op "Connect" om de wallet met je tokens te verbinden.
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="CreatePool DAMM V2, leeg formulier"><figcaption><p>Liquiditeitspool aanmaken · Meteora DAMM V2 (kosten: 0.08 SOL per pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="CreatePool DAMM V2, leeg formulier"><figcaption><p>Liquiditeitspool aanmaken · Meteora DAMM V2 (kosten: 0.08 SOL per pool)</p></figcaption></figure>
 
 ### 2. Kies pooltype "DAMM V2"
 

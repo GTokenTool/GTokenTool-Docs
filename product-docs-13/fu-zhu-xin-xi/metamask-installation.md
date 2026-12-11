@@ -30,9 +30,9 @@ MetaMask (लिटिल फ़ॉक्स) एक ब्राउज़र �
 
 लिटिल फ़ॉक्स आइकन और पब्लिशर `metamask.io` देखकर पहचानें, फिर «Add to Chrome» → «Add extension» पर क्लिक करें। इंस्टॉल होने के बाद आइकन को ब्राउज़र टूलबार पर पिन कर दें, ताकि अगली बार आसानी से खुले।
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Chrome ऐप स्टोर में MetaMask सर्च करें और पब्लिशर metamask.io देखें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Chrome ऐप स्टोर में MetaMask सर्च करें और पब्लिशर metamask.io देखें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>एक्सटेंशन इंस्टॉल करने के लिए «Add to Chrome» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>एक्सटेंशन इंस्टॉल करने के लिए «Add to Chrome» पर क्लिक करें</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>ब्राउज़र पॉपअप में «Add extension» पर क्लिक करें</p></figcaption></figure>
 

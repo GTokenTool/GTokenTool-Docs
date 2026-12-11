@@ -19,13 +19,13 @@ TronLink दो रूपों में आता है — App और ब्
 
 TronLink की आधिकारिक वेबसाइट खोलें: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/) और Chrome आइकन पर क्लिक करें; आप सीधे एक्सटेंशन इंस्टॉल करने वाले पेज पर पहुँच जाएँगे।
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Chrome आइकन पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Chrome आइकन पर क्लिक करें</p></figcaption></figure>
 
 या सीधे इस लिंक से एक्सटेंशन इंस्टॉल करने का पेज खोलें:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) — पेज खुलने पर Add To Chrome (क्रोम में जोड़ें) पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>क्रोम में जोड़ें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>क्रोम में जोड़ें</p></figcaption></figure>
 
 पॉपअप में "एक्सटेंशन जोड़ें" पर क्लिक करें।
 

@@ -23,14 +23,14 @@ Sayfayı açın: [https://tron.gtokentool.com/batchSender](https://tron.gtokento
 
 Sağ üstteki «Cüzdanı bağla»ya tıklayıp TronLink'e yetki verin; ağ «Ana ağ»da kalsın.
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Cüzdanı bağlama"><figcaption><p>Sağ üstten ağı doğrulayıp cüzdanı bağlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Cüzdanı bağlama"><figcaption><p>Sağ üstten ağı doğrulayıp cüzdanı bağlayın</p></figcaption></figure>
 
 ### 2. Airdrop yapacağınız varlığı seçin
 
 * **Token adresini boş bırakın**: yerel TRX gönderilir.
 * **TRC-20 sözleşme adresini girin**: o token gönderilir. İlk gönderimde bu partinin toplam tutarını toplu gönderim sözleşmesine onaylamanız gerekir; ardından tek çağrıyla bakiyeniz adres adres aktarılır, her adres için ayrı imza gerekmez.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Airdrop varlığını seçme"><figcaption><p>Boş bırakırsanız TRX, sözleşme adresi girerseniz TRC-20 gönderilir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Airdrop varlığını seçme"><figcaption><p>Boş bırakırsanız TRX, sözleşme adresi girerseniz TRC-20 gönderilir</p></figcaption></figure>
 
 ### 3. Alıcı listesini hazırlayın
 
@@ -41,7 +41,7 @@ Sağ üstteki «Cüzdanı bağla»ya tıklayıp TronLink'e yetki verin; ağ «An
 
 Sayfada liste şablonu indirme bağlantısı vardır. Toplam tutar hesaplanmadan önce tekrar eden adresler tek işlemde birleştirilir ve sayfada listelenir.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Alıcı listesini hazırlama"><figcaption><p>Listeyi yapıştırın ya da CSV / TXT / XLSX yükleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Alıcı listesini hazırlama"><figcaption><p>Listeyi yapıştırın ya da CSV / TXT / XLSX yükleyin</p></figcaption></figure>
 
 ### 4. Tutarları belirleyin
 
@@ -52,7 +52,7 @@ Liste hazır olduktan sonra tutarları iki şekilde belirlersiniz:
 
 Tutarlar tokenın ondalık basamak sayısıyla uyumlu olmalıdır.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Tutar belirleme"><figcaption><p>Sabit tutar ya da aralıkta rastgele</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Tutar belirleme"><figcaption><p>Sabit tutar ya da aralıkta rastgele</p></figcaption></figure>
 
 ### 5. Önizlemeyi ve ücretleri kontrol edin
 
@@ -65,7 +65,7 @@ Tutarlar tokenın ondalık basamak sayısıyla uyumlu olmalıdır.
 
 Liste 200 adresi aşarsa otomatik olarak ardışık partilere bölünür ve her parti için 30 TRX alınır.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Önizleme ve ücretleri kontrol etme"><figcaption><p>Eşleşme önizlemesini ve ücretleri kontrol edip «Airdrop'u başlat»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Önizleme ve ücretleri kontrol etme"><figcaption><p>Eşleşme önizlemesini ve ücretleri kontrol edip «Airdrop'u başlat»a tıklayın</p></figcaption></figure>
 
 ### 6. İmzalayıp gönderin
 

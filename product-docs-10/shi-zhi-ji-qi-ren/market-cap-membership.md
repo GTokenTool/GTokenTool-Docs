@@ -21,19 +21,19 @@ Bu sayfa yalnızca abonelik açma ve sorgulamayla ilgilenir; botun kendisi «Piy
 
 [Piyasa değeri aboneliği](https://www.gtokentool.com/bot?chainId=56) sayfasını açın ve BNB Chain seçiliyken cüzdanı bağlayın. Sayfa «Bitiş tarihi» ve «İşlem durumu» bilgilerini gösterir; cüzdan adresi alanı varsayılan olarak mevcut cüzdanla dolar.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Cüzdanı bağladıktan sonra aboneliğin açılacağı adresi girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Cüzdanı bağladıktan sonra aboneliğin açılacağı adresi girin</p></figcaption></figure>
 
 ### 2. Abonelik türünü seçin
 
 «Abonelik türü» bölümünde aylık aboneliği seçin; sağdaki «Ücret» alanı bu işlemin tutarını sözleşmeden anlık okur.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Abonelik türünü seçin, fiyat anlık okunur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Abonelik türünü seçin, fiyat anlık okunur</p></figcaption></figure>
 
 ### 3. İsteğe bağlı: referans girin veya davet bağlantısı kullanın
 
 Geçerli bir referans adresi girerseniz abonelik açıldıktan sonra siz ve referansınız %20 süre ödülü kazanırsınız. Sayfanın altındaki «Davet bağlantım» cüzdanı bağladığınızda otomatik oluşur; bağlantıyı paylaştığınızda karşı taraf açtığında referans adresi otomatik olarak sizin adresinizle dolar.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Cüzdanı bağladıktan sonra kendi davet bağlantınız oluşur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Cüzdanı bağladıktan sonra kendi davet bağlantınız oluşur</p></figcaption></figure>
 
 ### 4. Fiyatı kontrol edip aboneliği açın
 

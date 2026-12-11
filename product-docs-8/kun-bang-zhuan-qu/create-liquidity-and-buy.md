@@ -25,7 +25,7 @@ Rendez-vous sur [https://www.gtokentool.com/createLiquidityAndBuy?chainId=56](ht
 
 La page ne demande pas de connecter un portefeuille : le portefeuille créateur est importé via sa clé privée à l’étape 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Créer le pool et acheter en même temps : création et premiers achats multi-portefeuilles dans le même bloc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Créer le pool et acheter en même temps : création et premiers achats multi-portefeuilles dans le même bloc</p></figcaption></figure>
 
 ### 2. Saisir la clé privée du portefeuille créateur
 
@@ -37,7 +37,7 @@ L’**adresse du portefeuille** correspondante et son **solde BNB** s’affichen
 Utilisez un portefeuille créateur entièrement neuf, jamais un portefeuille qui stocke vos actifs à long terme. La clé privée ne sert qu’à signer en local : elle n’est ni envoyée ni enregistrée.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Saisir la clé privée du portefeuille créateur : la page affiche l’adresse et le solde BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Saisir la clé privée du portefeuille créateur : la page affiche l’adresse et le solde BNB</p></figcaption></figure>
 
 ### 3. Renseigner les paramètres de liquidité
 
@@ -48,7 +48,7 @@ Utilisez un portefeuille créateur entièrement neuf, jamais un portefeuille qui
 
 Les deux quantités déterminent le prix d’ouverture : `quantité de TokenA ÷ quantité de TokenB` donne le prix initial. Une fois les champs remplis, la page affiche le symbole, la précision et le solde du portefeuille.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Saisir les adresses de TokenA / TokenB et les quantités à déposer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Saisir les adresses de TokenA / TokenB et les quantités à déposer</p></figcaption></figure>
 
 ### 4. Configurer l’interrupteur de trading (facultatif)
 
@@ -56,7 +56,7 @@ Si le contrat de TokenB possède une méthode sans argument du type « ouvrir le
 
 Si vous n’êtes pas sûr que TokenB dispose de cette méthode, laissez la case décochée.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Interrupteur de trading : appeler la méthode sans argument de TokenB après la création du pool pour ouvrir les échanges</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Interrupteur de trading : appeler la méthode sans argument de TokenB après la création du pool pour ouvrir les échanges</p></figcaption></figure>
 
 ### 5. Importer ou générer les portefeuilles d’achat
 
@@ -67,7 +67,7 @@ Dans « Paramètres d’achat · Boîte à outils », cliquez sur « Générer u
 * Prévoyez environ 0,001 BNB de gas par portefeuille ;
 * Les frais de service et les frais de création de pool sont payés en une fois par le portefeuille créateur ; les portefeuilles du tableau ne prennent en charge que leur propre achat et leur gas.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Générer 3 portefeuilles d’achat et saisir un montant d’achat ligne par ligne</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Générer 3 portefeuilles d’achat et saisir un montant d’achat ligne par ligne</p></figcaption></figure>
 
 ### 6. Cliquer sur « Confirmer »
 
@@ -82,7 +82,7 @@ La page simule d’abord l’ensemble du lot : si une seule transaction échoue,
 
 En cas de succès, le champ « Statut » affiche **On-chain** et la page liste chaque transaction du lot (6 transactions avec 3 portefeuilles) ; le hash est consultable via « Explorateur de blocs ».
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Pool créé et achats réussis : frais de plateforme, création du pool et achats de chaque portefeuille regroupés dans le même bloc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Pool créé et achats réussis : frais de plateforme, création du pool et achats de chaque portefeuille regroupés dans le même bloc</p></figcaption></figure>
 
 ## Résultat et points importants
 

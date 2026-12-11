@@ -21,19 +21,19 @@ De bot draait in je eigen browsertabblad en gaat niet naar een server; het netwe
 
 Open de [marktkapitalisatie-bot](https://www.gtokentool.com/bot/robot?chainId=56), kies de keten in het netwerkmenu bovenin en klik rechtsboven op «Wallet verbinden»; kies **Injected** (een browserextensie als MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Vul het tokenadres in en kies een pool
 
 Plak in «1 · Handelsdoel» het contractadres van de token; het paneel leest dan automatisch de pools waarin je kunt handelen. De node staat standaard op de platformnode (abonnees gebruiken de gedeelde node zonder kosten); bij de pool kies je «Automatisch op liquiditeit» of «Handmatig aanwijzen».
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Vul het tokenadres in en kies node en pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Vul het tokenadres in en kies node en pool</p></figcaption></figure>
 
 ### 3. Kies een strategie en stel de parameters in
 
 Kies in «2 · Strategie» een strategie: kopen, verkopen, handelsvolume opvoeren, kopen laag / verkopen hoog of volume met bescherming tegen sandwiches. Stel daarna het bedrag per transactie, het interval tussen batches en de slippage in; in «Geavanceerde instellingen» kun je een doelprijs en de verdeling over wallets configureren.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Kies een strategie en stel bedrag, interval en slippage in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Kies een strategie en stel bedrag, interval en slippage in</p></figcaption></figure>
 
 ### 4. Bereid de wallets voor en start
 
@@ -41,9 +41,9 @@ Klik in «3 · Uitvoering» op «Wallets beheren» om wallets te genereren of te
 
 Kies bij de uitvoering «Veilig» of «Snel» en stel het aantal wallets per ronde in. Draai de eerste keer met één wallet per ronde en een klein bedrag; pas als de transacties en foutmeldingen in het logboek normaal zijn, schaal je op.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Botwallets: bulkwallets genereren of importeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Botwallets: bulkwallets genereren of importeren</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Stel de uitvoeringswijze en het aantal wallets per ronde in en start</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Stel de uitvoeringswijze en het aantal wallets per ronde in en start</p></figcaption></figure>
 
 ### 5. Bekijk het logboek en stop
 

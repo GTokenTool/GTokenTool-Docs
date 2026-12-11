@@ -22,7 +22,7 @@ Abre la página de quema de [GTokenTool](https://www.gtokentool.com): [https://s
 
 Pulsa conectar arriba a la derecha, elige Phantom y el nodo **Main**. La imagen usa la red de prueba; para operar de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
 
 ### 2. Indica el token
 

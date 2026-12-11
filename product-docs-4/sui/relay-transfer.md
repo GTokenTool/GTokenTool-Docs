@@ -27,7 +27,7 @@ Intermediarios: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay]
 
 Confirma que la red es «Mainnet»; también puedes cambiar desde «Este módulo». La página va en tres pasos: «generar → revisar → transferir».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Conectar el monedero"><figcaption><p>Confirma Mainnet y pulsa «Conectar monedero»</p></figcaption></figure>
 
 ### 2. Elige el origen y el token
 
@@ -43,7 +43,7 @@ Confirma que la red es «Mainnet»; también puedes cambiar desde «Este módulo
 
 Escribe la dirección final (la que recibe el SUI restante); la página muestra:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Ajustes"><figcaption><p>Ajustes: origen, importe, saltos, destino y estimación</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Ajustes"><figcaption><p>Ajustes: origen, importe, saltos, destino y estimación</p></figcaption></figure>
 
 * **Comisión**: según direcciones intermediarias y saltos;
 * **Gas descontado**: el gas real en cadena;

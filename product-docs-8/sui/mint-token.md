@@ -26,7 +26,7 @@ Gérer les tokens : [https://sui.gtokentool.com/zh-CN/Token/management](https://
 
 En haut à droite, vérifiez que le réseau est « Mainnet » et cliquez sur « Connecter le wallet ». Sui Wallet (Slush) est recommandé.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Recherchez ou sélectionnez le token
 
@@ -38,7 +38,7 @@ Saisissez l’adresse du token dans « Rechercher un token » et cliquez sur « 
 
 Une fois le token sélectionné, cliquez sur l’onglet « Minter des tokens » en haut de la page. Dans la zone d’édition, saisissez une ligne par entrée au format « adresse,quantité » ; vous pouvez aussi cliquer sur « Importer un fichier ». Le bouton « Ajouter automatiquement la quantité » permet d’uniformiser les montants.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Opérations de gestion des tokens"><figcaption><p>Gestion des tokens : zone d’action de l’onglet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Opérations de gestion des tokens"><figcaption><p>Gestion des tokens : zone d’action de l’onglet</p></figcaption></figure>
 
 ### 4. Cliquez sur « Minter » et confirmez dans le portefeuille
 

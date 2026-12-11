@@ -21,19 +21,19 @@ Uniswap V2 arbeitet mit einem Automated Market Maker (AMM): Du zahlst zwei Token
 
 Klicke auf „Pools“ und verbinde dann die Wallet.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Pool-Seite öffnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Pool-Seite öffnen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 2. V2-Pool wählen
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>V2 wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>V2 wählen</p></figcaption></figure>
 
 ### 3. Pool anlegen oder V2-Liquidität hinzufügen
 
 Auf der V2-Seite siehst du deine bestehenden Positionen; wenn keine da sind, steht dort „No liquidity found“.
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Paar anlegen oder V2-Liquidität hinzufügen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Paar anlegen oder V2-Liquidität hinzufügen</p></figcaption></figure>
 
 * **Create pair**: neues Paar anlegen – beim ersten Mal der richtige Punkt.
 * **Import pool**: einen bestehenden Pool importieren.
@@ -43,11 +43,11 @@ Auf der V2-Seite siehst du deine bestehenden Positionen; wenn keine da sind, ste
 
 Suche den Token über die Contract-Adresse und paare ihn mit ETH (oder einer anderen Pool-Währung).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Token über die Contract-Adresse wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Token über die Contract-Adresse wählen</p></figcaption></figure>
 
 Trage die Mengen beider Seiten ein. Das Verhältnis bestimmt den Startpreis.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Mengen beider Seiten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Mengen beider Seiten eintragen</p></figcaption></figure>
 
 ### 5. Autorisieren und bestätigen
 

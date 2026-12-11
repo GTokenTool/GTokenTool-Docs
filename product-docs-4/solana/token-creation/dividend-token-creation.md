@@ -28,7 +28,7 @@ Abre la página: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://so
 
 Pulsa «Conectar monedero», confirma y elige el nodo **Main**. La imagen usa la red de prueba; para crear de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
 
 ### 2. Elige el modo y rellena datos y comisiones
 
@@ -38,7 +38,7 @@ En «Modo de token» elige «Dividendos» y rellena los datos:
 Al elegir «Dividendos» la página avisa de que el token solo funciona en el DEX Raydium V3 y no es compatible con otras DApps; úsalo con cuidado.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>Datos básicos del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>Datos básicos del token</p></figcaption></figure>
 
 **Nombre**: máximo 32 caracteres.
 
@@ -54,7 +54,7 @@ Al elegir «Dividendos» la página avisa de que el token solo funciona en el DE
 
 Después rellena las comisiones:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Tasa de transferencia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>Tasa de transferencia</p></figcaption></figure>
 
 **Tasa de transferencia**: porcentaje por operación o transferencia.
 
@@ -66,7 +66,7 @@ Después rellena las comisiones:
 
 Activa «`Añadir contacto`» y rellena lo necesario.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
 
 **Web**, **Telegram**, **Twitter (X)** y **Discord**.
 
@@ -76,7 +76,7 @@ Activa «`Añadir contacto`» y rellena lo necesario.
 Si no entiendes estas funciones, deja los valores por defecto.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
 
 **Delegación de permisos**: otra dirección podrá quemar o transferir cualquier cantidad.
 
@@ -88,11 +88,11 @@ Si no entiendes estas funciones, deja los valores por defecto.
 
 **Contrato vanity**: genera una dirección personalizada para el token.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Generar contrato vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>Generar contrato vanity</p></figcaption></figure>
 
 **Permisos**: decide si renuncias a actualización, congelación y acuñación (mismas consecuencias que en el token estándar).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Permisos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>Permisos</p></figcaption></figure>
 
 ### 6. Pulsa «Confirm» y crea
 

@@ -21,19 +21,19 @@ Open: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Klik op «Pool» en verbind daarna je wallet.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Poolpagina openen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Poolpagina openen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 2. Kies een V2-pool
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>V2 kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>V2 kiezen</p></figcaption></figure>
 
 ### 3. Pool aanmaken of V2-liquiditeit toevoegen
 
 Op de V2-pagina zie je de liquiditeit die je al hebt toegevoegd; is die er niet, dan staat er «no liquidity found».
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Handelspaar aanmaken of V2-liquiditeit toevoegen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Handelspaar aanmaken of V2-liquiditeit toevoegen</p></figcaption></figure>
 
 * **Create pair**: een nieuw handelspaar aanmaken; kies dit bij je eerste storting.
 * **Import pool**: een bestaande pool importeren.
@@ -43,11 +43,11 @@ Op de V2-pagina zie je de liquiditeit die je al hebt toegevoegd; is die er niet,
 
 Zoek het token op via het contractadres en koppel het aan ETH (of een andere basisvaluta).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Token kiezen op contractadres</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Token kiezen op contractadres</p></figcaption></figure>
 
 Vul de aantallen aan beide kanten in. De verhouding bepaalt de startprijs.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Aantallen aan beide kanten invoeren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Aantallen aan beide kanten invoeren</p></figcaption></figure>
 
 ### 5. Goedkeuren en bevestigen
 

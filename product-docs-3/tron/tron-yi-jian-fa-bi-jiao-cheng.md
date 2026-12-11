@@ -23,7 +23,7 @@ Buka halaman: [https://tron.gtokentool.com/createToken](https://tron.gtokentool.
 
 Pastikan jaringan di kanan atas "Mainnet", lalu klik "Hubungkan dompet" dan pilih TronLink di popup dompet, kemudian otorisasi. "Skema energy" di atas halaman menampilkan energy dan bandwidth alamat saat ini; jika tidak punya energy, tidak perlu staking lebih dulu — saat "Mulai buat" diklik, kekurangannya disewa otomatis sesuai harga pasar.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Hubungkan dompet"><figcaption><p>Pastikan jaringan di kanan atas dan hubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Hubungkan dompet"><figcaption><p>Pastikan jaringan di kanan atas dan hubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih jenis token
 
@@ -34,7 +34,7 @@ Halaman menyediakan dua kontrak TRC-20:
 
 Jika hanya ingin token biasa, pilih token standar.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Pilih jenis token"><figcaption><p>Pilih token standar atau token berpajak</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Pilih jenis token"><figcaption><p>Pilih token standar atau token berpajak</p></figcaption></figure>
 
 ### 3. Isi info token
 
@@ -44,7 +44,7 @@ Jika hanya ingin token biasa, pilih token standar.
 * **Total supply**: dicetak sekaligus ke alamat admin saat deploy; kontrak tidak punya metode mint tambahan, sehingga total tidak berubah setelah deploy.
 * **Alamat admin**: alamat dompet yang akan memegang token, umumnya dompet yang terhubung. Alamat ini dicatat sebagai owner kontrak dan hanya menyimpan dua otoritas: transferOwnership dan renounceOwnership; tidak ada pintu pause, blacklist, atau ubah pajak.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Isi info token"><figcaption><p>Isi info token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Isi info token"><figcaption><p>Isi info token</p></figcaption></figure>
 
 ### 4. Periksa biaya dan buat
 
@@ -56,7 +56,7 @@ Di bawah formulir ditampilkan biaya deploy real-time:
 
 Pastikan total "perkiraan kebutuhan" dalam saldo dompet, klik "Mulai buat", periksa transaksi di popup TronLink dan konfirmasi. Setelah terkonfirmasi on-chain, halaman menampilkan alamat kontrak token baru dan kode sumber kontrak yang dipakai deploy ini.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Periksa biaya dan buat"><figcaption><p>Periksa biaya lalu klik "Mulai buat"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Periksa biaya dan buat"><figcaption><p>Periksa biaya lalu klik "Mulai buat"</p></figcaption></figure>
 
 ### 5. Saat perlu open source (opsional)
 

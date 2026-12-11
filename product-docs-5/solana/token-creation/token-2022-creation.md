@@ -27,13 +27,13 @@ Abra a página de emissão: [https://sol.gtokentool.com/zh-CN/Token/createToken]
 
 Clique em “Conectar carteira”, confirme a conexão na carteira e escolha **Main** (mainnet) no seletor de rede. As imagens abaixo foram feitas na testnet; na criação real, escolha Main.
 
-<figure><img src="../../.gitbook/assets/en-soltok-connect-modal.png" alt=""><figcaption><p>Escolher a carteira e conectar a mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Escolher a carteira e conectar a mainnet</p></figcaption></figure>
 
 ### 2. Escolha o modo de token, preencha os dados e a taxa
 
 Primeiro escolha “Token com taxa” em “Modo de token” e depois preencha os dados básicos:
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-basic-info.png" alt=""><figcaption><p>Preencher as informações do token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>Preencher as informações do token</p></figcaption></figure>
 
 **Nome do token**: o nome completo (por exemplo, GTOKENTOOL). Aceita inglês, chinês ou a mistura dos dois, com até 32 caracteres.
 
@@ -51,7 +51,7 @@ Primeiro escolha “Token com taxa” em “Modo de token” e depois preencha o
 
 Agora preencha as configurações da taxa:
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-rate.png" alt=""><figcaption><p>Configuração da alíquota de transferência</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Configuração da alíquota de transferência</p></figcaption></figure>
 
 **Alíquota de transferência**: o percentual de taxa cobrado em cada transação ou transferência.
 
@@ -65,7 +65,7 @@ Agora preencha as configurações da taxa:
 
 Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e preencha apenas o que quiser.
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-rate-off.png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Adicionar contatos</p></figcaption></figure>
 
 **Site**: link do site do projeto.
 
@@ -81,7 +81,7 @@ Para mostrar os links do projeto, ative a chave “`Adicionar contatos`” e pre
 Se você não conhece os recursos abaixo, não preencha nem altere nada: mantenha o padrão.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-advanced-settings.png" alt=""><figcaption><p>Configurações avançadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Configurações avançadas</p></figcaption></figure>
 
 **Delegação de autoridade**: delega as autoridades do token a outro endereço, que passa a poder queimar ou transferir qualquer quantidade de tokens.
 
@@ -93,7 +93,7 @@ Se você não conhece os recursos abaixo, não preencha nem altere nada: mantenh
 
 **Contrato vanity**: se quiser um endereço de contrato com um padrão à sua escolha, gere um endereço vanity e use ele na criação.
 
-<figure><img src="../../.gitbook/assets/en-soltok-vanity-panel.png" alt=""><figcaption><p>Gerar contrato vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Gerar contrato vanity</p></figcaption></figure>
 
 **Autoridades**: é aqui que você decide se abre mão destas autoridades na criação:
 
@@ -101,7 +101,7 @@ Se você não conhece os recursos abaixo, não preencha nem altere nada: mantenh
 * **Renunciar à autoridade de congelamento**: depois disso não dá mais para congelar os tokens que estão nas carteiras dos holders.
 * **Renunciar à autoridade de mintagem**: depois disso não dá mais para mintar tokens novos e a oferta total fica travada. Renunciar à mintagem costuma deixar os investidores mais tranquilos.
 
-<figure><img src="../../.gitbook/assets/en-soltok-fee-authority.png" alt=""><figcaption><p>Configuração de autoridades</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Configuração de autoridades</p></figcaption></figure>
 
 ### 6. Clique em “Confirmar” para criar o token
 

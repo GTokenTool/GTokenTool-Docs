@@ -19,37 +19,37 @@ Arbitrum ist ein Layer 2 von Ethereum mit deutlich niedrigerem Gas als das Mainn
 
 Öffne die [Uniswap-Swap-Seite](https://app.uniswap.org/swap?chain=arbitrum), stelle die Wallet auf Arbitrum, verbinde sie und öffne dann die V3-Pool-Seite.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Arbitrum-Netzwerk verbinden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Arbitrum-Netzwerk verbinden</p></figcaption></figure>
 
 ### 2. Neue Position anlegen
 
 Klicke auf „New Position“ und wähle die beiden Token, für die du Liquidität stellst.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Neue Position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Neue Position</p></figcaption></figure>
 
 ### 3. Preisbereich eintragen
 
 Lege Min Price und Max Price fest. Enger heißt effizienter, aber der Preis läuft schneller aus dem Bereich.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Preisbereich festlegen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Preisbereich festlegen</p></figcaption></figure>
 
 ### 4. Gebührenstufe wählen
 
 0,05 % für Stablecoin-Paare, 0,3 % für übliche Assets, 1 % für Nischen-Assets.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Gebührenstufe wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Gebührenstufe wählen</p></figcaption></figure>
 
 ### 5. Mengen eingeben
 
 Trage die Mengen der beiden Token wie auf der Seite angezeigt ein und prüfe Verhältnis und geschätzte Positionsdaten.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Mengen eingeben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Mengen eingeben</p></figcaption></figure>
 
 ### 6. Autorisieren und absenden
 
 Beim ersten Mal mit einer Währung ist eine Freigabe nötig; danach bestätigst du das Hinzufügen in der Wallet. Bei Erfolg erscheint das Positions-NFT auf der Pool-Seite.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Hinzufügen bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Hinzufügen bestätigen</p></figcaption></figure>
 
 Das Zurückziehen läuft über die Positionsverwaltung derselben Pool-Seite.
 

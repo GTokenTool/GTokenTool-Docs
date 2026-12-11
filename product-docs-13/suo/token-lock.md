@@ -28,9 +28,9 @@ description: "ERC-20 टोकन को तय समय तक लॉक क�
 
 [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क चुनें।
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>टोकन लॉक के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>टोकन लॉक के पैरामीटर भरें</p></figcaption></figure>
 
 ### 2. लॉक की जानकारी भरें
 
@@ -39,13 +39,13 @@ description: "ERC-20 टोकन को तय समय तक लॉक क�
 * **अनलॉक समय**: भविष्य का समय होना चाहिए, अवधि पूरी होने पर ही अनलॉक होगा।
 * **लॉक का नाम**: कॉन्ट्रैक्ट में लिखा जाता है, ख़ाली छोड़ सकते हैं; जैसे «टीम लॉक», अधिकतम 200 अक्षर।
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>टोकन पता, लॉक मात्रा, अनलॉक समय और लॉक का नाम भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>टोकन पता, लॉक मात्रा, अनलॉक समय और लॉक का नाम भरें</p></figcaption></figure>
 
 ### 3. सबमिट करें
 
 पहली बार लॉक करते समय पहले टोकन को लॉक कॉन्ट्रैक्ट के लिए अप्रूव करना पड़ता है; अप्रूवल की सीमा पर्याप्त हो तो अप्रूवल छोड़कर सीधे लॉक हो जाता है।
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>«लॉक पक्का करें» पर क्लिक करें और वॉलेट में अप्रूवल तथा लॉक पूरा करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>«लॉक पक्का करें» पर क्लिक करें और वॉलेट में अप्रूवल तथा लॉक पूरा करें</p></figcaption></figure>
 
 `लॉक पक्का करें` पर क्लिक करें और वॉलेट में अप्रूवल तथा लॉक के ट्रांज़ैक्शन पूरे करें। सफल होने पर [मेरे लॉक रिकॉर्ड](https://www.gtokentool.com/lockrecords?chainId=56) में यह लॉक दिख जाता है।
 
@@ -59,7 +59,7 @@ description: "ERC-20 टोकन को तय समय तक लॉक क�
 
 पूरी जानकारी [मेरे लॉक रिकॉर्ड: अनलॉक, अवधि बढ़ाना और मात्रा जोड़ना](lock-records.md) में देखें।
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>बनाने के बाद «मेरे लॉक रिकॉर्ड» में देखा जा सकता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>बनाने के बाद «मेरे लॉक रिकॉर्ड» में देखा जा सकता है</p></figcaption></figure>
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

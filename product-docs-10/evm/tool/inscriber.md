@@ -18,7 +18,7 @@ Inscription yazımı bir basım sözleşmesini çağırmaz; bunun yerine bir UTF
 
 «Inscription verisi» kartının sağ üstünden `Metin modu` / `Hex` arasında geçiş yapın. `Inscription şablonu` listesinden «Genel metin · Raw», «BSC-20 Mint şablonu» veya «Özel JSON» seçebilirsiniz; `Şablonu doldur`a tıkladığınızda içerik kutusuna yazılır, üzerinde istediğiniz gibi değişiklik yapabilirsiniz. Giriş kutusunun altında bayt sayısı anlık görünür, örneğin `59 bytes · tek kayıt üst sınırı 64 KB`.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>Şablonu doldurun veya içeriği elle yazın; altında bayt sayısı görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>Şablonu doldurun veya içeriği elle yazın; altında bayt sayısı görünür</p></figcaption></figure>
 
 Sayfa içeriği UTF-8 olarak olduğu gibi kodlar; JSON sırasını değiştirmez, karakter eklemez — içerik neyse zincire de o yazılır.
 
@@ -26,7 +26,7 @@ Sayfa içeriği UTF-8 olarak olduğu gibi kodlar; JSON sırasını değiştirmez
 
 Sağdaki «İşlem önizlemesi» imzadan önceki tüm kritik bilgileri listeler: gönderen cüzdan, alıcı adres (cüzdanın kendisi), eklenen tutar `0 BNB`, cüzdan bakiyesi, tahmini gas ve gas kullanımı, ayrıca nihai Calldata ve içerik hash’i.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>İmzadan önce nihai calldata’yı ve tahmini gas’ı kontrol edin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>İmzadan önce nihai calldata’yı ve tahmini gas’ı kontrol edin</p></figcaption></figure>
 
 Calldata’nın sağ üstündeki `Kopyala` ile bir arşiv kopyası alabilirsiniz; içerik hash’i başka yerde kontrol ettiğiniz veriyle aynı olmalıdır.
 
@@ -34,13 +34,13 @@ Calldata’nın sağ üstündeki `Kopyala` ile bir arşiv kopyası alabilirsiniz
 
 «Gelişmiş ayarlar» bölümünde `Gas Price (Gwei)` (boş bırakırsanız otomatik), `Gas Limit` (boş bırakırsanız otomatik tahmin), `Yürütme sayısı` (cüzdan başına 1–50) ve en az / en çok gecikme (saniye) girilebilir. Toplu modda ayrıca `Eşzamanlı cüzdan sayısı` seçilir (1 ile 5 arası; varsayılan 1 sıralı çalıştırır).
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>Gelişmiş ayarlar: gas, yürütme sayısı, gecikme ve eşzamanlılık</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>Gelişmiş ayarlar: gas, yürütme sayısı, gecikme ve eşzamanlılık</p></figcaption></figure>
 
 ### 4. Kontrol edin ve yazın
 
 `Kontrol et ve yaz`a tıkladığınızda «Inscription işlemini onayla» penceresi açılır: cüzdan, ağ, alıcı adres, eklenen tutar, veri boyutu ve yazılacak tam veri burada yer alır. Her şey doğruysa `İmzala ve gönder`e tıklayın ve cüzdanda onaylayın.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>Onay penceresi cüzdanı, ağı, veri boyutunu ve tam içeriği listeler</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>Onay penceresi cüzdanı, ağı, veri boyutunu ve tam içeriği listeler</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

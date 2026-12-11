@@ -21,11 +21,11 @@ Esta página solo crea la colección, sin venta de pago ni recompensas por invit
 
 Abre [https://www.gtokentool.com/nft?chainId=56](https://www.gtokentool.com/nft?chainId=56) y conecta el monedero. La red actual debe tener desplegada la factory de colecciones NFT; la página avisa si no es compatible.
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Rellena los datos de la colección NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-collection-form.png" alt=""><figcaption><p>Rellena los datos de la colección NFT</p></figcaption></figure>
 
 ### 2. Rellena los datos de la colección
 
-<figure><img src="../.gitbook/assets/mx-nft-form.png" alt=""><figcaption><p>Indica nombre, símbolo, cantidad, propietario y portada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-fields.png" alt=""><figcaption><p>Indica nombre, símbolo, cantidad, propietario y portada</p></figcaption></figure>
 
 * **Nombre del NFT**: el nombre de la colección, por ejemplo `G Token Pass`.
 * **Símbolo del NFT**: el símbolo, por ejemplo `GTP`.
@@ -40,7 +40,7 @@ La página calcula de antemano la dirección del contrato tras el despliegue; re
 
 Revisa la comisión de despliegue y pulsa «Crear NFT»; paga la comisión y el gas en el monedero. Si todo va bien, la página muestra la dirección del contrato NFT.
 
-<figure><img src="../.gitbook/assets/mx2-nft-submit.png" alt=""><figcaption><p>Revisa la comisión y pulsa «Crear NFT»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Revisa la comisión y pulsa «Crear NFT»</p></figcaption></figure>
 
 ## Resultado y avisos
 

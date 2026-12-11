@@ -28,9 +28,9 @@ Open de [aanmaakpagina](https://www.gtokentool.com/tokenfactory?chainId=56) en k
 
 Klik rechtsboven op «Wallet verbinden», kies in de pop-up **Injected** (een wallet als browserextensie, zoals MetaMask) en controleer of het netwerk in je wallet overeenkomt met de pagina.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Kies standaardtoken en vul de gegevens in
 
@@ -42,7 +42,7 @@ Klik in «Tokentype kiezen» op **Standaardtoken** en vul de basisgegevens in:
 * **Totale voorraad**: het aantal dat bij de deployment in één keer aan het eigenaaradres wordt gemint.
 * **Eigenaaradres**: standaard de verbonden wallet, maar je mag ook een ander adres invullen.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Vul de tokeninformatie in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Vul de tokeninformatie in</p></figcaption></figure>
 
 ### 3. Controleer de kosten en deploy
 
@@ -53,7 +53,7 @@ Scroll naar het onderdeel «Deployen»:
 
 Klik op «Token maken», controleer in je wallet het netwerk, de platformkosten en de gas, en wacht na het bevestigen tot de transactie on-chain staat. Heb je nog geen wallet verbonden, dan vraagt de knop je eerst te verbinden.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
 
 ### 4. Na de deployment
 

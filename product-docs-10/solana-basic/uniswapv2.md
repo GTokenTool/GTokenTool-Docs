@@ -21,19 +21,19 @@ Uniswap V2 otomatik piyasa yapıcı (AMM) modeliyle çalışır: iki tokenı bel
 
 «Havuzlar» bölümüne tıklayın, ardından cüzdanı bağlayın.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Havuzlar sayfasını açın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Havuzlar sayfasını açın</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Cüzdanı bağlayın</p></figcaption></figure>
 
 ### 2. V2 havuzunu seçin
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>V2’yi seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>V2’yi seçin</p></figcaption></figure>
 
 ### 3. Havuz oluşturun veya V2 likidite ekleyin
 
 V2 sayfası açıldığında eklediğiniz likiditeyi görürsünüz; yoksa «Likidite bulunamadı» yazar.
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Çift oluşturun veya V2 likidite ekleyin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Çift oluşturun veya V2 likidite ekleyin</p></figcaption></figure>
 
 * **Çift oluştur**: Yeni bir işlem çifti açar; ilk kez havuza likidite eklerken bunu seçin.
 * **Havuzu içe aktar**: Var olan bir havuzu içe aktarır.
@@ -43,11 +43,11 @@ V2 sayfası açıldığında eklediğiniz likiditeyi görürsünüz; yoksa «Lik
 
 Tokenı sözleşme adresiyle arayın ve ETH (veya başka bir ana havuz tokenı) ile eşleştirin.
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Tokenı sözleşme adresine göre seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Tokenı sözleşme adresine göre seçin</p></figcaption></figure>
 
 İki tarafın miktarını girin. Oran, başlangıç fiyatını belirler.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>İki tarafın miktarını girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>İki tarafın miktarını girin</p></figcaption></figure>
 
 ### 5. Onay verin ve doğrulayın
 

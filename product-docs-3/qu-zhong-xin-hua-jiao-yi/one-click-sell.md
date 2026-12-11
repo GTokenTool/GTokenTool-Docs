@@ -35,7 +35,7 @@ Salah memilih DEX membuat harga tidak terbaca.
 
 Buka [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56), pastikan jaringan di kanan atas **BNB Chain**. Halaman tidak memerlukan koneksi dompet.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Halaman jual sekali klik: pastikan BNB Chain di kanan atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Halaman jual sekali klik: pastikan BNB Chain di kanan atas</p></figcaption></figure>
 
 Di "Pilihan DEX", klik opsi yang sesuai: FOUR.MEME, SWAP(V2), atau SWAP(V3).
 

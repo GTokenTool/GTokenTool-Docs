@@ -25,7 +25,7 @@ description: "أنشئ مجمع سيولة PancakeSwap V2 ونفّذ أول عم
 
 الصفحة لا تحتاج ربط محفظة؛ فمحفظة إنشاء المجمع تُستورد بمفتاحها الخاص في الخطوة 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>إنشاء المجمع والشراء معًا: الإنشاء وأول شراء من عدة محافظ في الكتلة نفسها</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>إنشاء المجمع والشراء معًا: الإنشاء وأول شراء من عدة محافظ في الكتلة نفسها</p></figcaption></figure>
 
 ### 2. أدخل المفتاح الخاص لمحفظة الإنشاء
 
@@ -37,7 +37,7 @@ description: "أنشئ مجمع سيولة PancakeSwap V2 ونفّذ أول عم
 استخدم محفظة جديدة مخصصة لإنشاء المجمع، ولا تستخدم محفظة تحتفظ فيها بأصولك على المدى الطويل؛ فالمفتاح الخاص يُستخدم للتوقيع محليًا فقط، ولا يُرفع ولا يُخزَّن على القرص.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>إدخال المفتاح الخاص لمحفظة الإنشاء، فتعرض الصفحة العنوان ورصيد BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>إدخال المفتاح الخاص لمحفظة الإنشاء، فتعرض الصفحة العنوان ورصيد BNB</p></figcaption></figure>
 
 ### 3. أدخل معاملات السيولة
 
@@ -48,7 +48,7 @@ description: "أنشئ مجمع سيولة PancakeSwap V2 ونفّذ أول عم
 
 الكميتان تحددان سعر الافتتاح: `كمية TokenA ÷ كمية TokenB` هو السعر الابتدائي. بعد الإدخال تعرض الصفحة رمز العملة وعدد الخانات العشرية ورصيد المحفظة.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>إدخال عنواني TokenA / TokenB وكمية كل منهما في المجمع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>إدخال عنواني TokenA / TokenB وكمية كل منهما في المجمع</p></figcaption></figure>
 
 ### 4. اضبط مفتاح التداول (اختياري)
 
@@ -56,7 +56,7 @@ description: "أنشئ مجمع سيولة PancakeSwap V2 ونفّذ أول عم
 
 إن لم تكن متأكدًا من وجود هذه الدالة في TokenB فاتركه دون تحديد.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>مفتاح التداول: استدعاء دالة بلا معاملات في TokenB بعد إنشاء المجمع لفتح التبديل</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>مفتاح التداول: استدعاء دالة بلا معاملات في TokenB بعد إنشاء المجمع لفتح التبديل</p></figcaption></figure>
 
 ### 5. استورد محافظ الشراء أو ولّدها
 
@@ -67,7 +67,7 @@ description: "أنشئ مجمع سيولة PancakeSwap V2 ونفّذ أول عم
 * يُترك لكل محفظة نحو 0.001 BNB للغاز؛
 * رسوم خدمة المنصة ورسوم إنشاء المجمع تدفعها محفظة الإنشاء أعلاه نيابة عن الجميع، ومحافظ الجدول مسؤولة فقط عن عملية الشراء الخاصة بها والغاز.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>توليد 3 محافظ شراء وإدخال مبلغ الشراء في كل صف</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>توليد 3 محافظ شراء وإدخال مبلغ الشراء في كل صف</p></figcaption></figure>
 
 ### 6. اضغط «تأكيد»
 
@@ -82,7 +82,7 @@ description: "أنشئ مجمع سيولة PancakeSwap V2 ونفّذ أول عم
 
 بعد النجاح تظهر «الحالة» على **تم التأكيد على السلسلة**، وتُعرض أسفلها كل معاملات الحزمة (6 معاملات في مثال 3 محافظ)، ويمكن الضغط على «مستكشف الكتل» لعرض الهاش.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>نجاح إنشاء المجمع والشراء: رسوم المنصة والإنشاء وشراء المحافظ في الكتلة نفسها</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>نجاح إنشاء المجمع والشراء: رسوم المنصة والإنشاء وشراء المحافظ في الكتلة نفسها</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

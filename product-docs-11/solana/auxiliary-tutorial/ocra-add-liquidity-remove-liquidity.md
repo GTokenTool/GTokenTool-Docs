@@ -31,11 +31,11 @@ Orca è uno dei DEX principali su Solana. Puoi creare il pool nell'interfaccia u
 
 3. Conferma la transazione e salva i dati della posizione. La ritrovi in Liquidità / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Per uscire, dalla pagina della posizione riduci la liquidità o chiudi la posizione, confermando nel portafoglio.
 

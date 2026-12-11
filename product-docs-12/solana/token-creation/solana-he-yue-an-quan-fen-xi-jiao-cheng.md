@@ -19,13 +19,13 @@ De functie is gratis en je hoeft geen wallet te verbinden. De resultaten zijn al
 
 Open in de Solana-tools van GTokenTool de “Contractveiligheidsanalyse” (in het tokenbeheermenu rechts: “Contractrisico”). Controleer of rechtsboven **Solana Mainnet** (mainnet) staat. Je kunt deze functie ook zonder walletverbinding gebruiken.
 
-<figure><img src="../../.gitbook/assets/image (532).png" alt=""><figcaption><p>Het juiste netwerk kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Het juiste netwerk kiezen</p></figcaption></figure>
 
 ### 2. Het tokenadres invoeren en op “Analyseren” klikken
 
 Plak het contractadres van het token dat je wilt controleren in het veld “Tokenadres” en klik op “Analyseren”.
 
-<figure><img src="../../.gitbook/assets/image (533).png" alt=""><figcaption><p>Token invoeren en analyseren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-analyze.png" alt=""><figcaption><p>Token invoeren en analyseren</p></figcaption></figure>
 
 ### 3. Basisgegevens en risicoanalyse bekijken
 
@@ -41,7 +41,7 @@ Na de analyse toont de pagina achtereenvolgens:
 * **Metadata aanpasbaar**: zolang de metadata gewijzigd kan worden, kunnen naam, symbool of logo later veranderen.
 * **Aandeel top 10 houders**: het gezamenlijke aandeel van de tien grootste houderadressen. Een hoog aandeel betekent een sterke concentratie, waardoor grote verkopen de koers makkelijk onderuit halen.
 
-<figure><img src="../../.gitbook/assets/image (536).png" alt=""><figcaption><p>Basisgegevens en risicoanalyse</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-risk.png" alt=""><figcaption><p>Basisgegevens en risicoanalyse</p></figcaption></figure>
 
 ### 4. Liquiditeitspools en bezitsverdeling bekijken
 
@@ -51,7 +51,7 @@ Scroll verder naar beneden:
 
 **Bezitsverdeling**: het aantal houderadressen, het aandeel van de top 10, en van de tien grootste houders de rang, het adres, het aandeel en het aantal tokens.
 
-<figure><img src="../../.gitbook/assets/image (534).png" alt=""><figcaption><p>Liquiditeitspools en bezitsverdeling</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-audit-holders.png" alt=""><figcaption><p>Liquiditeitspools en bezitsverdeling</p></figcaption></figure>
 
 ## Hoe je de resultaten leest
 

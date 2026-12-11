@@ -24,9 +24,9 @@ Stable havuz yalnızca **standart tokenları** destekler; vergi veya başka meka
 
 Bağlantı kurulduğunda sağ üstte cüzdan adresiniz görünür.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>V3 stable havuz oluşturma sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>V3 stable havuz oluşturma sayfası</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Cüzdan bağlama: tarayıcı cüzdanını seçin ve BNB Chain’e geçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Cüzdan bağlama: tarayıcı cüzdanını seçin ve BNB Chain’e geçin</p></figcaption></figure>
 
 ### 2. Havuz tokenını seçin
 
@@ -34,7 +34,7 @@ Bağlantı kurulduğunda sağ üstte cüzdan adresiniz görünür.
 
 Havuz tokenı, havuzun diğer tarafındaki stablecoindir; sonra girdiğiniz fiyat bu token üzerinden hesaplanır.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Borsayı ve havuz tokenını seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Borsayı ve havuz tokenını seçin</p></figcaption></figure>
 
 ### 3. Proje tokenı adresini girin
 
@@ -44,7 +44,7 @@ Proje tokenının sözleşme adresini «Token adresi» alanına yazın. Sözleş
 Stable havuz yalnızca standart tokenları destekler. Vergi, transfer kesintisi veya başka mekanizması olan tokenlarda stable havuz yerine V2 likidite havuzu oluşturun.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Proje tokenı adresini girin, kısaltmayı, ondalığı ve bakiyeyi doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Proje tokenı adresini girin, kısaltmayı, ondalığı ve bakiyeyi doğrulayın</p></figcaption></figure>
 
 ### 4. İşlem fiyatını ve havuz miktarını girin
 
@@ -53,7 +53,7 @@ Stable havuz yalnızca standart tokenları destekler. Vergi, transfer kesintisi 
 
 Sayfa 0.01% ücret kademesiyle likiditeyi yalnızca proje tokenı tarafına yerleştirir: proje tokenı token0 ise aralık güncel fiyatın üstünde, token1 ise altında açılır. Fiyatı girmeden önce proje tokenı ile havuz tokenının sıralamasını doğrulayın, aralığı ters açmayın.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Havuz tokenını seçin, token adresini, fiyatı ve havuz miktarını girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Havuz tokenını seçin, token adresini, fiyatı ve havuz miktarını girin</p></figcaption></figure>
 
 ### 5. «Hemen havuza ekle» düğmesine tıklayın
 
@@ -61,7 +61,7 @@ Sayfa 0.01% ücret kademesiyle likiditeyi yalnızca proje tokenı tarafına yerl
 
 Tokenı ilk kez kullanıyorsanız önce havuz oluşturma rotasına onay vermeniz gerekir; cüzdan iki kez onay ister: **onay** ve **havuz oluşturma**. İşlem başarılı olduğunda sayfa «Havuz oluşturuldu» mesajını ve işlem hash’ini gösterir.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Havuz oluşturuldu: işlem hash’i gösterilir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Havuz oluşturuldu: işlem hash’i gösterilir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

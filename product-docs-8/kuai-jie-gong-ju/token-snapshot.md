@@ -18,25 +18,25 @@ Le **snapshot de tokens de GTokenTool** s’adresse aux équipes de projet, aux 
 
 Ouvrez [Snapshot de tokens](https://gtokentool.com/tool/snapshot?chainId=56), connectez le portefeuille et saisissez l’adresse du contrat à snapshoter. Pour un snapshot à un bloc historique, renseignez aussi le numéro de bloc.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Saisie de l’adresse du token ; le numéro de bloc est facultatif</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Saisie de l’adresse du token ; le numéro de bloc est facultatif</p></figcaption></figure>
 
 ### 2. Cliquez sur « Interroger »
 
 La requête lit les adresses détentrices et leurs soldes, puis affiche le résultat dans la liste du dessous.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Résultat : adresses détentrices et soldes</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Résultat : adresses détentrices et soldes</p></figcaption></figure>
 
 ### 3. Filtrez la liste
 
 Filtrez par quantité détenue, par adresse ou selon d’autres critères pour écarter les adresses inutiles.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filtrage de la liste des détenteurs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Filtrage de la liste des détenteurs</p></figcaption></figure>
 
 ### 4. Lancez le snapshot et exportez
 
 Après validation de la liste, cliquez sur « Snapshot immédiat » et exportez le tableau pour vos airdrops ou distributions de dividendes.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Snapshot immédiat et export de la liste</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Snapshot immédiat et export de la liste</p></figcaption></figure>
 
 ## Résultat et points importants
 

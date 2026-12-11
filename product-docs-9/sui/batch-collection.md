@@ -27,7 +27,7 @@ Batch-Einsammeln: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/many
 
 Prüfe oben rechts „Mainnet“; alternativ wechselst du rechts unter „Dieses Modul“ aus einem anderen Modus hierher.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token wählen und Zieladresse eintragen
 
@@ -35,19 +35,19 @@ Prüfe oben rechts „Mainnet“; alternativ wechselst du rechts unter „Dieses
 * **Zieladresse**: dorthin gehen die Assets aller Wallets;
 * **Menge pro Wallet**: leer bedeutet alles; bei nativem SUI wird vorher das Gas abgezogen.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Sammel-Einstellungen"><figcaption><p>Sammel-Einstellungen: Token, Zieladresse, Menge pro Wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Sammel-Einstellungen"><figcaption><p>Sammel-Einstellungen: Token, Zieladresse, Menge pro Wallet</p></figcaption></figure>
 
 ### 3. Gebühr prüfen
 
 Die Gebühr fällt pro Quell-Wallet an (0,1 SUI pro Wallet) und wird mit der jeweiligen Einsammel-Transaktion bezahlt. Die Seite zeigt die geschätzte Gesamtgebühr; Wallets mit zu wenig Guthaben, übersprungene oder fehlgeschlagene Wallets kosten nichts.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Gebühr"><figcaption><p>Gebühr: 0,1 SUI pro Quell-Wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Gebühr"><figcaption><p>Gebühr: 0,1 SUI pro Quell-Wallet</p></figcaption></figure>
 
 ### 4. Quell-Wallets importieren
 
 Füge unter „Quell-Wallets importieren“ pro Zeile einen privaten Schlüssel ein oder lade eine Datei hoch; unterstützt werden `suiprivkey…`, Base64 und Hex. Die Schlüssel bleiben nur im lokalen Speicher zum Signieren – kein Upload, kein Eintrag im Browser-Speicher.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Quell-Wallets importieren"><figcaption><p>Quell-Wallets importieren: Signatur nur lokal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Quell-Wallets importieren"><figcaption><p>Quell-Wallets importieren: Signatur nur lokal</p></figcaption></figure>
 
 ### 5. Einsammeln starten
 

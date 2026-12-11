@@ -17,13 +17,13 @@ De **tool voor bulk-saldo-opvraag** van **GTokenTool** is een efficiënt hulpmid
 
 Open [Saldo's in bulk checken](https://gtokentool.com/batchCheckBalance?chainId=56) en plak de adressen in de lijst. Je kunt regeleinden, komma's, puntkomma's of spaties als scheiding gebruiken; dubbele adressen worden automatisch verwijderd. Laat het tokenadres leeg om de native munt op te vragen.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Plak de adressen en controleer het aantal geldige adressen; het tokenadres mag leeg blijven</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Plak de adressen en controleer het aantal geldige adressen; het tokenadres mag leeg blijven</p></figcaption></figure>
 
 ### 2. Klik op «Saldo opvragen»
 
 Eén batch verzoek dekt alle adressen; het resultaat toont per adres het saldo in de native munt of in de token.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Resultaat: adressen, saldo's en het totaal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Resultaat: adressen, saldo's en het totaal</p></figcaption></figure>
 
 ### 3. Exporteren of verdergaan
 

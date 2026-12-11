@@ -18,7 +18,7 @@ Los bloqueos de tokens y de LP aparecen en «Mis bloqueos» al crearse. Aquí se
 
 Abre [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), conecta el monedero con el que creaste el bloqueo y elige la red correspondiente.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Mis bloqueos: tokens y LP juntos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Mis bloqueos: tokens y LP juntos</p></figcaption></figure>
 
 La lista muestra tanto bloqueos de tokens como de LP, con el número de registro, el tipo, la dirección del token o LP, el nombre del bloqueo, la cantidad bloqueada, la desbloqueada, la fecha y el estado.
 
@@ -36,7 +36,7 @@ Antes del vencimiento no aparece la opción de desbloquear, y el contrato no per
 
 ### 4. Ampliar el plazo
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Pulsa «Ampliar el plazo» e indica una fecha posterior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Pulsa «Ampliar el plazo» e indica una fecha posterior</p></figcaption></figure>
 
 En el lado derecho del registro, pulsa «Ampliar el plazo» y elige una fecha posterior a la actual. Al confirmar, la cantidad no cambia; solo se retrasa el desbloqueo.
 

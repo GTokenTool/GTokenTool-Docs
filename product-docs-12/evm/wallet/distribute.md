@@ -21,11 +21,11 @@ Drie stappen: tussenwallets maken → geld sturen → voortgang volgen.
 
 Vul in STAP 01 het aantal tussenwallets in en klik op «1 tussenwallet maken» of genereer er meteen het gewenste aantal. De tussenwallets worden lokaal aangemaakt; je hoeft ze niet apart voor te bereiden.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STAP 01: vul het aantal tussenwallets in en maak ze aan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STAP 01: vul het aantal tussenwallets in en maak ze aan</p></figcaption></figure>
 
 Daarna toont de pagina de herstelzin. Controleer dat je die offline hebt opgeslagen, vink «Ik heb de herstelzin opgeslagen» aan en ga verder.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>Sla de herstelzin op nadat de tussenwallets zijn gemaakt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Sla de herstelzin op nadat de tussenwallets zijn gemaakt</p></figcaption></figure>
 
 ### 2. Stuur het geld
 
@@ -37,7 +37,7 @@ Ga naar STAP 02 en vul in:
 
 De pagina toont de gas voor de tussenstappen, de servicekosten, de gas van de bronwallet en het verwachte bedrag dat aankomt.
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STAP 02: vul bronwallet, bedrag en ontvangstadres in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STAP 02: vul bronwallet, bedrag en ontvangstadres in</p></figcaption></figure>
 
 ### 3. Volg de voortgang
 

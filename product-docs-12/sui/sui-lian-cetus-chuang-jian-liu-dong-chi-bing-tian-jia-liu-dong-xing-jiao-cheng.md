@@ -18,7 +18,7 @@ Let op: Cetus kan geen AMM-pools aanmaken, alleen CLMM-pools.
 2. Zet voldoende SUI in je wallet voor de gas.
 3. Zorg voor de twee tokens waaruit het tokenpaar bestaat en controleer of je genoeg saldo hebt voor de beginliquiditeit.
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## Stappen
 
@@ -26,49 +26,49 @@ Let op: Cetus kan geen AMM-pools aanmaken, alleen CLMM-pools.
 
 Open de officiële website van Cetus: [https://app.cetus.zone/](https://app.cetus.zone/) en klik rechtsboven op «Wallet verbinden».
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 Kies de wallet-app die je gebruikt:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 Zodra de verbinding tot stand is, zie je rechtsboven je walletadres. Klik linksboven op **Earn** → **Pools**, of open direct [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Ga naar de pagina om een pool aan te maken
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Kies het tokenpaar
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 Bewerk het tokenpaar: klik op het token dat je wilt wijzigen om een ander token te kiezen; je kunt ook een tokenadres invoeren om te zoeken. In het voorbeeld zijn SUI en GToken (een eigen token) gekozen.
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 Klik na je keuze op continue om verder te gaan:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Kies het stortingsbedrag en zet de tokens in de pool
 
 Geef het stortingsbedrag op; dit deel van de tokens gaat bij het afronden van de aanmaak de pool in:
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 Klik op aanmaken:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 Controleer de poolinstellingen die je zojuist hebt gekozen en klik op de knop als alles klopt:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 Daarna verschijnt de transactiebevestiging van je wallet:
 
@@ -82,11 +82,11 @@ Zodra je de transactie bevestigt, zijn de pool en de liquiditeit aangemaakt:
 
 Ga terug naar de pagina van stap 1, voer het tokenadres in en klik op «Alle pools». De Cetus-frontend heeft meestal ongeveer 3 minuten nodig om een nieuwe pool te tonen:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Je vindt dan de pool die je zojuist hebt aangemaakt:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

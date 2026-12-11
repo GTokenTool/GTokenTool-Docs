@@ -32,13 +32,13 @@ Mở trang quản lý quyền: [https://sol.gtokentool.com/zh-CN/Token/managemen
 
 Kết nối ví và chọn nút mạng **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/en-soltok-auth-connect-modal.png" alt=""><figcaption><p>Kết nối ví và chọn mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Kết nối ví và chọn mainnet</p></figcaption></figure>
 
 ### 2. Nhập địa chỉ token và tải dữ liệu
 
 Điền địa chỉ token vào ô "Địa chỉ token" rồi tải lên. Trang sẽ hiển thị thông tin token (tên, chuẩn token, tổng cung), còn khu "Kiểm soát quyền" bên dưới liệt kê ba mục: từ bỏ quyền đóng băng, từ bỏ quyền mint thêm, từ bỏ quyền cập nhật.
 
-<figure><img src="../../.gitbook/assets/en-soltok-auth-loaded.png" alt=""><figcaption><p>Nhập thông tin token và tải lên</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Nhập thông tin token và tải lên</p></figcaption></figure>
 
 ### 3. Xác định ví có quyền tương ứng hay không
 
@@ -48,7 +48,7 @@ Nếu một quyền hiển thị dưới dạng công tắc bấm được, ngh�
 
 Nếu một quyền hiển thị "Đã từ bỏ", nghĩa là ví đang kết nối không có quyền đó và không thao tác được. Bạn chỉ thao tác được trên quyền mình đang giữ.
 
-<figure><img src="../../.gitbook/assets/en-soltok-auth-revoked.png" alt=""><figcaption><p>Trang hiển thị khi đã từ bỏ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Trang hiển thị khi đã từ bỏ</p></figcaption></figure>
 
 ### 4. Chọn quyền muốn từ bỏ và xác nhận
 

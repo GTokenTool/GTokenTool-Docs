@@ -26,9 +26,9 @@ TP Wallet (oder OKX-Web3-Wallet) öffnen, auf die Chain wechseln, auf der der To
 
 In der Adresszeile von „Entdecken“ die Plattform-Website eingeben: [www.gtokentool.com](https://www.gtokentool.com/). Danach auf „Wallet verbinden“ tippen.
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>GTokenTool-Website öffnen</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>GTokenTool-Website öffnen</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Wallet verbinden</p></figcaption></figure>
 
 ### 3. Token-Modul öffnen
 

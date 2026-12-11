@@ -21,7 +21,7 @@ description: Создание пула ликвидности для токен�
 
 Откройте страницу: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Создание ликвидности"><figcaption><p>Страница создания ликвидности</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Создание ликвидности"><figcaption><p>Страница создания ликвидности</p></figcaption></figure>
 
 ### 2. Подготовьте кошелёк
 
@@ -30,13 +30,13 @@ description: Создание пула ликвидности для токен�
 
 После импорта страница покажет адрес кошелька и баланс TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Подготовка кошелька"><figcaption><p>Подключите кошелёк или импортируйте ключ ниже</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Подготовка кошелька"><figcaption><p>Подключите кошелёк или импортируйте ключ ниже</p></figcaption></figure>
 
 ### 3. Выберите DEX
 
 В блоке «Выбор DEX» убедитесь, что выбран **STON.fi**. Сейчас поддерживается только STON.fi, остальные DEX ещё подключаются.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="Выбор DEX"><figcaption><p>В красной рамке: выберите STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Выбор DEX"><figcaption><p>В красной рамке: выберите STON.fi</p></figcaption></figure>
 
 ### 4. Задайте Token A и Token B
 
@@ -46,7 +46,7 @@ description: Создание пула ликвидности для токен�
 
 Соотношение первого внесения и есть начальная цена пула. Например, 100 TON и 10 000 токенов дают начальную цену 1 TON = 100 токенов.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A и Token B"><figcaption><p>В красной рамке: выберите Token B и укажите количество с обеих сторон</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A и Token B"><figcaption><p>В красной рамке: выберите Token B и укажите количество с обеих сторон</p></figcaption></figure>
 
 ### 5. Проверьте проскальзывание и комиссии
 
@@ -54,13 +54,13 @@ description: Создание пула ликвидности для токен�
 * **Плата за услугу**: 2 TON за операцию с кошельком плюс газ в сети;
 * убедитесь, что на кошельке достаточно TON и Jetton.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Проскальзывание и комиссии"><figcaption><p>В красной рамке: проскальзывание; ниже — описание платы за услугу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Проскальзывание и комиссии"><figcaption><p>В красной рамке: проскальзывание; ниже — описание платы за услугу</p></figcaption></figure>
 
 ### 6. Создайте ликвидность
 
 Нажмите «Создать ликвидность» и подтвердите транзакцию в кошельке. После подтверждения в сети пул появится в STON.fi, а LP поступит на ваш кошелёк.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Кнопка создания ликвидности"><figcaption><p>В красной рамке: кнопка «Создать ликвидность» становится активной после подключения кошелька и заполнения данных</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Кнопка создания ликвидности"><figcaption><p>В красной рамке: кнопка «Создать ликвидность» становится активной после подключения кошелька и заполнения данных</p></figcaption></figure>
 
 ## Результат и важные замечания
 

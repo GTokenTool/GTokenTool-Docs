@@ -23,13 +23,13 @@ Entra en `https://www.gtokentool.com/FourSell?chainId=56` y comprueba que la red
 
 Esta página no requiere conectar monedero: los monederos se añaden importando claves privadas o generándolos.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Página de venta en un clic: confirma BNB Chain arriba a la derecha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Página de venta en un clic: confirma BNB Chain arriba a la derecha</p></figcaption></figure>
 
 ### 2. Introduce el token y elige SWAP(V2)
 
 Pega el contrato del token y confirma que el nombre, el símbolo y los decimales que aparecen son correctos; luego pulsa **SWAP(V2)** en «Selección de DEX».
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>Elige SWAP(V2) e introduce el token y la moneda del pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>Elige SWAP(V2) e introduce el token y la moneda del pool</p></figcaption></figure>
 
 ### 3. Elige la moneda del pool
 
@@ -50,7 +50,7 @@ Pulsa «Generar monederos» o «Importar monederos»:
 
 Deja al menos 0,001 BNB de gas en cada monedero.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Gestión de monederos: importa claves privadas o genera monederos nuevos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Gestión de monederos: importa claves privadas o genera monederos nuevos</p></figcaption></figure>
 
 ### 6. Rellena la cantidad a vender fila por fila
 
@@ -60,7 +60,7 @@ En la columna «Cantidad a vender (símbolo)» escribe la cantidad de cada moned
 * Para venderlo todo, pulsa «Máx.» en esa fila;
 * Hay que rellenar todas las filas; si dejas una vacía, la página te dirá cuál falta.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Tres monederos con su cantidad y la comisión escalonada sumada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Tres monederos con su cantidad y la comisión escalonada sumada</p></figcaption></figure>
 
 ### 7. Pulsa «Vender en un clic»
 
@@ -68,7 +68,7 @@ La página ejecuta **cotización → nonces → simulación del paquete → firm
 
 Si todo va bien, el «Estado» muestra **En cadena** y debajo aparecen la aprobación y la venta de cada monedero y la comisión que paga el primero; puedes abrir cada hash en el «Explorador de bloques».
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Venta completada: aprobación, venta y comisión empaquetadas en cadena</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Venta completada: aprobación, venta y comisión empaquetadas en cadena</p></figcaption></figure>
 
 ## Resultado y avisos
 

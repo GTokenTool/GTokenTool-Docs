@@ -23,19 +23,19 @@ Abre [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.com/send?tab
 
 No hace falta conectar monedero; basta con indicar la cantidad.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Generador de monederos"><figcaption><p>Entrada al generador de monederos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Generador de monederos"><figcaption><p>Entrada al generador de monederos</p></figcaption></figure>
 
 ### 2. Indica la cantidad
 
 En «Cantidad» escribe cuántos monederos quieres. No hay límite de 500; cuanto mayor, más tarda.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Indicar la cantidad"><figcaption><p>Escribe la cantidad en el campo (recuadro)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Indicar la cantidad"><figcaption><p>Escribe la cantidad en el campo (recuadro)</p></figcaption></figure>
 
 ### 3. Pulsa generar
 
 Al pulsar «Generar monederos» aparece «Generando x / total» y una barra de progreso; la tabla se actualiza cada 25. Puedes pulsar «Detener» en cualquier momento y los ya generados se conservan.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Progreso"><figcaption><p>Recuadro: progreso y botón «Detener»; abajo, los monederos generados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Progreso"><figcaption><p>Recuadro: progreso y botón «Detener»; abajo, los monederos generados</p></figcaption></figure>
 
 Al terminar, la tabla lista la dirección y la clave privada (frase semilla) de cada monedero; el siguiente paso es exportar a Excel.
 
@@ -45,7 +45,7 @@ Pulsa «Exportar Excel» para exportar todos los monederos generados. El archivo
 
 Si vas a generar otra tanda, exporta antes esta; la nueva sustituye la tabla, no acumula.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Exportar Excel"><figcaption><p>Recuadro: al terminar, pulsa «Exportar Excel»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Exportar Excel"><figcaption><p>Recuadro: al terminar, pulsa «Exportar Excel»</p></figcaption></figure>
 
 ## Resultado y avisos
 

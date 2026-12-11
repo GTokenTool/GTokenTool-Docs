@@ -20,7 +20,7 @@ Migrasi aset dompet memindahkan token dan koin utama dari dompet lama ke alamat 
 
 Isi satu private key per baris di "Private key dompet sumber"; isi alamat dompet baru di "Alamat tujuan". Alamat yang disalin dari halaman penarikan Binance tanpa `0x` juga bisa ditempel langsung.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-form.png" alt=""><figcaption><p>Isi private key dompet sumber dan alamat tujuan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Isi private key dompet sumber dan alamat tujuan</p></figcaption></figure>
 
 ### 2. Aktifkan pembayaran gas pihak ketiga jika perlu
 
@@ -35,7 +35,7 @@ Jika dompet sumber hanya berisi token tanpa koin utama untuk gas, aktifkan "Domp
 
 Klik "Pindai aset"; halaman mencantumkan token, saldo, desimal, dan biaya layanan.
 
-<figure><img src="../../.gitbook/assets/wallet-migrate-scan.png" alt=""><figcaption><p>Periksa daftar aset setelah pemindaian</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Periksa daftar aset setelah pemindaian</p></figcaption></figure>
 
 ### 4. Periksa daftar dan migrasi
 

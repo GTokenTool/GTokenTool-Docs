@@ -31,7 +31,7 @@ Abre [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](https
 
 Confirma que estás en la pestaña «importar varios monederos»; el título sigue siendo «Cerrar cuentas - recuperar Solana» y el subtítulo habla de cerrar cuentas inactivas y recuperar alquiler.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Lote"><figcaption><p>Importar varios: comisión, importar y cerrar cuentas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Lote"><figcaption><p>Importar varios: comisión, importar y cerrar cuentas</p></figcaption></figure>
 
 También puedes cambiar de pestaña desde [Recuperar alquiler](rent-withdrawal.md).
 
@@ -39,7 +39,7 @@ También puedes cambiar de pestaña desde [Recuperar alquiler](rent-withdrawal.m
 
 Pulsa «Importar monedero» y elige «Asistente local» o «Importación manual». En manual, pega claves por línea o sube un archivo; se deduplican; puedes marcar «guardar también en el asistente local».
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Importar"><figcaption><p>Importar monederos (una clave por línea)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Importar"><figcaption><p>Importar monederos (una clave por línea)</p></figcaption></figure>
 
 {% hint style="warning" %}
 La clave solo se firma en local. Tras usar funciones con claves, cambia de monedero; no descuides la seguridad.
@@ -61,7 +61,7 @@ En «Dirección de destino» puedes mandar el SOL recuperado a una dirección; s
 
 Revisa el resumen (cuentas totales, SOL a cobrar, seleccionadas) y pulsa «Recuperar»; firma. Al terminar, «Refrescar monederos» para ver el estado.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Lista"><figcaption><p>Lista: dirección, cuentas, SOL a cobrar y estado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Lista"><figcaption><p>Lista: dirección, cuentas, SOL a cobrar y estado</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Cerrar cuentas no vacías quema tokens/NFT y es irreversible.

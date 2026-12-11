@@ -23,7 +23,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfe
 
 Le portefeuille payeur peut être fourni via « Portefeuille » ou « Clé privée ». Après connexion ou import, cliquez sur « Actualiser ».
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Source de paiement"><figcaption><p>Source de paiement : portefeuille ou clé privée ; à droite, le chemin du transfert</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Source de paiement"><figcaption><p>Source de paiement : portefeuille ou clé privée ; à droite, le chemin du transfert</p></figcaption></figure>
 
 ### 2. Renseigner le montant, le nombre de transferts et l’adresse de réception finale
 
@@ -33,13 +33,13 @@ Le portefeuille payeur peut être fourni via « Portefeuille » ou « Clé priv�
 
 En dessous s’affichent le GAS estimé consommé, les frais de service estimés et le montant estimé reçu. Vérifiez que le montant reçu estimé est suffisant (un montant trop faible peut faire échouer l’opération).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Paramètres du transfert"><figcaption><p>Montant, portefeuille de réception final et nombre de transferts</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Paramètres du transfert"><figcaption><p>Montant, portefeuille de réception final et nombre de transferts</p></figcaption></figure>
 
 ### 3. Régler le pourboire Jito et le retour arrière de transaction (facultatif)
 
 Le pourboire peut être réglé sur 0.0001 (par défaut), 0.0003 (rapide), 0.0008 (très rapide) ou une valeur personnalisée. Le « Retour arrière de transaction » est désactivé par défaut ; activé, il évite de payer le gas en cas d’échec mais exige un pourboire Jito plus élevé (la page indique environ 0.0008 SOL ou plus en pratique) : il est généralement conseillé de le laisser désactivé.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Paramètres avancés"><figcaption><p>Retour arrière de transaction et pourboire</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Paramètres avancés"><figcaption><p>Retour arrière de transaction et pourboire</p></figcaption></figure>
 
 ### 4. Générer les portefeuilles relais et sauvegarder impérativement la phrase de récupération
 
@@ -49,15 +49,15 @@ Cliquez sur « Générer les portefeuilles relais ». L’outil construit le che
 Téléchargez ou sauvegardez hors ligne la phrase de récupération des portefeuilles relais dès leur génération. Elle équivaut à une clé privée. Si vous poursuivez le transfert sans l’avoir sauvegardée, une interruption peut laisser les fonds bloqués sur les adresses relais, difficiles à récupérer. Vous pouvez aussi utiliser « Vous avez déjà une phrase de récupération ? Restaurer la tâche » pour reprendre après une interruption.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Génération des portefeuilles relais"><figcaption><p>Générer les portefeuilles relais ; « Restaurer la tâche » permet de reprendre un transfert interrompu</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Génération des portefeuilles relais"><figcaption><p>Générer les portefeuilles relais ; « Restaurer la tâche » permet de reprendre un transfert interrompu</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Restauration d'une tâche interrompue"><figcaption><p>Restaurer une tâche interrompue : collez les 12/24 mots</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Restauration d'une tâche interrompue"><figcaption><p>Restaurer une tâche interrompue : collez les 12/24 mots</p></figcaption></figure>
 
 ### 5. Vérifier le chemin et lancer le transfert
 
 Aperçu du chemin : point de départ → N adresses relais → destination. Vérifiez une dernière fois que la phrase de récupération est sauvegardée et que l’adresse de réception est correcte, puis lancez le transfert et signez dans le portefeuille. Ligne de frais : **0.0001 SOL / adresse**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Chemin du transfert et estimation des frais"><figcaption><p>Chemin du transfert et estimation des frais</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Chemin du transfert et estimation des frais"><figcaption><p>Chemin du transfert et estimation des frais</p></figcaption></figure>
 
 {% hint style="info" %}
 Cet outil fonctionne en local. Sauvegardez hors ligne la phrase de récupération des relais ; la plateforme ne la conserve pas pour vous.

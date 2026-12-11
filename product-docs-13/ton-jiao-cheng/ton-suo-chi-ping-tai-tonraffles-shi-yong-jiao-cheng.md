@@ -10,13 +10,13 @@ description: "Ton Raffles TON ब्लॉकचेन पर Grow Community इ
 
 Tonraffles की आधिकारिक वेबसाइट खोलें: [https://tonraffles.app/lock](https://tonraffles.app/lock) और ऊपर दाईं ओर `Connect Wallet` पर क्लिक करके वॉलेट कनेक्ट करें।
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 वॉलेट चुनने का पेज खुलेगा; अगर Tonkeeper इंस्टॉल है तो Tonkeeper चुनें। किसी दूसरे वॉलेट का प्लगइन इंस्टॉल है तो वही चुनें।
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 वॉलेट कनेक्ट होने के बाद ऊपर दाईं ओर आपका वॉलेट पता दिखने लगेगा।
 
@@ -26,11 +26,11 @@ Tonraffles की आधिकारिक वेबसाइट खोलें
 
 पेज के बीच में `Add lock` पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. पूल लॉक/टोकन लॉक की जानकारी भरें
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** जिस कॉन्ट्रैक्ट को लॉक करना है उसका पता।
 

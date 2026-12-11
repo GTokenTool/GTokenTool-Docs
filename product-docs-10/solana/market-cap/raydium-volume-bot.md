@@ -28,9 +28,9 @@ Raydium girişini açın: [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex
 
 Sol menünün Raydium olduğunu, sağ sütunda "Bu modül · Raydium özel alanı" yazdığını ve "DEX seçimi"nin varsayılan olarak Raydium AMM olduğunu doğrulayın. Sağ üst köşedeki **Connect** düğmesine tıklayın; ağın **Solana Mainnet**, dilin Türkçe olduğunu doğrulayın. Bu sayfadaki ekran görüntüleri cüzdan bağlı değilken alınmış boş durumu gösterir.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Raydium girişinden piyasa değeri yönetimine giriş, varsayılan DEX Raydium AMM"><figcaption><p>Raydium girişinde sayfa başlığı yine piyasa değeri yönetimidir, varsayılan DEX Raydium AMM’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Raydium girişinden piyasa değeri yönetimine giriş, varsayılan DEX Raydium AMM"><figcaption><p>Raydium girişinde sayfa başlığı yine piyasa değeri yönetimidir, varsayılan DEX Raydium AMM’dir</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Token çifti, DEX seçimi varsayılan olarak Raydium AMM"><figcaption><p>Jup girişiyle aynı token çifti alanı; yalnızca varsayılan DEX Raydium AMM’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Token çifti, DEX seçimi varsayılan olarak Raydium AMM"><figcaption><p>Jup girişiyle aynı token çifti alanı; yalnızca varsayılan DEX Raydium AMM’dir</p></figcaption></figure>
 
 Sayfada RaydiumV2, RaydiumV3 veya ayrı bir "Havuz türü" kontrolü yok. Raydium ailesinde havuz değiştirmek istiyorsanız "DEX seçimi"nden Raydium AMM, Raydium CPMM veya Raydium CLMM’i seçin. 11 maddelik tam liste ve sayfa içi açıklamadaki "Raydium Auto" ile açılır menünün uyuşmaması konusu için [Piyasa değeri yönetim botu rehberi](jup-volume-bot.md) sayfasına bakın.
 
@@ -42,7 +42,7 @@ Ana rehberle aynıdır: "Token çifti" bölümünde hedef tokeni ve temel tokeni
 
 "Çalışma günlüğü" bölümündeki düğmeler de "Başlat", "Durdur", "Günlüğü temizle" ve "Likidite havuzunu sorgula" şeklindedir; sağ tarafta "Ücret: 0.001 SOL" görünür. "Başlat"a tıkladıktan sonra sayfayı açık tutun, bitirmek istediğinizde "Durdur"a tıklayın. Bu sayfada işlem sonucu ekran görüntüsü yok; "Likidite havuzunu sorgula" veya "Tümünü sat" da tıklanmadı.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>Raydium girişindeki çalışma günlüğü Jup girişiyle aynıdır, ücret 0.001 SOL’dir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Çalışma günlüğü: başlat, durdur, ücret 0.001 SOL"><figcaption><p>Raydium girişindeki çalışma günlüğü Jup girişiyle aynıdır, ücret 0.001 SOL’dir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

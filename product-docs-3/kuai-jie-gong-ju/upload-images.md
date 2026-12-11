@@ -15,13 +15,13 @@ description: "Unggah gambar massal: unggah beberapa gambar sekaligus dan dapatka
 
 Buka [Unggah gambar massal](https://gtokentool.com/tool/upload?chainId=56), klik unggah dan pilih gambar lokal; format gambar umum didukung.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>Alat unggah gambar massal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>Alat unggah gambar massal</p></figcaption></figure>
 
 ### 2. Unggah dan salin tautan
 
 Setelah unggahan selesai, halaman mengembalikan tautan yang bisa langsung ditulis ke kontrak; salin satu per satu.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Salin tautan gambar setelah unggahan selesai</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Salin tautan gambar setelah unggahan selesai</p></figcaption></figure>
 
 ## Hasil dan catatan
 

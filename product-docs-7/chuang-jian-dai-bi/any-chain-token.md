@@ -27,14 +27,14 @@ description: "إنشاء عملة على أي سلسلة EVM: تنشر المح�
 
 افتح [token.gtokentool.com](https://token.gtokentool.com/)، اضغط «ربط المحفظة» أعلى اليمين، وبدّل في المحفظة إلى الشبكة الهدف. يعرض «الشبكة الحالية» أعلى الصفحة شبكة المحفظة.
 
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>بعد الربط يظهر العنوان أعلى الصفحة، وFEE والشبكة فوق منطقة الإنشاء</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>بعد الربط يظهر العنوان أعلى الصفحة، وFEE والشبكة فوق منطقة الإنشاء</p></figcaption></figure>
 
 ### 2. اختر نوع العملة
 
 - **عملة قياسية**: الاسم والرمز والفواصل والعرض والمالك فقط، عقد نظيف.
 - **عملة برسوم فقط**: تضيف ضريبة تسويق وضريبة حرق ومحفظة تسويق.
 
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>اختيار «عملة برسوم فقط» يظهر ضريبة التسويق والحرق ومحفظة التسويق</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>اختيار «عملة برسوم فقط» يظهر ضريبة التسويق والحرق ومحفظة التسويق</p></figcaption></figure>
 
 ### 3. املأ بيانات العملة
 
@@ -42,13 +42,13 @@ description: "إنشاء عملة على أي سلسلة EVM: تنشر المح�
 
 «معطيات فتح الكود» مطوية افتراضيًا؛ افتحها إن أردت ضبطها.
 
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>املأ الاسم والرمز والفواصل والعرض وعنوان المدير</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>املأ الاسم والرمز والفواصل والعرض وعنوان المدير</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 تعرض منطقة FEE رسوم العملية، والغاز منفصل. راجع ثم اضغط «إنشاء العملة»، وتأكد الشبكة والمبلغ في نافذة المحفظة ثم أكد.
 
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>بعد النشر يمكن التنازل عن ملكية العقد من «أدوات العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>بعد النشر يمكن التنازل عن ملكية العقد من «أدوات العملة»</p></figcaption></figure>
 
 ## بعد النشر
 

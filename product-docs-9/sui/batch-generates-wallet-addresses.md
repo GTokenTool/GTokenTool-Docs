@@ -25,13 +25,13 @@ Die Erzeugung läuft komplett im Browser, ohne Server und ohne Gebühr.
 
 Öffne: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Seite zum Erstellen von Wallets"><figcaption><p>Wallets im Batch erstellen: Anzahl eingeben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Seite zum Erstellen von Wallets"><figcaption><p>Wallets im Batch erstellen: Anzahl eingeben</p></figcaption></figure>
 
 ### 2. Anzahl eingeben und Wallets erzeugen
 
 Trage die gewünschte Anzahl ein und klicke auf „Wallets erzeugen“. Der Browser generiert Adressen und Schlüssel lokal und zeigt sie in der Tabelle darunter an.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Erzeugte Wallets"><figcaption><p>Wallets erzeugen: Liste mit Adressen und Schlüsseln</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Erzeugte Wallets"><figcaption><p>Wallets erzeugen: Liste mit Adressen und Schlüsseln</p></figcaption></figure>
 
 ### 3. Excel exportieren und sichern
 

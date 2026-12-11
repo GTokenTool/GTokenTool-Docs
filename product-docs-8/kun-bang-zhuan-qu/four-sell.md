@@ -21,7 +21,7 @@ Rendez-vous sur `https://www.gtokentool.com/FourSell?chainId=56` et vérifiez qu
 
 Cette page **ne demande pas de connecter un portefeuille** : les portefeuilles sont ajoutés ensuite par import de clé privée ou par génération directe, et les clés privées restent en local.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Page de vente en un clic : vérifier BNB Chain en haut à droite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Page de vente en un clic : vérifier BNB Chain en haut à droite</p></figcaption></figure>
 
 ### 2. Saisir l’adresse du token et choisir FOUR.MEME
 
@@ -31,7 +31,7 @@ Dans « Choix du DEX », cliquez ensuite sur **FOUR.MEME**. La page vérifie si 
 
 Si le message « Ce token a déjà été diplômé de FOUR.MEME » apparaît, le marché interne est fermé : choisissez **SWAP(V2)** ou **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-01.png" alt=""><figcaption><p>Saisir l’adresse du token, choisir FOUR.MEME et vérifier que le pool est utilisable</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-01.png" alt=""><figcaption><p>Saisir l’adresse du token, choisir FOUR.MEME et vérifier que le pool est utilisable</p></figcaption></figure>
 
 ### 3. Régler le slippage
 
@@ -48,7 +48,7 @@ Cliquez sur « Générer un portefeuille » ou « Importer un portefeuille » po
 
 Une fois l’import terminé, fermez la fenêtre : les portefeuilles apparaissent dans le tableau en dessous. Chaque portefeuille doit conserver un peu de BNB pour le gas, au minimum 0,001 BNB.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-02.png" alt=""><figcaption><p>Gestion des portefeuilles : importer une clé privée ou générer directement un nouveau portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-02.png" alt=""><figcaption><p>Gestion des portefeuilles : importer une clé privée ou générer directement un nouveau portefeuille</p></figcaption></figure>
 
 ### 5. Saisir la quantité à vendre ligne par ligne
 
@@ -60,7 +60,7 @@ Dans la colonne « Quantité à vendre (symbole) » du tableau, saisissez la qua
 
 Le « Total des ventes » au-dessus du tableau récapitule les quantités de tous les portefeuilles : vérifiez que le total est correct.
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-03.png" alt=""><figcaption><p>Trois portefeuilles avec leur quantité de vente ; les frais de service sont totalisés par palier</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-03.png" alt=""><figcaption><p>Trois portefeuilles avec leur quantité de vente ; les frais de service sont totalisés par palier</p></figcaption></figure>
 
 ### 6. Cliquer sur « Vente en un clic »
 
@@ -74,7 +74,7 @@ Après avoir cliqué sur « Vente en un clic », la page exécute dans l’ordre
 
 En cas de succès, le « Statut » passe à **On-chain** et la page liste chaque transaction du lot (approbation et vente de chaque portefeuille, ainsi que les frais de service payés par le premier portefeuille) ; chaque hash est consultable via « Explorateur de blocs ».
 
-<figure><img src="../.gitbook/assets/kunbang-four-sell-04.png" alt=""><figcaption><p>Vente réussie : approbations, ventes et frais de service sont inclus on-chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-sell-04.png" alt=""><figcaption><p>Vente réussie : approbations, ventes et frais de service sont inclus on-chain</p></figcaption></figure>
 
 ## Résultat et points importants
 

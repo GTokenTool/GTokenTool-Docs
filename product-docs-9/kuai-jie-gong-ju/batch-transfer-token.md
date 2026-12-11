@@ -19,19 +19,19 @@ Das Tool ist für Entwickler und Projektteams gedacht, die Token regelmäßig in
 
 Öffne [Batch-Airdrop](https://gtokentool.com/sendertoken?chainId=56), verbinde deine Wallet und prüfe das Netzwerk.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk prüfen</p></figcaption></figure>
 
 ### 2. Empfänger und Liste eintragen
 
 Bleibt die Token-Adresse leer, versendest du die native Währung; bei einer ERC-20-Adresse wird einmal die Gesamtsumme freigegeben. Adressen und Beträge lädst du als CSV/TXT hoch oder fügst sie direkt ein, eine Zeile pro Eintrag.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Adressen und Beträge eintragen, rechts steht die Zahl der gültigen Zeilen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Adressen und Beträge eintragen, rechts steht die Zahl der gültigen Zeilen</p></figcaption></figure>
 
 ### 3. Servicegebühr prüfen und senden
 
 Ab 200 Adressen wird automatisch in Batches aufgeteilt, die Gebühr fällt pro Batch an. Betrag prüfen, senden und jeden Batch in der Wallet bestätigen.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Servicegebühr prüfen und senden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Servicegebühr prüfen und senden</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

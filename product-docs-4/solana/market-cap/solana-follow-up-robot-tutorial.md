@@ -23,7 +23,7 @@ Abre [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokento
 
 Pulsa **Connect** arriba a la derecha y confirma que la red es **Solana Mainnet**.
 
-<figure><img src="../../.gitbook/assets/followupsell-enter.png" alt="Página del bot"><figcaption><p>Entra y conecta; confirma Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-enter.png" alt="Página del bot"><figcaption><p>Entra y conecta; confirma Solana Mainnet</p></figcaption></figure>
 
 ### 2. Elige el modo y añade tokens
 
@@ -31,11 +31,11 @@ En «Tokens vigilados» elige el modo. Por defecto está «muchos a muchos»: el
 
 Si no hay tokens, la lista avisa: «Aún no hay tokens. Añade una dirección para crear la primera tarea».
 
-<figure><img src="../../.gitbook/assets/a2-followupsell-token-list-empty.png" alt="Lista vacía"><figcaption><p>Elige «uno a muchos» o «muchos a muchos» y añade tokens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-watch-targets.png" alt="Lista vacía"><figcaption><p>Elige «uno a muchos» o «muchos a muchos» y añade tokens</p></figcaption></figure>
 
 Pulsa «+ Añadir token» y rellena «Introduce la dirección del token, una por línea». Abajo se muestra el número de direcciones sin duplicados. Puedes «Vaciar» y volver a escribir, o «Aceptar».
 
-<figure><img src="../../.gitbook/assets/a3-add-token-modal.png" alt="Añadir tokens"><figcaption><p>Una dirección por línea; confirma para añadir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-add-token-monitor.png" alt="Añadir tokens"><figcaption><p>Una dirección por línea; confirma para añadir</p></figcaption></figure>
 
 ### 3. Configura las reglas de venta
 
@@ -43,13 +43,13 @@ La ruta de liquidez es RAYDIUM CLMM, marcada como «compatible ahora»; la moned
 
 «Filtrar por tamaño de compra» y «Liquidar y seguir» son opcionales. Al activar el filtro puedes rellenar «USDC mínimo» y «tokens mínimo»; vacío significa sin límite. Al activar «Liquidar y seguir» indicas un «umbral USDC»: al alcanzarlo se vende toda la posición una vez y se sigue con las compras posteriores. Sin filtro se vigila cada compra capturada.
 
-<figure><img src="../../.gitbook/assets/a4-followupsell-sell-rules.png" alt="Reglas de venta"><figcaption><p>Ruta RAYDIUM CLMM, moneda base USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-sell-rules.png" alt="Reglas de venta"><figcaption><p>Ruta RAYDIUM CLMM, moneda base USDC</p></figcaption></figure>
 
 ### 4. Notificación de Telegram (opcional)
 
 «Notificaciones e infraestructura» es opcional; sin rellenarlo se monitorea igual. La página tiene la notificación activada por defecto. Pega el ID del grupo en «ID del grupo». Cómo obtenerlo e invitar al bot: [Configurar avisos de seguimiento](set-up-follow-up-selling-broadcasts-tutorial.md).
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Telegram"><figcaption><p>Activa la notificación y pega el ID</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Telegram"><figcaption><p>Activa la notificación y pega el ID</p></figcaption></figure>
 
 ### 5. Importa los monederos de ejecución
 
@@ -59,7 +59,7 @@ Conviene pulsar «Refrescar monederos» antes de usar para ver los saldos actual
 
 En «uno a muchos», un monedero vigila todos los tokens. En «muchos a muchos», el monedero 1 corresponde al token 1; las preguntas frecuentes piden que el número de monederos marcados coincida con el de tokens, y la ayuda indica que no puede superarlo.
 
-<figure><img src="../../.gitbook/assets/a6-followupsell-wallets-empty.png" alt="Monederos vacíos"><figcaption><p>Importa los monederos; si no hay, la lista está vacía</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-wallets-empty.png" alt="Monederos vacíos"><figcaption><p>Importa los monederos; si no hay, la lista está vacía</p></figcaption></figure>
 
 ### 6. Revisa la comprobación e inicia
 
@@ -67,13 +67,13 @@ En «Iniciar monitoreo» mira «Comprobación previa». Si no está listo avisa 
 
 Sin tokens y monederos preparados, el botón no se activa.
 
-<figure><img src="../../.gitbook/assets/a7-followupsell-start-buttons.png" alt="Comprobación e inicio"><figcaption><p>Revisa y pulsa «Iniciar tokens no vigilados»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-start.png" alt="Comprobación e inicio"><figcaption><p>Revisa y pulsa «Iniciar tokens no vigilados»</p></figcaption></figure>
 
 ### 7. Mantén la página abierta y consulta el registro
 
 Tras iniciar, deja la página abierta. El registro vacío indica: «Aún no hay eventos. Al iniciar, aquí aparecerán las compras capturadas, los resultados y los enlaces». «Vaciar registro» borra. Abajo se indica «comisión de venta · 5 %» y «sesión local · sin custodia».
 
-<figure><img src="../../.gitbook/assets/a8-followupsell-logs-empty.png" alt="Registro vacío"><figcaption><p>Registro; abajo, 5 % de comisión y sesión local</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-log.png" alt="Registro vacío"><figcaption><p>Registro; abajo, 5 % de comisión y sesión local</p></figcaption></figure>
 
 Si activaste los avisos de Telegram, el grupo también recibe las ventas. La imagen solo muestra el formato.
 

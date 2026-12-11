@@ -26,7 +26,7 @@ Ouvrez la page : [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateW
 
 En haut à droite, vérifiez que le sélecteur de langue affiche « Chinois » et que le réseau est **Solana Mainnet**. La page rappelle que la génération des portefeuilles se fait entièrement sur votre ordinateur.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Formulaire de génération de portefeuilles par lots"><figcaption><p>Générer des adresses de portefeuille SOL par lots (quantité / générer / exporter en Excel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Formulaire de génération de portefeuilles par lots"><figcaption><p>Générer des adresses de portefeuille SOL par lots (quantité / générer / exporter en Excel)</p></figcaption></figure>
 
 ### 2. Saisir la quantité et générer
 

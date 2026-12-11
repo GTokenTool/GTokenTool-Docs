@@ -26,17 +26,17 @@ Buka halaman update token: [https://sol.gtokentool.com/zh-CN/Token/management/ac
 
 Hubungkan dompet dan pilih node jaringan **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Hubungkan dompet dan pilih mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pilih mainnet</p></figcaption></figure>
 
 ### 2. Masukkan token, pastikan otoritas update
 
 Masukkan alamat token; halaman memuat dan menampilkan info token saat ini.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Masukkan token untuk memuat info</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Masukkan token untuk memuat info</p></figcaption></figure>
 
 Jika dompet saat ini tidak punya otoritas update, halaman menampilkan bahwa perubahan tidak bisa dilakukan. Beralihlah ke dompet yang memegang otoritas update; jika otoritas update sudah dilepas, info token tidak bisa diubah lagi.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Tampilan tanpa otoritas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Tampilan tanpa otoritas</p></figcaption></figure>
 
 ### 3. Isi data token baru
 

@@ -21,19 +21,19 @@ Abre: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
 Pulsa «Pools» y conecta el monedero.
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>Abre la página Pools</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Abre la página Pools</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>Conecta el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>Conecta el monedero</p></figcaption></figure>
 
 ### 2. Elige el pool V2
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>Elige V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>Elige V2</p></figcaption></figure>
 
 ### 3. Crea el pool o añade liquidez V2
 
 Al abrir V2 verás la liquidez añadida; si no hay, aparece «No se encontró liquidez».
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>Crear el par o añadir liquidez V2</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Crear el par o añadir liquidez V2</p></figcaption></figure>
 
 * **Crear par**: crea un par nuevo; elige esta opción la primera vez.
 * **Importar pool**: importa un pool existente.
@@ -43,11 +43,11 @@ Al abrir V2 verás la liquidez añadida; si no hay, aparece «No se encontró li
 
 Busca el token por la dirección del contrato y emparéjalo con ETH (u otra moneda base).
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>Elige el token por la dirección del contrato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>Elige el token por la dirección del contrato</p></figcaption></figure>
 
 Introduce las cantidades de ambos lados. La proporción define el precio inicial.
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>Introduce las cantidades de ambos lados</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>Introduce las cantidades de ambos lados</p></figcaption></figure>
 
 ### 5. Autoriza y confirma
 

@@ -18,7 +18,7 @@ Die Vanity-Wallet erzeugt Schlüssel, leitet Adressen ab und vergleicht so lange
 
 Seite öffnen und unter „Endung“ die gewünschten Zeichen eintragen; für einen Anfang gibt es das Feld „Anfang (optional)“ – jeweils ohne `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Anfang / Endung eintragen und die Suche starten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Anfang / Endung eintragen und die Suche starten</p></figcaption></figure>
 
 ### 2. Suche starten
 
@@ -28,7 +28,7 @@ Auf `Suche starten` klicken: Der Browser erzeugt lokal einen Schlüssel nach dem
 
 Sobald eine Adresse mit Anfang bzw. Endung passt, stoppt die Suche und die Seite zeigt Adresse und Schlüssel. `Schlüssel kopieren` oder `Backup herunterladen` – und sofort offline sichern.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Nach einem Treffer: Adresse und Schlüssel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Nach einem Treffer: Adresse und Schlüssel</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

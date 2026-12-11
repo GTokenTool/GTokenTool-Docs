@@ -26,13 +26,13 @@ description: إرسال وحدات LP إلى عنوان القبّارة الس�
 * **العمل بالمحفظة**: استخدام المحفظة المرتبطة، وتوقيع واحد لكل خطوة؛
 * **العمل بالمفتاح الخاص**: استيراد المفتاح الخاص أو العبارة الاستردادية والتوقيع محليًا.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="حرق السيولة"><figcaption><p>صفحة حرق السيولة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="حرق السيولة"><figcaption><p>صفحة حرق السيولة</p></figcaption></figure>
 
 ### 2. اعثر على مركز LP واختره
 
 بعد ربط المحفظة أو استيرادها اضغط «تحديث»، لتسرد الصفحة في «سيولتي» المجمعات التي يحتفظ بها العنوان ورصيد LP ونسبته. تحقق من المجمع ثم اضغط «اختيار».
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="مراكز LP"><figcaption><p>المربع الأحمر: اختر مركز LP المراد حرقه</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="مراكز LP"><figcaption><p>المربع الأحمر: اختر مركز LP المراد حرقه</p></figcaption></figure>
 
 ### 3. أدخل كمية الحرق وأكد عدم الرجعة
 

@@ -26,13 +26,13 @@ Diese Anleitung zeigt, wie du bei Cetus in einen bestehenden Pool Liquidität ei
 
 Gib die Token-Adresse ein und klicke auf „Alle Pools“:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Du siehst die Pool-Daten; klicke darauf, um die Detailseite zu öffnen:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Du siehst die Pool-Daten; klicke darauf, um die Detailseite zu öffnen:
 
 Die Standard-Slippage passt meist. Wähle die Menge, klicke auf Liquidität hinzufügen und bestätige die Transaktion in der Wallet.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

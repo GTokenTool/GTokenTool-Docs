@@ -14,27 +14,27 @@ description: "Site officiel de G TOKEN : https://www.gtokentool.com"
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Rendez-vous sur la chaîne Core pour vérifier et publier votre code source.
 
 #### Renseignez votre contrat comme indiqué ci-dessous et sélectionnez les paramètres de la capture.
 
-<figure><img src="../.gitbook/assets/image (153).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-source-settings.png" alt=""><figcaption></figcaption></figure>
 
 #### Copiez le code source du panneau des paramètres open source ainsi que les paramètres du constructeur dans le champ du code source. Si vous ne voulez pas de publicité dans le code du contrat, supprimez simplement l’URL de la plateforme tout en haut.
 
 #### Remarque : sur cette plateforme, aucun paramètre de constructeur n’est nécessaire pour publier le code source ; si l’explorateur de blocs en a généré automatiquement, videz le champ.
 
-<figure><img src="../.gitbook/assets/image (200).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-contract-code.png" alt=""><figcaption></figcaption></figure>
 
 #### `Sélectionnez « yes » pour Optimization afin d’activer l’optimisation.`
 
-<figure><img src="../.gitbook/assets/image (161).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-optimizer.png" alt=""><figcaption></figcaption></figure>
 
 #### Une fois les paramètres définis, cliquez sur `Verify and Publish` en bas de page pour finaliser la publication.
 
-<figure><img src="../.gitbook/assets/image (182).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-core-verify-publish.png" alt=""><figcaption></figcaption></figure>
 
 ### Rejoindre GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

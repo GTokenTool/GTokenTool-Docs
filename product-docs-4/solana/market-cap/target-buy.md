@@ -22,7 +22,7 @@ Abre [https://sol.gtokentool.com/zh-CN/market/buyToDesignatedAddress](https://so
 
 Pulsa **Connect** y confirma **Solana Mainnet**. Las capturas están vacías.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Compra dirigida"><figcaption><p>Entra; conecta y confirma Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Compra dirigida"><figcaption><p>Entra; conecta y confirma Solana Mainnet</p></figcaption></figure>
 
 ### 2. Indica el token, la moneda de pago y el DEX
 
@@ -34,9 +34,9 @@ Moneda de pago: SOL nativo (por defecto), USDC o USDT.
 
 La ayuda indica que el slippage es fijo del 10 % (1000 bps); esta página no tiene campo para cambiarlo.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Pago y DEX"><figcaption><p>Pago SOL; DEX Raydium CLMM. Primera parte del menú</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Pago y DEX"><figcaption><p>Pago SOL; DEX Raydium CLMM. Primera parte del menú</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="DEX 2"><figcaption><p>Segunda parte: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="DEX 2"><figcaption><p>Segunda parte: PumpFun Swap, BoopFun, Moonit, Meteora (Believe), Orca</p></figcaption></figure>
 
 ### 3. Importa el monedero de fondos
 
@@ -46,23 +46,23 @@ Escribe la clave solo en la página oficial y no la envíes a nadie. La captura 
 
 Todos los costes los paga el monedero de fondos: 0,001 por compra, red y el alquiler si la dirección no tiene cuenta del token.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Monedero de fondos"><figcaption><p>Importa con «Clave privada». Sin importar, «Leer monedero» está desactivado</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Monedero de fondos"><figcaption><p>Importa con «Clave privada». Sin importar, «Leer monedero» está desactivado</p></figcaption></figure>
 
 ### 4. Indica las direcciones de compra
 
 En «03 Parámetros de compra», en «Direcciones donde comprar el token», una por línea; el marcador es «Una dirección por línea». Abajo se muestra «una por línea · número sin duplicados», con 0 en el estado vacío.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Destinos"><figcaption><p>Una dirección por línea; abajo, el número sin duplicados</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Destinos"><figcaption><p>Una dirección por línea; abajo, el número sin duplicados</p></figcaption></figure>
 
 ### 5. Configura el importe
 
 Por defecto, «Importe de compra · aleatorio» está cerrado y «Importe de compra» es 0,00001 SOL (fijo). Cámbialo según lo que necesites, salvo que quieras comprar tan poco.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Importe fijo"><figcaption><p>Aleatorio cerrado; importe 0,00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Importe fijo"><figcaption><p>Aleatorio cerrado; importe 0,00001 SOL</p></figcaption></figure>
 
 Para importes aleatorios, activa «Importe de compra · aleatorio» y rellena «Mínimo» y «Máximo». La ayuda indica que el aleatorio se sortea una sola vez: en esta ronda todas las direcciones usan el mismo número; para cantidades exactas, usa importe fijo.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Importe aleatorio"><figcaption><p>Activa el aleatorio y define mínimo y máximo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Importe aleatorio"><figcaption><p>Activa el aleatorio y define mínimo y máximo</p></figcaption></figure>
 
 ### 6. Pulsa «Iniciar» y consulta el registro
 
@@ -70,7 +70,7 @@ En «04 Parámetros de ejecución» el botón es «Iniciar» y a la derecha «Co
 
 Al iniciar, compra dirección a dirección, en orden; tras la última se detiene solo. También puedes parar a mitad. Si una falla, se registra y se sigue con la siguiente. Mantén la página abierta hasta terminar.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL; el registro está vacío</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Registro"><figcaption><p>Pulsa «Iniciar». Comisión 0,001 SOL; el registro está vacío</p></figcaption></figure>
 
 ## Resultado y avisos
 

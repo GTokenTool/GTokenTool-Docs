@@ -31,11 +31,11 @@ Orca là một trong những DEX lớn trên Solana. Bạn có thể thêm pool 
 
 3. Xác nhận giao dịch; lưu thông tin vị thế. Có thể xem ở mục thanh khoản / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Khi rút, giảm thanh khoản hoặc đóng vị thế ở trang vị thế, lấy xác nhận trong ví làm chuẩn.
 

@@ -24,11 +24,11 @@ Wil je alleen een NFT-collectie waaruit je kunt blijven minten, zonder prijs en 
 
 Open [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) en verbind je wallet. De pagina controleert of de NFT-verkoopfactory op het huidige netwerk is gedeployed.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Vul de parameters van de NFT-verkoop in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Vul de parameters van de NFT-verkoop in</p></figcaption></figure>
 
 ### 2. Vul de basisgegevens in
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Vul de naam van de verkoop, het NFT-contract en de betaalmunt in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Vul de naam van de verkoop, het NFT-contract en de betaalmunt in</p></figcaption></figure>
 
 * **Naam van de verkoop**: bijvoorbeeld `G Token Pass`.
 * **Symbool van de verkoop**: bijvoorbeeld `GTP`.
@@ -36,14 +36,14 @@ Open [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Vul de presentatiematerialen in
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Upload omslag en presentatiemateriaal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Upload omslag en presentatiemateriaal</p></figcaption></figure>
 
 * **NFT-afbeelding**: de afbeelding op de mintpagina; upload hem of plak een link.
 * **Groepslink**: een Telegram-groepslink, bijvoorbeeld `https://t.me/gtoken`, die deelnemers te zien krijgen.
 
 ### 4. Stel de verkoopregels in
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Stel prijs, aankooplimiet en tijd in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Stel prijs, aankooplimiet en tijd in</p></figcaption></figure>
 
 * **Mintprijs**: wat een gebruiker betaalt om één NFT te minten.
 * **Betaalmunt**: je kunt een gangbare betaalmunt van de keten kiezen of handmatig een ERC-20-adres invullen.
@@ -64,7 +64,7 @@ Onderaan de pagina staat:
 
 Controleer alles, klik op `NFT-verkoop aanmaken` en betaal de kosten en de gas in je wallet. Na een geslaagde aanmaak toont de pagina het adres van het verkoopcontract.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Controleer de kosten en maak de verkoop aan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Controleer de kosten en maak de verkoop aan</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

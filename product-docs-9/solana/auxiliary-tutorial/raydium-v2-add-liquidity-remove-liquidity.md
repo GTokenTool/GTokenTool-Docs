@@ -23,17 +23,17 @@ Diese Seite beschreibt den groben Ablauf zum Hinzufügen und Entfernen von Liqui
 
 1. Mit vorhandener Markt-ID öffnest du die Liquiditätsseiten von Raydium (offizielle Domain und Einstieg können sich ändern; maßgeblich ist die aktuelle Navigation auf [raydium.io](https://raydium.io); ältere Dokumente nennen oft `v2.raydium.io/pools`). Hast du die Markt-ID nicht gespeichert, suchst du im Solana-Explorer nach dem Erstellungs-Hash und findest sie in den Transaktionsdetails:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Wallet verbinden → Pool erstellen → OpenBook-Markt-ID eintragen.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Mengen beider Seiten und Startzeit festlegen → Initialisierung bestätigen. Meist sind **mehrere** Transaktionen in der Wallet zu bestätigen; eine vergessene Signatur führt zum Fehlschlag.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. AMM- bzw. Pool-ID speichern. Ist die Startzeit noch nicht erreicht, zeigt die Oberfläche die Position eventuell noch nicht an.
 
@@ -41,13 +41,13 @@ Diese Seite beschreibt den groben Ablauf zum Hinzufügen und Entfernen von Liqui
 
 1. Suche deine Position in Raydium unter „Liquidität / Portfolio“.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Entfernen wählen, LP-Menge oder Anteil eingeben (MAX = alles) → in der Wallet bestätigen.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 Alternativ nutzt du bei GTokenTool [Liquidität entfernen](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) (Servicegebühr **0,005 SOL**).
 

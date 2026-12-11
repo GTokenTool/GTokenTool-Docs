@@ -18,25 +18,25 @@ description: "टोकन होल्डर का तेज़ स्नै�
 
 [टोकन स्नैपशॉट](https://gtokentool.com/tool/snapshot?chainId=56) खोलें, वॉलेट कनेक्ट करें और जिस टोकन का स्नैपशॉट लेना है उसका कॉन्ट्रैक्ट पता भरें; पुराने ब्लॉक के हिसाब से स्नैपशॉट चाहिए तो ब्लॉक नंबर भी भरें।
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>टोकन का पता भरें, ब्लॉक नंबर वैकल्पिक है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>टोकन का पता भरें, ब्लॉक नंबर वैकल्पिक है</p></figcaption></figure>
 
 ### 2. «जाँचें» दबाएँ
 
 जाँच होल्डर पते और बैलेंस पढ़ती है, नतीजा नीचे की सूची में दिखता है।
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>जाँच का नतीजा: होल्डर पते और बैलेंस</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>जाँच का नतीजा: होल्डर पते और बैलेंस</p></figcaption></figure>
 
 ### 3. सूची छाँटें
 
 होल्डिंग की मात्रा, पता जैसी शर्तों से छाँटें और जो पते नहीं चाहिए उन्हें हटा दें।
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>होल्डर सूची छाँटें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>होल्डर सूची छाँटें</p></figcaption></figure>
 
 ### 4. तुरंत स्नैपशॉट लें और एक्सपोर्ट करें
 
 सूची पक्की करने के बाद «तुरंत स्नैपशॉट» दबाएँ; टेबल एक्सपोर्ट करके आगे एयरड्रॉप या डिविडेंड में इस्तेमाल कर सकते हैं।
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>तुरंत स्नैपशॉट लें और सूची एक्सपोर्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>तुरंत स्नैपशॉट लें और सूची एक्सपोर्ट करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

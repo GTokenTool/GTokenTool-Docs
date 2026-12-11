@@ -17,13 +17,13 @@ L’**outil de vérification des soldes par lots** de **GTokenTool** est une sol
 
 Ouvrez [Vérification des soldes par lots](https://gtokentool.com/batchCheckBalance?chainId=56) et collez vos adresses dans la liste. Les séparateurs retour à la ligne, virgule, point-virgule et espace sont acceptés, et les doublons sont supprimés automatiquement. Laissez l’adresse de token vide pour interroger la monnaie native.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Collez les adresses et vérifiez leur nombre validé ; l’adresse de token peut rester vide</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Collez les adresses et vérifiez leur nombre validé ; l’adresse de token peut rester vide</p></figcaption></figure>
 
 ### 2. Cliquez sur « Interroger les soldes »
 
 Toutes les adresses partent dans une seule requête groupée ; le résultat liste le solde en monnaie native ou en token de chaque adresse.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Résultat : adresses, soldes et total</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Résultat : adresses, soldes et total</p></figcaption></figure>
 
 ### 3. Exportez ou poursuivez
 

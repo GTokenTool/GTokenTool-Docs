@@ -27,13 +27,13 @@ Abre la página: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://so
 
 Pulsa «Conectar monedero», confirma y elige el nodo **Main**. La imagen usa la red de prueba; para crear de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Elegir el monedero y conectar a Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Elegir el monedero y conectar a Main</p></figcaption></figure>
 
 ### 2. Elige el modo y rellena datos y comisiones
 
 En «Modo de token» elige «Token con comisión» y rellena los datos:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
 
 **Nombre**: el del token (por ejemplo GTOKENTOOL); máximo 32 caracteres.
 
@@ -51,7 +51,7 @@ En «Modo de token» elige «Token con comisión» y rellena los datos:
 
 Después rellena las comisiones:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Tasa de transferencia</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Tasa de transferencia</p></figcaption></figure>
 
 **Tasa de transferencia**: porcentaje de comisión por operación o transferencia.
 
@@ -65,7 +65,7 @@ Después rellena las comisiones:
 
 Si quieres mostrar redes, activa «`Añadir contacto`» y rellena lo necesario.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
 
 **Web**, **Telegram**, **Twitter (X)** y **Discord**.
 
@@ -75,7 +75,7 @@ Si quieres mostrar redes, activa «`Añadir contacto`» y rellena lo necesario.
 Si no entiendes estas funciones, no las rellenes ni las cambies; deja los valores por defecto.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
 
 **Delegación de permisos**: delega los permisos a otra dirección, que podrá quemar o transferir cualquier cantidad de tokens.
 
@@ -87,7 +87,7 @@ Si no entiendes estas funciones, no las rellenes ni las cambies; deja los valore
 
 **Contrato vanity**: genera una dirección personalizada y úsala al crear.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Generar contrato vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Generar contrato vanity</p></figcaption></figure>
 
 **Permisos**: decide si renuncias a:
 
@@ -95,7 +95,7 @@ Si no entiendes estas funciones, no las rellenes ni las cambies; deja los valore
 * **Congelación**: no se podrán congelar tokens de los tenedores.
 * **Acuñación**: no se podrán crear más tokens; el suministro queda fijo y suele dar confianza.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Permisos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Permisos</p></figcaption></figure>
 
 ### 6. Pulsa «Confirmar» y crea
 

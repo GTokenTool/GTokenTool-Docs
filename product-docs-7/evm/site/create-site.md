@@ -22,7 +22,7 @@ description: "أنشئ موقعًا رسميًا: أدخل بيانات المش
 
 افتح صفحة النشر واربط المحفظة؛ وبعد ظهور عنوان المحفظة أعلى اليمين يعرض «محفظة الملكية» هذا العنوان، وتُستخدم للتوقيع في كل حفظ ونشر لاحق.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>أدخل البيانات على اليسار وشاهد المعاينة على اليمين</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>أدخل البيانات على اليسار وشاهد المعاينة على اليمين</p></figcaption></figure>
 
 ### 2. أدخل بيانات المشروع
 
@@ -32,7 +32,7 @@ description: "أنشئ موقعًا رسميًا: أدخل بيانات المش
 
 في «القالب» اضغط أحد القوالب، ثم اختر الألوان في «السمة». وتتحقق قائمة فحص الجودة على اليمين في الوقت نفسه من القالب والنص واسم المشروع والامتثال وSEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 قوالب و3 سمات، والتبديل بنقرة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 قوالب و3 سمات، والتبديل بنقرة</p></figcaption></figure>
 
 ### 4. عدّل النص وSEO وبيانات التواصل
 
@@ -44,7 +44,7 @@ description: "أنشئ موقعًا رسميًا: أدخل بيانات المش
 
 اضغط «نشر الموقع» (أو «حفظ المسودة» أولًا)، ووقّع في المحفظة. ويُنصح بالنشر فقط بعد نجاح كل فحوص الجودة، ويكون العنوان بعد النشر `{البادئة}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>النطاق الفرعي والنطاق المخصص وزر النشر</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>النطاق الفرعي والنطاق المخصص وزر النشر</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

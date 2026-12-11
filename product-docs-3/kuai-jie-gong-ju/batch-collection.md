@@ -18,19 +18,19 @@ Alat kumpulkan aset massal GTokenTool adalah alat konsolidasi dana yang kuat unt
 
 Buka [Kumpulkan aset massal](https://gtokentool.com/collection?chainId=56); jika alamat token kosong, yang dikumpulkan adalah koin native. Isi alamat tujuan "Kumpulkan ke", dan "Berapa per dompet" dikosongkan berarti semua dikirim setelah menyisakan gas.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Alamat token, tujuan pengumpulan, dan jumlah per dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Alamat token, tujuan pengumpulan, dan jumlah per dompet</p></figcaption></figure>
 
 ### 2. Impor dompet sumber
 
 Satu private key per baris, atau dipisahkan koma/spasi. Private key hanya dipakai di memori halaman untuk tanda tangan lokal, tidak diunggah dan tidak disimpan ke disk; setelah diimpor, dompet dan saldo yang dikenali akan tercantum.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>Setelah impor, dompet yang dikenali dan saldonya ditampilkan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Setelah impor, dompet yang dikenali dan saldonya ditampilkan</p></figcaption></figure>
 
 ### 3. Mulai pengumpulan dan konfirmasi di dompet
 
 Periksa alamat tujuan dan jumlah dompet, lalu klik "Mulai kumpulkan"; setiap dompet membayar gas sendiri, dan dompet dengan saldo tidak cukup akan dilewati beserta alasannya.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Periksa lalu mulai pengumpulan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Periksa lalu mulai pengumpulan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

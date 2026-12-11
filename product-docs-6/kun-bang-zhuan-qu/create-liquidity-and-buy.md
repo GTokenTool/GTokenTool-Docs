@@ -25,7 +25,7 @@ description: "Создание пула ликвидности PancakeSwap V2 и
 
 Подключать кошелёк не нужно: кошелёк создания импортируется приватным ключом на шаге 2.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Создание пула с одновременной покупкой: пул и первые покупки с нескольких кошельков в одном блоке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Создание пула с одновременной покупкой: пул и первые покупки с нескольких кошельков в одном блоке</p></figcaption></figure>
 
 ### 2. Введите приватный ключ кошелька создания
 
@@ -37,7 +37,7 @@ description: "Создание пула ликвидности PancakeSwap V2 и
 Используйте новый кошелёк только для создания пула и не берите кошелёк, где хранятся ваши активы. Приватный ключ используется только для локальной подписи — он не отправляется на сервер и не сохраняется на диск.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Вводим приватный ключ кошелька создания — страница показывает адрес и баланс BNB</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Вводим приватный ключ кошелька создания — страница показывает адрес и баланс BNB</p></figcaption></figure>
 
 ### 3. Заполните параметры ликвидности
 
@@ -48,7 +48,7 @@ description: "Создание пула ликвидности PancakeSwap V2 и
 
 Эти два количества определяют цену старта: `Количество TokenA ÷ Количество TokenB` — это начальная цена. После заполнения страница покажет символы токенов, точность и балансы кошелька.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>Указываем адреса TokenA / TokenB и суммы для добавления в пул</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>Указываем адреса TokenA / TokenB и суммы для добавления в пул</p></figcaption></figure>
 
 ### 4. Настройте переключатель торговли (необязательно)
 
@@ -56,7 +56,7 @@ description: "Создание пула ликвидности PancakeSwap V2 и
 
 Если вы не уверены, что в TokenB есть такой метод, оставьте пункт неотмеченным.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>Переключатель торговли: после создания пула вызывается метод TokenB без параметров, включающий обмен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>Переключатель торговли: после создания пула вызывается метод TokenB без параметров, включающий обмен</p></figcaption></figure>
 
 ### 5. Импортируйте или сгенерируйте кошельки покупки
 
@@ -67,7 +67,7 @@ description: "Создание пула ликвидности PancakeSwap V2 и
 * на каждом кошельке оставьте около 0.001 BNB на газ;
 * комиссию платформы и расходы на создание пула оплачивает кошелёк создания, а кошельки из таблицы отвечают только за свою покупку и газ.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>Генерируем 3 кошелька покупки и заполняем суммы построчно</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Генерируем 3 кошелька покупки и заполняем суммы построчно</p></figcaption></figure>
 
 ### 6. Нажмите «Подтвердить»
 
@@ -82,7 +82,7 @@ description: "Создание пула ликвидности PancakeSwap V2 и
 
 После успеха в «Статусе» появится **в сети**, а ниже — каждая транзакция пакета (для 3 кошельков это 6 транзакций); хэш можно открыть по кнопке «Обозреватель блоков».
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Пул и покупки выполнены: комиссия платформы, создание пула и покупки с кошельков упакованы в один блок</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Пул и покупки выполнены: комиссия платформы, создание пула и покупки с кошельков упакованы в один блок</p></figcaption></figure>
 
 ## Результат и важные замечания
 

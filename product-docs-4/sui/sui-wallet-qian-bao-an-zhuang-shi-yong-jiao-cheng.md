@@ -28,7 +28,7 @@ Abre la Chrome Web Store, busca `Sui Wallet` o `Slush`, elige la versión oficia
 
 Al terminar, abre el monedero desde la barra de extensiones:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Bienvenida de Slush"><figcaption><p>Bienvenida de Slush (antes Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Bienvenida de Slush"><figcaption><p>Bienvenida de Slush (antes Sui Wallet)</p></figcaption></figure>
 
 ### 2. Crea o importa una cuenta
 
@@ -39,7 +39,7 @@ Pulsa `Get started`; puedes entrar con teléfono/email o pulsar `Skip` y elegir 
 * **Private key**: importar una cuenta existente con su clave.
 * **Ledger**: conectar un monedero hardware.
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Crear cuenta"><figcaption><p>Elige: login social / frase de 12 palabras / clave / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Crear cuenta"><figcaption><p>Elige: login social / frase de 12 palabras / clave / Ledger</p></figcaption></figure>
 
 ### 3. Guarda la frase semilla y pon contraseña
 
@@ -73,9 +73,9 @@ El monedero oficial se llama ahora **Slush** (antes Sui Wallet):
 * La creación de cuenta es igual que en la extensión: `Passphrase` para crear o importar 12 palabras (también login social o clave), guarda la frase y pon contraseña.
 * En `Profile → Network` se cambia Mainnet / Testnet / Devnet; el SUI de prueba se obtiene en [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Móvil"><figcaption><p>Slush móvil: bienvenida</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Móvil"><figcaption><p>Slush móvil: bienvenida</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Crear cuenta"><figcaption><p>Slush móvil: elegir cómo crear la cuenta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Crear cuenta"><figcaption><p>Slush móvil: elegir cómo crear la cuenta</p></figcaption></figure>
 
 ## Resultado y avisos
 

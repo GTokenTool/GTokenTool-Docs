@@ -28,7 +28,7 @@ hidden: true
 
 اضغط «ربط المحفظة»، وأكّد الاتصال داخل المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند الإنشاء الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
 
 ### 2. اختر نمط العملة، واملأ بيانات العملة وإعدادات الرسوم
 
@@ -38,7 +38,7 @@ hidden: true
 بعد اختيار «توزيع الأرباح على الحائزين» تنبّه الصفحة إلى أن هذه العملة مدعومة فقط في منصة Raydium V3 ولا تدعمها أي تطبيقات DApp أخرى، لذا استخدمها بحذر.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>املأ البيانات الأساسية للعملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>املأ البيانات الأساسية للعملة</p></figcaption></figure>
 
 **اسم العملة**: اسم العملة (مثل GTOKEN)، ويدعم الإنجليزية أو العربية أو المزج بينهما، بحد أقصى 32 حرفًا.
 
@@ -54,7 +54,7 @@ hidden: true
 
 ثم املأ إعدادات الرسوم:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>إعداد نسبة رسوم التحويل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>إعداد نسبة رسوم التحويل</p></figcaption></figure>
 
 **نسبة رسوم التحويل**: نسبة الرسوم المحصّلة في كل معاملة أو تحويل، بوحدة النسبة المئوية.
 
@@ -66,7 +66,7 @@ hidden: true
 
 إن أردت عرض روابط المشروع الاجتماعية، افتح مفتاح «`إضافة معلومات التواصل`» واملأ ما تحتاجه فقط.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
 
 **الموقع الرسمي**: رابط الموقع الرسمي للمشروع.
 
@@ -82,7 +82,7 @@ hidden: true
 إن لم تكن على دراية بالميزات المتقدمة التالية، فلا تملأها ولا تعدّلها واتركها على وضعها الافتراضي.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>الإعدادات المتقدمة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>الإعدادات المتقدمة</p></figcaption></figure>
 
 **تفويض الصلاحيات**: تفويض صلاحيات العملة إلى عنوان آخر، ليصبح قادرًا على حرق أو تحويل أي كمية من العملة.
 
@@ -94,7 +94,7 @@ hidden: true
 
 **العقد المميز**: إن أردت تخصيص شكل عنوان عقد العملة، استخدم ميزة العقد المميز لتوليد عنوان، ثم استخدمه لإنشاء العملة.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>توليد العقد المميز</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>توليد العقد المميز</p></figcaption></figure>
 
 **إعدادات الصلاحيات**: هنا تقرر عند الإنشاء ما إذا كنت ستتنازل عن الصلاحيات التالية:
 
@@ -102,7 +102,7 @@ hidden: true
 * **التنازل عن صلاحية التجميد**: بعد التنازل لن تتمكن من تجميد العملات في محافظ الحائزين.
 * **التنازل عن صلاحية السك**: بعد التنازل لن تتمكن من سك عملات جديدة، ويتثبّت إجمالي العرض عند هذا الحد. والتنازل عن السك عادةً يمنح المستثمرين طمأنينة أكبر.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>إعدادات الصلاحيات</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>إعدادات الصلاحيات</p></figcaption></figure>
 
 ### 6. اضغط «Confirm» لإنشاء العملة
 

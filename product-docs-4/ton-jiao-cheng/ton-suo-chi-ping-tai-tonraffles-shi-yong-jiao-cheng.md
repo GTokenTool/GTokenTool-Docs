@@ -10,13 +10,13 @@ description: "TonRaffles, la plataforma de bloqueo de pools de TON: cómo conect
 
 Entra en la web de Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock) y pulsa `Connect Wallet` arriba a la derecha.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Se abre una lista de monederos; elige Tonkeeper si es el que tienes, o la extensión que hayas instalado.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Cuando conecta, arriba a la derecha aparece tu dirección.
 
@@ -26,11 +26,11 @@ Cuando conecta, arriba a la derecha aparece tu dirección.
 
 Pulsa `Add lock` en el centro de la página.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Rellena los datos del bloqueo
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** el contrato que vas a bloquear.
 

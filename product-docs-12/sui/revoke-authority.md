@@ -26,7 +26,7 @@ Tokenbeheer: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gto
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Gebruik bij voorkeur de Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Zoek of kies het token
 
@@ -43,7 +43,7 @@ Klik boven aan de pagina op het tabblad «Rechten opgeven». De pagina toont het
 
 Vink aan wat je nodig hebt en klik na controle op «Geselecteerde rechten opgeven». De pagina waarschuwt: «Deze actie kan niet worden teruggedraaid; geef alleen rechten op die je zeker niet meer nodig hebt.»
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Tokenbeheer in actie"><figcaption><p>Tokenbeheer: het werkgebied van het actieve tabblad</p></figcaption></figure>
 
 ### 4. Bevestig in je wallet
 

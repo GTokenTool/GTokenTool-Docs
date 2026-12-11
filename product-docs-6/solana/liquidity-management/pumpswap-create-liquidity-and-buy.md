@@ -22,7 +22,7 @@ description: "Выберите PumpSwap на общей странице соз�
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-09-createpool-pumpswap.png" alt="CreatePool PumpSwap без подключения"><figcaption><p>Создание пула ликвидности · PumpSwap (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-pumpswap.png" alt="CreatePool PumpSwap без подключения"><figcaption><p>Создание пула ликвидности · PumpSwap (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите вкладку платформы «PumpSwap»
 

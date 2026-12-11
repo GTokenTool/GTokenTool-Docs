@@ -25,7 +25,7 @@ A la izquierda, «Direcciones emisoras (claves privadas)»: una clave por línea
 
 Al salir del campo se eliminan los duplicados y debajo aparece «Monederos emisores: N / Direcciones: N»; los dos números deben coincidir para pasar al siguiente paso.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Rellena las claves y las direcciones por fila y pulsa «Siguiente» (las claves están ocultas)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Rellena las claves y las direcciones por fila y pulsa «Siguiente» (las claves están ocultas)</p></figcaption></figure>
 
 ### 2. Elige el modo de importe y el intervalo
 
@@ -36,7 +36,7 @@ Pulsa «Siguiente» para ir a la página de confirmación. Los cuatro números d
 
 La tabla detalla «monedero emisor / saldo / destino / cantidad» por pareja; si el saldo no cubre importe, comisión y gas, la cantidad se marca en rojo y debajo se indica el motivo. El icono de refresco junto a «Saldo» vuelve a leerlo.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Confirmación: modo de importe, intervalo y tabla por pareja</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Confirmación: modo de importe, intervalo y tabla por pareja</p></figcaption></figure>
 
 ### 3. Revisa la comisión y envía
 
@@ -44,7 +44,7 @@ Abajo aparece la comisión de la cadena actual; por ejemplo, en BNB Chain «Comi
 
 Al enviar, la clave del monedero de origen firma en local y difunde directamente, sin confirmar una a una en el monedero del navegador. Puedes pulsar «Detener» a mitad: solo se detienen las parejas pendientes, y las fallidas se pueden reintentar por separado; el resultado se puede exportar a CSV para conciliar.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>La comisión por pareja aparece al pie de la página; revísala antes de enviar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>La comisión por pareja aparece al pie de la página; revísala antes de enviar</p></figcaption></figure>
 
 ## Resultado y avisos
 

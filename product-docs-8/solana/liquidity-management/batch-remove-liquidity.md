@@ -20,7 +20,7 @@ Les frais de service de la plateforme sont de **0.001 SOL par position sélectio
 
 Ouvrez la page : [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="Retrait de liquidité par lots à l'état vide"><figcaption><p>Retrait de liquidité par lots (0 position / frais de service 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="Retrait de liquidité par lots à l'état vide"><figcaption><p>Retrait de liquidité par lots (0 position / frais de service 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. Consulter l’aperçu et la liste des positions
 

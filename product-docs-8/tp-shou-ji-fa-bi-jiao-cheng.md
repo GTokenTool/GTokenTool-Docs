@@ -26,9 +26,9 @@ Ouvrez TokenPocket (ou le portefeuille Web3 OKX), basculez sur la chaîne où é
 
 Dans la barre d’adresse de « Découvrir », saisissez le site de la plateforme : [www.gtokentool.com](https://www.gtokentool.com/), puis touchez « Connecter le portefeuille ».
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Ouverture du site GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Ouverture du site GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Connexion du portefeuille</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Connexion du portefeuille</p></figcaption></figure>
 
 ### 3. Touchez le module de création de token
 

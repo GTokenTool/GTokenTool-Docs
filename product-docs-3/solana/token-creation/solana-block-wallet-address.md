@@ -22,7 +22,7 @@ Buka halaman freeze account: [https://sol.gtokentool.com/zh-CN/Token/management/
 
 Hubungkan dompet dan pilih node jaringan **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
 
 ### 2. Pilih cara operasi: satu akun / buka
 
@@ -30,13 +30,13 @@ Di atas halaman ada dua cara: "Bekukan / buka" untuk satu alamat; "Bekukan / buk
 
 Untuk operasi satu alamat, klik "Bekukan / buka". Fitur ini membekukan atau membuka satu dompet pemegang atau akun token. Akun yang dibekukan tidak bisa menerima maupun mengirim token tersebut.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Freeze satu alamat</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Freeze satu alamat</p></figcaption></figure>
 
 ### 3. Isi alamat, jalankan "Bekukan" atau "Buka"
 
 Isi alamat token di "Alamat token" lebih dulu. Setelah dimuat, "Ringkasan operasi" di kanan menampilkan alamat otoritas freeze dan apakah dompet saat ini punya otoritas (bisa lanjut jika menampilkan "Dompet saat ini memiliki otoritas").
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Masukkan alamat token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Masukkan alamat token</p></figcaption></figure>
 
 Lalu lengkapi di "Alamat operasi":
 
@@ -46,33 +46,33 @@ Lalu lengkapi di "Alamat operasi":
 
 Setelah terisi, ringkasan operasi di kanan menampilkan simbol token, jumlah kepemilikan alamat tujuan, dan status freeze. Setelah yakin, klik tombol di kanan dan konfirmasi transaksi di dompet.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Pilih jenis alamat, masukkan alamat, dan pilih aksi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Pilih jenis alamat, masukkan alamat, dan pilih aksi</p></figcaption></figure>
 
 ### 4. Bekukan / buka massal
 
 Jika perlu memproses banyak alamat sekaligus, klik "Bekukan / buka massal". Fitur ini memfilter alamat pemegang lebih dulu, lalu menjalankan freeze atau buka pada akun yang dipilih secara seragam.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Freeze massal</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Freeze massal</p></figcaption></figure>
 
 **① Masukkan alamat token**: sama seperti operasi tunggal, isi alamat token lebih dulu.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Masukkan alamat token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Masukkan alamat token</p></figcaption></figure>
 
 **② Pilih jenis alamat dan aksi**: jenis alamat bisa "Alamat dompet pemegang" atau "Alamat akun pemegang"; aksi pilih "Bekukan" atau "Buka".
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Pilih jenis alamat dan aksi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Pilih jenis alamat dan aksi</p></figcaption></figure>
 
 **③ Atur kondisi filter (opsional)**: isi "Nilai kepemilikan" (≥ berapa SOL) dan "Saldo token" (≥ berapa). Nilai kepemilikan dikonversi ke jumlah token sesuai harga saat ini; jika keduanya diisi, alamat yang memenuhi salah satu kondisi akan dipertahankan.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Nilai kepemilikan dan saldo token opsional</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Nilai kepemilikan dan saldo token opsional</p></figcaption></figure>
 
 **④ Isi whitelist (opsional)**: satu alamat dompet per baris. Alamat di whitelist tidak akan dibekukan.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Whitelist (pengecualian)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Whitelist (pengecualian)</p></figcaption></figure>
 
 **⑤ Buat daftar freeze**: klik "Cari alamat dompet pemegang"; alamat yang memenuhi kondisi masuk ke "Blacklist" beserta jumlahnya. Periksa daftar satu per satu, lalu kirim operasi massal dan konfirmasi transaksi di dompet.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Cari alamat pemegang dan buat daftar freeze</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Cari alamat pemegang dan buat daftar freeze</p></figcaption></figure>
 
 ## Hasil dan catatan
 

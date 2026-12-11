@@ -20,7 +20,7 @@ description: "اسحب مراكز LP الخاصة بـ PumpSwap في محفظت�
 
 افتح الصفحة: [https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)
 
-<figure><img src="../../.gitbook/assets/liq-05-batch-remove-form.png" alt="نموذج السحب بالجملة فارغًا"><figcaption><p>سحب السيولة بالجملة (المراكز 0 / رسوم الخدمة 0.001 SOL × 0)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-remove.png" alt="نموذج السحب بالجملة فارغًا"><figcaption><p>سحب السيولة بالجملة (المراكز 0 / رسوم الخدمة 0.001 SOL × 0)</p></figcaption></figure>
 
 ### 2. راجع ملخص المراكز وقائمتها
 

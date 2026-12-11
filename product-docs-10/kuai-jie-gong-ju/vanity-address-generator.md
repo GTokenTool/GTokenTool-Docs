@@ -18,13 +18,13 @@ description: "Sözleşme vanity adresi aracı: CREATE2 salt tarar, sözleşme ad
 
 [Sözleşme vanity adresi aracı](https://gtokentool.com/tool/vanity?chainId=56) sayfasını açın, cüzdanı bağlayın ve ağı doğrulayın.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Cüzdanı bağladıktan sonra sözleşme vanity adresi aracına geçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Cüzdanı bağladıktan sonra sözleşme vanity adresi aracına geçin</p></figcaption></figure>
 
 ### 2. Önek ve soneki ayarlayıp tarayın
 
 İstediğiniz adres önekini veya sonekini girin ve taramayı başlatın; tarama yerel olarak hesaplanır, ücret alınmaz.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Bytecode’u kopyalayıp dağıtın
 

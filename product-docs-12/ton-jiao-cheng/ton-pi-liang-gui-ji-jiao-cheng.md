@@ -23,7 +23,7 @@ Open de pagina: [https://ton.gtokentool.com/collection](https://ton.gtokentool.c
 
 Je hoeft geen hoofdwallet te verbinden: de assets komen uit de wallets die je hieronder plakt en het doeladres vul je apart in.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Instellingen voor inzameling"><figcaption><p>De instellingen voor inzameling</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Instellingen voor inzameling"><figcaption><p>De instellingen voor inzameling</p></figcaption></figure>
 
 ### 2. Het doel instellen
 
@@ -34,7 +34,7 @@ Je hoeft geen hoofdwallet te verbinden: de assets komen uit de wallets die je hi
 
 Bij het inzamelen van TON worden de servicekosten en het gas van de bronwallet afgetrokken; bij een volledige inzameling neemt de laatste transactie het restsaldo mee, waardoor de bronwallet op 0 eindigt.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Doel instellen"><figcaption><p>Rood kader: het inzameladres invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Doel instellen"><figcaption><p>Rood kader: het inzameladres invullen</p></figcaption></figure>
 
 ### 3. Bronwallets importeren
 
@@ -44,7 +44,7 @@ Na het importeren toont de pagina «N wallets herkend» en «N wallets uitvoerba
 
 Nieuw gegenereerde wallets kunnen als «niet geactiveerd» staan: bij de eerste inzameling wordt de wallet automatisch gedeployed en geactiveerd, dus er moet genoeg TON in staan voor de eerste deploy en het gas; de pagina toont het minimale saldo.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Bronwallets importeren"><figcaption><p>Rood kader: herkende en uitvoerbare wallets; daaronder de walletlijst</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Bronwallets importeren"><figcaption><p>Rood kader: herkende en uitvoerbare wallets; daaronder de walletlijst</p></figcaption></figure>
 
 ### 4. Kosten controleren en starten
 
@@ -54,7 +54,7 @@ Nieuw gegenereerde wallets kunnen als «niet geactiveerd» staan: bij de eerste 
 
 Controleer het doeladres, het aantal uitvoerbare wallets en het totaal aan servicekosten en klik dan op «Inzamelen starten». De tool ondertekent en verstuurt per wallet; daarna toont de pagina het resultaat per wallet.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Inzameling starten"><figcaption><p>Rood kader: controleer de kosten hierboven en klik op «Inzamelen starten»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Inzameling starten"><figcaption><p>Rood kader: controleer de kosten hierboven en klik op «Inzamelen starten»</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

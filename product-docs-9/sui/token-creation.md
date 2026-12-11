@@ -27,7 +27,7 @@ Token erstellen: [https://sui.gtokentool.com/zh-CN/Token/createToken](https://su
 
 Prüfe oben rechts, dass das Netzwerk **Mainnet** ist, klicke auf „Wallet verbinden“ und bestätige im Wallet-Fenster. Nach dem Verbinden erscheint deine Adresse oben rechts.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Basisdaten eintragen
 
@@ -38,7 +38,7 @@ Im Bereich „Basisdaten“ füllst du vier Felder aus:
 * **Dezimalstellen:** empfohlen 9; bei 9 Dezimalstellen liegt die Obergrenze des Angebots bei 10.000.000.000.
 * **Gesamtangebot:** nur ganze Zahlen; alles wird an die aktuell verbundene Wallet geprägt.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="Basisdaten eintragen"><figcaption><p>Basisdaten: Name, Symbol, Dezimalstellen, Gesamtangebot</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="Basisdaten eintragen"><figcaption><p>Basisdaten: Name, Symbol, Dezimalstellen, Gesamtangebot</p></figcaption></figure>
 
 ### 3. Logo und Beschreibung hochladen (optional)
 
@@ -52,19 +52,19 @@ Die „Funktionsoptionen“ bestimmen, was der Vertrag on-chain kann. Nach der A
 * **Blacklist aktivieren:** Nach der Ausgabe kannst du Adressen unter „Token-Verwaltung → Sperren“ auf die Blacklist setzen.
 * **Eigene Endung:** Die Endung wird Teil des Modulnamens im Vertrag und darf nur Kleinbuchstaben enthalten.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="Funktionsoptionen"><figcaption><p>Funktionsoptionen: Blacklist, eigene Endung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="Funktionsoptionen"><figcaption><p>Funktionsoptionen: Blacklist, eigene Endung</p></figcaption></figure>
 
 ### 5. Ausgabe prüfen und signieren
 
 Prüfe „Deployment-Gebühr: **10 SUI**“ (Netzwerk-Gas extra) und klicke auf „Ausgeben“; bestätige die Freigabe und die Zahlung in der Wallet:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="Ausgeben-Button und Gebühr"><figcaption><p>Ausgabebereich: Deployment-Gebühr 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="Ausgeben-Button und Gebühr"><figcaption><p>Ausgabebereich: Deployment-Gebühr 10 SUI</p></figcaption></figure>
 
 Nach erfolgreichem Deployment findest du Transaktion und Token-Infos im [Sui-Explorer](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>Token-Seite in Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>Token-Seite in Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>Token-Infos in Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>Token-Infos in Suiscan</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

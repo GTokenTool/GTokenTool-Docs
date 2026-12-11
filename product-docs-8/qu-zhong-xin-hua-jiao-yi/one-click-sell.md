@@ -35,7 +35,7 @@ Avec le mauvais DEX, aucune cotation ne sera lue.
 
 Ouvrez [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) et vérifiez que le réseau affiché en haut à droite est **BNB Chain**. La page ne demande pas de connecter un portefeuille.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Page de vente en un clic : vérifier BNB Chain en haut à droite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Page de vente en un clic : vérifier BNB Chain en haut à droite</p></figcaption></figure>
 
 Dans « Choix du DEX », cliquez sur l’option correspondante : FOUR.MEME, SWAP(V2) ou SWAP(V3).
 

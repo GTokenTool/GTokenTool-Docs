@@ -27,7 +27,7 @@ Transfer relay: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay]
 
 Pastikan jaringan "Mainnet" di kanan atas; bisa juga beralih dari "Modul ini" di kanan. Halaman berjalan dalam tiga langkah "Buat → Periksa → Relay".
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Pilih sumber dan token
 
@@ -43,7 +43,7 @@ Pastikan jaringan "Mainnet" di kanan atas; bisa juga beralih dari "Modul ini" di
 
 Masukkan alamat penerima akhir (alamat akhir yang menerima sisa SUI); halaman menampilkan perkiraan:
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Pengaturan relay dan perkiraan"><figcaption><p>Pengaturan relay: sumber, nominal, jumlah, alamat penerima, dan perkiraan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Pengaturan relay dan perkiraan"><figcaption><p>Pengaturan relay: sumber, nominal, jumlah, alamat penerima, dan perkiraan</p></figcaption></figure>
 
 * **Biaya layanan**: dihitung dari alamat relay dan jumlah lompatan;
 * **Potongan gas**: sesuai gas on-chain aktual;

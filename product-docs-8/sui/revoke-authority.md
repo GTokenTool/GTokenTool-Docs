@@ -26,7 +26,7 @@ Gérer les tokens : [https://sui.gtokentool.com/zh-CN/Token/management](https://
 
 En haut à droite, vérifiez que le réseau est « Mainnet » et cliquez sur « Connecter le wallet ». Sui Wallet (Slush) est recommandé.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Recherchez ou sélectionnez le token
 
@@ -43,7 +43,7 @@ Cliquez sur l’onglet « Renoncer aux permissions » en haut de la page : l’a
 
 Cochez ce qui vous concerne, vérifiez, puis cliquez sur « Abandonner les permissions sélectionnées ». La page rappelle que « cette opération est irréversible : n’abandonnez que les permissions dont vous n’aurez plus besoin ».
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-action.png" alt="Opérations de gestion des tokens"><figcaption><p>Gestion des tokens : zone d’action de l’onglet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Opérations de gestion des tokens"><figcaption><p>Gestion des tokens : zone d’action de l’onglet</p></figcaption></figure>
 
 ### 4. Confirmez dans le portefeuille
 

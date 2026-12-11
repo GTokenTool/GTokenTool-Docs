@@ -25,7 +25,7 @@ Di kiri "Alamat pengirim (private key)" isi satu private key per baris; di kanan
 
 Saat keluar dari kotak input, duplikat otomatis dihapus; di bawah tampil "dompet pengirim: N / alamat penerima: N"; kedua angka harus sama untuk melanjutkan.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Isi private key dan alamat penerima per baris lalu klik "Berikutnya" (private key pada gambar sudah disamarkan)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Isi private key dan alamat penerima per baris lalu klik "Berikutnya" (private key pada gambar sudah disamarkan)</p></figcaption></figure>
 
 ### 2. Pilih mode nominal dan interval pengiriman
 
@@ -36,7 +36,7 @@ Klik "Berikutnya" untuk masuk halaman "Konfirmasi". Empat angka di atas memberi 
 
 Tabel mencantumkan "dompet pengirim / saldo / alamat penerima / jumlah" per pasangan; pasangan yang saldonya tidak cukup untuk transfer, biaya layanan, dan gas akan ditandai merah dengan alasan di bawah. Klik ikon muat ulang di samping "Saldo" untuk membaca ulang.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Halaman konfirmasi: mode nominal, interval pengiriman, dan tabel pemeriksaan per pasangan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Halaman konfirmasi: mode nominal, interval pengiriman, dan tabel pemeriksaan per pasangan</p></figcaption></figure>
 
 ### 3. Periksa biaya layanan lalu kirim
 
@@ -44,7 +44,7 @@ Di bawah halaman tertulis biaya layanan chain saat ini, misalnya di BNB Chain "B
 
 Saat mengirim, private key dompet sumber menandatangani secara lokal lalu menyiarkan langsung; tidak perlu mengonfirmasi satu per satu di dompet browser. Di tengah proses Anda bisa klik "Berhenti" — hanya pasangan berikutnya yang dihentikan; pasangan yang gagal bisa dicoba ulang satu per satu, dan hasilnya bisa diekspor ke CSV untuk rekonsiliasi.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>Biaya layanan per pasangan tertulis di bawah halaman; periksa sekali lagi sebelum mengirim</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>Biaya layanan per pasangan tertulis di bawah halaman; periksa sekali lagi sebelum mengirim</p></figcaption></figure>
 
 ## Hasil dan catatan
 

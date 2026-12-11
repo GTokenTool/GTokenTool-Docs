@@ -23,19 +23,19 @@ Ouvrez la page : [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.
 
 Aucune connexion de portefeuille n’est nécessaire : saisissez une quantité et lancez la génération.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Générateur de portefeuilles"><figcaption><p>Entrée du générateur de portefeuilles</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Générateur de portefeuilles"><figcaption><p>Entrée du générateur de portefeuilles</p></figcaption></figure>
 
 ### 2. Saisir la quantité
 
 Dans « Saisir la quantité », indiquez le nombre de portefeuilles à générer. Pas de limite de 500 ; plus la quantité est élevée, plus la génération prend du temps.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Saisie de la quantité"><figcaption><p>Saisissez la quantité dans le champ (cadre rouge)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Saisie de la quantité"><figcaption><p>Saisissez la quantité dans le champ (cadre rouge)</p></figcaption></figure>
 
 ### 3. Lancer la génération
 
 Après avoir cliqué sur « Générer les portefeuilles », la page affiche « Génération x / total » et une barre de progression ; le tableau se met à jour tous les 25 portefeuilles. Vous pouvez cliquer sur « Arrêter » à tout moment : les portefeuilles déjà générés sont conservés.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Progression de la génération"><figcaption><p>Cadre rouge : progression et bouton « Arrêter » ; en dessous, les portefeuilles déjà générés</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Progression de la génération"><figcaption><p>Cadre rouge : progression et bouton « Arrêter » ; en dessous, les portefeuilles déjà générés</p></figcaption></figure>
 
 Une fois la génération terminée, le tableau liste l’adresse et la clé privée (phrase de récupération) de chaque portefeuille ; il reste à exporter vers Excel.
 
@@ -45,7 +45,7 @@ Cliquez sur « Exporter vers Excel » pour exporter l’ensemble des portefeuill
 
 Si vous préparez un nouveau lot, exportez d’abord le lot courant ; le nouveau lot remplace le tableau, sans s’additionner.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Export vers Excel"><figcaption><p>Cadre rouge : cliquez sur « Exporter vers Excel » une fois la génération terminée</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Export vers Excel"><figcaption><p>Cadre rouge : cliquez sur « Exporter vers Excel » une fois la génération terminée</p></figcaption></figure>
 
 ## Résultat et points importants
 

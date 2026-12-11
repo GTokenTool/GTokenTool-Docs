@@ -24,7 +24,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](
 
 Pastikan Mandarin dan **Solana Mainnet**, klik "Connect".
 
-<figure><img src="../../.gitbook/assets/liq-08-createpool-clmm.png" alt="CreatePool CLMM kosong"><figcaption><p>Buat pool likuiditas · Raydium CLMM stable pool (biaya: 0,08 SOL setiap pembuatan pool)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="CreatePool CLMM kosong"><figcaption><p>Buat pool likuiditas · Raydium CLMM stable pool (biaya: 0,08 SOL setiap pembuatan pool)</p></figcaption></figure>
 
 ### 2. Pilih jenis pool "CLMM stable pool"
 

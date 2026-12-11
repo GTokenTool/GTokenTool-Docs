@@ -26,9 +26,9 @@ Abre TP Wallet (o el monedero Web3 de OKX), cambia a la cadena donde vas a emiti
 
 En la barra de direcciones de «Descubrir» escribe la web: [www.gtokentool.com](https://www.gtokentool.com/) y, al abrirla, pulsa «Conectar monedero».
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-26-10.png" alt=""><figcaption><p>Abrir GTokenTool</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Abrir GTokenTool</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-25-44.png" alt=""><figcaption><p>Conectar el monedero</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tp-mobile-connect.png" alt=""><figcaption><p>Conectar el monedero</p></figcaption></figure>
 
 ### 3. Entra en el módulo de creación de token
 

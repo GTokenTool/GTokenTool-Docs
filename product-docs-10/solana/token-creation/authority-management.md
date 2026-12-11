@@ -32,13 +32,13 @@ Yetki yönetimi sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/mana
 
 Cüzdanı bağlayın ve ağ düğümü olarak **Main** (ana ağ) seçin.
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Cüzdanı bağlama ve ana ağ seçimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Cüzdanı bağlama ve ana ağ seçimi</p></figcaption></figure>
 
 ### 2. Token adresini girip yükleyin
 
 “Token adresi” alanına token adresini girip yükleyin. Sayfa token bilgilerini (ad, token standardı, toplam arz) gösterir; altındaki “Yetki kontrolü” bölümünde dondurma yetkisinden vazgeçme, mint yetkisinden vazgeçme ve güncelleme yetkisinden vazgeçme olmak üzere üç satır listelenir.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Token bilgilerini girip yükleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Token bilgilerini girip yükleme</p></figcaption></figure>
 
 ### 3. İlgili yetkinin sizde olup olmadığını kontrol edin
 
@@ -48,7 +48,7 @@ Bir yetki, işlem yapılabilir bir anahtar düğmesi olarak görünüyorsa bağl
 
 Bir yetki “Vazgeçildi” olarak görünüyorsa bağlı cüzdan o yetkiye sahip değildir ve işlem yapamaz. Yalnızca kendi elinizdeki yetkiler üzerinde işlem yapabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Vazgeçilmiş görünüm</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Vazgeçilmiş görünüm</p></figcaption></figure>
 
 ### 4. Vazgeçeceğiniz yetkileri seçip onaylayın
 

@@ -15,13 +15,13 @@ description: "Envoi groupé d’images : téléversez plusieurs images à la foi
 
 Ouvrez [Envoi groupé d’images](https://gtokentool.com/tool/upload?chainId=56) et cliquez sur le bouton de téléversement pour choisir des images locales. Les formats d’image courants sont pris en charge.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>L’outil d’envoi groupé d’images</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>L’outil d’envoi groupé d’images</p></figcaption></figure>
 
 ### 2. Téléversez et copiez les liens
 
 Une fois les images envoyées, la page renvoie des liens directement utilisables dans un contrat ; copiez-les un par un.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Copie des liens d’images après le téléversement</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Copie des liens d’images après le téléversement</p></figcaption></figure>
 
 ## Résultat et points importants
 

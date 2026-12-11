@@ -23,13 +23,13 @@ Se usa para airdrops, para fijar derechos de voto o listas de recompensas, y tam
 
 Abre [Instantánea de tokens](https://sol.gtokentool.com/zh-CN/Token/Snapshot) y elige el nodo **Main**. No requiere conectar monedero.
 
-<figure><img src="../../.gitbook/assets/image (529).png" alt=""><figcaption><p>Abrir la instantánea y elegir Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-page.png" alt=""><figcaption><p>Abrir la instantánea y elegir Main</p></figcaption></figure>
 
 ### 2. Indica el token
 
 Pega la dirección en «Dirección del token». Si se reconoce, debajo aparecen el nombre y el icono; confirma que es el token que buscas.
 
-<figure><img src="../../.gitbook/assets/image (530).png" alt=""><figcaption><p>Dirección y datos del token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-snapshot-token.png" alt=""><figcaption><p>Dirección y datos del token</p></figcaption></figure>
 
 ### 3. Filtra y pulsa «Instantánea ahora»
 

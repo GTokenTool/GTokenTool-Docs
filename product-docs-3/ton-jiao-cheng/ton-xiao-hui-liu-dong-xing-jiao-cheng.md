@@ -26,13 +26,13 @@ Di atas halaman pilih mode operasi:
 * **Operasi dompet**: memakai dompet terhubung; satu tanda tangan per langkah;
 * **Operasi private key**: impor private key atau seed phrase; tanda tangan lokal.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Bakar likuiditas"><figcaption><p>Halaman bakar likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Bakar likuiditas"><figcaption><p>Halaman bakar likuiditas</p></figcaption></figure>
 
 ### 2. Temukan dan pilih posisi LP
 
 Setelah menghubungkan atau mengimpor dompet, klik "Refresh"; halaman menampilkan pool, saldo LP, dan porsi di "Likuiditas saya". Setelah memastikan pool, klik "Pilih".
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="Posisi LP"><figcaption><p>Kotak merah: pilih posisi LP yang akan dibakar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="Posisi LP"><figcaption><p>Kotak merah: pilih posisi LP yang akan dibakar</p></figcaption></figure>
 
 ### 3. Masukkan jumlah bakar dan konfirmasi sifat permanen
 

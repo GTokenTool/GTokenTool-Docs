@@ -23,31 +23,31 @@ Il s’agit de la même fonction que dans [Créer un NFT sur Solana](mint-nft.md
 
 Ouvrez la page de création : [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), cliquez sur « Connecter le portefeuille », puis sélectionnez le nœud **Main** (mainnet). Les captures ci-dessous utilisent le testnet ; pour une création réelle, choisissez Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Cliquer sur la connexion et choisir le réseau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Cliquer sur la connexion et choisir le réseau</p></figcaption></figure>
 
 Après avoir cliqué sur « Connecter le portefeuille », une fenêtre de sélection s’ouvre : choisissez Phantom et confirmez la connexion dans le portefeuille. Le portefeuille doit contenir assez de SOL pour payer les 0.05 SOL de frais de service, le loyer des comptes, les frais de réseau et divers frais annexes ; le montant exact est celui affiché sur la page avant l’envoi.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Choisir Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Choisir Phantom</p></figcaption></figure>
 
 Une fois connecté, votre adresse s’affiche en haut à droite.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>L’adresse du portefeuille s’affiche en haut à droite</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>L’adresse du portefeuille s’affiche en haut à droite</p></figcaption></figure>
 
 ### 2. Choisir le mode NFT
 
 Ouvrez la liste déroulante « Mode de token » et sélectionnez « NFT » : la page bascule sur les champs dédiés.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Choisir le mode NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Choisir le mode NFT</p></figcaption></figure>
 
 ### 3. Importer l’image du NFT
 
 Cliquez sur la zone du logo et choisissez l’image qui servira de NFT. La page conseille 1000×1000 pixels, aux formats png, jpg et gif. Si l’import échoue, changez de réseau et réessayez. Une fois l’import réussi, l’image et le nom du fichier s’affichent dans la zone.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Importer l’image du NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Importer l’image du NFT</p></figcaption></figure>
 
 ### 4. Renseigner les informations du NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Renseigner les informations du NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Renseigner les informations du NFT</p></figcaption></figure>
 
 **Nom complet du NFT** : le nom du NFT, 32 caractères maximum.
 
@@ -59,7 +59,7 @@ Cliquez sur la zone du logo et choisissez l’image qui servira de NFT. La page 
 
 Tous les champs suivants sont facultatifs ; laissez vide ce qui ne vous concerne pas :
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Renseigner les champs facultatifs</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Renseigner les champs facultatifs</p></figcaption></figure>
 
 **Site officiel** : l’URL du site du projet.
 
@@ -75,7 +75,7 @@ Tous les champs suivants sont facultatifs ; laissez vide ce qui ne vous concerne
 
 Une fois l’interrupteur « Options avancées » activé, choisissez si vous renoncez, dès la création, aux autorités suivantes :
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Options avancées</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Options avancées</p></figcaption></figure>
 
 **Renoncer à l’autorité de mise à jour** : une fois renoncé, les métadonnées du NFT (nom, symbole, image, etc.) ne pourront plus être modifiées.
 

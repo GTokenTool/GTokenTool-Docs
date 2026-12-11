@@ -28,9 +28,9 @@ description: Тот же инструмент управления капита�
 
 Убедитесь, что слева в навигации выбран Raydium, справа отображается блок «Этот модуль · зона Raydium», а в «Выборе DEX» по умолчанию стоит Raydium AMM. Нажмите **Connect** в правом верхнем углу и убедитесь, что выбраны сеть **Solana Mainnet** и китайский язык. Все скриншоты в этой статье сделаны в пустом состоянии, без подключённого кошелька.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Вход через Raydium в управление капитализацией, DEX по умолчанию Raydium AMM"><figcaption><p>Заголовок страницы на входе через Raydium по-прежнему «Управление капитализацией», DEX по умолчанию — Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Вход через Raydium в управление капитализацией, DEX по умолчанию Raydium AMM"><figcaption><p>Заголовок страницы на входе через Raydium по-прежнему «Управление капитализацией», DEX по умолчанию — Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Торговая пара, в выборе DEX по умолчанию Raydium AMM"><figcaption><p>Тот же блок торговой пары, что и на входе через Jup, только DEX по умолчанию — Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Торговая пара, в выборе DEX по умолчанию Raydium AMM"><figcaption><p>Тот же блок торговой пары, что и на входе через Jup, только DEX по умолчанию — Raydium AMM</p></figcaption></figure>
 
 На странице нет RaydiumV2, RaydiumV3 и отдельного переключателя «Тип пула». Если нужно сменить пул внутри семейства Raydium, выберите в «Выборе DEX» Raydium AMM, Raydium CPMM или Raydium CLMM. Полный список из 11 пунктов и расхождение между «Raydium Auto» в справке на странице и выпадающим меню описаны в [руководстве по volume-боту Jupiter](jup-volume-bot.md).
 
@@ -42,7 +42,7 @@ description: Тот же инструмент управления капита�
 
 В «Журнале выполнения» те же кнопки: «Старт», «Стоп», «Очистить журнал», «Проверить пулы ликвидности», справа показано «Fee: 0.001 SOL». После нажатия «Старт» держите текущую страницу открытой, а для завершения нажмите «Стоп». В этой статье нет скриншотов результатов выполнения, и мы не нажимали «Проверить пулы ликвидности» или «Продать всё».
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Журнал выполнения: «Старт», «Стоп», комиссия 0.001 SOL"><figcaption><p>Журнал выполнения на входе через Raydium такой же, как на входе через Jup, комиссия — 0.001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Журнал выполнения: «Старт», «Стоп», комиссия 0.001 SOL"><figcaption><p>Журнал выполнения на входе через Raydium такой же, как на входе через Jup, комиссия — 0.001 SOL</p></figcaption></figure>
 
 ## Результат и важные замечания
 

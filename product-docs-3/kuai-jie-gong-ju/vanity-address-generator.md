@@ -18,13 +18,13 @@ Tips: pasang ekstensi dompet MetaMask terlebih dahulu, tutorial: [https://docs.g
 
 Buka [Alat vanity kontrak](https://gtokentool.com/tool/vanity?chainId=56), hubungkan dompet, dan pastikan jaringan.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Setelah dompet terhubung, masuk ke alat vanity kontrak</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Setelah dompet terhubung, masuk ke alat vanity kontrak</p></figcaption></figure>
 
 ### 2. Atur awalan/akhiran lalu pindai
 
 Isi awalan atau akhiran alamat yang diinginkan, lalu klik mulai pindai; pemindaian dihitung lokal dan gratis.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Salin Bytecode dan deploy
 

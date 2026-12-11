@@ -20,47 +20,47 @@ PancakeSwap ist der meistgenutzte DEX auf BSC. Diese Anleitung folgt dem Standar
 
 Öffne PancakeSwap: [https://pancakeswap.finance/?chain=bsc](https://pancakeswap.finance/?chain=bsc) und klicke oben rechts auf Wallet verbinden.
 
-<figure><img src="../.gitbook/assets/1 (1).jpg" alt=""><figcaption><p>PancakeSwap öffnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-home.png" alt=""><figcaption><p>PancakeSwap öffnen</p></figcaption></figure>
 
 Wähle MetaMask und bestätige in der Wallet.
 
-<figure><img src="../.gitbook/assets/2 (1).jpg" alt=""><figcaption><p>Wallet wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-connect-wallet.png" alt=""><figcaption><p>Wallet wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).jpg" alt=""><figcaption><p>Verbunden</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-wallet-connected.png" alt=""><figcaption><p>Verbunden</p></figcaption></figure>
 
 ### 2. Liquiditätsseite öffnen und V2 wählen
 
 Im Menü findest du „Earn“ → „Farm / Liquidity“, oder du öffnest direkt die [Seite deiner Liquiditätspositionen](https://pancakeswap.finance/liquidity/positions).
 
-<figure><img src="../.gitbook/assets/4 (1).jpg" alt=""><figcaption><p>Zu Liquidität wechseln</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Zu Liquidität wechseln</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/5.jpg" alt=""><figcaption><p>Seite der Liquiditätspositionen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Seite der Liquiditätspositionen</p></figcaption></figure>
 
 Klicke auf „Add Liquidity“.
 
-<figure><img src="../.gitbook/assets/6.jpg" alt=""><figcaption><p>Liquidität hinzufügen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Liquidität hinzufügen</p></figcaption></figure>
 
 ### 3. Handelspaar wählen
 
 Wähle zwei Token: links meist BNB oder USDT, rechts dein eigener Token.
 
-<figure><img src="../.gitbook/assets/7.jpg" alt=""><figcaption><p>Handelspaar wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-pair.png" alt=""><figcaption><p>Handelspaar wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (1).jpg" alt=""><figcaption><p>Eigenen Token suchen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Eigenen Token suchen</p></figcaption></figure>
 
 Nach der Auswahl unbedingt „Add V2 Liquidity“ nehmen. V3 passt nur zu Standard-Token; Token mit Mechanik müssen in V2.
 
-<figure><img src="../.gitbook/assets/9.jpg" alt=""><figcaption><p>V2 wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>V2 wählen</p></figcaption></figure>
 
 ### 4. Mengen eingeben, autorisieren und hinzufügen
 
 Trage die Mengen beider Token nach deinem Plan ein. Das Verhältnis der beiden Mengen ist der Startpreis: 1000 USDT + 1000 Token bedeuten einen Startpreis von 1U.
 
-<figure><img src="../.gitbook/assets/13.jpg" alt=""><figcaption><p>Mengen beider Seiten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enter-amounts.png" alt=""><figcaption><p>Mengen beider Seiten eintragen</p></figcaption></figure>
 
 Bestätige zuerst die Freigabe für USDT und dann für deinen Token.
 
-<figure><img src="../.gitbook/assets/12.jpg" alt=""><figcaption><p>Token autorisieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Token autorisieren</p></figcaption></figure>
 
 Nach der Freigabe klickst du auf „Add“ und bestätigst in der Wallet. Zurück auf der Liquiditätsseite siehst du danach deinen Pool.
 
@@ -70,25 +70,25 @@ Nach der Freigabe klickst du auf „Add“ und bestätigst in der Wallet. Zurüc
 
 Suche auf der Liquiditätsseite deine Position und klicke auf „Manage this pair“.
 
-<figure><img src="../.gitbook/assets/15.jpg" alt=""><figcaption><p>Position verwalten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Position verwalten</p></figcaption></figure>
 
 Klicke auf „Remove“.
 
-<figure><img src="../.gitbook/assets/16.jpg" alt=""><figcaption><p>Liquidität entfernen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Liquidität entfernen</p></figcaption></figure>
 
 Wähle den Anteil: 50 % für die Hälfte, `Max` für 100 %.
 
-<figure><img src="../.gitbook/assets/17.jpg" alt=""><figcaption><p>Anteil wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-percentage.png" alt=""><figcaption><p>Anteil wählen</p></figcaption></figure>
 
 Klicke auf Freigeben und bestätige in der Wallet.
 
-<figure><img src="../.gitbook/assets/18.jpg" alt=""><figcaption><p>Freigabe</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-enable.png" alt=""><figcaption><p>Freigabe</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Wallet bestätigen</p></figcaption></figure>
 
 Dann noch einmal „Remove“ und die Transaktion schrittweise bestätigen – die Liquidität ist draußen. Zurück auf der Liquiditätsseite ist die Position verschwunden.
 
-<figure><img src="../.gitbook/assets/20.jpg" alt=""><figcaption><p>Entfernen bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Entfernen bestätigen</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/21.jpg" alt=""><figcaption><p>Auf die Chain warten</p></figcaption></figure>
 

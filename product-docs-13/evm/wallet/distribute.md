@@ -21,11 +21,11 @@ description: "कई ट्रांज़िट वॉलेट से, बै�
 
 STEP 01 में ट्रांज़िट की संख्या भरें और «1 ट्रांज़िट बनाएँ» दबाएँ, या संख्या के हिसाब से बनाएँ। ट्रांज़िट वॉलेट लोकल बनते हैं, अलग से तैयार करने की ज़रूरत नहीं।
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step1.png" alt=""><figcaption><p>STEP 01: ट्रांज़िट की संख्या भरें और ट्रांज़िट वॉलेट बनाएँ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: ट्रांज़िट की संख्या भरें और ट्रांज़िट वॉलेट बनाएँ</p></figcaption></figure>
 
 बनने के बाद पेज पर रिकवरी फ्रेज़ दिखेगी। पक्का करें कि आपने उसे ऑफ़लाइन सेव कर लिया है, «रिकवरी फ्रेज़ मैंने सेव कर ली है» पर टिक लगाएँ, फिर अगले चरण पर जाएँ।
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-generated.png" alt=""><figcaption><p>ट्रांज़िट वॉलेट बनने के बाद रिकवरी फ्रेज़ सेव करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>ट्रांज़िट वॉलेट बनने के बाद रिकवरी फ्रेज़ सेव करें</p></figcaption></figure>
 
 ### 2. पैसा भेजें
 
@@ -37,7 +37,7 @@ STEP 02 में जाएँ और भरें:
 
 पेज पर ट्रांज़िट गैस, सेवा शुल्क, पैसा भेजने वाले वॉलेट की गैस और अनुमानित प्राप्ति रकम दिखती है।
 
-<figure><img src="../../.gitbook/assets/wallet-distribute-step2.png" alt=""><figcaption><p>STEP 02: पैसा भेजने वाला वॉलेट, रकम और प्राप्ति पता भरें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-distribute-step2.png" alt=""><figcaption><p>STEP 02: पैसा भेजने वाला वॉलेट, रकम और प्राप्ति पता भरें</p></figcaption></figure>
 
 ### 3. प्रगति देखें
 

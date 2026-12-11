@@ -22,7 +22,7 @@ Das Tool **Liquiditätspool erstellen** von GTokenTool bündelt das Anlegen von 
 
 Prüfe oben rechts Chinesisch und **Solana Mainnet** und klicke auf „Connect“, um die Wallet mit den Token zu verbinden.
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca im leeren Zustand"><figcaption><p>Liquiditätspool erstellen · Orca (Gebühr: 0,08 SOL pro Anlegen)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca im leeren Zustand"><figcaption><p>Liquiditätspool erstellen · Orca (Gebühr: 0,08 SOL pro Anlegen)</p></figcaption></figure>
 
 ### 2. Plattform-Tab „Orca“ wählen
 

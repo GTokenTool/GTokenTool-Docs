@@ -24,9 +24,9 @@ description: "أنشئ مجمعًا لزوج عملة مستقرة على Pancak
 
 بعد نجاح الربط يظهر عنوان محفظتك أعلى اليمين.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>صفحة إنشاء مجمع مستقر V3</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>صفحة إنشاء مجمع مستقر V3</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>ربط المحفظة: اختر محفظة المتصفح وحوّلها إلى BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>ربط المحفظة: اختر محفظة المتصفح وحوّلها إلى BNB Chain</p></figcaption></figure>
 
 ### 2. اختر عملة المجمع الأساسية
 
@@ -34,7 +34,7 @@ description: "أنشئ مجمعًا لزوج عملة مستقرة على Pancak
 
 عملة المجمع الأساسية هي العملة المستقرة في الطرف الآخر، وكل سعر تدخله لاحقًا يُحسب بهذه العملة.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>اختيار المنصة وعملة المجمع الأساسية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>اختيار المنصة وعملة المجمع الأساسية</p></figcaption></figure>
 
 ### 3. أدخل عنوان عملة المشروع
 
@@ -44,7 +44,7 @@ description: "أنشئ مجمعًا لزوج عملة مستقرة على Pancak
 المجمع المستقر يدعم العملات القياسية فقط. العملات ذات الضريبة أو خصم التحويل أو أي آلية أخرى تُستخدم معها سيولة V2، لا المجمع المستقر.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>إدخال عنوان عملة المشروع والتأكد من الرمز والخانات والرصيد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>إدخال عنوان عملة المشروع والتأكد من الرمز والخانات والرصيد</p></figcaption></figure>
 
 ### 4. أدخل سعر التداول وكمية الإضافة
 
@@ -53,7 +53,7 @@ description: "أنشئ مجمعًا لزوج عملة مستقرة على Pancak
 
 بفئة رسوم 0.01% تضع الصفحة السيولة على جهة عملة المشروع فقط: إذا كانت عملة المشروع token0 يكون النطاق أعلى السعر الحالي، وإذا كانت token1 يكون النطاق أدناه. تأكد من ترتيب عملة المشروع وعملة المجمع الأساسية قبل إدخال السعر، حتى لا ينفتح النطاق في الاتجاه المعاكس.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>اختيار عملة المجمع الأساسية وإدخال عنوان العملة والسعر والكمية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>اختيار عملة المجمع الأساسية وإدخال عنوان العملة والسعر والكمية</p></figcaption></figure>
 
 ### 5. اضغط «إضافة فورية»
 
@@ -61,7 +61,7 @@ description: "أنشئ مجمعًا لزوج عملة مستقرة على Pancak
 
 أول استخدام لهذه العملة يتطلب الموافقة لمسار إنشاء المجمع، وستظهر نافذتا تأكيد في المحفظة: **الموافقة** ثم **إنشاء المجمع**. بعد نجاح المعاملة تعرض الصفحة «تم إنشاء المجمع بنجاح» وهاش المعاملة.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>تم إنشاء المجمع: يظهر هاش المعاملة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>تم إنشاء المجمع: يظهر هاش المعاملة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

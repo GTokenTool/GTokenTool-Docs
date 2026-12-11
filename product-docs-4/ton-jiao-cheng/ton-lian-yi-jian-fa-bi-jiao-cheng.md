@@ -28,7 +28,7 @@ Abre la página de emisión [https://ton.gtokentool.com/create](https://ton.gtok
 
 En la ventana elige **Wallets** y luego **Tonkeeper**; confirma la conexión en el monedero.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Pulsa «Conectar monedero» arriba a la derecha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Pulsa «Conectar monedero» arriba a la derecha</p></figcaption></figure>
 
 ### 2. Rellena los datos del token
 
@@ -44,7 +44,7 @@ En la ventana elige **Wallets** y luego **Tonkeeper**; confirma la conexión en 
 
 **Descripción:** opcional, una frase sobre el proyecto.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Rellena los datos del token</p></figcaption></figure>
 
 ### 3. Revisa las comisiones y despliega
 
@@ -52,7 +52,7 @@ El «Desglose de comisiones» del pie muestra la comisión de plataforma de **5 
 
 Revisa todo y pulsa «Desplegar»; confirma en Tonkeeper y paga. (El título de la ventana puede mostrar «Keeper»: es el mismo monedero; si aún no has conectado, el botón dice «Conectar monedero» y solo cambia a «Desplegar» al conectar.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Confirma la transacción en el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Confirma la transacción en el monedero</p></figcaption></figure>
 
 ### 4. Después del despliegue
 

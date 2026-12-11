@@ -26,17 +26,17 @@ Open de updatepagina: [https://sol.gtokentool.com/zh-CN/Token/management/actions
 
 Verbind je wallet en kies bij de netwerknode **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Wallet verbinden en mainnet kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Wallet verbinden en mainnet kiezen</p></figcaption></figure>
 
 ### 2. Het token invoeren en controleren of je het updaterecht hebt
 
 Voer het tokenadres in; de pagina laadt de huidige info van het token.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Tokenadres invoeren en tokeninfo laden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Tokenadres invoeren en tokeninfo laden</p></figcaption></figure>
 
 Heeft de huidige wallet geen updaterecht, dan meldt de pagina onderaan dat wijzigen niet mogelijk is. Verbind dan een wallet die het updaterecht wel heeft. Is het updaterecht al opgegeven, dan valt er niets meer aan de info te veranderen.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Zo ziet het eruit zonder recht</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Zo ziet het eruit zonder recht</p></figcaption></figure>
 
 ### 3. De nieuwe tokeninfo invullen
 

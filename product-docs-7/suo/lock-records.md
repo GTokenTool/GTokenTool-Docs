@@ -18,7 +18,7 @@ description: "اعرض أقفال العملات وأقفال LP التي أنش
 
 افتح [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56)، واربط المحفظة التي أنشأت القفل بها، واختر الشبكة الصحيحة.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>سجلات القفل: أقفال العملات وأقفال LP معًا</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>سجلات القفل: أقفال العملات وأقفال LP معًا</p></figcaption></figure>
 
 تعرض القائمة أقفال العملات وأقفال LP معًا، وتشمل رقم السجل والنوع وعنوان العملة أو LP واسم القفل والكمية المقفلة والكمية المفكوكة ووقت فك القفل والحالة.
 
@@ -36,7 +36,7 @@ description: "اعرض أقفال العملات وأقفال LP التي أنش
 
 ### 4. تمديد مدة القفل
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>اضغط «زيادة مدة القفل» ثم أدخل وقت فك قفل أبعد</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>اضغط «زيادة مدة القفل» ثم أدخل وقت فك قفل أبعد</p></figcaption></figure>
 
 اضغط `زيادة مدة القفل` على يمين السجل، واختر وقتًا أبعد من وقت فك القفل الحالي. بعد التأكيد تبقى الكمية المقفلة كما هي، ويُؤجَّل وقت فك القفل فقط.
 

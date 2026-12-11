@@ -21,11 +21,11 @@ Alur pembuatannya hampir sama dengan [Membuat staking mining](create-mining.md);
 
 Buka [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), hubungkan dompet, dan pilih jaringan.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Isi parameter staking NFT mining</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Isi parameter staking NFT mining</p></figcaption></figure>
 
 ### 2. Isi parameter mining
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Isi kontrak NFT, token reward, dan reward harian</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Isi kontrak NFT, token reward, dan reward harian</p></figcaption></figure>
 
 * **Waktu mulai**: bunga baru mulai dihitung setelah waktu ini.
 * **Durasi mining (hari)**: berapa hari pool berjalan.
@@ -36,7 +36,7 @@ Buka [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.co
 
 ### 3. Batasan opsional
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Atur masa kunci dan batas per alamat serta batasan opsional lain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Atur masa kunci dan batas per alamat serta batasan opsional lain</p></figcaption></figure>
 
 Setelah menyalakan sakelar terkait, Anda bisa mengatur:
 
@@ -50,7 +50,7 @@ Halaman menghitung total jumlah reward secara real-time; periksa saldo token rew
 
 Setelah memastikan parameter, klik `Konfirmasi buat staking NFT`, selesaikan otorisasi token reward dan bayar biaya deploy serta gas di dompet. Setelah deploy berhasil, pool langsung muncul di [Daftar staking NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Periksa biaya lalu konfirmasi pembuatan staking NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Periksa biaya lalu konfirmasi pembuatan staking NFT</p></figcaption></figure>
 
 ## Hasil dan catatan
 

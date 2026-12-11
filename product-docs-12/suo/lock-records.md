@@ -18,7 +18,7 @@ Zowel tokenvergrendelingen als LP-vergrendelingen komen na het aanmaken in «Mij
 
 Open [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), verbind de wallet waarmee je hebt vergrendeld en kies het juiste netwerk.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Mijn lockrecords: token- en LP-vergrendelingen bij elkaar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Mijn lockrecords: token- en LP-vergrendelingen bij elkaar</p></figcaption></figure>
 
 De lijst toont zowel token- als LP-vergrendelingen, met recordnummer, type, token- of LP-adres, naam van de vergrendeling, vergrendeld aantal, al ontgrendeld aantal, ontgrendeltijd en status.
 
@@ -36,7 +36,7 @@ Voor de termijn is er geen ontgrendeloptie en het contract ondersteunt ook geen 
 
 ### 4. De looptijd verlengen
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Na «Vergrendelingsduur verlengen» vul je een latere ontgrendeltijd in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Na «Vergrendelingsduur verlengen» vul je een latere ontgrendeltijd in</p></figcaption></figure>
 
 
 Klik rechts in het record op `Vergrendelingsduur verlengen` en kies een moment dat later ligt dan de huidige ontgrendeltijd. Na bevestiging blijft het vergrendelde aantal gelijk en schuift alleen de ontgrendeltijd op.

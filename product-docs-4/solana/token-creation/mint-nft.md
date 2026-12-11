@@ -28,13 +28,13 @@ Abre [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool
 
 Pulsa «Conectar monedero», confirma y elige el nodo **Main**. La imagen usa la red de prueba; para crear de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/image (386).png" alt=""><figcaption><p>Conectar el monedero y elegir Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Conectar el monedero y elegir Main</p></figcaption></figure>
 
 ### 2. Elige el modo NFT y rellena los datos
 
 En «Modo de token» elige «NFT»; la página cambia los campos. Sube la imagen y rellena:
 
-<figure><img src="../../.gitbook/assets/image (392).png" alt=""><figcaption><p>Elegir el modo NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Elegir el modo NFT</p></figcaption></figure>
 
 **Nombre completo**: máximo 32 caracteres.
 
@@ -46,7 +46,7 @@ En «Modo de token» elige «NFT»; la página cambia los campos. Sube la imagen
 
 Activa «`Añadir contacto`» y rellena lo necesario.
 
-<figure><img src="../../.gitbook/assets/image (402).png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Añadir contacto</p></figcaption></figure>
 
 **Web**, **Telegram**, **Twitter (X)** y **Discord**.
 
@@ -54,7 +54,7 @@ Activa «`Añadir contacto`» y rellena lo necesario.
 
 Al activarlas decides si renuncias a:
 
-<figure><img src="../../.gitbook/assets/image (416).png" alt=""><figcaption><p>Permisos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Permisos</p></figcaption></figure>
 
 * **Actualización**: no se podrán cambiar los metadatos (nombre, símbolo, imagen, etc.).
 * **Congelación**: no se podrán congelar tokens de los tenedores.
@@ -64,7 +64,7 @@ Al activarlas decides si renuncias a:
 
 Revisa y pulsa «`Confirm`»; confirma y paga en el monedero.
 
-<figure><img src="../../.gitbook/assets/image (436).png" alt=""><figcaption><p>Confirmar en el monedero</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-deploy.png" alt=""><figcaption><p>Confirmar en el monedero</p></figcaption></figure>
 
 ### 6. Consulta el NFT
 

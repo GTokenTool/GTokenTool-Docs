@@ -26,13 +26,13 @@ description: "STON.fi पूल से लिक्विडिटी निक�
 * **वॉलेट ऑपरेशन**: कनेक्ट किया हुआ वॉलेट इस्तेमाल करें; एक वॉलेट हर चरण पर एक साइन करता है;
 * **प्राइवेट की ऑपरेशन**: प्राइवेट की या रिकवरी फ्रेज़ इंपोर्ट करके लोकल साइन करें; कई वॉलेट का बैच में पूल हटाने के लिए सही है।
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="लिक्विडिटी हटाएँ"><figcaption><p>लिक्विडिटी हटाने का पेज</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="लिक्विडिटी हटाएँ"><figcaption><p>लिक्विडिटी हटाने का पेज</p></figcaption></figure>
 
 ### 2. LP पोज़िशन खोजें और चुनें
 
 वॉलेट कनेक्ट या इंपोर्ट करने के बाद «रीफ़्रेश» पर क्लिक करें; पेज «मेरी लिक्विडिटी» में पते के पास मौजूद पूल, LP बैलेंस, LP में हिस्सा और अनुमानित कीमत दिखाता है। पूल जाँचकर «चुनें» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP पोज़िशन"><figcaption><p>लाल बॉक्स: जिस LP पोज़िशन से निकालना है उसे चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP पोज़िशन"><figcaption><p>लाल बॉक्स: जिस LP पोज़िशन से निकालना है उसे चुनें</p></figcaption></figure>
 
 ### 3. निकालने का प्रतिशत सेट करें
 

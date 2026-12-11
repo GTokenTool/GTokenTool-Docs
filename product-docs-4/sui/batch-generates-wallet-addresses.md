@@ -25,13 +25,13 @@ La generación es completamente local, no pasa por el servidor y es gratuita.
 
 Abre [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Crear monederos"><figcaption><p>Página de creación: indica la cantidad</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Crear monederos"><figcaption><p>Página de creación: indica la cantidad</p></figcaption></figure>
 
 ### 2. Indica la cantidad y genera
 
 Escribe cuántos monederos quieres y pulsa «Generar monederos»; el navegador genera las direcciones y claves en local y las muestra en la tabla.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Resultado"><figcaption><p>Generación: lista de direcciones y claves</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Resultado"><figcaption><p>Generación: lista de direcciones y claves</p></figcaption></figure>
 
 ### 3. Exporta a Excel y haz copia
 

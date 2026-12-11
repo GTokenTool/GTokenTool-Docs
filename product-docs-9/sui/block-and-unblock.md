@@ -26,7 +26,7 @@ Token verwalten: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“; am besten mit Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token suchen oder auswählen
 
@@ -42,7 +42,7 @@ Klicke auf den Tab „Konto einfrieren“ und trage unter „Adresse“ die zu s
 * **Global sperren**: alle Transfers dieses Tokens auf einmal unterbinden – für den Notfall
 * **Globale Sperre aufheben**: Transfers wieder freigeben
 
-<figure><img src="../.gitbook/assets/sui-manage-freeze-action.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-freeze.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
 
 Prüfe die Adresse und klicke auf die passende Schaltfläche; bestätige die Transaktion im Wallet-Fenster (Gebühr 1 SUI).
 
@@ -50,7 +50,7 @@ Prüfe die Adresse und klicke auf die passende Schaltfläche; bestätige die Tra
 
 Klicke auf den Tab „Konto freigeben“, trage die freizugebende Adresse ein, klicke auf „Sperre aufheben“ und bestätige in der Wallet.
 
-<figure><img src="../.gitbook/assets/sui-manage-unfreeze-action.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-unfreeze.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
 
 ### 5. Ergebnis ansehen
 

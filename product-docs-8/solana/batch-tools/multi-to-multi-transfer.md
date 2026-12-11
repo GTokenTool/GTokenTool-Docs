@@ -36,7 +36,7 @@ En haut à droite, choisissez **Solana Mainnet**. Dans « Préparation », rense
 
 Après avoir vérifié que le nombre de lignes correspond et que les adresses sont correctes, cliquez sur « Suivant ». En bas de page, les frais sont indiqués à environ **0.001 SOL** (par paire).
 
-<figure><img src="../../.gitbook/assets/03-m2m-form-step1.png" alt="Étape de préparation du transfert plusieurs vers plusieurs"><figcaption><p>Transfert plusieurs vers plusieurs · étape 1 : préparation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Étape de préparation du transfert plusieurs vers plusieurs"><figcaption><p>Transfert plusieurs vers plusieurs · étape 1 : préparation</p></figcaption></figure>
 
 ### 2. « Confirmation » : définir les montants et l’intervalle
 

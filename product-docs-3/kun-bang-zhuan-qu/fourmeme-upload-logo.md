@@ -31,7 +31,7 @@ Buka [Zona Four](https://www.gtokentool.com/bundle), di "Info token → Logo URL
 
 Setelah pratinjau di kiri tampil normal, isi nama token, simbol, dan deskripsi, lalu ikuti [Tutorial FOUR buat token dan bundling buy](four-create-and-buy.md) untuk menyelesaikan pembuatan.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>Tempel tautan gambar static.four.meme ke Logo URL di Zona Four</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>Tempel tautan gambar static.four.meme ke Logo URL di Zona Four</p></figcaption></figure>
 
 ## Hasil dan catatan
 

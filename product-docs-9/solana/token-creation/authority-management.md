@@ -32,13 +32,13 @@ Token, die über GTokenTool ausgegeben und mit Logo hochgeladen wurden, tragen a
 
 Verbinde das Wallet und wähle als Netzwerk **Main** (Mainnet).
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Wallet verbinden und Mainnet wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Wallet verbinden und Mainnet wählen</p></figcaption></figure>
 
 ### 2. Token-Adresse eingeben und laden
 
 Trage die Token-Adresse unter „Token-Adresse“ ein und lade sie. Die Seite zeigt die Token-Daten (Name, Token-Standard, Gesamtangebot); darunter listet der Bereich „Rechteverwaltung“ die drei Punkte Freeze-Recht aufgeben, Mint-Recht aufgeben und Update-Recht aufgeben.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Token-Daten eingeben und laden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Token-Daten eingeben und laden</p></figcaption></figure>
 
 ### 3. Prüfen, ob du das jeweilige Recht hast
 
@@ -48,7 +48,7 @@ Wird ein Recht als bedienbarer Schalter angezeigt, hält das verbundene Wallet d
 
 Steht bei einem Recht „aufgegeben“, hält das Wallet es nicht und du kannst nichts tun. Du kannst nur über Rechte verfügen, die dir gehören.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Bereits aufgegeben</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Bereits aufgegeben</p></figcaption></figure>
 
 ### 4. Recht zum Aufgeben wählen und bestätigen
 

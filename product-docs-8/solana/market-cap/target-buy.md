@@ -22,7 +22,7 @@ Ouvrez la page d’achat ciblé : [https://sol.gtokentool.com/zh-CN/market/buyTo
 
 Cliquez sur **Connect** en haut à droite pour connecter le portefeuille, puis vérifiez que le réseau est **Solana Mainnet** et la langue, le chinois. Les captures de cet article montrent l’état vide, portefeuille non connecté.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Page d’achat ciblé, Connect et Solana Mainnet en haut à droite"><figcaption><p>Ouvrez la page d’achat ciblé, connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Page d’achat ciblé, Connect et Solana Mainnet en haut à droite"><figcaption><p>Ouvrez la page d’achat ciblé, connectez le portefeuille et vérifiez le réseau Solana Mainnet</p></figcaption></figure>
 
 ### 2. Renseigner « Token à acheter », choisir le token de paiement et le DEX
 
@@ -34,9 +34,9 @@ Tokens de paiement disponibles : SOL natif (par défaut à l’ouverture de la p
 
 L’aide intégrée précise que le slippage est fixé à 10 % (1000 bps). Cette page ne propose aucun champ de slippage modifiable.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Token de paiement et choix du DEX, première partie du menu"><figcaption><p>Token de paiement : SOL par défaut ; choix du DEX : Raydium CLMM par défaut. La première partie du menu comprend Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk et le site officiel Pump</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Token de paiement et choix du DEX, première partie du menu"><figcaption><p>Token de paiement : SOL par défaut ; choix du DEX : Raydium CLMM par défaut. La première partie du menu comprend Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk et le site officiel Pump</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Seconde partie du menu Choix du DEX"><figcaption><p>La seconde partie du menu comprend PumpFun Swap, BoopFun, Moonit, Meteora (Believe) et Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Seconde partie du menu Choix du DEX"><figcaption><p>La seconde partie du menu comprend PumpFun Swap, BoopFun, Moonit, Meteora (Believe) et Orca</p></figcaption></figure>
 
 ### 3. Importer le portefeuille de financement
 
@@ -46,23 +46,23 @@ Ne saisissez votre clé privée que sur la page officielle et ne la transmettez 
 
 Tous les frais sont payés par le portefeuille de financement : les 0.001 SOL de frais de service par achat, les frais de réseau et le rent lorsque l’adresse destinataire n’a pas encore de compte de token.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Portefeuille de financement : clé privée, non importé, lire le portefeuille"><figcaption><p>Le portefeuille de financement s’importe par « clé privée ». Tant que rien n’est importé, « non importé » s’affiche et « Lire le portefeuille » reste indisponible</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Portefeuille de financement : clé privée, non importé, lire le portefeuille"><figcaption><p>Le portefeuille de financement s’importe par « clé privée ». Tant que rien n’est importé, « non importé » s’affiche et « Lire le portefeuille » reste indisponible</p></figcaption></figure>
 
 ### 4. Saisir les adresses de portefeuille qui doivent recevoir le token
 
 Dans « 03 Paramètres d’achat », renseignez les adresses destinataires dans « Adresses de portefeuille à créditer » ; le texte indicatif est « Une adresse de portefeuille par ligne ». En dessous s’affiche « une adresse de portefeuille par ligne · nombre d’adresses après dédoublonnage », avec 0 à l’état vide.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Adresses de portefeuille à créditer, état vide"><figcaption><p>Saisissez une adresse destinataire par ligne ; le nombre d’adresses après dédoublonnage s’affiche en dessous</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Adresses de portefeuille à créditer, état vide"><figcaption><p>Saisissez une adresse destinataire par ligne ; le nombre d’adresses après dédoublonnage s’affiche en dessous</p></figcaption></figure>
 
 ### 5. Définir le montant d’achat
 
 Par défaut, « Montant d’achat · aléatoire » est désactivé et le champ unique « Montant d’achat » est à 0.00001 SOL (valeur fixe). Modifiez ce montant selon vos besoins réels, sauf si vous voulez vraiment acheter aussi peu.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Montant d’achat fixe par défaut : 0.00001 SOL"><figcaption><p>Par défaut, « Montant d’achat · aléatoire » est désactivé et « Montant d’achat » vaut 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Montant d’achat fixe par défaut : 0.00001 SOL"><figcaption><p>Par défaut, « Montant d’achat · aléatoire » est désactivé et « Montant d’achat » vaut 0.00001 SOL</p></figcaption></figure>
 
 Pour un montant aléatoire, activez « Montant d’achat · aléatoire » et renseignez « minimum » et « maximum ». L’aide intégrée précise que le montant aléatoire n’est tiré qu’une fois : toutes les adresses de ce cycle utilisent la même valeur ; pour une quantité précise, utilisez un montant fixe.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Minimum et maximum après activation de Montant d’achat · aléatoire"><figcaption><p>Après avoir activé « Montant d’achat · aléatoire », renseignez le minimum et le maximum</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Minimum et maximum après activation de Montant d’achat · aléatoire"><figcaption><p>Après avoir activé « Montant d’achat · aléatoire », renseignez le minimum et le maximum</p></figcaption></figure>
 
 ### 6. Cliquer sur « Démarrer » et consulter le journal d’exécution
 
@@ -70,7 +70,7 @@ Dans « 04 Paramètres d’exécution », le bouton est « Démarrer » au repos
 
 Après avoir cliqué sur « Démarrer », les adresses sont achetées l’une après l’autre, dans l’ordre. L’exécution s’arrête automatiquement après la dernière adresse ; l’aide intégrée précise qu’il est aussi possible d’arrêter en cours de route. Une ligne en échec est enregistrée dans le journal, puis le traitement passe à l’adresse suivante. Gardez la page ouverte jusqu’à la fin de la tâche. Cet article ne contient aucune capture de résultat.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Paramètres d’exécution : Démarrer, frais 0.001 SOL, journal vide"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL ; à l’état vide, le journal d’exécution affiche un texte d’explication</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Paramètres d’exécution : Démarrer, frais 0.001 SOL, journal vide"><figcaption><p>Cliquez sur « Démarrer ». Frais : 0.001 SOL ; à l’état vide, le journal d’exécution affiche un texte d’explication</p></figcaption></figure>
 
 ## Résultat et points importants
 

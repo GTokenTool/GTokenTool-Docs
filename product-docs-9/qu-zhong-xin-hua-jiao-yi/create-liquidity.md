@@ -38,7 +38,7 @@ Füge im Feld „Token-Adresse“ die Adresse deines ERC-20 ein und klicke auf `
 * Ist keine Pool-Währung gespeichert, fordert die Seite dich auf, Pool-Währung und Route selbst zu wählen.
 * Ein bestehendes Paar wird direkt mit Adresse angezeigt; gibt es keines, wird es beim Hinzufügen anteilig angelegt.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>V2-Liquidität hinzufügen: Token-Adresse, Route, Mengen beider Seiten und Plattformgebühr</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>V2-Liquidität hinzufügen: Token-Adresse, Route, Mengen beider Seiten und Plattformgebühr</p></figcaption></figure>
 
 ### 3. Pool-Währung wählen, Mengen und Slippage eintragen
 
@@ -62,7 +62,7 @@ Wechsle in den Tab „Liquidität zurückziehen“:
 
 Die native Seite wird über die Route in BNB aufgelöst und an dich zurückgezahlt.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>V2-Liquidität zurückziehen: LP auslesen und beide Assets anteilig zurückholen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>V2-Liquidität zurückziehen: LP auslesen und beide Assets anteilig zurückholen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

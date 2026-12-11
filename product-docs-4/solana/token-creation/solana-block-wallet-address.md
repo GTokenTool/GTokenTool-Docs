@@ -22,7 +22,7 @@ Abre [https://sol.gtokentool.com/zh-CN/Token/management/actions/freeze](https://
 
 Conecta el monedero y elige el nodo **Main**.
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
 
 ### 2. Elige el modo: una cuenta o lote
 
@@ -30,13 +30,13 @@ Arriba hay dos modos: «Congelar / descongelar» para una sola dirección y «Co
 
 En el modo individual, pulsa «Congelar / descongelar»; sirve para una cartera o una cuenta de token. La cuenta congelada no puede recibir ni enviar el token.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Congelación individual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Congelación individual</p></figcaption></figure>
 
 ### 3. Indica la dirección y ejecuta «Congelar» o «Descongelar»
 
 Primero indica el token en «Dirección del token». Al cargar, el «Resumen» de la derecha muestra la dirección del permiso de congelación y si el monedero actual lo tiene (solo se puede continuar si dice «el monedero actual tiene permiso»).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Introducir el token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Introducir el token</p></figcaption></figure>
 
 Después, en «Dirección de la operación»:
 
@@ -46,33 +46,33 @@ Después, en «Dirección de la operación»:
 
 Al terminar, el resumen muestra el símbolo, la tenencia y el estado de congelación. Revísalo y pulsa el botón de la derecha; confirma en el monedero.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Tipo, dirección y acción</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Tipo, dirección y acción</p></figcaption></figure>
 
 ### 4. Congelación en lote
 
 Si hay que procesar varias direcciones, pulsa «Congelar / descongelar en lote»: primero filtra los tenedores y luego congela o descongela los seleccionados.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Congelación en lote</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Congelación en lote</p></figcaption></figure>
 
 **① Indica el token**: igual que en el modo individual.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Introducir el token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Introducir el token</p></figcaption></figure>
 
 **② Elige tipo y acción**: «cartera tenedora» o «cuenta de token»; «Congelar» o «Descongelar».
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Tipo de dirección y acción</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Tipo de dirección y acción</p></figcaption></figure>
 
 **③ Filtros (opcional)**: «valor de la posición» (≥ cuántos SOL) y «saldo del token» (≥ cuánto). El valor se convierte con el precio actual; si rellenas ambos, se mantienen las direcciones que cumplan cualquiera.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Valor y saldo, opcionales</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Valor y saldo, opcionales</p></figcaption></figure>
 
 **④ Lista blanca (opcional)**: una dirección por línea; no se congelan.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Lista blanca (exclusiones)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Lista blanca (exclusiones)</p></figcaption></figure>
 
 **⑤ Genera la lista**: pulsa «Consultar carteras tenedoras»; las direcciones que cumplan entran en la «lista negra» con su número. Revisa la lista una a una, envía el lote y confirma en el monedero.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Consultar tenedores y generar la lista</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Consultar tenedores y generar la lista</p></figcaption></figure>
 
 ## Resultado y avisos
 

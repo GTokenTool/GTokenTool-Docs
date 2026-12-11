@@ -19,37 +19,37 @@ Arbitrum — это Layer 2 для Ethereum с более низким газо�
 
 Откройте [страницу обмена Uniswap](https://app.uniswap.org/swap?chain=arbitrum), переключите сеть кошелька на Arbitrum, подключите кошелёк и откройте страницу пулов V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Подключаемся к сети Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Подключаемся к сети Arbitrum</p></figcaption></figure>
 
 ### 2. Создайте позицию
 
 Нажмите «New Position» и выберите два токена, для которых хотите предоставить ликвидность.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Создаём позицию</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Создаём позицию</p></figcaption></figure>
 
 ### 3. Укажите ценовой диапазон
 
 Задайте Min Price и Max Price. Чем уже диапазон, тем эффективнее капитал, но тем быстрее цена выходит за его пределы.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Задаём ценовой диапазон</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Задаём ценовой диапазон</p></figcaption></figure>
 
 ### 4. Выберите ставку комиссии
 
 0.05% подходит для пар стейблкоинов, 0.3% — для обычных активов, 1% — для нишевых.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Выбираем ставку комиссии</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Выбираем ставку комиссии</p></figcaption></figure>
 
 ### 5. Введите суммы по обеим сторонам
 
 Введите количество обоих токенов, как подсказывает страница, и проверьте пропорцию и предварительные параметры позиции.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Вводим суммы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Вводим суммы</p></figcaption></figure>
 
 ### 6. Одобрите токены и отправьте
 
 При первом использовании токена нужно дать одобрение, затем подтвердить добавление ликвидности в кошельке. После успеха NFT позиции появится на странице пулов.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Подтверждаем добавление</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Подтверждаем добавление</p></figcaption></figure>
 
 Вывод ликвидности выполняется в управлении позицией на той же странице пулов.
 

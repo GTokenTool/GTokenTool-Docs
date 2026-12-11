@@ -23,13 +23,13 @@ Bu sayfa, PancakeSwap V2’ye mezun olmuş veya baştan itibaren V2 havuzunda i�
 
 Bu sayfa cüzdan bağlantısı istemez: cüzdanlar özel anahtar içe aktarılarak veya doğrudan oluşturularak eklenir.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Tek tıkla satış sayfası: sağ üstte BNB Chain’i doğrulayın</p></figcaption></figure>
 
 ### 2. Token adresini girin ve SWAP(V2) seçin
 
 Token sözleşme adresini girin, altında görünen token adı, kısaltma ve ondalık bilgisinin doğru olduğunu kontrol edin, ardından «DEX seçimi» bölümünde **SWAP(V2)** seçeneğine tıklayın.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) seçin, token adresini ve havuz tokenını girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) seçin, token adresini ve havuz tokenını girin</p></figcaption></figure>
 
 ### 3. Havuz tokenını seçin
 
@@ -50,7 +50,7 @@ Havuz tokenı yanlış seçilirse havuz okunamaz ve sayfa «teklif okunamıyor»
 
 Her cüzdanda ağ ücreti için en az 0.001 BNB bırakın.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarın veya yeni cüzdan oluşturun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Cüzdan yönetimi: özel anahtar içe aktarın veya yeni cüzdan oluşturun</p></figcaption></figure>
 
 ### 6. Satış miktarlarını satır satır girin
 
@@ -60,7 +60,7 @@ Her cüzdanda ağ ücreti için en az 0.001 BNB bırakın.
 * Tamamını satmak için ilgili satırdaki «Maks» düğmesine tıklayın;
 * Her satır doldurulmalıdır; boş bırakılan satır için hangi cüzdanın eksik olduğu belirtilir.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Üç cüzdan için satış miktarlarını girin; hizmet ücreti kademeli olarak özetlenir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Üç cüzdan için satış miktarlarını girin; hizmet ücreti kademeli olarak özetlenir</p></figcaption></figure>
 
 ### 7. «Tek tıkla sat» düğmesine tıklayın
 
@@ -68,7 +68,7 @@ Tıkladıktan sonra sayfa sırasıyla **teklif alır → nonce alır → tüm i�
 
 Başarılı olduğunda «Durum» alanı **Zincire yazıldı** gösterir; altında her cüzdanın onayı, satışı ve 1. cüzdanın ödediği hizmet ücreti listelenir, hash’leri «Blok gezgini» düğmesiyle görüntüleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Satış başarılı: onay, satış ve hizmet ücreti zincire paketlendi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Satış başarılı: onay, satış ve hizmet ücreti zincire paketlendi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

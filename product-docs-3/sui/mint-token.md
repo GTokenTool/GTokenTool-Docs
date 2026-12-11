@@ -26,7 +26,7 @@ Manajemen token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet"; disarankan Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Cari atau pilih token
 
@@ -38,7 +38,7 @@ Masukkan alamat token di "Cari token", klik "Cari"; bisa juga langsung klik toke
 
 Setelah token dipilih, klik tab "Mint token" di atas halaman. Isi "alamat,jumlah" per baris di area edit; bisa juga klik "Unggah file" untuk impor; jumlah bisa dilengkapi dengan "Tambah jumlah otomatis".
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Operasi manajemen token"><figcaption><p>Manajemen token: area operasi tab terkait</p></figcaption></figure>
 
 ### 4. Klik "Mint" dan konfirmasi di dompet
 

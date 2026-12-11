@@ -19,19 +19,19 @@ description: "एक ही पते से कई प्राप्तकर�
 
 [बैच एयरड्रॉप](https://gtokentool.com/sendertoken?chainId=56) खोलें, वॉलेट कनेक्ट करें और नेटवर्क जाँचें।
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क जाँचें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क जाँचें</p></figcaption></figure>
 
 ### 2. एयरड्रॉप के पात्र और सूची भरें
 
 टोकन पता ख़ाली छोड़ने पर नेटिव टोकन का एयरड्रॉप होगा; ERC-20 पता भरने पर पहले कुल राशि का एक बार अप्रूवल होगा। पते और राशि CSV/TXT से अपलोड कर सकते हैं, या सीधे पेस्ट कर सकते हैं, एक पंक्ति में एक।
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>पते और राशि भरें, दाईं ओर मान्य पंक्तियों की संख्या दिखती है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>पते और राशि भरें, दाईं ओर मान्य पंक्तियों की संख्या दिखती है</p></figcaption></figure>
 
 ### 3. सेवा शुल्क जाँचें और भेजें
 
 200 से ज़्यादा पतों पर अपने आप बैच बन जाते हैं और सेवा शुल्क बैच के हिसाब से लिया जाता है; राशि जाँचकर भेजें पर क्लिक करें और वॉलेट में बैच दर बैच पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>सेवा शुल्क जाँचकर भेजें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>सेवा शुल्क जाँचकर भेजें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

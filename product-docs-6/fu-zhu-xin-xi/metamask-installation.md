@@ -30,9 +30,9 @@ MetaMask — кошелёк-расширение для браузера с по
 
 Ориентируйтесь на иконку лисы и издателя `metamask.io`, нажмите «Add to Chrome» → «Добавить расширение». После установки закрепите иконку на панели браузера, чтобы открывать кошелёк в один клик.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Найдите MetaMask в магазине Chrome и проверьте издателя metamask.io</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Найдите MetaMask в магазине Chrome и проверьте издателя metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Нажмите «Add to Chrome», чтобы установить расширение</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Нажмите «Add to Chrome», чтобы установить расширение</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>В окне браузера нажмите «Добавить расширение»</p></figcaption></figure>
 

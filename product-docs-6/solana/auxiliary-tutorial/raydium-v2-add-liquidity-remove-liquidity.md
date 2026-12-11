@@ -23,17 +23,17 @@ description: "Как создать и вывести ликвидность в 
 
 1. Подготовив Market ID, откройте страницу ликвидности Raydium (официальный домен и входы могут меняться — ориентируйтесь на текущую навигацию [raydium.io](https://raydium.io); в старых материалах часто встречается `v2.raydium.io/pools`). Если Market ID не сохранили вовремя, найдите хеш создания в обозревателе Solana и посмотрите его в деталях транзакции:
 
-<figure><img src="../../.gitbook/assets/image (328).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-market-id-explorer.png" alt=""><figcaption></figcaption></figure>
 
 2. Подключите кошелёк → создайте пул → укажите OpenBook market ID.
 
-<figure><img src="../../.gitbook/assets/image (340).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (330).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-create-pool-type.png" alt=""><figcaption></figcaption></figure>
 
 3. Задайте количество с обеих сторон и время запуска → подтвердите инициализацию. Обычно в кошельке нужно одобрить **несколько** транзакций; пропуск подписи приведёт к ошибке.
 
-<figure><img src="../../.gitbook/assets/image (331).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-amm-amounts.png" alt=""><figcaption></figcaption></figure>
 
 4. Сохраните AMM / ID пула. Пока время запуска не наступило, позиция может быть не видна в интерфейсе.
 
@@ -41,13 +41,13 @@ description: "Как создать и вывести ликвидность в 
 
 1. Найдите свою позицию в разделе «Liquidity / Portfolio» на Raydium.
 
-<figure><img src="../../.gitbook/assets/image (1).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
 2. Выберите вывод, введите количество LP-токенов или долю (MAX — вся сумма) → подтвердите в кошельке.
 
-<figure><img src="../../.gitbook/assets/image (332).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-pool-position.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (2).avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-raydium2-remove-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 Можно также воспользоваться [выводом ликвидности](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove) на GTokenTool (плата за услугу — **0.005 SOL**).
 

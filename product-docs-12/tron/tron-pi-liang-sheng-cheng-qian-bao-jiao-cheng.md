@@ -19,7 +19,7 @@ Open de pagina: [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com
 
 Je hoeft geen wallet te verbinden; vul een aantal in en genereren maar.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Wallets in bulk genereren"><figcaption><p>Wallets in bulk genereren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Wallets in bulk genereren"><figcaption><p>Wallets in bulk genereren</p></figcaption></figure>
 
 ### 2. Vul het aantal in
 
@@ -29,7 +29,7 @@ Vul bij «Aantal wallets» in hoeveel wallets je wilt genereren. Er is geen maxi
 
 Klik op «Genereren». De sleutelparen worden op de pagina zelf aangemaakt met lokale randomgetallen, via hetzelfde secp256k1-pad als TronWeb; ze gaan niet naar een server. Tijdens het genereren zie je «Genereren… x / totaal» met een voortgangsbalk. Bij grote aantallen kun je op elk moment op «Stoppen» klikken; de wallets die al klaar zijn, blijven bewaard. Zodra het klaar is, toont de tabel het adres en de privésleutel van elke wallet.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Resultaat"><figcaption><p>Resultaat (de privésleutels in de schermafbeelding zijn gemaskeerd)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Resultaat"><figcaption><p>Resultaat (de privésleutels in de schermafbeelding zijn gemaskeerd)</p></figcaption></figure>
 
 ### 4. Exporteren of kopiëren
 

@@ -18,7 +18,7 @@ Token- und LP-Sperren landen beide in „Meine Sperren“. Dort siehst du pro Wa
 
 Öffne [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), verbinde die Wallet, die gesperrt hat, und wähle das passende Netzwerk.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Meine Sperren: Token- und LP-Sperren in einer Liste</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Meine Sperren: Token- und LP-Sperren in einer Liste</p></figcaption></figure>
 
 Die Liste zeigt Token- und LP-Sperren zusammen: laufende Nummer, Typ, Token- bzw. LP-Adresse, Name der Sperre, Sperrmenge, freigegebene Menge, Freigabezeitpunkt und Status.
 
@@ -36,7 +36,7 @@ Vor Ablauf erscheint kein Entsperren-Button, und der Vertrag erlaubt auch kein v
 
 ### 4. Sperrdauer verlängern
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Nach „Sperrdauer verlängern“ einen späteren Freigabezeitpunkt eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Nach „Sperrdauer verlängern“ einen späteren Freigabezeitpunkt eintragen</p></figcaption></figure>
 
 
 Rechts im Eintrag auf `Sperrdauer verlängern` klicken und einen Zeitpunkt wählen, der später liegt als der aktuelle. Die Sperrmenge bleibt gleich, nur der Freigabezeitpunkt wandert nach hinten.

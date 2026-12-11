@@ -27,7 +27,7 @@ Platform hizmet ücreti sayfada gösterilen tutar kadardır; ağ ücreti (gas) a
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın; sağdaki **Bu modül** alanından da bu sayfaya geçebilirsiniz. Sayfa **hazırlık → onay → toplu gönderim** olmak üzere üç adımda ilerler.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Tokenı ve tutar modunu seçin
 
@@ -42,9 +42,9 @@ Sağ üstte ağın **Ana ağ** olduğunu doğrulayın; sağdaki **Bu modül** al
 * **Gönderen cüzdanlar (özel anahtar)**: Her satıra bir özel anahtar yapıştırın veya dosya yükleyin; yalnızca Ed25519 Sui özel anahtarları desteklenir;
 * **Alıcı adresler**: Her satıra bir adres yazın veya dosya yükleyin; yinelenen adresler otomatik olarak kaldırılır.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Çoktan çoğa ayarları"><figcaption><p>Tutar modu, gönderen cüzdanlar ve alıcı adresler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Çoktan çoğa ayarları"><figcaption><p>Tutar modu, gönderen cüzdanlar ve alıcı adresler</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Miktarlar ve gönderim"><figcaption><p>Alıcı adres başına miktar, bakiye sorgusu ve gönderim eşleşmesi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Miktarlar ve gönderim"><figcaption><p>Alıcı adres başına miktar, bakiye sorgusu ve gönderim eşleşmesi</p></figcaption></figure>
 
 ### 4. Alıcı adres başına miktarı girin
 

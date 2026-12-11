@@ -22,7 +22,7 @@ description: "اختر Meteora DLMM في صفحة إنشاء السيولة ال
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="صفحة CreatePool لنوع DLMM فارغة"><figcaption><p>إنشاء مجمع سيولة · Meteora DLMM مجمع مستقر (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="صفحة CreatePool لنوع DLMM فارغة"><figcaption><p>إنشاء مجمع سيولة · Meteora DLMM مجمع مستقر (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر نوع المجمع «DLMM مجمع مستقر»
 

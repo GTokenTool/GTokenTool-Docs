@@ -19,7 +19,7 @@ Open de pagina: [https://tron.gtokentool.com/energy](https://tron.gtokentool.com
 
 De pagina toont de actuele marktprijs voor energie, de minimale en maximale bestelhoeveelheid en de beschikbare looptijden.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Bestelling energieleasing"><figcaption><p>Vul de hoeveelheid en de looptijd in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Bestelling energieleasing"><figcaption><p>Vul de hoeveelheid en de looptijd in</p></figcaption></figure>
 
 ### 2. Verbind je wallet
 
@@ -39,7 +39,7 @@ Zodra je alles hebt ingevuld, zie je rechts de ordergegevens, het te betalen bed
 
 Een voorbeeld: voor 100,000 energie met een looptijd van 1 uur geeft de pagina een prijsopgave van ongeveer **8.75 TRX**, goed voor ongeveer 3 gewone TRC-20-transfers.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Prijsopgave energie"><figcaption><p>Ordergegevens, te betalen bedrag en het geschatte aantal transfers</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Prijsopgave energie"><figcaption><p>Ordergegevens, te betalen bedrag en het geschatte aantal transfers</p></figcaption></figure>
 
 ### 6. Betaal en controleer de levering
 

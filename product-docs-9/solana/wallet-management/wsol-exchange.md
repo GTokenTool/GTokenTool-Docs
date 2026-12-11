@@ -22,19 +22,19 @@ Die Gebühr auf der Seite ist als **zeitweise kostenlos** gekennzeichnet (keine 
 
 Die Standardrichtung ist **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="Formular zum Einpacken von WSOL"><figcaption><p>Einpack-Richtung: SOL oben, WSOL unten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="Formular zum Einpacken von WSOL"><figcaption><p>Einpack-Richtung: SOL oben, WSOL unten</p></figcaption></figure>
 
 ### 2. Betrag eingeben und Einpacken bestätigen
 
 Gib den Betrag ein oder nutze **25 % / 50 % / 75 % / MAX**. Prüfe den Kurs von 1:1, klicke auf Verbinden/Bestätigen und signiere in der Wallet.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="Einpacken bestätigen"><figcaption><p>1 SOL = 1 WSOL; nach der Prüfung signieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="Einpacken bestätigen"><figcaption><p>1 SOL = 1 WSOL; nach der Prüfung signieren</p></figcaption></figure>
 
 ### 3. Auf Auspacken umschalten (WSOL → SOL)
 
 Klicke auf den „Tauschen“-Pfeil in der Mitte, um auf WSOL → SOL zu wechseln. Die Prozent-Buttons verschwinden; die Seite weist weiterhin darauf hin, dass WSOL nur komplett in SOL getauscht werden kann.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="Auspack-Richtung WSOL"><figcaption><p>Auf WSOL → SOL umschalten (nur komplett)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Auspack-Richtung WSOL"><figcaption><p>Auf WSOL → SOL umschalten (nur komplett)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Auspacken geht nur komplett. Willst du nur einen Teil deiner WSOL losschlagen, verarbeite ihn zuerst in einem anderen Tool oder packe von Anfang an nur die benötigte Menge ein.

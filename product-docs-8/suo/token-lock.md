@@ -28,9 +28,9 @@ La page affiche l’adresse du contrat de verrouillage du réseau en cours ; ell
 
 Ouvrez [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), connectez le portefeuille et choisissez le réseau.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Choisir Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Choisir Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Renseigner les paramètres du verrou de tokens</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Renseigner les paramètres du verrou de tokens</p></figcaption></figure>
 
 ### 2. Renseigner les informations de verrouillage
 
@@ -39,13 +39,13 @@ Ouvrez [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.
 * **Date de déverrouillage** : obligatoirement dans le futur ; le déverrouillage n’est possible qu’à l’échéance.
 * **Nom du verrou** : inscrit dans le contrat, facultatif, par exemple « Verrou d’équipe », 200 caractères maximum.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Renseigner l’adresse du token, la quantité verrouillée, la date de déverrouillage et le nom du verrou</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Renseigner l’adresse du token, la quantité verrouillée, la date de déverrouillage et le nom du verrou</p></figcaption></figure>
 
 ### 3. Envoyer
 
 Le premier verrouillage nécessite d’approuver le token auprès du contrat de verrouillage ; si l’approbation existante est suffisante, cette étape est ignorée et le verrouillage se fait directement.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Cliquer sur « Confirmer le verrouillage » et effectuer l’approbation puis le verrouillage dans le portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Cliquer sur « Confirmer le verrouillage » et effectuer l’approbation puis le verrouillage dans le portefeuille</p></figcaption></figure>
 
 Cliquez sur `Confirmer le verrouillage` et effectuez l’approbation puis la transaction de verrouillage dans le portefeuille. En cas de succès, le verrou apparaît dans [Mes verrouillages](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -59,7 +59,7 @@ Cliquez sur `Confirmer le verrouillage` et effectuez l’approbation puis la tra
 
 Pour le détail complet des opérations, voir [Mes verrouillages : déverrouillage, prolongation et ajout](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Après la création, le verrou est visible dans « Mes verrouillages »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Après la création, le verrou est visible dans « Mes verrouillages »</p></figcaption></figure>
 
 ## Questions fréquentes
 

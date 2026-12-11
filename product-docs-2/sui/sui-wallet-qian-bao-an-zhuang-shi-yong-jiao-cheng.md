@@ -28,7 +28,7 @@ Mở Chrome Web Store, tìm `Sui Wallet` hoặc `Slush`, chọn bản chính th�
 
 Cài xong, mở ví từ thanh tiện ích ở góc phải trên trình duyệt:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Trang chào mừng ví Slush"><figcaption><p>Trang chào mừng Slush (trước là Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Trang chào mừng ví Slush"><figcaption><p>Trang chào mừng Slush (trước là Sui Wallet)</p></figcaption></figure>
 
 ### 2. Tạo hoặc nhập tài khoản
 
@@ -39,7 +39,7 @@ Nhấp `Get started`, bạn có thể đăng nhập bằng số điện thoại/
 * **Private key**: nhập tài khoản có sẵn bằng private key
 * **Ledger**: kết nối ví cứng
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Chọn cách tạo tài khoản"><figcaption><p>Chọn cách tạo tài khoản: đăng nhập mạng xã hội / cụm 12 từ / private key / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Chọn cách tạo tài khoản"><figcaption><p>Chọn cách tạo tài khoản: đăng nhập mạng xã hội / cụm 12 từ / private key / Ledger</p></figcaption></figure>
 
 ### 3. Sao lưu cụm từ khôi phục và đặt mật khẩu
 
@@ -73,9 +73,9 @@ Ví chính thức đã đổi hẳn tên thành **Slush** (trước là Sui Wall
 * Quy trình tạo tài khoản trên điện thoại giống tiện ích: chọn 「Passphrase」để tạo hoặc nhập tài khoản 12 từ (cũng có thể đăng nhập mạng xã hội/nhập private key), lưu cụm khôi phục và đặt mật khẩu.
 * Nhà phát triển chuyển Mainnet / Testnet / Devnet ở 「Profile → Network」; SUI test lấy từ faucet chính thức của Sui: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Trang chào mừng Slush bản điện thoại"><figcaption><p>Slush bản điện thoại: trang chào mừng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Trang chào mừng Slush bản điện thoại"><figcaption><p>Slush bản điện thoại: trang chào mừng</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Tạo tài khoản trên Slush bản điện thoại"><figcaption><p>Slush bản điện thoại: chọn cách tạo tài khoản</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Tạo tài khoản trên Slush bản điện thoại"><figcaption><p>Slush bản điện thoại: chọn cách tạo tài khoản</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

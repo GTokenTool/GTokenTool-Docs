@@ -25,7 +25,7 @@ description: "أحرق رموز LP أو NFT المركز في مجمعات Raydi
 
 تأكد من اللغة الصينية ومن **Solana Mainnet**، واضغط «Connect».
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="نموذج حرق السيولة فارغًا"><figcaption><p>حرق السيولة (قبل الربط / الرسوم 0.01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="نموذج حرق السيولة فارغًا"><figcaption><p>حرق السيولة (قبل الربط / الرسوم 0.01 SOL)</p></figcaption></figure>
 
 ### 2. أدخل العملة واختر عملة التسعير ونوع المجمع
 

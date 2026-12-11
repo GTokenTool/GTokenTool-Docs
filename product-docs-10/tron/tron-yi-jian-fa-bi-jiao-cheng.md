@@ -23,7 +23,7 @@ Sayfayı açın: [https://tron.gtokentool.com/createToken](https://tron.gtokento
 
 Önce sağ üstteki ağın «Ana ağ» olduğunu doğrulayın, ardından «Cüzdanı bağla»ya tıklayıp açılan cüzdan penceresinde TronLink'i seçin ve yetki verin. Sayfanın üst kısmındaki «Enerji planı», mevcut adresin enerji ve bant genişliğini gösterir; enerjiniz yoksa önceden stake etmeniz gerekmez, «Oluşturmaya başla»ya bastığınızda eksik kısım piyasa fiyatından otomatik kiralanır.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Cüzdanı bağlama"><figcaption><p>Sağ üstten ağı doğrulayıp cüzdanı bağlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Cüzdanı bağlama"><figcaption><p>Sağ üstten ağı doğrulayıp cüzdanı bağlayın</p></figcaption></figure>
 
 ### 2. Token türünü seçin
 
@@ -34,7 +34,7 @@ Sayfa iki farklı TRC-20 sözleşmesi sunar:
 
 Yalnızca sıradan bir token istiyorsanız standart token yeterlidir.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Token türünü seçme"><figcaption><p>Standart token ya da işlem vergili token seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Token türünü seçme"><figcaption><p>Standart token ya da işlem vergili token seçin</p></figcaption></figure>
 
 ### 3. Token bilgilerini girin
 
@@ -44,7 +44,7 @@ Yalnızca sıradan bir token istiyorsanız standart token yeterlidir.
 * **Toplam arz**: dağıtım sırasında tek seferde ve tamamı yönetici adresine basılır; sözleşmede ek basım (mint) fonksiyonu yoktur, dağıtımdan sonra toplam arz değişmez.
 * **Yönetici adresi**: tokenı elinde tutacak cüzdanın adresi, genellikle bağlı olan cüzdandır. Bu adres sözleşmenin owner'ı olarak kaydedilir ve yalnızca iki yetki kalır: devir (transferOwnership) ve feragat (renounceOwnership). Duraklatma, kara liste ya da vergi oranı değiştirme girişi yoktur.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Token bilgilerini girme"><figcaption><p>Token bilgilerini doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Token bilgilerini girme"><figcaption><p>Token bilgilerini doldurun</p></figcaption></figure>
 
 ### 4. Ücretleri kontrol edip oluşturun
 
@@ -56,7 +56,7 @@ Formun altında bu dağıtımın ücreti canlı olarak görünür:
 
 «Tahmini gereken» toplamın cüzdan bakiyenizin içinde olduğunu doğrulayın, «Oluşturmaya başla»ya tıklayın ve TronLink penceresinde işlemi kontrol edip onaylayın. Zincirde onaylandıktan sonra sayfa, yeni tokenın sözleşme adresini ve bu dağıtımda kullanılan sözleşme kaynak kodunu verir.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Ücretleri kontrol edip oluşturma"><figcaption><p>Ücretleri kontrol ettikten sonra «Oluşturmaya başla»ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Ücretleri kontrol edip oluşturma"><figcaption><p>Ücretleri kontrol ettikten sonra «Oluşturmaya başla»ya tıklayın</p></figcaption></figure>
 
 ### 5. Açık kaynak gerekirse (isteğe bağlı)
 

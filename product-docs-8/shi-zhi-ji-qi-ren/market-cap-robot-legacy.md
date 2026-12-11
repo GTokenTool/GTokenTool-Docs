@@ -32,7 +32,7 @@ Rendez-vous sur la page du bot, cliquez en haut à droite pour connecter le port
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Connexion du portefeuille</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Choix de la blockchain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Choix de la blockchain</p></figcaption></figure>
 
 ### 2. Configuration de base
 
@@ -60,7 +60,7 @@ Quatre modes sont disponibles : pump, dump, génération de volume et achat bas 
 
 Pour utiliser les transactions simultanées, cliquez d’abord sur `Approuver`, puis sur `Achat en un clic`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Paramètres du mode pump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Paramètres du mode pump</p></figcaption></figure>
 
 #### Mode dump :
 
@@ -74,7 +74,7 @@ Pour utiliser les transactions simultanées, cliquez d’abord sur `Approuver`, 
 
 Pour utiliser les transactions simultanées, cliquez d’abord sur `Approuver`, puis sur `Vente en un clic`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Paramètres du mode dump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Paramètres du mode dump</p></figcaption></figure>
 
 #### Mode génération de volume :
 
@@ -89,7 +89,7 @@ Pour utiliser les transactions simultanées, cliquez d’abord sur `Approuver`, 
 * **Utilisation des portefeuilles :**séquentielle, aléatoire
 * **gasLimit**_ **gasPrice**_ **Transactions simultanées :**plusieurs portefeuilles achètent et vendent en même temps (<mark style="color:purple;">non pris en charge en mode génération de volume</mark>), avec un nombre d’exécutions réglable (1 par défaut)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Paramètres du mode génération de volume</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Paramètres du mode génération de volume</p></figcaption></figure>
 
 #### Mode achat bas / vente haut :
 
@@ -103,7 +103,7 @@ Pour utiliser les transactions simultanées, cliquez d’abord sur `Approuver`, 
 * **Utilisation des portefeuilles :**séquentielle, aléatoire
 * **gasLimit**_ **gasPrice**_ **Transactions simultanées :**plusieurs portefeuilles achètent et vendent en même temps (<mark style="color:purple;">non pris en charge en mode achat bas / vente haut</mark>), avec un nombre d’exécutions réglable (1 par défaut)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Paramètres du mode achat bas / vente haut</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Paramètres du mode achat bas / vente haut</p></figcaption></figure>
 
 ### 4. Importez des portefeuilles
 

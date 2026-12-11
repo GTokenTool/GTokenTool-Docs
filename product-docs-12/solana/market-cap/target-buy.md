@@ -22,7 +22,7 @@ Open de pagina gericht kopen: [https://sol.gtokentool.com/zh-CN/market/buyToDesi
 
 Klik rechtsboven op **Connect** om je wallet te verbinden en controleer dat het netwerk **Solana Mainnet** is en de taal Chinees. Alle screenshots in dit artikel tonen de lege staat zonder verbonden wallet.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="Pagina gericht kopen met rechtsboven Connect en Solana Mainnet"><figcaption><p>Open de pagina gericht kopen, verbind je wallet en controleer dat het netwerk Solana Mainnet is</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="Pagina gericht kopen met rechtsboven Connect en Solana Mainnet"><figcaption><p>Open de pagina gericht kopen, verbind je wallet en controleer dat het netwerk Solana Mainnet is</p></figcaption></figure>
 
 ### 2. Vul «Te kopen token» in en kies de betaaltoken en de DEX
 
@@ -34,9 +34,9 @@ Als betaaltoken kun je kiezen uit: SOL (native, standaard bij het openen van de 
 
 De uitleg op de pagina vermeldt dat de slippage vast op 10% (1000 bps) staat. Er is op deze pagina geen invoerveld om de slippage te wijzigen.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="Betaaltoken en DEX-keuze, eerste deel van het dropdownmenu"><figcaption><p>Betaaltoken staat standaard op SOL; DEX-keuze standaard op Raydium CLMM. Het eerste deel van het menu bevat Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk en Pump-officiële site</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="Betaaltoken en DEX-keuze, eerste deel van het dropdownmenu"><figcaption><p>Betaaltoken staat standaard op SOL; DEX-keuze standaard op Raydium CLMM. Het eerste deel van het menu bevat Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk en Pump-officiële site</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="Tweede deel van het DEX-dropdownmenu"><figcaption><p>Het tweede deel bevat PumpFun Swap, BoopFun, Moonit, Meteora (Believe) en Orca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="Tweede deel van het DEX-dropdownmenu"><figcaption><p>Het tweede deel bevat PumpFun Swap, BoopFun, Moonit, Meteora (Believe) en Orca</p></figcaption></figure>
 
 ### 3. Importeer de financieringswallet
 
@@ -46,23 +46,23 @@ Vul je privésleutel alleen op de officiële pagina in en stuur hem nooit naar i
 
 Alle kosten komen uit de financieringswallet: de servicekosten van 0.001 SOL per aankoop, de netwerkkosten en de huur wanneer het ontvangende adres nog geen tokenaccount heeft.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="Financieringswallet: privésleutel, nog niet geïmporteerd, wallet lezen"><figcaption><p>De financieringswallet importeer je met een «privésleutel». Zolang er niets is geïmporteerd, staat er «Nog niet geïmporteerd» en is «Wallet lezen» niet beschikbaar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="Financieringswallet: privésleutel, nog niet geïmporteerd, wallet lezen"><figcaption><p>De financieringswallet importeer je met een «privésleutel». Zolang er niets is geïmporteerd, staat er «Nog niet geïmporteerd» en is «Wallet lezen» niet beschikbaar</p></figcaption></figure>
 
 ### 4. Vul de walletadressen in die de tokens moeten ontvangen
 
 Vul in «03 Aankoopparameters» bij «Walletadressen die de tokens ontvangen» de ontvangstadressen in; de placeholder is «Eén walletadres per regel». Daaronder staat «Eén walletadres per regel · aantal adressen na ontdubbeling», in de lege staat 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="Walletadressen die de tokens ontvangen, lege staat"><figcaption><p>Vul per regel één ontvangstadres in; daaronder zie je het aantal adressen na ontdubbeling</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="Walletadressen die de tokens ontvangen, lege staat"><figcaption><p>Vul per regel één ontvangstadres in; daaronder zie je het aantal adressen na ontdubbeling</p></figcaption></figure>
 
 ### 5. Stel het aankoopbedrag in
 
 Standaard staat «Aankoopbedrag · willekeurig» uit en is het enige veld «Aankoopbedrag» 0.00001 SOL (een vaste waarde). Pas dat bedrag aan je werkelijke behoefte aan en houd de standaardwaarde niet aan, tenzij je echt zo weinig wilt kopen.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="Standaard vast aankoopbedrag 0.00001 SOL"><figcaption><p>«Aankoopbedrag · willekeurig» staat standaard uit; «Aankoopbedrag» is 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="Standaard vast aankoopbedrag 0.00001 SOL"><figcaption><p>«Aankoopbedrag · willekeurig» staat standaard uit; «Aankoopbedrag» is 0.00001 SOL</p></figcaption></figure>
 
 Wil je een willekeurig bedrag, zet dan «Aankoopbedrag · willekeurig» aan en vul «Minimum» en «Maximum» in. De uitleg op de pagina vermeldt dat het willekeurige bedrag maar één keer wordt getrokken: elk adres in deze ronde gebruikt hetzelfde getal. Wil je een exact aantal, gebruik dan een vast bedrag.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="Minimum en maximum na het aanzetten van Aankoopbedrag · willekeurig"><figcaption><p>Na het aanzetten van «Aankoopbedrag · willekeurig» vul je minimum en maximum in</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="Minimum en maximum na het aanzetten van Aankoopbedrag · willekeurig"><figcaption><p>Na het aanzetten van «Aankoopbedrag · willekeurig» vul je minimum en maximum in</p></figcaption></figure>
 
 ### 6. Klik op «Start» en bekijk het uitvoeringslog
 
@@ -70,7 +70,7 @@ In «04 Uitvoeringsparameters» staat de knop in rust op «Start», met rechts �
 
 Na een klik op «Start» worden de adressen één voor één in volgorde gekocht. Na het laatste adres stopt de taak automatisch; volgens de uitleg op de pagina kun je ook tussentijds stoppen. Mislukt een regel, dan komt dat in het log en gaat de taak verder met het volgende adres. Laat de pagina open staan tot de taak klaar is. Dit artikel bevat geen screenshot van een resultaat.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="Uitvoeringsparameters: Start, kosten 0.001 SOL, leeg uitvoeringslog"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL; in de lege staat toont het uitvoeringslog een toelichting</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="Uitvoeringsparameters: Start, kosten 0.001 SOL, leeg uitvoeringslog"><figcaption><p>Klik op «Start». De kosten zijn 0.001 SOL; in de lege staat toont het uitvoeringslog een toelichting</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

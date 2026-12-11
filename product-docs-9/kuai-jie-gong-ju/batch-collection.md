@@ -18,19 +18,19 @@ Das **Batch-Sweep-Tool** von **GTokenTool** sammelt Guthaben aus vielen Wallets 
 
 Öffne [Guthaben einsammeln](https://gtokentool.com/collection?chainId=56): Bleibt die Token-Adresse leer, wird die native Währung eingesammelt. Trage unter „Einsammeln nach“ die Zieladresse ein; bleibt „Betrag pro Wallet“ leer, wird nach Abzug des Gas-Reservats alles übertragen.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>Token-Adresse, Zieladresse und Betrag pro Wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Token-Adresse, Zieladresse und Betrag pro Wallet</p></figcaption></figure>
 
 ### 2. Quell-Wallets importieren
 
 Pro Wallet eine Zeile mit privatem Schlüssel, alternativ durch Komma oder Leerzeichen getrennt. Die Schlüssel bleiben im Speicher der Seite für die lokale Signatur – kein Upload, nichts wird auf die Platte geschrieben. Nach dem Import siehst du die erkannten Wallets samt Guthaben.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>Nach dem Import: erkannte Wallets und Guthaben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>Nach dem Import: erkannte Wallets und Guthaben</p></figcaption></figure>
 
 ### 3. Einsammeln starten und in der Wallet bestätigen
 
 Zieladresse und Zahl der Wallets prüfen, dann „Einsammeln starten“. Jede Wallet zahlt ihr Gas selbst; reicht das Guthaben nicht, wird sie übersprungen und der Grund genannt.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>Prüfen und das Einsammeln starten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Prüfen und das Einsammeln starten</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

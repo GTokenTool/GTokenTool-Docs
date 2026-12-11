@@ -17,13 +17,13 @@ description: "पूरी तरह मुफ़्त और तेज़ ए�
 
 [बल्क बैलेंस जाँच](https://gtokentool.com/batchCheckBalance?chainId=56) खोलें और पते सूची में पेस्ट करें। नई पंक्ति, कॉमा, सेमीकोलन या स्पेस से अलग किया जा सकता है, और दोहराए पते अपने आप हट जाते हैं। टोकन का पता खाली छोड़ें तो नेटिव कॉइन का बैलेंस जाँचा जाएगा।
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>पते पेस्ट करें और मान्य पतों की संख्या देखें; टोकन का पता खाली छोड़ सकते हैं</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>पते पेस्ट करें और मान्य पतों की संख्या देखें; टोकन का पता खाली छोड़ सकते हैं</p></figcaption></figure>
 
 ### 2. «बैलेंस जाँचें» दबाएँ
 
 पतों का एक बैच एक ही बल्क रिक्वेस्ट में चला जाता है, और नतीजे में हर पते का नेटिव या टोकन बैलेंस दिखता है।
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>जाँच का नतीजा: पता, बैलेंस और कुल जोड़</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>जाँच का नतीजा: पता, बैलेंस और कुल जोड़</p></figcaption></figure>
 
 ### 3. एक्सपोर्ट करें या आगे काम करें
 

@@ -21,11 +21,11 @@ El proceso es casi idéntico al de [Crear staking mining](create-mining.md); la 
 
 Abre [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.com/pledgeNFT?chainId=56), conecta el monedero y elige la red.
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Rellena los parámetros del staking de NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-form.png" alt=""><figcaption><p>Rellena los parámetros del staking de NFT</p></figcaption></figure>
 
 ### 2. Rellena los parámetros del mining
 
-<figure><img src="../.gitbook/assets/mx-pledge-nft-form.png" alt=""><figcaption><p>Indica el contrato NFT, el token de recompensa y la recompensa diaria</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-fields.png" alt=""><figcaption><p>Indica el contrato NFT, el token de recompensa y la recompensa diaria</p></figcaption></figure>
 
 * **Inicio**: hasta esa fecha no empieza a generar intereses.
 * **Duración del mining (días)**: cuántos días funciona el pool.
@@ -36,7 +36,7 @@ Abre [https://www.gtokentool.com/pledgeNFT?chainId=56](https://www.gtokentool.co
 
 ### 3. Límites opcionales
 
-<figure><img src="../.gitbook/assets/mx2-staking-1.png" alt=""><figcaption><p>Configura el bloqueo y los límites por dirección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-limits.png" alt=""><figcaption><p>Configura el bloqueo y los límites por dirección</p></figcaption></figure>
 
 Al activar los interruptores correspondientes puedes fijar:
 
@@ -50,7 +50,7 @@ La página calcula en tiempo real el total de recompensas; antes de enviar, comp
 
 Revisa los parámetros y pulsa «Confirmar creación del staking NFT»; completa en el monedero la aprobación del token de recompensa y paga la comisión y el gas. Si todo va bien, el pool aparece de inmediato en la [lista de staking de NFT](https://www.gtokentool.com/miningListnft).
 
-<figure><img src="../.gitbook/assets/mx2-staking-submit.png" alt=""><figcaption><p>Revisa las comisiones y confirma la creación</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nftstaking-submit.png" alt=""><figcaption><p>Revisa las comisiones y confirma la creación</p></figcaption></figure>
 
 ## Resultado y avisos
 

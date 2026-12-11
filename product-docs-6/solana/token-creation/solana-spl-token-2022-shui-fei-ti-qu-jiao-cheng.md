@@ -21,7 +21,7 @@ description: С помощью кошелька с правом на вывод 
 
 Откройте «Вывод налогов» и выберите токен Token-2022 из списка токенов кошелька или вставьте адрес токена вручную. Страница прочитает mint в блокчейне и проверит, есть ли у него конфигурация налога на перевод.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Ввод токена Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Ввод токена Token-2022</p></figcaption></figure>
 
 ### 2. Подключите кошелёк с правом на вывод
 

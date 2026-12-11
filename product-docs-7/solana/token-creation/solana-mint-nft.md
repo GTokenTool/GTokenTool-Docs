@@ -23,31 +23,31 @@ hidden: true
 
 افتح صفحة إنشاء العملة: [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken)، واضغط «ربط المحفظة»، ثم اختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند الإنشاء الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>اضغط ربط المحفظة واختر الشبكة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>اضغط ربط المحفظة واختر الشبكة</p></figcaption></figure>
 
 بعد الضغط على «ربط المحفظة» تظهر نافذة اختيار المحفظة، فاختر محفظة Phantom وأكّد الاتصال داخلها. ويجب أن يكون في المحفظة SOL كافٍ لدفع رسوم الخدمة 0.05 SOL وإيجار الحساب ورسوم الشبكة وغيرها، والمبلغ المعتمد هو المعروض في الصفحة قبل الإرسال.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>اختر محفظة Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>اختر محفظة Phantom</p></figcaption></figure>
 
 بعد نجاح الاتصال يظهر عنوان محفظتك في أعلى يمين الصفحة.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>يظهر عنوان المحفظة في أعلى اليمين</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>يظهر عنوان المحفظة في أعلى اليمين</p></figcaption></figure>
 
 ### 2. اختر نمط NFT
 
 اضغط القائمة المنسدلة «نمط العملة» واختر «NFT». وتتحول الصفحة إلى حقول NFT.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>اختر نمط NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>اختر نمط NFT</p></figcaption></figure>
 
 ### 3. ارفع صورة NFT
 
 اضغط منطقة الشعار واختر الصورة التي ستكون NFT. والمقاس المقترح في الصفحة 1000×1000 بكسل، والصيغ المدعومة png وjpg وgif. وإن تعذّر رفع الصورة، بدّل الشبكة ثم أعد المحاولة. وبعد نجاح الرفع تظهر الصورة واسم الملف في منطقة الرفع.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>ارفع صورة NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>ارفع صورة NFT</p></figcaption></figure>
 
 ### 4. املأ بيانات NFT
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>املأ بيانات NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>املأ بيانات NFT</p></figcaption></figure>
 
 **الاسم الكامل لـ NFT**: اسم NFT، بحد أقصى 32 حرفًا.
 
@@ -59,7 +59,7 @@ hidden: true
 
 كل ما يلي اختياري، ويمكن تركه فارغًا إن لم تحتجه:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>املأ البيانات الاختيارية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>املأ البيانات الاختيارية</p></figcaption></figure>
 
 **الموقع الرسمي**: رابط الموقع الرسمي للمشروع.
 
@@ -75,7 +75,7 @@ hidden: true
 
 بعد تشغيل مفتاح «الخيارات المتقدمة»، يمكنك تحديد ما إذا كنت ستتنازل عند الإنشاء عن الصلاحيات التالية:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>الخيارات المتقدمة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>الخيارات المتقدمة</p></figcaption></figure>
 
 **التنازل عن صلاحية التحديث**: بعد التنازل لن تتمكن من تعديل بيانات NFT الوصفية (الاسم والرمز والصورة وغيرها).
 

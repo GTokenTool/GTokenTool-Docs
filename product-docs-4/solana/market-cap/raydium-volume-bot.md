@@ -26,9 +26,9 @@ Abre [https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0](https://sol.gtoke
 
 Confirma que la navegación izquierda es Raydium, el panel derecho es «Este módulo · zona Raydium» y «Selección de DEX» es Raydium AMM. Pulsa **Connect** y confirma **Solana Mainnet** y el idioma. Las capturas están en estado vacío.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Entrada de Raydium"><figcaption><p>El título sigue siendo capitalización; por defecto, Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Entrada de Raydium"><figcaption><p>El título sigue siendo capitalización; por defecto, Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Par de tokens"><figcaption><p>Mismo par que en Jup; por defecto, Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Par de tokens"><figcaption><p>Mismo par que en Jup; por defecto, Raydium AMM</p></figcaption></figure>
 
 No hay controles RaydiumV2, RaydiumV3 ni «tipo de pool». Para cambiar de pool dentro de Raydium, elige Raydium AMM, Raydium CPMM o Raydium CLMM en «Selección de DEX». La lista completa de 11 opciones y la incoherencia entre «Raydium Auto» y el desplegable están en [Bot de capitalización](jup-volume-bot.md).
 
@@ -40,7 +40,7 @@ Igual que en el tutorial principal: elige el token objetivo y la moneda base, pu
 
 El registro tiene «Iniciar», «Detener», «Vaciar registro» y «Consultar pool»; a la derecha se muestra «Comisión: 0,001 SOL». Tras iniciar, deja la página abierta; para parar, «Detener».
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Registro"><figcaption><p>Mismo registro que en Jup; comisión 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Registro"><figcaption><p>Mismo registro que en Jup; comisión 0,001 SOL</p></figcaption></figure>
 
 ## Resultado y avisos
 

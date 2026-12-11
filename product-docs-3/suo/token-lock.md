@@ -26,9 +26,9 @@ Halaman menampilkan alamat kontrak kunci untuk jaringan saat ini; alamatnya berb
 
 Buka [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), hubungkan dompet, dan pilih jaringan.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Isi parameter kunci token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Isi parameter kunci token</p></figcaption></figure>
 
 ### 2. Isi informasi kunci
 
@@ -37,13 +37,13 @@ Buka [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Waktu buka**: harus waktu di masa depan; token baru bisa dibuka setelah jatuh tempo.
 * **Nama kunci**: ditulis ke kontrak, boleh kosong, misalnya "Kunci tim", maksimal 200 karakter.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Isi alamat token, jumlah kunci, waktu buka, dan nama kunci</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Isi alamat token, jumlah kunci, waktu buka, dan nama kunci</p></figcaption></figure>
 
 ### 3. Kirim
 
 Kunci pertama memerlukan otorisasi token ke kontrak kunci; jika alokasi otorisasi sudah cukup, langkah otorisasi dilewati dan langsung mengunci.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Klik "Konfirmasi kunci", lalu selesaikan otorisasi dan kunci di dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Klik "Konfirmasi kunci", lalu selesaikan otorisasi dan kunci di dompet</p></figcaption></figure>
 
 Klik `Konfirmasi kunci`, lalu selesaikan otorisasi dan transaksi kunci di dompet. Setelah berhasil, kunci ini terlihat di [Riwayat kunci saya](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ Klik `Konfirmasi kunci`, lalu selesaikan otorisasi dan transaksi kunci di dompet
 
 Penjelasan lebih lengkap ada di [Riwayat kunci: buka, perpanjang, tambah](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Setelah dibuat, lihat di "Riwayat kunci saya"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Setelah dibuat, lihat di "Riwayat kunci saya"</p></figcaption></figure>
 
 ## FAQ
 

@@ -19,37 +19,37 @@ Arbitrum est un Layer 2 d’Ethereum, avec un gas moins cher que le mainnet. Uni
 
 Ouvrez la [page d’échange Uniswap](https://app.uniswap.org/swap?chain=arbitrum), basculez le réseau du portefeuille sur Arbitrum, connectez le portefeuille, puis ouvrez la page des pools V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Se connecter au réseau Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Se connecter au réseau Arbitrum</p></figcaption></figure>
 
 ### 2. Créer une position
 
 Cliquez sur « New Position » et sélectionnez les deux tokens pour lesquels vous fournissez de la liquidité.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Créer une position</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Créer une position</p></figcaption></figure>
 
 ### 3. Renseigner la plage de prix
 
 Définissez Min Price et Max Price. Plus la plage est étroite, plus le capital est efficace, mais plus le prix en sort facilement.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Définir la plage de prix</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Définir la plage de prix</p></figcaption></figure>
 
 ### 4. Choisir le palier de frais
 
 0,05 % convient aux paires de stablecoins, 0,3 % aux actifs classiques et 1 % aux actifs de niche.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Choisir les frais</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Choisir les frais</p></figcaption></figure>
 
 ### 5. Saisir les quantités des deux côtés
 
 Renseignez les quantités des deux tokens comme indiqué à l’écran, puis vérifiez le ratio et l’estimation de la position.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Saisir les quantités</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Saisir les quantités</p></figcaption></figure>
 
 ### 6. Approuver et envoyer
 
 Le premier usage d’un token nécessite une approbation ; confirmez ensuite l’ajout dans le portefeuille. En cas de succès, le NFT de position apparaît sur la page des pools.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Confirmer l’ajout</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Confirmer l’ajout</p></figcaption></figure>
 
 Le retrait de liquidité se fait dans la gestion des positions, sur la même page des pools.
 

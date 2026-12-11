@@ -26,17 +26,17 @@ Mở trang cập nhật token: [https://sol.gtokentool.com/zh-CN/Token/managemen
 
 Kết nối ví và chọn nút mạng **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-connect-modal.png" alt=""><figcaption><p>Kết nối ví và chọn mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Kết nối ví và chọn mainnet</p></figcaption></figure>
 
 ### 2. Nhập token, kiểm tra quyền cập nhật
 
 Nhập địa chỉ token, trang sẽ tải và hiển thị thông tin hiện tại của token.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-loaded.png" alt=""><figcaption><p>Nhập token để tải thông tin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Nhập token để tải thông tin</p></figcaption></figure>
 
 Nếu ví đang kết nối không có quyền cập nhật, phía dưới trang sẽ báo không sửa được. Khi đó hãy đổi sang ví đang giữ quyền cập nhật; còn nếu quyền cập nhật đã bị từ bỏ thì thông tin token đó không sửa được nữa.
 
-<figure><img src="../../.gitbook/assets/en-soltok-meta-no-authority.png" alt=""><figcaption><p>Trang hiển thị khi không có quyền</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Trang hiển thị khi không có quyền</p></figcaption></figure>
 
 ### 3. Điền thông tin token mới
 

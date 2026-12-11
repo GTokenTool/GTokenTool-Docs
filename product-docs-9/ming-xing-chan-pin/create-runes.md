@@ -29,15 +29,15 @@ Zwei Teilnahmeformen: Beim **normalen Launch** kann jede Wallet mitmachen; **Bin
 
 Öffne [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) und verbinde oben rechts die Wallet. Das oben angezeigte Netzwerk ist die Chain für dieses Deployment; nach einem Wechsel ändern sich Servicegebühr und verfügbare Funktionen.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Launch-Parameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Launch-Parameter eintragen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Binance-AI-exklusiv wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Binance-AI-exklusiv wählen</p></figcaption></figure>
 
 ### 2. Launch-Parameter eintragen
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Token-Adresse, Festpreis, Menge pro Anteil und Empfangsadresse eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Token-Adresse, Festpreis, Menge pro Anteil und Empfangsadresse eintragen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Normaler Launch oder Binance-AI-exklusiv</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Normaler Launch oder Binance-AI-exklusiv</p></figcaption></figure>
 
 Am Beispiel der BNB Chain:
 
@@ -53,7 +53,7 @@ Mit „Erweitert: Gesamtmenge und Limit pro Adresse“ lassen sich begrenzen:
 * **Gesamtmenge (Anteile)**: wie viele Anteile insgesamt geprägt werden können.
 * **Limit pro Adresse (Anteile)**: wie viele Anteile eine Adresse höchstens bekommt, damit nicht eine Adresse alles abräumt.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Gesamtmenge und Limit pro Adresse setzen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Gesamtmenge und Limit pro Adresse setzen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und erstellen
 
@@ -65,7 +65,7 @@ Unten auf der Seite steht:
 
 Passt alles, `Erstellen bestätigen` klicken und Deployment-Gebühr plus Gas in der Wallet zahlen. Danach ist der Launch sofort offen für Prägungen.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Deployment-Gebühr prüfen, absenden und in der Wallet bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Deployment-Gebühr prüfen, absenden und in der Wallet bestätigen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 
@@ -73,11 +73,11 @@ Passt alles, `Erstellen bestätigen` klicken und Deployment-Gebühr plus Gas in 
 * Unter [Meine Launches](https://www.gtokentool.com/createInscription/list?chainId=56) siehst du den Verkaufsfortschritt und kannst jederzeit `Prägung schließen` oder `Prägung öffnen`. Nach dem Schließen kommen keine neuen Prägungen mehr; bereits ausgegebene Token bleiben unberührt.
 * Alle Projekte erscheinen in der [Launch-Liste](https://www.gtokentool.com/fwlist); Nutzer können nach Token-Adresse suchen.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Unter „Meine Launches“ den Prägestatus verwalten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Unter „Meine Launches“ den Prägestatus verwalten</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Launch-Liste</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Launch-Liste</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>Die Detailseite aus Sicht der Nutzer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>Die Detailseite aus Sicht der Nutzer</p></figcaption></figure>
 
 ## FAQ
 

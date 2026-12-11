@@ -25,15 +25,15 @@ Admite dos formas de participación: el **lanzamiento normal** está abierto a c
 
 Abre [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) y conecta el monedero arriba a la derecha. La red de la parte superior es la cadena del despliegue; al cambiarla cambian la comisión y las funciones disponibles.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Rellena los parámetros del lanzamiento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Rellena los parámetros del lanzamiento</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Elige el modo exclusivo de Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Elige el modo exclusivo de Binance AI</p></figcaption></figure>
 
 ### 2. Rellena los parámetros
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Indica token, precio unitario, unidades por lote y dirección de cobro</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Indica token, precio unitario, unidades por lote y dirección de cobro</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Lanzamiento normal o exclusivo de Binance AI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Lanzamiento normal o exclusivo de Binance AI</p></figcaption></figure>
 
 Con BNB Chain como ejemplo, rellena:
 
@@ -49,7 +49,7 @@ Al activar «Avanzado: total y límite por dirección» puedes limitar:
 * **Suministro total (unidades)**: cuántas unidades se pueden acuñar en total.
 * **Límite por dirección (unidades)**: cuántas unidades puede acuñar cada dirección como máximo, para que una sola no se lleve todo.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Fija el total y el límite por dirección</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Fija el total y el límite por dirección</p></figcaption></figure>
 
 ### 4. Revisa las comisiones y crea
 
@@ -61,7 +61,7 @@ Al pie de la página aparecen:
 
 Revisa todo y pulsa «Confirmar creación»; paga la comisión de despliegue y el gas en el monedero. Cuando termine, el lanzamiento abre la acuñación de inmediato.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Revisa la comisión y envía; confirma en el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Revisa la comisión y envía; confirma en el monedero</p></figcaption></figure>
 
 ## Resultado y avisos
 
@@ -69,11 +69,11 @@ Revisa todo y pulsa «Confirmar creación»; paga la comisión de despliegue y e
 * En [Mis lanzamientos](https://www.gtokentool.com/createInscription/list?chainId=56) puedes ver el progreso de venta y «Cerrar acuñación» o «Abrir acuñación» cuando quieras. Al cerrarla no se aceptan nuevas acuñaciones; los tokens ya entregados no se ven afectados.
 * Todos los proyectos aparecen en la [lista de lanzamientos](https://www.gtokentool.com/fwlist), y los usuarios pueden buscarlos por la dirección del token.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>Gestiona el estado de acuñación en «Mis lanzamientos»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Gestiona el estado de acuñación en «Mis lanzamientos»</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Lista de lanzamientos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Lista de lanzamientos</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>Página de detalle que ve el usuario</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>Página de detalle que ve el usuario</p></figcaption></figure>
 
 ## Preguntas frecuentes
 

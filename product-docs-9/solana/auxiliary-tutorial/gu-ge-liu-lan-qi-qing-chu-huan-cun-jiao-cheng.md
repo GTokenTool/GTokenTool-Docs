@@ -24,25 +24,25 @@ Chrome-Menü → **Einstellungen** → **Datenschutz und Sicherheit**.
 
 Öffne die **Website-Einstellungen** (oder „Cookies und Website-Daten“).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Berechtigungen und Daten der Websites ansehen
 
 Öffne die Liste „Berechtigungen und Daten der Websites auf deinem Gerät anzeigen“.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Ziel-Website suchen und löschen
 
 Suche nach `gtokentool` oder der konkreten Domain → öffne die Seite → **Daten löschen** / Bereinigen.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Zur Seite zurückkehren und hart neu laden
 
 Öffne GTokenTool erneut und lade mit `Strg+Shift+R` (macOS: `Cmd+Shift+R`) hart neu; danach die Wallet erneut verbinden.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

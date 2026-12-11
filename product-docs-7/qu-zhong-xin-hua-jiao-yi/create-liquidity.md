@@ -38,7 +38,7 @@ description: "إضافة سيولة V2 لعملتك أو سحبها على GToke
 * إذا لم تكن هناك عملة أساسية مسجّلة، تطلب منك الصفحة اختيار عملة المجمع الأساسية والمسار بنفسك.
 * إن كان زوج التداول موجودًا يظهر عنوانه مباشرة؛ وإن لم يكن، سيُنشأ عند الإضافة حسب النسبة.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>إضافة سيولة V2: عنوان العملة والمسار وكميات الطرفين ورسوم المنصة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>إضافة سيولة V2: عنوان العملة والمسار وكميات الطرفين ورسوم المنصة</p></figcaption></figure>
 
 ### 3. اختر عملة المجمع الأساسية وأدخل الكميات والانزلاق
 
@@ -62,7 +62,7 @@ description: "إضافة سيولة V2 لعملتك أو سحبها على GToke
 
 أما طرف العملة الأصلية فيُحوّله المسار إلى BNB ويعيده إليك.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>سحب سيولة V2: اقرأ LP ثم استعد أصول الطرفين بالنسبة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>سحب سيولة V2: اقرأ LP ثم استعد أصول الطرفين بالنسبة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

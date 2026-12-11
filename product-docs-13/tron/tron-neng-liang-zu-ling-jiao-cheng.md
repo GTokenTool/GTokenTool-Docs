@@ -19,7 +19,7 @@ GTokenTool का एनर्जी रेंटल टूल घंटों �
 
 पेज पर बाज़ार का मौजूदा एनर्जी भाव, न्यूनतम/अधिकतम ऑर्डर मात्रा और उपलब्ध अवधियाँ दिखेंगी।
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="एनर्जी रेंटल ऑर्डर"><figcaption><p>मात्रा और अवधि भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="एनर्जी रेंटल ऑर्डर"><figcaption><p>मात्रा और अवधि भरें</p></figcaption></figure>
 
 ### 2. वॉलेट कनेक्ट करें
 
@@ -39,7 +39,7 @@ GTokenTool का एनर्जी रेंटल टूल घंटों �
 
 उदाहरण: 100,000 एनर्जी, 1 घंटे के लिए — पेज करीब **8.75 TRX** का कोटेशन देता है और अनुमान है कि 3 सामान्य TRC-20 ट्रांसफ़र पूरे हो सकेंगे।
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="एनर्जी कोटेशन"><figcaption><p>ऑर्डर की जानकारी, देय राशि और अनुमानित ट्रांसफ़र संख्या</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="एनर्जी कोटेशन"><figcaption><p>ऑर्डर की जानकारी, देय राशि और अनुमानित ट्रांसफ़र संख्या</p></figcaption></figure>
 
 ### 6. भुगतान करें और एनर्जी आने की पुष्टि करें
 

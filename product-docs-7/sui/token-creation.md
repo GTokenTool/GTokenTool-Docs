@@ -27,7 +27,7 @@ description: "إنشاء عملة على سلسلة Sui بنقرة واحدة: �
 
 بعد الدخول إلى الصفحة تأكد أن الشبكة أعلى اليمين هي **الشبكة الرئيسية**، ثم اضغط «ربط المحفظة» ووافق في إضافة المحفظة التي تظهر. بعد نجاح الربط يظهر عنوان محفظتك أعلى اليمين.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-connect.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. املأ البيانات الأساسية
 
@@ -38,7 +38,7 @@ description: "إنشاء عملة على سلسلة Sui بنقرة واحدة: �
 * **فواصل العملة:** يُوصى بـ 9؛ وعند الفواصل 9 يكون الحد الأعلى للإجمالي 10,000,000,000.
 * **إجمالي العرض:** أعداد صحيحة فقط، وتُسك بالكامل إلى المحفظة المرتبطة حاليًا.
 
-<figure><img src="../.gitbook/assets/token-step2.png" alt="تعبئة البيانات الأساسية"><figcaption><p>البيانات الأساسية: الاسم والرمز والفواصل وإجمالي العرض</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-base-info.png" alt="تعبئة البيانات الأساسية"><figcaption><p>البيانات الأساسية: الاسم والرمز والفواصل وإجمالي العرض</p></figcaption></figure>
 
 ### 3. ارفع الشعار والوصف (اختياري)
 
@@ -52,19 +52,19 @@ description: "إنشاء عملة على سلسلة Sui بنقرة واحدة: �
 * **تفعيل القائمة السوداء:** بعد الإصدار يمكن إضافة عناوين محددة إلى القائمة السوداء من «إدارة العملة ← حظر».
 * **لاحقة مخصصة:** تُكتب اللاحقة ضمن اسم الوحدة في العقد، ويُسمح بالحروف الصغيرة فقط.
 
-<figure><img src="../.gitbook/assets/token-step4.png" alt="الخيارات الوظيفية"><figcaption><p>الخيارات الوظيفية: القائمة السوداء واللاحقة المخصصة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-features.png" alt="الخيارات الوظيفية"><figcaption><p>الخيارات الوظيفية: القائمة السوداء واللاحقة المخصصة</p></figcaption></figure>
 
 ### 5. أكد الإصدار ووقّع
 
 تحقق من «رسوم النشر: **10 SUI**» (وغاز الشبكة منفصل)، ثم اضغط «إصدار» وأكد التفويض ودفع الرسوم في المحفظة:
 
-<figure><img src="../.gitbook/assets/token-step5.png" alt="زر الإصدار والرسوم"><figcaption><p>قسم الإصدار: رسوم النشر 10 SUI</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-create-token-launch.png" alt="زر الإصدار والرسوم"><figcaption><p>قسم الإصدار: رسوم النشر 10 SUI</p></figcaption></figure>
 
 بعد نجاح النشر يمكن مشاهدة المعاملة وبيانات العملة في [مستكشف Sui](https://suiscan.xyz/):
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-43.png" alt=""><figcaption><p>صفحة العملة في Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-coin-page.png" alt=""><figcaption><p>صفحة العملة في Suiscan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-08_11-44-26.png" alt="" width="497"><figcaption><p>بيانات العملة في Suiscan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-suiscan-token-info.png" alt="" width="497"><figcaption><p>بيانات العملة في Suiscan</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

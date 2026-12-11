@@ -22,7 +22,7 @@ Typische Fälle: nach einem Hack oder Diebstahl die betroffenen Bestände sperre
 
 Verbinde das Wallet und wähle als Netzwerk **Main** (Mainnet).
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
 
 ### 2. Vorgehen wählen: einzeln einfrieren / auftauen
 
@@ -30,13 +30,13 @@ Oben auf der Seite gibt es zwei Wege: „Einfrieren / Auftauen“ für eine einz
 
 Für eine einzelne Adresse klickst du auf „Einfrieren / Auftauen“. Damit sperrst du ein Holder-Wallet oder ein Token-Konto – das gesperrte Konto kann den Token weder empfangen noch senden.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>Einzeln einfrieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>Einzeln einfrieren</p></figcaption></figure>
 
 ### 3. Adresse eintragen und „Einfrieren“ oder „Auftauen“ ausführen
 
 Trage zuerst unter „Token-Adresse“ die Token-Adresse ein. Nach dem Laden zeigt die „Vorgangsübersicht“ rechts die Freeze-Adresse und ob das aktuelle Wallet das Recht hält (weiter geht es nur bei „Aktuelles Wallet hat das Recht“).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>Token-Adresse eingeben</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>Token-Adresse eingeben</p></figcaption></figure>
 
 Dann unter „Zieladresse“ der Reihe nach:
 
@@ -46,33 +46,33 @@ Dann unter „Zieladresse“ der Reihe nach:
 
 Danach zeigt die Übersicht rechts Token-Symbol, Bestand der Zieladresse und Sperrstatus. Prüfe das und klicke auf den Button rechts; bestätige die Transaktion im Wallet.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>Adresstyp wählen, Adresse eingeben, Aktion wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>Adresstyp wählen, Adresse eingeben, Aktion wählen</p></figcaption></figure>
 
 ### 4. Batch einfrieren / auftauen
 
 Willst du mehrere Adressen auf einmal bearbeiten, klicke auf „Batch einfrieren / auftauen“. Zuerst werden Holder-Adressen gefiltert, dann werden die ausgewählten Konten gesammelt gesperrt oder freigegeben.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>Batch einfrieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>Batch einfrieren</p></figcaption></figure>
 
 **① Token-Adresse eingeben**: wie beim Einzelvorgang.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>Token-Adresse eingeben</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>Token-Adresse eingeben</p></figcaption></figure>
 
 **② Adresstyp und Aktion wählen**: Adresstyp „Holder-Wallet-Adresse“ oder „Holder-Konto-Adresse“, Aktion „Einfrieren“ oder „Auftauen“.
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>Adresstyp und Aktion wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>Adresstyp und Aktion wählen</p></figcaption></figure>
 
 **③ Filter setzen (optional)**: „Bestandswert“ (≥ wie viel SOL) und „Token-Bestand“ (≥ wie viel). Der Bestandswert wird zum aktuellen Kurs in Token-Menge umgerechnet; sind beide Felder gefüllt, bleiben Adressen erhalten, die eine der beiden Bedingungen erfüllen.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>Bestandswert und Token-Bestand sind optional</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>Bestandswert und Token-Bestand sind optional</p></figcaption></figure>
 
 **④ Whitelist eintragen (optional)**: eine Wallet-Adresse pro Zeile. Adressen auf der Whitelist werden nicht eingefroren.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>Whitelist (Ausnahmen)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>Whitelist (Ausnahmen)</p></figcaption></figure>
 
 **⑤ Sperrliste erzeugen**: Klicke auf „Holder-Wallet-Adressen abfragen“; passende Adressen landen auf der „Sperrliste“, samt Anzahl. Geh die Liste durch, starte dann den Batch und bestätige im Wallet.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>Holder-Wallet-Adressen abfragen und Sperrliste erzeugen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>Holder-Wallet-Adressen abfragen und Sperrliste erzeugen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

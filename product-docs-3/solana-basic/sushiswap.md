@@ -19,51 +19,51 @@ SushiSwap adalah bursa terdesentralisasi berbasis automated market maker (AMM); 
 
 Buka [https://www.sushi.com/pools](https://www.sushi.com/pools), klik `Create Position`, lalu hubungkan dompet.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>Buka Pools SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>Buka Pools SushiSwap</p></figcaption></figure>
 
 ### 2. Pilih jaringan dan pasangan
 
 Pastikan jaringan di kanan atas benar, lalu pilih dua token yang akan diberi likuiditas.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Pilih jaringan dan pasangan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Pilih jaringan dan pasangan</p></figcaption></figure>
 
 ### 3. Pilih fee dan rentang harga
 
 Pilih fee sesuai jenis aset, lalu atur rentang harga.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Pilih fee dan rentang</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Pilih fee dan rentang</p></figcaption></figure>
 
 ### 4. Masukkan jumlah likuiditas dan otorisasi
 
 Isi jumlah kedua sisi dan selesaikan otorisasi sesuai petunjuk halaman.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Masukkan jumlah dan otorisasi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Masukkan jumlah dan otorisasi</p></figcaption></figure>
 
 ### 5. Pratinjau dan konfirmasi
 
 Klik `Preview` untuk melihat rincian.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Pratinjau</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Pratinjau</p></figcaption></figure>
 
 Setelah yakin, klik `Add Liquidity` dan konfirmasi transaksi di dompet. Setelah selesai, token LP masuk ke dompet Anda.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Tambah likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Tambah likuiditas</p></figcaption></figure>
 
 ### 6. Menarik likuiditas
 
 Klik `Pools` → `My Positions`, temukan posisi dan buka.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Posisi saya</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Posisi saya</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Detail posisi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Detail posisi</p></figcaption></figure>
 
 Klik `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Kurangi likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Kurangi likuiditas</p></figcaption></figure>
 
 Isi jumlah yang ditarik, klik `Remove`, lalu konfirmasi di dompet.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Konfirmasi penarikan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Konfirmasi penarikan</p></figcaption></figure>
 
 ## Hasil dan catatan
 

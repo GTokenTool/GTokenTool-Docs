@@ -21,7 +21,7 @@ Die Seite „Token verwalten“ listet alle Jetton, die deine Wallet hält oder 
 
 Klicke oben rechts auf „Wallet verbinden“, wähle Tonkeeper und bestätige. Danach listet die Seite alle Jetton, die deine Wallet hält oder verwaltet.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Liste der verwalteten Token"><figcaption><p>Token verwalten: Liste, Suche und Token öffnen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Liste der verwalteten Token"><figcaption><p>Token verwalten: Liste, Suche und Token öffnen</p></figcaption></figure>
 
 ### 2. Token finden
 
@@ -32,7 +32,7 @@ Klicke oben rechts auf „Wallet verbinden“, wähle Tonkeeper und bestätige. 
 
 Die Detailseite zeigt Name, Kürzel, Gesamtangebot, Anzahl der Holder-Adressen, Dezimalstellen, Admin-Adresse und Metadaten-Status. Als Admin siehst du zusätzlich „Nachprägen“, „Token bearbeiten“ und „Ownership abgeben“; rechts kannst du über „Meine Wallet“ direkt senden.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Token-Detailseite"><figcaption><p>Roter Rahmen: Nachprägen, Token bearbeiten, Ownership abgeben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Token-Detailseite"><figcaption><p>Roter Rahmen: Nachprägen, Token bearbeiten, Ownership abgeben</p></figcaption></figure>
 
 ### 4. Senden
 

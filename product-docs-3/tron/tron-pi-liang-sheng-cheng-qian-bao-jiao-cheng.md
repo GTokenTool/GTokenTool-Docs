@@ -19,7 +19,7 @@ Buka halaman: [https://tron.gtokentool.com/wallet](https://tron.gtokentool.com/w
 
 Halaman tidak perlu menghubungkan dompet; isi jumlah lalu buat.
 
-<figure><img src="../.gitbook/assets/tron-wallet-page.png" alt="Buat dompet massal"><figcaption><p>Buat dompet massal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-page.png" alt="Buat dompet massal"><figcaption><p>Buat dompet massal</p></figcaption></figure>
 
 ### 2. Isi jumlah pembuatan
 
@@ -29,7 +29,7 @@ Isi jumlah yang akan dibuat di "Jumlah dompet yang dibuat"; tidak ada batas seka
 
 Klik "Buat"; pasangan kunci dibuat di halaman memakai angka acak lokal, melalui jalur secp256k1 yang sama dengan TronWeb, dan tidak diunggah ke server. Selama proses ditampilkan "Membuat… x / total" dan bilah progres; jika jumlah besar, bisa klik "Berhenti" kapan saja dan dompet yang sudah dibuat tetap disimpan. Setelah selesai, tabel mencantumkan alamat dan private key setiap dompet.
 
-<figure><img src="../.gitbook/assets/tron-wallet-result.png" alt="Hasil pembuatan"><figcaption><p>Hasil pembuatan (private key pada tangkapan layar disamarkan)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Hasil pembuatan"><figcaption><p>Hasil pembuatan (private key pada tangkapan layar disamarkan)</p></figcaption></figure>
 
 ### 4. Ekspor atau salin
 

@@ -23,14 +23,14 @@ Open de pagina: [https://tron.gtokentool.com/batchSender](https://tron.gtokentoo
 
 Klik rechtsboven op «Wallet verbinden» en geef TronLink toestemming; laat het netwerk op «Mainnet» staan.
 
-<figure><img src="../.gitbook/assets/tron-batch-connect.png" alt="Wallet verbinden"><figcaption><p>Controleer rechtsboven het netwerk en verbind je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Wallet verbinden"><figcaption><p>Controleer rechtsboven het netwerk en verbind je wallet</p></figcaption></figure>
 
 ### 2. Kies het asset dat je wilt airdroppen
 
 * **Tokenadres leeg laten**: je verstuurt de native munt TRX.
 * **TRC-20-contractadres invullen**: je verstuurt dat token. Bij de eerste keer geef je het batchcontract eerst goedkeuring voor het totaal van deze batch; daarna boekt één aanroep jouw bedrag per adres af. Je hoeft dus niet per adres te ondertekenen.
 
-<figure><img src="../.gitbook/assets/tron-batch-asset.png" alt="Airdrop-asset kiezen"><figcaption><p>Leeg laten voor TRX, contractadres invullen voor TRC-20</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-asset.png" alt="Airdrop-asset kiezen"><figcaption><p>Leeg laten voor TRX, contractadres invullen voor TRC-20</p></figcaption></figure>
 
 ### 3. Bereid de ontvangerslijst voor
 
@@ -41,7 +41,7 @@ Dat kan op twee manieren:
 
 Op de pagina kun je een sjabloon voor de lijst downloaden. Dubbele adressen worden vóór het berekenen van het totaal samengevoegd tot één betaling en op de pagina getoond.
 
-<figure><img src="../.gitbook/assets/tron-batch-address.png" alt="Ontvangerslijst voorbereiden"><figcaption><p>Plak de lijst of upload een CSV / TXT / XLSX</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-address.png" alt="Ontvangerslijst voorbereiden"><figcaption><p>Plak de lijst of upload een CSV / TXT / XLSX</p></figcaption></figure>
 
 ### 4. Stel de bedragen in
 
@@ -52,7 +52,7 @@ Zodra de lijst klaar is, stel je de bedragen in. Ook hier zijn er twee manieren:
 
 Het bedrag moet passen bij het aantal decimalen van het token.
 
-<figure><img src="../.gitbook/assets/tron-batch-amount.png" alt="Bedragen instellen"><figcaption><p>Eén vast bedrag of willekeurig binnen een bereik</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-amount.png" alt="Bedragen instellen"><figcaption><p>Eén vast bedrag of willekeurig binnen een bereik</p></figcaption></figure>
 
 ### 5. Controleer de preview en de kosten
 
@@ -65,7 +65,7 @@ De kosten bestaan uit twee delen:
 
 Een lijst met meer dan 200 adressen wordt automatisch in opeenvolgende batches geknipt; elke batch kost 30 TRX.
 
-<figure><img src="../.gitbook/assets/tron-batch-fee.png" alt="Preview en kosten controleren"><figcaption><p>Controleer het koppelingsoverzicht en de kosten en klik op «Airdrop starten»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Preview en kosten controleren"><figcaption><p>Controleer het koppelingsoverzicht en de kosten en klik op «Airdrop starten»</p></figcaption></figure>
 
 ### 6. Onderteken en verstuur
 

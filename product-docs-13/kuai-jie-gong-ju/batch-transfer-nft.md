@@ -19,19 +19,19 @@ description: "एक ही पते से कई प्राप्तकर�
 
 [बैच में NFT भेजें](https://gtokentool.com/sendernft?chainId=56) खोलें, वॉलेट कनेक्ट करें और भेजने वाले ERC-721 कॉन्ट्रैक्ट का पता भरें।
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>NFT कॉन्ट्रैक्ट पता भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>NFT कॉन्ट्रैक्ट पता भरें</p></figcaption></figure>
 
 ### 2. अप्रूवल दें और प्राप्तकर्ता पते भरें
 
 पहले इस NFT कॉन्ट्रैक्ट का ट्रांसफ़र अधिकार बैच टूल के कॉन्ट्रैक्ट को दें (सिर्फ़ एक बार), फिर «प्राप्तकर्ता पता,TokenID» के हिसाब से पंक्ति-दर-पंक्ति भरें; एक बैच में अधिकतम 200 प्रविष्टियाँ।
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>प्राप्तकर्ता पते और TokenID भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>प्राप्तकर्ता पते और TokenID भरें</p></figcaption></figure>
 
 ### 3. जाँचें और भेजें
 
 सेवा शुल्क जाँचने के बाद भेजें पर क्लिक करें और वॉलेट में ट्रांज़ैक्शन की पुष्टि करें।
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>जाँचने के बाद भेजें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>जाँचने के बाद भेजें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

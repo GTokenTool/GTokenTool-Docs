@@ -29,7 +29,7 @@ Sayfayı açın: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol
 
 Sağ üst köşede dili ve **Solana Mainnet** ağını kontrol edip "Connect" düğmesine tıklayın.
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Boş kilit oluşturma formu"><figcaption><p>Kilit oluşturma (cüzdan bağlı değil / Ücret: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Boş kilit oluşturma formu"><figcaption><p>Kilit oluşturma (cüzdan bağlı değil / Ücret: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Token veya LP seçin
 
@@ -55,7 +55,7 @@ Kilit açma saatini kendi yerel saat diliminize göre dikkatle kontrol edin. Kil
 
 Sayfayı açın: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Boş kilit yönetimi listesi"><figcaption><p>Kilit yönetimi (lütfen cüzdanı bağlayın / Ücret: ücretsiz)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Boş kilit yönetimi listesi"><figcaption><p>Kilit yönetimi (lütfen cüzdanı bağlayın / Ücret: ücretsiz)</p></figcaption></figure>
 
 Başka bir cüzdanla aynı kayıtları göremezsiniz. Görüntüleme ve filtreleme **ücretsizdir**; durum genellikle kilitli / çekilebilir / çekildi olarak görünür.
 

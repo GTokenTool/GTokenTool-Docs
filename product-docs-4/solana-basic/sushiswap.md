@@ -19,51 +19,51 @@ SushiSwap es un exchange descentralizado basado en automated market maker (AMM);
 
 Abre [https://www.sushi.com/pools](https://www.sushi.com/pools), pulsa `Create Position` y conecta el monedero.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>Abre Pools de SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>Abre Pools de SushiSwap</p></figcaption></figure>
 
 ### 2. Elige red y par
 
 Comprueba que la red de la esquina superior derecha es correcta y elige los dos tokens.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Elige red y par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Elige red y par</p></figcaption></figure>
 
 ### 3. Elige comisión y rango de precios
 
 Elige la comisión según el tipo de activo y configura el rango.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Elige comisión y rango</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Elige comisión y rango</p></figcaption></figure>
 
 ### 4. Introduce la liquidez y autoriza
 
 Rellena las cantidades de ambos lados y completa la autorización según la página.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Introduce cantidades y autoriza</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Introduce cantidades y autoriza</p></figcaption></figure>
 
 ### 5. Previsualiza y confirma
 
 Pulsa `Preview` para ver el detalle.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Previsualización</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Previsualización</p></figcaption></figure>
 
 Cuando esté claro, pulsa `Add Liquidity` y confirma en el monedero. Los tokens LP entran en tu monedero.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Añadir liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Añadir liquidez</p></figcaption></figure>
 
 ### 6. Retira liquidez
 
 Pulsa `Pools` → `My Positions`, encuentra la posición y ábrela.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Mis posiciones</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Mis posiciones</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Detalle de la posición</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Detalle de la posición</p></figcaption></figure>
 
 Pulsa `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Reducir liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Reducir liquidez</p></figcaption></figure>
 
 Introduce la cantidad, pulsa `Remove` y confirma en el monedero.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Confirma la retirada</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Confirma la retirada</p></figcaption></figure>
 
 ## Resultado y avisos
 

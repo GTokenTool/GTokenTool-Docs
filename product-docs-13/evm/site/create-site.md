@@ -22,7 +22,7 @@ description: "आधिकारिक वेबसाइट बनाएँ: �
 
 पब्लिश का पेज खोलें और वॉलेट कनेक्ट करें; ऊपर दाईं ओर वॉलेट का पता दिखते ही «ओनर वॉलेट» में वही पता दिखने लगता है, और आगे हर सेव व पब्लिश उसी से साइन होगा।
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>बाईं ओर जानकारी भरें, दाईं ओर रियल-टाइम प्रीव्यू</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>बाईं ओर जानकारी भरें, दाईं ओर रियल-टाइम प्रीव्यू</p></figcaption></figure>
 
 ### 2. प्रोजेक्ट की जानकारी भरें
 
@@ -32,7 +32,7 @@ description: "आधिकारिक वेबसाइट बनाएँ: �
 
 «टेम्प्लेट» में कोई एक टेम्प्लेट दबाएँ, फिर «थीम» में रंग-योजना चुनें। दाईं ओर की गुणवत्ता जाँच सूची साथ-साथ टेम्प्लेट, कॉपी, प्रोजेक्ट का नाम, अनुपालन और SEO जाँचती रहती है।
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 टेम्प्लेट, 3 थीम — एक क्लिक में बदल जाते हैं</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 टेम्प्लेट, 3 थीम — एक क्लिक में बदल जाते हैं</p></figcaption></figure>
 
 ### 4. कॉपी, SEO और संपर्क की जानकारी सुधारें
 
@@ -44,7 +44,7 @@ description: "आधिकारिक वेबसाइट बनाएँ: �
 
 «वेबसाइट पब्लिश करें» दबाएँ (या पहले «ड्राफ़्ट सेव करें»), और वॉलेट में साइन करें। गुणवत्ता जाँच पूरी हरी होने पर ही पब्लिश करने की सलाह है; पब्लिश के बाद पता `{प्रीफ़िक्स}.gtokensite.com` हो जाता है।
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>सब-डोमेन, कस्टम डोमेन और पब्लिश बटन</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>सब-डोमेन, कस्टम डोमेन और पब्लिश बटन</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

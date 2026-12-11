@@ -22,7 +22,7 @@ description: "Выберите концентрированную ликвидн
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-08-createpool-clmm.png" alt="CreatePool CLMM без подключения"><figcaption><p>Создание пула ликвидности · Raydium CLMM стейблпул (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="CreatePool CLMM без подключения"><figcaption><p>Создание пула ликвидности · Raydium CLMM стейблпул (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите тип пула «CLMM стейблпул»
 

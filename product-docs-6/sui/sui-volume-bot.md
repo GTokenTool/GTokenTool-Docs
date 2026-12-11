@@ -28,19 +28,19 @@ description: "Бот капитализации для сети Sui: автом�
 
 На открывшейся странице в правом верхнем углу убедитесь, что выбрана сеть «Mainnet», нажмите «Подключить кошелёк». Рекомендуем Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Подключение кошелька в правом верхнем углу"><figcaption><p>Справа сверху выберите Mainnet и нажмите «Подключить кошелёк»</p></figcaption></figure>
 
 ### 2. Выберите торговую пару
 
-<figure><img src="../.gitbook/assets/sui-market-pair.png" alt="Торговая пара"><figcaption><p>Торговая пара: базовый и целевой токен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-pair.png" alt="Торговая пара"><figcaption><p>Торговая пара: базовый и целевой токен</p></figcaption></figure>
 
 **Базовый токен (токен стоимости):** нажмите на блок базового токена и выберите в окне SUI, USDC или USDT:
 
-<figure><img src="../.gitbook/assets/sui-market-base-select.png" alt="Выбор базового токена"><figcaption><p>Базовый токен: SUI / USDC / USDT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-base-token.png" alt="Выбор базового токена"><figcaption><p>Базовый токен: SUI / USDC / USDT</p></figcaption></figure>
 
 **Целевой токен:** нажмите на блок целевого токена и введите в окне полный тип токена Sui (формат `0x…::module::SYMBOL`, например `0x0eab…369c::echo::ECHO`), затем выберите найденный токен. Чтобы искать ончейн-токены, сначала нужно подключить кошелёк.
 
-<figure><img src="../.gitbook/assets/sui-market-target-select.png" alt="Выбор целевого токена"><figcaption><p>Целевой токен: введите полный тип токена и выполните поиск</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-target-token.png" alt="Выбор целевого токена"><figcaption><p>Целевой токен: введите полный тип токена и выполните поиск</p></figcaption></figure>
 
 ### 3. Выберите режим и настройте параметры
 
@@ -48,9 +48,9 @@ description: "Бот капитализации для сети Sui: автом�
 * **Продажа (дамп):** целевая цена должна быть ниже текущей; сумма — это количество токенов для продажи.
 * **Накрутка объёма:** случайные покупки и продажи; можно задать вероятность покупки и продажи, суммы и минимальный порог.
 
-<figure><img src="../.gitbook/assets/sui-market-sell.png" alt="Параметры режима продажи"><figcaption><p>Параметры режима продажи (дамп)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-sell-mode.png" alt="Параметры режима продажи"><figcaption><p>Параметры режима продажи (дамп)</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-market-volume.png" alt="Параметры режима накрутки объёма"><figcaption><p>Параметры режима накрутки объёма</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-wash-mode.png" alt="Параметры режима накрутки объёма"><figcaption><p>Параметры режима накрутки объёма</p></figcaption></figure>
 
 Параметры выполнения:
 
@@ -68,13 +68,13 @@ description: "Бот капитализации для сети Sui: автом�
 * после импорта можно нажать «Обновить кошельки», чтобы обновить балансы, и «Удалить все», чтобы очистить список;
 * в сделках участвуют только отмеченные кошельки.
 
-<figure><img src="../.gitbook/assets/sui-market-wallet-panel.png" alt="Кошельки бота"><figcaption><p>Кошельки бота: импортируйте кошельки и отметьте участвующие в сделках</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Кошельки бота"><figcaption><p>Кошельки бота: импортируйте кошельки и отметьте участвующие в сделках</p></figcaption></figure>
 
 ### 5. Запустите бота
 
 Вернитесь на вкладку «Бот капитализации», отметьте кошельки и нажмите «Старт» — журнал работы будет обновляться в реальном времени. Для остановки нажмите «Стоп». Каждый запуск сохраняется отдельной записью.
 
-<figure><img src="../.gitbook/assets/sui-market-log.png" alt="Журнал работы"><figcaption><p>Журнал работы: старт и стоп, лог и текущая цена</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Журнал работы"><figcaption><p>Журнал работы: старт и стоп, лог и текущая цена</p></figcaption></figure>
 
 ## Результат и важные замечания
 

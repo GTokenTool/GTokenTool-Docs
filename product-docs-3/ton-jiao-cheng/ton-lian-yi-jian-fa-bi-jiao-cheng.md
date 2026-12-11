@@ -28,7 +28,7 @@ Buka halaman penerbitan [https://ton.gtokentool.com/create](https://ton.gtokento
 
 Di jendela popup pilih **Wallets**, lalu **Tonkeeper**, dan konfirmasi koneksi di dompet.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Klik "Hubungkan dompet" di kanan atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Klik "Hubungkan dompet" di kanan atas</p></figcaption></figure>
 
 ### 2. Isi info token
 
@@ -44,7 +44,7 @@ Di jendela popup pilih **Wallets**, lalu **Tonkeeper**, dan konfirmasi koneksi d
 
 **Deskripsi:** opsional, satu kalimat tentang proyek.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Isi info token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Isi info token</p></figcaption></figure>
 
 ### 3. Periksa biaya dan deploy
 
@@ -52,7 +52,7 @@ Di jendela popup pilih **Wallets**, lalu **Tonkeeper**, dan konfirmasi koneksi d
 
 Setelah yakin, klik "Deploy", konfirmasi transaksi di Tonkeeper dan bayar biaya, lalu tunggu on-chain. (Judul popup dompet mungkin "Keeper" — dompet yang sama; sebelum dompet terhubung, tombol tampil "Hubungkan dompet", setelah terhubung baru menjadi "Deploy".)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Konfirmasi transaksi di dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Konfirmasi transaksi di dompet</p></figcaption></figure>
 
 ### 4. Setelah deploy
 

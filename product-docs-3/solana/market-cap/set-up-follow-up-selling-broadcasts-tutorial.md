@@ -37,7 +37,7 @@ Buka halaman bot copy-sell: [https://sol.gtokentool.com/zh-CN/market/followUpSel
 
 Di bawah "Aturan jual" temukan "Notifikasi dan infrastruktur". Ini opsional; tanpa diisi, pemantauan tetap berjalan. Halaman copy-sell default menyalakan "Notifikasi Telegram". Isi ID grup yang disalin pada langkah sebelumnya di "ID grup"; placeholder-nya "Masukkan ID grup Telegram Anda".
 
-<figure><img src="../../.gitbook/assets/a5-followupsell-telegram.png" alt="Notifikasi Telegram dan ID grup di notifikasi dan infrastruktur"><figcaption><p>Isi ID grup Telegram Anda di "ID grup"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Notifikasi Telegram dan ID grup di notifikasi dan infrastruktur"><figcaption><p>Isi ID grup Telegram Anda di "ID grup"</p></figcaption></figure>
 
 Setelah diisi, mulai pemantauan dan biarkan halaman tetap terbuka. Jika konfigurasi benar, grup akan menerima pesan terkait penjualan. Gambar berikut adalah contoh format siaran lama, hanya untuk membandingkan struktur pesan — bukan hasil operasi ini.
 

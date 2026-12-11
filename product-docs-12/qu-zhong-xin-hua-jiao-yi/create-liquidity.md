@@ -38,7 +38,7 @@ Plak het adres van je ERC-20-token in «Tokenadres» en klik op `Basisvaluta / r
 * Is er geen basisvaluta vastgelegd, dan vraagt de pagina je zelf basisvaluta en route te kiezen.
 * Bestaat het handelspaar al, dan zie je het paaradres; zo niet, dan wordt het bij het toevoegen in jouw verhouding aangemaakt.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>V2-liquiditeit toevoegen: tokenadres, route, aantallen aan beide kanten en servicekosten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>V2-liquiditeit toevoegen: tokenadres, route, aantallen aan beide kanten en servicekosten</p></figcaption></figure>
 
 ### 3. Basisvaluta kiezen, aantallen en slippage invullen
 
@@ -62,7 +62,7 @@ Ga naar het tabblad «Liquiditeit verwijderen»:
 
 De native coin kant wordt door de route omgezet en als BNB aan je terugbetaald.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>V2-liquiditeit verwijderen: lees de LP uit en krijg beide delen naar verhouding terug</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>V2-liquiditeit verwijderen: lees de LP uit en krijg beide delen naar verhouding terug</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

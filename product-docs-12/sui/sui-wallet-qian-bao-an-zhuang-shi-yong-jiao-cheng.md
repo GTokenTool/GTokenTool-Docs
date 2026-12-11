@@ -28,7 +28,7 @@ Open de Chrome Web Store, zoek op `Sui Wallet` of `Slush`, kies de officiële ve
 
 Open de wallet na de installatie via de extensiebalk rechtsboven in je browser:
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Welkomstpagina van de Slush-wallet"><figcaption><p>Welkomstpagina van Slush (voorheen Sui Wallet)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Welkomstpagina van de Slush-wallet"><figcaption><p>Welkomstpagina van Slush (voorheen Sui Wallet)</p></figcaption></figure>
 
 ### 2. Maak een account aan of importeer er een
 
@@ -39,7 +39,7 @@ Klik op `Get started`. Je kunt inloggen met je telefoonnummer of e-mail, of op `
 * **Private key**: een bestaand account importeren met een privésleutel
 * **Ledger**: een hardwarewallet verbinden
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="Manier van accountaanmaak kiezen"><figcaption><p>Kies hoe je het account aanmaakt: sociaal inloggen / 12-woordzin / privésleutel / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="Manier van accountaanmaak kiezen"><figcaption><p>Kies hoe je het account aanmaakt: sociaal inloggen / 12-woordzin / privésleutel / Ledger</p></figcaption></figure>
 
 ### 3. Maak een back-up van je herstelzin en stel een wachtwoord in
 
@@ -73,9 +73,9 @@ De officiële wallet heet nu overal **Slush** (voorheen Sui Wallet):
 * Het aanmaken van een account werkt op mobiel hetzelfde als in de extensie: kies «Passphrase» om een account met 12 woorden aan te maken of te importeren (sociaal inloggen of importeren met een privésleutel kan ook), sla de herstelzin op en stel een wachtwoord in.
 * Ontwikkelaars wisselen via «Profile → Network» tussen mainnet / testnet / devnet. Test-SUI haal je bij de officiële Sui-faucet: [https://faucet.sui.io/](https://faucet.sui.io/).
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Welkomstpagina van Slush op mobiel"><figcaption><p>Slush op mobiel: welkomstpagina</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Welkomstpagina van Slush op mobiel"><figcaption><p>Slush op mobiel: welkomstpagina</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Account aanmaken in Slush op mobiel"><figcaption><p>Slush op mobiel: manier van accountaanmaak kiezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Account aanmaken in Slush op mobiel"><figcaption><p>Slush op mobiel: manier van accountaanmaak kiezen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

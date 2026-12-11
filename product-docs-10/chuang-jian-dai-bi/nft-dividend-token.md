@@ -22,15 +22,15 @@ NFT sözleşmesi yalnızca platform tarafından çıkarılmış, yakılamaz bir 
 
 Token çıkarma sayfasını [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) açın, üst kısımdaki ağ menüsünden ağı seçin, sağ üstteki «Cüzdanı bağla»ya tıklayıp **Injected** seçeneğini (MetaMask gibi tarayıcı eklentisi cüzdanları) seçin.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Ağı üst kısımdaki ağ menüsünden seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Cüzdanı bağlarken Injected seçeneğini seçin</p></figcaption></figure>
 
 ### 2. NFT temettüsü + LP temettüsünü seçin ve temel bilgileri girin
 
 «Token türünü seç» bölümünde **NFT temettüsü + LP temettüsü** seçeneğine tıklayın, token adını, sembolünü, ondalık basamağını, toplam arzı ve pazarlama cüzdanı adresini doldurun.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>NFT temettüsü + LP temettüsünü seçin ve temel bilgileri doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>NFT temettüsü + LP temettüsünü seçin ve temel bilgileri doldurun</p></figcaption></figure>
 
 ### 3. NFT, işlem çifti ve temettü ayarlarını girin
 
@@ -41,13 +41,13 @@ Sırasıyla şunları doldurun:
 * **Minimum havuz ekleme tutarı**: işlem çifti tokenından Pair’e gerçekte aktarılan miktara göre girilir; bu tutarın altındaki havuz ekleme işlemleri geri alınır.
 * **Borsa/yönlendirici, taban havuz tokenı, temettü tokenı**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>NFT sözleşmesini, temettü tutarını ve işlem çiftini doldurun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>NFT sözleşmesini, temettü tutarını ve işlem çiftini doldurun</p></figcaption></figure>
 
 ### 4. Ücreti kontrol edin ve dağıtın
 
 «Bu dağıtımın platform hizmet ücreti»nin **0.05 BNB** olduğunu doğrulayın; cüzdanın ağ ücreti ayrıca hesaplanır. «Token oluştur»a tıklayın, cüzdanınızda ağı, platform ücretini ve gas’ı kontrol edip işlemi onaylayın ve zincire yazılmasını bekleyin.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Platform ücretini kontrol edip «Token oluştur»a tıklayın</p></figcaption></figure>
 
 ### 5. Dağıtım tamamlandıktan sonra
 

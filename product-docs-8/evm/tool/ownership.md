@@ -18,7 +18,7 @@ L’outil de propriété lit d’abord le `owner()` du contrat et affiche le pro
 
 Dans la carte « Contrat du token », saisissez l’adresse du token et cliquez sur `Lire le propriétaire`. Le nom, le symbole et les décimales déclarés on-chain s’affichent sous le champ, ce qui permet de vérifier que l’adresse est correcte ; la ligne du dessous indique `Propriétaire actuel : 0x…`. Si le contrat n’a pas de méthode `owner()`, la page signale l’échec de la lecture.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Lecture de owner() : les informations du token et le propriétaire actuel s’affichent sous le champ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Lecture de owner() : les informations du token et le propriétaire actuel s’affichent sous le champ</p></figcaption></figure>
 
 Si le portefeuille connecté n’est pas le propriétaire, la carte affiche « Le portefeuille 0x… n’est pas propriétaire de ce contrat (0x…) ; basculez sur le portefeuille propriétaire pour continuer » et les deux boutons d’action restent grisés.
 
@@ -26,13 +26,13 @@ Si le portefeuille connecté n’est pas le propriétaire, la carte affiche « L
 
 Dans la carte « Transférer la propriété », saisissez l’adresse du nouveau propriétaire, cliquez sur `Transférer la propriété` et confirmez dans le portefeuille. L’état de la transaction passe par la simulation, l’attente de signature, puis la confirmation. Sur la capture d’exemple, le portefeuille connecté n’est pas le propriétaire du contrat, d’où les boutons grisés ; ils deviennent actifs avec le portefeuille propriétaire.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Saisie de l’adresse du nouveau propriétaire avant d’envoyer le transfert</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Saisie de l’adresse du nouveau propriétaire avant d’envoyer le transfert</p></figcaption></figure>
 
 ### 3. Abandonnez la propriété
 
 La carte « Abandonner la propriété » expose d’abord les conséquences : avant d’abandonner, vérifiez que le portefeuille marketing et les dividendes ont bien été perçus ; les frais doivent s’accumuler jusqu’au « seuil défini » pour être convertis automatiquement, et si le volume d’échanges est faible, la liquidité trop mince ou la part détruite trop importante, ce seuil peut rester longtemps inatteignable — or après l’abandon, il sera impossible de l’abaisser. Cochez `Je comprends que l’abandon de propriété est irréversible et sans retour`, puis cliquez sur le bouton rouge `Abandonner la propriété` (là encore, seul le portefeuille propriétaire peut cliquer).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>La case de confirmation est obligatoire avant d’envoyer l’abandon</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>La case de confirmation est obligatoire avant d’envoyer l’abandon</p></figcaption></figure>
 
 ## Résultat et points importants
 

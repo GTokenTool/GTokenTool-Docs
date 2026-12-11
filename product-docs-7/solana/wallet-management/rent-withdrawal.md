@@ -27,7 +27,7 @@ description: "أغلق حسابات العملات في محفظتك الحال�
 
 اختر **Solana Mainnet** واضغط «Connect». وتبدأ الصفحة افتراضيًا على تبويب «المحفظة الحالية».
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="استرداد الإيجار من المحفظة الحالية"><figcaption><p>إغلاق الحسابات واسترداد الإيجار على Solana (المحفظة الحالية)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="استرداد الإيجار من المحفظة الحالية"><figcaption><p>إغلاق الحسابات واسترداد الإيجار على Solana (المحفظة الحالية)</p></figcaption></figure>
 
 ### 2. اقرأ التنبيهات الأمنية وافحص الحسابات
 
@@ -38,7 +38,7 @@ description: "أغلق حسابات العملات في محفظتك الحال�
 3. المبلغ المسترد يأتي من إغلاق الحساب نفسه، ولا علاقة له بعدد العملات داخله (الإيجار نفسه سواء كان فيه عملة واحدة أو 100 ألف).
 4. قد يختلف المبلغ التقديري عن الفعلي قليلًا، والمرجع هو التنفيذ.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="التنبيهات الأمنية"><figcaption><p>نافذة التنبيهات الأمنية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="التنبيهات الأمنية"><figcaption><p>نافذة التنبيهات الأمنية</p></figcaption></figure>
 
 ويمكن استخدام الفلتر «الكل / الحسابات الفارغة»، ثم «تحديد الكل» أو التحديد عنصرًا بعنصر. ويمكن تفعيل «استرداد الحسابات الفارغة» لإغلاق الحسابات الفارغة في الوقت نفسه.
 
@@ -46,7 +46,7 @@ description: "أغلق حسابات العملات في محفظتك الحال�
 
 بعد مراجعة «المتوقع استرداده» وعدد الحسابات المطلوب إغلاقها ابدأ الاسترداد بالزر المعروض في الصفحة وأكّد في المحفظة. ويظهر في سطر الرسوم أن رسوم الخدمة لهذه العملية 5%.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="قائمة العملات واسترداد الحسابات الفارغة"><figcaption><p>قائمة العملات ومفتاح «استرداد الحسابات الفارغة»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="قائمة العملات واسترداد الحسابات الفارغة"><figcaption><p>قائمة العملات ومفتاح «استرداد الحسابات الفارغة»</p></figcaption></figure>
 
 {% hint style="danger" %}
 حرق محتوى حساب غير فارغ لا رجعة فيه. تأكد مرة أخرى من عدم وجود عملات أو NFT لها قيمة في القائمة.
@@ -56,7 +56,7 @@ description: "أغلق حسابات العملات في محفظتك الحال�
 
 بدّل إلى تبويب «استيراد المحافظ بالجملة» (ويتغير الرابط إلى `rentRecovery?mode=batch`)، والخطوات في درس الاسترداد بالجملة. ويمكنك أيضًا الدخول من [مدخل الجملة](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) (الذي ينتقل إلى وضع الجملة في الصفحة نفسها).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="تبويب استيراد المحافظ بالجملة"><figcaption><p>وضع «استيراد المحافظ بالجملة» في الصفحة نفسها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="تبويب استيراد المحافظ بالجملة"><figcaption><p>وضع «استيراد المحافظ بالجملة» في الصفحة نفسها</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

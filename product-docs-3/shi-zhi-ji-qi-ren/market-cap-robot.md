@@ -21,19 +21,19 @@ Bot berjalan di tab browser Anda sendiri, tidak diunggah ke server; jaringan men
 
 Buka [Bot kapitalisasi pasar](https://www.gtokentool.com/bot/robot?chainId=56), pilih chain di menu jaringan atas, klik "Hubungkan dompet" di kanan atas, lalu pilih **Injected** (dompet ekstensi browser seperti MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Isi alamat token dan pilih pool
 
 Di "1 · Aset trading" tempel alamat kontrak token; panel otomatis membaca pool yang bisa diperdagangkan. Node default adalah node platform (keanggotaan memakai node publik tanpa biaya); pool bisa dipilih "Otomatis sesuai likuiditas" atau "Tentukan manual".
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Isi alamat token, pilih node dan pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Isi alamat token, pilih node dan pool</p></figcaption></figure>
 
 ### 3. Pilih strategi dan atur parameter
 
 Di "2 · Strategi berjalan" pilih salah satu: beli, jual, volume trading, beli rendah jual tinggi, atau volume anti-MEV. Lalu atur rentang nominal per transaksi, interval antar batch, dan slippage; di "Pengaturan lanjutan" Anda bisa mengatur harga target dan alokasi dompet.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Pilih strategi dan atur nominal, interval, serta slippage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Pilih strategi dan atur nominal, interval, serta slippage</p></figcaption></figure>
 
 ### 4. Siapkan dompet dan mulai berjalan
 
@@ -41,9 +41,9 @@ Di "3 · Berjalan" klik "Kelola dompet", buat atau impor dompet operasional; lak
 
 Pilih cara eksekusi "Aman" atau "Cepat", lalu atur jumlah dompet per putaran. Untuk percobaan pertama, disarankan 1 dompet per putaran dengan nominal kecil; setelah memastikan log transaksi dan alasan gagal normal, baru perbesar.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Dompet bot: buat atau impor dompet massal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Dompet bot: buat atau impor dompet massal</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Atur cara eksekusi dan jumlah dompet per putaran, lalu mulai</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Atur cara eksekusi dan jumlah dompet per putaran, lalu mulai</p></figcaption></figure>
 
 ### 5. Lihat log dan berhenti
 

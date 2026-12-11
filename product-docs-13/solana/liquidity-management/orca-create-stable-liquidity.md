@@ -22,7 +22,7 @@ GTokenTool का **लिक्विडिटी पूल बनाने** �
 
 ऊपर दाईं ओर भाषा चीनी और नेटवर्क **Solana Mainnet** है — देख लें, फिर «Connect» पर क्लिक करके उस वॉलेट को कनेक्ट करें जिसमें टोकन हैं।
 
-<figure><img src="../../.gitbook/assets/liq-12-createpool-orca.png" alt="CreatePool Orca का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Orca (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Orca (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
 
 ### 2. प्लेटफ़ॉर्म टैब «Orca» चुनें
 

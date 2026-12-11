@@ -28,7 +28,7 @@ description: "Массовый сбор средств в Solana: собрать
 
 В правом верхнем углу выберите **Solana Mainnet** и при необходимости нажмите «Connect», чтобы подключить кошелёк.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Верхняя часть страницы массового сбора"><figcaption><p>Массовый сбор: настройки получателя и список кошельков</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Верхняя часть страницы массового сбора"><figcaption><p>Массовый сбор: настройки получателя и список кошельков</p></figcaption></figure>
 
 ### 2. Укажите адрес получателя и токен для сбора
 
@@ -42,15 +42,15 @@ description: "Массовый сбор средств в Solana: собрать
 * **Локальный помощник кошелька**: использовать кошельки, сохранённые на этом устройстве
 * **Ручной импорт**: вставить или загрузить приватные ключи (по одному в строке)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Меню импорта кошельков"><figcaption><p>Вход в импорт кошельков</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Меню импорта кошельков"><figcaption><p>Вход в импорт кошельков</p></figcaption></figure>
 
 При первом ручном импорте страница показывает предупреждение о безопасности: приватные ключи используются только локально для подписи и не сохраняются платформой; в Web3-окружении риски всё равно остаются, поэтому используйте отдельный кошелёк с небольшой суммой и проверяйте, что находитесь на официальном сайте.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Предупреждение о безопасности при импорте"><figcaption><p>Предупреждение перед импортом</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Предупреждение о безопасности при импорте"><figcaption><p>Предупреждение перед импортом</p></figcaption></figure>
 
 В окне импорта вставьте приватные ключи или загрузите файл, при необходимости включите сохранение в локальный помощник кошелька и подтвердите импорт.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Окно ручного импорта кошельков"><figcaption><p>Ручной импорт кошельков</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Окно ручного импорта кошельков"><figcaption><p>Ручной импорт кошельков</p></figcaption></figure>
 
 После импорта в списке отображаются адрес, баланс SOL и другие данные. Кнопка «Обновить» обновляет балансы, удаление убирает ненужные кошельки.
 
@@ -62,9 +62,9 @@ description: "Массовый сбор средств в Solana: собрать
 * **Собрать сумму**: с каждого кошелька уходит фиксированное количество
 * **Оставить баланс**: на каждом кошельке остаётся указанное количество, остальное переводится
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Способ сбора: отправить всё"><figcaption><p>Способ сбора: отправить всё</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Способ сбора: отправить всё"><figcaption><p>Способ сбора: отправить всё</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Способ сбора: заданная сумма или остаток баланса"><figcaption><p>Способ сбора: собрать сумму / оставить баланс (комиссия 0.0005 SOL за адрес)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Способ сбора: заданная сумма или остаток баланса"><figcaption><p>Способ сбора: собрать сумму / оставить баланс (комиссия 0.0005 SOL за адрес)</p></figcaption></figure>
 
 ### 5. Отметьте кошельки и запустите сбор
 

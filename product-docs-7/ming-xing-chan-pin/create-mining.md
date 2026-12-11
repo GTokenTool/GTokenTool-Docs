@@ -23,11 +23,11 @@ description: "أنشئ مجمع ستاكينغ للتعدين: حدّد المك
 
 افتح [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56)، واربط المحفظة واختر الشبكة. وتُعرض رسوم النشر بحسب الشبكة الحالية.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>إدخال معاملات التعدين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>إدخال معاملات التعدين</p></figcaption></figure>
 
 ### 2. أدخل معاملات التعدين
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>إدخال عملة الستاكينغ وعملة المكافأة والمكافأة اليومية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>إدخال عملة الستاكينغ وعملة المكافأة والمكافأة اليومية</p></figcaption></figure>
 
 * **وقت البداية**: لا يبدأ احتساب الفائدة قبل حلوله، ويمكن ضبطه في المستقبل.
 * **مدة التعدين (أيام)**: عدد الأيام التي يعمل فيها المجمع.
@@ -38,7 +38,7 @@ description: "أنشئ مجمع ستاكينغ للتعدين: حدّد المك
 
 ### 3. قيود اختيارية
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>ضبط فترة القفل والحد الأقصى لكل عنوان وغيرها من القيود الاختيارية</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>ضبط فترة القفل والحد الأقصى لكل عنوان وغيرها من القيود الاختيارية</p></figcaption></figure>
 
 * **أقصى ستاكينغ**: الحد الأقصى لما يودعه كل عنوان.
 * **أدنى ستاكينغ**: الحد الأدنى لما يودعه كل عنوان.
@@ -51,16 +51,16 @@ description: "أنشئ مجمع ستاكينغ للتعدين: حدّد المك
 
 تعرض أسفل الصفحة رسوم خدمة النشر. بعد التأكد من المعاملات اضغط `تأكيد إنشاء ستاكينغ التعدين`، وأكمل في المحفظة موافقة عملة المكافأة ودفع رسوم النشر والغاز. وإذا كانت الموافقة كافية يُتخطى الإرسال ويُنشر المجمع مباشرة.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>راجع رسوم النشر ثم أنشئ المجمع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>راجع رسوم النشر ثم أنشئ المجمع</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 
 * يظهر المجمع في [قائمة ستاكينغ التعدين](https://www.gtokentool.com/miningList)، ويمكن للمستخدمين البحث بعنوان عملة الستاكينغ والدخول إلى صفحة الستاكينغ.
 * تعرض صفحة المجمع عدد المشاركين وإجمالي الستاكينغ ووقت البداية والنهاية وإجمالي التوزيع ومدة القفل وعملتي الستاكينغ والمكافأة. وهنا يودع المستخدمون ويفكون الستاكينغ ويستلمون الأرباح.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>بيانات المجمع على السلسلة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>بيانات المجمع على السلسلة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>ستاكينغ المستخدم واستلام الأرباح</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>ستاكينغ المستخدم واستلام الأرباح</p></figcaption></figure>
 
 * ويمكن للمالك في [إدارة المجمع](https://www.gtokentool.com/mining/info?chainId=56):
   * تعديل اسم المشروع والوصف والموقع وTelegram وTwitter وYouTube، وتُعرض هذه المعلومات في صفحة الستاكينغ؛
@@ -68,7 +68,7 @@ description: "أنشئ مجمع ستاكينغ للتعدين: حدّد المك
   * عرض الستاكينغ ورصيد المكافآت وغيرها من بيانات السلسلة.
 * وباستثناء بيانات المشروع ومدة القفل، لا يمكن تعديل المكافأة والمدة والحصص وغيرها بعد الإنشاء.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>صفحة إدارة المجمع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>صفحة إدارة المجمع</p></figcaption></figure>
 
 ## الأسئلة الشائعة
 

@@ -26,15 +26,15 @@ description: "ब्लैक होल डिविडेंड टोकन: �
 
 टोकन जारी करने का पेज [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) खोलें, ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें, ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें और **Injected** चुनें (ब्राउज़र एक्सटेंशन वॉलेट, जैसे MetaMask)।
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. ब्लैक होल डिविडेंड चुनें और बुनियादी जानकारी भरें
 
 «टोकन टाइप चुनें» में **ब्लैक होल डिविडेंड** पर क्लिक करें, फिर टोकन का नाम, सिंबल, दशमलव अंक, कुल सप्लाई और मार्केटिंग वॉलेट का पता भरें।
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>ब्लैक होल डिविडेंड चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>ब्लैक होल डिविडेंड चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
 
 ### 3. ट्रेडिंग जोड़ी और डिविडेंड भरें
 
@@ -50,13 +50,13 @@ description: "ब्लैक होल डिविडेंड टोकन: �
 * **ट्रांसफ़र फ़ीस**: वॉलेट से वॉलेट ट्रांसफ़र पर भी टैक्स कटता है (डिफ़ॉल्ट रूप से टैक्स सिर्फ़ DEX पर खरीद-बिक्री पर लगता है)।
 * **रेफ़रल रिबेट**: उपयोगकर्ता 1 टोकन ट्रांसफ़र करके ऊपरी रेफ़रर से जुड़ता है और लेवल के हिसाब से रिबेट मिलता है।
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी और डिविडेंड टोकन चुनें, ज़रूरत के हिसाब से फ़ीचर विकल्प खोलें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी और डिविडेंड टोकन चुनें, ज़रूरत के हिसाब से फ़ीचर विकल्प खोलें</p></figcaption></figure>
 
 ### 4. शुल्क जाँचें और डिप्लॉय करें
 
 पेज पर नीचे «डिप्लॉय» वाले हिस्से तक जाएँ और जाँचें कि प्लेटफ़ॉर्म डिप्लॉयमेंट शुल्क **0.01 BNB** है; वॉलेट का नेटवर्क शुल्क अलग से लगेगा। «टोकन बनाएँ» पर क्लिक करें, वॉलेट में नेटवर्क, प्लेटफ़ॉर्म शुल्क और गैस जाँचें, ट्रांज़ैक्शन की पुष्टि करें और चेन पर आने का इंतज़ार करें।
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
 
 ### 5. डिप्लॉय होने के बाद
 

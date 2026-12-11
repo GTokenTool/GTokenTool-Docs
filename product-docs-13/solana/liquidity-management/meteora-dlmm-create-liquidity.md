@@ -22,7 +22,7 @@ GTokenTool का **लिक्विडिटी पूल बनाने** �
 
 ऊपर दाईं ओर भाषा चीनी और नेटवर्क **Solana Mainnet** है — देख लें, फिर «Connect» पर क्लिक करके उस वॉलेट को कनेक्ट करें जिसमें टोकन हैं।
 
-<figure><img src="../../.gitbook/assets/liq-10-createpool-dlmm.png" alt="CreatePool DLMM का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Meteora DLMM स्टेबल पूल (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="CreatePool DLMM का खाली पेज"><figcaption><p>लिक्विडिटी पूल बनाएँ · Meteora DLMM स्टेबल पूल (शुल्क: हर पूल बनाने पर 0.08 SOL)</p></figcaption></figure>
 
 ### 2. पूल टाइप «DLMM स्टेबल पूल» चुनें
 

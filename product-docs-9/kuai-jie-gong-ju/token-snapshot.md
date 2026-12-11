@@ -18,25 +18,25 @@ Der **Token-Snapshot von GTokenTool** ist für Projektteams, Entwickler und Comm
 
 Öffne [Token-Snapshot](https://gtokentool.com/tool/snapshot?chainId=56), verbinde deine Wallet und trage die Token-Vertragsadresse ein; für einen historischen Stand zusätzlich die Blocknummer.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Token-Adresse eintragen, Blocknummer optional</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Token-Adresse eintragen, Blocknummer optional</p></figcaption></figure>
 
 ### 2. Auf „Abfragen“ klicken
 
 Die Abfrage liest Holder-Adressen und Guthaben; das Ergebnis erscheint in der Liste darunter.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Ergebnis: Holder-Adressen und Guthaben</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Ergebnis: Holder-Adressen und Guthaben</p></figcaption></figure>
 
 ### 3. Liste filtern
 
 Nach Bestand, Adresse und weiteren Kriterien filtern und unnötige Adressen rauswerfen.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Holder-Liste filtern</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Holder-Liste filtern</p></figcaption></figure>
 
 ### 4. Snapshot ziehen und exportieren
 
 Liste prüfen, dann „Snapshot jetzt“ klicken – die Tabelle lässt sich für Airdrop oder Dividenden exportieren.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Snapshot ziehen und Liste exportieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Snapshot ziehen und Liste exportieren</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

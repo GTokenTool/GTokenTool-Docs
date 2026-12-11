@@ -26,32 +26,32 @@ Likidite oluşturma: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/creat
 
 Sağ üstte ağın **Ana ağ** olduğunu doğrulayın, **Cüzdan bağla**’ya tıklayın; Sui Wallet (Slush) kullanmanız önerilir.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Sağ üstten cüzdan bağlama"><figcaption><p>Sağ üstte ana ağı doğrulayın ve "Cüzdan bağla"ya tıklayın</p></figcaption></figure>
 
 ### 2. Temel tokenı ve kotasyon tokenını seçin
 
 * **Temel token**: Oluşturduğunuz veya havuza eklemek istediğiniz tokenı seçin (cüzdanı bağladıktan sonra cüzdan tokenları arasından seçilir);
 * **Kotasyon tokenı**: Kotasyon tokenı açılır listesine tıklayıp SUI, USDC veya USDT seçin.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="İşlem çifti seçimi"><figcaption><p>İşlem çifti: temel token ve kotasyon tokenı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="İşlem çifti seçimi"><figcaption><p>İşlem çifti: temel token ve kotasyon tokenı</p></figcaption></figure>
 
 ### 3. Açılış fiyatını ayarlayın
 
 **Açılış fiyatı**, 1 temel tokenın kaç kotasyon tokenına eşit olduğunu belirtir; örneğin `0.001` girerseniz 1 temel token 0.001 kotasyon tokenı olarak fiyatlandırılır.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="Açılış fiyatı ayarı"><figcaption><p>Açılış fiyatı: 1 temel tokena karşılık gelen kotasyon tokenı miktarı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Açılış fiyatı ayarı"><figcaption><p>Açılış fiyatı: 1 temel tokena karşılık gelen kotasyon tokenı miktarı</p></figcaption></figure>
 
 ### 4. Havuza eklenecek miktarı girin
 
 Kotasyon tokenı miktarını girin; temel token miktarı açılış fiyatına göre otomatik hesaplanır. %20 / %50 / %80 / %100 hızlı oranlarını da kullanabilirsiniz.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="Havuza eklenecek miktar"><figcaption><p>Havuza eklenecek miktar: kotasyon tokenı miktarını girin, temel token otomatik hesaplanır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Havuza eklenecek miktar"><figcaption><p>Havuza eklenecek miktar: kotasyon tokenı miktarını girin, temel token otomatik hesaplanır</p></figcaption></figure>
 
 ### 5. Oluştur’a tıklayın ve imzalayın
 
 İşlem çiftini, açılış fiyatını, miktarları ve sayfada gösterilen **1 SUI ücret** bilgisini kontrol edin, oluştur düğmesine tıklayın ve cüzdanınızda işlemi onaylayıp havuz oluşturma ücretini ödeyin.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="Oluşturma ve ücret"><figcaption><p>1 SUI ücreti kontrol edin, düğmeye tıklayıp cüzdanda imzalayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Oluşturma ve ücret"><figcaption><p>1 SUI ücreti kontrol edin, düğmeye tıklayıp cüzdanda imzalayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

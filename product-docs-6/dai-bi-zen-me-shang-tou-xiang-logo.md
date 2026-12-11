@@ -20,7 +20,7 @@ description: Пошаговая инструкция, как добавить л
 
 В Ave логотип токена подаётся вместе с информацией о монете и ссылками на соцсети; на сегодня всё решается деньгами.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Отображение иконки в Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Отображение иконки в Ave</p></figcaption></figure>
 
 | Параметр | Описание |
 | --- | --- |
@@ -36,7 +36,7 @@ description: Пошаговая инструкция, как добавить л
 
 Логотип токена в TP-кошельке добавляется через их официальный GitHub по их процедуре, и деньгами это не решается. Подробная инструкция — в этой документации: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>Логотип в TP-кошельке</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>Логотип в TP-кошельке</p></figcaption></figure>
 
 | Параметр | Описание |
 | --- | --- |
@@ -54,7 +54,7 @@ description: Пошаговая инструкция, как добавить л
 
 Ссылка для подачи: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>Иконка в BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>Иконка в BK</p></figcaption></figure>
 
 | Параметр | Описание |
 | --- | --- |
@@ -98,7 +98,7 @@ description: Пошаговая инструкция, как добавить л
 
 CoinMarketCap (CMC) и CoinGecko (CG) — известные в криптомире агрегаторы данных. Если токен попал в CMC и CG, это обычно говорит о том, что проект получил признание, и помогает маркетингу.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>Страница токена в CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>Страница токена в CoinMarketCap</p></figcaption></figure>
 
 | Параметр | Описание |
 | --- | --- |

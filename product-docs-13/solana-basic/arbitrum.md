@@ -19,37 +19,37 @@ Arbitrum, Ethereum का Layer 2 है और इसकी गैस मेन
 
 [Uniswap का स्वैप पेज](https://app.uniswap.org/swap?chain=arbitrum) खोलें, वॉलेट का नेटवर्क Arbitrum पर करें, वॉलेट कनेक्ट करें और फिर V3 पूल पेज खोलें।
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Arbitrum नेटवर्क कनेक्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Arbitrum नेटवर्क कनेक्ट करें</p></figcaption></figure>
 
 ### 2. नई पोज़िशन बनाएँ
 
 «New Position» पर क्लिक करें और वे दो टोकन चुनें जिनमें लिक्विडिटी देनी है।
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>नई पोज़िशन बनाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>नई पोज़िशन बनाएँ</p></figcaption></figure>
 
 ### 3. कीमत रेंज भरें
 
 Min Price और Max Price सेट करें। रेंज जितनी संकरी, पैसों का इस्तेमाल उतना कुशल, पर कीमत का रेंज से बाहर निकलना भी उतना आसान।
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>कीमत रेंज सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>कीमत रेंज सेट करें</p></figcaption></figure>
 
 ### 4. ट्रेडिंग शुल्क की दर चुनें
 
 0.05% स्टेबलकॉइन जोड़ी के लिए ठीक है, 0.3% सामान्य एसेट के लिए, और 1% कम चलने वाले एसेट के लिए।
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>फ़ीस दर चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>फ़ीस दर चुनें</p></figcaption></figure>
 
 ### 5. दोनों तरफ़ की मात्रा भरें
 
 पेज के निर्देश के हिसाब से दोनों टोकन की मात्रा भरें, और अनुपात तथा अनुमानित पोज़िशन की जानकारी जाँच लें।
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>मात्रा भरें</p></figcaption></figure>
 
 ### 6. अप्रूवल दें और सबमिट करें
 
 किसी टोकन का पहली बार इस्तेमाल करते समय पहले अप्रूवल देना पड़ता है, फिर वॉलेट में जोड़ने की पुष्टि करें। सफल होने पर पूल पेज पर पोज़िशन NFT दिख जाता है।
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>जोड़ने की पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>जोड़ने की पुष्टि करें</p></figcaption></figure>
 
 लिक्विडिटी हटाने का काम उसी पूल पेज के पोज़िशन मैनेज सेक्शन से होता है।
 

@@ -23,7 +23,7 @@ description: Сбор TON или Jetton с нескольких кошелько
 
 Основной кошелёк подключать не нужно: активы берутся с кошельков, которые вы вставите ниже, а адрес получателя указывается отдельно.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-open-2026-12.png" alt="Настройки сбора"><figcaption><p>Вход в настройки сбора</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-open.png" alt="Настройки сбора"><figcaption><p>Вход в настройки сбора</p></figcaption></figure>
 
 ### 2. Задайте параметры сбора
 
@@ -34,7 +34,7 @@ description: Сбор TON или Jetton с нескольких кошелько
 
 При сборе TON плата за услугу платформы и газ сети вычитаются из кошельков-источников; при полном сборе последний перевод забирает остаток, поэтому итоговый баланс кошелька-источника равен 0.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-target-2026-12.png" alt="Настройка сбора"><figcaption><p>В красной рамке: адрес сбора</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-target.png" alt="Настройка сбора"><figcaption><p>В красной рамке: адрес сбора</p></figcaption></figure>
 
 ### 3. Импортируйте кошельки-источники
 
@@ -44,7 +44,7 @@ description: Сбор TON или Jetton с нескольких кошелько
 
 Новые кошельки могут отображаться как «Не активирован»: при первом сборе кошелёк автоматически разворачивается и активируется, поэтому на нём должно хватать TON на первый деплой и газ — минимальный баланс показан на странице.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-wallets-2026-12.png" alt="Импорт кошельков"><figcaption><p>В красной рамке: распознано и доступно; ниже — список кошельков</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Импорт кошельков"><figcaption><p>В красной рамке: распознано и доступно; ниже — список кошельков</p></figcaption></figure>
 
 ### 4. Проверьте комиссии и запустите сбор
 
@@ -54,7 +54,7 @@ description: Сбор TON или Jetton с нескольких кошелько
 
 Убедившись, что адрес получателя, число доступных кошельков и итоговая плата верны, нажмите «Начать сбор». Инструмент подпишет и отправит транзакции по очереди, а после завершения покажет результат по каждому кошельку.
 
-<figure><img src="../.gitbook/assets/ton-batch-collect-ready-2026-12.png" alt="Запуск сбора"><figcaption><p>В красной рамке: проверьте комиссии выше и нажмите «Начать сбор»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Запуск сбора"><figcaption><p>В красной рамке: проверьте комиссии выше и нажмите «Начать сбор»</p></figcaption></figure>
 
 ## Результат и важные замечания
 

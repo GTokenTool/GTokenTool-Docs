@@ -26,7 +26,7 @@ Abre [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/z
 
 El título es «Apertura y compra en Pump». Pulsa **Connect** arriba a la derecha y confirma **Solana Mainnet**. El selector de idioma muestra «chino».
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Página sin conectar"><figcaption><p>Sin conectar se ven datos, icono, opciones, parámetros de otros monederos, contrato y zona de emisión; el botón es Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Página sin conectar"><figcaption><p>Sin conectar se ven datos, icono, opciones, parámetros de otros monederos, contrato y zona de emisión; el botón es Connect</p></figcaption></figure>
 
 ### 2. Rellena los datos y elige la moneda de recaudación
 
@@ -38,13 +38,13 @@ En «Datos del token»:
 * **Descripción**
 * **Moneda de recaudación**: SOL o USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Datos"><figcaption><p>Nombre, símbolo, cantidad y moneda SOL o USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Datos"><figcaption><p>Nombre, símbolo, cantidad y moneda SOL o USDC</p></figcaption></figure>
 
 ### 3. Sube el logo
 
 Arrastra o pulsa para subir el logo en «Icono del token». Se recomienda 256×256; admite png, jpg, jpeg y gif. Si no sube, cambia de red.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Logo"><figcaption><p>Arrastra o pulsa; se recomienda 256×256</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Logo"><figcaption><p>Arrastra o pulsa; se recomienda 256×256</p></figcaption></figure>
 
 ### 4. Activa las opciones si hace falta
 
@@ -57,9 +57,9 @@ En «Opciones» (todas cerradas por defecto):
 
 La primera vez conviene dejar las tres últimas cerradas y entender comisiones y requisitos. Al abrir «Añadir contacto» puedes rellenar web, Telegram, Twitter, etc.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Opciones"><figcaption><p>Opciones: contacto, caos, recompensas y migración con compra</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Opciones"><figcaption><p>Opciones: contacto, caos, recompensas y migración con compra</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Contacto"><figcaption><p>Al abrir contacto puedes rellenar web, Telegram y Twitter (opcional)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Contacto"><figcaption><p>Al abrir contacto puedes rellenar web, Telegram y Twitter (opcional)</p></figcaption></figure>
 
 ### 5. (Opcional) Importa monederos para comprar primero
 
@@ -69,7 +69,7 @@ En «Parámetros de compra de otros monederos» activa «Importar monederos para
 La clave privada solo se usa para firmar en el navegador. No la envíes a nadie ni la expongas en capturas o chats. En cada monedero importado, no uses todo el saldo: reserva la red.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Importar"><figcaption><p>Zona cerrada; ábrela si lo necesitas y sigue la página</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Importar"><figcaption><p>Zona cerrada; ábrela si lo necesitas y sigue la página</p></figcaption></figure>
 
 ### 6. Revisa comisiones y el contrato, y crea
 
@@ -79,7 +79,7 @@ Sin conectar, el botón es **Connect**. Al conectar, elige el nivel de propina s
 
 La guía y el formulario pueden no coincidir en el máximo de direcciones; manda el texto de la página antes de enviar.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Comisiones"><figcaption><p>Zona de emisión y guía de compra en bundle de la misma página</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Comisiones"><figcaption><p>Zona de emisión y guía de compra en bundle de la misma página</p></figcaption></figure>
 
 ## Resultado y avisos
 

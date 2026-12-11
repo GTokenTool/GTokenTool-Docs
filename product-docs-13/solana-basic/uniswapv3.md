@@ -19,7 +19,7 @@ Uniswap V3 «कॉन्संट्रेटेड लिक्विडिट
 
 «Pools» → «+ New Position» पर क्लिक करें और दो टोकन चुनें।
 
-<figure><img src="../.gitbook/assets/1 (44).png" alt=""><figcaption><p>नई V3 पोज़िशन बनाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-position.png" alt=""><figcaption><p>नई V3 पोज़िशन बनाएँ</p></figcaption></figure>
 
 ### 2. ट्रेडिंग शुल्क की दर चुनें
 
@@ -29,35 +29,35 @@ Uniswap V3 «कॉन्संट्रेटेड लिक्विडिट
 
 Min Price सबसे कम कीमत है, Max Price सबसे ज़्यादा, और Current Price मौजूदा ट्रेडिंग कीमत। रेंज जितनी संकरी, पैसों का इस्तेमाल उतना कुशल — लेकिन कीमत रेंज से बाहर निकलने और शुल्क कमाना बंद होने का ख़तरा भी उतना ज़्यादा।
 
-<figure><img src="../.gitbook/assets/2 (38).png" alt=""><figcaption><p>कीमत रेंज सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-price-range.png" alt=""><figcaption><p>कीमत रेंज सेट करें</p></figcaption></figure>
 
 ### 4. मात्रा भरें और अप्रूवल दें
 
 किसी टोकन के लिए पहली बार लिक्विडिटी देते समय पहले अप्रूवल देना पड़ता है। जैसे USDT के लिए «Approve USDT» पर क्लिक करें, अप्रूवल सफल होने पर «Add» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/3 (34).png" alt=""><figcaption><p>अप्रूवल दें और मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-deposit-amounts.png" alt=""><figcaption><p>अप्रूवल दें और मात्रा भरें</p></figcaption></figure>
 
 ### 5. जोड़ने की पुष्टि करें
 
 दोबारा «Add» पर क्लिक करके पुष्टि करें और ट्रांज़ैक्शन के चेन पर पक्का होने की प्रतीक्षा करें। सफल होने पर पूल पेज पर पोज़िशन दिख जाएगी।
 
-<figure><img src="../.gitbook/assets/4 (29).png" alt=""><figcaption><p>लिक्विडिटी जोड़ने की पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-create-review.png" alt=""><figcaption><p>लिक्विडिटी जोड़ने की पुष्टि करें</p></figcaption></figure>
 
 ### 6. पोज़िशन का प्रमाण देखें
 
 «In range» पर क्लिक करके उस पोज़िशन को दिखाने वाला NFT देखें। उसमें ट्रेडिंग जोड़ी, फ़ीस, ID और कीमत रेंज दिखती है।
 
-<figure><img src="../.gitbook/assets/5 (27).png" alt=""><figcaption><p>V3 पोज़िशन NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-position-nft.png" alt=""><figcaption><p>V3 पोज़िशन NFT</p></figcaption></figure>
 
 ### 7. लिक्विडिटी हटाएँ
 
 पूल पेज पर «Remove Liquidity» पर क्लिक करें और निकालने वाली मात्रा भरें; पूरा निकालना हो तो `Max` पर क्लिक करें, फिर «Remove» पर।
 
-<figure><img src="../.gitbook/assets/6 (26).png" alt=""><figcaption><p>लिक्विडिटी हटाएँ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-modal.png" alt=""><figcaption><p>लिक्विडिटी हटाएँ</p></figcaption></figure>
 
 दोबारा पुष्टि करके चेन पर पक्का होने की प्रतीक्षा करें। निकालने के बाद पोज़िशन NFT बना रहता है, पर Uniswap पर वह Inactive (निष्क्रिय) दिखता है।
 
-<figure><img src="../.gitbook/assets/7 (19).png" alt=""><figcaption><p>हटाने की पुष्टि करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v3-remove-review.png" alt=""><figcaption><p>हटाने की पुष्टि करें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 

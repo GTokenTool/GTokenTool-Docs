@@ -28,9 +28,9 @@ Für Steuer oder Dividenden siehe [Token-Typen im Vergleich](dai-bi-lei-xing.md)
 
 Klicke oben rechts „Wallet verbinden“, wähle **Injected** (Browser-Erweiterung wie MetaMask) und prüfe, dass das Wallet-Netzwerk zur Seite passt.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Kopfmenü wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Kopfmenü wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Standard-Token wählen und Daten eintragen
 
@@ -42,7 +42,7 @@ Klicke bei „Token-Typ wählen“ auf **Standard-Token** und fülle aus:
 * **Gesamtangebot**: einmalige Prägung an die Owner-Adresse.
 * **Owner-Adresse**: verbundene Wallet oder eine andere Adresse.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
 
 ### 3. Gebühren prüfen und deployen
 
@@ -53,7 +53,7 @@ Im Bereich „Deployment“:
 
 Klicke „Token erstellen“, prüfe Netzwerk, Gebühr und Gas im Wallet und bestätige. Ohne verbundenes Wallet fordert der Button zum Verbinden auf.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Gebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Gebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
 
 ### 4. Nach dem Deployment
 

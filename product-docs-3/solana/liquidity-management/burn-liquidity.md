@@ -25,7 +25,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken](h
 
 Pastikan Mandarin dan **Solana Mainnet**, klik "Connect".
 
-<figure><img src="../../.gitbook/assets/liq-03-burn-form.png" alt="Formulir bakar likuiditas kosong"><figcaption><p>Bakar likuiditas (belum terhubung / biaya 0,01 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Formulir bakar likuiditas kosong"><figcaption><p>Bakar likuiditas (belum terhubung / biaya 0,01 SOL)</p></figcaption></figure>
 
 ### 2. Isi token, pilih koin acuan dan jenis pool
 

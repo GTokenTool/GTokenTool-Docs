@@ -19,13 +19,13 @@ description: "ولّد عدة محافظ EVM جديدة (عنوان + مفتاح
 
 افتح الصفحة، وأدخل «عدد المحافظ» في بطاقة «توليد محافظ مجمّع». يقبل الحقل الأعداد الصحيحة فقط، والحد الأدنى 1؛ وإذا تركته فارغًا أو أدخلت 0 يظهر تنبيه أحمر ويُرفض الضغط على «توليد».
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>أدخل عدد المحافظ؛ وقبل التوليد يكون «نسخ الكل» و«تنزيل جدول المفاتيح» رماديين</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>أدخل عدد المحافظ؛ وقبل التوليد يكون «نسخ الكل» و«تنزيل جدول المفاتيح» رماديين</p></figcaption></figure>
 
 ### 2. اضغط توليد واحصل على العناوين والمفاتيح
 
 اضغط «توليد»، فيولّد المتصفح على جهازك العدد المطلوب من المحافظ، ويُعرض لكل عنصر عنوانه ومفتاحه الخاص، مع زر «نسخ المفتاح الخاص» على اليمين. المفاتيح الخاصة لا تمر عبر الخادم، لذا تعتمد سرعة التوليد على جهازك وحده.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>نتيجة التوليد: محفظة في كل سطر، العنوان أعلى والمفتاح الخاص أدناه (المفاتيح في الصورة محجوبة)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>نتيجة التوليد: محفظة في كل سطر، العنوان أعلى والمفتاح الخاص أدناه (المفاتيح في الصورة محجوبة)</p></figcaption></figure>
 
 ### 3. صدّر نسخة احتياطية
 
@@ -36,11 +36,11 @@ description: "ولّد عدة محافظ EVM جديدة (عنوان + مفتاح
 
 بعد الضغط تظهر رسالة تأكيد بأن النسخ أو التنزيل تم. ونتيجة التوليد موجودة في الصفحة الحالية فقط؛ فتحديث الصفحة أو إغلاقها يفرّغ القائمة، لذا صدّر أولًا ثم انتقل إلى أي عمل آخر.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>الرسالة بعد الضغط على «نسخ الكل»</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>الرسالة بعد الضغط على «نسخ الكل»</p></figcaption></figure>
 
 وفي أسفل الصفحة تنبيه أمني عن الأمر نفسه: المفاتيح الخاصة تُولّد على جهازك ولا تُرفع، لكن وجودها على هذا الجهاز يعني أنها على هذا الجهاز فعلًا.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>التنبيه الأمني أسفل الصفحة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>التنبيه الأمني أسفل الصفحة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

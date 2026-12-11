@@ -21,7 +21,7 @@ description: إنشاء مجمع سيولة لعملة TON على STON.fi وتح
 
 افتح الصفحة: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="إنشاء السيولة"><figcaption><p>صفحة إنشاء السيولة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="إنشاء السيولة"><figcaption><p>صفحة إنشاء السيولة</p></figcaption></figure>
 
 ### 2. جهّز المحفظة
 
@@ -30,13 +30,13 @@ description: إنشاء مجمع سيولة لعملة TON على STON.fi وتح
 
 بعد الاستيراد تعرض الصفحة عنوان المحفظة ورصيد TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="تجهيز المحفظة"><figcaption><p>اربط المحفظة أو استورد المفتاح الخاص/العبارة الاستردادية أدناه</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="تجهيز المحفظة"><figcaption><p>اربط المحفظة أو استورد المفتاح الخاص/العبارة الاستردادية أدناه</p></figcaption></figure>
 
 ### 3. اختر DEX
 
 في «اختيار DEX» تأكد من **STON.fi**. فـ STON.fi هي المدعومة حاليًا، ويجري العمل على إضافة منصات أخرى.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="اختيار DEX"><figcaption><p>المربع الأحمر: اختر STON.fi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="اختيار DEX"><figcaption><p>المربع الأحمر: اختر STON.fi</p></figcaption></figure>
 
 ### 4. عيّن Token A وToken B
 
@@ -46,7 +46,7 @@ description: إنشاء مجمع سيولة لعملة TON على STON.fi وتح
 
 نسبة الإيداع الأول هي السعر الأولي للمجمع. مثال: إيداع 100 TON و10,000 عملة يعني سعرًا أوليًا 1 TON = 100 عملة.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="تعيين Token A/B"><figcaption><p>المربع الأحمر: اختر Token B ثم أدخل كمية كل جهة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="تعيين Token A/B"><figcaption><p>المربع الأحمر: اختر Token B ثم أدخل كمية كل جهة</p></figcaption></figure>
 
 ### 5. راجع الانزلاق السعري والرسوم
 
@@ -54,13 +54,13 @@ description: إنشاء مجمع سيولة لعملة TON على STON.fi وتح
 * **رسوم الخدمة**: 2 TON لكل عملية محفظة، مع دفع غاز السلسلة منفصلًا.
 * تأكد من كفاية رصيد TON وJetton في المحفظة.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="الانزلاق السعري والرسوم"><figcaption><p>المربع الأحمر: الانزلاق السعري؛ وأسفله شرح رسوم الخدمة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="الانزلاق السعري والرسوم"><figcaption><p>المربع الأحمر: الانزلاق السعري؛ وأسفله شرح رسوم الخدمة</p></figcaption></figure>
 
 ### 6. أنشئ السيولة
 
 اضغط «إنشاء سيولة» وأكد المعاملة في المحفظة. بعد اكتمال التأكيد على السلسلة يظهر المجمع في STON.fi، وتدخل وحدات LP إلى محفظتك.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="زر إنشاء السيولة"><figcaption><p>المربع الأحمر: إنشاء السيولة؛ ويصبح الزر فعالًا بعد ربط المحفظة وتعبئة البيانات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="زر إنشاء السيولة"><figcaption><p>المربع الأحمر: إنشاء السيولة؛ ويصبح الزر فعالًا بعد ربط المحفظة وتعبئة البيانات</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -18,7 +18,7 @@ Een vanity-wallet genereert steeds nieuwe privésleutels, leidt daar adressen ui
 
 Open de pagina en vul bij «Suffix» de gewenste tekens in; wil je een prefix, vul dan «Prefix (optioneel)» in, zonder `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Vul prefix / suffix in en start het zoeken</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Vul prefix / suffix in en start het zoeken</p></figcaption></figure>
 
 ### 2. Start het zoeken
 
@@ -28,7 +28,7 @@ Klik op `Zoeken starten`. Je browser genereert lokaal onafgebroken privésleutel
 
 Zodra een adres de prefix of suffix heeft, stopt het zoeken en toont de pagina het adres met de privésleutel. Klik op `Privésleutel kopiëren` of `Back-up downloaden` en sla alles meteen offline op.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Na een treffer zie je adres en privésleutel</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Na een treffer zie je adres en privésleutel</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

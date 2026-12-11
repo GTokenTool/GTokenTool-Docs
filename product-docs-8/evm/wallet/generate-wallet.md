@@ -19,13 +19,13 @@ La génération par lots vous livre d’un coup une série d’adresses neuves, 
 
 Ouvrez la page et renseignez le nombre dans le champ « Nombre à générer » de la carte « Génération de portefeuilles par lots ». Seuls les entiers sont acceptés, avec un minimum de 1. Un champ vide ou la valeur 0 déclenche un message en rouge et le bouton « Générer » reste bloqué.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Saisie du nombre : avant la génération, « Tout copier » et « Télécharger le tableau des clés » sont grisés</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Saisie du nombre : avant la génération, « Tout copier » et « Télécharger le tableau des clés » sont grisés</p></figcaption></figure>
 
 ### 2. Lancez la génération et récupérez adresses et clés
 
 Cliquez sur « Générer » : le navigateur crée le nombre demandé de portefeuilles en local. Chaque ligne affiche l’adresse et la clé privée, avec « Copier la clé privée » sur la droite. Les clés ne passent par aucun serveur : la vitesse dépend uniquement de cet appareil.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Résultat : un portefeuille par ligne, l’adresse en haut et la clé privée en bas (clés masquées sur la capture)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Résultat : un portefeuille par ligne, l’adresse en haut et la clé privée en bas (clés masquées sur la capture)</p></figcaption></figure>
 
 ### 3. Exportez et sauvegardez
 
@@ -36,11 +36,11 @@ Exportez aussitôt après la génération, de deux manières :
 
 Une notification confirme la copie ou le téléchargement. Le résultat n’existe que dans la page en cours : un rafraîchissement ou une fermeture vide la liste. Exportez avant de passer à autre chose.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>Notification affichée après « Tout copier »</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Notification affichée après « Tout copier »</p></figcaption></figure>
 
 Un rappel de sécurité figure aussi en bas de page : les clés privées sont générées localement et ne sont jamais envoyées, mais les stocker sur cet appareil revient à les stocker sur cet appareil.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Rappel de sécurité en bas de page</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Rappel de sécurité en bas de page</p></figcaption></figure>
 
 ## Résultat et points importants
 

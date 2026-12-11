@@ -25,15 +25,15 @@ GTokenTool’un yeni arz aracı bu süreci tek bir forma indirir: token adresini
 
 [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56) sayfasını açın ve sağ üstten cüzdanı bağlayın. Sayfanın üstündeki ağ bu dağıtımda kullanılacak zincirdir; ağı değiştirdiğinizde hizmet ücreti ve kullanılabilir özellikler de buna göre değişir.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Yeni arz parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Yeni arz parametrelerini girin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Binance AI’ya özel modu seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Binance AI’ya özel modu seçin</p></figcaption></figure>
 
 ### 2. Yeni arz parametrelerini girin
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>Token adresini, birim fiyatı, adet başına miktarı ve alıcı adresi girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>Token adresini, birim fiyatı, adet başına miktarı ve alıcı adresi girin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Standart yeni arz veya Binance AI’ya özel</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Standart yeni arz veya Binance AI’ya özel</p></figcaption></figure>
 
 BNB Chain örneğinde şu alanları doldurun:
 
@@ -49,7 +49,7 @@ BNB Chain örneğinde şu alanları doldurun:
 * **Toplam basım adedi (adet)**: toplamda kaç adet basılabileceği.
 * **Adres başına basım üst sınırı (adet)**: her adresin en fazla kaç adet basabileceği; tek bir adresin tüm arzı kapmasını engeller.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>Toplam arzı ve adres başına üst sınırı ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>Toplam arzı ve adres başına üst sınırı ayarlayın</p></figcaption></figure>
 
 ### 4. Ücretleri kontrol edip oluşturun
 
@@ -61,7 +61,7 @@ Sayfanın altında şunlar gösterilir:
 
 Doğru olduğunu onayladıktan sonra `Oluşturmayı onayla`ya tıklayın ve cüzdanda dağıtım ücreti ile gas’ı ödeyin. Dağıtım başarılı olduğunda yeni arz anında basıma açılır.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>Dağıtım ücretini kontrol edip gönderin, cüzdanda onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>Dağıtım ücretini kontrol edip gönderin, cüzdanda onaylayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 
@@ -69,11 +69,11 @@ Doğru olduğunu onayladıktan sonra `Oluşturmayı onayla`ya tıklayın ve cüz
 * [Yeni arzlarım](https://www.gtokentool.com/createInscription/list?chainId=56) sayfasında satış ilerlemesini görebilir, istediğiniz zaman `Basımı kapat` veya `Basımı aç` ile durumu değiştirebilirsiniz. Kapattıktan sonra yeni basım kabul edilmez; önceden dağıtılmış tokenlar etkilenmez.
 * Tüm projeler [yeni arz listesinde](https://www.gtokentool.com/fwlist) görünür; kullanıcılar token adresine göre arama yapabilir.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>«Yeni arzlarım» bölümünden basım durumunu yönetin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>«Yeni arzlarım» bölümünden basım durumunu yönetin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>Yeni arz listesi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Yeni arz listesi</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>Kullanıcıların gördüğü yeni arz detay sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>Kullanıcıların gördüğü yeni arz detay sayfası</p></figcaption></figure>
 
 ## Sıkça sorulan sorular (SSS)
 

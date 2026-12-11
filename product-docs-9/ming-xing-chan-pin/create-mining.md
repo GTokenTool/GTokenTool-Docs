@@ -25,11 +25,11 @@ Das Staking-Mining-Tool von GTokenTool deployt den Pool mit einem Klick: Startze
 
 Öffne [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), verbinde die Wallet und wähle das Netzwerk. Die Deployment-Gebühr richtet sich nach dem Netzwerk.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Mining-Parameter eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Mining-Parameter eintragen</p></figcaption></figure>
 
 ### 2. Mining-Parameter eintragen
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Staking-Token, Belohnungs-Token und Tagesbelohnung eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Staking-Token, Belohnungs-Token und Tagesbelohnung eintragen</p></figcaption></figure>
 
 * **Startzeit**: erst dann beginnt die Verzinsung; kann in der Zukunft liegen.
 * **Laufzeit (Tage)**: wie viele Tage der Pool läuft.
@@ -40,7 +40,7 @@ Das Staking-Mining-Tool von GTokenTool deployt den Pool mit einem Klick: Startze
 
 ### 3. Optionale Limits
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Sperrfrist, Limit pro Adresse und weitere optionale Grenzen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Sperrfrist, Limit pro Adresse und weitere optionale Grenzen</p></figcaption></figure>
 
 * **Höchststake**: Obergrenze pro Adresse.
 * **Mindeststake**: Untergrenze pro Adresse.
@@ -53,16 +53,16 @@ Die Seite berechnet live die „Gesamtbelohnung“; vor dem Absenden prüfen, ob
 
 Unten steht die Deployment-Servicegebühr. Parameter prüfen, `Staking-Mining erstellen bestätigen` klicken und in der Wallet die Freigabe der Belohnungs-Token plus Deployment-Gebühr und Gas bestätigen. Reicht ein bestehendes Limit, entfällt die Freigabe und es wird direkt deployt.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Deployment-Gebühr prüfen und den Pool erstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Deployment-Gebühr prüfen und den Pool erstellen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 
 * Der Pool erscheint in der [Staking-Mining-Liste](https://www.gtokentool.com/miningList); Nutzer können nach Staking-Token-Adresse suchen und die Pool-Seite öffnen.
 * Die Pool-Seite zeigt Teilnehmerzahl, Gesamtstake, Start und Ende, Gesamtausschüttung, Sperrdauer sowie Staking- und Belohnungs-Token. Hier wird gestakt, unstaked und geerntet.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>On-Chain-Daten auf der Pool-Seite</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>On-Chain-Daten auf der Pool-Seite</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Staken und Belohnung abholen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Staken und Belohnung abholen</p></figcaption></figure>
 
 * Als Owner kannst du unter [Pool-Verwaltung](https://www.gtokentool.com/mining/info?chainId=56):
   * Projektname, Kurzbeschreibung, Website, Telegram, Twitter und YouTube ändern – die Staking-Seite zeigt diese Infos;
@@ -70,7 +70,7 @@ Unten steht die Deployment-Servicegebühr. Parameter prüfen, `Staking-Mining er
   * On-Chain-Daten wie Stake-Menge und Belohnungsguthaben ansehen.
 * Außer Projektinfos und Sperrdauer sind Belohnung, Laufzeit und Limits nach dem Erstellen nicht mehr änderbar.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Pool-Verwaltung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Pool-Verwaltung</p></figcaption></figure>
 
 ## FAQ
 

@@ -26,13 +26,13 @@ Open [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 Voer het tokenadres in en klik op «Alle pools»:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Je ziet de pool die je hebt aangemaakt; klik op de regel om de pooldetails te openen:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Je ziet de pool die je hebt aangemaakt; klik op de regel om de pooldetails te op
 
 Meestal kun je de standaardslippage gewoon laten staan. Kies het bedrag dat je wilt toevoegen, klik op liquiditeit toevoegen en bevestig de transactie in het walletvenster dat verschijnt.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

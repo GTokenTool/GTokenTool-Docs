@@ -22,15 +22,15 @@ Dividenden stammen aus echten Trades – das Volumen bestimmt ihre Höhe. Die Ve
 
 Öffne die Ausgabeseite [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), wähle das Netzwerk im Menü oben und klicke oben rechts auf „Wallet verbinden“; wähle **Injected** (Browser-Wallet wie MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Holder-Dividende wählen und Basisdaten eintragen
 
 Klicke bei „Token-Typ wählen“ auf **Holder-Dividende** und trage Token-Name, Symbol, Dezimalstellen, Gesamtangebot und die Marketing-Wallet ein.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Holder-Dividende wählen und Basisdaten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Holder-Dividende wählen und Basisdaten eintragen</p></figcaption></figure>
 
 ### 3. Handelspaar und Dividenden-Setup einstellen
 
@@ -38,13 +38,13 @@ Wähle unter „Handelspaar und Dividende“ DEX/Route, Pool-Währung und Divide
 
 Öffne in den „Funktionsoptionen“ die „Kauf-/Verkaufsgebühr“ und lege Kauf-/Verkaufssteuer sowie den Dividenden-Anteil fest; Details wie die Ausschüttungsschwelle trägst du in den aufgeklappten Einstellungen ein. Bei Dividenden-Token dürfen Kauf- und Verkaufs-Dividendengebühr nicht gleichzeitig 0 sein, sonst entstehen keine Dividenden.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Dividenden-Währung wählen und Gebühren einstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Dividenden-Währung wählen und Gebühren einstellen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und deployen
 
 Prüfe, dass die „Servicegebühr für dieses Deployment“ **0,05 BNB** beträgt; die Netzwerkgebühr der Wallet kommt dazu. Klicke „Token erstellen“, prüfe Netzwerk, Plattformgebühr und Gas in der Wallet und warte nach dem Bestätigen auf die Chain.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
 
 ### 5. Nach dem Deployment
 

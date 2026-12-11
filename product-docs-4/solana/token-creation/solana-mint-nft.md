@@ -23,31 +23,31 @@ Es la misma función que [Crear un NFT en Solana](mint-nft.md), que incluye víd
 
 Abre [https://sol.gtokentool.com/zh-CN/Token/createToken](https://sol.gtokentool.com/zh-CN/Token/createToken), pulsa «Conectar monedero» y elige el nodo **Main**. La imagen usa la red de prueba; para crear de verdad, elige Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-36-13.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Conectar el monedero y elegir la red</p></figcaption></figure>
 
 Se abre la ventana de selección; elige Phantom y confirma. El monedero debe tener SOL para la comisión de 0,05 SOL y los gastos de cuenta y red; manda la página.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-11.png" alt=""><figcaption><p>Elegir Phantom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Elegir Phantom</p></figcaption></figure>
 
 Al conectar, la dirección aparece arriba a la derecha.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-37-23.png" alt=""><figcaption><p>Dirección arriba a la derecha</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connected.png" alt=""><figcaption><p>Dirección arriba a la derecha</p></figcaption></figure>
 
 ### 2. Elige el modo NFT
 
 En el desplegable «Modo de token» elige «NFT»; la página cambia los campos.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-39-09.png" alt=""><figcaption><p>Elegir el modo NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-mode.png" alt=""><figcaption><p>Elegir el modo NFT</p></figcaption></figure>
 
 ### 3. Sube la imagen
 
 Pulsa la zona del logo y elige la imagen; se recomienda 1000×1000 y admite png, jpg y gif. Si no sube, cambia de red y reintenta. Al terminar, la imagen y el nombre del archivo aparecen en la zona.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-40-06.png" alt=""><figcaption><p>Subir la imagen del NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-logo.png" alt=""><figcaption><p>Subir la imagen del NFT</p></figcaption></figure>
 
 ### 4. Rellena los datos
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-41-36.png" alt=""><figcaption><p>Rellenar los datos del NFT</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-details.png" alt=""><figcaption><p>Rellenar los datos del NFT</p></figcaption></figure>
 
 **Nombre completo**: máximo 32 caracteres.
 
@@ -59,7 +59,7 @@ Pulsa la zona del logo y elige la imagen; se recomienda 1000×1000 y admite png,
 
 Todo es opcional; deja vacío lo que no necesites:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-44-41.png" alt=""><figcaption><p>Datos opcionales</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-social.png" alt=""><figcaption><p>Datos opcionales</p></figcaption></figure>
 
 **Web**, **Telegram**, **Twitter (X)** y **Discord**.
 
@@ -69,7 +69,7 @@ Todo es opcional; deja vacío lo que no necesites:
 
 Al activar «Opciones avanzadas» decides si renuncias a:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-04-15_14-47-21.png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-nft-advanced.png" alt=""><figcaption><p>Opciones avanzadas</p></figcaption></figure>
 
 **Actualización**: no se podrán cambiar los metadatos (nombre, símbolo, imagen, etc.).
 

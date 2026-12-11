@@ -26,9 +26,9 @@ description: "Блокировка ERC-20 токенов до заданного
 
 Откройте [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), подключите кошелёк и выберите сеть.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выбираем Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выбираем Injected</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Заполняем параметры блокировки токенов</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Заполняем параметры блокировки токенов</p></figcaption></figure>
 
 ### 2. Заполните данные блокировки
 
@@ -37,13 +37,13 @@ description: "Блокировка ERC-20 токенов до заданного
 * **Время разблокировки**: должно быть в будущем; разблокировать токены можно только после этого момента.
 * **Название блокировки**: записывается в контракт, можно оставить пустым. Например, «Блокировка команды»; максимум 200 символов.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Указываем адрес токена, сумму блокировки, время разблокировки и название</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Указываем адрес токена, сумму блокировки, время разблокировки и название</p></figcaption></figure>
 
 ### 3. Отправьте транзакцию
 
 При первой блокировке нужно сначала одобрить токен для контракта блокировки; если одобренной суммы достаточно, шаг одобрения пропускается и токены блокируются сразу.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Нажимаем «Подтвердить блокировку» и выполняем одобрение и блокировку в кошельке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Нажимаем «Подтвердить блокировку» и выполняем одобрение и блокировку в кошельке</p></figcaption></figure>
 
 Нажмите `Подтвердить блокировку` и выполните в кошельке одобрение и транзакцию блокировки. После успеха блокировка появится в разделе [Мои блокировки](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ description: "Блокировка ERC-20 токенов до заданного
 
 Более подробное описание — в статье [Мои блокировки: разблокировка, продление и дозаправка](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>После создания блокировка видна в разделе «Мои блокировки»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>После создания блокировка видна в разделе «Мои блокировки»</p></figcaption></figure>
 
 ## Часто задаваемые вопросы
 

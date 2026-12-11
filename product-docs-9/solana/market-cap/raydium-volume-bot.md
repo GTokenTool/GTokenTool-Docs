@@ -26,9 +26,9 @@ Der Raydium-Einstieg öffnet dasselbe Tool zur Marktkapitalisierung, nur mit Ray
 
 Prüfe, dass links Raydium steht, rechts „dieses Modul · Raydium-Bereich“ und „DEX-Auswahl“ auf Raydium AMM. Klicke oben rechts auf **Connect** und prüfe Netzwerk **Solana Mainnet** und Sprache Deutsch. Die Screenshots hier zeigen den leeren Zustand ohne verbundenes Wallet.
 
-<figure><img src="../../.gitbook/assets/raydium-enter.png" alt="Über den Raydium-Einstieg ins Market-Cap-Management, DEX standardmäßig Raydium AMM"><figcaption><p>Der Raydium-Einstieg trägt weiterhin den Titel Market-Cap-Management, DEX ist standardmäßig Raydium AMM</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-enter.png" alt="Über den Raydium-Einstieg ins Market-Cap-Management, DEX standardmäßig Raydium AMM"><figcaption><p>Der Raydium-Einstieg trägt weiterhin den Titel Market-Cap-Management, DEX ist standardmäßig Raydium AMM</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/e2-raydium-token.png" alt="Token-Paar, DEX-Auswahl standardmäßig Raydium AMM"><figcaption><p>Derselbe Token-Paar-Bereich wie beim Jup-Einstieg, nur mit Raydium AMM als Standard-DEX</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-token-pair.png" alt="Token-Paar, DEX-Auswahl standardmäßig Raydium AMM"><figcaption><p>Derselbe Token-Paar-Bereich wie beim Jup-Einstieg, nur mit Raydium AMM als Standard-DEX</p></figcaption></figure>
 
 Auf der Seite gibt es weder RaydiumV2 noch RaydiumV3 noch ein eigenes Bedienelement „Pool-Typ“. Willst du innerhalb der Raydium-Familie den Pool wechseln, ändere die „DEX-Auswahl“ auf Raydium AMM, Raydium CPMM oder Raydium CLMM. Die vollständige Liste mit 11 Einträgen und der Widerspruch zwischen „Raydium Auto“ im Seitentext und dem Dropdown stehen unter [Market-Cap-Bot](jup-volume-bot.md).
 
@@ -40,7 +40,7 @@ Wie im Haupttutorial: Wähle unter „Token-Paar“ Ziel- und Basis-Token, klick
 
 Die Buttons im „Laufprotokoll“ sind ebenfalls „Start“, „Stop“, „Log leeren“ und „Liquiditätspool abfragen“; rechts steht „Gebühr: 0,001 SOL“. Nach „Start“ lässt du die Seite offen, zum Beenden klickst du auf „Stop“. Hier gibt es keine Screenshots von Ergebnissen, und „Liquiditätspool abfragen“ bzw. „Alles verkaufen“ wurden nicht ausgelöst.
 
-<figure><img src="../../.gitbook/assets/e9-raydium-logs.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>Das Laufprotokoll des Raydium-Einstiegs ist identisch mit dem des Jup-Einstiegs, Gebühr 0,001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-raydium-logs.png" alt="Laufprotokoll: Start, Stop, Gebühr 0,001 SOL"><figcaption><p>Das Laufprotokoll des Raydium-Einstiegs ist identisch mit dem des Jup-Einstiegs, Gebühr 0,001 SOL</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

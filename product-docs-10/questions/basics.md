@@ -70,9 +70,9 @@ GTokenTool bugün [tek tıkla token çıkarma](https://sol.gtokentool.com/zh-CN/
 * Bazı tokenların yetkileri vardır, bazılarında yoktur (standart token gibi). Oluşturduğunuz tokenın yetkisi varsa bu yetki varsayılan olarak token çıkarma ücretini ödeyen cüzdan adresine aittir. Konsolumuz veya yetki yönetimi aracıyla bu yetkileri kullanabilir ya da yetkiden vazgeçebilirsiniz.
 * [Solana token yönetimi](https://sol.gtokentool.com/), [BSC çok zincirli token konsolu](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Token çıkarmak için hangi cüzdan gerekir?
 

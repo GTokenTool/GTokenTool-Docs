@@ -27,13 +27,13 @@ Open de tokenmaker: [https://sol.gtokentool.com/zh-CN/Token/createToken](https:/
 
 Klik op “Wallet verbinden”, bevestig de verbinding in je wallet en kies bij de netwerknode **Main** (mainnet). De schermafbeelding hieronder is gemaakt op testnet; kies bij het echte werk Main.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Wallet kiezen en verbinden met mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Wallet kiezen en verbinden met mainnet</p></figcaption></figure>
 
 ### 2. Tokenmodus kiezen, tokeninfo en kosten instellen
 
 Kies eerst bij “Tokenmodus” de optie “Token met overdrachtskosten” en vul daarna de basisgegevens in:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Tokeninfo invullen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>Tokeninfo invullen</p></figcaption></figure>
 
 **Tokennaam**: de naam van het token (bijvoorbeeld GTOKENTOOL). Engels, Chinees of een mix daarvan mag, maximaal 32 tekens.
 
@@ -51,7 +51,7 @@ Kies eerst bij “Tokenmodus” de optie “Token met overdrachtskosten” en vu
 
 Vul daarna de instellingen voor de kosten in:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Overdrachtskosten instellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Overdrachtskosten instellen</p></figcaption></figure>
 
 **Overdrachtskosten**: het percentage dat je per transactie of transfer inhoudt.
 
@@ -65,7 +65,7 @@ Vul daarna de instellingen voor de kosten in:
 
 Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`” aan en vul alleen de velden in die je nodig hebt.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Contactgegevens toevoegen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Contactgegevens toevoegen</p></figcaption></figure>
 
 **Officiële website**: link naar de website van het project.
 
@@ -81,7 +81,7 @@ Wil je de socials van het project tonen, zet dan “`Contactgegevens toevoegen`�
 Ken je deze geavanceerde functies niet, laat de velden dan met rust en houd de standaardwaarden aan.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Geavanceerde instellingen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Geavanceerde instellingen</p></figcaption></figure>
 
 **Rechtendelegatie**: draag de rechten op het token over aan een ander adres. Dat adres kan dan elk aantal tokens burnen of overboeken.
 
@@ -93,7 +93,7 @@ Ken je deze geavanceerde functies niet, laat de velden dan met rust en houd de s
 
 **Vanity-contract**: wil je het contractadres van je token een herkenbare vorm geven, genereer dan met de vanity-functie een adres en maak daarmee je token aan.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Vanity-contract genereren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Vanity-contract genereren</p></figcaption></figure>
 
 **Rechten**: bepaal of je bij het aanmaken afstand doet van de volgende rechten:
 
@@ -101,7 +101,7 @@ Ken je deze geavanceerde functies niet, laat de velden dan met rust en houd de s
 * **Afstand doen van bevriesrecht**: daarna kun je tokens in wallets van houders niet meer bevriezen.
 * **Afstand doen van mintrecht**: daarna kun je geen nieuwe tokens meer minten en ligt de totale supply vast. Afstand doen van het mintrecht geeft investeerders meestal meer vertrouwen.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Rechten instellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Rechten instellen</p></figcaption></figure>
 
 ### 6. Op “Bevestigen” klikken en het token aanmaken
 

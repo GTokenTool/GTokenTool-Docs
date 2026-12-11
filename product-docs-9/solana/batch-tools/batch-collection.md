@@ -28,7 +28,7 @@ Die Servicegebühr der Plattform beträgt **0,0005 SOL pro Adresse** (gezählt w
 
 Wähle oben rechts **Solana Mainnet** und klicke bei Bedarf auf „Connect“, um die Wallet zu verbinden.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-form-top.png" alt="Oberer Teil der Einsammel-Seite"><figcaption><p>Einsammeln im Batch: Empfängereinstellungen und Wallet-Liste</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Oberer Teil der Einsammel-Seite"><figcaption><p>Einsammeln im Batch: Empfängereinstellungen und Wallet-Liste</p></figcaption></figure>
 
 ### 2. Empfängeradresse und Token eintragen
 
@@ -42,15 +42,15 @@ Klicke in der Wallet-Liste auf „Wallet importieren“. Zur Wahl stehen:
 * **Lokaler Wallet-Helfer**: bereits lokal gespeicherte Wallets verwenden
 * **Manuell importieren**: private Schlüssel einfügen oder hochladen (einer pro Zeile)
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-menu.png" alt="Menü zum Importieren von Wallets"><figcaption><p>Einstieg zum Importieren von Wallets</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-menu.png" alt="Menü zum Importieren von Wallets"><figcaption><p>Einstieg zum Importieren von Wallets</p></figcaption></figure>
 
 Beim ersten manuellen Import zeigt die Seite einen Sicherheitshinweis: Private Schlüssel dienen nur lokal zum Signieren und werden von der Plattform nicht gespeichert; das Web3-Umfeld birgt trotzdem Risiken, daher eignen sich eigene Wallets mit kleinem Guthaben und du solltest prüfen, dass du die offizielle Seite besuchst.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-security-warning.png" alt="Sicherheitshinweis vor dem Import"><figcaption><p>Sicherheitshinweis vor dem Import</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-safety.png" alt="Sicherheitshinweis vor dem Import"><figcaption><p>Sicherheitshinweis vor dem Import</p></figcaption></figure>
 
 Füge im Import-Dialog die Schlüssel ein oder lade eine Datei hoch; du kannst sie optional zugleich im lokalen Wallet-Helfer speichern und dann den Import bestätigen.
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-import-modal.png" alt="Dialog für den manuellen Wallet-Import"><figcaption><p>Wallets manuell importieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Dialog für den manuellen Wallet-Import"><figcaption><p>Wallets manuell importieren</p></figcaption></figure>
 
 Nach dem Import zeigt die Liste Adresse, SOL-Guthaben usw. Mit „Aktualisieren“ erneuerst du die Guthaben, mit Löschen entfernst du nicht benötigte Wallets.
 
@@ -62,9 +62,9 @@ Wähle unter „Einsammel-Modus“ genau eine Option (keine widersprüchlichen E
 * **Einsammelmenge**: jedes Wallet sendet einen festen Betrag
 * **Guthaben behalten**: jedes Wallet behält eine bestimmte Menge, der Rest wird gesendet
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-send-all.png" alt="Einsammel-Modus „Alles senden“"><figcaption><p>Einsammel-Modus: Alles senden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-send-all.png" alt="Einsammel-Modus „Alles senden“"><figcaption><p>Einsammel-Modus: Alles senden</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/02-batch-gather-mode-fixed-amount.png" alt="Einsammel-Modus mit fester Menge oder Restguthaben"><figcaption><p>Einsammel-Modus: Einsammelmenge / Guthaben behalten (Gebühr 0,0005 SOL pro Adresse)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-gather-mode-collect-amount.png" alt="Einsammel-Modus mit fester Menge oder Restguthaben"><figcaption><p>Einsammel-Modus: Einsammelmenge / Guthaben behalten (Gebühr 0,0005 SOL pro Adresse)</p></figcaption></figure>
 
 ### 5. Wallets anhaken und Einsammeln ausführen
 

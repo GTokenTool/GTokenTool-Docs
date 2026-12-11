@@ -26,13 +26,13 @@ Sayfanın üstünde işlem modunu seçebilirsiniz:
 * **Cüzdan işlemi**: Bağlı cüzdanı kullanır, her adımda bir kez imzalar;
 * **Özel anahtar işlemi**: Özel anahtar veya kurtarma ifadesi içe aktarılır, yerel imza kullanılır.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Likidite yakma"><figcaption><p>Likidite yakma sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Likidite yakma"><figcaption><p>Likidite yakma sayfası</p></figcaption></figure>
 
 ### 2. LP pozisyonunu bulun ve seçin
 
 Cüzdanı bağladıktan veya içe aktardıktan sonra "Yenile"ye tıklayın; sayfa "Likiditem" bölümünde adresin tuttuğu havuzları, LP bakiyesini ve payını listeler. Havuzu kontrol ettikten sonra "Seç"e tıklayın.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP pozisyonu"><figcaption><p>Kırmızı kutu: yakacağınız LP pozisyonunu seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="LP pozisyonu"><figcaption><p>Kırmızı kutu: yakacağınız LP pozisyonunu seçin</p></figcaption></figure>
 
 ### 3. Yakma miktarını girin ve geri alınamaz olduğunu onaylayın
 

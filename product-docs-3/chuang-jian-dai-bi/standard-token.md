@@ -28,9 +28,9 @@ Buka [halaman buat token](https://www.gtokentool.com/tokenfactory?chainId=56), p
 
 Klik "Hubungkan dompet" di kanan atas, pilih **Injected** (dompet ekstensi browser seperti MetaMask) di popup, lalu pastikan jaringan dompet sama dengan halaman.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Pilih jaringan di menu jaringan bagian atas</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Pilih Injected saat menghubungkan dompet</p></figcaption></figure>
 
 ### 2. Pilih token standar dan isi informasi
 
@@ -42,7 +42,7 @@ Di "Pilih jenis token" klik **Token standar**, lalu isi informasi dasar:
 * **Total supply**: jumlah yang dicetak sekaligus ke alamat pemilik saat deploy.
 * **Alamat pemilik**: default dompet yang sedang terhubung, bisa diisi alamat lain.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Isi informasi token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Isi informasi token</p></figcaption></figure>
 
 ### 3. Periksa biaya lalu deploy
 
@@ -53,7 +53,7 @@ Gulir ke area "Deploy":
 
 Klik "Buat token", periksa jaringan, biaya platform, dan gas di dompet, konfirmasi transaksi, lalu tunggu hingga on-chain. Jika dompet belum terhubung, tombol akan menampilkan saran untuk menghubungkan lebih dulu.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Periksa biaya platform lalu klik "Buat token"</p></figcaption></figure>
 
 ### 4. Setelah deploy selesai
 

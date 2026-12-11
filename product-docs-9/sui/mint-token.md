@@ -26,7 +26,7 @@ Token verwalten: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“; am besten mit Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token suchen oder auswählen
 
@@ -38,7 +38,7 @@ Gib unter „Token suchen“ die Token-Adresse ein und klicke auf „Suchen“; 
 
 Klicke nach der Auswahl oben auf den Tab „Token prägen“. Trage im Editor zeilenweise „Adresse,Menge“ ein oder importiere über „Datei hochladen“; Mengen kannst du mit „Menge automatisch ergänzen“ einheitlich auffüllen.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-action.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
 
 ### 4. Auf „Prägen“ klicken und in der Wallet bestätigen
 

@@ -25,7 +25,7 @@ Tüm süreçte **tarayıcı cüzdanı bağlamanız gerekmez**: havuzu kuran işl
 
 Sayfa cüzdan bağlantısı istemez; havuz cüzdanı 2. adımda özel anahtarla içe aktarılır.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-01.png" alt=""><figcaption><p>Havuz açarken ilk alımı kapma: havuz ve çok cüzdanlı ilk alım aynı blokta tamamlanır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-page.png" alt=""><figcaption><p>Havuz açarken ilk alımı kapma: havuz ve çok cüzdanlı ilk alım aynı blokta tamamlanır</p></figcaption></figure>
 
 ### 2. Oluşturma cüzdanının özel anahtarını girin
 
@@ -37,7 +37,7 @@ Altında bu özel anahtara karşılık gelen **cüzdan adresi** ve **BNB bakiyes
 Yeni açılmış bir havuz cüzdanı kullanın, uzun süre varlık tuttuğunuz cüzdanı kullanmayın; özel anahtar yalnızca yerel olarak imzalanır, sunucuya yüklenmez ve diske yazılmaz.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-02.png" alt=""><figcaption><p>Oluşturma cüzdanının özel anahtarını girin; sayfa adresi ve BNB bakiyesini gösterir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-creator-key.png" alt=""><figcaption><p>Oluşturma cüzdanının özel anahtarını girin; sayfa adresi ve BNB bakiyesini gösterir</p></figcaption></figure>
 
 ### 3. Likidite parametrelerini girin
 
@@ -48,7 +48,7 @@ Yeni açılmış bir havuz cüzdanı kullanın, uzun süre varlık tuttuğunuz c
 
 İki miktar açılış fiyatını belirler: `TokenA miktarı ÷ TokenB miktarı` başlangıç fiyatıdır. Girdikten sonra sayfa token kısaltmasını, ondalığı ve cüzdan bakiyesini gösterir.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03.png" alt=""><figcaption><p>TokenA / TokenB adreslerini ve havuza eklenecek miktarları girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-liquidity-params.png" alt=""><figcaption><p>TokenA / TokenB adreslerini ve havuza eklenecek miktarları girin</p></figcaption></figure>
 
 ### 4. İşlem anahtarını ayarlayın (isteğe bağlı)
 
@@ -56,7 +56,7 @@ TokenB sözleşmesinde «işlemi aç» gibi parametresiz bir yöntem varsa (`ope
 
 TokenB’de böyle bir yöntem olup olmadığından emin değilseniz işareti kaldırılmış bırakın.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-03b.png" alt=""><figcaption><p>İşlem anahtarı: havuz kurulduktan sonra TokenB’nin parametresiz yöntemini çağırarak takası açar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-trading-switch.png" alt=""><figcaption><p>İşlem anahtarı: havuz kurulduktan sonra TokenB’nin parametresiz yöntemini çağırarak takası açar</p></figcaption></figure>
 
 ### 5. Alım cüzdanlarını içe aktarın veya oluşturun
 
@@ -67,7 +67,7 @@ TokenB’de böyle bir yöntem olup olmadığından emin değilseniz işareti ka
 * Her cüzdan için yaklaşık 0.001 BNB ağ ücreti ayırın;
 * Platform hizmet ücretini ve havuz oluşturma masrafını yukarıdaki oluşturma cüzdanı toplu öder; tablodaki cüzdanlar yalnızca kendi alımlarını ve ağ ücretlerini karşılar.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-04.png" alt=""><figcaption><p>3 alım cüzdanı oluşturun, alım tutarlarını satır satır girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>3 alım cüzdanı oluşturun, alım tutarlarını satır satır girin</p></figcaption></figure>
 
 ### 6. «Onayla» düğmesine tıklayın
 
@@ -82,7 +82,7 @@ Sayfa önce bundle’ın tamamını simüle eder; herhangi bir işlem geçmezse 
 
 Başarılı olduğunda «Durum» alanı **Zincire yazıldı** olur ve altında bu bundle’deki her işlem listelenir (3 cüzdan örneğinde toplam 6 işlem); hash’leri «Blok gezgini» düğmesiyle görüntüleyebilirsiniz.
 
-<figure><img src="../.gitbook/assets/kunbang-liqbuy-05.png" alt=""><figcaption><p>Havuz ve alımlar başarılı: platform ücreti, havuz oluşturma ve cüzdan alımları aynı blokta paketlendi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Havuz ve alımlar başarılı: platform ücreti, havuz oluşturma ve cüzdan alımları aynı blokta paketlendi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

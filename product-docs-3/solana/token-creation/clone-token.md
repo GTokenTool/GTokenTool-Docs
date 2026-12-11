@@ -28,13 +28,13 @@ Buka halaman kloning token: [https://sol.gtokentool.com/zh-CN/Token/cloneToken](
 
 Bahasa bisa diganti di kanan atas. Pilih node jaringan **Main**, lalu klik hubungkan dompet dan konfirmasi di dompet. Gambar memakai testnet; untuk operasi nyata pilih Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
 
 ### 2. Masukkan alamat kontrak token yang akan dikloning
 
 Tempel alamat kontrak token di kotak input.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Masukkan alamat token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Masukkan alamat token</p></figcaption></figure>
 
 Jika belum tahu alamat kontrak, cari di platform harga pihak ketiga atau on-chain. Berikut lokasi alamat kontrak di beberapa platform umum:
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)):
 
 Setelah alamat diisi, alat membaca info token asli dan mengisinya otomatis ke formulir, termasuk nama lengkap, simbol, desimal, total supply, deskripsi, dan logo. Periksa hasil bacaan dan pastikan itu token yang akan dikloning.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Lihat info token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Lihat info token</p></figcaption></figure>
 
 ### 4. Ubah info kloning dan konfigurasi otoritas
 
@@ -66,7 +66,7 @@ Ubah item sesuai kebutuhan, misalnya mengganti nama lengkap atau mengunggah logo
 
 Lalu di konfigurasi otoritas tentukan apakah melepas otoritas update, freeze, mint, dll. Arti setiap otoritas sama dengan penerbitan biasa; lihat "Pengaturan lanjutan" di [Solana: terbitkan token sekali klik](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Ubah info token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Ubah info token</p></figcaption></figure>
 
 ### 5. Kirim, selesaikan kloning
 

@@ -22,7 +22,7 @@ Un token no vale nada hasta que circula; el proceso no termina al «crear» el t
 
 * Algunos monederos no muestran los tokens automáticamente; hay que añadirlos manualmente con la opción de token personalizado.
 
-<figure><img src=".gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (6) (1).png" alt=""><figcaption></figcaption></figure>
 
 ### 3. ¿Cómo hago open source y verifico el contrato tras emitir?
 
@@ -60,7 +60,7 @@ Un token no vale nada hasta que circula; el proceso no termina al «crear» el t
 * **Integración de datos**: algunas plataformas (por ejemplo PancakeSwap, el monedero Trust) toman datos de CMC y CG.
 * Para subir el logo, contacta con el administrador del grupo [@xuxugege](https://t.me/xuxugege).
 
-<figure><img src=".gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (7) (1).png" alt="" width="291"><figcaption></figcaption></figure>
 
 ### 8. ¿Por qué el token no tiene precio?
 

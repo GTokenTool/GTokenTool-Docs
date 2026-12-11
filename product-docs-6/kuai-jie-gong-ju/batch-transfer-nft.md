@@ -19,19 +19,19 @@ description: "Массовая отправка NFT с одного адреса
 
 Откройте [массовую отправку NFT](https://gtokentool.com/sendernft?chainId=56), подключите кошелёк и укажите адрес контракта ERC-721, который хотите отправить.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Указываем адрес контракта NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Указываем адрес контракта NFT</p></figcaption></figure>
 
 ### 2. Дайте одобрение и заполните адреса получателей
 
 Сначала один раз одобрите передачу токенов этого NFT-контракта для контракта массового инструмента, затем заполните строки в формате «адрес получателя,TokenID» — не более 200 строк в партии.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Заполняем адреса получателей и TokenID</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Заполняем адреса получателей и TokenID</p></figcaption></figure>
 
 ### 3. Проверьте и отправьте
 
 Проверьте комиссию, нажмите «Отправить» и подтвердите транзакцию в кошельке.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Проверяем и отправляем</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Проверяем и отправляем</p></figcaption></figure>
 
 ## Результат и важные замечания
 

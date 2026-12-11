@@ -16,11 +16,11 @@ Saat ini Phantom menjadi pilihan utama pengguna yang berpartisipasi di blockchai
 
 1. Buka situs resmi Phantom: [https://phantom.app/download](https://phantom.app/download), klik browser "`Chrome`".
 
-<figure><img src="../../.gitbook/assets/image (254).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-download-desktop.png" alt=""><figcaption></figcaption></figure>
 
 2. Seperti gambar berikut, klik "`Tambahkan ke Chrome`".
 
-<figure><img src="../../.gitbook/assets/image (257).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-phantom-chrome-web-store.png" alt=""><figcaption></figcaption></figure>
 
 3. Muncul pemberitahuan "`Tambahkan ekstensi`"; klik tambahkan.
 

@@ -26,13 +26,13 @@ Buka [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 Masukkan alamat token yang ditentukan dan klik "Semua pool":
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 Info pool yang dibuat bisa ditemukan; klik entri tersebut untuk masuk detail pool:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ Info pool yang dibuat bisa ditemukan; klik entri tersebut untuk masuk detail poo
 
 Umumnya cukup memakai slippage default. Pilih jumlah likuiditas yang akan ditambahkan, klik tambah likuiditas, dan konfirmasi transaksi di dompet.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

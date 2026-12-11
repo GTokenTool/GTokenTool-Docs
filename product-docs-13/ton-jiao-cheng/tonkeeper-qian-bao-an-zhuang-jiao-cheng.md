@@ -18,7 +18,7 @@ Tonkeeper TON इकोसिस्टम के सबसे इस्तेम
 
 ऊपर दिया स्टोर लिंक खोलें और «Chrome में जोड़ें» पर क्लिक करें।
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 एक पॉपअप खुलेगा; «एक्सटेंशन जोड़ें» पर क्लिक करें।
 

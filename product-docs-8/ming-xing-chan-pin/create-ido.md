@@ -24,11 +24,11 @@ La création de l’IDO couvre les réglages de base : horaires, quotas, taux de
 
 Ouvrez [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), connectez le portefeuille et choisissez le réseau. Les frais de déploiement et les frais de plateforme s’affichent selon le réseau courant.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Saisie des paramètres de l’IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Saisie des paramètres de l’IDO</p></figcaption></figure>
 
 ### 2. Définissez les dates de début et de fin
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Réglage des dates d’ouverture et de clôture des souscriptions</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Réglage des dates d’ouverture et de clôture des souscriptions</p></figcaption></figure>
 
 * **Date de début** : les utilisateurs ne peuvent souscrire qu’à partir de ce moment.
 * **Date de fin** : elle doit être postérieure à la date de début.
@@ -37,7 +37,7 @@ Ces deux dates restent modifiables dans la console après la création.
 
 ### 3. Choisissez la devise de paiement et le taux de conversion
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Choix de la devise de paiement et du taux de conversion</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Choix de la devise de paiement et du taux de conversion</p></figcaption></figure>
 
 * **Devise payée par l’utilisateur (devise de levée)** : ce avec quoi les utilisateurs achètent — BNB, ou l’adresse de n’importe quel ERC-20. Ce n’est pas le token du projet qu’ils recevront.
 * **Achat minimum / maximum** : les bornes basse et haute par adresse. Vide signifie aucune limite.
@@ -53,7 +53,7 @@ Deux devises de paiement au choix :
 * **Payer immédiatement dans la devise de participation** : la récompense est envoyée à l’invite au moment de la souscription, dans la devise de participation, et arrive aussitôt.
 * **Payer en token du projet** : la récompense est convertie en tokens du projet et récupérée en même temps que la part souscrite par l’utilisateur. Cette option exige d’avoir associé le token du projet et déposé un solde dans la console.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Réglage des niveaux de parrainage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Réglage des niveaux de parrainage</p></figcaption></figure>
 
 ### 5. Adresse vanity (facultatif)
 
@@ -61,7 +61,7 @@ Dans « Adresse vanity », saisissez un suffixe hexadécimal et cliquez sur `Dé
 
 ### 6. Choisissez le modèle de site projet
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Choix du modèle de site projet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Choix du modèle de site projet</p></figcaption></figure>
 
 À la création, vous pouvez choisir un modèle de site pour cette campagne ; la console reprend ensuite le même par défaut :
 
@@ -71,7 +71,7 @@ Dans « Adresse vanity », saisissez un suffixe hexadécimal et cliquez sur `Dé
 * **#4 Sérénité** : esprit papier de riz et zen, affiche pleine largeur avec carte de souscription à droite.
 * **#5 Horizon** : texture papier crème, visuel révélé au défilement avec panneau de souscription à droite.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Choix du modèle de site projet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Choix du modèle de site projet</p></figcaption></figure>
 
 ### 7. Vérifiez les frais et créez
 
@@ -79,7 +79,7 @@ Le bas de page affiche les frais de service de déploiement et les « 2 % de fra
 
 Une fois la création réussie, la page attribue un domaine temporaire à cette campagne, que vous pouvez ouvrir pour voir le site du projet.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Vérification des frais avant la création de l’IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Vérification des frais avant la création de l’IDO</p></figcaption></figure>
 
 ## Résultat et points importants
 

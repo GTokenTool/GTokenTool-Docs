@@ -35,7 +35,7 @@ description: "نظرة عامة على البيع بنقرة: كيف تختار 
 
 افتح [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56)، وتأكد أن الشبكة أعلى اليمين هي **BNB Chain**. الصفحة لا تحتاج ربط محفظة.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>صفحة البيع بنقرة: تأكد من BNB Chain أعلى اليمين</p></figcaption></figure>
 
 في «اختيار DEX» اضغط الفئة المناسبة: FOUR.MEME أو SWAP(V2) أو SWAP(V3).
 

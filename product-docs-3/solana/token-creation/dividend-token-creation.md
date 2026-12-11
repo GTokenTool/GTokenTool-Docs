@@ -28,7 +28,7 @@ Buka halaman penerbitan: [https://sol.gtokentool.com/zh-CN/Token/createToken](ht
 
 Klik "Hubungkan dompet", konfirmasi di dompet, dan pilih node jaringan **Main** (mainnet). Gambar di bawah memakai testnet; untuk pembuatan nyata pilih Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-connect-modal.png" alt=""><figcaption><p>Hubungkan dompet dan pilih jaringan</p></figcaption></figure>
 
 ### 2. Pilih mode token, isi info token dan pengaturan pajak
 
@@ -38,7 +38,7 @@ Pilih "Dividen pemegang" di "Mode token", lalu isi info dasar token:
 Setelah memilih "Dividen pemegang", halaman akan memberi tahu: token ini hanya mendukung bursa Raydium V3 dan tidak didukung DApp lain — gunakan dengan hati-hati.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-13-14.png" alt=""><figcaption><p>Isi info dasar token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-basic-info.png" alt=""><figcaption><p>Isi info dasar token</p></figcaption></figure>
 
 **Nama token**: nama token (misalnya GTOKEN), mendukung huruf Latin, Mandarin, atau campuran, maksimal 32 karakter.
 
@@ -54,7 +54,7 @@ Setelah memilih "Dividen pemegang", halaman akan memberi tahu: token ini hanya m
 
 Selanjutnya isi pengaturan pajak:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Pengaturan tarif transfer</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-transfer-fee.png" alt=""><figcaption><p>Pengaturan tarif transfer</p></figcaption></figure>
 
 **Tarif transfer**: persentase biaya yang dipungut setiap transaksi atau transfer.
 
@@ -66,7 +66,7 @@ Selanjutnya isi pengaturan pajak:
 
 Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" dan isi yang diperlukan.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Tambah kontak</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-social-links.png" alt=""><figcaption><p>Tambah kontak</p></figcaption></figure>
 
 **Situs**: tautan situs proyek.
 
@@ -82,7 +82,7 @@ Jika ingin menampilkan tautan sosial proyek, nyalakan sakelar "`Tambah kontak`" 
 Jika tidak memahami fitur lanjutan berikut, jangan isi atau ubah; biarkan default.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Pengaturan lanjutan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-advanced.png" alt=""><figcaption><p>Pengaturan lanjutan</p></figcaption></figure>
 
 **Delegasi otoritas**: mendelegasikan otoritas token ke alamat lain; alamat tersebut bisa membakar atau mentransfer token dalam jumlah berapa pun.
 
@@ -94,7 +94,7 @@ Jika tidak memahami fitur lanjutan berikut, jangan isi atau ubah; biarkan defaul
 
 **Kontrak vanity**: jika ingin menyesuaikan gaya alamat kontrak token, gunakan fitur kontrak vanity untuk menghasilkan alamat, lalu pakai alamat itu untuk membuat token.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Pembuatan kontrak vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-vanity.png" alt=""><figcaption><p>Pembuatan kontrak vanity</p></figcaption></figure>
 
 **Pengaturan otoritas**: menentukan apakah saat pembuatan melepas otoritas berikut:
 
@@ -102,7 +102,7 @@ Jika tidak memahami fitur lanjutan berikut, jangan isi atau ubah; biarkan defaul
 * **Lepas otoritas freeze**: setelah dilepas, token di dompet pemegang tidak bisa dibekukan.
 * **Lepas otoritas mint**: setelah dilepas, token baru tidak bisa dicetak dan total supply tetap. Melepas otoritas mint umumnya membuat investor lebih tenang.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Pengaturan otoritas</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-div-authority.png" alt=""><figcaption><p>Pengaturan otoritas</p></figcaption></figure>
 
 ### 6. Klik "Confirm", buat token
 

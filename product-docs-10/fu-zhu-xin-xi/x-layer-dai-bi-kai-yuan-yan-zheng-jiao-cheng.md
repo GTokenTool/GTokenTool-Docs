@@ -16,7 +16,7 @@ Açık kaynak, token sözleşmesinin kodunu eksiksiz biçimde ortaya koymak deme
 
 Sayfa açıldığında X Layer ağını seçin ve cüzdanı bağlayın.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Cüzdanı bağlayın ve X Layer ağını seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Cüzdanı bağlayın ve X Layer ağını seçin</p></figcaption></figure>
 
 ### **2. Tokenı seçip konsola girin**
 
@@ -36,7 +36,7 @@ Sayfa açıldığında X Layer ağını seçin ve cüzdanı bağlayın.
 
 Doldurduktan sonra «`İleri`»ye tıklayın.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>İlgili parametreleri girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>İlgili parametreleri girin</p></figcaption></figure>
 
 ### 7. İlgili parametreleri seçin
 
@@ -50,7 +50,7 @@ Doldurduktan sonra «`İleri`»ye tıklayın.
 
 **Sanal makine sürümü:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>İlgili parametreleri seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>İlgili parametreleri seçin</p></figcaption></figure>
 
 ### 8. Kaynak kodu kopyalayın
 
@@ -60,11 +60,11 @@ Konsol sayfasına dönün ve «`Kaynak kodu kopyala`»ya tıklayın.
 
 Kopyaladıktan sonra açık kaynak sayfasına yapıştırın.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Sözleşme kaynak kodunu yapıştırın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Sözleşme kaynak kodunu yapıştırın</p></figcaption></figure>
 
 ### 9. «Gönder»e tıklayın
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>«Gönder»e tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>«Gönder»e tıklayın</p></figcaption></figure>
 
 Kısa bir bekleyişin ardından sözleşme açık kaynağa açılır.
 
@@ -72,7 +72,7 @@ Kısa bir bekleyişin ardından sözleşme açık kaynağa açılır.
 
 Sözleşme adresine, ardından «`Sözleşme`» sekmesine tıklayın; sözleşmenin açık kaynak olduğunu görürsünüz.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Sözleşme kaynak kodu doğrulandı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Sözleşme kaynak kodu doğrulandı</p></figcaption></figure>
 
 ### GTokenTool'a bağlanın <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

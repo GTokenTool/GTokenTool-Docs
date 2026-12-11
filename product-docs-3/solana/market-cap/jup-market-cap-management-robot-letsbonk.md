@@ -26,7 +26,7 @@ Langkah lengkap (memilih pasangan token, mengimpor dompet, empat mode, biaya, da
 
 Buka [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket). Navigasi kiri "Kapitalisasi pasar", DEX default PumpFun AMM. Anda juga bisa masuk dari [pintu Raydium](raydium-volume-bot.md). Klik **Connect** di kanan atas dan pastikan jaringan **Solana Mainnet**. Tangkapan layar artikel ini adalah status kosong sebelum dompet terhubung.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Halaman manajemen kapitalisasi pasar, DEX default PumpFun AMM"><figcaption><p>Masuk halaman manajemen kapitalisasi pasar. Ini bukan antarmuka Letsbonk terpisah</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Halaman manajemen kapitalisasi pasar, DEX default PumpFun AMM"><figcaption><p>Masuk halaman manajemen kapitalisasi pasar. Ini bukan antarmuka Letsbonk terpisah</p></figcaption></figure>
 
 ### 2. Pilih "Bonk" di "Pilih DEX"
 
@@ -34,7 +34,7 @@ Di "Pasangan token" buka "Pilih DEX". Dropdown berisi 11 item, termasuk "Bonk", 
 
 Setelah memilih "Bonk", pilih token tujuan dan koin dasar, klik "Impor dompet" di "Daftar dompet", lalu atur pump, dump, volume trading, atau volume anti-MEV. Langkah ini sama dengan tutorial utama dan tidak diulang di sini.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Bonk terlihat di dropdown pilih DEX"><figcaption><p>Pilih "Bonk" di pilih DEX. Menu tidak memuat nama Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Bonk terlihat di dropdown pilih DEX"><figcaption><p>Pilih "Bonk" di pilih DEX. Menu tidak memuat nama Letsbonk</p></figcaption></figure>
 
 ### 3. Mulai sesuai langkah standar manajemen kapitalisasi pasar
 

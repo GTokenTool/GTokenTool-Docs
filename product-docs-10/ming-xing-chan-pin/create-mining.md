@@ -23,11 +23,11 @@ GTokenTool’un stake madenciliği aracı havuzu tek tıkla dağıtır: başlang
 
 [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56) sayfasını açın, cüzdanı bağlayın ve ağı seçin. Dağıtım ücreti geçerli ağa göre gösterilir.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Madencilik parametrelerini girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Madencilik parametrelerini girin</p></figcaption></figure>
 
 ### 2. Madencilik parametrelerini girin
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Stake tokenını, ödül tokenını ve günlük ödülü girin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Stake tokenını, ödül tokenını ve günlük ödülü girin</p></figcaption></figure>
 
 * **Başlangıç zamanı**: faiz bu saatten itibaren işlemeye başlar, gelecekteki bir tarih seçilebilir.
 * **Madencilik süresi (gün)**: havuzun kaç gün çalışacağı.
@@ -38,7 +38,7 @@ GTokenTool’un stake madenciliği aracı havuzu tek tıkla dağıtır: başlang
 
 ### 3. İsteğe bağlı sınırlar
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Kilit süresi ve adres başına üst sınır gibi isteğe bağlı sınırları ayarlayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Kilit süresi ve adres başına üst sınır gibi isteğe bağlı sınırları ayarlayın</p></figcaption></figure>
 
 * **En çok stake**: her adresin en fazla ne kadar stake edebileceğini sınırlar.
 * **En az stake**: her adresin en az ne kadar stake etmesi gerektiğini sınırlar.
@@ -51,16 +51,16 @@ Sayfa «toplam ödül miktarını» anlık hesaplar; göndermeden önce bunun c�
 
 Sayfanın altında dağıtım hizmet ücreti gösterilir. Parametreleri onayladıktan sonra `Stake madenciliği oluşturmayı onayla`ya tıklayın ve cüzdanda ödül tokenı onayını verip dağıtım ücreti ile gas’ı ödeyin. Onay tutarı yeterliyse onay adımı atlanır ve doğrudan dağıtıma geçilir.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Dağıtım ücretini kontrol edip havuzu oluşturun</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Dağıtım ücretini kontrol edip havuzu oluşturun</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 
 * Havuz [stake madenciliği listesinde](https://www.gtokentool.com/miningList) görünür; kullanıcılar stake tokenı adresine göre arama yapıp stake sayfasına girebilir.
 * Havuz sayfası katılımcı sayısını, toplam stake miktarını, başlangıç ve bitiş zamanlarını, toplam dağıtımı, kilit süresini ve stake/ödül tokenlarını gösterir. Kullanıcılar burada stake eder, stake çözer ve ödül talep eder.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Havuz sayfasında gösterilen zincir üstü veriler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Havuz sayfasında gösterilen zincir üstü veriler</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Kullanıcıların stake etmesi ve ödül talep etmesi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Kullanıcıların stake etmesi ve ödül talep etmesi</p></figcaption></figure>
 
 * Sahip [havuz yönetiminde](https://www.gtokentool.com/mining/info?chainId=56) şunları yapabilir:
   * proje adı, kısa açıklama, web sitesi, Telegram, Twitter ve YouTube bilgilerini değiştirmek; stake sayfası bu bilgileri gösterir;
@@ -68,7 +68,7 @@ Sayfanın altında dağıtım hizmet ücreti gösterilir. Parametreleri onaylad�
   * stake miktarı, ödül bakiyesi gibi zincir üstü bilgileri görmek.
 * Proje bilgileri ve kilit süresi dışında ödül, süre, kota gibi parametreler oluşturmadan sonra değiştirilemez.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Havuz yönetim sayfası</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Havuz yönetim sayfası</p></figcaption></figure>
 
 ## Sıkça sorulan sorular (SSS)
 

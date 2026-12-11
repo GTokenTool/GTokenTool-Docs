@@ -21,19 +21,19 @@ Der Bot läuft im eigenen Browser-Tab und schickt nichts an einen Server; das Ne
 
 Öffne [Market-Cap-Bot](https://www.gtokentool.com/bot/robot?chainId=56), wähle im Netzwerkmenü oben die Chain und klick rechts oben auf „Wallet verbinden“, dann **Injected** (Browser-Erweiterung wie MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. Token-Adresse eintragen und Pool wählen
 
 Unter „1 · Handelsziel“ die Token-Vertragsadresse einfügen; das Panel liest die handelbaren Pools automatisch. Der Node ist standardmäßig der Plattform-Node (mit Mitgliedschaft kostet der gemeinsame Node nichts); beim Pool wählst du „automatisch nach Liquidität“ oder „manuell festlegen“.
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Token-Adresse eintragen, Node und Pool wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Token-Adresse eintragen, Node und Pool wählen</p></figcaption></figure>
 
 ### 3. Strategie wählen und Parameter setzen
 
 Unter „2 · Strategie“ eine Strategie wählen: Buy, Sell, Volumen, Swing-Trading oder Anti-MEV-Volumen. Danach Betragsbereich pro Transaktion, Abstand zwischen den Chargen und Slippage einstellen; unter „Erweitert“ kommen Zielpreis und Wallet-Zuteilung dazu.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Strategie wählen, Betrag, Abstand und Slippage einstellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Strategie wählen, Betrag, Abstand und Slippage einstellen</p></figcaption></figure>
 
 ### 4. Wallets vorbereiten und starten
 
@@ -41,9 +41,9 @@ Unter „3 · Lauf“ auf „Wallets verwalten“ klicken und Lauf-Wallets erzeu
 
 Als Ausführungsart „Sicher“ oder „Schnell“ wählen und die Zahl der Wallets pro Runde setzen. Beim ersten Lauf besser 1 Wallet pro Runde mit kleinem Betrag, die Fills und Fehlergründe im Log prüfen und dann hochskalieren.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Bot-Wallets: Batch-Wallets erzeugen oder importieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Bot-Wallets: Batch-Wallets erzeugen oder importieren</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Ausführungsart und Wallets pro Runde setzen, dann starten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Ausführungsart und Wallets pro Runde setzen, dann starten</p></figcaption></figure>
 
 ### 5. Lauf-Log ansehen und stoppen
 

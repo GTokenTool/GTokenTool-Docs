@@ -20,19 +20,19 @@ Elige primero «Factory V2» y «Moneda (el otro lado del pool)»; después, en 
 
 Los dos campos «Reserva objetivo» son el **total final** del pool, no lo que se añade ahora; el «Actual …» de debajo es la reserva existente en cadena. Al terminar, pulsa «Leer pool y calcular diferencia»: hay que pulsarlo otra vez para que el «Detalle del cálculo» se actualice con el nuevo objetivo.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Elige factory y moneda e indica la reserva total objetivo</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Elige factory y moneda e indica la reserva total objetivo</p></figcaption></figure>
 
 ### 2. Revisa el detalle del cálculo
 
 «Detalle del cálculo» fija la diferencia: dirección del par, reserva actual, reserva objetivo, cuánto hay que añadir, LP estimados y precio (no cambia si la proporción objetivo coincide con la actual). La diferencia sale de `calculateTokenAmount` en cadena y la página también la calcula en local para comparar; si no coinciden, avisa de que lo compruebes y no continúes.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Reserva actual, objetivo y cantidad a añadir</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Reserva actual, objetivo y cantidad a añadir</p></figcaption></figure>
 
 ### 3. Ejecuta la reparación
 
 La tarjeta «Ejecutar» lista primero los saldos de ambos lados y marca en rojo la línea con saldo insuficiente. Pulsa «Ejecutar reparación de liquidez» y se ejecuta por pasos: primero aprueba el token al contrato de reparación; si el otro lado también es un token, el segundo paso aprueba la moneda; por último envía la transacción de reparación. El lado nativo se paga con `msg.value` y no necesita aprobación.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>El saldo insuficiente se marca en rojo para no fallar al pulsar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>El saldo insuficiente se marca en rojo para no fallar al pulsar</p></figcaption></figure>
 
 ## Resultado y avisos
 

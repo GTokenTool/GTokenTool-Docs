@@ -29,7 +29,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.
 
 Controleer rechtsboven of de taal op Chinees staat en of het netwerk **Solana Mainnet** is, en klik op «Connect».
 
-<figure><img src="../../.gitbook/assets/lock-01-create-form.png" alt="Leeg formulier voor vergrendeling maken"><figcaption><p>Vergrendeling maken (niet verbonden / Kosten: 0.02 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Leeg formulier voor vergrendeling maken"><figcaption><p>Vergrendeling maken (niet verbonden / Kosten: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Kies een token of LP
 
@@ -55,7 +55,7 @@ Controleer de regel **Kosten: 0.02 SOL** en verstuur. In je wallet betaal je de 
 
 Open de pagina: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.gtokentool.com/zh-CN/locks/managementLock)
 
-<figure><img src="../../.gitbook/assets/lock-02-manage-form.png" alt="Lege lijst in vergrendelingen beheren"><figcaption><p>Vergrendelingen beheren (wallet verbinden / Kosten: gratis)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-lock-manage.png" alt="Lege lijst in vergrendelingen beheren"><figcaption><p>Vergrendelingen beheren (wallet verbinden / Kosten: gratis)</p></figcaption></figure>
 
 Met een andere wallet zie je dezelfde registraties niet. Bekijken en filteren is **gratis**; de status is meestal vergrendeld, opneembaar of opgenomen.
 

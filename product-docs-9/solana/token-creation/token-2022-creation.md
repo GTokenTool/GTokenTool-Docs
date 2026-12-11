@@ -27,13 +27,13 @@ Brauchst du nur einen gewöhnlichen Token ohne Gebühr, nimm [Token auf Solana i
 
 Klicke auf „Wallet verbinden“, bestätige die Verbindung im Wallet und wähle als Netzwerk **Main** (Mainnet). Der Screenshot zeigt das Testnet – für echte Token bitte **Main** wählen.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Wallet auswählen und mit dem Mainnet verbinden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Wallet auswählen und mit dem Mainnet verbinden</p></figcaption></figure>
 
 ### 2. Modus wählen, Token-Daten und Gebühren eintragen
 
 Wähle unter „Token-Modus“ zuerst „Gebührentoken“ und fülle dann die Basisdaten aus:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
 
 **Token-Name**: der vollständige Name (z. B. GTOKENTOOL); Englisch, Chinesisch oder gemischt, maximal 32 Zeichen.
 
@@ -51,7 +51,7 @@ Wähle unter „Token-Modus“ zuerst „Gebührentoken“ und fülle dann die B
 
 Danach die Gebühreneinstellungen:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Transfergebühr einstellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Transfergebühr einstellen</p></figcaption></figure>
 
 **Transfergebühr**: der Anteil, der bei jeder Transaktion oder Übertragung einbehalten wird, in Prozent.
 
@@ -65,7 +65,7 @@ Danach die Gebühreneinstellungen:
 
 Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzufügen`“ ein und fülle die gewünschten Felder aus.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Kontaktdaten hinzufügen</p></figcaption></figure>
 
 **Website**: Link zur Projektseite.
 
@@ -81,7 +81,7 @@ Wenn du Social Links des Projekts zeigen willst, schalte „`Kontaktdaten hinzuf
 Wenn dir die folgenden Funktionen nichts sagen, lass sie auf den Standardwerten und ändere nichts.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Erweiterte Einstellungen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Erweiterte Einstellungen</p></figcaption></figure>
 
 **Rechte-Delegation**: überträgt die Token-Rechte an eine andere Adresse, die dann beliebig viele Token verbrennen oder übertragen kann.
 
@@ -93,7 +93,7 @@ Wenn dir die folgenden Funktionen nichts sagen, lass sie auf den Standardwerten 
 
 **Vanity-Contract**: Wenn dir das Aussehen der Contract-Adresse wichtig ist, generiere zuerst mit der Vanity-Funktion eine Adresse und erstelle den Token damit.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Vanity-Contract generieren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Vanity-Contract generieren</p></figcaption></figure>
 
 **Berechtigungen**: Hier entscheidest du, ob du beim Erstellen auf folgende Rechte verzichtest:
 
@@ -101,7 +101,7 @@ Wenn dir die folgenden Funktionen nichts sagen, lass sie auf den Standardwerten 
 * **Freeze-Recht aufgeben**: Danach kannst du Token in Holder-Wallets nicht mehr einfrieren.
 * **Mint-Recht aufgeben**: Danach können keine neuen Token mehr geprägt werden, das Gesamtangebot ist fix. Der Verzicht wirkt auf Investoren meist beruhigend.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Berechtigungen einstellen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Berechtigungen einstellen</p></figcaption></figure>
 
 ### 6. Auf „Bestätigen“ klicken und den Token erstellen
 

@@ -23,7 +23,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/relayTransfer
 
 Voor de betaalwallet kies je "Wallet" of "Privésleutel". Na het verbinden of importeren kun je op "Vernieuwen" klikken.
 
-<figure><img src="../../.gitbook/assets/07-relay-source.png" alt="Betaalbron"><figcaption><p>Betaalbron: wallet of privésleutel; rechts de route</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-source.png" alt="Betaalbron"><figcaption><p>Betaalbron: wallet of privésleutel; rechts de route</p></figcaption></figure>
 
 ### 2. Vul het bedrag, het aantal stappen en het eindadres in
 
@@ -33,13 +33,13 @@ Voor de betaalwallet kies je "Wallet" of "Privésleutel". Na het verbinden of im
 
 Daaronder zie je de geschatte GAS-kosten, de geschatte servicekosten en het geschatte bedrag dat aankomt. Zorg dat er genoeg aankomt (een te klein bedrag kan tot een mislukking leiden).
 
-<figure><img src="../../.gitbook/assets/07-relay-params.png" alt="Transactieparameters"><figcaption><p>Bedrag, eindwallet en aantal stappen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-params.png" alt="Transactieparameters"><figcaption><p>Bedrag, eindwallet en aantal stappen</p></figcaption></figure>
 
 ### 3. Jito-tip en terugdraaien instellen (optioneel)
 
 Voor de tip kies je standaard 0.0001, snel 0.0003, extra snel 0.0008 of een eigen bedrag. "Transactie terugdraaien" staat standaard uit; zet je het aan, dan betaal je bij een mislukking geen GAS, maar wel een hogere Jito-bundeltip (volgens de pagina in de praktijk ongeveer 0.0008 SOL of meer). Meestal is het beter om dit uit te laten.
 
-<figure><img src="../../.gitbook/assets/07-relay-tip.png" alt="Geavanceerde instellingen"><figcaption><p>Transactie terugdraaien en Jito-tip</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-tip.png" alt="Geavanceerde instellingen"><figcaption><p>Transactie terugdraaien en Jito-tip</p></figcaption></figure>
 
 ### 4. Genereer de tussenwallets en sla de herstelzin op
 
@@ -49,15 +49,15 @@ Klik op "Tussenwallets genereren". De tool bouwt de route **lokaal** op.
 Download of bewaar de herstelzin van de tussenwallets meteen offline. Een herstelzin is gelijk aan een privésleutel. Ga je door zonder op te slaan en raakt de transactie onderbroken, dan kan je geld op een tussenadres blijven steken en is het lastig terug te halen. Met "Heb je al een herstelzin? Taak hervatten" kun je na een onderbreking verdergaan.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/07-relay-generate.png" alt="Tussenwallets genereren"><figcaption><p>Tussenwallets genereren; met "Taak hervatten" ga je verder na een onderbreking</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-generate.png" alt="Tussenwallets genereren"><figcaption><p>Tussenwallets genereren; met "Taak hervatten" ga je verder na een onderbreking</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/07-relay-transfer-restore-modal.png" alt="Onderbroken taak hervatten"><figcaption><p>Een onderbroken taak hervatten: plak de 12 of 24 woorden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-restore-modal.png" alt="Onderbroken taak hervatten"><figcaption><p>Een onderbroken taak hervatten: plak de 12 of 24 woorden</p></figcaption></figure>
 
 ### 5. Controleer de route en start de transactie
 
 De route ziet er zo uit: start → N tussenadressen → eindpunt. Controleer nogmaals dat je de herstelzin hebt opgeslagen en dat het ontvangstadres klopt, start de transactie en onderteken in je wallet. De kostenregel: **0.0001 SOL per adres**.
 
-<figure><img src="../../.gitbook/assets/07-relay-path.png" alt="Route en geschatte kosten"><figcaption><p>Route en geschatte kosten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-relay-path.png" alt="Route en geschatte kosten"><figcaption><p>Route en geschatte kosten</p></figcaption></figure>
 
 {% hint style="info" %}
 Deze tool werkt lokaal. Bewaar de herstelzin van de tussenwallets offline; het platform bewaart hem niet voor je.

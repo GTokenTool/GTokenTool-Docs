@@ -26,13 +26,13 @@ Bovenin kies je de werkmodus:
 * **Met wallet**: gebruik de verbonden wallet; elke stap onderteken je één keer;
 * **Met privésleutel**: importeer privésleutels of herstelzinnen en onderteken lokaal; handig om met meerdere wallets in bulk uit de pool te halen.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-open-2026-12.png" alt="Liquiditeit verwijderen"><figcaption><p>De pagina om liquiditeit te verwijderen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-open.png" alt="Liquiditeit verwijderen"><figcaption><p>De pagina om liquiditeit te verwijderen</p></figcaption></figure>
 
 ### 2. De LP-positie vinden en kiezen
 
 Klik na het verbinden of importeren op «Vernieuwen»; onder «Mijn liquiditeit» staan de pools van het adres met LP-saldo, LP-aandeel en waarde. Controleer de pool en klik op «Kiezen».
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-list-2026-12.png" alt="LP-positie"><figcaption><p>Rood kader: kies de LP-positie die je wilt verwijderen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="LP-positie"><figcaption><p>Rood kader: kies de LP-positie die je wilt verwijderen</p></figcaption></figure>
 
 ### 3. Het percentage instellen
 

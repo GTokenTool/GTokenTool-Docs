@@ -32,13 +32,13 @@ Ouvrez la page de gestion des autorités : [https://sol.gtokentool.com/zh-CN/Tok
 
 Connectez le portefeuille, puis sélectionnez le nœud **Main** (mainnet).
 
-<figure><img src="../../.gitbook/assets/image (504).png" alt=""><figcaption><p>Connecter le portefeuille et choisir le mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-connect.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le mainnet</p></figcaption></figure>
 
 ### 2. Saisir l’adresse du token et charger les données
 
 Saisissez l’adresse dans « Adresse du token » et lancez le chargement. La page affiche les informations du token (nom, standard, offre totale) ; la zone « Contrôle des autorités » liste les trois options : renoncer à l’autorité de gel, renoncer à l’autorité de mint et renoncer à l’autorité de mise à jour.
 
-<figure><img src="../../.gitbook/assets/image (505).png" alt=""><figcaption><p>Saisir les informations du token et charger</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-loaded.png" alt=""><figcaption><p>Saisir les informations du token et charger</p></figcaption></figure>
 
 ### 3. Déterminer si vous détenez l’autorité
 
@@ -48,7 +48,7 @@ Si une autorité apparaît sous forme d’interrupteur actionnable, le portefeui
 
 Si une autorité affiche « Déjà abandonnée », le portefeuille connecté ne la détient pas et aucune action n’est possible. Vous ne pouvez agir que sur les autorités que vous détenez.
 
-<figure><img src="../../.gitbook/assets/image (509).png" alt=""><figcaption><p>Rendu d’une autorité déjà abandonnée</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-auth-revoked.png" alt=""><figcaption><p>Rendu d’une autorité déjà abandonnée</p></figcaption></figure>
 
 ### 4. Choisir l’autorité à abandonner et confirmer
 

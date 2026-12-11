@@ -26,7 +26,7 @@ Token verwalten: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui
 
 Prüfe oben rechts „Mainnet“ und klicke auf „Wallet verbinden“; am besten mit Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token suchen oder auswählen
 
@@ -38,7 +38,7 @@ Gib unter „Token suchen“ die Token-Adresse ein und klicke auf „Suchen“, 
 
 Klicke oben auf den Tab „Token verbrennen“ und trage unter „Betrag“ die Menge ein, die vernichtet werden soll.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Token-Verwaltung"><figcaption><p>Token-Verwaltung: Aktionsbereich des jeweiligen Tabs</p></figcaption></figure>
 
 ### 4. Auf „Verbrennen“ klicken und in der Wallet bestätigen
 

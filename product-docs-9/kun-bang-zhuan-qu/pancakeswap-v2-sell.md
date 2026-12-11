@@ -23,13 +23,13 @@ Passt zu Token, die zu PancakeSwap V2 migriert sind oder ohnehin in einem V2-Poo
 
 Diese Seite braucht keine Wallet-Verbindung: Die Wallets kommen per Import oder Erzeugung dazu.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>Seite für den Ein-Klick-Verkauf: oben rechts BNB Chain prüfen</p></figcaption></figure>
 
 ### 2. Token-Adresse eintragen und SWAP(V2) wählen
 
 Trage die Contract-Adresse des Tokens ein, prüfe Name, Kürzel und Dezimalstellen darunter und klicke dann unter „DEX-Auswahl“ auf **SWAP(V2)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) wählen, Token-Adresse und Pool-Währung eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>SWAP(V2) wählen, Token-Adresse und Pool-Währung eintragen</p></figcaption></figure>
 
 ### 3. Pool-Währung wählen
 
@@ -50,7 +50,7 @@ Klicke auf „Wallet erzeugen“ oder „Wallet importieren“:
 
 Jedes Wallet behält mindestens 0,001 BNB für Gas.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-02.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder neue Wallets erzeugen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-02.png" alt=""><figcaption><p>Wallet-Verwaltung: Schlüssel importieren oder neue Wallets erzeugen</p></figcaption></figure>
 
 ### 6. Verkaufsmenge Zeile für Zeile eintragen
 
@@ -60,7 +60,7 @@ In der Spalte „Verkaufsmenge (Kürzel)“ trägst du die Menge je Wallet ein:
 * alles verkaufen: „Max“ in der Zeile klicken;
 * jede Zeile muss gefüllt sein, leere Zeilen werden gemeldet.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-03.png" alt=""><figcaption><p>Drei Wallets mit eigener Verkaufsmenge, Servicegebühr gestaffelt summiert</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Drei Wallets mit eigener Verkaufsmenge, Servicegebühr gestaffelt summiert</p></figcaption></figure>
 
 ### 7. „Ein-Klick-Verkauf“ klicken
 
@@ -68,7 +68,7 @@ Danach läuft **Kurse holen → Nonces holen → Paket simulieren → lokal sign
 
 Bei Erfolg steht **Auf der Chain**, darunter Freigabe, Verkauf und die Servicegebühr von Wallet 1 – der Hash lässt sich über „Block-Explorer“ öffnen.
 
-<figure><img src="../.gitbook/assets/kunbang-v2-sell-04.png" alt=""><figcaption><p>Verkauft: Freigaben, Verkäufe und Servicegebühr sind im Block</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Verkauft: Freigaben, Verkäufe und Servicegebühr sind im Block</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

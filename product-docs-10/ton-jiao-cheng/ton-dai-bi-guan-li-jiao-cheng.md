@@ -21,7 +21,7 @@ Sayfayı açın: [https://ton.gtokentool.com/management](https://ton.gtokentool.
 
 Sağ üstteki "Cüzdanı bağla"ya tıklayın, Tonkeeper’ı seçip onaylayın. Bağlantıdan sonra sayfa, cüzdanın elinde tuttuğu veya yönettiği Jetton’ları listeler.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Token yönetimi listesi"><figcaption><p>Token yönetimi: listeleme, arama ve token açma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Token yönetimi listesi"><figcaption><p>Token yönetimi: listeleme, arama ve token açma</p></figcaption></figure>
 
 ### 2. Tokenı bulun
 
@@ -32,7 +32,7 @@ Sağ üstteki "Cüzdanı bağla"ya tıklayın, Tonkeeper’ı seçip onaylayın.
 
 Token detay sayfasında token adı, kısaltma, toplam arz, holder adresi sayısı, ondalık, yönetici adresi ve meta veri durumu gösterilir. Yönetici ayrıca "Ek basım", "Tokenı düzenle" ve "Sahiplikten vazgeç" girişlerini görür; sağdaki "Cüzdanım" bölümünden doğrudan transfer yapabilirsiniz.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Token detay sayfası"><figcaption><p>Kırmızı kutu: ek basım, tokenı düzenle, sahiplikten vazgeç</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Token detay sayfası"><figcaption><p>Kırmızı kutu: ek basım, tokenı düzenle, sahiplikten vazgeç</p></figcaption></figure>
 
 ### 4. Transfer
 

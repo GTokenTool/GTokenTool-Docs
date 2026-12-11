@@ -26,7 +26,7 @@ description: "حرق عملة على سلسلة Sui: إتلاف العملات �
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة»، ويُفضّل استخدام Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. ابحث عن العملة أو اخترها
 
@@ -38,7 +38,7 @@ description: "حرق عملة على سلسلة Sui: إتلاف العملات �
 
 اضغط تبويب «حرق عملة» أعلى الصفحة، وأدخل في «المبلغ» كمية العملات المراد إتلافها.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-action.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="عمليات إدارة العملة"><figcaption><p>إدارة العملة: منطقة العمل الخاصة بالتبويب</p></figcaption></figure>
 
 ### 4. اضغط «حرق» وأكد في المحفظة
 

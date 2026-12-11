@@ -32,7 +32,7 @@ description: "روبوت القيمة السوقية (الإصدار القدي�
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>اختيار السلسلة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>اختيار السلسلة</p></figcaption></figure>
 
 ### 2. الإعداد الأساسي
 
@@ -60,7 +60,7 @@ description: "روبوت القيمة السوقية (الإصدار القدي�
 
 وإذا استخدمت تداول المحافظ في الوقت نفسه، فاضغط أولًا «`تفويض`» ثم اضغط «`شراء بنقرة`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>ضبط معاملات نمط الرفع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>ضبط معاملات نمط الرفع</p></figcaption></figure>
 
 #### نمط الضغط:
 
@@ -74,7 +74,7 @@ description: "روبوت القيمة السوقية (الإصدار القدي�
 
 وإذا استخدمت تداول المحافظ في الوقت نفسه، فاضغط أولًا «`تفويض`» ثم اضغط «`بيع بنقرة`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>ضبط معاملات نمط الضغط</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>ضبط معاملات نمط الضغط</p></figcaption></figure>
 
 #### نمط صناعة حجم التداول:
 
@@ -89,7 +89,7 @@ description: "روبوت القيمة السوقية (الإصدار القدي�
 * **طريقة استخدام المحافظ:** بالتسلسل أو عشوائيًا
 * **gasLimit**_**gasPrice**_**تداول المحافظ في الوقت نفسه:** شراء وبيع من عدة محافظ في الوقت نفسه (<mark style="color:purple;">غير مدعوم في نمط صناعة حجم التداول</mark>)، ويمكن ضبط عدد التنفيذات (الافتراضي مرة واحدة)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>ضبط معاملات نمط صناعة حجم التداول</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>ضبط معاملات نمط صناعة حجم التداول</p></figcaption></figure>
 
 #### نمط البيع والشراء على التقلبات:
 
@@ -103,7 +103,7 @@ description: "روبوت القيمة السوقية (الإصدار القدي�
 * **طريقة استخدام المحافظ:** بالتسلسل أو عشوائيًا
 * **gasLimit**_**gasPrice**_**تداول المحافظ في الوقت نفسه:** شراء وبيع من عدة محافظ في الوقت نفسه (<mark style="color:purple;">غير مدعوم في نمط البيع والشراء على التقلبات</mark>)، ويمكن ضبط عدد التنفيذات (الافتراضي مرة واحدة)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>ضبط معاملات نمط البيع والشراء على التقلبات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>ضبط معاملات نمط البيع والشراء على التقلبات</p></figcaption></figure>
 
 ### 4. استورد المحافظ
 

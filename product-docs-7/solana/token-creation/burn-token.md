@@ -22,7 +22,7 @@ description: "أحرق كمية محددة من العملات من محفظتك
 
 اضغط ربط المحفظة في أعلى اليمين، واختر محفظة Phantom، ثم اختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند التنفيذ الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/image (522).png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-burn-connect.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
 
 ### 2. أدخل العملة المراد حرقها
 

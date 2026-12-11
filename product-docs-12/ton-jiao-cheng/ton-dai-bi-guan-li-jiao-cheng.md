@@ -21,7 +21,7 @@ Open de pagina: [https://ton.gtokentool.com/management](https://ton.gtokentool.c
 
 Klik rechtsboven op «Wallet verbinden», kies Tonkeeper en bevestig. Daarna zie je de Jetton-tokens die je wallet houdt of beheert.
 
-<figure><img src="../.gitbook/assets/ton-manage-list-2026-12.png" alt="Tokenbeheer"><figcaption><p>Tokenbeheer: lijst, zoeken en een token openen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Tokenbeheer"><figcaption><p>Tokenbeheer: lijst, zoeken en een token openen</p></figcaption></figure>
 
 ### 2. Het token vinden
 
@@ -32,7 +32,7 @@ Klik rechtsboven op «Wallet verbinden», kies Tonkeeper en bevestig. Daarna zie
 
 De detailpagina toont de naam, afkorting, totale voorraad, het aantal houders, de decimalen, het beheerdersadres en de status van de metadata. Als beheerder zie je ook «Extra minten», «Token bewerken» en «Afstand doen»; rechts kun je via «Mijn wallet» direct versturen.
 
-<figure><img src="../.gitbook/assets/ton-manage-token-2026-12.png" alt="Tokendetailpagina"><figcaption><p>Rood kader: extra minten, token bewerken, afstand doen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Tokendetailpagina"><figcaption><p>Rood kader: extra minten, token bewerken, afstand doen</p></figcaption></figure>
 
 ### 4. Versturen
 

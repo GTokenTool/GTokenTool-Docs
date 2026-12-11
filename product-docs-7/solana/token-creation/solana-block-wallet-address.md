@@ -22,7 +22,7 @@ description: "استخدم صلاحية التجميد في العملة لتج�
 
 اربط المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة.
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>اربط المحفظة واختر الشبكة</p></figcaption></figure>
 
 ### 2. اختر طريقة العملية: تجميد أو فك تجميد واحد
 
@@ -30,13 +30,13 @@ description: "استخدم صلاحية التجميد في العملة لتج�
 
 في العملية الفردية اضغط «تجميد / فك التجميد». وتُستخدم لتجميد أو فك تجميد محفظة حائز أو حساب عملة واحد. والحساب المجمّد لا يمكنه استقبال هذه العملة ولا تحويلها.
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>تجميد حساب واحد</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>تجميد حساب واحد</p></figcaption></figure>
 
 ### 3. أدخل العناوين ونفّذ «التجميد» أو «فك التجميد»
 
 أولًا أدخل عنوان العملة في «عنوان العملة». وبعد التحميل يعرض «ملخص العملية» على اليمين عنوان صلاحية التجميد، وما إذا كانت المحفظة الحالية تحمل الصلاحية (ولا يمكن المتابعة إلا عند ظهور «المحفظة الحالية تحمل الصلاحية»).
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>أدخل عنوان العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>أدخل عنوان العملة</p></figcaption></figure>
 
 ثم أكمل الخطوات التالية في «عنوان العملية»:
 
@@ -46,33 +46,33 @@ description: "استخدم صلاحية التجميد في العملة لتج�
 
 بعد التعبئة يعرض ملخص العملية على اليمين رمز العملة المختصر، وكمية العملة لدى العنوان المستهدف، وحالة التجميد. وبعد التحقق اضغط الزر على اليمين وأكّد المعاملة في المحفظة.
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>اختر نوع العنوان وأدخل العنوان واختر الإجراء</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>اختر نوع العنوان وأدخل العنوان واختر الإجراء</p></figcaption></figure>
 
 ### 4. التجميد أو فك التجميد الجماعي
 
 إذا احتجت إلى معالجة عدة عناوين في وقت واحد، اضغط «تجميد / فك التجميد الجماعي». فتقوم بتصفية عناوين الحائزين أولًا، ثم تنفّذ التجميد أو فك التجميد على الحسابات المحددة دفعة واحدة.
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>التجميد الجماعي</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>التجميد الجماعي</p></figcaption></figure>
 
 **① أدخل عنوان العملة**: كما في العملية الفردية، ابدأ بإدخال عنوان العملة.
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>أدخل عنوان العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>أدخل عنوان العملة</p></figcaption></figure>
 
 **② اختر نوع العنوان والإجراء**: يمكن اختيار «عنوان محفظة الحائز» أو «عنوان حساب الحائز» كنوع العنوان، و«تجميد» أو «فك التجميد» كإجراء.
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>اختر نوع العنوان والإجراء</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>اختر نوع العنوان والإجراء</p></figcaption></figure>
 
 **③ اضبط شروط التصفية (اختياري)**: يمكن إدخال «قيمة الحيازة» (≥ كم SOL) و«رصيد العملة» (≥ كم). وتُحوَّل قيمة الحيازة إلى كمية عملة وفق السعر الحالي؛ وإذا ملأت الشرطين معًا، فسيُحتفظ بكل عنوان يستوفي أيًا منهما.
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>قيمة الحيازة ورصيد العملة اختياريان</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>قيمة الحيازة ورصيد العملة اختياريان</p></figcaption></figure>
 
 **④ املأ القائمة البيضاء (اختياري)**: عنوان محفظة واحد في كل سطر. ولا تُجمَّد العناوين الموجودة في القائمة البيضاء.
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>القائمة البيضاء (الاستثناءات)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>القائمة البيضاء (الاستثناءات)</p></figcaption></figure>
 
 **⑤ أنشئ قائمة التجميد**: اضغط «استعلام عن عناوين محافظ الحائزين»، فتُدرج العناوين المطابقة في «القائمة السوداء» ويُعرض عددها. راجع القائمة بندًا بندًا، ثم أرسل العملية الجماعية وأكّد المعاملة في المحفظة.
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>استعلم عن عناوين محافظ الحائزين لإنشاء قائمة التجميد</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>استعلم عن عناوين محافظ الحائزين لإنشاء قائمة التجميد</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

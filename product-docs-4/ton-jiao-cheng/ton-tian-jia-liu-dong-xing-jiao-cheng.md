@@ -21,13 +21,13 @@ La comisión de plataforma es de **2 TON por operación de monedero**, más gas;
 
 Abre [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add).
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Añadir liquidez"><figcaption><p>Página de añadir liquidez</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Añadir liquidez"><figcaption><p>Página de añadir liquidez</p></figcaption></figure>
 
 ### 2. Elige el par
 
 En «Elegir par» confirma el token base y el de cotización y selecciona el pool de STON.fi correspondiente.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Elegir par"><figcaption><p>Recuadro: confirma el par TON / USD₮ u otro</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Elegir par"><figcaption><p>Recuadro: confirma el par TON / USD₮ u otro</p></figcaption></figure>
 
 ### 3. Configura las cantidades
 
@@ -38,19 +38,19 @@ En «Cantidad a aportar» rellena uno de los lados:
 
 Tras aportar recibes LP tokens según tu participación.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Cantidades"><figcaption><p>Recuadro: indica la cantidad en TON o en USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Cantidades"><figcaption><p>Recuadro: indica la cantidad en TON o en USD₮</p></figcaption></figure>
 
 ### 4. Revisa la vista previa
 
 La «Vista previa» de la derecha muestra las cantidades aportadas, los LP estimados, la participación tras aportar, el slippage, la comisión y el gas.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Vista previa"><figcaption><p>Cantidades, LP estimados, slippage y comisión</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Vista previa"><figcaption><p>Cantidades, LP estimados, slippage y comisión</p></figcaption></figure>
 
 ### 5. Añade liquidez
 
 Pulsa «Añadir liquidez» y confirma en el monedero. Cuando se confirme, los LP entran en tu monedero y las reservas del pool aumentan en ambos lados.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Botón de añadir"><figcaption><p>Recuadro: conecta y pulsa «Añadir liquidez»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Botón de añadir"><figcaption><p>Recuadro: conecta y pulsa «Añadir liquidez»</p></figcaption></figure>
 
 ## Resultado y avisos
 

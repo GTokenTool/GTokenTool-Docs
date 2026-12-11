@@ -22,15 +22,15 @@ Los dividendos vienen de transacciones reales; el volumen determina cuánto se r
 
 Abre [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), elige la red, pulsa «Conectar monedero» y selecciona **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige dividendos para tenedores y rellena los datos básicos
 
 En «Seleccionar tipo de token» pulsa **Dividendos para tenedores** y rellena nombre, símbolo, decimales, suministro total y la dirección del monedero de marketing.
 
-<figure><img src="../.gitbook/assets/holder-form1-2026-12.png" alt=""><figcaption><p>Elige dividendos para tenedores y rellena los datos básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form1-2026-12.png" alt=""><figcaption><p>Elige dividendos para tenedores y rellena los datos básicos</p></figcaption></figure>
 
 ### 3. Rellena el par y los ajustes de dividendos
 
@@ -38,13 +38,13 @@ En «Par de trading y dividendos» elige exchange/ruta, moneda del pool base y m
 
 En «Opciones de funciones» abre «Ajustes de comisión de compra/venta» y configura el impuesto de compra/venta y la proporción de dividendos; el umbral y otros detalles se rellenan en los ajustes desplegados. En los tokens de dividendos, una vez activadas las comisiones, el impuesto de dividendos de compra y de venta no pueden ser ambos 0, o no se generarían dividendos.
 
-<figure><img src="../.gitbook/assets/holder-form2-2026-12.png" alt=""><figcaption><p>Elige la moneda de dividendos y configura las comisiones</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-form2-2026-12.png" alt=""><figcaption><p>Elige la moneda de dividendos y configura las comisiones</p></figcaption></figure>
 
 ### 4. Revisa las tarifas y despliega
 
 Comprueba que la tarifa de plataforma es **0,05 BNB** y que la comisión de red se calcula aparte. Pulsa «Crear token», revisa red, tarifa y gas, confirma y espera.
 
-<figure><img src="../.gitbook/assets/holder-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-holder-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 5. Después del despliegue
 

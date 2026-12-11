@@ -28,7 +28,7 @@ Chrome 웹 스토어에서 `Sui Wallet` 또는 `Slush`를 검색해 공식 버�
 
 설치 후 브라우저 오른쪽 위 확장 프로그램 바에서 지갑을 엽니다.
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Slush 지갑 환영 페이지"><figcaption><p>Slush(구 Sui Wallet) 환영 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Slush 지갑 환영 페이지"><figcaption><p>Slush(구 Sui Wallet) 환영 페이지</p></figcaption></figure>
 
 ### 2. 계정 생성 또는 가져오기
 
@@ -39,7 +39,7 @@ Chrome 웹 스토어에서 `Sui Wallet` 또는 `Slush`를 검색해 공식 버�
 * **Private key**: 개인키로 기존 계정 가져오기
 * **Ledger**: 하드웨어 지갑 연결
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="계정 생성 방식 선택"><figcaption><p>계정 생성 방식: 소셜 로그인 / 12단어 / 개인키 / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="계정 생성 방식 선택"><figcaption><p>계정 생성 방식: 소셜 로그인 / 12단어 / 개인키 / Ledger</p></figcaption></figure>
 
 ### 3. 니모닉 백업 및 비밀번호 설정
 
@@ -73,9 +73,9 @@ Chrome 웹 스토어에서 `Sui Wallet` 또는 `Slush`를 검색해 공식 버�
 * 모바일 계정 생성 흐름은 확장과 같습니다. 'Passphrase'로 12단어 계정을 만들거나 가져오고(소셜 로그인/개인키 가져오기도 가능) 니모닉을 저장하고 비밀번호를 설정합니다.
 * 개발자는 'Profile → Network'에서 메인넷/테스트넷/개발넷을 전환하고 테스트 SUI는 Sui 공식 수도꼭지 [https://faucet.sui.io/](https://faucet.sui.io/)에서 받습니다.
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Slush 모바일 환영 페이지"><figcaption><p>Slush 모바일: 환영 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Slush 모바일 환영 페이지"><figcaption><p>Slush 모바일: 환영 페이지</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush 모바일 계정 생성"><figcaption><p>Slush 모바일: 계정 생성 방식 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Slush 모바일 계정 생성"><figcaption><p>Slush 모바일: 계정 생성 방식 선택</p></figcaption></figure>
 
 ## 결과와 주의사항
 

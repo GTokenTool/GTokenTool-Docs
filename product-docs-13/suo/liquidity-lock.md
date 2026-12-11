@@ -28,9 +28,9 @@ description: "DEX की लिक्विडिटी पर्ची (LP ट�
 
 अगर आप टोकन कंसोल के लिक्विडिटी एंट्री से आए हैं, तो पेज मौजूदा पूल का LP टोकन पता अपने आप भर देगा और आप सीधे तीसरे चरण पर जा सकते हैं।
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी चुनें और LP टोकन पता निकालें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी चुनें और LP टोकन पता निकालें</p></figcaption></figure>
 
 ### 2. LP टोकन पता निकालें
 
@@ -46,7 +46,7 @@ description: "DEX की लिक्विडिटी पर्ची (LP ट�
 * **अनलॉक समय**: भविष्य का समय होना चाहिए।
 * **लॉक का नाम**: कॉन्ट्रैक्ट में लिखा जाता है, ख़ाली छोड़ सकते हैं; जैसे «लिक्विडिटी 2 साल के लिए लॉक»।
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी चुनें, LP पता निकालें और लॉक के पैरामीटर भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी चुनें, LP पता निकालें और लॉक के पैरामीटर भरें</p></figcaption></figure>
 
 ### 4. सबमिट करें
 
@@ -54,7 +54,7 @@ description: "DEX की लिक्विडिटी पर्ची (LP ट�
 
 `लिक्विडिटी लॉक पक्का करें` पर क्लिक करें और वॉलेट में अप्रूवल तथा लॉक के ट्रांज़ैक्शन पूरे करें। सफल होने पर [मेरे लॉक रिकॉर्ड](https://www.gtokentool.com/lockrecords?chainId=56) में यह LP लॉक दिख जाता है।
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>सब जाँचने के बाद «सबमिट करें» पर क्लिक करें और वॉलेट में अप्रूवल तथा लॉक पूरा करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>सब जाँचने के बाद «सबमिट करें» पर क्लिक करें और वॉलेट में अप्रूवल तथा लॉक पूरा करें</p></figcaption></figure>
 
 ## नतीजे और ज़रूरी बातें
 
@@ -63,7 +63,7 @@ description: "DEX की लिक्विडिटी पर्ची (LP ट�
 * अवधि पूरी होने से पहले `लॉक की अवधि बढ़ाएँ` या `लॉक मात्रा बढ़ाएँ` कर सकते हैं; कॉन्ट्रैक्ट लॉक मात्रा घटाने को समर्थन नहीं देता।
 * लॉक से ट्रेडिंग पर असर नहीं पड़ता, यूज़र सामान्य रूप से खरीद-बिक्री कर सकते हैं; बस पूल की लिक्विडिटी अनलॉक से पहले नहीं निकाली जा सकती।
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>बनाने के बाद «मेरे लॉक रिकॉर्ड» में देखा जा सकता है</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>बनाने के बाद «मेरे लॉक रिकॉर्ड» में देखा जा सकता है</p></figcaption></figure>
 
 ## अक्सर पूछे जाने वाले प्रश्न
 

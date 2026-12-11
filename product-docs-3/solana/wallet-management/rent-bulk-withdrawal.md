@@ -31,7 +31,7 @@ Buka: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](http
 
 Pastikan sudah berada di tab "Impor dompet massal"; judul tetap "Tutup akun - pulihkan Solana", subteks menjelaskan penutupan akun idle massal dan pengambilan rent.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Formulir tarik rent massal"><figcaption><p>Impor dompet massal: biaya layanan, impor dompet, dan tutup semua akun</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Formulir tarik rent massal"><figcaption><p>Impor dompet massal: biaya layanan, impor dompet, dan tutup semua akun</p></figcaption></figure>
 
 Anda juga bisa beralih tab dari halaman [tarik rent](rent-withdrawal.md).
 
@@ -39,7 +39,7 @@ Anda juga bisa beralih tab dari halaman [tarik rent](rent-withdrawal.md).
 
 Klik "Impor dompet", pilih "Asisten dompet lokal" atau "Impor dompet manual". Saat impor manual, tempel private key per baris atau unggah file; sistem menghapus duplikat; bisa mencentang "Simpan juga ke asisten dompet lokal".
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Popup impor massal"><figcaption><p>Popup impor dompet (satu private key per baris)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Popup impor massal"><figcaption><p>Popup impor dompet (satu private key per baris)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Private key hanya ditandatangani lokal. Setelah memakai fitur yang melibatkan private key, disarankan segera mengganti dompet; jangan mengabaikan keamanan karena repot.
@@ -61,7 +61,7 @@ Nyalakan "Bayar gas pihak ketiga (disarankan)", gunakan dompet bersaldo cukup un
 
 Periksa ringkasan (jumlah semua akun, SOL yang bisa diambil, jumlah terpilih, dll.), klik "Pulihkan", dan selesaikan tanda tangan. Setelah selesai, klik "Muat ulang dompet" untuk memeriksa status.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Daftar dompet massal"><figcaption><p>Daftar dompet: alamat, jumlah akun, SOL yang bisa diambil, dan status</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Daftar dompet massal"><figcaption><p>Daftar dompet: alamat, jumlah akun, SOL yang bisa diambil, dan status</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Menutup akun tidak kosong akan membakar token/NFT dan tidak dapat dibatalkan.

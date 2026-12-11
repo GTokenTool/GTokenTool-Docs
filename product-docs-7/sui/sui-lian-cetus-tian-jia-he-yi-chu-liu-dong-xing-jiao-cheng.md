@@ -26,13 +26,13 @@ description: "إضافة السيولة وسحبها على Cetus في سلسل�
 
 أدخل عنوان العملة المحدد واضغط «جميع المجمعات»:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 يمكنك العثور على معلومات المجمع المُنشأ، فاضغط عليه للدخول إلى صفحة تفاصيل المجمع:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ description: "إضافة السيولة وسحبها على Cetus في سلسل�
 
 يكفي عادةً استخدام الانزلاق السعري الافتراضي. اختر كمية السيولة المراد إضافتها، واضغط إضافة سيولة، ثم أكد المعاملة في المحفظة التي تظهر لتكتمل الإضافة.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 

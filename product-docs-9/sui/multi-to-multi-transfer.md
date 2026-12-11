@@ -27,7 +27,7 @@ Viele-zu-viele-Transfer: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransf
 
 Prüfe oben rechts „Mainnet“; du kannst auch rechts unter „Dieses Modul“ hierher wechseln. Die Seite führt in drei Schritten: „Vorbereiten → Bestätigen → Batch senden“.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Oben rechts Wallet verbinden"><figcaption><p>Oben rechts Mainnet prüfen und auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token und Betragsmodus wählen
 
@@ -42,9 +42,9 @@ Prüfe oben rechts „Mainnet“; du kannst auch rechts unter „Dieses Modul“
 * **Sende-Wallets (private Schlüssel)**: pro Zeile einen Schlüssel einfügen oder eine Datei hochladen; nur Ed25519-Sui-Schlüssel;
 * **Empfängeradressen**: pro Zeile eine Adresse oder eine Datei hochladen; Duplikate werden automatisch entfernt.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Viele-zu-viele-Einstellungen"><figcaption><p>Betragsmodus, Sende-Wallets und Empfängeradressen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Viele-zu-viele-Einstellungen"><figcaption><p>Betragsmodus, Sende-Wallets und Empfängeradressen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Mengen und Senden"><figcaption><p>Menge pro Empfängeradresse, Guthabenabfrage und Zuordnung</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Mengen und Senden"><figcaption><p>Menge pro Empfängeradresse, Guthabenabfrage und Zuordnung</p></figcaption></figure>
 
 ### 4. Menge pro Empfängeradresse festlegen
 

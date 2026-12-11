@@ -25,11 +25,11 @@ L’outil de staking minier de GTokenTool déploie un pool en un clic : il suffi
 
 Ouvrez [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), connectez le portefeuille et choisissez le réseau. Les frais de déploiement s’affichent selon le réseau courant.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Saisie des paramètres de minage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Saisie des paramètres de minage</p></figcaption></figure>
 
 ### 2. Renseignez les paramètres de minage
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Saisie du token de staking, du token de récompense et de la récompense quotidienne</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Saisie du token de staking, du token de récompense et de la récompense quotidienne</p></figcaption></figure>
 
 * **Date de début** : les intérêts ne courent qu’à partir de ce moment, qui peut être dans le futur.
 * **Durée de minage (jours)** : pendant combien de jours le pool fonctionne.
@@ -40,7 +40,7 @@ Ouvrez [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com
 
 ### 3. Limites facultatives
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Réglage de la période de verrouillage et d’un plafond par adresse, entre autres options</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Réglage de la période de verrouillage et d’un plafond par adresse, entre autres options</p></figcaption></figure>
 
 * **Staking maximum** : plafond de dépôt par adresse.
 * **Staking minimum** : dépôt minimal par adresse.
@@ -53,16 +53,16 @@ La page calcule en temps réel le « montant total de récompenses » : avant l�
 
 Le bas de page affiche les frais de service de déploiement. Après vérification, cliquez sur `Confirmer la création du staking minier`, puis approuvez le token de récompense et payez les frais de déploiement et le gas dans le portefeuille. Si l’approbation existante suffit, elle est ignorée et le déploiement démarre directement.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Vérification des frais de déploiement avant la création du pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Vérification des frais de déploiement avant la création du pool</p></figcaption></figure>
 
 ## Résultat et points importants
 
 * Le pool apparaît dans la [liste des stakings miniers](https://www.gtokentool.com/miningList) : les utilisateurs peuvent chercher par adresse du token de staking et ouvrir la page du pool.
 * La page du pool affiche le nombre de participants, le total staké, les dates de début et de fin, le total distribué, la durée de verrouillage et les tokens de staking et de récompense. C’est là que les utilisateurs stakent, retirent et réclament.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Données on-chain affichées sur la page du pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Données on-chain affichées sur la page du pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Staking et réclamation des gains par l’utilisateur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Staking et réclamation des gains par l’utilisateur</p></figcaption></figure>
 
 * Le propriétaire peut, depuis la [gestion du pool](https://www.gtokentool.com/mining/info?chainId=56) :
   * modifier le nom du projet, sa description, son site officiel, Telegram, Twitter et YouTube, affichés sur la page de staking ;
@@ -70,7 +70,7 @@ Le bas de page affiche les frais de service de déploiement. Après vérificatio
   * consulter le montant staké, le solde de récompenses et d’autres données on-chain.
 * Hormis les informations du projet et la durée de verrouillage, les récompenses, la durée et les quotas ne sont plus modifiables après la création.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Page de gestion du pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Page de gestion du pool</p></figcaption></figure>
 
 ## Questions fréquentes
 

@@ -26,15 +26,15 @@ Las tasas de compra y venta se configuran por separado; la parte de recompra sig
 
 Abre la página de emisión [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), elige la red, pulsa «Conectar monedero» y selecciona **Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Elige la red en el menú superior</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Elige Injected al conectar el monedero</p></figcaption></figure>
 
 ### 2. Elige marketing con recompra y rellena los datos básicos
 
 En «Seleccionar tipo de token» pulsa **Token de marketing con recompra** y rellena nombre, símbolo, decimales, suministro total y la dirección del monedero de marketing.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Elige marketing con recompra y rellena los datos básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Elige marketing con recompra y rellena los datos básicos</p></figcaption></figure>
 
 ### 3. Rellena el par de trading y las opciones
 
@@ -42,13 +42,13 @@ En «Par de trading y dividendos» elige el exchange/ruta y la moneda del pool b
 
 Abre «Opciones de funciones» según necesites: apertura, comisión de compra/venta (proporción de marketing/recompra/quema), antibots, añadir tenedores, límite de compra, comisión de transferencia y recompensas por referidos. Si no abres «Ajustes de comisión de compra/venta», no hay impuesto de compra/venta y las opciones de límite tampoco se aplican.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Elige el par y configura comisiones y funciones según necesites</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Elige el par y configura comisiones y funciones según necesites</p></figcaption></figure>
 
 ### 4. Revisa las tarifas y despliega
 
 Comprueba que «Tarifa de servicio de despliegue de esta operación» es **0,05 BNB** y que la comisión de red se calcula aparte. Pulsa «Crear token», revisa red, tarifa y gas en el monedero, confirma y espera.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Revisa la tarifa de plataforma y pulsa «Crear token»</p></figcaption></figure>
 
 ### 5. Después del despliegue
 

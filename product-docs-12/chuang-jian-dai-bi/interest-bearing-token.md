@@ -22,15 +22,15 @@ Geschikt voor projecten met een duidelijke prikkel om lang vast te houden. De re
 
 Open de aanmaakpagina [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), kies in het netwerkmenu bovenaan een netwerk en klik rechtsboven op «Wallet verbinden». Kies **Injected** (een wallet als browserextensie, zoals MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Kies een netwerk in het menu bovenaan</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
 ### 2. Kies samengestelde rente en vul de basisgegevens in
 
 Klik in «Tokentype kiezen» op **Token met samengestelde rente** en vul de tokennaam, het symbool, de decimalen, de totale voorraad en het adres van het marketingwallet in.
 
-<figure><img src="../.gitbook/assets/interest-form1-2026-12.png" alt=""><figcaption><p>Kies samengestelde rente en vul de basisgegevens in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form1-2026-12.png" alt=""><figcaption><p>Kies samengestelde rente en vul de basisgegevens in</p></figcaption></figure>
 
 ### 3. Stel de rente en de kosten in
 
@@ -38,13 +38,13 @@ Zet in «Functieopties» de «Rente-instellingen» aan: vul het dagelijkse rente
 
 Stel daarna naar behoefte de aan- en verkoopkosten en de marketing-terugvloei in. Rentetokens hebben complexere transactielogica en gebruiken meer gas dan een standaardtoken.
 
-<figure><img src="../.gitbook/assets/interest-form2-2026-12.png" alt=""><figcaption><p>Stel de renteparameters en de kosten in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-form2-2026-12.png" alt=""><figcaption><p>Stel de renteparameters en de kosten in</p></figcaption></figure>
 
 ### 4. Controleer de kosten en deploy
 
 Controleer dat «Servicekosten voor deze deployment» **0.05 BNB** zijn; de netwerkkosten van je wallet komen erbij. Klik op «Token maken», controleer in je wallet netwerk, platformkosten en gas, en wacht na het bevestigen tot de transactie on-chain staat.
 
-<figure><img src="../.gitbook/assets/interest-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-interest-fee-2026-12.png" alt=""><figcaption><p>Controleer de platformkosten en klik op «Token maken»</p></figcaption></figure>
 
 ### 5. Na de deployment
 

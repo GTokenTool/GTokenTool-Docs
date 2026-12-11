@@ -18,7 +18,7 @@ El monedero vanity genera claves privadas sin parar, deriva las direcciones y la
 
 Abre la página y escribe los caracteres en «Sufijo»; si quieres prefijo, rellena «Prefijo (opcional)», sin `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Indica el prefijo o el sufijo y empieza a escanear</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Indica el prefijo o el sufijo y empieza a escanear</p></figcaption></figure>
 
 ### 2. Empieza a escanear
 
@@ -28,7 +28,7 @@ Pulsa «Empezar a escanear» y el navegador generará claves y comparará direcc
 
 Cuando encuentra una dirección con el prefijo o el sufijo, se detiene y muestra la dirección y la clave privada. Pulsa «Copiar clave privada» o «Descargar copia de seguridad» y guárdala sin conexión al momento.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>Al encontrar coincidencia, muestra la dirección y la clave privada</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>Al encontrar coincidencia, muestra la dirección y la clave privada</p></figcaption></figure>
 
 ## Resultado y avisos
 

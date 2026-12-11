@@ -22,11 +22,11 @@ Si solo quieres una colección NFT que se pueda seguir acuñando, sin precio ni 
 
 Abre [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com/nft/sale?chainId=56) y conecta el monedero. La página comprueba si la red actual tiene desplegada la factory de ventas de NFT.
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Rellena los parámetros de la venta de NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-form.png" alt=""><figcaption><p>Rellena los parámetros de la venta de NFT</p></figcaption></figure>
 
 ### 2. Rellena los datos básicos
 
-<figure><img src="../.gitbook/assets/mx-nft-sale-form.png" alt=""><figcaption><p>Indica nombre de la venta, contrato NFT y moneda de pago</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-basics.png" alt=""><figcaption><p>Indica nombre de la venta, contrato NFT y moneda de pago</p></figcaption></figure>
 
 * **Nombre de la venta**: por ejemplo `G Token Pass`.
 * **Símbolo de la venta**: por ejemplo `GTP`.
@@ -34,14 +34,14 @@ Abre [https://www.gtokentool.com/nft/sale?chainId=56](https://www.gtokentool.com
 
 ### 3. Añade los materiales de presentación
 
-<figure><img src="../.gitbook/assets/mx2-sale-1.png" alt=""><figcaption><p>Sube la portada y los materiales de presentación</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-artwork.png" alt=""><figcaption><p>Sube la portada y los materiales de presentación</p></figcaption></figure>
 
 * **Imagen del NFT**: la que se muestra en la página de acuñación; se puede subir o pegar un enlace.
 * **Enlace del grupo**: el enlace de Telegram, por ejemplo `https://t.me/gtoken`, que verán los participantes.
 
 ### 4. Configura las reglas de venta
 
-<figure><img src="../.gitbook/assets/mx2-sale-2.png" alt=""><figcaption><p>Define precio, límites y fechas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-rules.png" alt=""><figcaption><p>Define precio, límites y fechas</p></figcaption></figure>
 
 * **Precio de acuñación**: cuánto paga el usuario por cada NFT.
 * **Moneda de pago**: una de las habituales de la cadena o una dirección ERC-20 manual.
@@ -62,7 +62,7 @@ Al pie aparecen:
 
 Revisa todo y pulsa «Crear venta de NFT»; paga la comisión y el gas en el monedero. Si todo va bien, la página muestra la dirección del contrato de venta.
 
-<figure><img src="../.gitbook/assets/mx2-sale-submit.png" alt=""><figcaption><p>Revisa las comisiones y crea la venta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sale-submit.png" alt=""><figcaption><p>Revisa las comisiones y crea la venta</p></figcaption></figure>
 
 ## Resultado y avisos
 

@@ -20,7 +20,7 @@ description: "الخطوات الكاملة لإضافة صورة للعملة."
 
 شعار العملة ومعلوماتها وروابط تواصلها في Ave تُقدَّم معًا، وهي حاليًا مسألة دفع.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>ظهور الأيقونة في Ave</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>ظهور الأيقونة في Ave</p></figcaption></figure>
 
 | البند | الشرح |
 | --- | --- |
@@ -36,7 +36,7 @@ description: "الخطوات الكاملة لإضافة صورة للعملة."
 
 شعار العملة في محفظة TP يُقدَّم عبر صفحة GitHub الرسمية الخاصة بهم ووفق مسارهم، وليس مسألة دفع فقط. والطريقة التفصيلية في هذا المستند: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>شعار في محفظة TP</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>شعار في محفظة TP</p></figcaption></figure>
 
 | البند | الشرح |
 | --- | --- |
@@ -54,7 +54,7 @@ description: "الخطوات الكاملة لإضافة صورة للعملة."
 
 رابط التقديم: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>شعار BK</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>شعار BK</p></figcaption></figure>
 
 | البند | الشرح |
 | --- | --- |
@@ -98,7 +98,7 @@ description: "الخطوات الكاملة لإضافة صورة للعملة."
 
 CoinMarketCap (ويُختصر CMC) وCoinGecko (ويُختصر CG) من أشهر منصات تجميع البيانات في عالم الكريبتو. وإدراج العملة فيهما يعني عادة أن المشروع نال قدرًا من الاعتراف، ويساعد في التسويق والترويج.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>صفحة العملة على CoinMarketCap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>صفحة العملة على CoinMarketCap</p></figcaption></figure>
 
 | البند | الشرح |
 | --- | --- |

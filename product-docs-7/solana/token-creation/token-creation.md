@@ -28,13 +28,13 @@ description: "أنشئ عملة SPL على Solana بنقرة واحدة دون �
 
 اضغط «ربط المحفظة»، وأكّد الاتصال داخل المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. بعد نجاح الاتصال يظهر عنوان محفظتك في أعلى يمين الصفحة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند الإنشاء الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>ربط المحفظة</p></figcaption></figure>
 
 ### 2. اختر نمط الإصدار، واملأ بيانات العملة، وارفع الشعار
 
 أولًا اختر نمط الإصدار في «نمط العملة» (هذا الدرس ينشئ عملة SPL قياسية، لذا اختر «العملة القياسية»)، ثم املأ بيانات العملة كما يلي:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
 
 **الاسم الكامل للعملة**: اسم العملة (مثل GTokenTool)، ويدعم الإنجليزية أو العربية أو المزج بينهما، بحد أقصى 32 حرفًا.
 
@@ -54,7 +54,7 @@ description: "أنشئ عملة SPL على Solana بنقرة واحدة دون �
 
 إن أردت عرض روابط المشروع الاجتماعية، افتح مفتاح «`إضافة معلومات التواصل`» واملأ ما تحتاجه فقط، واترك الباقي فارغًا.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
 
 **الموقع الرسمي**: رابط الموقع الرسمي للمشروع.
 
@@ -68,7 +68,7 @@ description: "أنشئ عملة SPL على Solana بنقرة واحدة دون �
 
 **العقد المميز**: إن أردت تخصيص شكل عنوان عقد العملة، استخدم ميزة العقد المميز لتوليد عنوان، ثم استخدمه لإنشاء العملة.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>توليد العقد المميز</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>توليد العقد المميز</p></figcaption></figure>
 
 **إعدادات الصلاحيات**: هنا تقرر عند الإنشاء ما إذا كنت ستتنازل عن صلاحيات التحديث والتجميد والسك، وما إذا كنت ستسك العملة إلى عنوان آخر.
 
@@ -77,7 +77,7 @@ description: "أنشئ عملة SPL على Solana بنقرة واحدة دون �
 * **التنازل عن صلاحية السك**: بعد التنازل لن تتمكن من سك عملات جديدة، ويتثبّت إجمالي العرض عند هذا الحد. والتنازل عن السك عادةً يمنح المستثمرين طمأنينة أكبر.
 * **السك إلى عنوان محدد**: تُسك العملة إلى العنوان الذي تدخله، لا إلى عنوان محفظة الإصدار.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>الإعدادات المتقدمة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>الإعدادات المتقدمة</p></figcaption></figure>
 
 {% hint style="warning" %}
 لا يمكن التراجع عن التنازل عن الصلاحيات. وإذا كنت تنوي لاحقًا إضافة سيولة على Raydium، فيجب التنازل عن صلاحيتي التجميد والسك؛ أما صلاحية التحديث فالقرار لك، لكن بعد التنازل عنها لن تتمكن من تعديل البيانات الوصفية.
@@ -87,7 +87,7 @@ description: "أنشئ عملة SPL على Solana بنقرة واحدة دون �
 
 بعد مراجعة جميع البيانات، اضغط زر «`Confirm`». ستظهر نافذة تأكيد المعاملة في المحفظة، فاضغط «`Confirm`» لدفع الرسوم وإتمام الإنشاء.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
 
 ### 6. اطّلع على بيانات العملة
 

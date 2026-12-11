@@ -21,19 +21,19 @@ Uniswap V2 ऑटोमेटेड मार्केट मेकर (AMM) म
 
 «Pools» पर क्लिक करें, फिर वॉलेट कनेक्ट करें।
 
-<figure><img src="../.gitbook/assets/QQ20250110-143408.png" alt=""><figcaption><p>पूल पेज खोलें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>पूल पेज खोलें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (37).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-choose-wallet.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें</p></figcaption></figure>
 
 ### 2. V2 पूल चुनें
 
-<figure><img src="../.gitbook/assets/3 (33).png" alt=""><figcaption><p>V2 चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-select-v2.png" alt=""><figcaption><p>V2 चुनें</p></figcaption></figure>
 
 ### 3. पूल बनाएँ या V2 लिक्विडिटी जोड़ें
 
 V2 पेज खोलने पर पहले से जोड़ी गई लिक्विडिटी दिखती है; न हो तो «No liquidity found» लिखा आता है।
 
-<figure><img src="../.gitbook/assets/4 (28).png" alt=""><figcaption><p>जोड़ी बनाएँ या V2 लिक्विडिटी जोड़ें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>जोड़ी बनाएँ या V2 लिक्विडिटी जोड़ें</p></figcaption></figure>
 
 * **Create pair**: नई ट्रेडिंग जोड़ी बनाएँ — पहली बार पूल बनाते समय यही चुनें।
 * **Import pool**: पहले से मौजूद पूल इम्पोर्ट करें।
@@ -43,11 +43,11 @@ V2 पेज खोलने पर पहले से जोड़ी गई �
 
 कॉन्ट्रैक्ट पते से टोकन खोजें और उसे ETH (या किसी दूसरे बेस टोकन) के साथ जोड़ी में रखें।
 
-<figure><img src="../.gitbook/assets/5 (26).png" alt=""><figcaption><p>कॉन्ट्रैक्ट पते से टोकन चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-token-address.png" alt=""><figcaption><p>कॉन्ट्रैक्ट पते से टोकन चुनें</p></figcaption></figure>
 
 दोनों तरफ़ की मात्रा भरें। अनुपात ही शुरुआती कीमत तय करता है।
 
-<figure><img src="../.gitbook/assets/6 (25).png" alt=""><figcaption><p>दोनों तरफ़ की मात्रा भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-uniswap-v2-amounts.png" alt=""><figcaption><p>दोनों तरफ़ की मात्रा भरें</p></figcaption></figure>
 
 ### 5. अप्रूवल दें और पुष्टि करें
 

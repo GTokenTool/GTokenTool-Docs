@@ -24,14 +24,14 @@ La herramienta de envío en lote permite mandar TON nativo o Jetton a muchas dir
 
 Abre [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), pulsa «Conectar monedero» arriba a la derecha, elige Tonkeeper y confirma.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Pulsa «Conectar monedero» arriba a la derecha</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Pulsa «Conectar monedero» arriba a la derecha</p></figcaption></figure>
 
 ### 2. Elige qué enviar
 
 * **TON nativo**: deja vacía la dirección del token.
 * **Otro token (Jetton)**: indica el contrato principal; la página lee nombre, símbolo y decimales.
 
-<figure><img src="../.gitbook/assets/ton-send-object-2026-12.png" alt=""><figcaption><p>Con la dirección vacía se envía TON nativo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-object.png" alt=""><figcaption><p>Con la dirección vacía se envía TON nativo</p></figcaption></figure>
 
 ### 3. Rellena las direcciones de destino
 
@@ -52,7 +52,7 @@ Direcciones e importes se corresponden línea a línea y deben tener el mismo n�
 
 Arriba de cada columna aparece el número de entradas válidas; las direcciones mal formadas o las líneas sin importe se marcan en rojo; corrígelas antes de continuar.
 
-<figure><img src="../.gitbook/assets/ton-send-list-2026-12.png" alt=""><figcaption><p>Direcciones e importes línea a línea; abajo, la vista previa del emparejamiento</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-send-list.png" alt=""><figcaption><p>Direcciones e importes línea a línea; abajo, la vista previa del emparejamiento</p></figcaption></figure>
 
 ### 5. Revisa la vista previa y envía
 

@@ -19,19 +19,19 @@ L’**outil d’ajout d’adresses détentrices en masse** de **GTokenTool** est
 
 Ouvrez [Ajouter des adresses détentrices](https://gtokentool.com/increaseAddr?chainId=56), connectez le portefeuille et vérifiez le réseau.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choisir Injected lors de la connexion du portefeuille</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choisir Injected lors de la connexion du portefeuille</p></figcaption></figure>
 
 ### 2. Renseigner le token et les quantités
 
 Saisissez l’adresse du token, la quantité envoyée à chaque adresse et le nombre d’adresses à générer ; un envoi compte au maximum 200 adresses, au-delà le traitement est découpé automatiquement en lots.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Saisir le token, la quantité par adresse et le nombre total d’adresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Saisir le token, la quantité par adresse et le nombre total d’adresses</p></figcaption></figure>
 
 ### 3. Vérifier les frais de service et envoyer
 
 Les frais de service sont facturés au lot ; après vérification, cliquez sur envoyer et confirmez dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Vérifier les frais de service puis envoyer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Vérifier les frais de service puis envoyer</p></figcaption></figure>
 
 ## Résultat et points importants
 

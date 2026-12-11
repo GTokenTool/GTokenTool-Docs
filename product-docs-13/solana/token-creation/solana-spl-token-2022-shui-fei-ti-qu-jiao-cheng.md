@@ -21,7 +21,7 @@ description: "निकासी अधिकार वाले वॉलेट
 
 «टैक्स निकालें» खोलें और वॉलेट की टोकन सूची से Token-2022 टोकन चुनें, या सीधे टोकन का पता पेस्ट करें। पेज ऑन-चेन mint पढ़कर जाँचता है कि उसमें ट्रांसफ़र टैक्स की सेटिंग है या नहीं।
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>Token-2022 टोकन डालें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>Token-2022 टोकन डालें</p></figcaption></figure>
 
 ### 2. निकासी अधिकार वाला वॉलेट कनेक्ट करें
 

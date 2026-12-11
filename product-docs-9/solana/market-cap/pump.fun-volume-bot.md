@@ -37,29 +37,29 @@ Mit dem Batch-Handel des Pump.fun-Market-Cap-Bots steuerst du mehrere Konten beq
 
 Öffne die Seite des Pump.fun-Market-Cap-Bots: [https://sol.gtokentool.com/zh-CN/market/pumpMarket](https://sol.gtokentool.com/zh-CN/market/pumpMarket), klicke oben rechts auf Wallet verbinden und wähle das Netzwerk Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. Token für den Batch-Handel eingeben
 
 Suche den Token über seine Contract-Adresse und wähle den Ziel-Token aus.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Aktuellen Preis im Pool prüfen
 
 Scrolle nach der Token-Auswahl ganz nach unten ins Log und sieh dir den aktuellen Preis des Tokens im Pool an. Mit `Log leeren` räumst du das Log auf; willst du den Preis danach erneut prüfen, klicke auf `Pool abfragen`.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Batch-Wallets importieren
 
 Importiere die Batch-Wallets und frage die Bestände ab. `Wallets aktualisieren` frischt die Bestände auf. Mit `Alle löschen` entfernst du alle Wallets. Hakst du Wallets an und klickst auf `Alles verkaufen`, verkaufst du den Ziel-Token aus allen gewählten Wallets auf einmal. Über `Löschen` entfernst du ein einzelnes Wallet, über `Verkaufen` verkaufst du den Ziel-Token aus genau diesem Wallet. Das Aktualisieren-Symbol neben dem Ziel-Token frischt dessen Bestand in den Wallets auf.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Parameter setzen
 
@@ -105,15 +105,15 @@ Stoppen die Threads nach dem Klick auf „Stop“ nicht, klicke mehrfach auf „
 
 **Parameter im Pump-Modus:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt=""><figcaption></figcaption></figure>
 
 **Parameter im Dump-Modus:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt=""><figcaption></figcaption></figure>
 
 **Parameter im Modus Volumen-Generierung:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt=""><figcaption></figcaption></figure>
 
 ### 6. Batch-Handel starten
 

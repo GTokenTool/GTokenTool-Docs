@@ -20,7 +20,7 @@ Bu yüzden tokenın logo göstermesi için ilgili platformlara ayrı başvuru ya
 
 Ave’de token logosu, coin bilgileri ve sosyal medya bağlantıları birlikte başvurulur; şu an ücret ödeyerek halledilebiliyor.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-11-16.jpg" alt=""><figcaption><p>Ave’de logo görünümü</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-ave-logo-listing.png" alt=""><figcaption><p>Ave’de logo görünümü</p></figcaption></figure>
 
 | Kalem | Açıklama |
 | --- | --- |
@@ -36,7 +36,7 @@ Ave’de token logosu, coin bilgileri ve sosyal medya bağlantıları birlikte b
 
 TP cüzdanında token logosu, resmi GitHub sayfaları üzerinden ve onların sürecine uyularak başvurulur; ücret ödeyerek çözülecek bir iş değildir. Ayrıntılı yöntem için şu belgeye bakabilirsiniz: [https://help.tokenpocket.pro/cn/developer/submit-logo](https://help.tokenpocket.pro/cn/developer/submit-logo)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-16-20.jpg" alt=""><figcaption><p>TP cüzdanı logosu</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-tokenpocket-logo-submission.png" alt=""><figcaption><p>TP cüzdanı logosu</p></figcaption></figure>
 
 | Kalem | Açıklama |
 | --- | --- |
@@ -54,7 +54,7 @@ Bitget cüzdanının (eski adı BK cüzdanı) token logosu genellikle masaüstü
 
 Başvuru bağlantısı: [https://business.bitkeep.com/](https://business.bitkeep.com/)
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-17-56.jpg" alt=""><figcaption><p>BK logosu</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-bitget-wallet-submission.png" alt=""><figcaption><p>BK logosu</p></figcaption></figure>
 
 | Kalem | Açıklama |
 | --- | --- |
@@ -98,7 +98,7 @@ Gezgin ikonu, tokenın bulunduğu ağın blok gezginine ikon başvurusu yapmak d
 
 CoinMarketCap (kısaca CMC) ve CoinGecko (kısaca CG), kripto dünyasının bilinen veri toplama platformlarıdır. Tokenın CMC ve CG tarafından listelenmesi genellikle projenin belirli bir kabul gördüğünü gösterir ve pazarlama açısından faydalı olur.
 
-<figure><img src=".gitbook/assets/photo_2024-10-30_15-22-15.jpg" alt=""><figcaption><p>CoinMarketCap token sayfası</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-cmc-token-page.png" alt=""><figcaption><p>CoinMarketCap token sayfası</p></figcaption></figure>
 
 | Kalem | Açıklama |
 | --- | --- |

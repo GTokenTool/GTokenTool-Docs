@@ -23,11 +23,11 @@ description: Создание стейкинг-фермы — ежедневна
 
 Откройте [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), подключите кошелёк и выберите сеть. Плата за деплой показывается в валюте текущей сети.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Заполните параметры фермы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Заполните параметры фермы</p></figcaption></figure>
 
 ### 2. Заполните параметры стейкинга
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Укажите токен стейкинга, токен награды и ежедневную награду</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Укажите токен стейкинга, токен награды и ежедневную награду</p></figcaption></figure>
 
 * **Время начала**: начисление начинается только после этого момента, можно указать будущую дату.
 * **Срок (дней)**: сколько дней работает ферма.
@@ -38,7 +38,7 @@ description: Создание стейкинг-фермы — ежедневна
 
 ### 3. Необязательные ограничения
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Настройте период блокировки, лимиты на адрес и другие ограничения</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Настройте период блокировки, лимиты на адрес и другие ограничения</p></figcaption></figure>
 
 * **Максимальный стейкинг**: сколько максимум может застейкать каждый адрес.
 * **Минимальный стейкинг**: сколько минимум должен застейкать каждый адрес.
@@ -51,16 +51,16 @@ description: Создание стейкинг-фермы — ежедневна
 
 Внизу страницы показывается плата за деплой. Проверьте параметры, нажмите `Подтвердить создание стейкинг-фермы`, затем в кошельке одобрьте токен награды и оплатите деплой и газ. Если лимита одобрения достаточно, шаг одобрения пропускается и деплой начинается сразу.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Сверьте плату за деплой и создайте ферму</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Сверьте плату за деплой и создайте ферму</p></figcaption></figure>
 
 ## Результат и важные замечания
 
 * Ферма появится в [Списке стейкинг-ферм](https://www.gtokentool.com/miningList): пользователи могут искать по адресу токена стейкинга и переходить на страницу стейкинга.
 * На странице фермы показываются число участников, общий объём стейкинга, время начала и окончания, общий объём выплат, длительность блокировки и токены стейкинга и награды. Там же пользователи стейкают, выводят средства и забирают доход.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Данные из сети на странице фермы</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Данные из сети на странице фермы</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Стейкинг и получение дохода</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Стейкинг и получение дохода</p></figcaption></figure>
 
 * В разделе [Управление фермой](https://www.gtokentool.com/mining/info?chainId=56) владелец может:
   * менять название проекта, описание, сайт, Telegram, Twitter и YouTube — эти данные видны на странице стейкинга;
@@ -68,7 +68,7 @@ description: Создание стейкинг-фермы — ежедневна
   * смотреть объём стейкинга, баланс награды и другие данные из сети.
 * Кроме данных проекта и длительности блокировки, награду, срок и лимиты после создания изменить нельзя.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Страница управления фермой</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Страница управления фермой</p></figcaption></figure>
 
 ## Часто задаваемые вопросы
 

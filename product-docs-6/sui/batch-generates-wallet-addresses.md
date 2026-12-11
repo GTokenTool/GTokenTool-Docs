@@ -25,13 +25,13 @@ description: "Массовая генерация кошельков Sui: адр
 
 Откройте: [https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Страница массового создания кошельков"><figcaption><p>Страница массового создания кошельков: укажите количество</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Страница массового создания кошельков"><figcaption><p>Страница массового создания кошельков: укажите количество</p></figcaption></figure>
 
 ### 2. Укажите количество и создайте кошельки
 
 Введите число кошельков для генерации и нажмите «Создать кошельки». Браузер локально создаст адреса и приватные ключи и покажет их в таблице ниже.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Результат генерации кошельков"><figcaption><p>Созданные кошельки: список адресов и приватных ключей</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Результат генерации кошельков"><figcaption><p>Созданные кошельки: список адресов и приватных ключей</p></figcaption></figure>
 
 ### 3. Экспортируйте Excel и сделайте резервную копию
 

@@ -10,13 +10,13 @@ description: "Ton Raffles is het eerste en grootste ecosysteem voor Grow Communi
 
 Ga naar de officiële website van Tonraffles: [https://tonraffles.app/lock](https://tonraffles.app/lock) en klik rechtsboven op `Connect Wallet` om je wallet te verbinden.
 
-<figure><img src="../.gitbook/assets/1 (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-page.png" alt=""><figcaption></figcaption></figure>
 
 Er verschijnt een scherm waarin je een wallet kiest; heb je Tonkeeper geïnstalleerd, kies dan Tonkeeper. Heb je een andere walletplugin, kies dan die plugin.
 
-<figure><img src="../.gitbook/assets/2.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-wallets.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-keeper.png" alt=""><figcaption></figcaption></figure>
 
 Zodra de wallet verbonden is, verschijnt je walletadres rechtsboven.
 
@@ -26,11 +26,11 @@ Zodra de wallet verbonden is, verschijnt je walletadres rechtsboven.
 
 Klik midden op de pagina op `Add lock`.
 
-<figure><img src="../.gitbook/assets/5.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-addlock.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. De lockgegevens invullen
 
-<figure><img src="../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonraffles-form.png" alt=""><figcaption></figcaption></figure>
 
 **Token or LP Token Address:** het contractadres van wat je wilt vergrendelen.
 

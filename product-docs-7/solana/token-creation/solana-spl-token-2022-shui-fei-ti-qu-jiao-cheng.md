@@ -21,7 +21,7 @@ description: "استخدم محفظة صلاحية السحب لتحصيل رس�
 
 افتح «سحب الرسوم»، واختر عملة Token-2022 من قائمة عملات المحفظة، أو الصق عنوان العملة مباشرة. وتقرأ الصفحة العملة (mint) من الشبكة وتتحقق من احتوائها على إعداد ضريبة التحويل.
 
-<figure><img src="../../.gitbook/assets/image (288).png" alt=""><figcaption><p>أدخل عملة Token-2022</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-address.png" alt=""><figcaption><p>أدخل عملة Token-2022</p></figcaption></figure>
 
 ### 2. اربط المحفظة التي تحمل صلاحية السحب
 

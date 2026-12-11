@@ -22,11 +22,11 @@
 
 Klicke auf der Runes-Seite oben rechts auf `Connect`, verbinde dein Wallet und wähle als Netzwerk **Main**. Für die Demo hier reicht Testnet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-04-35.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-connect.png" alt=""><figcaption><p>Wallet verbinden und Netzwerk wählen</p></figcaption></figure>
 
 ### 2. Parameter eintragen
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-10-27.png" alt=""><figcaption><p>Parameter eintragen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-parameters.png" alt=""><figcaption><p>Parameter eintragen</p></figcaption></figure>
 
 **Name:** der Titel der Aktion, die du aufsetzt.
 
@@ -44,7 +44,7 @@ Klicke auf der Runes-Seite oben rechts auf `Connect`, verbinde dein Wallet und w
 
 ### 3. Auf „Bestätigen“ klicken und den Presale anlegen
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>Erste Bestätigung im Wallet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt=""><figcaption><p>Erste Bestätigung im Wallet</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>Zweite Bestätigung im Wallet</p></figcaption></figure>
 

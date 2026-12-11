@@ -19,19 +19,19 @@ L’**outil d’envoi de NFT par lots** de **GTokenTool** est une solution de di
 
 Ouvrez [Envoi de NFT par lots](https://gtokentool.com/sendernft?chainId=56), connectez le portefeuille et saisissez l’adresse du contrat ERC-721 à envoyer.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Saisir l’adresse du contrat NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Saisir l’adresse du contrat NFT</p></figcaption></figure>
 
 ### 2. Approuver et saisir les adresses de réception
 
 Approuvez d’abord le droit de transfert de ce contrat NFT auprès du contrat de l’outil par lots (une seule fois), puis renseignez « adresse de réception,TokenID » ligne par ligne, avec un maximum de 200 entrées par lot.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Saisir les adresses de réception et les TokenID</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Saisir les adresses de réception et les TokenID</p></figcaption></figure>
 
 ### 3. Vérifier et envoyer
 
 Après avoir vérifié les frais de service, cliquez sur envoyer et confirmez la transaction dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Vérifier puis envoyer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Vérifier puis envoyer</p></figcaption></figure>
 
 ## Résultat et points importants
 

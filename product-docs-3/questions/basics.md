@@ -72,9 +72,9 @@ Saat ini GTokenTool tidak hanya mendukung [penerbitan sekali klik](https://sol.g
 * Sebagian token punya otoritas, sebagian tidak (misalnya token standar). Jika token yang Anda buat punya otoritas, otoritas itu secara default dipegang oleh alamat dompet yang membayar biaya penerbitan. Lewat konsol atau alat manajemen otoritas kami, Anda bisa memakai otoritas tersebut atau melepaskannya.
 * [Manajemen token Solana](https://sol.gtokentool.com/), [konsol token multi-chain BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Dompet apa yang perlu disiapkan untuk menerbitkan token?
 

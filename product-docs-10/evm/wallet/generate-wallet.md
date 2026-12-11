@@ -19,13 +19,13 @@ Toplu cüzdan oluşturma tek seferde bir grup yepyeni adres verir; her biri kend
 
 Sayfayı açın ve «Toplu cüzdan oluşturma» kartındaki «Oluşturulacak adet» alanını doldurun. Giriş kutusu yalnızca tam sayı kabul eder, en az 1 olmalıdır; boş bırakır veya 0 girerseniz kırmızı uyarı çıkar ve «Oluştur» düğmesi de işlemi başlatmaz.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-form.png" alt=""><figcaption><p>Oluşturulacak adedi girin; henüz oluşturma yapılmadığında «Tümünü kopyala» ve «Özel anahtar tablosunu indir» pasif görünür</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Oluşturulacak adedi girin; henüz oluşturma yapılmadığında «Tümünü kopyala» ve «Özel anahtar tablosunu indir» pasif görünür</p></figcaption></figure>
 
 ### 2. «Oluştur»a tıklayın, adresleri ve özel anahtarları alın
 
 «Oluştur»a tıklayın; tarayıcı girdiğiniz adette cüzdanı bu cihazda oluşturur. Her satırda adres ve özel anahtar görünür, sağında «Özel anahtarı kopyala» bulunur. Özel anahtarlar sunucudan geçmediği için hız yalnızca bu cihaza bağlıdır.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-result.png" alt=""><figcaption><p>Sonuç: her satırda bir cüzdan, üstte adres altta özel anahtar (görselde anahtarlar maskelenmiştir)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Sonuç: her satırda bir cüzdan, üstte adres altta özel anahtar (görselde anahtarlar maskelenmiştir)</p></figcaption></figure>
 
 ### 3. Yedek alın
 
@@ -36,11 +36,11 @@ Oluşturduktan hemen sonra dışa aktarın; iki yol var:
 
 Tıkladıktan sonra sayfa, kopyalandığını veya indirildiğini bildiren bir uyarı gösterir. Sonuçlar yalnızca açık sayfada durur; sayfayı yeniler veya kapatırsanız liste silinir. Bu yüzden önce dışa aktarın, sonra başka işe geçin.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-copy-toast.png" alt=""><figcaption><p>«Tümünü kopyala»ya tıkladıktan sonra çıkan bildirim</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>«Tümünü kopyala»ya tıkladıktan sonra çıkan bildirim</p></figcaption></figure>
 
 Sayfanın altında da aynı konuyu hatırlatan bir güvenlik notu var: özel anahtarlar yalnızca bu cihazda oluşturulur ve yüklenmez; ama bu cihazda duruyorsa riski de bu cihazdadır.
 
-<figure><img src="../../.gitbook/assets/wallet-gen-security.png" alt=""><figcaption><p>Sayfanın altındaki güvenlik uyarısı</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-security.png" alt=""><figcaption><p>Sayfanın altındaki güvenlik uyarısı</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

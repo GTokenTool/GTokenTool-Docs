@@ -26,7 +26,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWa
 
 Controleer rechtsboven of de taal op Chinees staat en het netwerk op **Solana Mainnet**. De pagina meldt dat alle wallets lokaal op je computer worden gegenereerd.
 
-<figure><img src="../../.gitbook/assets/01-batch-create-wallet-form.png" alt="Formulier voor bulkgeneratie van wallets"><figcaption><p>SOL-walletadressen in bulk genereren (aantal invoeren / wallets genereren / Excel exporteren)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-batchgen-form.png" alt="Formulier voor bulkgeneratie van wallets"><figcaption><p>SOL-walletadressen in bulk genereren (aantal invoeren / wallets genereren / Excel exporteren)</p></figcaption></figure>
 
 ### 2. Voer het aantal in en genereer
 

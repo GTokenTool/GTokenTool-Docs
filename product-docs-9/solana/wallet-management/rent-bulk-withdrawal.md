@@ -31,7 +31,7 @@ In diesem Modus importierst du private Schlüssel mehrerer Wallets und schließt
 
 Prüfe, dass du im Tab „Wallets im Batch importieren“ bist; der Titel bleibt „Konten schließen und Solana-Miete zurückholen“, der Untertitel beschreibt das Schließen ungenutzter Konten und das Zurückholen der Miete im Batch.
 
-<figure><img src="../../.gitbook/assets/05-bulk-top.png" alt="Formular für Miete im Batch"><figcaption><p>Wallets im Batch importieren: Servicegebühr, Import und Schließen aller Konten</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Formular für Miete im Batch"><figcaption><p>Wallets im Batch importieren: Servicegebühr, Import und Schließen aller Konten</p></figcaption></figure>
 
 Du kannst auch über die Seite [Miete zurückholen](rent-withdrawal.md) per Tab-Wechsel hineingehen.
 
@@ -39,7 +39,7 @@ Du kannst auch über die Seite [Miete zurückholen](rent-withdrawal.md) per Tab-
 
 Klicke auf „Wallet importieren“ und wähle „Lokaler Wallet-Helfer“ oder „Manuell importieren“. Beim manuellen Import fügst du die Schlüssel zeilenweise ein oder lädst eine Datei hoch; das System entfernt Duplikate. Optional speicherst du sie zugleich im lokalen Wallet-Helfer.
 
-<figure><img src="../../.gitbook/assets/05-batch-rent-recovery-import-modal.png" alt="Dialog für den Batch-Import"><figcaption><p>Import-Dialog (ein privater Schlüssel pro Zeile)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Dialog für den Batch-Import"><figcaption><p>Import-Dialog (ein privater Schlüssel pro Zeile)</p></figcaption></figure>
 
 {% hint style="warning" %}
 Private Schlüssel dienen nur der lokalen Signatur. Nach Funktionen mit privaten Schlüsseln solltest du die Wallets zeitnah wechseln; Sicherheit ist keine Bequemlichkeitsfrage.
@@ -61,7 +61,7 @@ Aktiviere „Gas vom Zahler (empfohlen)“ und lass ein Wallet mit ausreichendem
 
 Prüfe die Zusammenfassung (Anzahl aller Konten, zurückholbares SOL, Anzahl der gewählten Konten usw.), klicke auf „Zurückholen“ und schließe die Signatur ab. Prüfe danach mit „Wallets aktualisieren“ den Status.
 
-<figure><img src="../../.gitbook/assets/05-bulk-list.png" alt="Wallet-Liste im Batch"><figcaption><p>Wallet-Liste: Adresse, Kontenanzahl, zurückholbares SOL und Status</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Wallet-Liste im Batch"><figcaption><p>Wallet-Liste: Adresse, Kontenanzahl, zurückholbares SOL und Status</p></figcaption></figure>
 
 {% hint style="danger" %}
 1. Das Schließen nicht leerer Konten verbrennt Token/NFTs – unumkehrbar.

@@ -26,13 +26,13 @@ Transfert par lots : [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/T
 
 En haut à droite, vérifiez que le réseau est « Mainnet » et cliquez sur « Connecter le wallet ». Le panneau « Ce module » à droite permet de basculer entre les quatre modes ; le mode actif est « un vers plusieurs ».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Choisissez le token à envoyer
 
 Dans « Destinataires de l’airdrop », cliquez sur le token pour choisir SUI ou un token précis ; le type de token, sa précision et le solde du portefeuille s’affichent à droite.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Sélection du token à distribuer"><figcaption><p>Destinataires : choisissez le token et consultez le solde</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Sélection du token à distribuer"><figcaption><p>Destinataires : choisissez le token et consultez le solde</p></figcaption></figure>
 
 ### 3. Renseignez les adresses de réception
 
@@ -42,7 +42,7 @@ Dans « Adresses de réception », saisissez une ligne par entrée au format `ad
 * **Coller directement** : une entrée par ligne, ou des valeurs séparées par des virgules ou des espaces ;
 * si vous ne saisissez que les adresses, utilisez « Montant uniforme » à droite pour compléter les montants en une fois.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Saisie des adresses de réception"><figcaption><p>Adresses de réception : importez un fichier ou saisissez adresses et montants ligne par ligne</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Saisie des adresses de réception"><figcaption><p>Adresses de réception : importez un fichier ou saisissez adresses et montants ligne par ligne</p></figcaption></figure>
 
 ### 4. Définissez le montant
 
@@ -51,13 +51,13 @@ Dans la zone « Montant », choisissez « Montant uniforme » ou « Aléatoire d
 * **Montant uniforme** : toutes les adresses reçoivent la même quantité ;
 * **Aléatoire dans une fourchette** : un montant est généré au hasard entre le minimum et le maximum pour chaque adresse.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Définition du montant"><figcaption><p>Montant : uniforme ou aléatoire dans une fourchette, puis appliquez à toutes les adresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Définition du montant"><figcaption><p>Montant : uniforme ou aléatoire dans une fourchette, puis appliquez à toutes les adresses</p></figcaption></figure>
 
 ### 5. Envoyez et confirmez dans le portefeuille
 
 Vérifiez les adresses et les montants (chaque montant doit correspondre ligne par ligne à l’adresse de gauche), cliquez sur le bouton d’envoi et confirmez la transaction dans le portefeuille.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Frais et envoi"><figcaption><p>Zone de frais : vérifiez le total et les frais de service avant d’envoyer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Frais et envoi"><figcaption><p>Zone de frais : vérifiez le total et les frais de service avant d’envoyer</p></figcaption></figure>
 
 ## Résultat et points importants
 

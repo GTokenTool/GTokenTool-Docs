@@ -16,7 +16,7 @@ Open source betekent dat je de volledige code van het tokencontract toont, zodat
 
 Kies op die pagina de keten X Layer en verbind je wallet.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Verbind je wallet en kies de keten X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Verbind je wallet en kies de keten X Layer</p></figcaption></figure>
 
 ### **2. Kies het token en open de console**
 
@@ -36,7 +36,7 @@ Kies op die pagina de keten X Layer en verbind je wallet.
 
 Klik daarna op «`Volgende`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Vul de bijbehorende parameters in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Vul de bijbehorende parameters in</p></figcaption></figure>
 
 ### 7. Kies de juiste parameters
 
@@ -50,7 +50,7 @@ Klik daarna op «`Volgende`».
 
 **VM-versie:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Kies de juiste parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Kies de juiste parameters</p></figcaption></figure>
 
 ### 8. Kopieer de broncode
 
@@ -60,11 +60,11 @@ Ga terug naar de console en klik op «`Broncode kopiëren`».
 
 Plak de gekopieerde code op de open source-pagina.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Plak de broncode van het contract</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Plak de broncode van het contract</p></figcaption></figure>
 
 ### 9. Klik op «Verzenden»
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Klik op «Verzenden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Klik op «Verzenden»</p></figcaption></figure>
 
 Na een korte tijd is het token open source.
 
@@ -72,7 +72,7 @@ Na een korte tijd is het token open source.
 
 Klik op het contractadres en daarna op «`Contract`»; je ziet dan dat het contract open source is.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>De broncode van het contract is geverifieerd</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>De broncode van het contract is geverifieerd</p></figcaption></figure>
 
 ### Verbind met GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -21,13 +21,13 @@ Biaya layanan platform **2 TON/operasi dompet**, gas on-chain terpisah; mendukun
 
 Buka halaman: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Tambah likuiditas"><figcaption><p>Halaman tambah likuiditas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Tambah likuiditas"><figcaption><p>Halaman tambah likuiditas</p></figcaption></figure>
 
 ### 2. Pilih pasangan trading
 
 Di "Pilih pasangan trading" pastikan token dasar dan koin acuan, lalu pilih pool STON.fi terkait.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Pilih pasangan trading"><figcaption><p>Kotak merah: pastikan pasangan TON / USD₮, dll.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Pilih pasangan trading"><figcaption><p>Kotak merah: pastikan pasangan TON / USD₮, dll.</p></figcaption></figure>
 
 ### 3. Atur jumlah setoran
 
@@ -38,19 +38,19 @@ Di "Atur jumlah setoran" isi jumlah salah satu sisi:
 
 Setelah menambah pool, Anda memperoleh token LP sesuai porsi LP.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Atur jumlah setoran"><figcaption><p>Kotak merah: isi jumlah di sisi TON atau USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Atur jumlah setoran"><figcaption><p>Kotak merah: isi jumlah di sisi TON atau USD₮</p></figcaption></figure>
 
 ### 4. Periksa pratinjau transaksi
 
 "Pratinjau transaksi" di kanan menampilkan jumlah kedua sisi, perkiraan LP, porsi LP setelah penambahan, slippage, biaya layanan, dan gas jaringan.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Pratinjau transaksi"><figcaption><p>Pratinjau: jumlah setoran, perkiraan LP, slippage, dan biaya layanan</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Pratinjau transaksi"><figcaption><p>Pratinjau: jumlah setoran, perkiraan LP, slippage, dan biaya layanan</p></figcaption></figure>
 
 ### 5. Tambah likuiditas
 
 Klik "Tambah likuiditas" dan konfirmasi transaksi di dompet. Setelah on-chain, LP masuk ke dompet dan cadangan kedua sisi pool bertambah.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Tombol tambah likuiditas"><figcaption><p>Kotak merah: setelah dompet terhubung klik "Tambah likuiditas"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Tombol tambah likuiditas"><figcaption><p>Kotak merah: setelah dompet terhubung klik "Tambah likuiditas"</p></figcaption></figure>
 
 ## Hasil dan catatan
 

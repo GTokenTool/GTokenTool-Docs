@@ -26,15 +26,15 @@ description: "मार्केटिंग रिटर्न टोकन: �
 
 टोकन जारी करने का पेज [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) खोलें, ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें, ऊपर दाईं ओर «वॉलेट कनेक्ट करें» पर क्लिक करें और **Injected** चुनें (ब्राउज़र एक्सटेंशन वॉलेट, जैसे MetaMask)।
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>ऊपर के नेटवर्क मेन्यू से नेटवर्क चुनें</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>वॉलेट कनेक्ट करते समय Injected चुनें</p></figcaption></figure>
 
 ### 2. मार्केटिंग रिटर्न टोकन चुनें और बुनियादी जानकारी भरें
 
 «टोकन टाइप चुनें» में **मार्केटिंग रिटर्न टोकन** पर क्लिक करें और टोकन का नाम, सिंबल, दशमलव अंक, कुल सप्लाई और मार्केटिंग वॉलेट का पता भरें।
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>मार्केटिंग रिटर्न टोकन चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>मार्केटिंग रिटर्न टोकन चुनें और बुनियादी जानकारी भरें</p></figcaption></figure>
 
 ### 3. ट्रेडिंग जोड़ी और फ़ीचर विकल्प भरें
 
@@ -42,13 +42,13 @@ description: "मार्केटिंग रिटर्न टोकन: �
 
 «फ़ीचर विकल्प» ज़रूरत के हिसाब से खोलें: लॉन्च सेटिंग, खरीद/बिक्री फ़ीस सेटिंग (मार्केटिंग/रिटर्न/बर्न का अनुपात), बॉट मारो, होल्डर पते बढ़ाएँ, खरीद सीमा चालू करें, ट्रांसफ़र फ़ीस, रेफ़रल रिबेट। «खरीद/बिक्री फ़ीस सेटिंग» न खोलने पर खरीद-बिक्री पर टैक्स नहीं लगता, और ऊपर बताए खरीद सीमा जैसे विकल्प भी लागू नहीं होते।
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी चुनें और ज़रूरत के हिसाब से फ़ीस व फ़ीचर सेट करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>ट्रेडिंग जोड़ी चुनें और ज़रूरत के हिसाब से फ़ीस व फ़ीचर सेट करें</p></figcaption></figure>
 
 ### 4. शुल्क जाँचें और डिप्लॉय करें
 
 जाँचें कि «इस बार का प्लेटफ़ॉर्म डिप्लॉयमेंट शुल्क» **0.05 BNB** है; वॉलेट का नेटवर्क शुल्क अलग से लगेगा। «टोकन बनाएँ» पर क्लिक करें, वॉलेट में नेटवर्क, प्लेटफ़ॉर्म शुल्क और गैस जाँचें, ट्रांज़ैक्शन की पुष्टि करें और चेन पर आने का इंतज़ार करें।
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>प्लेटफ़ॉर्म शुल्क जाँचकर «टोकन बनाएँ» पर क्लिक करें</p></figcaption></figure>
 
 ### 5. डिप्लॉय होने के बाद
 

@@ -18,19 +18,19 @@ Pega la dirección del contrato y el ABI; la página lista automáticamente todo
 
 En la tarjeta «Contrato y ABI», rellena la dirección, pega el ABI y pulsa «Analizar ABI». Si sale bien, debajo aparece «Métodos de lectura: X · Métodos de escritura: Y»; los contratos analizados quedan en el desplegable «Contratos guardados» del navegador local para la próxima vez.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>Pega el ABI y obtén el número de métodos de lectura y escritura</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>Pega el ABI y obtén el número de métodos de lectura y escritura</p></figcaption></figure>
 
 ### 2. Elige el método
 
 La tarjeta «Seleccionar método» separa los de lectura y los de escritura; los botones muestran la firma completa, por ejemplo `balanceOf(address)` o `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Métodos de lectura y escritura en dos grupos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Métodos de lectura y escritura en dos grupos</p></figcaption></figure>
 
 ### 3. Rellena los parámetros y lee
 
 Al elegir un método de lectura, rellena los parámetros según los campos (los arrays separados por comas) y pulsa «Leer». El resultado aparece en «Resultado»: «Total 1 vez: 1 correcta · 0 fallidas», y debajo el número de ejecución, el estado y el valor devuelto.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Tras leer balanceOf, devuelve el uint256 original</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Tras leer balanceOf, devuelve el uint256 original</p></figcaption></figure>
 
 El valor devuelto es el valor en cadena sin convertir por decimales: el saldo ERC-20 hay que dividirlo por `10^decimals`; el número de la imagen, dividido por 10^18, es la cantidad de tokens.
 
@@ -38,7 +38,7 @@ El valor devuelto es el valor en cadena sin convertir por decimales: el saldo ER
 
 Al elegir un método de escritura aparece la tarjeta «Modo de llamada»: «Número de llamadas», 1 para una sola y hasta 50; «Intervalo por ronda (ms)», 0 para empezar en cuanto termina la anterior y máximo 60000 ms. La firma se elige entre «Monedero conectado (confirmación por transacción)» o «Clave privada local (sin confirmación por transacción)».
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Los métodos de escritura admiten veces, intervalo y forma de firma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Los métodos de escritura admiten veces, intervalo y forma de firma</p></figcaption></figure>
 
 Antes de escribir puedes pulsar «Llamada estática (sin gas)» para ejecutar una vez y obtener el valor devuelto o el motivo exacto del fallo; si todo está bien, pulsa «Enviar transacción» o «Repetir N veces». Pulsar «Detener» durante el bucle solo afecta a las rondas siguientes; las transacciones ya enviadas no se pueden retirar.
 

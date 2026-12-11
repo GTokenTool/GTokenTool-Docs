@@ -24,25 +24,25 @@ Menu Chrome → **Pengaturan** → **Privasi dan keamanan**.
 
 Buka **Pengaturan situs** (atau "Cookie dan data situs").
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Lihat izin dan data situs
 
 Masuk ke daftar "Lihat izin dan data yang disimpan di perangkat Anda untuk setiap situs".
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Cari dan hapus situs tujuan
 
 Cari `gtokentool` atau domain spesifik → buka situs tersebut → **Hapus data** / bersihkan.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Kembali ke situs dan hard refresh
 
 Buka GTokenTool lagi, gunakan `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) untuk memaksa refresh, lalu hubungkan dompet dan coba lagi.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Hasil dan catatan
 

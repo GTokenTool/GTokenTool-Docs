@@ -28,13 +28,13 @@ Ouvrez la page de clonage : [https://sol.gtokentool.com/zh-CN/Token/cloneToken](
 
 La langue se change en haut à droite. Sélectionnez le nœud **Main**, puis cliquez sur la connexion et confirmez dans le portefeuille. Les captures ci-dessous utilisent le testnet ; pour une opération réelle, choisissez Main.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-19.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le réseau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-connect.png" alt=""><figcaption><p>Connecter le portefeuille et choisir le réseau</p></figcaption></figure>
 
 ### 2. Saisir l’adresse de contrat du token à cloner
 
 Collez l’adresse de contrat du token à cloner dans le champ.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-28-56.png" alt=""><figcaption><p>Saisir l’adresse du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-address.png" alt=""><figcaption><p>Saisir l’adresse du token</p></figcaption></figure>
 
 Si vous ne connaissez pas encore l’adresse du contrat, cherchez-la sur une plateforme de cours ou dans l’explorateur. Voici où la trouver sur quelques plateformes courantes :
 
@@ -58,7 +58,7 @@ PUMP ([https://pump.fun](https://pump.fun)) :
 
 Dès l’adresse saisie, l’outil lit les informations du token d’origine et les préremplit : nom complet, symbole, précision, offre totale, description et logo. Vérifiez le résultat et assurez-vous qu’il s’agit bien du token à cloner.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Consulter les informations du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-loaded.png" alt=""><figcaption><p>Consulter les informations du token</p></figcaption></figure>
 
 ### 4. Modifier les informations et les autorités
 
@@ -66,7 +66,7 @@ Ajustez les champs selon vos besoins, par exemple en changeant le nom complet ou
 
 Choisissez ensuite, dans la configuration des autorités, si vous renoncez aux autorités de mise à jour, de gel et de mint. Leur signification est la même que pour une création classique : voir « Options avancées » dans [Créer un token Solana en un clic](token-creation.md).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2026-12-08_16-29-44.png" alt=""><figcaption><p>Modifier les informations du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-clone-edit.png" alt=""><figcaption><p>Modifier les informations du token</p></figcaption></figure>
 
 ### 5. Envoyer pour finaliser le clonage
 

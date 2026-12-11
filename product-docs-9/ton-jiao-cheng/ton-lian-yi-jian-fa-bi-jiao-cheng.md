@@ -28,7 +28,7 @@ Auf der GTokenTool-TON-Seite trägst du Name, Kürzel, Dezimalstellen, Anfangspr
 
 Wähle im Fenster **Wallets** und dann **Tonkeeper**; bestätige die Verbindung anschließend in der Wallet.
 
-<figure><img src="../.gitbook/assets/ton-connect-wallet-2026-12.png" alt=""><figcaption><p>Oben rechts auf „Wallet verbinden“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Oben rechts auf „Wallet verbinden“ klicken</p></figcaption></figure>
 
 ### 2. Token-Daten eintragen
 
@@ -44,7 +44,7 @@ Wähle im Fenster **Wallets** und dann **Tonkeeper**; bestätige die Verbindung 
 
 **Beschreibung:** optional, ein Satz zum Projekt.
 
-<figure><img src="../.gitbook/assets/ton-create-form-2026-12.png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-create-form.png" alt=""><figcaption><p>Token-Daten eintragen</p></figcaption></figure>
 
 ### 3. Kosten prüfen und deployen
 
@@ -52,7 +52,7 @@ Unten auf der Seite listet „Kostenaufstellung“ die Plattformgebühr von **5 
 
 Stimmen die Angaben, klicke auf „Deployen“, bestätige die Transaktion in Tonkeeper und bezahle die Gebühr; danach heißt es warten, bis die Transaktion on-chain ist. (Der Titel des Wallet-Fensters kann „Keeper“ lauten – das ist dieselbe Wallet. Ohne verbundene Wallet heißt der Button „Wallet verbinden“ und wird erst nach dem Verbinden zu „Deployen“.)
 
-<figure><img src="../.gitbook/assets/ton3.png" alt=""><figcaption><p>Transaktion in der Wallet bestätigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Transaktion in der Wallet bestätigen</p></figcaption></figure>
 
 ### 4. Nach dem Deployment
 

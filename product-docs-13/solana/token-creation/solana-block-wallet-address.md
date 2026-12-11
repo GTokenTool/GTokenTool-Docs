@@ -22,7 +22,7 @@ description: "टोकन के फ़्रीज़ अधिकार स�
 
 वॉलेट कनेक्ट करें और नेटवर्क नोड में **Main** (मेननेट) चुनें।
 
-<figure><img src="../../.gitbook/assets/image (510).png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-connect-modal.png" alt=""><figcaption><p>वॉलेट कनेक्ट करें और नेटवर्क चुनें</p></figcaption></figure>
 
 ### 2. तरीका चुनें: एक अकाउंट फ़्रीज़ / अनफ़्रीज़
 
@@ -30,13 +30,13 @@ description: "टोकन के फ़्रीज़ अधिकार स�
 
 एक पता हो तो «फ़्रीज़ / अनफ़्रीज़» पर क्लिक करें। इससे एक होल्डर वॉलेट या एक टोकन अकाउंट फ़्रीज़ या अनफ़्रीज़ होता है। फ़्रीज़ किए गए अकाउंट में यह टोकन न आ सकेगा और न बाहर जा सकेगा।
 
-<figure><img src="../../.gitbook/assets/image (511).png" alt=""><figcaption><p>एक अकाउंट फ़्रीज़ करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-single.png" alt=""><figcaption><p>एक अकाउंट फ़्रीज़ करना</p></figcaption></figure>
 
 ### 3. पता भरें और «फ़्रीज़» या «अनफ़्रीज़» चलाएँ
 
 पहले «टोकन पता» में टोकन का पता डालें। लोड होने पर दाईं ओर «कार्य सारांश» में फ़्रीज़ अधिकार वाला पता और यह दिखेगा कि अभी कनेक्ट वॉलेट के पास अधिकार है या नहीं («अभी कनेक्ट वॉलेट के पास अधिकार है» दिखे, तभी आगे बढ़ें)।
 
-<figure><img src="../../.gitbook/assets/image (513).png" alt=""><figcaption><p>टोकन पता डालना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-token.png" alt=""><figcaption><p>टोकन पता डालना</p></figcaption></figure>
 
 इसके बाद «कार्य पता» में ये चीज़ें क्रम से पूरी करें:
 
@@ -46,33 +46,33 @@ description: "टोकन के फ़्रीज़ अधिकार स�
 
 भरने के बाद दाईं ओर कार्य सारांश में टोकन सिंबल, लक्ष्य पते पर टोकन की मात्रा और फ़्रीज़ स्थिति दिखेगी। सब जाँच लें, फिर दाईं ओर के बटन पर क्लिक करके वॉलेट में ट्रांज़ैक्शन की पुष्टि करें।
 
-<figure><img src="../../.gitbook/assets/image (514).png" alt=""><figcaption><p>पता प्रकार चुनें, पता भरें और क्रिया चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-target.png" alt=""><figcaption><p>पता प्रकार चुनें, पता भरें और क्रिया चुनें</p></figcaption></figure>
 
 ### 4. बैच में फ़्रीज़ / अनफ़्रीज़
 
 एक साथ कई पतों पर काम करना हो तो «बैच में फ़्रीज़ / अनफ़्रीज़» पर क्लिक करें। यह पहले होल्डर पते छाँटता है, फिर चुने गए अकाउंट पर एक साथ फ़्रीज़ या अनफ़्रीज़ करता है।
 
-<figure><img src="../../.gitbook/assets/image (512).png" alt=""><figcaption><p>बैच में फ़्रीज़ करना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk.png" alt=""><figcaption><p>बैच में फ़्रीज़ करना</p></figcaption></figure>
 
 **① टोकन पता भरें**: एक पते वाले काम की तरह पहले टोकन का पता डालें।
 
-<figure><img src="../../.gitbook/assets/image (515).png" alt=""><figcaption><p>टोकन पता डालना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-token.png" alt=""><figcaption><p>टोकन पता डालना</p></figcaption></figure>
 
 **② पता प्रकार और क्रिया चुनें**: पता प्रकार में «होल्डर वॉलेट पता» या «होल्डर अकाउंट पता» चुनें; क्रिया में «फ़्रीज़» या «अनफ़्रीज़»।
 
-<figure><img src="../../.gitbook/assets/image (516).png" alt=""><figcaption><p>पता प्रकार और क्रिया चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-type.png" alt=""><figcaption><p>पता प्रकार और क्रिया चुनें</p></figcaption></figure>
 
 **③ फ़िल्टर शर्तें सेट करें (वैकल्पिक)**: «होल्डिंग वैल्यू» (≥ कितने SOL) और «टोकन बैलेंस» (≥ कितने) भर सकते हैं। होल्डिंग वैल्यू मौजूदा कीमत से टोकन की मात्रा में बदल दी जाती है; दोनों भरने पर किसी एक शर्त पर खरा उतरने वाले सभी पते रखे जाते हैं।
 
-<figure><img src="../../.gitbook/assets/image (517).png" alt=""><figcaption><p>होल्डिंग वैल्यू और टोकन बैलेंस (वैकल्पिक)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-filters.png" alt=""><figcaption><p>होल्डिंग वैल्यू और टोकन बैलेंस (वैकल्पिक)</p></figcaption></figure>
 
 **④ व्हाइटलिस्ट भरें (वैकल्पिक)**: हर पंक्ति में एक वॉलेट पता। व्हाइटलिस्ट वाले पते फ़्रीज़ नहीं होंगे।
 
-<figure><img src="../../.gitbook/assets/image (519).png" alt=""><figcaption><p>व्हाइटलिस्ट (छोड़े जाने वाले पते)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-allowlist.png" alt=""><figcaption><p>व्हाइटलिस्ट (छोड़े जाने वाले पते)</p></figcaption></figure>
 
 **⑤ फ़्रीज़ सूची बनाएँ**: «होल्डर वॉलेट पते सर्च करें» पर क्लिक करें; शर्तों पर खरा उतरने वाले पते «ब्लैकलिस्ट» में जुड़ जाएँगे और पतों की संख्या दिखेगी। सूची एक-एक करके जाँचें, फिर बैच ऑपरेशन सबमिट करें और वॉलेट में ट्रांज़ैक्शन की पुष्टि करें।
 
-<figure><img src="../../.gitbook/assets/image (521).png" alt=""><figcaption><p>होल्डर वॉलेट पते सर्च करके फ़्रीज़ सूची बनाना</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltok-freeze-bulk-query.png" alt=""><figcaption><p>होल्डर वॉलेट पते सर्च करके फ़्रीज़ सूची बनाना</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

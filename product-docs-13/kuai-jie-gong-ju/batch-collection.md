@@ -18,19 +18,19 @@ description: "कई वॉलेट पतों में बिखरे BNB 
 
 [बल्क कलेक्शन](https://gtokentool.com/collection?chainId=56) खोलें। टोकन का पता खाली छोड़ें तो नेटिव कॉइन इकट्ठा होगा; «यहाँ इकट्ठा करें» में लक्ष्य पता भरें, और «हर वॉलेट से कितना भेजें» खाली छोड़ने का मतलब है गैस के लिए ज़रूरी रकम छोड़कर बाकी सब भेज देना।
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>टोकन का पता, कलेक्शन का लक्ष्य और हर वॉलेट से भेजने की मात्रा</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>टोकन का पता, कलेक्शन का लक्ष्य और हर वॉलेट से भेजने की मात्रा</p></figcaption></figure>
 
 ### 2. स्रोत वॉलेट इम्पोर्ट करें
 
 हर वॉलेट की प्राइवेट की एक पंक्ति में, या कॉमा/स्पेस से अलग करके डालें। प्राइवेट की सिर्फ़ पेज की मेमोरी में लोकल साइनिंग के लिए रहती है, अपलोड नहीं होती और डिस्क पर सेव नहीं होती; इम्पोर्ट के बाद पहचाने गए वॉलेट और उनका बैलेंस दिख जाते हैं।
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>इम्पोर्ट के बाद पहचाने गए वॉलेट और बैलेंस दिखते हैं</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>इम्पोर्ट के बाद पहचाने गए वॉलेट और बैलेंस दिखते हैं</p></figcaption></figure>
 
 ### 3. कलेक्शन शुरू करें और वॉलेट में पुष्टि करें
 
 लक्ष्य पता और वॉलेट की संख्या मिला लें, फिर «कलेक्शन शुरू करें» दबाएँ; हर वॉलेट अपनी गैस ख़ुद देता है, जिनमें बैलेंस कम होगा वे छोड़ दिए जाएँगे और कारण भी बताया जाएगा।
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>मिलान करने के बाद कलेक्शन शुरू करें</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>मिलान करने के बाद कलेक्शन शुरू करें</p></figcaption></figure>
 
 ## नतीजा और ज़रूरी बातें
 

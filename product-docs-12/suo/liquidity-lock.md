@@ -28,9 +28,9 @@ Open [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/l
 
 Kom je binnen via de liquiditeitsingang van de tokenconsole, dan vult de pagina het LP-tokenadres van de huidige pool alvast in en kun je direct naar stap 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Kies Injected bij het verbinden van je wallet</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Handelspaar kiezen en het LP-tokenadres laten uitlezen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Handelspaar kiezen en het LP-tokenadres laten uitlezen</p></figcaption></figure>
 
 ### 2. Het LP-tokenadres uitlezen
 
@@ -46,7 +46,7 @@ Je kunt ook naar de handmatige modus schakelen en direct het LP-tokencontractadr
 * **Ontgrendeltijd**: moet in de toekomst liggen.
 * **Naam van de vergrendeling**: wordt in het contract vastgelegd en mag leeg blijven, bijvoorbeeld «Liquiditeit 2 jaar vergrendeld».
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Handelspaar kiezen, het LP-adres uitlezen en de vergrendelingsparameters invullen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Handelspaar kiezen, het LP-adres uitlezen en de vergrendelingsparameters invullen</p></figcaption></figure>
 
 ### 4. Versturen
 
@@ -54,7 +54,7 @@ De eerste keer moet je de LP-tokens goedkeuren voor het lockcontract; is de goed
 
 Klik op `Liquiditeit vergrendelen` en rond de goedkeurings- en vergrendelingstransactie af in je wallet. Na succes zie je deze LP-vergrendeling terug in [Mijn lockrecords](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Controleer alles en klik op «Versturen» om in je wallet goed te keuren en te vergrendelen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Controleer alles en klik op «Versturen» om in je wallet goed te keuren en te vergrendelen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 
@@ -63,7 +63,7 @@ Klik op `Liquiditeit vergrendelen` en rond de goedkeurings- en vergrendelingstra
 * Voor die tijd kun je `Vergrendelingsduur verlengen` of `Meer vergrendelen`; minder vergrendelen ondersteunt het contract niet.
 * De vergrendeling heeft geen invloed op de handel: gebruikers kunnen gewoon blijven kopen en verkopen, alleen de liquiditeit van de pool kan voor de ontgrendeling niet worden weggehaald.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Na het aanmaken zie je de vergrendeling in «Mijn lockrecords»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Na het aanmaken zie je de vergrendeling in «Mijn lockrecords»</p></figcaption></figure>
 
 ## Veelgestelde vragen (FAQ)
 

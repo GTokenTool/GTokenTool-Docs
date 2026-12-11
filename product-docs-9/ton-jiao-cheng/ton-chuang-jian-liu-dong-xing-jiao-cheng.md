@@ -21,7 +21,7 @@ Die Plattformgebühr beträgt **2 TON pro Wallet-Aktion**, Gas on-chain kommt ex
 
 Öffne die Seite: [https://ton.gtokentool.com/fluidity/create](https://ton.gtokentool.com/fluidity/create)
 
-<figure><img src="../.gitbook/assets/ton-liq-create-open-2026-12.png" alt="Liquidität anlegen"><figcaption><p>Seite zum Anlegen der Liquidität</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-open.png" alt="Liquidität anlegen"><figcaption><p>Seite zum Anlegen der Liquidität</p></figcaption></figure>
 
 ### 2. Wallet vorbereiten
 
@@ -30,13 +30,13 @@ Die Plattformgebühr beträgt **2 TON pro Wallet-Aktion**, Gas on-chain kommt ex
 
 Nach dem Import zeigt die Seite Wallet-Adresse und TON-Guthaben.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-wallet-2026-12.png" alt="Wallet vorbereiten"><figcaption><p>Wallet verbinden oder unten Schlüssel/Seed-Phrase importieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-wallet.png" alt="Wallet vorbereiten"><figcaption><p>Wallet verbinden oder unten Schlüssel/Seed-Phrase importieren</p></figcaption></figure>
 
 ### 3. DEX wählen
 
 Prüfe unter „DEX-Auswahl“ **STON.fi**. Aktuell wird nur STON.fi unterstützt, weitere DEX sind in Vorbereitung.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-dex-2026-12.png" alt="DEX wählen"><figcaption><p>Roter Rahmen: STON.fi wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="DEX wählen"><figcaption><p>Roter Rahmen: STON.fi wählen</p></figcaption></figure>
 
 ### 4. Token A und Token B festlegen
 
@@ -46,7 +46,7 @@ Prüfe unter „DEX-Auswahl“ **STON.fi**. Aktuell wird nur STON.fi unterstütz
 
 Das Verhältnis der ersten Einzahlung ist der Startpreis des Pools. Bei 100 TON und 10.000 Token liegt der Startpreis zum Beispiel bei 1 TON = 100 Token.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-tokens-2026-12.png" alt="Token A/B festlegen"><figcaption><p>Roter Rahmen: Token B wählen, dann beide Mengen eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-liq-create-tokens.png" alt="Token A/B festlegen"><figcaption><p>Roter Rahmen: Token B wählen, dann beide Mengen eintragen</p></figcaption></figure>
 
 ### 5. Slippage und Kosten prüfen
 
@@ -54,13 +54,13 @@ Das Verhältnis der ersten Einzahlung ist der Startpreis des Pools. Bei 100 TON 
 * **Gebühr**: 2 TON pro Wallet-Aktion, Gas on-chain extra.
 * Prüfe, dass TON und Jetton in der Wallet ausreichen.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-slippage-2026-12.png" alt="Slippage und Kosten"><figcaption><p>Roter Rahmen: Slippage; darunter die Gebührenhinweise</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-slippage.png" alt="Slippage und Kosten"><figcaption><p>Roter Rahmen: Slippage; darunter die Gebührenhinweise</p></figcaption></figure>
 
 ### 6. Liquidität anlegen
 
 Klicke auf „Liquidität anlegen“ und bestätige die Transaktion in der Wallet. Sobald sie on-chain ist, erscheint der Pool bei STON.fi und die LP landen in deiner Wallet.
 
-<figure><img src="../.gitbook/assets/ton-liq-create-submit-2026-12.png" alt="Schaltfläche Liquidität anlegen"><figcaption><p>Roter Rahmen: Liquidität anlegen; der Button ist aktiv, sobald Wallet verbunden und alles ausgefüllt ist</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Schaltfläche Liquidität anlegen"><figcaption><p>Roter Rahmen: Liquidität anlegen; der Button ist aktiv, sobald Wallet verbunden und alles ausgefüllt ist</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

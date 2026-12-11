@@ -23,19 +23,19 @@ Orca adalah salah satu DEX utama di Solana. Anda bisa menambah pool di UI resmi 
 
 1. Buka pintu likuiditas/pool di [https://www.orca.so](https://www.orca.so) (dokumentasi lama umumnya `orca.so/create-pool`), hubungkan dompet. Isi info token:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Pilih pasangan token dan jenis pool, masukkan jumlah atau rentang harga.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Konfirmasi transaksi; simpan info posisi. Bisa dilihat di Liquidity / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Saat menarik, kurangi likuiditas atau tutup posisi di halaman posisi, lalu konfirmasi di dompet.
 

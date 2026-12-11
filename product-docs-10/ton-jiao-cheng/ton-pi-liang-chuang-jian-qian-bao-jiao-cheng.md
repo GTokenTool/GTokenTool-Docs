@@ -23,19 +23,19 @@ Sayfayı açın: [https://ton.gtokentool.com/send?tab=2](https://ton.gtokentool.
 
 Sayfa cüzdan bağlamanızı gerektirmez; sayıyı girip üretmeye başlarsınız.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-open-2026-12.png" alt="Cüzdan oluşturucu"><figcaption><p>Cüzdan oluşturucu girişi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-open.png" alt="Cüzdan oluşturucu"><figcaption><p>Cüzdan oluşturucu girişi</p></figcaption></figure>
 
 ### 2. Üretim sayısını girin
 
 "Sayı gir" alanına üretilecek cüzdan sayısını yazın. 500 sınırı yoktur; sayı büyüdükçe üretim süresi uzar.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-count-2026-12.png" alt="Üretim sayısını girin"><figcaption><p>Sayıyı giriş alanına yazın (kırmızı kutu)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Üretim sayısını girin"><figcaption><p>Sayıyı giriş alanına yazın (kırmızı kutu)</p></figcaption></figure>
 
 ### 3. Cüzdan oluştur’a tıklayın
 
 "Cüzdan oluştur"a tıkladıktan sonra sayfa "Oluşturuluyor x / toplam" bilgisini ve ilerleme çubuğunu gösterir; tablo her 25 cüzdanda bir güncellenir. Üretim sırasında istediğiniz an "Durdur"a tıklayabilirsiniz; o ana kadar üretilen cüzdanlar korunur.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-progress-2026-12.png" alt="Üretim ilerlemesi"><figcaption><p>Kırmızı kutu: ilerleme ve "Durdur" düğmesi; altta üretilen cüzdanlar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Üretim ilerlemesi"><figcaption><p>Kırmızı kutu: ilerleme ve "Durdur" düğmesi; altta üretilen cüzdanlar</p></figcaption></figure>
 
 Üretim tamamlandığında tablo her cüzdanın adresini ve özel anahtarını (kurtarma ifadesi) listeler; sıradaki adım Excel’e aktarmaktır.
 
@@ -45,7 +45,7 @@ Sayfa cüzdan bağlamanızı gerektirmez; sayıyı girip üretmeye başlarsını
 
 Yeni bir parti üretmeyi düşünüyorsanız önce mevcut partiyi aktarın; yeni parti tabloyu değiştirir, üzerine ekleme yapmaz.
 
-<figure><img src="../.gitbook/assets/ton-batch-wallets-export-2026-12.png" alt="Excel’e aktarma"><figcaption><p>Kırmızı kutu: üretim bitince "Excel’e aktar"a tıklayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Excel’e aktarma"><figcaption><p>Kırmızı kutu: üretim bitince "Excel’e aktar"a tıklayın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

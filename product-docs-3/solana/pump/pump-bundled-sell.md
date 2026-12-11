@@ -25,13 +25,13 @@ Buka: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.co
 
 Judul halaman "Jual massal banyak dompet". Klik **Connect** dan pastikan **Solana Mainnet**. Halaman ini tidak memiliki dropdown DEX / jenis pool; PUMP / SEL di bar atas adalah label statis.
 
-<figure><img src="../../.gitbook/assets/pump-sell-01-full.png" alt="Halaman jual massal banyak dompet sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: alamat token, daftar dompet, dan tip akselerasi; tombol operasi Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Halaman jual massal banyak dompet sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: alamat token, daftar dompet, dan tip akselerasi; tombol operasi Connect</p></figcaption></figure>
 
 ### 2. Masukkan alamat token
 
 Di "01 Alamat token", isi token yang akan dijual sesuai placeholder "Pilih atau masukkan alamat token".
 
-<figure><img src="../../.gitbook/assets/pump-sell-02-token-empty.png" alt="Input alamat token kosong"><figcaption><p>Pilih atau masukkan token yang akan dijual di alamat token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Input alamat token kosong"><figcaption><p>Pilih atau masukkan token yang akan dijual di alamat token</p></figcaption></figure>
 
 ### 3. Impor dompet penjual
 
@@ -41,7 +41,7 @@ Di "02 Daftar dompet" klik "Impor dompet". Bisa juga memakai "Muat ulang dompet"
 Lakukan hanya di pintu impor halaman resmi; jangan kirim private key ke orang lain atau menempelnya di chat. Setelah impor, disarankan klik "Muat ulang dompet" untuk memeriksa saldo sebelum lanjut.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-sell-03-wallets-empty.png" alt="Status kosong daftar dompet"><figcaption><p>Jika daftar dompet kosong, klik "Impor dompet" untuk menambah; tersedia muat ulang, hapus semua, transfer, kumpulkan</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Status kosong daftar dompet"><figcaption><p>Jika daftar dompet kosong, klik "Impor dompet" untuk menambah; tersedia muat ulang, hapus semua, transfer, kumpulkan</p></figcaption></figure>
 
 ### 4. Periksa biaya dan atur tip bribe
 
@@ -55,7 +55,7 @@ Di "03 Tip akselerasi" pilih **Default 0,0001** / **Cepat 0,0003** / **Sangat ce
 
 Pengantar halaman dan baris "Pihak yang menanggung biaya" di panduan juga menulis: alamat pertama membayar biaya layanan, **alamat terakhir membayar tip Jito**. Ini berbeda dari formulir yang menyebut "tip bribe juga dipotong dari dompet pertama". Baca kedua penjelasan dan ikuti teks aktual halaman sebelum mengirim.
 
-<figure><img src="../../.gitbook/assets/pump-sell-04-tip-fees.png" alt="Penjelasan biaya dan tip akselerasi"><figcaption><p>Periksa biaya layanan, tip bribe, dan biaya jaringan, lalu pilih tingkat tip akselerasi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Penjelasan biaya dan tip akselerasi"><figcaption><p>Periksa biaya layanan, tip bribe, dan biaya jaringan, lalu pilih tingkat tip akselerasi</p></figcaption></figure>
 
 ## Hasil dan catatan
 

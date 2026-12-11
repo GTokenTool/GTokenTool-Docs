@@ -27,7 +27,7 @@ description: "التحويل من عدة محافظ إلى عدة محافظ ع�
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، ويمكنك أيضًا التبديل من «هذه الوحدة» على اليمين. وتجري الصفحة العملية على ثلاث خطوات: «تجهيز ← تأكيد ← إرسال جماعي».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. اختر العملة ووضع المبلغ
 
@@ -42,9 +42,9 @@ description: "التحويل من عدة محافظ إلى عدة محافظ ع�
 * **محافظ الإرسال (المفاتيح الخاصة)**: الصق مفتاحًا خاصًا في كل سطر، أو ارفع ملفًا؛ ومفاتيح Sui من نوع Ed25519 فقط؛
 * **عناوين الاستلام**: عنوان في كل سطر، أو ارفع ملفًا؛ وتُزال التكرارات تلقائيًا.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="إعدادات من عدة إلى عدة"><figcaption><p>وضع المبلغ ومحافظ الإرسال وعناوين الاستلام</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="إعدادات من عدة إلى عدة"><figcaption><p>وضع المبلغ ومحافظ الإرسال وعناوين الاستلام</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="الكميات والإرسال"><figcaption><p>الكمية لكل عنوان استلام واستعلام الرصيد وخريطة الإرسال والاستلام</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="الكميات والإرسال"><figcaption><p>الكمية لكل عنوان استلام واستعلام الرصيد وخريطة الإرسال والاستلام</p></figcaption></figure>
 
 ### 4. حدد الكمية لكل عنوان استلام
 

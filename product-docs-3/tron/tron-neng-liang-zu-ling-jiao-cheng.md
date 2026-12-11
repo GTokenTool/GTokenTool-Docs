@@ -19,7 +19,7 @@ Buka halaman: [https://tron.gtokentool.com/energy](https://tron.gtokentool.com/e
 
 Halaman menampilkan harga energy pasar saat ini, jumlah order minimum/maksimum, dan durasi yang didukung.
 
-<figure><img src="../.gitbook/assets/tron-energy-form.png" alt="Order sewa energy"><figcaption><p>Isi jumlah sewa dan durasi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-form.png" alt="Order sewa energy"><figcaption><p>Isi jumlah sewa dan durasi</p></figcaption></figure>
 
 ### 2. Hubungkan dompet
 
@@ -39,7 +39,7 @@ Setelah diisi, di kanan tampil info order, jumlah yang harus dibayar, dan "perki
 
 Contoh: sewa 100.000 energy, 1 jam, penawaran halaman sekitar **8,75 TRX**, diperkirakan cukup untuk 3 transfer TRC-20 biasa.
 
-<figure><img src="../.gitbook/assets/tron-energy-quote.png" alt="Penawaran energy"><figcaption><p>Info order, jumlah bayar, dan perkiraan jumlah transfer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-energy-quote.png" alt="Penawaran energy"><figcaption><p>Info order, jumlah bayar, dan perkiraan jumlah transfer</p></figcaption></figure>
 
 ### 6. Bayar dan pastikan masuk
 

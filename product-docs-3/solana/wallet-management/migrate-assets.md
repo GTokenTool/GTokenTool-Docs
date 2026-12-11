@@ -23,7 +23,7 @@ Buka halaman: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](
 
 Pilih **Solana Mainnet** di kanan atas, klik "Connect" untuk menghubungkan dompet.
 
-<figure><img src="../../.gitbook/assets/03-migrate-source.png" alt="Migrasi aset satu dompet"><figcaption><p>Dompet sumber: satu dompet / banyak dompet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Migrasi aset satu dompet"><figcaption><p>Dompet sumber: satu dompet / banyak dompet</p></figcaption></figure>
 
 ### 2. Satu dompet: centang aset dan isi alamat penerima
 
@@ -31,7 +31,7 @@ Mode "Satu dompet" default memindai dompet yang terhubung. Klik "Muat ulang daft
 
 Isi alamat tujuan di "Masukkan alamat penerima". Di bawah dirangkum jumlah dompet terpilih, jumlah token, dan perkiraan biaya.
 
-<figure><img src="../../.gitbook/assets/03-migrate-list.png" alt="Daftar token"><figcaption><p>Muat ulang daftar, centang aset, dan "Sertakan transfer SOL"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Daftar token"><figcaption><p>Muat ulang daftar, centang aset, dan "Sertakan transfer SOL"</p></figcaption></figure>
 
 ### 3. Banyak dompet: impor lalu migrasi (opsional)
 
@@ -42,11 +42,11 @@ Beralih ke "Banyak dompet", klik "Impor dompet", pilih:
 
 Saat impor manual, tempel private key per baris atau unggah file; sistem menghapus duplikat. Anda juga bisa mencentang "Simpan juga ke asisten dompet lokal".
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-multi-wallet.png" alt="Mode banyak dompet"><figcaption><p>Mode banyak dompet: impor dompet lalu migrasi massal</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Mode banyak dompet"><figcaption><p>Mode banyak dompet: impor dompet lalu migrasi massal</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-menu.png" alt="Menu impor dompet"><figcaption><p>Menu impor: asisten dompet lokal / impor manual</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-menu.png" alt="Menu impor dompet"><figcaption><p>Menu impor: asisten dompet lokal / impor manual</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/03-migrate-assets-import-modal.png" alt="Popup impor dompet"><figcaption><p>Impor manual: satu private key per baris, bisa unggah file</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-import-modal.png" alt="Popup impor dompet"><figcaption><p>Impor manual: satu private key per baris, bisa unggah file</p></figcaption></figure>
 
 {% hint style="warning" %}
 Private key hanya dipakai lokal untuk tanda tangan. Setelah operasi yang melibatkan private key selesai, disarankan mengganti dompet; jangan menempel private key di lingkungan yang tidak dipercaya.
@@ -56,7 +56,7 @@ Private key hanya dipakai lokal untuk tanda tangan. Setelah operasi yang melibat
 
 Setelah memastikan alamat penerima dan aset yang dicentang, klik tombol migrasi dan konfirmasi tanda tangan di dompet. Biaya jaringan aktual bisa sedikit berfluktuasi; ikuti hasil on-chain.
 
-<figure><img src="../../.gitbook/assets/03-migrate-receive.png" alt="Alamat penerima dan biaya"><figcaption><p>Alamat penerima, ringkasan, dan biaya; tanda tangan setelah Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-receive.png" alt="Alamat penerima dan biaya"><figcaption><p>Alamat penerima, ringkasan, dan biaya; tanda tangan setelah Connect</p></figcaption></figure>
 
 ## Hasil dan catatan
 

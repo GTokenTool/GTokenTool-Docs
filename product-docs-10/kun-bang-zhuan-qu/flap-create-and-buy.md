@@ -38,9 +38,9 @@ Bu yazıdaki ekran görüntülerinde yer alan token adları, adresler ve bakiyel
 * **Yalnızca iç havuzu bundle’la**: Yalnızca oluşturma + iç havuz alımı yapılır, dış havuza geçilmez;
 * **Oluştur ve doğrudan dış havuza geçir**: İç havuz dolduktan sonra PancakeSwap’ta ilk alıma devam edilir, en az 3 cüzdan gerekir (1 oluşturma, 1 iç havuz, 1 dış havuz).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Flap iç havuzu: önce ağı doğrulayın, sonra çıkış yöntemini seçin</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Flap iç havuzu: önce ağı doğrulayın, sonra çıkış yöntemini seçin</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Çıkış yöntemi: yalnızca iç havuzu bundle’la / oluştur ve doğrudan dış havuza geçir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Çıkış yöntemi: yalnızca iç havuzu bundle’la / oluştur ve doğrudan dış havuza geçir</p></figcaption></figure>
 
 ### 2. Cüzdanları hazırlayın
 
@@ -51,7 +51,7 @@ Bu yazıdaki ekran görüntülerinde yer alan token adları, adresler ve bakiyel
 
 1. cüzdan oluşturmayı ve tüm hizmet ücretlerini öder; her cüzdan yaklaşık 0.001 BNB ağ ücreti ayırmalıdır. Hazır olduğunda «İleri» düğmesine tıklayın.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Cüzdanları hazırlayın: cüzdan oluşturun veya içe aktarın, ilki oluşturma ve ödemeyi üstlenir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Cüzdanları hazırlayın: cüzdan oluşturun veya içe aktarın, ilki oluşturma ve ödemeyi üstlenir</p></figcaption></figure>
 
 ### 3. Token bilgilerini girin
 
@@ -64,7 +64,7 @@ Bu yazıdaki ekran görüntülerinde yer alan token adları, adresler ve bakiyel
 
 Doldurduktan sonra «İleri» tıklanabilir hale gelir; görsel veya ad eksikse sihirbazın üstünde neyin eksik olduğu doğrudan belirtilir.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Tokenı girin: logo, ad, kısaltma, açıklama, havuz tokenı ve sosyal bağlantılar</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Tokenı girin: logo, ad, kısaltma, açıklama, havuz tokenı ve sosyal bağlantılar</p></figcaption></figure>
 
 ### 4. Vergiyi ayarlayın (isteğe bağlı)
 
@@ -79,7 +79,7 @@ Doldurduktan sonra «İleri» tıklanabilir hale gelir; görsel veya ad eksikse 
 
 Sayfa «güncel toplam %x» değerini anlık gösterir; yalnızca 100% olduğunda devam edilebilir.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>Vergi dağılımındaki dört kalemin toplamı 100% olmalıdır</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>Vergi dağılımındaki dört kalemin toplamı 100% olmalıdır</p></figcaption></figure>
 
 ### 5. Kasayı etkinleştirin (isteğe bağlı)
 
@@ -87,7 +87,7 @@ Vergiyi kasa kurallarına göre yapılandırmanız gerekiyorsa «Daha fazla ayar
 
 İşlem sırası: kasa fabrikasını seçin (veya adresi yapıştırın) → «Kasa parametrelerini oku» düğmesine tıklayın → kasanın istediği alanları doldurun → sonraki adıma geçin. Kasaya ihtiyacınız yoksa işareti kaldırılmış bırakın.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>Kasa (Vault) isteğe bağlı bir özelliktir; önce verginin açılması ve BNB havuz tokenının kullanılması gerekir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>Kasa (Vault) isteğe bağlı bir özelliktir; önce verginin açılması ve BNB havuz tokenının kullanılması gerekir</p></figcaption></figure>
 
 ### 6. Alımları ayarlayın
 
@@ -101,7 +101,7 @@ Vergiyi kasa kurallarına göre yapılandırmanız gerekiyorsa «Daha fazla ayar
 
 1. cüzdan oluşturmayı ve tüm hizmet ücretlerini öder, aynı zamanda alıma da katılabilir; diğer cüzdanlar sırayla iç havuz ve dış havuz alımlarına dağıtılır.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Alımları ayarlayın: alım tutarlarını satır satır girin, sayfa ücretleri özetler</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Alımları ayarlayın: alım tutarlarını satır satır girin, sayfa ücretleri özetler</p></figcaption></figure>
 
 ### 7. Kontrol edin ve oluşturun
 
@@ -113,11 +113,11 @@ Vergiyi kasa kurallarına göre yapılandırmanız gerekiyorsa «Daha fazla ayar
 
 **Oluşturmayı onayla** düğmesine tıkladığınızda sayfa yerel olarak imzalar ve gönderir: platform hizmet ücreti, token oluşturma ve cüzdan alımları birlikte bundle’a girer. Başarılı olduğunda «x işlem gönderildi» mesajı ve bu oluşturmada çıkan token sözleşme adresi gösterilir.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Kontrol et ve oluştur: önce yapılandırmayı kontrol edin, sonra oluşturmayı onaylayın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Kontrol et ve oluştur: önce yapılandırmayı kontrol edin, sonra oluşturmayı onaylayın</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Kontrol geçti: işlem gönderilmedi ve ücret alınmadı</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Kontrol geçti: işlem gönderilmedi ve ücret alınmadı</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Oluşturma başarılı: token adresi ve tamamlanan adımlar gösterilir</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Oluşturma başarılı: token adresi ve tamamlanan adımlar gösterilir</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

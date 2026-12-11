@@ -25,7 +25,7 @@ Links unter „Sende-Adressen (privater Schlüssel)“ einen Schlüssel pro Zeil
 
 Beim Verlassen der Felder werden Duplikate entfernt; unten steht „Sende-Wallets: N / Empfängeradressen: N“. Weiter geht es nur, wenn beide Zahlen gleich sind.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Schlüssel und Empfängeradressen zeilenweise eintragen, dann „Weiter“ (Schlüssel im Bild unkenntlich gemacht)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Schlüssel und Empfängeradressen zeilenweise eintragen, dann „Weiter“ (Schlüssel im Bild unkenntlich gemacht)</p></figcaption></figure>
 
 ### 2. Betragsmodus und Sendeintervall wählen
 
@@ -36,7 +36,7 @@ Mit „Weiter“ geht es auf die Bestätigungsseite. Vier Zahlen oben geben dir 
 
 Die Tabelle listet pro Paar „Sende-Wallet / Guthaben / Empfängeradresse / Menge“. Reicht das Guthaben nicht für Betrag, Servicegebühr und Gas, wird die Menge rot markiert und darunter steht der Grund; das Refresh-Symbol neben „Guthaben“ liest die Werte neu ein.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Bestätigungsseite: Betragsmodus, Sendeintervall und Paar-Tabelle</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Bestätigungsseite: Betragsmodus, Sendeintervall und Paar-Tabelle</p></figcaption></figure>
 
 ### 3. Servicegebühr prüfen und senden
 
@@ -44,7 +44,7 @@ Unten auf der Seite steht die Servicegebühr der aktuellen Chain, auf der BNB Ch
 
 Beim Senden signiert der private Schlüssel der Quell-Wallet lokal und schickt die Transaktion direkt raus – kein Bestätigen pro Zeile in einer Browser-Wallet. Mit „Stopp“ brichst du nur die noch offenen Paare ab; fehlgeschlagene Paare lassen sich einzeln wiederholen, das Ergebnis exportierst du als CSV zur Abrechnung.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>Die Gebühr pro Wallet-Paar steht unten auf der Seite – vor dem Senden noch einmal prüfen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>Die Gebühr pro Wallet-Paar steht unten auf der Seite – vor dem Senden noch einmal prüfen</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

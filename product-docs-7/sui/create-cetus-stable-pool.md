@@ -26,32 +26,32 @@ description: "إنشاء مجمع سيولة Cetus على سلسلة Sui: اخت
 
 تأكد أن الشبكة أعلى اليمين هي «الشبكة الرئيسية»، واضغط «ربط المحفظة»، ويُفضّل استخدام Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="ربط المحفظة أعلى اليمين"><figcaption><p>تأكد من الشبكة الرئيسية أعلى اليمين واضغط «ربط المحفظة»</p></figcaption></figure>
 
 ### 2. اختر العملة الأساسية وعملة التسعير
 
 * **العملة الأساسية**: اختر العملة التي أصدرتها أو التي تريد إضافتها إلى المجمع (تُختار من عملات المحفظة بعد ربطها)؛
 * **عملة التسعير**: اضغط قائمة عملة التسعير واختر SUI أو USDC أو USDT.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step2.png" alt="اختيار زوج العملات"><figcaption><p>زوج العملات: العملة الأساسية وعملة التسعير</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-pair.png" alt="اختيار زوج العملات"><figcaption><p>زوج العملات: العملة الأساسية وعملة التسعير</p></figcaption></figure>
 
 ### 3. حدد السعر الأولي
 
 يعني «سعر الإدراج» عدد وحدات عملة التسعير مقابل عملة أساسية واحدة؛ فإدخال `0.001` يعني أن سعر العملة الأساسية 0.001 من عملة التسعير.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step3.png" alt="تحديد السعر الأولي"><figcaption><p>سعر الإدراج: كمية عملة التسعير مقابل عملة أساسية واحدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="تحديد السعر الأولي"><figcaption><p>سعر الإدراج: كمية عملة التسعير مقابل عملة أساسية واحدة</p></figcaption></figure>
 
 ### 4. أدخل كمية الإيداع
 
 أدخل كمية عملة التسعير، وتُحسب كمية العملة الأساسية تلقائيًا حسب السعر الأولي؛ ويمكن استخدام نسب سريعة 20% / 50% / 80% / 100%.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step4.png" alt="إدخال كمية الإيداع"><figcaption><p>كمية الإيداع: أدخل كمية عملة التسعير وتُحسب العملة الأساسية تلقائيًا</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="إدخال كمية الإيداع"><figcaption><p>كمية الإيداع: أدخل كمية عملة التسعير وتُحسب العملة الأساسية تلقائيًا</p></figcaption></figure>
 
 ### 5. اضغط «إنشاء» ووقّع
 
 تحقق من زوج العملات والسعر الأولي والكمية، ومن «الرسوم 1 SUI» المعروضة في الصفحة، ثم اضغط زر الإنشاء وأكد المعاملة وادفع رسوم إنشاء المجمع في المحفظة.
 
-<figure><img src="../.gitbook/assets/sui-cetus-step5.png" alt="الإنشاء والرسوم"><figcaption><p>تحقق من الرسوم 1 SUI ثم اضغط الزر ووقّع في المحفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="الإنشاء والرسوم"><figcaption><p>تحقق من الرسوم 1 SUI ثم اضغط الزر ووقّع في المحفظة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

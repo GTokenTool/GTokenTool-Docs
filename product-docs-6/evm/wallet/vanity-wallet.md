@@ -18,7 +18,7 @@ Vanity-кошелёк непрерывно генерирует приватны
 
 Откройте страницу и введите нужные символы в поле «Суффикс». Если нужен префикс, заполните «Префикс (необязательно)» — без `0x`.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-form.png" alt=""><figcaption><p>Укажите префикс или суффикс и запустите поиск</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Укажите префикс или суффикс и запустите поиск</p></figcaption></figure>
 
 ### 2. Запустите поиск
 
@@ -28,7 +28,7 @@ Vanity-кошелёк непрерывно генерирует приватны
 
 Когда находится подходящий адрес, поиск останавливается и страница показывает адрес и приватный ключ. Нажмите `Копировать ключ` или `Скачать копию` и сразу сохраните их офлайн.
 
-<figure><img src="../../.gitbook/assets/wallet-vanity-result.png" alt=""><figcaption><p>После совпадения показываются адрес и приватный ключ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-vanity-result.png" alt=""><figcaption><p>После совпадения показываются адрес и приватный ключ</p></figcaption></figure>
 
 ## Результат и важные замечания
 

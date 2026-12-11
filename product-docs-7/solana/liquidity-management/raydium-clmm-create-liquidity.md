@@ -22,7 +22,7 @@ description: "اختر Raydium CLMM للسيولة المركّزة في صفح�
 
 تأكد أعلى اليمين من أن اللغة هي الصينية وأن الشبكة **Solana Mainnet**، ثم اضغط «Connect» لربط المحفظة التي تحمل العملة.
 
-<figure><img src="../../.gitbook/assets/liq-08-createpool-clmm.png" alt="صفحة CreatePool لنوع CLMM فارغة"><figcaption><p>إنشاء مجمع سيولة · Raydium CLMM مجمع مستقر (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="صفحة CreatePool لنوع CLMM فارغة"><figcaption><p>إنشاء مجمع سيولة · Raydium CLMM مجمع مستقر (الرسوم: 0.08 SOL لكل إنشاء)</p></figcaption></figure>
 
 ### 2. اختر نوع المجمع «CLMM مجمع مستقر»
 

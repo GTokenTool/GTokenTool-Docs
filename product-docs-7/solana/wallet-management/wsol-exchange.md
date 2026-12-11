@@ -22,19 +22,19 @@ description: "حوّل بين SOL وWSOL بنسبة 1:1؛ والصفحة تشي�
 
 والاتجاه الافتراضي هو **SOL → WSOL**.
 
-<figure><img src="../../.gitbook/assets/08-wsol-top.png" alt="نموذج تغليف WSOL"><figcaption><p>اتجاه التغليف: SOL في الأعلى وWSOL في الأسفل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-top.png" alt="نموذج تغليف WSOL"><figcaption><p>اتجاه التغليف: SOL في الأعلى وWSOL في الأسفل</p></figcaption></figure>
 
 ### 2. أدخل الكمية وأكّد التغليف
 
 أدخل المبلغ أو استخدم **25% / 50% / 75% / MAX**. وبعد التأكد من أن السعر 1:1 اضغط زر الربط/التأكيد ووقّع في المحفظة.
 
-<figure><img src="../../.gitbook/assets/08-wsol-bottom.png" alt="تأكيد التغليف"><figcaption><p>1 SOL = 1 WSOL؛ التوقيع بعد التأكيد</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-bottom.png" alt="تأكيد التغليف"><figcaption><p>1 SOL = 1 WSOL؛ التوقيع بعد التأكيد</p></figcaption></figure>
 
 ### 3. بدّل إلى فك التغليف (WSOL → SOL)
 
 اضغط سهم «تحويل» في المنتصف للتبديل إلى WSOL → SOL. وتختفي أزرار النسب المئوية؛ وتنبّه الصفحة دائمًا إلى أن تحويل WSOL إلى SOL ممكن بالمبلغ الكامل فقط.
 
-<figure><img src="../../.gitbook/assets/08-wsol-unwrap-direction.png" alt="اتجاه فك تغليف WSOL"><figcaption><p>التبديل إلى WSOL → SOL (بالمبلغ الكامل فقط)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="اتجاه فك تغليف WSOL"><figcaption><p>التبديل إلى WSOL → SOL (بالمبلغ الكامل فقط)</p></figcaption></figure>
 
 {% hint style="warning" %}
 فك التغليف يكون بالمبلغ الكامل فقط. وإن أردت تحويل جزء من WSOL فاستخدم أداة أخرى أولًا، أو غلّف الكمية التي تحتاجها فقط.

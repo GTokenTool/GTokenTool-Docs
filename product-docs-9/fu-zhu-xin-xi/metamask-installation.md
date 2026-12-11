@@ -30,9 +30,9 @@ Installiere ausschließlich von der offiziellen Seite `metamask.io` oder aus dem
 
 Achte auf das Fuchs-Logo und den Herausgeber `metamask.io`, klicke auf „Add to Chrome“ → „Erweiterung hinzufügen“ und hefte das Symbol nach der Installation in der Browser-Symbolleiste an, damit du es schnell wiederfindest.
 
-<figure><img src="../.gitbook/assets/1 (4).png" alt=""><figcaption><p>Im Chrome Web Store nach MetaMask suchen und auf den Herausgeber metamask.io achten</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Im Chrome Web Store nach MetaMask suchen und auf den Herausgeber metamask.io achten</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/2 (1).png" alt=""><figcaption><p>Über „Add to Chrome“ die Erweiterung installieren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Über „Add to Chrome“ die Erweiterung installieren</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Im Browser-Dialog „Erweiterung hinzufügen“ bestätigen</p></figcaption></figure>
 

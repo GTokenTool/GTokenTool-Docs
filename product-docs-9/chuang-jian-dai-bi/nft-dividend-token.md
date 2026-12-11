@@ -22,15 +22,15 @@ Der NFT-Vertrag muss eine über die Plattform ausgegebene, nicht brennbare Kolle
 
 Öffne die Ausgabeseite [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), wähle das Netzwerk im Menü oben und klicke oben rechts auf „Wallet verbinden“; wähle **Injected** (Browser-Wallet wie MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Netzwerk im Menü oben wählen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Beim Verbinden Injected wählen</p></figcaption></figure>
 
 ### 2. NFT-Dividende + LP-Dividende wählen und Basisdaten eintragen
 
 Klicke bei „Token-Typ wählen“ auf **NFT-Dividende + LP-Dividende** und trage Token-Name, Symbol, Dezimalstellen, Gesamtangebot und die Marketing-Wallet ein.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>NFT-Dividende + LP-Dividende wählen und Basisdaten eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>NFT-Dividende + LP-Dividende wählen und Basisdaten eintragen</p></figcaption></figure>
 
 ### 3. NFT, Handelspaar und Dividenden-Setup einstellen
 
@@ -41,13 +41,13 @@ Trage der Reihe nach ein:
 * **Mindestbetrag für Liquidität**: in der Menge der Paar-Währung, die tatsächlich in das Pair fließt; darunter wird die Zuführung zurückgerollt.
 * **DEX/Route, Pool-Währung, Dividenden-Währung**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>NFT-Contract, Dividendenbetrag und Handelspaar eintragen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>NFT-Contract, Dividendenbetrag und Handelspaar eintragen</p></figcaption></figure>
 
 ### 4. Gebühren prüfen und deployen
 
 Prüfe, dass die „Servicegebühr für dieses Deployment“ **0,05 BNB** beträgt; die Netzwerkgebühr der Wallet kommt dazu. Klicke „Token erstellen“, prüfe Netzwerk, Plattformgebühr und Gas in der Wallet und warte nach dem Bestätigen auf die Chain.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Plattformgebühr prüfen und „Token erstellen“ klicken</p></figcaption></figure>
 
 ### 5. Nach dem Deployment
 

@@ -26,9 +26,9 @@ description: "Блокировка LP-токенов DEX: публичное о�
 
 Если вы пришли сюда из раздела ликвидности консоли токена, страница автоматически подставит адрес LP-токена текущего пула, и можно сразу перейти к шагу 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выбираем Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>При подключении кошелька выбираем Injected</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Выбираем пару и получаем адрес LP-токена</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Выбираем пару и получаем адрес LP-токена</p></figcaption></figure>
 
 ### 2. Получите адрес LP-токена
 
@@ -44,7 +44,7 @@ description: "Блокировка LP-токенов DEX: публичное о�
 * **Время разблокировки**: должно быть в будущем.
 * **Название блокировки**: записывается в контракт, можно оставить пустым. Например, «Ликвидность заблокирована на 2 года».
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Выбираем пару, получаем адрес LP и заполняем параметры блокировки</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Выбираем пару, получаем адрес LP и заполняем параметры блокировки</p></figcaption></figure>
 
 ### 4. Отправьте транзакцию
 
@@ -52,7 +52,7 @@ description: "Блокировка LP-токенов DEX: публичное о�
 
 Нажмите `Подтвердить блокировку ликвидности` и выполните в кошельке одобрение и транзакцию блокировки. После успеха блокировка LP появится в разделе [Мои блокировки](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Проверяем данные, нажимаем «Отправить» и подтверждаем одобрение и блокировку в кошельке</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Проверяем данные, нажимаем «Отправить» и подтверждаем одобрение и блокировку в кошельке</p></figcaption></figure>
 
 ## Результат и важные замечания
 
@@ -61,7 +61,7 @@ description: "Блокировка LP-токенов DEX: публичное о�
 * До истечения срока можно `Увеличить срок блокировки` или `Увеличить сумму блокировки`; контракт не поддерживает уменьшение суммы блокировки.
 * Блокировка не влияет на торговлю: пользователи по-прежнему могут покупать и продавать, просто ликвидность пула нельзя вывести до разблокировки.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>После создания блокировка видна в разделе «Мои блокировки»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>После создания блокировка видна в разделе «Мои блокировки»</p></figcaption></figure>
 
 ## Часто задаваемые вопросы
 

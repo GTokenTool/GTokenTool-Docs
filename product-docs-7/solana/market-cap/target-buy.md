@@ -22,7 +22,7 @@ description: "اشترِ العملة مباشرة إلى عناوين محاف�
 
 اضغط **Connect** في أعلى اليمين لربط المحفظة، وتأكد من أن الشبكة **Solana Mainnet** واللغة العربية. جميع لقطات هذا الدرس لحالة فارغة قبل ربط المحفظة.
 
-<figure><img src="../../.gitbook/assets/targetbuy-enter.png" alt="صفحة الشراء الموجه، وفي أعلى اليمين Connect وSolana Mainnet"><figcaption><p>ادخل إلى صفحة الشراء الموجه، واربط المحفظة، وتأكد من أن الشبكة Solana Mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-enter.png" alt="صفحة الشراء الموجه، وفي أعلى اليمين Connect وSolana Mainnet"><figcaption><p>ادخل إلى صفحة الشراء الموجه، واربط المحفظة، وتأكد من أن الشبكة Solana Mainnet</p></figcaption></figure>
 
 ### 2. املأ «عملة الشراء» واختر عملة الدفع والـ DEX
 
@@ -34,9 +34,9 @@ description: "اشترِ العملة مباشرة إلى عناوين محاف�
 
 ويوضح شرح الصفحة أن الانزلاق السعري ثابت 10% (1000 bps). ولا يوجد في هذه الصفحة حقل انزلاق سعري قابل للتعديل.
 
-<figure><img src="../../.gitbook/assets/c3-targetbuy-pay-dex.png" alt="عملة الدفع واختيار DEX، والنصف الأول من القائمة"><figcaption><p>عملة الدفع افتراضيًا SOL؛ واختيار DEX افتراضيًا Raydium CLMM. ويضم النصف الأول Raydium AMM وRaydium CPMM وRaydium CLMM وBonk وموقع Pump</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-top.png" alt="عملة الدفع واختيار DEX، والنصف الأول من القائمة"><figcaption><p>عملة الدفع افتراضيًا SOL؛ واختيار DEX افتراضيًا Raydium CLMM. ويضم النصف الأول Raydium AMM وRaydium CPMM وRaydium CLMM وBonk وموقع Pump</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/c3b-targetbuy-pay-dex.png" alt="النصف الثاني من قائمة اختيار DEX"><figcaption><p>ويضم النصف الثاني PumpFun Swap وBoopFun وMoonit وMeteora (Believe) وOrca</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-pay-dex-bottom.png" alt="النصف الثاني من قائمة اختيار DEX"><figcaption><p>ويضم النصف الثاني PumpFun Swap وBoopFun وMoonit وMeteora (Believe) وOrca</p></figcaption></figure>
 
 ### 3. استورد محفظة التمويل
 
@@ -46,23 +46,23 @@ description: "اشترِ العملة مباشرة إلى عناوين محاف�
 
 وتدفع محفظة التمويل جميع الرسوم: رسوم خدمة 0.001 SOL على كل عملية شراء، ورسوم الشبكة، وإيجار إنشاء حساب عندما لا يكون لعنوان الاستلام حساب عملة بعد.
 
-<figure><img src="../../.gitbook/assets/c4-targetbuy-wallet.png" alt="محفظة التمويل: المفتاح الخاص، لم تُستورد بعد، قراءة المحفظة"><figcaption><p>تُستورد محفظة التمويل بـ«المفتاح الخاص». وقبل الاستيراد تظهر «لم تُستورد بعد» ويكون «قراءة المحفظة» غير متاح</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-funding-wallet.png" alt="محفظة التمويل: المفتاح الخاص، لم تُستورد بعد، قراءة المحفظة"><figcaption><p>تُستورد محفظة التمويل بـ«المفتاح الخاص». وقبل الاستيراد تظهر «لم تُستورد بعد» ويكون «قراءة المحفظة» غير متاح</p></figcaption></figure>
 
 ### 4. أدخل عناوين المحافظ التي ستستلم العملة
 
 في «03 معاملات الشراء» أدخل عناوين الاستلام في «عناوين المحافظ المراد شراء العملة لها»، والنص الإرشادي «عنوان محفظة واحد في كل سطر». ويعرض أسفله «عنوان محفظة في كل سطر · عدد العناوين بعد إزالة التكرار»، والحالة الفارغة 0.
 
-<figure><img src="../../.gitbook/assets/c5-targetbuy-receiver.png" alt="عناوين المحافظ المستلمة، في حالة فارغة"><figcaption><p>أدخل عنوان استلام واحدًا في كل سطر، ويظهر أسفله عدد العناوين بعد إزالة التكرار</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-receivers.png" alt="عناوين المحافظ المستلمة، في حالة فارغة"><figcaption><p>أدخل عنوان استلام واحدًا في كل سطر، ويظهر أسفله عدد العناوين بعد إزالة التكرار</p></figcaption></figure>
 
 ### 5. اضبط مبلغ الشراء
 
 افتراضيًا يكون «مبلغ الشراء · عشوائي» مغلقًا، والحقل الوحيد «مبلغ الشراء» يساوي 0.00001 SOL (قيمة ثابتة). عدّل المبلغ حسب حاجتك الفعلية، ولا تكتفِ بالقيمة الافتراضية إلا إذا كنت تريد شراء هذا المبلغ الصغير فعلًا.
 
-<figure><img src="../../.gitbook/assets/c6-amount-default.png" alt="مبلغ الشراء الثابت الافتراضي 0.00001 SOL"><figcaption><p>افتراضيًا «مبلغ الشراء · عشوائي» مغلق، و«مبلغ الشراء» 0.00001 SOL</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-default.png" alt="مبلغ الشراء الثابت الافتراضي 0.00001 SOL"><figcaption><p>افتراضيًا «مبلغ الشراء · عشوائي» مغلق، و«مبلغ الشراء» 0.00001 SOL</p></figcaption></figure>
 
 وإذا احتجت إلى مبلغ عشوائي فشغّل «مبلغ الشراء · عشوائي»، ثم أدخل «الأدنى» و«الأعلى». ويوضح شرح الصفحة أن المبلغ العشوائي يُسحب مرة واحدة فقط، فتستخدم كل العناوين الرقم نفسه في هذه الجولة؛ وإن أردت كمية دقيقة فاستخدم المبلغ الثابت.
 
-<figure><img src="../../.gitbook/assets/c6-amount-random.png" alt="الأدنى والأعلى بعد تشغيل مبلغ الشراء · عشوائي"><figcaption><p>بعد تشغيل «مبلغ الشراء · عشوائي» أدخل الأدنى والأعلى</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-amount-random.png" alt="الأدنى والأعلى بعد تشغيل مبلغ الشراء · عشوائي"><figcaption><p>بعد تشغيل «مبلغ الشراء · عشوائي» أدخل الأدنى والأعلى</p></figcaption></figure>
 
 ### 6. اضغط «بدء» وراجع سجل التنفيذ
 
@@ -70,7 +70,7 @@ description: "اشترِ العملة مباشرة إلى عناوين محاف�
 
 بعد الضغط على «بدء» تُشترى العملة للعناوين واحدًا تلو الآخر بالترتيب. ويتوقف التنفيذ تلقائيًا بعد آخر عنوان؛ ويوضح شرح الصفحة أنه يمكن الإيقاف في المنتصف كذلك. ويُسجَّل فشل أي سطر في السجل ثم يُنتقل إلى العنوان التالي. أبقِ الصفحة الحالية مفتوحة حتى انتهاء المهمة. ولا يتضمن هذا الدرس لقطات لنتائج التنفيذ.
 
-<figure><img src="../../.gitbook/assets/c7-targetbuy-logs.png" alt="معاملات التنفيذ: بدء، الرسوم 0.001 SOL، سجل تنفيذ فارغ"><figcaption><p>اضغط «بدء». والرسوم 0.001 SOL، ويعرض سجل التنفيذ نصًا توضيحيًا في الحالة الفارغة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-tb-execution.png" alt="معاملات التنفيذ: بدء، الرسوم 0.001 SOL، سجل تنفيذ فارغ"><figcaption><p>اضغط «بدء». والرسوم 0.001 SOL، ويعرض سجل التنفيذ نصًا توضيحيًا في الحالة الفارغة</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -15,13 +15,13 @@ description: "Afbeeldingen in bulk uploaden: meerdere afbeeldingen tegelijk uplo
 
 Open [Afbeeldingen in bulk uploaden](https://gtokentool.com/tool/upload?chainId=56) en klik op uploaden om afbeeldingen van je apparaat te kiezen; gangbare formaten worden ondersteund.
 
-<figure><img src="../.gitbook/assets/batch2-upload-top.png" alt=""><figcaption><p>De tool voor bulk-upload van afbeeldingen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-top.png" alt=""><figcaption><p>De tool voor bulk-upload van afbeeldingen</p></figcaption></figure>
 
 ### 2. Upload en kopieer de links
 
 Zodra de upload klaar is, krijg je links terug die je direct in een contract kunt zetten; kopieer ze één voor één.
 
-<figure><img src="../.gitbook/assets/batch2-upload-done.png" alt=""><figcaption><p>Kopieer de afbeeldingslinks als de upload klaar is</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-upload-done.png" alt=""><figcaption><p>Kopieer de afbeeldingslinks als de upload klaar is</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

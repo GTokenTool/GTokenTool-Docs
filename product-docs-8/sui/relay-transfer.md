@@ -27,7 +27,7 @@ Transfert relais : [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/rel
 
 En haut à droite, vérifiez que le réseau est « Mainnet » ; vous pouvez aussi passer par « Ce module » à droite. La page se déroule en trois étapes : « génération → vérification → relais ».
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Connexion du portefeuille en haut à droite"><figcaption><p>En haut à droite, vérifiez Mainnet et cliquez sur « Connecter le wallet »</p></figcaption></figure>
 
 ### 2. Choisissez la source et le token
 
@@ -43,7 +43,7 @@ En haut à droite, vérifiez que le réseau est « Mainnet » ; vous pouvez auss
 
 Saisissez l’adresse de réception finale (celle qui recevra le SUI restant) ; la page affiche une estimation :
 
-<figure><img src="../.gitbook/assets/batch-relay-settings.png" alt="Paramètres du relais et estimation"><figcaption><p>Paramètres : source, montant, nombre de sauts, adresse de réception et estimation</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-relay-settings.png" alt="Paramètres du relais et estimation"><figcaption><p>Paramètres : source, montant, nombre de sauts, adresse de réception et estimation</p></figcaption></figure>
 
 * **Frais de service** : selon le nombre d’adresses relais et de sauts ;
 * **Déduction du gas** : selon le gas réellement consommé on-chain ;

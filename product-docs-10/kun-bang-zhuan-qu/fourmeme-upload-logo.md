@@ -31,7 +31,7 @@ Four.meme sayfası tasarım değiştirebilir; önemli olan, gizli sekmede doğru
 
 Soldaki önizlemenin düzgün göründüğünü doğruladıktan sonra token adını, kısaltmayı ve açıklamayı doldurun, ardından oluşturmayı [FOUR token oluşturma ve bundle alım rehberi](four-create-and-buy.md) ile tamamlayın.
 
-<figure><img src="../.gitbook/assets/kunbang-logo-04.png" alt=""><figcaption><p>static.four.meme görsel bağlantısını Four alanındaki Logo URL alanına yapıştırın</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-bundle-logo-url.png" alt=""><figcaption><p>static.four.meme görsel bağlantısını Four alanındaki Logo URL alanına yapıştırın</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

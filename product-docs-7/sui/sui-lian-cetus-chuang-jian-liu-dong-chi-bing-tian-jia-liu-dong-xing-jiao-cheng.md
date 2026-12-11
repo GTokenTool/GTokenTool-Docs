@@ -18,7 +18,7 @@ Cetus من أكبر منصات التداول اللامركزية (DEX) في م
 2. تجهيز رصيد SUI كافٍ في المحفظة لدفع الغاز.
 3. تجهيز العملتين اللتين ستشكلان الزوج، والتأكد من كفاية الرصيد لإدخال السيولة الأولية.
 
-<figure><img src="../.gitbook/assets/image (443).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-home.png" alt=""><figcaption></figcaption></figure>
 
 ## الخطوات
 
@@ -26,49 +26,49 @@ Cetus من أكبر منصات التداول اللامركزية (DEX) في م
 
 افتح موقع Cetus الرسمي: [https://app.cetus.zone/](https://app.cetus.zone/)، واضغط زر «ربط المحفظة» أعلى اليمين.
 
-<figure><img src="../.gitbook/assets/image (448).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
 اختر تطبيق المحفظة الذي تستخدمه:
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-12-09_18-45-39.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-wallet-list.png" alt=""><figcaption></figcaption></figure>
 
 بعد نجاح الربط يظهر عنوان المحفظة أعلى اليمين. اضغط **Earn** ← **Pools** أعلى اليسار، أو افتح مباشرة [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-<figure><img src="../.gitbook/assets/image (449).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-earn-menu.png" alt=""><figcaption></figcaption></figure>
 
 ### 2. انتقل إلى صفحة إنشاء المجمع
 
-<figure><img src="../.gitbook/assets/image (450).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pools.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. اختر زوج العملات
 
-<figure><img src="../.gitbook/assets/image (452).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-pool.png" alt=""><figcaption></figcaption></figure>
 
 لتعديل الزوج: اضغط العملة التي تريد تغييرها لاختيار عملة أخرى، ويمكن البحث بإدخال عنوان العملة؛ والمثال يختار SUI وGToken (عملة مُصدرة خاصة).
 
-<figure><img src="../.gitbook/assets/image (453).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-token-search.png" alt=""><figcaption></figcaption></figure>
 
 بعد الاختيار اضغط continue للانتقال إلى الخطوة التالية:
 
-<figure><img src="../.gitbook/assets/image (456).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-fee-tier.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (457).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-price-range.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. حدد مبلغ الإيداع وأدخل العملات في المجمع
 
 حدد مبلغ الإيداع، وستُدخل هذه الكمية في المجمع عند اكتمال الإنشاء:
 
-<figure><img src="../.gitbook/assets/image (458).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-deposit-amounts.png" alt=""><figcaption></figcaption></figure>
 
 اضغط إنشاء:
 
-<figure><img src="../.gitbook/assets/image (459).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-create-button.png" alt=""><figcaption></figcaption></figure>
 
 راجع معلومات المجمع التي حددتها للتو، وبعد التأكد اضغط الزر:
 
-<figure><img src="../.gitbook/assets/image (461).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-preview.png" alt=""><figcaption></figcaption></figure>
 
 بعد الضغط تظهر نافذة تأكيد المعاملة في المحفظة:
 
@@ -82,11 +82,11 @@ Cetus من أكبر منصات التداول اللامركزية (DEX) في م
 
 عُد إلى صفحة الخطوة الأولى، وأدخل عنوان العملة واضغط «جميع المجمعات». وتحتاج واجهة Cetus عادةً إلى نحو 3 دقائق لعرض المجمع الجديد:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 
 ويمكنك العثور على معلومات المجمع الذي أنشأته للتو:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

@@ -26,14 +26,14 @@ La page de création du site principal ne couvre que les réseaux les plus coura
 ### 1. Ouvrir la page et connecter le portefeuille
 
 Ouvrez [token.gtokentool.com](https://token.gtokentool.com/), cliquez sur « Connecter le portefeuille » en haut à droite et basculez sur le réseau de déploiement dans le portefeuille. Le « Réseau actuel » en haut de page indique le réseau du portefeuille.
-<figure><img src="../.gitbook/assets/any-connect-2026-12.png" alt=""><figcaption><p>Une fois le portefeuille connecté, l’adresse s’affiche en haut ; les FEE et le réseau actuel sont au-dessus de la zone de création</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-connect-2026-12.png" alt=""><figcaption><p>Une fois le portefeuille connecté, l’adresse s’affiche en haut ; les FEE et le réseau actuel sont au-dessus de la zone de création</p></figcaption></figure>
 
 
 ### 2. Choisir le modèle de token
 
 - **Token standard** : uniquement nom, symbole, décimales, offre totale et propriétaire, contrat épuré.
 - **Token à taxe uniquement** : ajoute au token standard une taxe marketing, une taxe de burn et un portefeuille marketing.
-<figure><img src="../.gitbook/assets/any-mode-2026-12.png" alt=""><figcaption><p>Le choix « Token à taxe uniquement » fait apparaître la taxe marketing, la taxe de burn et le portefeuille marketing</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-mode-2026-12.png" alt=""><figcaption><p>Le choix « Token à taxe uniquement » fait apparaître la taxe marketing, la taxe de burn et le portefeuille marketing</p></figcaption></figure>
 
 
 ### 3. Renseigner les informations du token
@@ -41,13 +41,13 @@ Ouvrez [token.gtokentool.com](https://token.gtokentool.com/), cliquez sur « Con
 Renseignez successivement le nom, le symbole, les décimales, l’offre totale et l’adresse de l’administrateur. Si vous choisissez le token à taxe uniquement, indiquez aussi la taxe marketing, la taxe de burn et le portefeuille marketing qui perçoit les taxes.
 
 Les « Paramètres open source » sont repliés par défaut ; dépliez-les si vous devez également les configurer.
-<figure><img src="../.gitbook/assets/any-form-2026-12.png" alt=""><figcaption><p>Renseignez le nom, le symbole, les décimales, l’offre totale et l’adresse de l’administrateur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-form-2026-12.png" alt=""><figcaption><p>Renseignez le nom, le symbole, les décimales, l’offre totale et l’adresse de l’administrateur</p></figcaption></figure>
 
 
 ### 4. Vérifier les frais et déployer
 
 La page affiche le coût du déploiement dans la zone FEE ; le gas on-chain est payé en plus. Après vérification, cliquez sur « Créer le token », contrôlez le réseau et le montant dans la fenêtre du portefeuille, puis confirmez la transaction.
-<figure><img src="../.gitbook/assets/any-tools-2026-12.png" alt=""><figcaption><p>Après le déploiement, vous pouvez renoncer à la propriété du contrat dans « Outils du token »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-any-tools-2026-12.png" alt=""><figcaption><p>Après le déploiement, vous pouvez renoncer à la propriété du contrat dans « Outils du token »</p></figcaption></figure>
 
 
 ## Une fois le déploiement terminé

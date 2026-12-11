@@ -22,13 +22,13 @@ Deze handleiding volgt de volgorde «wallet verbinden → token kiezen → hoeve
 
 Open de officiële website van STON.fi: [https://app.ston.fi/pools](https://app.ston.fi/pools) en klik rechtsboven op `Connect Wallet` om je wallet te verbinden.
 
-<figure><img src="../.gitbook/assets/1 (37).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-pools.png" alt=""><figcaption></figcaption></figure>
 
 Er verschijnt een lijst met wallets; kies de Tonkeeper-wallet, waarna de walletplugin opent. Klik daar op wallet verbinden.
 
-<figure><img src="../.gitbook/assets/2 (32).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-connect.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-tonkeeper.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (24).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,11 +36,11 @@ Er verschijnt een lijst met wallets; kies de Tonkeeper-wallet, waarna de walletp
 
 Klik op `Add liquidity` en kies het token waarvoor je een pool wilt.
 
-<figure><img src="../.gitbook/assets/5 (22).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 Vul het tokencontractadres in en bepaal hoeveel van het token je toevoegt.
 
-<figure><img src="../.gitbook/assets/6 (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-ston-addliquidity.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. De transactie bevestigen
 

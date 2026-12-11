@@ -23,19 +23,19 @@ Orca is een van de bekendste DEX'en op Solana. Je kunt liquiditeit toevoegen in 
 
 1. Open op [https://www.orca.so](https://www.orca.so) de ingang voor liquiditeit of pools (in oude documentatie staat vaak `orca.so/create-pool`) en verbind je wallet. Vul de tokeninfo in:
 
-<figure><img src="../../.gitbook/assets/image.avif" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-pool-types.png" alt=""><figcaption></figcaption></figure>
 
 2. Kies het handelspaar en het pooltype en voer een hoeveelheid of prijsbereik in.
 
-<figure><img src="../../.gitbook/assets/image (1).jpg" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-concentrated-pool-range.png" alt=""><figcaption></figcaption></figure>
 
 3. Bevestig de transactie en bewaar de positiegegevens. Je vindt ze onder liquiditeit / Portfolio:
 
-<figure><img src="../../.gitbook/assets/image (312).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-liquidity-pools.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (313).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (314).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-orca-create-position-panel.png" alt=""><figcaption></figcaption></figure>
 
 4. Om op te heffen verlaag je op de positiepagina je liquiditeit of sluit je de positie; wat je wallet bevestigt, is bepalend.
 

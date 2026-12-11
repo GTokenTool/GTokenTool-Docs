@@ -26,7 +26,7 @@ Buka: [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/
 
 Judul halaman "Pump buka pasar dan beli". Klik **Connect** di kanan atas dan pastikan jaringan **Solana Mainnet**. Pilihan bahasa tampil "Mandarin".
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Halaman Pump buka pasar dan beli sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: info token, ikon token, opsi fitur, parameter pembelian dompet lain, kontrak token, dan area penerbitan; tombol penerbitan Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Halaman Pump buka pasar dan beli sebelum terhubung"><figcaption><p>Seluruh halaman sebelum terhubung: info token, ikon token, opsi fitur, parameter pembelian dompet lain, kontrak token, dan area penerbitan; tombol penerbitan Connect</p></figcaption></figure>
 
 ### 2. Isi info token dan pilih koin penggalangan
 
@@ -38,13 +38,13 @@ Di "Info token" isi:
 * **Deskripsi**
 * **Koin penggalangan**: SOL atau USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Kolom info token"><figcaption><p>Isi nama lengkap, simbol, jumlah beli, dan pilih koin penggalangan SOL atau USDC</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Kolom info token"><figcaption><p>Isi nama lengkap, simbol, jumlah beli, dan pilih koin penggalangan SOL atau USDC</p></figcaption></figure>
 
 ### 3. Unggah ikon token
 
 Di "Ikon token", seret atau klik untuk mengunggah logo. Ukuran disarankan 256×256 piksel; mendukung png, jpg, jpeg, gif. Jika gagal unggah, coba ganti jaringan.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Area unggah ikon token kosong"><figcaption><p>Area unggah ikon token: seret atau klik; disarankan 256×256</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Area unggah ikon token kosong"><figcaption><p>Area unggah ikon token: seret atau klik; disarankan 256×256</p></figcaption></figure>
 
 ### 4. Buka opsi fitur sesuai kebutuhan
 
@@ -57,9 +57,9 @@ Di "Opsi fitur" bisa dinyalakan/dimatikan (default mati):
 
 Untuk penggunaan pertama, disarankan tiga opsi terakhir tetap mati dulu; pahami biaya dan syarat pembelian pertama sebelum menyalakan. Setelah "Tambah kontak" dibuka, kolom situs, Telegram, Twitter, dll. bisa diisi.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Semua sakelar opsi fitur mati"><figcaption><p>Opsi fitur: tambah kontak, mode chaos, reward pemegang, buka pasar dan migrasi beli</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Semua sakelar opsi fitur mati"><figcaption><p>Opsi fitur: tambah kontak, mode chaos, reward pemegang, buka pasar dan migrasi beli</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Kolom kontak kosong setelah dibuka"><figcaption><p>Setelah "Tambah kontak" dibuka, isi situs, Telegram, Twitter (opsional)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Kolom kontak kosong setelah dibuka"><figcaption><p>Setelah "Tambah kontak" dibuka, isi situs, Telegram, Twitter (opsional)</p></figcaption></figure>
 
 ### 5. (Opsional) impor akun kecil untuk beli lebih awal
 
@@ -69,7 +69,7 @@ Di "Pengaturan parameter pembelian dompet lain", nyalakan "Impor akun kecil untu
 Private key impor hanya dipakai untuk tanda tangan lokal di browser. Jangan kirim private key ke siapa pun, dan jangan menampilkannya di tangkapan layar tutorial atau chat. Nominal beli setiap dompet impor jangan menghabiskan saldo; sisakan biaya jaringan.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Sakelar impor akun kecil mati"><figcaption><p>Area parameter saat "Impor akun kecil untuk beli lebih awal" mati; buka jika perlu dan impor sesuai petunjuk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Sakelar impor akun kecil mati"><figcaption><p>Area parameter saat "Impor akun kecil untuk beli lebih awal" mati; buka jika perlu dan impor sesuai petunjuk</p></figcaption></figure>
 
 ### 6. Periksa biaya dan opsi kontrak, buat setelah terhubung
 
@@ -79,7 +79,7 @@ Sebelum terhubung, tombol penerbitan **Connect**. Setelah dompet terhubung, pili
 
 Batas alamat di panduan halaman dan "maksimal 12 alamat" di formulir bisa berbeda; ikuti teks aktual di halaman sebelum mengirim.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Biaya area penerbitan dan panduan halaman"><figcaption><p>Penjelasan biaya di area penerbitan, serta batas alamat dan biaya layanan di panduan "Cara bundling buy di pump.fun" pada halaman yang sama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Biaya area penerbitan dan panduan halaman"><figcaption><p>Penjelasan biaya di area penerbitan, serta batas alamat dan biaya layanan di panduan "Cara bundling buy di pump.fun" pada halaman yang sama</p></figcaption></figure>
 
 ## Hasil dan catatan
 

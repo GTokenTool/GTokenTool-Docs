@@ -18,19 +18,19 @@ description: "اجمع BNB أو عملات BEP20 من عدة محافظ إلى �
 
 افتح [التجميع المجمّع](https://gtokentool.com/collection?chainId=56)؛ وترك عنوان العملة فارغًا يعني تجميع العملة الأصلية. أدخل عنوان الهدف في «التجميع إلى»، وترك «كمية التحويل من كل محفظة» فارغًا يعني تحويل كل شيء بعد الاحتفاظ بما يكفي للغاز.
 
-<figure><img src="../.gitbook/assets/batch2-col-settings.png" alt=""><figcaption><p>عنوان العملة وهدف التجميع والكمية من كل محفظة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>عنوان العملة وهدف التجميع والكمية من كل محفظة</p></figcaption></figure>
 
 ### 2. استورد محافظ المصدر
 
 مفتاح خاص لكل محفظة في سطر، أو مفصولًا بفاصلة/مسافة. المفتاح الخاص يُستخدم في ذاكرة الصفحة للتوقيع المحلي فقط، ولا يُرفع ولا يُخزَّن على القرص؛ وبعد الاستيراد تُعرض المحافظ المتعرَّف عليها والأرصدة.
 
-<figure><img src="../.gitbook/assets/batch2-col-wallets.png" alt=""><figcaption><p>بعد الاستيراد تُعرض المحافظ المتعرَّف عليها والأرصدة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-wallets.png" alt=""><figcaption><p>بعد الاستيراد تُعرض المحافظ المتعرَّف عليها والأرصدة</p></figcaption></figure>
 
 ### 3. ابدأ التجميع وأكّد في المحفظة
 
 راجع عنوان الهدف وعدد المحافظ، ثم اضغط «بدء التجميع»؛ وتدفع كل محفظة الغاز بنفسها، وتُتخطى المحافظ ذات الرصيد غير الكافي مع بيان السبب.
 
-<figure><img src="../.gitbook/assets/batch2-col-submit.png" alt=""><figcaption><p>بعد المراجعة ابدأ التجميع</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>بعد المراجعة ابدأ التجميع</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 

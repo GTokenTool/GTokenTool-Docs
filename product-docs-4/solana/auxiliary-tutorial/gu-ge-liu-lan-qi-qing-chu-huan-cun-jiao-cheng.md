@@ -24,25 +24,25 @@ Menú de Chrome → **Ajustes** → **Privacidad y seguridad**.
 
 Abre **Ajustes del sitio** (o «Cookies y datos de sitios»).
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-29-29.png" alt="" width="218"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Consulta permisos y datos de cada sitio
 
 Entra en «Ver permisos y datos guardados en el dispositivo».
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-30-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
 ### 4. Busca y elimina el sitio
 
 Busca `gtokentool` o el dominio → abre el sitio → **Eliminar datos**.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-32-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-site-settings.png" alt=""><figcaption></figcaption></figure>
 
 ### 5. Vuelve y fuerza la recarga
 
 Abre GTokenTool y pulsa `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) para recargar en duro; vuelve a conectar el monedero.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-05-15_13-34-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solaux-chrome-all-sites-gtokentool.png" alt=""><figcaption></figcaption></figure>
 
 ## Resultado y avisos
 

@@ -27,7 +27,7 @@ Abre [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtok
 
 Elige **Solana Mainnet** arriba a la derecha y pulsa «Connect». Al conectar, la zona de confirmación muestra el saldo.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-form.png" alt="Formulario"><figcaption><p>Formulario: activo, direcciones y confirmación</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Formulario"><figcaption><p>Formulario: activo, direcciones y confirmación</p></figcaption></figure>
 
 ### 2. Elige el activo
 
@@ -58,9 +58,9 @@ Pulsa «Rellenar cantidad automáticamente» y elige:
 * **Importe único**: la misma cantidad para todas.
 * **Aleatorio por rango**: al azar entre mínimo y máximo.
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-modal.png" alt="Importe único"><figcaption><p>Rellenar: importe único</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-same.png" alt="Importe único"><figcaption><p>Rellenar: importe único</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/01-batch-transfer-autofill-random-range.png" alt="Aleatorio"><figcaption><p>Rellenar: aleatorio por rango</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-fill-range.png" alt="Aleatorio"><figcaption><p>Rellenar: aleatorio por rango</p></figcaption></figure>
 
 ### 5. Revisa y envía
 

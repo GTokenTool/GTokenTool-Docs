@@ -21,19 +21,19 @@ Diese Seite kümmert sich nur um Abschluss und Abfrage, der Bot selbst steht auf
 
 Öffne [Market-Cap-Mitgliedschaft](https://www.gtokentool.com/bot?chainId=56) und verbinde die Wallet auf der BNB Chain. Die Seite zeigt „Ablaufdatum“ und „Transaktionsstatus“; als Adresse ist standardmäßig die aktuelle Wallet eingetragen.
 
-<figure><img src="../.gitbook/assets/vip-form-2026-12.png" alt=""><figcaption><p>Nach dem Verbinden die Adresse eintragen, die die Mitgliedschaft bekommt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Nach dem Verbinden die Adresse eintragen, die die Mitgliedschaft bekommt</p></figcaption></figure>
 
 ### 2. Typ wählen
 
 Unter „Typ“ die Monatsmitgliedschaft wählen; rechts liest „Preis“ die Gebühr live aus dem Vertrag.
 
-<figure><img src="../.gitbook/assets/vip-type-2026-12.png" alt=""><figcaption><p>Typ wählen, der Preis kommt live aus dem Vertrag</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Typ wählen, der Preis kommt live aus dem Vertrag</p></figcaption></figure>
 
 ### 3. Optional: Empfehler oder Einladungslink
 
 Mit einer gültigen Empfehleradresse bekommen du und der Empfehler je 20 % Zeitgutschrift. Der „Mein Einladungslink“ unten auf der Seite entsteht automatisch nach dem Verbinden – verschick ihn, und bei der Gegenseite wird deine Adresse automatisch als Empfehler eingetragen.
 
-<figure><img src="../.gitbook/assets/vip-invite-2026-12.png" alt=""><figcaption><p>Nach dem Verbinden entsteht der eigene Einladungslink</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Nach dem Verbinden entsteht der eigene Einladungslink</p></figcaption></figure>
 
 ### 4. Preis prüfen und abschließen
 

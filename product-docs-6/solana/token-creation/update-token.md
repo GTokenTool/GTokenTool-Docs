@@ -26,17 +26,17 @@ description: Меняйте название, тикер, логотип, опи
 
 Подключите кошелёк и выберите в списке сетей **Main** (мейннет).
 
-<figure><img src="../../.gitbook/assets/image (446).png" alt=""><figcaption><p>Подключение кошелька и выбор мейннета</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-connect.png" alt=""><figcaption><p>Подключение кошелька и выбор мейннета</p></figcaption></figure>
 
 ### 2. Введите токен и проверьте наличие права на обновление
 
 Введите адрес токена — страница загрузит и покажет текущую информацию о нём.
 
-<figure><img src="../../.gitbook/assets/image (451).png" alt=""><figcaption><p>Ввод токена и загрузка его данных</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-loaded.png" alt=""><figcaption><p>Ввод токена и загрузка его данных</p></figcaption></figure>
 
 Если у текущего кошелька нет права на обновление, внизу страницы появится сообщение о невозможности изменения. В этом случае подключите кошелёк, который владеет этим правом. Если право на обновление уже отозвано, информацию о токене изменить нельзя.
 
-<figure><img src="../../.gitbook/assets/image (454).png" alt=""><figcaption><p>Как выглядит отсутствие права</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-update-noperm.png" alt=""><figcaption><p>Как выглядит отсутствие права</p></figcaption></figure>
 
 ### 3. Заполните новые данные токена
 

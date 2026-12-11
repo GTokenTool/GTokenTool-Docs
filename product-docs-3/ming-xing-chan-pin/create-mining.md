@@ -23,11 +23,11 @@ Alat staking mining GTokenTool bisa men-deploy pool sekali klik: atur waktu mula
 
 Buka [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/mining?chainId=56), hubungkan dompet, dan pilih jaringan. Biaya deploy ditampilkan sesuai jaringan saat ini.
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Isi parameter mining</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-form.png" alt=""><figcaption><p>Isi parameter mining</p></figcaption></figure>
 
 ### 2. Isi parameter mining
 
-<figure><img src="../.gitbook/assets/mx-mining-form.png" alt=""><figcaption><p>Isi token staking, token reward, dan reward harian</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-tokens.png" alt=""><figcaption><p>Isi token staking, token reward, dan reward harian</p></figcaption></figure>
 
 * **Waktu mulai**: bunga baru mulai dihitung setelah waktu ini; bisa diatur di masa depan.
 * **Durasi mining (hari)**: berapa hari pool berjalan.
@@ -38,7 +38,7 @@ Buka [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 
 ### 3. Batasan opsional
 
-<figure><img src="../.gitbook/assets/mx2-mining-1.png" alt=""><figcaption><p>Atur masa kunci dan batas per alamat serta batasan opsional lain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-limits.png" alt=""><figcaption><p>Atur masa kunci dan batas per alamat serta batasan opsional lain</p></figcaption></figure>
 
 * **Stake maksimum**: membatasi maksimal stake per alamat.
 * **Stake minimum**: membatasi minimal stake per alamat.
@@ -51,16 +51,16 @@ Halaman menghitung "total jumlah reward" secara real-time; sebelum mengirim, coc
 
 Di bawah halaman ditampilkan biaya layanan deploy. Setelah memastikan parameter, klik `Konfirmasi buat staking mining`, lalu selesaikan otorisasi token reward dan bayar biaya deploy serta gas di dompet. Jika alokasi otorisasi cukup, langkah otorisasi dilewati dan langsung deploy.
 
-<figure><img src="../.gitbook/assets/mx2-mining-submit.png" alt=""><figcaption><p>Periksa biaya deploy lalu buat pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-submit.png" alt=""><figcaption><p>Periksa biaya deploy lalu buat pool</p></figcaption></figure>
 
 ## Hasil dan catatan
 
 * Pool muncul di [Daftar staking mining](https://www.gtokentool.com/miningList); pengguna bisa mencari berdasarkan alamat token staking dan masuk ke halaman stake.
 * Halaman pool menampilkan jumlah peserta, total stake, waktu mulai/selesai, total distribusi, durasi kunci, serta token stake/reward. Pengguna melakukan stake, unstake, dan mengambil hasil di sini.
 
-<figure><img src="../.gitbook/assets/mx-mining-pool.png" alt=""><figcaption><p>Data on-chain yang ditampilkan halaman pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-data.png" alt=""><figcaption><p>Data on-chain yang ditampilkan halaman pool</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-mining-stake.png" alt=""><figcaption><p>Pengguna melakukan stake dan mengambil hasil</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-pool-stake.png" alt=""><figcaption><p>Pengguna melakukan stake dan mengambil hasil</p></figcaption></figure>
 
 * Pemilik bisa di [Manajemen pool](https://www.gtokentool.com/mining/info?chainId=56):
   * Mengubah nama proyek, deskripsi, situs web, Telegram, Twitter, YouTube; halaman stake akan menampilkannya;
@@ -68,7 +68,7 @@ Di bawah halaman ditampilkan biaya layanan deploy. Setelah memastikan parameter,
   * Melihat stake, saldo reward, dan info on-chain lainnya.
 * Selain info proyek dan masa kunci, parameter seperti reward, durasi, dan kuota tidak bisa diubah setelah dibuat.
 
-<figure><img src="../.gitbook/assets/mx-mining-manage.png" alt=""><figcaption><p>Halaman manajemen pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-staking-console.png" alt=""><figcaption><p>Halaman manajemen pool</p></figcaption></figure>
 
 ## FAQ
 

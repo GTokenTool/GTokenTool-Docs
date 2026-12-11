@@ -19,13 +19,13 @@ TronLink tersedia sebagai App dan ekstensi browser; App bisa diunduh di toko apl
 
 Buka situs resmi TronLink: [https://www.tronlink.org/cn/](https://www.tronlink.org/cn/), klik ikon Google Chrome untuk menuju alamat pemasangan ekstensi.
 
-<figure><img src="../.gitbook/assets/1 (13).png" alt=""><figcaption><p>Klik ikon Google Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-site.png" alt=""><figcaption><p>Klik ikon Google Chrome</p></figcaption></figure>
 
 Atau lewat tautan berikut untuk masuk halaman pemasangan ekstensi:
 
 [https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm\_source=ext\_app\_menu](https://chromewebstore.google.com/detail/tronlink/ibnejdfjmmkpcnlpebklmnkoeoihofec?utm_source=ext_app_menu) — masuk halaman pemasangan, klik Add To Chrome.
 
-<figure><img src="../.gitbook/assets/2 (10).png" alt=""><figcaption><p>Tambahkan ke Chrome</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-tronlink-store.png" alt=""><figcaption><p>Tambahkan ke Chrome</p></figcaption></figure>
 
 Muncul popup; klik tambahkan ekstensi.
 

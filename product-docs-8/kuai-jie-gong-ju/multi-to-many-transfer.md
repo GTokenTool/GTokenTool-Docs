@@ -25,7 +25,7 @@ Ouvrez la page et vérifiez d’abord que le réseau en haut à droite est BNB C
 
 Les doublons sont supprimés automatiquement à la sortie du champ et le bas de page affiche « Portefeuilles émetteurs : N / Adresses de réception : N » : les deux nombres doivent être identiques pour passer à l’étape suivante.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Après avoir saisi les clés privées et les adresses de réception ligne par ligne, cliquer sur « Suivant » (les clés privées sont masquées sur la capture)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Après avoir saisi les clés privées et les adresses de réception ligne par ligne, cliquer sur « Suivant » (les clés privées sont masquées sur la capture)</p></figcaption></figure>
 
 ### 2. Choisir le mode de montant et l’intervalle d’envoi
 
@@ -36,7 +36,7 @@ Cliquez sur « Suivant » pour passer à la page de confirmation. Les quatre chi
 
 Le tableau liste paire par paire « portefeuille émetteur / solde / adresse de réception / quantité ». Si le solde ne couvre pas le transfert, les frais de service et le gas, la quantité s’affiche en rouge avec la raison en dessous ; l’icône d’actualisation à côté de « Solde » permet de relire les soldes.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Page de confirmation : mode de montant, intervalle d’envoi et tableau de vérification paire par paire</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Page de confirmation : mode de montant, intervalle d’envoi et tableau de vérification paire par paire</p></figcaption></figure>
 
 ### 3. Vérifier les frais de service et envoyer
 
@@ -44,7 +44,7 @@ Le bas de page indique les frais de service de la chaîne en cours, par exemple 
 
 Lors de l’envoi, la clé privée du portefeuille source signe en local puis diffuse directement la transaction : aucune confirmation à donner une par une dans un portefeuille de navigateur. Vous pouvez cliquer sur « Arrêter » en cours de route : seules les paires suivantes sont stoppées ; une paire en échec peut être relancée séparément et le résultat peut être exporté en CSV pour rapprochement.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>Les frais de service par paire sont indiqués en bas de page : vérifiez-les une dernière fois avant d’envoyer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>Les frais de service par paire sont indiqués en bas de page : vérifiez-les une dernière fois avant d’envoyer</p></figcaption></figure>
 
 ## Résultat et points importants
 

@@ -18,7 +18,7 @@ Tonkeeper est l’un des portefeuilles les plus utilisés de l’écosystème TO
 
 Ouvrez le lien du store ci-dessus et cliquez sur « Ajouter à Chrome ».
 
-<figure><img src="../.gitbook/assets/image (293).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
 Une fenêtre s’ouvre : cliquez sur « Ajouter l’extension ».
 

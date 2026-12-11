@@ -20,19 +20,19 @@ Sélectionnez d’abord `Factory V2` et `Devise (l’autre côté du pool)`, pui
 
 Les deux champs `Réserve cible` désignent le **total final** du pool, pas la quantité ajoutée cette fois ; le « Actuel … » affiché sous chaque champ correspond aux réserves on-chain existantes. Une fois les valeurs saisies, cliquez sur `Lire le pool et calculer la différence` : il faut cliquer à nouveau pour que le « Détail du calcul » se rafraîchisse selon la nouvelle cible.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Choix de la factory et de la devise, puis saisie des réserves cibles totales</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Choix de la factory et de la devise, puis saisie des réserves cibles totales</p></figcaption></figure>
 
 ### 2. Vérifiez le détail du calcul
 
 Le « Détail du calcul » fige la différence : adresse de la paire, réserves actuelles, réserves cibles, montant à ajouter cette fois, LP estimés et prix (inchangé lorsque le ratio cible reste proche du marché). La différence provient du `calculateTokenAmount` on-chain, recalculé aussi en local pour comparaison ; en cas d’écart, la page vous invite à vérifier avant de continuer.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Vue d’ensemble des réserves actuelles, des réserves cibles et du montant à ajouter</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Vue d’ensemble des réserves actuelles, des réserves cibles et du montant à ajouter</p></figcaption></figure>
 
 ### 3. Lancez la réparation
 
 La carte « Exécution » liste d’abord les soldes des deux côtés, en rouge sur la ligne concernée en cas d’insuffisance. Cliquez sur `Exécuter la réparation de liquidité` : les étapes s’enchaînent — approbation du token au contrat de réparation, puis, si l’autre côté est aussi un token, approbation de la devise, et enfin la transaction de réparation. Le côté monnaie native se règle via `msg.value` et ne demande aucune approbation.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>Un solde insuffisant passe en rouge, pour éviter un échec au clic</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>Un solde insuffisant passe en rouge, pour éviter un échec au clic</p></figcaption></figure>
 
 ## Résultat et points importants
 

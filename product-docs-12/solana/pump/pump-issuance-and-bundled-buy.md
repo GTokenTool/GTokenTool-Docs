@@ -26,7 +26,7 @@ Open: [https://sol.gtokentool.com/zh-CN/pump/bundle](https://sol.gtokentool.com/
 
 De paginatitel is “Pump: lanceren en kopen”. Klik rechtsboven op **Connect** om je wallet te verbinden en controleer of het netwerk **Solana Mainnet** is. De taalkeuze staat op Chinees.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Volledige pagina Pump: lanceren en kopen zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: tokeninfo, tokenlogo, functieopties, aankoopparameters voor andere wallets, tokencontract en uitgiftegedeelte; de knop is Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Volledige pagina Pump: lanceren en kopen zonder walletverbinding"><figcaption><p>De hele pagina zonder verbinding: tokeninfo, tokenlogo, functieopties, aankoopparameters voor andere wallets, tokencontract en uitgiftegedeelte; de knop is Connect</p></figcaption></figure>
 
 ### 2. De tokeninfo invullen en de quote-valuta kiezen
 
@@ -38,13 +38,13 @@ Vul bij “Tokeninfo” in:
 * **Beschrijving**
 * **Quote-valuta**: SOL of USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Velden voor tokeninfo"><figcaption><p>Vul de volledige naam, het symbool en het aankoopbedrag in en kies SOL of USDC als quote-valuta</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Velden voor tokeninfo"><figcaption><p>Vul de volledige naam, het symbool en het aankoopbedrag in en kies SOL of USDC als quote-valuta</p></figcaption></figure>
 
 ### 3. Het tokenlogo uploaden
 
 Sleep een logo naar “Tokenlogo” of klik om te uploaden. Aanbevolen formaat 256×256 pixels; png, jpg, jpeg en gif worden ondersteund. Lukt uploaden niet, probeer dan van netwerk te wisselen.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Leeg uploadgebied voor het tokenlogo"><figcaption><p>Uploadgebied voor het tokenlogo: slepen of klikken, bij voorkeur 256×256</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Leeg uploadgebied voor het tokenlogo"><figcaption><p>Uploadgebied voor het tokenlogo: slepen of klikken, bij voorkeur 256×256</p></figcaption></figure>
 
 ### 4. Naar wens functieopties aanzetten
 
@@ -57,9 +57,9 @@ Bij “Functieopties” kun je schakelen (standaard uit):
 
 Gebruik je het voor het eerst, laat de laatste drie dan uit tot je de kosten en de eisen voor de eerste aankoop begrijpt. Zet je “Contactgegevens toevoegen” aan, dan kun je website, Telegram, Twitter en vergelijkbare velden invullen.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="Alle functieopties staan uit"><figcaption><p>Functieopties: contactgegevens toevoegen, chaos-modus, beloningen voor houders, lanceren en na migratie kopen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="Alle functieopties staan uit"><figcaption><p>Functieopties: contactgegevens toevoegen, chaos-modus, beloningen voor houders, lanceren en na migratie kopen</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Lege velden na het openen van contactgegevens toevoegen"><figcaption><p>Na het aanzetten van “Contactgegevens toevoegen” kun je website, Telegram en Twitter invullen (optioneel)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Lege velden na het openen van contactgegevens toevoegen"><figcaption><p>Na het aanzetten van “Contactgegevens toevoegen” kun je website, Telegram en Twitter invullen (optioneel)</p></figcaption></figure>
 
 ### 5. (Optioneel) geïmporteerde wallets laten voorkopen
 
@@ -69,7 +69,7 @@ Zet bij “Aankoopinstellingen voor andere wallets” de optie “Geïmporteerde
 Geïmporteerde privésleutels worden alleen lokaal in de browser gebruikt om te ondertekenen. Deel je privésleutel met niemand en laat hem niet zien in schermafbeeldingen van tutorials of in chats. Laat het aankoopbedrag van elke geïmporteerde wallet niet het hele saldo opslokken; er moet ruimte blijven voor netwerkkosten.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="De optie om geïmporteerde wallets te laten voorkopen staat uit"><figcaption><p>Het parameterblok terwijl “Geïmporteerde wallets laten voorkopen” uit staat; zet het pas aan als je het nodig hebt en volg dan de aanwijzingen op de pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="De optie om geïmporteerde wallets te laten voorkopen staat uit"><figcaption><p>Het parameterblok terwijl “Geïmporteerde wallets laten voorkopen” uit staat; zet het pas aan als je het nodig hebt en volg dan de aanwijzingen op de pagina</p></figcaption></figure>
 
 ### 6. Kosten en tokencontract controleren en na het verbinden aanmaken
 
@@ -79,7 +79,7 @@ Zonder verbinding is de knop **Connect**. Na het verbinden kies je volgens “Ho
 
 Het maximumaantal adressen in de gids op dezelfde pagina kan afwijken van “maximaal 12 adressen” in het formulier; ga uit van de tekst die de pagina toont vlak voordat je verstuurt.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Kosten in het uitgiftegedeelte en de gids op de pagina"><figcaption><p>Toelichting op de kosten in het uitgiftegedeelte en het maximumaantal adressen en de servicekosten uit de gids “Hoe je op pump.fun gebundeld koopt” op dezelfde pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Kosten in het uitgiftegedeelte en de gids op de pagina"><figcaption><p>Toelichting op de kosten in het uitgiftegedeelte en het maximumaantal adressen en de servicekosten uit de gids “Hoe je op pump.fun gebundeld koopt” op dezelfde pagina</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

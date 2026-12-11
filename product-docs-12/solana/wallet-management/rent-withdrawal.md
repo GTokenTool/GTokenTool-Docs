@@ -27,7 +27,7 @@ Open de pagina: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery]
 
 Kies **Solana Mainnet** en klik op "Connect". Standaard sta je op het tabblad "Huidige wallet".
 
-<figure><img src="../../.gitbook/assets/04-rent-top.png" alt="Rente terugvorderen voor de huidige wallet"><figcaption><p>Accounts sluiten en Solana-rente terugvorderen (huidige wallet)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Rente terugvorderen voor de huidige wallet"><figcaption><p>Accounts sluiten en Solana-rente terugvorderen (huidige wallet)</p></figcaption></figure>
 
 ### 2. Lees de veiligheidsuitleg en filter accounts
 
@@ -38,7 +38,7 @@ Open eerst "Veiligheid, lees dit een keer door":
 3. Het teruggehaalde bedrag komt uit het sluiten van het account zelf en staat los van het aantal tokens in het account (bij 1 token of 100.000 tokens is de rente gelijk).
 4. Het geschatte bedrag kan iets afwijken van het werkelijke bedrag; de uitvoering is leidend.
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-safety-notice.png" alt="Veiligheidsuitleg"><figcaption><p>Melding met veiligheidsuitleg</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Veiligheidsuitleg"><figcaption><p>Melding met veiligheidsuitleg</p></figcaption></figure>
 
 Met het filter "Alle / lege accounts" beperk je de lijst; vink daarna alles aan met "Alles selecteren" of kies post voor post. Zet "Lege accounts terugvorderen" aan om ook lege accounts te sluiten.
 
@@ -46,7 +46,7 @@ Met het filter "Alle / lege accounts" beperk je de lijst; vink daarna alles aan 
 
 Controleer "Verwacht bedrag" en het aantal accounts dat je sluit, start het terugvorderen met de knop op de pagina en bevestig in je wallet. In de kostenregel staat dat de servicekosten voor deze transactie 5% bedragen.
 
-<figure><img src="../../.gitbook/assets/04-rent-list.png" alt="Tokenlijst en lege accounts terugvorderen"><figcaption><p>Tokenlijst en de schakelaar "Lege accounts terugvorderen"</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Tokenlijst en lege accounts terugvorderen"><figcaption><p>Tokenlijst en de schakelaar "Lege accounts terugvorderen"</p></figcaption></figure>
 
 {% hint style="danger" %}
 Wat in een niet-leeg account wordt geburnd, is daarna definitief weg. Controleer nog eens dat er geen waardevolle tokens of NFT's in de lijst staan.
@@ -56,7 +56,7 @@ Wat in een niet-leeg account wordt geburnd, is daarna definitief weg. Controleer
 
 Schakel over naar het tabblad "Wallets in bulk importeren" (het adres in de balk wordt dan `rentRecovery?mode=batch`); de werkwijze staat in de bulkhandleiding. Je kunt ook via de [bulkingang](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) binnenkomen (die verwijst naar de bulkmodus van dezelfde pagina).
 
-<figure><img src="../../.gitbook/assets/04-rent-recovery-batch-mode.png" alt="Tabblad wallets in bulk importeren"><figcaption><p>De modus "Wallets in bulk importeren" op dezelfde pagina</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Tabblad wallets in bulk importeren"><figcaption><p>De modus "Wallets in bulk importeren" op dezelfde pagina</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

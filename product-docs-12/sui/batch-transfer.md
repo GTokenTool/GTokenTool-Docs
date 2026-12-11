@@ -26,13 +26,13 @@ Bulkverzending: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token]
 
 Controleer rechtsboven of het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Rechts op de pagina kun je in «Deze module» tussen de vier modi wisselen; nu staat «één naar vele» actief.
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Wallet verbinden rechtsboven"><figcaption><p>Controleer rechtsboven Mainnet en klik op «Wallet verbinden»</p></figcaption></figure>
 
 ### 2. Kies het token dat je wilt versturen
 
 Klik in «Airdrop-doel» op het token en kies SUI of het specifieke token dat je wilt versturen; rechts zie je het tokentype, de decimalen en het walletsaldo.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Airdrop-token kiezen"><figcaption><p>Airdrop-doel: kies het token en bekijk je saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Airdrop-token kiezen"><figcaption><p>Airdrop-doel: kies het token en bekijk je saldo</p></figcaption></figure>
 
 ### 3. Vul de ontvangstadressen in
 
@@ -42,7 +42,7 @@ Vul in «Ontvangstadressen» per regel adres en bedrag in (`adres,bedrag`). Je k
 * **Direct plakken**: één per regel, of gescheiden door komma's of spaties;
 * heb je alleen adressen ingevuld, dan vul je de bedragen in één keer aan met «Vast bedrag» aan de rechterkant.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Ontvangstadressen invullen"><figcaption><p>Ontvangstadressen: upload een bestand of vul adres en bedrag per regel in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Ontvangstadressen invullen"><figcaption><p>Ontvangstadressen: upload een bestand of vul adres en bedrag per regel in</p></figcaption></figure>
 
 ### 4. Stel het bedrag in
 
@@ -51,13 +51,13 @@ Kies in het blok «Bedrag» voor «Vast bedrag» of «Willekeurig binnen bereik�
 * **Vast bedrag**: elk adres krijgt hetzelfde aantal;
 * **Willekeurig binnen bereik**: voor elk adres wordt een willekeurig bedrag tussen minimum en maximum gegenereerd.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Bedrag instellen"><figcaption><p>Bedrag: vast of willekeurig binnen een bereik, en toepassen op alles</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Bedrag instellen"><figcaption><p>Bedrag: vast of willekeurig binnen een bereik, en toepassen op alles</p></figcaption></figure>
 
 ### 5. Verstuur en bevestig in je wallet
 
 Controleer de ontvangstadressen en bedragen (het aantal moet regel voor regel bij de adressen passen), klik op de verzendknop en bevestig de transactie in je wallet.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Kosten en verzenden"><figcaption><p>Kostenblok: controleer totaal en servicekosten en verstuur</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Kosten en verzenden"><figcaption><p>Kostenblok: controleer totaal en servicekosten en verstuur</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

@@ -31,7 +31,7 @@ Bij bulkinzameling hoef je geen hoofdwallet te verbinden: de assets komen uit de
 
 Bij het inzamelen van TRX worden de servicekosten en de bandbreedtekosten van de bronwallet afgeschreven.
 
-<figure><img src="../.gitbook/assets/tron-collect-target.png" alt="Inzamelingsdoel instellen"><figcaption><p>Vul het inzamelingsadres en het bedrag per wallet in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-target.png" alt="Inzamelingsdoel instellen"><figcaption><p>Vul het inzamelingsadres en het bedrag per wallet in</p></figcaption></figure>
 
 ### 3. Importeer de bronwallets
 
@@ -39,7 +39,7 @@ Plak de privésleutels in het veld, één per regel; scheiden met komma's of spa
 
 De privésleutels worden alleen in het geheugen van deze pagina gebruikt om lokaal te ondertekenen: ze worden niet geüpload, niet in de browseropslag gezet en niet naar een server gestuurd. Gebruik alleen tijdelijke wallets voor de inzameling en plak nooit de privésleutel van je hoofdwallet.
 
-<figure><img src="../.gitbook/assets/tron-collect-import.png" alt="Bronwallets importeren"><figcaption><p>Eén privésleutel per regel; ondertekend wordt alleen lokaal</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-import.png" alt="Bronwallets importeren"><figcaption><p>Eén privésleutel per regel; ondertekend wordt alleen lokaal</p></figcaption></figure>
 
 ### 4. Controleer de kosten en de afwijkende adressen
 
@@ -48,7 +48,7 @@ De privésleutels worden alleen in het geheugen van deze pagina gebruikt om loka
 
 Adressen waarvan het saldo niet genoeg is voor de servicekosten, worden eerst als uitzondering getoond en niet meteen ondertekend.
 
-<figure><img src="../.gitbook/assets/tron-collect-fee.png" alt="Kosten controleren"><figcaption><p>Controleer de servicekosten van 2 TRX per adres en klik op «Inzameling starten»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Kosten controleren"><figcaption><p>Controleer de servicekosten van 2 TRX per adres en klik op «Inzameling starten»</p></figcaption></figure>
 
 ### 5. Start de inzameling
 

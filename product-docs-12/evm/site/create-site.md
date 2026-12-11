@@ -22,7 +22,7 @@ Publiceren is nu gratis; een eigen domeinnaam koop je zelf en configureer je zel
 
 Open de publicatiepagina en verbind je wallet; staat je walletadres rechtsboven, dan toont «Eigendomswallet» dat adres en wordt alles wat je daarna opslaat en publiceert daarmee ondertekend.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Links vul je de info in, rechts zie je een live voorbeeld</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Links vul je de info in, rechts zie je een live voorbeeld</p></figcaption></figure>
 
 ### 2. Vul de projectinfo in
 
@@ -32,7 +32,7 @@ Vul achtereenvolgens de projectnaam, het contractadres (optioneel), het netwerk,
 
 Klik in «Template» op een template en kies in «Thema» de kleuren. Rechts controleert de kwaliteitslijst tegelijk template, teksten, projectnaam, compliance en SEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 templates en 3 thema's, met één klik gewisseld</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 templates en 3 thema's, met één klik gewisseld</p></figcaption></figure>
 
 ### 4. Teksten, SEO en contactgegevens bijwerken
 
@@ -44,7 +44,7 @@ Controleer in «Publiceren» de subdomeinprefix; wil je een eigen domein gebruik
 
 Klik op «Website publiceren» (of eerst op «Concept opslaan») en onderteken in je wallet. Publiceer pas als alle kwaliteitschecks groen zijn; daarna is het adres `{prefix}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Subdomein, eigen domein en de knop om te publiceren</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Subdomein, eigen domein en de knop om te publiceren</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

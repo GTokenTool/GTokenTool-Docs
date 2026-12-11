@@ -21,13 +21,13 @@ Les frais de service sont de **2 TON par opération et par portefeuille**, gas o
 
 Ouvrez la page : [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com/fluidity/add)
 
-<figure><img src="../.gitbook/assets/ton-liq-add-open-2026-12.png" alt="Ajout de liquidité"><figcaption><p>Page d’ajout de liquidité</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-open.png" alt="Ajout de liquidité"><figcaption><p>Page d’ajout de liquidité</p></figcaption></figure>
 
 ### 2. Choisir la paire
 
 Dans « Choisir la paire », confirmez le token de base et le token de cotation, puis sélectionnez le pool STON.fi correspondant.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-pair-2026-12.png" alt="Choix de la paire"><figcaption><p>Cadre rouge : confirmez la paire TON / USD₮ ou autre</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Choix de la paire"><figcaption><p>Cadre rouge : confirmez la paire TON / USD₮ ou autre</p></figcaption></figure>
 
 ### 3. Définir les montants
 
@@ -38,19 +38,19 @@ Dans « Définir les montants », saisissez la quantité d’un des deux côtés
 
 Après l’ajout, vous recevez des tokens LP proportionnellement à votre part.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-amount-2026-12.png" alt="Définition des montants"><figcaption><p>Cadre rouge : saisissez un montant du côté TON ou USD₮</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-amount.png" alt="Définition des montants"><figcaption><p>Cadre rouge : saisissez un montant du côté TON ou USD₮</p></figcaption></figure>
 
 ### 4. Vérifier l’aperçu de la transaction
 
 L’« Aperçu de la transaction » à droite affiche les quantités des deux côtés, les LP estimés, votre part de LP après l’ajout, le slippage, les frais de service et le gas réseau.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-preview-2026-12.png" alt="Aperçu de la transaction"><figcaption><p>Aperçu : montants, LP estimés, slippage et frais de service</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Aperçu de la transaction"><figcaption><p>Aperçu : montants, LP estimés, slippage et frais de service</p></figcaption></figure>
 
 ### 5. Ajouter la liquidité
 
 Cliquez sur « Ajouter la liquidité » et confirmez la transaction dans le portefeuille. Une fois la transaction confirmée on-chain, les LP arrivent dans votre portefeuille et les réserves des deux côtés du pool augmentent en conséquence.
 
-<figure><img src="../.gitbook/assets/ton-liq-add-submit-2026-12.png" alt="Bouton d’ajout de liquidité"><figcaption><p>Cadre rouge : connectez le portefeuille, puis cliquez sur « Ajouter la liquidité »</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Bouton d’ajout de liquidité"><figcaption><p>Cadre rouge : connectez le portefeuille, puis cliquez sur « Ajouter la liquidité »</p></figcaption></figure>
 
 ## Résultat et points importants
 

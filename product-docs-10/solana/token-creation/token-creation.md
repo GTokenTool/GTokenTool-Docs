@@ -28,13 +28,13 @@ Token oluşturma sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/cre
 
 “Cüzdanı bağla”ya tıklayın, cüzdanda bağlantıyı onaylayın ve ağ düğümü olarak **Main** (ana ağ) seçin. Bağlantı kurulduğunda sağ üstte cüzdan adresiniz görünür. Aşağıdaki ekran görüntüsü test ağıyla alınmıştır; gerçek işlemde Main’i seçin.
 
-<figure><img src="../../.gitbook/assets/image (228).png" alt=""><figcaption><p>Cüzdanı bağlama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Cüzdanı bağlama</p></figcaption></figure>
 
 ### 2. Token modunu seçin, token bilgilerini girip logoyu yükleyin
 
 Önce “Token modu”ndan modu seçin (bu sayfada standart SPL token oluşturuyoruz, “Standart token”ı seçin), ardından token bilgilerini aşağıdaki gibi doldurun:
 
-<figure><img src="../../.gitbook/assets/image (255).png" alt=""><figcaption><p>Token bilgilerini doldurma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-details.png" alt=""><figcaption><p>Token bilgilerini doldurma</p></figcaption></figure>
 
 **Token adı**: Tokenın adı (ör. GTokenTool). İngilizce, Çince veya ikisinin karışımı olabilir; en fazla 32 karakter.
 
@@ -54,7 +54,7 @@ Token oluşturma sayfasını açın: [https://sol.gtokentool.com/zh-CN/Token/cre
 
 Projenin sosyal bağlantılarını göstermek istiyorsanız “`İletişim bilgileri ekle`” anahtarını açın ve gereken alanları doldurun; kullanmadığınız alanları boş bırakabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/image (277).png" alt=""><figcaption><p>İletişim bilgileri ekleme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>İletişim bilgileri ekleme</p></figcaption></figure>
 
 **Resmi site**: Projenin resmi site bağlantısı.
 
@@ -68,7 +68,7 @@ Projenin sosyal bağlantılarını göstermek istiyorsanız “`İletişim bilgi
 
 **Vanity sözleşme**: Token sözleşme adresinin görünümünü özelleştirmek istiyorsanız vanity sözleşme özelliğiyle bir adres üretip tokenı bu adresle oluşturabilirsiniz.
 
-<figure><img src="../../.gitbook/assets/image (278).png" alt=""><figcaption><p>Vanity sözleşme üretimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Vanity sözleşme üretimi</p></figcaption></figure>
 
 **Yetki ayarları**: Burada oluşturma sırasında tokenın güncelleme, dondurma ve mint yetkilerinden vazgeçip vazgeçmeyeceğinize, ayrıca tokenın başka bir adrese basılıp basılmayacağına karar verirsiniz.
 
@@ -77,7 +77,7 @@ Projenin sosyal bağlantılarını göstermek istiyorsanız “`İletişim bilgi
 * **Mint yetkisinden vazgeçme**: Vazgeçtikten sonra yeni token basılamaz ve toplam arz sabitlenir. Mint yetkisinden vazgeçmek genellikle yatırımcıların güvenini artırır.
 * **Belirtilen adrese basma**: Token, oluşturma cüzdanı yerine girdiğiniz adrese basılır.
 
-<figure><img src="../../.gitbook/assets/image (284).png" alt=""><figcaption><p>Gelişmiş ayarlar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Gelişmiş ayarlar</p></figcaption></figure>
 
 {% hint style="warning" %}
 Yetkilerden vazgeçme geri alınamaz. Sonradan Raydium’da likidite eklemeyi planlıyorsanız dondurma ve mint (ek basım) yetkilerinden vazgeçmeniz gerekir; güncelleme yetkisi size kalmıştır, vazgeçerseniz meta verileri bir daha değiştiremezsiniz.
@@ -87,7 +87,7 @@ Yetkilerden vazgeçme geri alınamaz. Sonradan Raydium’da likidite eklemeyi pl
 
 Tüm bilgileri kontrol edip “`Confirm`” düğmesine tıklayın. Cüzdanda işlem onayı açılır; cüzdanda “`Confirm`”e tıklayarak ücreti ödeyin, oluşturma tamamlanır.
 
-<figure><img src="../../.gitbook/assets/image (286).png" alt=""><figcaption><p>Cüzdanda onaylama</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-deploy.png" alt=""><figcaption><p>Cüzdanda onaylama</p></figcaption></figure>
 
 ### 6. Token bilgilerini görüntüleyin
 

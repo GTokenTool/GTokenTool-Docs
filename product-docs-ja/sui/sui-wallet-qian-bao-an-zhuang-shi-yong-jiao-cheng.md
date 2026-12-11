@@ -28,7 +28,7 @@ Chrome ウェブストアを開き、`Sui Wallet` または `Slush` を検索し
 
 インストール後、ブラウザ右上の拡張バーからウォレットを開きます。
 
-<figure><img src="../.gitbook/assets/sui-wallet-welcome.png" alt="Slush ウォレットのウェルカムページ"><figcaption><p>Slush（旧 Sui Wallet）のウェルカムページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-welcome.png" alt="Slush ウォレットのウェルカムページ"><figcaption><p>Slush（旧 Sui Wallet）のウェルカムページ</p></figcaption></figure>
 
 ### 2. アカウントを作成またはインポート
 
@@ -39,7 +39,7 @@ Chrome ウェブストアを開き、`Sui Wallet` または `Slush` を検索し
 * **Private key**：秘密鍵で既存アカウントをインポート。
 * **Ledger**：ハードウェアウォレットを接続。
 
-<figure><img src="../.gitbook/assets/sui-wallet-create-account.png" alt="アカウント作成方法を選択"><figcaption><p>アカウント作成方法：ソーシャルログイン / 12 語フレーズ / 秘密鍵 / Ledger</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-choose-account.png" alt="アカウント作成方法を選択"><figcaption><p>アカウント作成方法：ソーシャルログイン / 12 語フレーズ / 秘密鍵 / Ledger</p></figcaption></figure>
 
 ### 3. ニーモニックをバックアップしてパスワードを設定
 
@@ -73,9 +73,9 @@ Chrome ウェブストアを開き、`Sui Wallet` または `Slush` を検索し
 * モバイルのアカウント作成手順は拡張と同じです。「Passphrase」で 12 語アカウントを作成またはインポート（ソーシャルログイン / 秘密鍵インポートも可）、ニーモニックを保存してパスワードを設定します。
 * 開発者は「Profile → Network」でメインネット / テストネット / 開発ネットを切り替えます。テスト SUI は Sui 公式フォーセットから：[https://faucet.sui.io/](https://faucet.sui.io/)。
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-welcome.png" alt="Slush モバイルのウェルカムページ"><figcaption><p>Slush モバイル：ウェルカムページ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Slush モバイルのウェルカムページ"><figcaption><p>Slush モバイル：ウェルカムページ</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/sui-wallet-mobile-create.png" alt="Slush モバイルでアカウント作成"><figcaption><p>Slush モバイル：アカウント作成方法を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui4-slush-mobile-create.png" alt="Slush モバイルでアカウント作成"><figcaption><p>Slush モバイル：アカウント作成方法を選択</p></figcaption></figure>
 
 ## 結果と注意点
 

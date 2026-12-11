@@ -26,13 +26,13 @@ Transfer massal: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token
 
 Pastikan jaringan "Mainnet" di kanan atas, klik "Hubungkan dompet". "Modul ini" di kanan memungkinkan beralih antar empat mode; saat ini "satu ke banyak".
 
-<figure><img src="../.gitbook/assets/token-step1.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Hubungkan dompet di kanan atas"><figcaption><p>Pastikan mainnet di kanan atas dan klik "Hubungkan dompet"</p></figcaption></figure>
 
 ### 2. Pilih token yang akan dikirim
 
 Di "Objek airdrop" klik token untuk memilih SUI atau token tertentu; di kanan tampil tipe token, desimal, dan saldo dompet.
 
-<figure><img src="../.gitbook/assets/batch1-token.png" alt="Pilih token airdrop"><figcaption><p>Objek airdrop: pilih token dan lihat saldo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-airdrop-token.png" alt="Pilih token airdrop"><figcaption><p>Objek airdrop: pilih token dan lihat saldo</p></figcaption></figure>
 
 ### 3. Isi alamat penerima
 
@@ -42,7 +42,7 @@ Di "Alamat penerima" isi alamat dan jumlah per baris (`alamat,jumlah`); bisa jug
 * **Tempel langsung**: satu per baris, atau dipisahkan koma/spasi;
 * Jika hanya mengisi alamat, lengkapi dengan "Nominal seragam" di kanan.
 
-<figure><img src="../.gitbook/assets/batch1-address.png" alt="Isi alamat penerima"><figcaption><p>Alamat penerima: unggah file atau isi alamat dan jumlah per baris</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-recipients.png" alt="Isi alamat penerima"><figcaption><p>Alamat penerima: unggah file atau isi alamat dan jumlah per baris</p></figcaption></figure>
 
 ### 4. Atur jumlah
 
@@ -51,13 +51,13 @@ Di area "Jumlah" pilih "Nominal seragam" atau "Acak rentang", masukkan jumlah la
 * **Nominal seragam**: semua alamat mendapat jumlah sama;
 * **Acak rentang**: jumlah acak antara minimum/maksimum untuk setiap alamat.
 
-<figure><img src="../.gitbook/assets/batch1-amount.png" alt="Atur jumlah"><figcaption><p>Jumlah: nominal seragam atau acak rentang, terapkan ke semua</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-amounts.png" alt="Atur jumlah"><figcaption><p>Jumlah: nominal seragam atau acak rentang, terapkan ke semua</p></figcaption></figure>
 
 ### 5. Kirim dan konfirmasi di dompet
 
 Periksa alamat penerima dan jumlah (jumlah harus berpasangan per baris dengan alamat di kiri), klik tombol kirim, dan konfirmasi transaksi di dompet.
 
-<figure><img src="../.gitbook/assets/batch1-send.png" alt="Biaya dan kirim"><figcaption><p>Area biaya: periksa total dan biaya layanan lalu kirim</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-batch-fee.png" alt="Biaya dan kirim"><figcaption><p>Area biaya: periksa total dan biaya layanan lalu kirim</p></figcaption></figure>
 
 ## Hasil dan catatan
 

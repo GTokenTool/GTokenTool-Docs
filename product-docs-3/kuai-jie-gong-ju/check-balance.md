@@ -17,13 +17,13 @@ Alat cek saldo dompet massal GTokenTool adalah alat manajemen aset on-chain yang
 
 Buka [Cek saldo massal](https://gtokentool.com/batchCheckBalance?chainId=56), tempel alamat ke daftar; pemisah bisa baris baru, koma, titik koma, atau spasi; alamat duplikat otomatis dihapus. Jika alamat token kosong, yang dicek adalah koin native.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Tempel alamat dan pastikan jumlah valid; alamat token boleh kosong</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Tempel alamat dan pastikan jumlah valid; alamat token boleh kosong</p></figcaption></figure>
 
 ### 2. Klik "Cek saldo"
 
 Satu batch alamat diproses dalam satu permintaan; hasilnya mencantumkan saldo koin native atau token setiap alamat.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Hasil pengecekan: alamat, saldo, dan total</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Hasil pengecekan: alamat, saldo, dan total</p></figcaption></figure>
 
 ### 3. Ekspor atau lanjutkan
 

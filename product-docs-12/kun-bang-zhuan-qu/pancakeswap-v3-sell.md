@@ -21,13 +21,13 @@ Het verschil met V2 is dat **hetzelfde handelspaar meerdere fee tiers heeft** (0
 
 Ga naar `https://www.gtokentool.com/FourSell?chainId=56` en controleer of het netwerk rechtsboven **BNB Chain** is. Deze pagina vraagt geen walletverbinding.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>De pagina voor verkopen in één klik: controleer rechtsboven BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-sell-all-empty.png" alt=""><figcaption><p>De pagina voor verkopen in één klik: controleer rechtsboven BNB Chain</p></figcaption></figure>
 
 ### 2. Tokenadres invullen en SWAP(V3) kiezen
 
 Vul het tokencontractadres in en controleer tokennaam, symbool en decimalen; klik bij «DEX-keuze» op **SWAP(V3)**.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) kiezen, basisvaluta en fee tier instellen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>SWAP(V3) kiezen, basisvaluta en fee tier instellen</p></figcaption></figure>
 
 ### 3. Basisvaluta kiezen
 
@@ -56,13 +56,13 @@ Klik op «Wallet genereren» of «Wallet importeren»:
 
 Houd per wallet minstens 0.001 BNB aan gas vrij.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-02.png" alt=""><figcaption><p>Walletbeheer: privésleutels importeren of nieuwe wallets genereren</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-02.png" alt=""><figcaption><p>Walletbeheer: privésleutels importeren of nieuwe wallets genereren</p></figcaption></figure>
 
 ### 7. Per regel het verkoopaantal invullen
 
 Vul in de kolom «Aantal verkopen (symbool)» per wallet het aantal in; bij gelijke aantallen gebruik je «Toepassen op alles» en om alles te verkopen klik je in die regel op «Max». Elke regel moet ingevuld zijn.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-03.png" alt=""><figcaption><p>Drie wallets met een eigen verkoopaantal; de servicekosten worden per staffel opgeteld</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Drie wallets met een eigen verkoopaantal; de servicekosten worden per staffel opgeteld</p></figcaption></figure>
 
 ### 8. Op «Verkopen in één klik» klikken
 
@@ -70,7 +70,7 @@ Na het klikken doet de pagina achtereenvolgens **koersen ophalen → nonces opha
 
 Na succes staat bij «Status» **On-chain** en zie je per wallet de goedkeuring en de verkoop, plus de servicekosten die de eerste wallet betaalt.
 
-<figure><img src="../.gitbook/assets/kunbang-v3-sell-04.png" alt=""><figcaption><p>Verkocht: goedkeuringen, verkopen en servicekosten zijn samen in een blok opgenomen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Verkocht: goedkeuringen, verkopen en servicekosten zijn samen in een blok opgenomen</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

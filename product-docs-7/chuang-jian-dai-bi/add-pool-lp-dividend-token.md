@@ -22,15 +22,15 @@ description: "عملة إضافة السيولة (أرباح LP): ضريبة ا�
 
 افتح [صفحة الإصدار](https://www.gtokentool.com/tokenfactory?chainId=56)، اختر الشبكة ثم «ربط المحفظة» و**Injected**.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>اختر الشبكة</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>اختر Injected</p></figcaption></figure>
 
 ### 2. اختر النوع واملأ الأساسيات
 
 في «اختيار نوع العملة» اضغط **إضافة السيولة (أرباح LP)**، واملأ الاسم والرمز والفواصل والعرض ومحفظة التسويق.
 
-<figure><img src="../.gitbook/assets/lp-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح LP واملأ الأساسيات</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>اختر أرباح LP واملأ الأساسيات</p></figcaption></figure>
 
 ### 3. املأ الزوج وإعدادات الأرباح
 
@@ -38,13 +38,13 @@ description: "عملة إضافة السيولة (أرباح LP): ضريبة ا�
 
 ثم اختر البورصة/المسار وعملة المجمع وعملة الأرباح. وبعد فتح «رسوم البيع والشراء» اضبط ضريبة الشراء والبيع ونسبة أرباح LP.
 
-<figure><img src="../.gitbook/assets/lp-form2-2026-12.png" alt=""><figcaption><p>املأ الحد الأدنى واختر الزوج</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>املأ الحد الأدنى واختر الزوج</p></figcaption></figure>
 
 ### 4. راجع الرسوم وانشر
 
 تأكد أن رسوم النشر **0.05 BNB**، والغاز منفصل. اضغط «إنشاء العملة» وأكد.
 
-<figure><img src="../.gitbook/assets/lp-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>راجع الرسوم واضغط «إنشاء العملة»</p></figcaption></figure>
 
 ### 5. بعد النشر
 

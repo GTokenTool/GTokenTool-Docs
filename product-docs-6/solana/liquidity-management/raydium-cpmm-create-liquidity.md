@@ -22,7 +22,7 @@ description: "Выберите Raydium CPMM на общей странице с�
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-07-createpool-cpmm.png" alt="CreatePool CPMM без подключения"><figcaption><p>Создание пула ликвидности · Raydium CPMM (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-cpmm.png" alt="CreatePool CPMM без подключения"><figcaption><p>Создание пула ликвидности · Raydium CPMM (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите тип пула «CPMM»
 

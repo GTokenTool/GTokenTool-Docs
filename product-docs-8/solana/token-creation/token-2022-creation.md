@@ -27,13 +27,13 @@ Ouvrez la page de création : [https://sol.gtokentool.com/zh-CN/Token/createToke
 
 Cliquez sur « Connecter le portefeuille », confirmez la connexion dans le portefeuille, puis sélectionnez le nœud **Main** (mainnet). Les captures ci-dessous utilisent le testnet ; pour une création réelle, choisissez Main.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Sélectionner le portefeuille et se connecter au mainnet</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Sélectionner le portefeuille et se connecter au mainnet</p></figcaption></figure>
 
 ### 2. Choisir le mode de token, saisir les informations et les frais
 
 Dans « Mode de token », sélectionnez « Token avec frais », puis renseignez les informations de base :
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Saisir les informations du token</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>Saisir les informations du token</p></figcaption></figure>
 
 **Nom du token** : le nom du token (par exemple GTOKENTOOL). Lettres latines, caractères chinois ou mélange des deux, 32 caractères maximum.
 
@@ -51,7 +51,7 @@ Dans « Mode de token », sélectionnez « Token avec frais », puis renseignez 
 
 Renseignez ensuite les paramètres de frais :
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Réglage du taux de transfert</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Réglage du taux de transfert</p></figcaption></figure>
 
 **Taux de transfert** : la part de frais prélevée à chaque transaction ou transfert, exprimée en pourcentage.
 
@@ -65,7 +65,7 @@ Renseignez ensuite les paramètres de frais :
 
 Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter des liens` » et remplissez uniquement les champs utiles.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Ajouter des liens</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Ajouter des liens</p></figcaption></figure>
 
 **Site officiel** : l’URL du site du projet.
 
@@ -81,7 +81,7 @@ Pour afficher les liens sociaux du projet, activez l’interrupteur « `Ajouter 
 Si vous ne maîtrisez pas les fonctions avancées ci-dessous, ne les modifiez pas et gardez les valeurs par défaut.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Paramètres avancés</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Paramètres avancés</p></figcaption></figure>
 
 **Délégation d’autorité** : confie les autorités du token à une autre adresse, qui pourra alors brûler ou transférer n’importe quelle quantité de tokens.
 
@@ -93,7 +93,7 @@ Si vous ne maîtrisez pas les fonctions avancées ci-dessous, ne les modifiez pa
 
 **Contrat vanity** : pour personnaliser l’apparence de l’adresse du contrat, générez une adresse avec la fonction contrat vanity, puis créez le token avec cette adresse.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Génération d’un contrat vanity</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Génération d’un contrat vanity</p></figcaption></figure>
 
 **Autorités** : choisissez si vous renoncez, dès la création, aux autorités suivantes :
 
@@ -101,7 +101,7 @@ Si vous ne maîtrisez pas les fonctions avancées ci-dessous, ne les modifiez pa
 * **Renoncer à l’autorité de gel** : une fois renoncé, les tokens détenus dans les portefeuilles ne pourront plus être gelés.
 * **Renoncer à l’autorité de mint** : une fois renoncé, aucun nouveau token ne pourra être créé et l’offre totale sera figée. Renoncer au mint rassure généralement les investisseurs.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Autorités</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Autorités</p></figcaption></figure>
 
 ### 6. Cliquer sur « Confirmer » pour créer le token
 

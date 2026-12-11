@@ -23,7 +23,7 @@ Open de pagina: [https://tron.gtokentool.com/createToken](https://tron.gtokentoo
 
 Controleer eerst of rechtsboven het netwerk op «Mainnet» staat en klik op «Wallet verbinden». Kies in het walletvenster TronLink en geef toestemming. Bovenaan de pagina toont «Energieplan» het energie- en bandbreedtesaldo van het huidige adres. Heb je geen energie, dan hoef je niet vooraf te staken: zodra je op «Aanmaken starten» klikt, wordt het ontbrekende deel automatisch tegen marktprijs gehuurd.
 
-<figure><img src="../.gitbook/assets/tron-create-connect.png" alt="Wallet verbinden"><figcaption><p>Controleer rechtsboven het netwerk en verbind je wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Wallet verbinden"><figcaption><p>Controleer rechtsboven het netwerk en verbind je wallet</p></figcaption></figure>
 
 ### 2. Kies het tokentype
 
@@ -34,7 +34,7 @@ De pagina biedt twee TRC-20-contracten:
 
 Wil je alleen een gewoon token, kies dan standaardtoken.
 
-<figure><img src="../.gitbook/assets/tron-create-type.png" alt="Tokentype kiezen"><figcaption><p>Kies een standaardtoken of een tax-token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-type.png" alt="Tokentype kiezen"><figcaption><p>Kies een standaardtoken of een tax-token</p></figcaption></figure>
 
 ### 3. Vul de tokengegevens in
 
@@ -44,7 +44,7 @@ Wil je alleen een gewoon token, kies dan standaardtoken.
 * **Totale supply**: wordt bij de deploy in één keer volledig gemint naar het beheerdersadres. Het contract heeft geen mintfunctie, dus het totaal verandert daarna niet meer.
 * **Beheerdersadres**: het walletadres dat de tokens gaat houden, meestal de wallet die nu verbonden is. Dit adres wordt de owner van het contract en houdt alleen de rechten om het eigendom over te dragen (transferOwnership) en ervan af te zien (renounceOwnership). Er is geen ingang om te pauzeren, een blacklist te gebruiken of het belastingtarief aan te passen.
 
-<figure><img src="../.gitbook/assets/tron-create-fields.png" alt="Tokengegevens invullen"><figcaption><p>Vul de tokengegevens in</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fields.png" alt="Tokengegevens invullen"><figcaption><p>Vul de tokengegevens in</p></figcaption></figure>
 
 ### 4. Controleer de kosten en maak het token aan
 
@@ -56,7 +56,7 @@ Onderaan het formulier zie je live wat deze deploy kost:
 
 Controleer of het totaal bij «Verwacht nodig» binnen je walletsaldo past en klik op «Aanmaken starten». Controleer de transactie in het TronLink-venster en bevestig. Zodra de transactie on-chain is bevestigd, toont de pagina het contractadres van het nieuwe token en de contractbroncode die bij deze deploy is gebruikt.
 
-<figure><img src="../.gitbook/assets/tron-create-fee.png" alt="Kosten controleren en aanmaken"><figcaption><p>Controleer de kosten en klik op «Aanmaken starten»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Kosten controleren en aanmaken"><figcaption><p>Controleer de kosten en klik op «Aanmaken starten»</p></figcaption></figure>
 
 ### 5. Open source publiceren (optioneel)
 

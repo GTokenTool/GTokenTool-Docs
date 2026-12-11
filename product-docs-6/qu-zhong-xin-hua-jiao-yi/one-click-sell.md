@@ -35,7 +35,7 @@ description: "Продажа в один клик: как выбрать FOUR.ME
 
 Откройте [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56) и убедитесь, что в правом верхнем углу выбрана **BNB Chain**. Подключать кошелёк не нужно.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>Страница продажи в один клик: проверяем BNB Chain в правом верхнем углу</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Страница продажи в один клик: проверяем BNB Chain в правом верхнем углу</p></figcaption></figure>
 
 В блоке «Выбор DEX» нажмите нужный вариант: FOUR.MEME, SWAP(V2) или SWAP(V3).
 

@@ -19,37 +19,37 @@ Arbitrum es un Layer 2 de Ethereum con gas más barato que la red principal. Uni
 
 Abre la [página de swap de Uniswap](https://app.uniswap.org/swap?chain=arbitrum), cambia la red del monedero a Arbitrum, conéctalo y abre la página Pools V3.
 
-<figure><img src="../.gitbook/assets/1 (6).png" alt=""><figcaption><p>Conectado a la red Arbitrum</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-swap-page.png" alt=""><figcaption><p>Conectado a la red Arbitrum</p></figcaption></figure>
 
 ### 2. Crea una posición nueva
 
 Pulsa «New Position» y elige los dos tokens.
 
-<figure><img src="../.gitbook/assets/2 (3).png" alt=""><figcaption><p>Nueva posición</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Nueva posición</p></figcaption></figure>
 
 ### 3. Configura el rango de precios
 
 Define Min Price y Max Price. Cuanto más estrecho el rango, mayor eficiencia de capital, pero más fácil que el precio salga.
 
-<figure><img src="../.gitbook/assets/3 (3).png" alt=""><figcaption><p>Configura el rango</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-price-range.png" alt=""><figcaption><p>Configura el rango</p></figcaption></figure>
 
 ### 4. Elige la comisión
 
 0,05% para pares de stablecoin, 0,3% para activos normales y 1% para activos minoritarios.
 
-<figure><img src="../.gitbook/assets/4 (3).png" alt=""><figcaption><p>Elige la comisión</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-fee-tier.png" alt=""><figcaption><p>Elige la comisión</p></figcaption></figure>
 
 ### 5. Introduce las cantidades
 
 Introduce la cantidad de cada token según la página y revisa la proporción y la estimación de la posición.
 
-<figure><img src="../.gitbook/assets/5 (2).png" alt=""><figcaption><p>Introduce las cantidades</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-deposit-amounts.png" alt=""><figcaption><p>Introduce las cantidades</p></figcaption></figure>
 
 ### 6. Autoriza y envía
 
 La primera vez con un token hay que autorizar; después confirma la operación en el monedero. Cuando termine, el NFT de la posición aparece en Pools.
 
-<figure><img src="../.gitbook/assets/6 (2).png" alt=""><figcaption><p>Confirma la operación</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-arbitrum-review-deposit.png" alt=""><figcaption><p>Confirma la operación</p></figcaption></figure>
 
 La retirada se hace desde la gestión de posiciones en la misma página Pools.
 

@@ -27,13 +27,13 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 
 اضغط «ربط المحفظة»، وأكّد الاتصال داخل المحفظة، واختر **Main** (الشبكة الرئيسية) في عقدة الشبكة. الصورة أدناه تستخدم شبكة الاختبار للعرض، وعند الإنشاء الفعلي اختر Main.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>اختر المحفظة واربطها بالشبكة الرئيسية</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>اختر المحفظة واربطها بالشبكة الرئيسية</p></figcaption></figure>
 
 ### 2. اختر نمط العملة، واملأ بيانات العملة وإعدادات الرسوم
 
 أولًا اختر «عملة برسوم» في «نمط العملة»، ثم املأ البيانات الأساسية:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>املأ بيانات العملة</p></figcaption></figure>
 
 **اسم العملة**: اسم العملة (مثل GTOKENTOOL)، ويدعم الإنجليزية أو العربية أو المزج بينهما، بحد أقصى 32 حرفًا.
 
@@ -51,7 +51,7 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 
 ثم املأ إعدادات الرسوم:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>إعداد نسبة رسوم التحويل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>إعداد نسبة رسوم التحويل</p></figcaption></figure>
 
 **نسبة رسوم التحويل**: نسبة الرسوم المحصّلة في كل معاملة أو تحويل، بوحدة النسبة المئوية.
 
@@ -65,7 +65,7 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 
 إن أردت عرض روابط المشروع الاجتماعية، افتح مفتاح «`إضافة معلومات التواصل`» واملأ ما تحتاجه فقط.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>إضافة معلومات التواصل</p></figcaption></figure>
 
 **الموقع الرسمي**: رابط الموقع الرسمي للمشروع.
 
@@ -81,7 +81,7 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 إن لم تكن على دراية بالميزات المتقدمة التالية، فلا تملأها ولا تعدّلها واتركها على وضعها الافتراضي.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>الإعدادات المتقدمة</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>الإعدادات المتقدمة</p></figcaption></figure>
 
 **تفويض الصلاحيات**: تفويض صلاحيات العملة إلى عنوان آخر، ليصبح قادرًا على حرق أو تحويل أي كمية من العملة.
 
@@ -93,7 +93,7 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 
 **العقد المميز**: إن أردت تخصيص شكل عنوان عقد العملة، استخدم ميزة العقد المميز لتوليد عنوان، ثم استخدمه لإنشاء العملة.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>توليد العقد المميز</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>توليد العقد المميز</p></figcaption></figure>
 
 **إعدادات الصلاحيات**: هنا تقرر عند الإنشاء ما إذا كنت ستتنازل عن الصلاحيات التالية:
 
@@ -101,7 +101,7 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 * **التنازل عن صلاحية التجميد**: بعد التنازل لن تتمكن من تجميد العملات في محافظ الحائزين.
 * **التنازل عن صلاحية السك**: بعد التنازل لن تتمكن من سك عملات جديدة، ويتثبّت إجمالي العرض عند هذا الحد. والتنازل عن السك عادةً يمنح المستثمرين طمأنينة أكبر.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>إعدادات الصلاحيات</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>إعدادات الصلاحيات</p></figcaption></figure>
 
 ### 6. اضغط «تأكيد» لإنشاء العملة
 

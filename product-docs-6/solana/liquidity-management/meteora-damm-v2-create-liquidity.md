@@ -22,7 +22,7 @@ description: "Выберите Meteora DAMM V2 на общей странице 
 
 В правом верхнем углу убедитесь, что выбран нужный язык и сеть **Solana Mainnet**, и нажмите «Connect», чтобы подключить кошелёк с токенами.
 
-<figure><img src="../../.gitbook/assets/liq-11-createpool-damm-v2.png" alt="CreatePool DAMM V2 без подключения"><figcaption><p>Создание пула ликвидности · Meteora DAMM V2 (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-damm-v2.png" alt="CreatePool DAMM V2 без подключения"><figcaption><p>Создание пула ликвидности · Meteora DAMM V2 (комиссия: 0.08 SOL за создание пула)</p></figcaption></figure>
 
 ### 2. Выберите тип пула «DAMM V2»
 

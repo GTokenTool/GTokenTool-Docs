@@ -17,13 +17,13 @@ La **herramienta de consulta de saldos en lote** de **GTokenTool** sirve para ve
 
 Abre [Consulta de saldos en lote](https://gtokentool.com/batchCheckBalance?chainId=56), pega las direcciones en la lista (admite saltos de línea, comas, punto y coma o espacios) y las repetidas se eliminan. Si dejas vacía la dirección del token, se consulta la moneda nativa.
 
-<figure><img src="../.gitbook/assets/batch2-cb-list.png" alt=""><figcaption><p>Pega las direcciones y confirma las válidas; la dirección del token puede quedar vacía</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Pega las direcciones y confirma las válidas; la dirección del token puede quedar vacía</p></figcaption></figure>
 
 ### 2. Pulsa «Consultar saldos»
 
 Cada lote de direcciones se pide en una sola consulta y el resultado muestra el saldo nativo o del token de cada dirección.
 
-<figure><img src="../.gitbook/assets/batch2-cb-result.png" alt=""><figcaption><p>Resultado: dirección, saldo y total</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-balance-result.png" alt=""><figcaption><p>Resultado: dirección, saldo y total</p></figcaption></figure>
 
 ### 3. Exporta o continúa
 

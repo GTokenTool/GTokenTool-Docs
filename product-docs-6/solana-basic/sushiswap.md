@@ -19,51 +19,51 @@ SushiSwap — децентрализованная биржа на автома�
 
 Откройте [https://www.sushi.com/pools](https://www.sushi.com/pools), нажмите `Create Position` и подключите кошелёк.
 
-<figure><img src="../.gitbook/assets/1 (45).png" alt=""><figcaption><p>Открываем пулы SushiSwap</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-pools-page.png" alt=""><figcaption><p>Открываем пулы SushiSwap</p></figcaption></figure>
 
 ### 2. Выберите сеть и торговую пару
 
 Убедитесь, что сеть в правом верхнем углу правильная, и выберите два токена, для которых хотите добавить ликвидность.
 
-<figure><img src="../.gitbook/assets/2 (39).png" alt=""><figcaption><p>Выбираем сеть и торговую пару</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-network-and-pair.png" alt=""><figcaption><p>Выбираем сеть и торговую пару</p></figcaption></figure>
 
 ### 3. Выберите комиссию и ценовой диапазон
 
 Выберите ставку комиссии под тип актива и задайте ценовой диапазон.
 
-<figure><img src="../.gitbook/assets/3 (35).png" alt=""><figcaption><p>Выбираем комиссию и диапазон</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-fee-tier-and-range.png" alt=""><figcaption><p>Выбираем комиссию и диапазон</p></figcaption></figure>
 
 ### 4. Введите сумму ликвидности и одобрите токены
 
 Введите суммы по обеим сторонам и выполните одобрение, как подсказывает страница.
 
-<figure><img src="../.gitbook/assets/4 (30).png" alt=""><figcaption><p>Вводим суммы и одобряем токены</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-amounts-and-approve.png" alt=""><figcaption><p>Вводим суммы и одобряем токены</p></figcaption></figure>
 
 ### 5. Проверьте и подтвердите
 
 Нажмите `Preview`, чтобы посмотреть детали.
 
-<figure><img src="../.gitbook/assets/5 (28).png" alt=""><figcaption><p>Предварительный просмотр</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-button.png" alt=""><figcaption><p>Предварительный просмотр</p></figcaption></figure>
 
 После проверки нажмите `Add Liquidity` и подтвердите транзакцию в кошельке. Когда всё готово, LP-токены поступят на кошелёк.
 
-<figure><img src="../.gitbook/assets/6 (27).png" alt=""><figcaption><p>Добавляем ликвидность</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-preview-summary.png" alt=""><figcaption><p>Добавляем ликвидность</p></figcaption></figure>
 
 ### 6. Выведите ликвидность
 
 Нажмите `Pools` → `My Positions`, найдите позицию и откройте её.
 
-<figure><img src="../.gitbook/assets/7 (20).png" alt=""><figcaption><p>Мои позиции</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-positions-panel.png" alt=""><figcaption><p>Мои позиции</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/8 (15).png" alt=""><figcaption><p>Детали позиции</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-position-details.png" alt=""><figcaption><p>Детали позиции</p></figcaption></figure>
 
 Нажмите `Decrease Liquidity`.
 
-<figure><img src="../.gitbook/assets/9 (13).png" alt=""><figcaption><p>Уменьшаем ликвидность</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-form.png" alt=""><figcaption><p>Уменьшаем ликвидность</p></figcaption></figure>
 
 Введите сумму вывода, нажмите `Remove` и подтвердите в кошельке.
 
-<figure><img src="../.gitbook/assets/10 (9).png" alt=""><figcaption><p>Подтверждаем вывод</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-solb-sushi-remove-max.png" alt=""><figcaption><p>Подтверждаем вывод</p></figcaption></figure>
 
 ## Результат и важные замечания
 

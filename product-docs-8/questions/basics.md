@@ -72,9 +72,9 @@ Outre l’[émission en un clic](https://sol.gtokentool.com/zh-CN/Token/createTo
 * Certains tokens ont des autorisations, d’autres non (les tokens standard, par exemple). Si votre token en possède, elles reviennent par défaut à l’adresse du portefeuille qui a payé les frais d’émission. Notre console ou l’outil de gestion des autorisations permet de les utiliser, ou d’y renoncer.
 * [Gestion de token Solana](https://sol.gtokentool.com/), [console multichaîne BSC](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption></figcaption></figure>
 
 ### 14. Quel portefeuille faut-il pour émettre un token ?
 

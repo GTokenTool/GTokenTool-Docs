@@ -18,7 +18,7 @@ description: Как верифицировать исходный код ток�
 
 На странице выберите сеть X Layer и подключите кошелёк.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-20-13.png" alt=""><figcaption><p>Подключите кошелёк и выберите сеть X Layer</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-manage-tokens.png" alt=""><figcaption><p>Подключите кошелёк и выберите сеть X Layer</p></figcaption></figure>
 
 ### **2. Выберите токен и войдите в консоль**
 
@@ -38,7 +38,7 @@ description: Как верифицировать исходный код ток�
 
 Когда всё заполнено, нажмите «`Далее`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-33-56.png" alt=""><figcaption><p>Заполните параметры</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Заполните параметры</p></figcaption></figure>
 
 ### 7. Выберите параметры
 
@@ -52,7 +52,7 @@ description: Как верифицировать исходный код ток�
 
 **Версия виртуальной машины:** default
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-40-59.png" alt=""><figcaption><p>Выберите параметры</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-compiler-options.png" alt=""><figcaption><p>Выберите параметры</p></figcaption></figure>
 
 ### 8. Скопируйте исходный код
 
@@ -62,11 +62,11 @@ description: Как верифицировать исходный код ток�
 
 Вставьте скопированный код на страницу верификации.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-44-28.png" alt=""><figcaption><p>Вставьте исходный код контракта</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Вставьте исходный код контракта</p></figcaption></figure>
 
 ### 9. Нажмите «Отправить»
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-46-18.png" alt=""><figcaption><p>Нажмите «Отправить»</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Нажмите «Отправить»</p></figcaption></figure>
 
 Подождите немного — и верификация пройдёт.
 
@@ -74,7 +74,7 @@ description: Как верифицировать исходный код ток�
 
 Нажмите на адрес контракта, затем на «`Контракт`» — увидите, что код открыт.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-50-00.png" alt=""><figcaption><p>Исходный код контракта проверен</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Исходный код контракта проверен</p></figcaption></figure>
 
 ### Связь с GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

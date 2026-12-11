@@ -21,9 +21,9 @@ Uniswap est l’échange décentralisé le plus utilisé sur Ethereum. Ce tutori
 
 Une fois la page ouverte, cliquez sur « Connecter le portefeuille » en haut à droite.
 
-<figure><img src=".gitbook/assets/image (404).png" alt=""><figcaption><p>Ouvrir Uniswap</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-connect-modal.png" alt=""><figcaption><p>Ouvrir Uniswap</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/image (395).png" alt=""><figcaption><p>Connecter le portefeuille</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-wallet-list.png" alt=""><figcaption><p>Connecter le portefeuille</p></figcaption></figure>
 
 ### 2. Choisir V2
 
@@ -41,7 +41,7 @@ Renseignez les quantités des deux tokens comme indiqué sur la page : le systè
 
 Cliquez sur « Vérifier », contrôlez les informations, cliquez sur « Créer », puis confirmez la transaction dans le portefeuille.
 
-<figure><img src=".gitbook/assets/image (403).png" alt="" width="375"><figcaption><p>Saisir les quantités</p></figcaption></figure>
+<figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Saisir les quantités</p></figcaption></figure>
 
 <figure><img src=".gitbook/assets/image (401).png" alt="" width="360"><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
 

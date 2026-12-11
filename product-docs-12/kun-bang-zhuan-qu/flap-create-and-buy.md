@@ -38,9 +38,9 @@ Kies bij «Uitgiftemodus»:
 * **Alleen de internemarkt bundelen**: alleen aanmaken + aankopen op de internemarkt, zonder overgang naar de externemarkt;
 * **Aanmaken en direct naar de externemarkt**: na het volkopen van de internemarkt volgt de eerste aankoop op PancakeSwap; je hebt dan minstens 3 wallets nodig (1 voor aanmaken, 1 voor de internemarkt, 1 voor de externemarkt).
 
-<figure><img src="../.gitbook/assets/kunbang-flap-01.png" alt=""><figcaption><p>Flap-internemarkt: controleer eerst het netwerk en kies dan de uitgiftemodus</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-page-top.png" alt=""><figcaption><p>Flap-internemarkt: controleer eerst het netwerk en kies dan de uitgiftemodus</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-02.png" alt=""><figcaption><p>Uitgiftemodus: alleen de internemarkt bundelen / aanmaken en direct naar de externemarkt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-launch-mode.png" alt=""><figcaption><p>Uitgiftemodus: alleen de internemarkt bundelen / aanmaken en direct naar de externemarkt</p></figcaption></figure>
 
 ### 2. Wallets klaarzetten
 
@@ -51,7 +51,7 @@ Klik bij «Bulkwallets» op «Wallet genereren» of «Wallet importeren»:
 
 De eerste wallet maakt aan en betaalt alle servicekosten; elke wallet houdt ongeveer 0.001 BNB aan gas vrij. Klik op «Volgende» als alles klaarstaat.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-03.png" alt=""><figcaption><p>01 Wallets klaarzetten: genereren of importeren; de eerste maakt aan en betaalt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-wallets-step.png" alt=""><figcaption><p>01 Wallets klaarzetten: genereren of importeren; de eerste maakt aan en betaalt</p></figcaption></figure>
 
 ### 3. Tokeninformatie invullen
 
@@ -64,7 +64,7 @@ Vul bij «Tokeninformatie» in:
 
 Als alles is ingevuld, wordt «Volgende» klikbaar; ontbreekt er een afbeelding of naam, dan meldt de wizard bovenaan wat er nog mist.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-04.png" alt=""><figcaption><p>02 Token invullen: logo, naam, symbool, beschrijving, basisvaluta en sociale links</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-token-details.png" alt=""><figcaption><p>02 Token invullen: logo, naam, symbool, beschrijving, basisvaluta en sociale links</p></figcaption></figure>
 
 ### 4. Belasting instellen (optioneel)
 
@@ -79,7 +79,7 @@ Is transactiebelasting niet nodig, dan kun je dit overslaan. Wil je belasting he
 
 De pagina toont live «Huidig totaal x%»; je kunt pas verder als dat 100% is.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-05.png" alt=""><figcaption><p>De vier delen van de belasting moeten samen precies 100% zijn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-tax-allocation.png" alt=""><figcaption><p>De vier delen van de belasting moeten samen precies 100% zijn</p></figcaption></figure>
 
 ### 5. Kluis inschakelen (optioneel)
 
@@ -87,7 +87,7 @@ Wil je de belasting volgens de regels van een kluis (vault) configureren, vink d
 
 Volgorde: kies de kluisfabriek (of plak een adres) → klik op «Kluisparameters uitlezen» → vul de velden in die de kluis vraagt → ga verder met de volgende stap. Heb je geen kluis nodig, laat de optie dan uit.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-06.png" alt=""><figcaption><p>De kluis (Vault) is optioneel en vereist dat de belasting aan staat en BNB de basisvaluta is</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-vault.png" alt=""><figcaption><p>De kluis (Vault) is optioneel en vereist dat de belasting aan staat en BNB de basisvaluta is</p></figcaption></figure>
 
 ### 6. De aankopen instellen
 
@@ -101,7 +101,7 @@ Bij «Aankopen instellen» verdeelt de pagina de wallets in een groep voor de in
 
 De eerste wallet maakt aan en betaalt alle servicekosten en kan ook meedoen aan de aankopen; de overige wallets worden verdeeld over de internemarkt en de externemarkt.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-07.png" alt=""><figcaption><p>03 Aankopen instellen: vul per rij het aankoopbedrag in; de pagina telt de kosten op</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-buy-settings.png" alt=""><figcaption><p>03 Aankopen instellen: vul per rij het aankoopbedrag in; de pagina telt de kosten op</p></figcaption></figure>
 
 ### 7. Controleren en aanmaken
 
@@ -113,11 +113,11 @@ Bij «Controleren en aanmaken» klik je eerst op **Configuratie controleren**:
 
 Na een klik op **Aanmaken bevestigen** ondertekent de pagina lokaal en verstuurt: servicekosten, aanmaken van het token en de aankopen van de wallets gaan samen in de bundle. Na succes zie je «x transacties verstuurd» en het tokencontractadres van deze aanmaak.
 
-<figure><img src="../.gitbook/assets/kunbang-flap-08.png" alt=""><figcaption><p>04 Controleren en aanmaken: eerst de configuratie controleren, dan het aanmaken bevestigen</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-review-create.png" alt=""><figcaption><p>04 Controleren en aanmaken: eerst de configuratie controleren, dan het aanmaken bevestigen</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-09.png" alt=""><figcaption><p>Controle geslaagd: er zijn geen transacties verstuurd en er is niets afgeschreven</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-check-passed.png" alt=""><figcaption><p>Controle geslaagd: er zijn geen transacties verstuurd en er is niets afgeschreven</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-flap-10.png" alt=""><figcaption><p>Aangemaakt: het tokenadres en de afgeronde stappen worden getoond</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-flap-created.png" alt=""><figcaption><p>Aangemaakt: het tokenadres en de afgeronde stappen worden getoond</p></figcaption></figure>
 
 ## Resultaat en belangrijke opmerkingen
 

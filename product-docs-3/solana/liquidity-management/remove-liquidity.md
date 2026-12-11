@@ -22,7 +22,7 @@ Didukung: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora DAMM V2**.
 
 Buka halaman: [https://sol.gtokentool.com/zh-CN/liquidityManagement/remove](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)
 
-<figure><img src="../../.gitbook/assets/liq-04-remove-form.png" alt="Formulir hapus likuiditas kosong"><figcaption><p>Solana hapus likuiditas (belum terhubung / biaya 0,005 SOL)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-remove-liquidity.png" alt="Formulir hapus likuiditas kosong"><figcaption><p>Solana hapus likuiditas (belum terhubung / biaya 0,005 SOL)</p></figcaption></figure>
 
 ### 2. Isi token, koin acuan, dan jenis pool
 

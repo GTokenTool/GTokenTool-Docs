@@ -22,7 +22,7 @@ Das Veröffentlichen ist derzeit kostenlos; eine eigene Domain kaufst und konfig
 
 Veröffentlichungsseite öffnen und Wallet verbinden. Sobald die Adresse oben rechts steht, zeigt „Eigentümer-Wallet“ genau diese Adresse, und alle Speicher- und Veröffentlichungsvorgänge werden damit signiert.
 
-<figure><img src="../../.gitbook/assets/site-form-2026-12.png" alt=""><figcaption><p>Links die Infos, rechts die Live-Vorschau</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Links die Infos, rechts die Live-Vorschau</p></figcaption></figure>
 
 ### 2. Projektinfos eintragen
 
@@ -32,7 +32,7 @@ Nacheinander Projektname, Vertragsadresse (optional), Netzwerk, Projekttyp und d
 
 Unter „Vorlage“ eine Vorlage anklicken, unter „Theme“ die Farbwelt wählen. Die Checkliste rechts prüft parallel Vorlage, Texte, Projektname, Compliance und SEO.
 
-<figure><img src="../../.gitbook/assets/site-templates-2026-12.png" alt=""><figcaption><p>3 Vorlagen, 3 Themes – ein Klick genügt zum Wechseln</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 Vorlagen, 3 Themes – ein Klick genügt zum Wechseln</p></figcaption></figure>
 
 ### 4. Texte, SEO und Kontakt feinjustieren
 
@@ -44,7 +44,7 @@ Unter „Veröffentlichen“ das Subdomain-Präfix prüfen; für eine eigene Dom
 
 Auf „Website veröffentlichen“ klicken (oder zuerst „Entwurf speichern“) und in der Wallet signieren. Veröffentliche erst, wenn alle Checks grün sind; danach lautet die Adresse `{Präfix}.gtokensite.com`.
 
-<figure><img src="../../.gitbook/assets/site-publish-2026-12.png" alt=""><figcaption><p>Subdomain, eigene Domain und Veröffentlichen-Button</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Subdomain, eigene Domain und Veröffentlichen-Button</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 
