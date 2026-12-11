@@ -26,7 +26,7 @@ For the full walkthrough (picking the token pair, importing wallets, the four mo
 
 Open [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket). The left nav says Volume and the default DEX is PumpFun AMM. You can also start from the [Raydium entry](raydium-volume-bot.md). Click **Connect** in the top right and confirm the network is **Solana Mainnet**. All screenshots in this guide show the page before a wallet is connected.
 
-<figure><img src="../../.gitbook/assets/jup-enter.png" alt="Volume page with PumpFun AMM as the default DEX"><figcaption><p>Open the Volume page. This is not a separate Letsbonk interface</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-enter.png" alt="Volume page in English with Volume in the left nav and pump.fun AMM as the default DEX"><figcaption><p>The <strong>Volume</strong> page opens with pump.fun AMM as the default DEX. This is the only page for Bonk trading, not a separate Letsbonk interface</p></figcaption></figure>
 
 ### 2. Pick Bonk in DEX selection
 
@@ -34,7 +34,7 @@ Open **DEX selection** in **Token pair**. The dropdown holds 11 items, including
 
 Once Bonk is selected, pick the target and base token, click **Import wallet** in **Wallet list**, and set up pump, dump, volume, or anti-MEV volume. These steps match the main tutorial and are not repeated here.
 
-<figure><img src="../../.gitbook/assets/d9-jup-dex.png" alt="Bonk visible in the DEX selection dropdown"><figcaption><p>Pick Bonk in DEX selection. The menu has no entry called Letsbonk</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-jup-dex-list-a.png" alt="Bonk visible in the DEX selection menu"><figcaption><p>Pick <strong>Bonk</strong> in <strong>DEX selection</strong>. The menu reads Raydium AMM, Raydium CPMM, Raydium CLMM, Bonk, PUMP, and there is no entry called Letsbonk</p></figcaption></figure>
 
 ### 3. Start with the usual volume steps
 
