@@ -25,7 +25,7 @@ On the left, **Sending addresses (private keys)**, enter one private key per lin
 
 The lists dedupe themselves when you leave the field, and the bottom shows "Sending wallets: N / Receiving addresses: N". Both numbers must match before you can continue.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Fill in the keys and addresses by row, then click <strong>Next</strong> (keys are redacted in this screenshot)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Fill in the keys and addresses by row, then click <strong>Next</strong> (keys are redacted in this screenshot)</p></figcaption></figure>
 
 ### 2. Choose the amount mode and send interval
 
@@ -36,7 +36,7 @@ Click **Next** to open the **Confirm** page. Four numbers at the top give you th
 
 The table lists each pair as **Sending wallet / Balance / Receiving address / Amount**. Pairs whose balance can't cover the transfer, service fee, and gas have the amount highlighted in red, with the reason underneath; click the refresh icon next to **Balance** to read it again.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>The confirm page: amount mode, send interval, and the pair-by-pair table</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>The confirm page: amount mode, send interval, and the pair-by-pair table</p></figcaption></figure>
 
 ### 3. Check the service fee and send
 
@@ -44,7 +44,7 @@ The service fee for the current chain is at the bottom of the page, for example 
 
 Each source wallet signs locally with its private key and broadcasts directly, so there's no clicking through confirmations in a browser wallet. You can click **Stop** partway through, which only stops the pairs still to come. Failed pairs can be retried on their own, and results export to CSV for reconciliation.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>The service fee per pair is shown at the bottom of the page; check it once more before sending</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>The service fee per pair is shown at the bottom of the page; check it once more before sending</p></figcaption></figure>
 
 ## Results and notes
 

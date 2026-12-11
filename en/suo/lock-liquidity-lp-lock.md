@@ -26,9 +26,9 @@ Open [https://www.gtokentool.com/lplock?chainId=56](https://www.gtokentool.com/l
 
 If you came in from the liquidity entry in the token dashboard, the page pre-fills the LP token address for that pool and you can skip to step 3.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-lplock-form.png" alt=""><figcaption><p>Pick the pair and resolve the LP token address</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-lplock-form.png" alt=""><figcaption><p>Pick the pair and resolve the LP token address</p></figcaption></figure>
 
 ### 2. Resolve the LP token address
 
@@ -44,24 +44,24 @@ You can also switch to manual mode and enter the LP token contract address direc
 * **Unlock time**: must be in the future.
 * **Lock name**: written into the contract. Optional, for example "Liquidity locked for 2 years".
 
-<figure><img src="../.gitbook/assets/lock2-lp-form-2026-12.png" alt=""><figcaption><p>Pick the pair, resolve the LP address, and fill in the lock settings</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Pick the pair, resolve the LP address, and fill in the lock settings</p></figcaption></figure>
 
 ### 4. Submit
 
 The first lock of an LP token needs an approval to the lock contract. If the allowance is already large enough, the approval is skipped.
 
-Click `Confirm liquidity lock` and complete the approval and lock transactions in your wallet. Once they go through, the LP lock appears in [My lock records](https://www.gtokentool.com/lockrecords?chainId=56).
+Click `Lock liquidity` and complete the approval and lock transactions in your wallet. Once they go through, the LP lock appears in [My lock records](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Check everything, click <strong>Submit</strong>, then approve and lock in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Check everything, click <strong>Submit</strong>, then approve and lock in your wallet</p></figcaption></figure>
 
 ## Results and notes
 
 * [My lock records](https://www.gtokentool.com/lockrecords?chainId=56) lists token locks and LP locks together, with the locked amount, unlocked amount, unlock time, and status.
 * When the unlock time arrives, click `Unlock` to get the LP tokens back.
-* Before then you can `Extend lock duration` or `Add to lock`; the contract can't reduce the locked amount.
+* Before then you can `Extend the lock` or `Add more tokens`; the contract can't reduce the locked amount.
 * Locking doesn't affect trading. Users can still buy and sell as usual; the pool's liquidity just can't be withdrawn before the unlock.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>The lock shows up in My lock records right after you create it</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>The lock shows up in My lock records right after you create it</p></figcaption></figure>
 
 ## FAQ
 
@@ -79,7 +79,7 @@ Click `Confirm liquidity lock` and complete the approval and lock transactions i
 
 ### Q: Can I change the unlock time?
 
-**A:** You can push it later, never earlier. In My lock records, click **Extend lock duration**.
+**A:** You can push it later, never earlier. In My lock records, click **Extend the lock**.
 
 ### Q: Why can't the page resolve the LP address?
 

@@ -19,19 +19,19 @@ description: Send tokens from one address to many recipients at once. CSV import
 
 Open [Batch send NFTs](https://gtokentool.com/sendernft?chainId=56), connect your wallet, and enter the ERC-721 contract address you want to send from.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Enter the NFT contract address</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Enter the NFT contract address</p></figcaption></figure>
 
 ### 2. Approve and fill in the receiving addresses
 
 First approve the batch tool contract to transfer this NFT contract (one time only), then fill in "receiving address,TokenID" row by row, up to 200 rows per batch.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Enter the receiving addresses and TokenIDs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Enter the receiving addresses and TokenIDs</p></figcaption></figure>
 
 ### 3. Check and send
 
 Check the service fee, click send, and confirm the transaction in your wallet.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Check everything, then send</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Check everything, then send</p></figcaption></figure>
 
 ## Results and notes
 

@@ -18,7 +18,7 @@ Token locks and LP locks both land in "My lock records". It groups every record 
 
 Open [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), connect the wallet you locked with, and pick the matching network.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>My lock records: token locks and LP locks listed together</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>My lock records: token locks and LP locks listed together</p></figcaption></figure>
 
 The list shows token locks and LP locks side by side, with the record number, type, token or LP address, lock name, locked amount, unlocked amount, unlock time, and status.
 
@@ -36,14 +36,14 @@ Before the unlock time there is no unlock button, and the contract doesn't allow
 
 ### 4. Extend the lock
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Click <strong>Extend lock duration</strong>, then enter a later unlock time</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Click <strong>Extend the lock</strong>, then enter a later unlock time</p></figcaption></figure>
 
 
-On the right of the record, click `Extend lock duration` and pick a time later than the current unlock time. The locked amount stays the same; only the unlock time moves.
+On the right of the record, click `Extend the lock` and pick a time later than the current unlock time. The locked amount stays the same; only the unlock time moves.
 
 ### 5. Add more to the lock
 
-On the right of the record, click `Add to lock` and enter the new total locked amount. The extra tokens need an approval first, then the lock is topped up. The unlock time stays the same; only the locked amount goes up.
+On the right of the record, click `Add more tokens` and enter the new total locked amount. The extra tokens need an approval first, then the lock is topped up. The unlock time stays the same; only the locked amount goes up.
 
 The contract only allows increasing the locked amount. Entering less than the current amount is rejected.
 

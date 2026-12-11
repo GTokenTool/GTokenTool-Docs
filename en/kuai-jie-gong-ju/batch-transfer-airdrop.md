@@ -19,19 +19,19 @@ The batch transfer tool is built for developers and teams that hand out tokens o
 
 Open [Batch airdrop](https://gtokentool.com/sendertoken?chainId=56), connect your wallet, and confirm the network.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Connect your wallet and confirm the network</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Connect your wallet and confirm the network</p></figcaption></figure>
 
 ### 2. Fill in the recipients and the list
 
 Leave the token address empty to airdrop the native coin; enter an ERC-20 address and the tool approves the total amount once before sending. Upload a CSV/TXT file or paste the list directly, one entry per line.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Enter the addresses and amounts; the number of valid rows shows on the right</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Enter the addresses and amounts; the number of valid rows shows on the right</p></figcaption></figure>
 
 ### 3. Check the service fee and send
 
 Lists over 200 addresses split into batches automatically, and the service fee is charged per batch. Check the total, click send, and confirm each batch in your wallet.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Check the service fee, then send</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Check the service fee, then send</p></figcaption></figure>
 
 ## Results and notes
 

@@ -26,9 +26,9 @@ The page shows the lock contract address for the selected network. The address i
 
 Open [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), connect your wallet, and pick a network.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Fill in the token lock parameters</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Fill in the token lock parameters</p></figcaption></figure>
 
 ### 2. Fill in the lock details
 
@@ -37,27 +37,27 @@ Open [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Unlock time**: must be in the future. The tokens can't be unlocked before it.
 * **Lock name**: written into the contract. Optional, for example "Team lock", up to 200 characters.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Enter the token address, lock amount, unlock time, and lock name</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Enter the token address, lock amount, unlock time, and lock name</p></figcaption></figure>
 
 ### 3. Submit
 
 The first lock of a token needs an approval to the lock contract. If the allowance is already large enough, the approval is skipped and the lock goes straight through.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Click <strong>Confirm lock</strong> and complete the approval and lock in your wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Click <strong>Lock tokens</strong> and complete the approval and lock in your wallet</p></figcaption></figure>
 
-Click `Confirm lock` and complete the approval and lock transactions in your wallet. Once they go through, the lock appears in [My lock records](https://www.gtokentool.com/lockrecords?chainId=56).
+Click `Lock tokens` and complete the approval and lock transactions in your wallet. Once they go through, the lock appears in [My lock records](https://www.gtokentool.com/lockrecords?chainId=56).
 
 ## Results and notes
 
 * [My lock records](https://www.gtokentool.com/lockrecords?chainId=56) shows how much is still locked, how much is unlockable, how much has been unlocked, and the unlock time.
 * When the unlock time arrives, click `Unlock` to get the tokens back.
 * Before then you can also:
-  * `Extend lock duration`: move the unlock time further out;
-  * `Add to lock`: deposit more tokens. The contract only lets you increase the locked amount, never decrease it.
+  * `Extend the lock`: move the unlock time further out;
+  * `Add more tokens`: deposit more tokens. The contract only lets you increase the locked amount, never decrease it.
 
 For the full walkthrough, see [My lock records: unlock, extend and add more](my-locks-unlock-extend-add.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>The lock shows up in My lock records right after you create it</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>The lock shows up in My lock records right after you create it</p></figcaption></figure>
 
 ## FAQ
 
@@ -67,11 +67,11 @@ For the full walkthrough, see [My lock records: unlock, extend and add more](my-
 
 ### Q: Can I change the unlock time?
 
-**A:** You can push it later, never earlier. In My lock records, click **Extend lock duration** and pick a later time.
+**A:** You can push it later, never earlier. In My lock records, click **Extend the lock** and pick a later time.
 
 ### Q: Can I lock in several batches?
 
-**A:** Yes. Each lock creates its own record, and you can top up an existing record with **Add to lock**.
+**A:** Yes. Each lock creates its own record, and you can top up an existing record with **Add more tokens**.
 
 ### Q: Is lock data public?
 

@@ -19,19 +19,19 @@ description: With the project ecosystem building, holder addresses climb steadil
 
 Open [Increase holder addresses](https://gtokentool.com/increaseAddr?chainId=56), connect your wallet, and confirm the network.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Choose Injected when connecting</p></figcaption></figure>
 
 ### 2. Enter the token and amounts
 
 Enter the token address, the amount each address receives, and the number of addresses to generate. One run covers up to 200 addresses; anything beyond that splits automatically.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Enter the token, the amount per address, and the total number of addresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Enter the token, the amount per address, and the total number of addresses</p></figcaption></figure>
 
 ### 3. Check the service fee and send
 
 The service fee is charged per batch. Check it, click send, and confirm in your wallet.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Check the service fee, then send</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Check the service fee, then send</p></figcaption></figure>
 
 ## Results and notes
 
