@@ -1,7 +1,3 @@
----
-icon: book
----
-
 # Présentation de la marque GTokenTool
 
 Émettre un token devrait être simple. Autrefois, cela prenait des semaines : écrire le contrat, trouver un développeur, déployer, créer le pool, verrouiller le pool — chaque étape exigeait un spécialiste. GTokenTool a réuni tout ce parcours sur une seule page web : sans écrire une ligne de code, vous connectez votre portefeuille, renseignez les paramètres et, en quelques clics, votre token est en ligne.
