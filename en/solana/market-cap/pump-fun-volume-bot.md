@@ -37,29 +37,29 @@ With the Pump.fun volume bot you can manage many accounts in one place, run batc
 
 Open the Pump.fun volume bot page: [https://sol.gtokentool.com/en/market/pumpMarket](https://sol.gtokentool.com/en/market/pumpMarket). Click to connect a wallet in the top right and choose the Main network.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-33-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-enter.png" alt="Pump.fun bot page with the English UI"><figcaption><p>The page in English: title <strong>Market Value Management</strong>, tabs <strong>Volume Bot</strong> and <strong>Run History</strong> plus <strong>Full Screen</strong>, <strong>Live data report</strong> with <strong>Verify Balance</strong>, and the right panel reads <strong>Module · Pump Zone</strong> with <strong>Batch Trading</strong> selected. The header shows <strong>English</strong>, <strong>Solana Mainnet</strong> and <strong>Connect</strong></p></figcaption></figure>
 
 ### 2. Enter the token you want to trade in bulk
 
 Search for the token by entering its contract address, then select the target token.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-36-33.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-open.png" alt="Select Target Token window in English"><figcaption><p>In <strong>Token Pair</strong> (01) click the target token slot, which reads <strong>Select Target Token</strong>, to open the <strong>Select Target Token</strong> window with its <strong>Token Address</strong> field</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-03.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-target-search.png" alt="Select Target Token window with the searched token"><figcaption><p>After the contract address is pasted, the window lists the result <strong>Kickcoin</strong> with <strong>Symbol: Kickcoin</strong> and the short address <strong>HG6F...Gze6</strong></p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-37-13.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-token-pair.png" alt="Token Pair with the selected token and PUMP as the DEX"><figcaption><p><strong>Token Pair</strong> once selected: <strong>TARGET TOKEN</strong> Kickcoin HG6F...Gze6, <strong>BASE TOKEN</strong> SOL So11...1112, <strong>DEX SELECTION</strong> PUMP, and the note "Keep slippage low and buy slowly"</p></figcaption></figure>
 
 ### 3. Check the token's current price in the pool
 
 After you pick the token, scroll down to the log at the bottom of the screen to see the current price of the token in the pool. Click `Clear log` to wipe the log; to confirm the current price again after clearing, click `Check pool`.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-38-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-run-log.png" alt="Run Log in English showing a passed pool check"><figcaption><p><strong>Run Log</strong> (07) after <strong>Check Pool</strong>: the entry reads "Pool check passed-6xbi8N1NYMKQwkpocTVJc7aq9cV1g1nM4LPxqiM5iR5F, Current Price $ 0.000001633333038479", with <strong>Clear Log</strong>, <strong>Check Pool</strong>, <strong>Start</strong>, <strong>Stop</strong> and "Fee: 0.001 SOL"</p></figcaption></figure>
 
 ### 4. Import your batch wallets
 
 Import your batch wallets and check their balances; click `Refresh wallets` to refresh the balances. Click `Delete all` to remove every wallet. Select wallets and click `Sell all` to sell all of the target token held in them. Click `Delete` on a row to remove that single wallet, or `Sell` to sell all of the target token in that wallet. Click the refresh icon next to the target token to refresh its balance in each wallet.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-39-42.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-wallet-list.png" alt="Wallet List empty state in English"><figcaption><p><strong>Wallet List</strong> (06) in English: buttons <strong>Import Wallet</strong>, <strong>Refresh wallets</strong>, <strong>Delete all</strong>, <strong>Sell All</strong>, the <strong>SOL</strong> and <strong>TARGET TOKEN</strong> balance boxes each with <strong>Transfer</strong> and <strong>Sweep</strong>, columns <strong># / ADDRESS / SOL BALANCE / TARGET TOKEN / ACTIONS / BUYING / SELLING</strong>, and the empty state "No wallets imported yet. Use Import Wallet to add them."</p></figcaption></figure>
 
 ### 5. Set the parameters
 
@@ -105,15 +105,15 @@ If threads don't stop after you click stop, click stop a few more times; selecti
 
 **Pump mode parameters:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-41-57.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-buy.png" alt="Buy mode amount and execution settings in English"><figcaption><p><strong>Buy</strong> is the mode the page offers where this guide says pump: <strong>Mode</strong> (02) chips are <strong>Buy / Sell / Wash Trading / Snipe protection</strong>, <strong>Amount</strong> (03) defaults to <strong>Fixed</strong> 0.01 SOL, <strong>Execution</strong> (04) shows <strong>INTERVAL BETWEEN ROUNDS (SECONDS)</strong> 0 to 1, <strong>SLIPPAGE (%)</strong> 10 and <strong>GAS</strong> <strong>Default</strong> 500000</p></figcaption></figure>
 
 **Dump mode parameters:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-49-31.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-sell.png" alt="Sell mode amount and execution settings in English"><figcaption><p><strong>Sell</strong> is the mode this guide calls dump: <strong>Amount</strong> (03) is <strong>Fixed</strong> 1000 in the target token unit (Kickcoin here), and <strong>Execution</strong> (04) matches Buy — interval 0 to 1 second, slippage 10, <strong>GAS Default</strong> 500000</p></figcaption></figure>
 
 **Volume mode parameters:**
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-11_11-51-18.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solmkt-pump-mode-wash.png" alt="Wash Trading mode parameters in English"><figcaption><p><strong>Wash Trading</strong> is the mode this guide calls volume: <strong>Amount</strong> (03) shows <strong>BUY PROBABILITY (%)</strong> 50, <strong>SELL PROBABILITY (%)</strong> 50, <strong>BUY AMOUNT (SOL)</strong> 0.01 to 0.02, <strong>SELL AMOUNT PERCENTAGE (%)</strong> 40 to 60 and <strong>MINIMUM SELL THRESHOLD (KICKCOIN)</strong> 1</p></figcaption></figure>
 
 ### 6. Start the batch trades
 
