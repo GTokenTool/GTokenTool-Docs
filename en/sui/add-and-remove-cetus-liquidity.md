@@ -26,13 +26,13 @@ Open [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 Enter the token address and click **All pools**:
 
-<figure><img src="../.gitbook/assets/image (465).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption><p>Type the token name in Search by tokens</p></figcaption></figure>
 
 The pool shows up in the results; click it to open the pool detail page:
 
-<figure><img src="../.gitbook/assets/image (464).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-results.png" alt=""><figcaption><p>The pools list filtered to that token</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/image (466).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-pool-liquidity.png" alt=""><figcaption><p>Open the pool and stay on Provide Liquidity</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (468).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@ The pool shows up in the results; click it to open the pool detail page:
 
 The default slippage is usually fine. Enter how much liquidity to add, click add liquidity, and confirm the transaction in the wallet popup.
 
-<figure><img src="../.gitbook/assets/image (469).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-cetus-add-amounts.png" alt=""><figcaption><p>Enter how much to deposit, then click Add Liquidity</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/image (470).png" alt=""><figcaption></figcaption></figure>
 
