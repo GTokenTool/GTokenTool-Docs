@@ -1,5 +1,5 @@
 ---
-description: Alat vanity kontrak: memindai salt CREATE2 agar alamat kontrak memiliki awalan/akhiran tertentu, hasilnya bisa dilihat sebelum deploy
+description: "Alat vanity kontrak: memindai salt CREATE2 agar alamat kontrak memiliki awalan/akhiran tertentu, hasilnya bisa dilihat sebelum deploy"
 ---
 
 # Alat vanity kontrak

@@ -1,5 +1,5 @@
 ---
-description: Membuat pool staking NFT: pengguna melakukan stake koleksi NFT tertentu, mendapat reward per detik, dengan opsi masa kunci dan bonus referral.
+description: "Membuat pool staking NFT: pengguna melakukan stake koleksi NFT tertentu, mendapat reward per detik, dengan opsi masa kunci dan bonus referral."
 ---
 
 # Membuat staking NFT mining

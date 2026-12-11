@@ -1,5 +1,5 @@
 ---
-description: Perbedaan mekanisme 7 jenis token GTokenTool dan saran memilihnya: standar, dividen black hole, buyback marketing, dividen pemegang, dividen LP, bunga pemegang, dividen NFT
+description: "Perbedaan mekanisme 7 jenis token GTokenTool dan saran memilihnya: standar, dividen black hole, buyback marketing, dividen pemegang, dividen LP, bunga pemegang, dividen NFT"
 ---
 
 # Jenis token (7 jenis)

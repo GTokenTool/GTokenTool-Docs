@@ -1,5 +1,5 @@
 ---
-description: Membuat NFT di Solana: pilih mode NFT, unggah gambar, isi nama dan deskripsi, serta atur otoritas.
+description: "Membuat NFT di Solana: pilih mode NFT, unggah gambar, isi nama dan deskripsi, serta atur otoritas."
 ---
 
 # Solana: tutorial membuat NFT

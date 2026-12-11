@@ -1,5 +1,5 @@
 ---
-description: Kumpulkan aset massal Solana: mengumpulkan SOL atau token dari banyak dompet ke satu alamat penerima.
+description: "Kumpulkan aset massal Solana: mengumpulkan SOL atau token dari banyak dompet ke satu alamat penerima."
 ---
 
 # Solana: kumpulkan aset massal

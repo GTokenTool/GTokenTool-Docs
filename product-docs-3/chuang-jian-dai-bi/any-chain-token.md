@@ -1,5 +1,5 @@
 ---
-description: Membuat token di chain EVM mana pun: bytecode langsung di-deploy oleh dompet, cocok untuk chain baru dan chain jarang yang belum terhubung ke situs utama
+description: "Membuat token di chain EVM mana pun: bytecode langsung di-deploy oleh dompet, cocok untuk chain baru dan chain jarang yang belum terhubung ke situs utama"
 ---
 
 # Membuat token di chain apa pun

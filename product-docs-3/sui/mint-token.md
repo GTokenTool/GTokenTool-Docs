@@ -1,5 +1,5 @@
 ---
-description: Mint token Sui: menambah supply token yang sudah terbit di halaman manajemen token.
+description: "Mint token Sui: menambah supply token yang sudah terbit di halaman manajemen token."
 ---
 
 # Sui: mint token

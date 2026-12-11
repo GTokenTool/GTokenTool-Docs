@@ -1,5 +1,5 @@
 ---
-description: Membuat token: mendukung banyak chain EVM dan 7 jenis token
+description: "Membuat token: mendukung banyak chain EVM dan 7 jenis token"
 ---
 
 # Membuat token

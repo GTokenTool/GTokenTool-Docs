@@ -1,5 +1,5 @@
 ---
-description: Penerbitan token Sui sekali klik: hubungkan dompet, isi parameter, tanda tangani.
+description: "Penerbitan token Sui sekali klik: hubungkan dompet, isi parameter, tanda tangani."
 ---
 
 # Sui: membuat token

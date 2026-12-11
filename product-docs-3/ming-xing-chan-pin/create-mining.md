@@ -1,5 +1,5 @@
 ---
-description: Membuat pool staking mining: atur reward harian, durasi mining, masa kunci, dan bonus referral; pengguna melakukan stake dan mendapat reward per detik.
+description: "Membuat pool staking mining: atur reward harian, durasi mining, masa kunci, dan bonus referral; pengguna melakukan stake dan mendapat reward per detik."
 ---
 
 # Membuat staking mining

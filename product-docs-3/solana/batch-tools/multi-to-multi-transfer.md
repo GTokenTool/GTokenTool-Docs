@@ -1,5 +1,5 @@
 ---
-description: Transfer banyak ke banyak Solana: beberapa dompet pengirim berpasangan per baris dengan beberapa alamat penerima.
+description: "Transfer banyak ke banyak Solana: beberapa dompet pengirim berpasangan per baris dengan beberapa alamat penerima."
 ---
 
 # Solana: transfer banyak ke banyak

@@ -1,5 +1,5 @@
 ---
-description: Membuat satu putaran IDO: atur waktu, kuota, kurs, dan bonus referral hingga 8 level, serta pilih templat situs proyek.
+description: "Membuat satu putaran IDO: atur waktu, kuota, kurs, dan bonus referral hingga 8 level, serta pilih templat situs proyek."
 ---
 
 # Membuat IDO

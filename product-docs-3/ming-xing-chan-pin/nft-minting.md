@@ -1,5 +1,5 @@
 ---
-description: Men-deploy koleksi NFT ERC-721: atur nama, simbol, deskripsi, jumlah, dan sampul; setelah dibuat bisa terus mint.
+description: "Men-deploy koleksi NFT ERC-721: atur nama, simbol, deskripsi, jumlah, dan sampul; setelah dibuat bisa terus mint."
 ---
 
 # Membuat NFT

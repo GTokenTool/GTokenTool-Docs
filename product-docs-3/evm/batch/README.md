@@ -1,5 +1,5 @@
 ---
-description: Satu dompet mengirim ke banyak alamat: transfer massal, airdrop, NFT massal, tambah alamat pemegang.
+description: "Satu dompet mengirim ke banyak alamat: transfer massal, airdrop, NFT massal, tambah alamat pemegang."
 ---
 
 # Alat massal

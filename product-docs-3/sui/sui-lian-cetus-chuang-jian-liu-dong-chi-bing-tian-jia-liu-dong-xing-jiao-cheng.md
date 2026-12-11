@@ -1,5 +1,5 @@
 ---
-description: Cetus Sui: membuat pool CLMM dan menyuntikkan likuiditas awal.
+description: "Cetus Sui: membuat pool CLMM dan menyuntikkan likuiditas awal."
 ---
 
 # Cetus: membuat pool dan menambah likuiditas

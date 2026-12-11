@@ -1,5 +1,5 @@
 ---
-description: Bot volume Sui: dompet massal otomatis membeli, menjual, dan membuat volume.
+description: "Bot volume Sui: dompet massal otomatis membeli, menjual, dan membuat volume."
 ---
 
 # Bot volume Sui

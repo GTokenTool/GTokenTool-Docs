@@ -1,5 +1,5 @@
 ---
-description: Lepas otoritas Sui: melepas otoritas mint atau freeze di halaman manajemen token.
+description: "Lepas otoritas Sui: melepas otoritas mint atau freeze di halaman manajemen token."
 ---
 
 # Sui: melepas otoritas

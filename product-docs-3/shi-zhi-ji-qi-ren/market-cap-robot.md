@@ -1,5 +1,5 @@
 ---
-description: Bot kapitalisasi pasar: memakai dompet massal sendiri untuk volume, beli, jual, dan beli rendah jual tinggi; mendukung banyak chain EVM
+description: "Bot kapitalisasi pasar: memakai dompet massal sendiri untuk volume, beli, jual, dan beli rendah jual tinggi; mendukung banyak chain EVM"
 ---
 
 # Bot kapitalisasi pasar

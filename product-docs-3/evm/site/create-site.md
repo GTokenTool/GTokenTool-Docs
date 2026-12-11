@@ -1,5 +1,5 @@
 ---
-description: Membuat situs web: isi info proyek, pilih templat, teks dibuat otomatis, periksa kualitas lalu terbitkan
+description: "Membuat situs web: isi info proyek, pilih templat, teks dibuat otomatis, periksa kualitas lalu terbitkan"
 ---
 
 # Membuat situs web

@@ -1,5 +1,5 @@
 ---
-description: Burn token Sui: menghancurkan token yang dipegang di halaman manajemen token.
+description: "Burn token Sui: menghancurkan token yang dipegang di halaman manajemen token."
 ---
 
 # Sui: burn token

@@ -1,5 +1,5 @@
 ---
-description: Unggah gambar massal: unggah beberapa gambar sekaligus dan dapatkan tautan yang bisa langsung ditulis ke kontrak
+description: "Unggah gambar massal: unggah beberapa gambar sekaligus dan dapatkan tautan yang bisa langsung ditulis ke kontrak"
 ---
 
 # Unggah gambar massal

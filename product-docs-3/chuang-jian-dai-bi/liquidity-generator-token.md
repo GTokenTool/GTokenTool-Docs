@@ -1,5 +1,5 @@
 ---
-description: Token buyback marketing: pajak transaksi otomatis masuk dompet marketing dan kembali ke likuiditas, biaya deploy BSC 0,05 BNB
+description: "Token buyback marketing: pajak transaksi otomatis masuk dompet marketing dan kembali ke likuiditas, biaya deploy BSC 0,05 BNB"
 ---
 
 # Token buyback marketing

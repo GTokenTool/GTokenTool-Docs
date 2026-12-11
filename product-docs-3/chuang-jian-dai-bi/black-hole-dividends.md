@@ -1,5 +1,5 @@
 ---
-description: Token dividen black hole: sebagian pajak transaksi dibakar, sebagian diberikan ke pembakar, biaya deploy BSC 0,01 BNB
+description: "Token dividen black hole: sebagian pajak transaksi dibakar, sebagian diberikan ke pembakar, biaya deploy BSC 0,01 BNB"
 ---
 
 # Tutorial token dividen black hole

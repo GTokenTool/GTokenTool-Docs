@@ -1,5 +1,5 @@
 ---
-description: Transfer banyak ke banyak Sui: dompet pengirim dan alamat penerima dikombinasikan bebas.
+description: "Transfer banyak ke banyak Sui: dompet pengirim dan alamat penerima dikombinasikan bebas."
 ---
 
 # Sui: transfer banyak ke banyak

@@ -1,5 +1,5 @@
 ---
-description: Membuat pool pasangan stablecoin di PancakeSwap V3 dengan satu token: pilih koin base pool, isi harga dan jumlah, pool dibuat dalam satu langkah on-chain.
+description: "Membuat pool pasangan stablecoin di PancakeSwap V3 dengan satu token: pilih koin base pool, isi harga dan jumlah, pool dibuat dalam satu langkah on-chain."
 ---
 
 # Membuat stable pool V3

@@ -1,5 +1,5 @@
 ---
-description: Komponen chain Sui: blockchain, token, konsensus, dan jaringan.
+description: "Komponen chain Sui: blockchain, token, konsensus, dan jaringan."
 ---
 
 # Komponen jaringan Sui

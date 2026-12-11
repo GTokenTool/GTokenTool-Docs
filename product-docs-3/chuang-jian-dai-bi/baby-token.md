@@ -1,5 +1,5 @@
 ---
-description: Token dividen pemegang: pajak transaksi ditukar menjadi koin dividen dan dibagikan sesuai kepemilikan, biaya deploy BSC 0,05 BNB
+description: "Token dividen pemegang: pajak transaksi ditukar menjadi koin dividen dan dibagikan sesuai kepemilikan, biaya deploy BSC 0,05 BNB"
 ---
 
 # Token dividen pemegang

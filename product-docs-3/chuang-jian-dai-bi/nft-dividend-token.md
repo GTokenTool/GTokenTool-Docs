@@ -1,5 +1,5 @@
 ---
-description: Token dividen NFT + dividen LP: pajak transaksi dibagikan ke pemegang NFT dan LP sekaligus, biaya deploy BSC 0,05 BNB
+description: "Token dividen NFT + dividen LP: pajak transaksi dibagikan ke pemegang NFT dan LP sekaligus, biaya deploy BSC 0,05 BNB"
 ---
 
 # Token dividen NFT + dividen LP

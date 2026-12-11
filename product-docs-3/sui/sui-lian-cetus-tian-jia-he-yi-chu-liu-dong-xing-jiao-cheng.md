@@ -1,5 +1,5 @@
 ---
-description: Cetus Sui: menambah dan menghapus likuiditas di pool yang sudah ada.
+description: "Cetus Sui: menambah dan menghapus likuiditas di pool yang sudah ada."
 ---
 
 # Cetus: menambah dan menghapus likuiditas

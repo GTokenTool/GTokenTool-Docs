@@ -1,5 +1,5 @@
 ---
-description: Bot kapitalisasi pasar (versi lama): antarmuka dan alur versi sebelumnya
+description: "Bot kapitalisasi pasar (versi lama): antarmuka dan alur versi sebelumnya"
 ---
 
 # Bot kapitalisasi pasar (versi lama)

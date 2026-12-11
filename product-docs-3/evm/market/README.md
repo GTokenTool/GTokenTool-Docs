@@ -1,5 +1,5 @@
 ---
-description: Keanggotaan market cap dan bot kapitalisasi pasar: keanggotaan hanya dibuka di BNB, bot mendukung banyak chain EVM.
+description: "Keanggotaan market cap dan bot kapitalisasi pasar: keanggotaan hanya dibuka di BNB, bot mendukung banyak chain EVM."
 ---
 
 # Bot kapitalisasi pasar

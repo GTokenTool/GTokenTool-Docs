@@ -1,5 +1,5 @@
 ---
-description: GTokenTool mengubah alur operasional on-chain "terbitkan token → tambah pool → kunci → distribusi massal → operasional kapitalisasi pasar" menjadi alat siap pakai: pilih chain, langsung jalan.
+description: "GTokenTool mengubah alur operasional on-chain \"terbitkan token → tambah pool → kunci → distribusi massal → operasional kapitalisasi pasar\" menjadi alat siap pakai: pilih chain, langsung jalan."
 ---
 
 # Ringkasan fitur

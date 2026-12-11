@@ -1,5 +1,5 @@
 ---
-description: Buat pool likuiditas Cetus di Sui: pilih pasangan token, harga awal, dan jumlah setoran.
+description: "Buat pool likuiditas Cetus di Sui: pilih pasangan token, harga awal, dan jumlah setoran."
 ---
 
 # Sui: membuat stable pool Cetus

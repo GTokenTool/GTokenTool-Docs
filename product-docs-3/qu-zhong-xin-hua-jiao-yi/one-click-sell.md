@@ -1,5 +1,5 @@
 ---
-description: Ikhtisar jual sekali klik: cara memilih FOUR.MEME, PancakeSwap V2, atau PancakeSwap V3, biaya, dan keamanan private key.
+description: "Ikhtisar jual sekali klik: cara memilih FOUR.MEME, PancakeSwap V2, atau PancakeSwap V3, biaya, dan keamanan private key."
 ---
 
 # Jual sekali klik (FOUR / V2 / V3)

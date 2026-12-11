@@ -1,5 +1,5 @@
 ---
-description: Sepenuhnya gratis dan praktis: cek saldo banyak alamat dompet sekaligus dan ekspor hasilnya, cocok untuk mengelola aset dalam jumlah besar.
+description: "Sepenuhnya gratis dan praktis: cek saldo banyak alamat dompet sekaligus dan ekspor hasilnya, cocok untuk mengelola aset dalam jumlah besar."
 ---
 
 # Cek saldo dompet massal

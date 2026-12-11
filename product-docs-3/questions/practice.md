@@ -1,5 +1,5 @@
 ---
-description: Dari membuka halaman pembuatan hingga deploy berhasil: pertanyaan lengkap seputar menghubungkan dompet, mengisi parameter, dan memastikan biaya
+description: "Dari membuka halaman pembuatan hingga deploy berhasil: pertanyaan lengkap seputar menghubungkan dompet, mengisi parameter, dan memastikan biaya"
 ---
 
 # Praktik penerbitan

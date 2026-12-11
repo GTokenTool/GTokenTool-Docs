@@ -1,5 +1,5 @@
 ---
-description: Transfer massal Sui: satu dompet mendistribusikan SUI atau token ke banyak alamat.
+description: "Transfer massal Sui: satu dompet mendistribusikan SUI atau token ke banyak alamat."
 ---
 
 # Sui: transfer massal

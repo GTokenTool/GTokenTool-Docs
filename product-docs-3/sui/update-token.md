@@ -1,5 +1,5 @@
 ---
-description: Perbarui info token Sui: ubah nama, simbol, dan logo di halaman manajemen token.
+description: "Perbarui info token Sui: ubah nama, simbol, dan logo di halaman manajemen token."
 ---
 
 # Sui: memperbarui info token

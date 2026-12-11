@@ -1,5 +1,5 @@
 ---
-description: Demonstrasi langkah demi langkah membuat NFT di Solana mengikuti urutan antarmuka: hubungkan dompet, unggah gambar, isi info, atur otoritas, dan konfirmasi.
+description: "Demonstrasi langkah demi langkah membuat NFT di Solana mengikuti urutan antarmuka: hubungkan dompet, unggah gambar, isi info, atur otoritas, dan konfirmasi."
 hidden: true
 ---
 

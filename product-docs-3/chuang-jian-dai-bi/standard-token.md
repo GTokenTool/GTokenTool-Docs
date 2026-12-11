@@ -1,5 +1,5 @@
 ---
-description: Alur pembuatan token standar: pilih jaringan, hubungkan dompet, isi nama dan total supply, deploy — kontrak tanpa pajak transaksi
+description: "Alur pembuatan token standar: pilih jaringan, hubungkan dompet, isi nama dan total supply, deploy — kontrak tanpa pajak transaksi"
 ---
 
 # Token standar

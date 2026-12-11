@@ -1,5 +1,5 @@
 ---
-description: Mengoperasikan dompet itu sendiri: buat massal, vanity, cek saldo, kumpulkan aset, transfer privat, dan migrasi.
+description: "Mengoperasikan dompet itu sendiri: buat massal, vanity, cek saldo, kumpulkan aset, transfer privat, dan migrasi."
 ---
 
 # Alat dompet

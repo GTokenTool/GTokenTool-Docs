@@ -1,5 +1,5 @@
 ---
-description: Keanggotaan market cap: dibuka di BNB Chain; setelah aktif, kuota bot kapitalisasi pasar lebih tinggi dan biaya per transaksi lebih murah
+description: "Keanggotaan market cap: dibuka di BNB Chain; setelah aktif, kuota bot kapitalisasi pasar lebih tinggi dan biaya per transaksi lebih murah"
 ---
 
 # Keanggotaan market cap (khusus BNB)

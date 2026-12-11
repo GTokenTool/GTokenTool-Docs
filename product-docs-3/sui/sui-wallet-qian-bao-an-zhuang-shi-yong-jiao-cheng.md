@@ -1,5 +1,5 @@
 ---
-description: Memasang dan memakai dompet Sui Wallet (kini Slush): ekstensi dan ponsel.
+description: "Memasang dan memakai dompet Sui Wallet (kini Slush): ekstensi dan ponsel."
 ---
 
 # Dompet Slush (Sui Wallet): pasang dan pakai

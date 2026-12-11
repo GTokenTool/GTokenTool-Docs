@@ -1,5 +1,5 @@
 ---
-description: Membuat pool likuiditas PancakeSwap V2 sekaligus melakukan pembelian pertama dari beberapa dompet: pembuatan pool dan pembelian dikemas dalam blok yang sama.
+description: "Membuat pool likuiditas PancakeSwap V2 sekaligus melakukan pembelian pertama dari beberapa dompet: pembuatan pool dan pembelian dikemas dalam blok yang sama."
 ---
 
 # Buat pool sekaligus snipe beli (khusus BNB)

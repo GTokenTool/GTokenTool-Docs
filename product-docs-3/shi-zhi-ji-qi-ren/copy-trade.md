@@ -1,5 +1,5 @@
 ---
-description: Copy trading: memantau pool V2/V3 sebuah token, lalu otomatis meniru transaksi on-chain sesuai whitelist, rentang nominal, rasio, dan arah
+description: "Copy trading: memantau pool V2/V3 sebuah token, lalu otomatis meniru transaksi on-chain sesuai whitelist, rentang nominal, rasio, dan arah"
 ---
 
 # Copy trading

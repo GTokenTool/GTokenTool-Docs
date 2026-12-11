@@ -1,5 +1,5 @@
 ---
-description: Kunci likuiditas Sui: mengirim token LP ke alamat black hole untuk dikunci permanen.
+description: "Kunci likuiditas Sui: mengirim token LP ke alamat black hole untuk dikunci permanen."
 ---
 
 # Sui: mengunci likuiditas

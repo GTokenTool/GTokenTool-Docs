@@ -1,5 +1,5 @@
 ---
-description: Transfer massal Solana: kirim SOL atau token SPL ke banyak alamat dengan satu tanda tangan per batch.
+description: "Transfer massal Solana: kirim SOL atau token SPL ke banyak alamat dengan satu tanda tangan per batch."
 ---
 
 # Solana: transfer massal

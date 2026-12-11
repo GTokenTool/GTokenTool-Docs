@@ -1,5 +1,5 @@
 ---
-description: Membuat token dividen pemegang berbasis Token-2022: memungut pajak transfer sesuai tarif dan membagikannya ke pemegang.
+description: "Membuat token dividen pemegang berbasis Token-2022: memungut pajak transfer sesuai tarif dan membagikannya ke pemegang."
 hidden: true
 ---
 

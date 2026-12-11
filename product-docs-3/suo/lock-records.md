@@ -1,5 +1,5 @@
 ---
-description: Melihat kunci token dan kunci LP yang pernah dibuat dompet: buka kunci, perpanjang, dan tambah jumlah kunci.
+description: "Melihat kunci token dan kunci LP yang pernah dibuat dompet: buka kunci, perpanjang, dan tambah jumlah kunci."
 ---
 
 # Riwayat kunci: buka, perpanjang, tambah

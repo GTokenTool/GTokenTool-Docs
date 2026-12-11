@@ -1,5 +1,5 @@
 ---
-description: Blokir dan buka blokir Sui: membekukan atau membuka akun di halaman manajemen token.
+description: "Blokir dan buka blokir Sui: membekukan atau membuka akun di halaman manajemen token."
 ---
 
 # Sui: blokir dan buka blokir

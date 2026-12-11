@@ -1,5 +1,5 @@
 ---
-description: Buat dompet Sui massal: alamat dan private key dibuat lokal, ekspor Excel untuk cadangan.
+description: "Buat dompet Sui massal: alamat dan private key dibuat lokal, ekspor Excel untuk cadangan."
 ---
 
 # Sui: membuat dompet massal

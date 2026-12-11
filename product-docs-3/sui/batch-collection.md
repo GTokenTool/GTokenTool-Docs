@@ -1,5 +1,5 @@
 ---
-description: Kumpulkan aset massal Sui: aset dari banyak dompet dikumpulkan ke satu alamat.
+description: "Kumpulkan aset massal Sui: aset dari banyak dompet dikumpulkan ke satu alamat."
 ---
 
 # Sui: kumpulkan aset massal

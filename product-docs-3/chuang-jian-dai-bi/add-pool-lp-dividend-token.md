@@ -1,5 +1,5 @@
 ---
-description: Token tambah pool (dividen LP): pajak transaksi dibagikan sesuai bobot LP kepada penyedia likuiditas, biaya deploy BSC 0,05 BNB
+description: "Token tambah pool (dividen LP): pajak transaksi dibagikan sesuai bobot LP kepada penyedia likuiditas, biaya deploy BSC 0,05 BNB"
 ---
 
 # Token dividen LP (tambah pool)

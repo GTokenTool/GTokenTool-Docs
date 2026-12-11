@@ -1,5 +1,5 @@
 ---
-description: Alat on-chain tanpa perlu menerbitkan token: vanity kontrak, snapshot token, unggah gambar, kepemilikan, panggil kontrak, inscribe, dan perbaiki likuiditas.
+description: "Alat on-chain tanpa perlu menerbitkan token: vanity kontrak, snapshot token, unggah gambar, kepemilikan, panggil kontrak, inscribe, dan perbaiki likuiditas."
 ---
 
 # Alat

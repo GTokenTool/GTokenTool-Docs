@@ -1,5 +1,5 @@
 ---
-description: Token bunga majemuk pemegang: saldo bertambah dengan bunga harian majemuk dalam periode tertentu, biaya deploy BSC 0,05 BNB
+description: "Token bunga majemuk pemegang: saldo bertambah dengan bunga harian majemuk dalam periode tertentu, biaya deploy BSC 0,05 BNB"
 ---
 
 # Token bunga majemuk pemegang
