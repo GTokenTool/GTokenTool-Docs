@@ -141,6 +141,10 @@
   * [Meteora DLMM 유동성 생성](solana/liquidity-management/meteora-dlmm-create-liquidity.md)
   * [Meteora DAMM V2 유동성 생성](solana/liquidity-management/meteora-damm-v2-create-liquidity.md)
   * [Orca 스테이블 풀 생성](solana/liquidity-management/orca-create-stable-liquidity.md)
+* [락](solana/lock/README.md)
+  * [Solana 락 생성](solana/lock/create-lock.md)
+* [룬](solana/rune/pre-sale-creation.md)
+  * [Solana 프리세일 생성](solana/rune/pre-sale-creation.md)
 
 ## Legacy docs
 
