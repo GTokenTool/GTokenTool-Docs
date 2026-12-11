@@ -70,9 +70,9 @@ Besides [creating a token](https://sol.gtokentool.com/en/Token/createToken), GTo
 * Some tokens have authorities, some don't (standard tokens, for example). If yours does, the authority belongs to the wallet that paid the creation fee by default. You can use those authorities or renounce them through our console or the authority management tool.
 * [Manage a token on Solana](https://sol.gtokentool.com/), [BSC multi-chain token console](https://www.gtokentool.com/managetokens).
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-17-34.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-tool-search.png" alt=""><figcaption><p>Search the tool list to find the console actions for a token</p></figcaption></figure>
 
-<figure><img src=".gitbook/assets/Snipaste_2026-12-01_14-20-46.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-misc-sol-manage-tokens.png" alt=""><figcaption><p>Manage Solana tokens: load the token first, then use its console</p></figcaption></figure>
 
 ### 14. What do I need before creating a token?
 
