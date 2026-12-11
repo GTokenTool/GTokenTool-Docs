@@ -18,7 +18,7 @@ Todo bloqueio de token e de LP criado com a plataforma vai para “Meus bloqueio
 
 Abra [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), conecte a carteira que criou o bloqueio e escolha a rede correspondente.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Meus bloqueios: bloqueios de token e de LP na mesma lista</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Meus bloqueios: bloqueios de token e de LP na mesma lista</p></figcaption></figure>
 
 A lista traz bloqueios de token e de LP juntos, com número do registro, tipo, endereço do token ou do LP, nome do bloqueio, quantidade bloqueada, quantidade já desbloqueada, data de desbloqueio e status.
 
@@ -36,7 +36,7 @@ Antes do vencimento não existe entrada de desbloqueio, e o contrato não permit
 
 ### 4. Estenda o prazo
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Depois de clicar em “Aumentar o prazo do bloqueio”, informe uma data mais adiante</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Depois de clicar em “Aumentar o prazo do bloqueio”, informe uma data mais adiante</p></figcaption></figure>
 
 À direita do registro, clique em `Aumentar o prazo do bloqueio` e escolha uma data posterior à atual. A quantidade bloqueada não muda: só a data de desbloqueio vai para frente.
 

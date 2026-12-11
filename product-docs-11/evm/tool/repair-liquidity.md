@@ -20,19 +20,19 @@ Scegli prima `Factory V2` e `Valuta (l'altro lato del pool)`, poi inserisci in "
 
 I due campi `Riserve obiettivo` indicano il **totale finale** del pool, non la quantità da aggiungere; il "Attuale …" sotto ogni campo è la riserva on-chain di oggi. Compilati i campi clicca `Leggi il pool e calcola la differenza`: questo passaggio va ripetuto, il "Dettaglio del calcolo" si aggiorna solo al nuovo clic.
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>Scegli factory e valuta e inserisci le riserve obiettivo totali</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>Scegli factory e valuta e inserisci le riserve obiettivo totali</p></figcaption></figure>
 
 ### 2. Controlla il dettaglio del calcolo
 
 Il "Dettaglio del calcolo" fissa qui la differenza: indirizzo della coppia, riserve attuali, riserve obiettivo, quanto va aggiunto adesso, LP stimati e prezzo (invariato se il rapporto obiettivo coincide quasi con quello attuale). La differenza arriva da `calculateTokenAmount` on-chain e la pagina la ricalcola anche in locale per confronto: se i due valori non coincidono la pagina chiede di verificare e non proseguire.
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>Riserve attuali, riserve obiettivo e quanto va aggiunto in un colpo d'occhio</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>Riserve attuali, riserve obiettivo e quanto va aggiunto in un colpo d'occhio</p></figcaption></figure>
 
 ### 3. Esegui la riparazione
 
 La scheda "Esegui" mostra prima i saldi dei due lati e segna in rosso quello insufficiente. Clicca `Esegui la riparazione` e la procedura avanza per passi: prima l'autorizzazione dei token al contratto di riparazione, poi, se anche l'altro lato è un token, l'autorizzazione della valuta, e infine la transazione di riparazione. Il lato in moneta nativa si paga con `msg.value` e non richiede autorizzazione.
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>I saldi insufficienti sono in rosso, così non scopri il problema solo al clic</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>I saldi insufficienti sono in rosso, così non scopri il problema solo al clic</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

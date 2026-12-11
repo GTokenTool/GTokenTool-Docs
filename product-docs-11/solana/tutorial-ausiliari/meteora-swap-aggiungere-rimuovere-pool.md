@@ -1,5 +1,4 @@
 ---
-icon: layer-group
 ---
 
 # Meteora Swap — aggiungere / rimuovere pool

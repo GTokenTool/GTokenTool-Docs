@@ -1,5 +1,4 @@
 ---
-icon: inbox
 ---
 
 # Vendita Letsbonk in un clic

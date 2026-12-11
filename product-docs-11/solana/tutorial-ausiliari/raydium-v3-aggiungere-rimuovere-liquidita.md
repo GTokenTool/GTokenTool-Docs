@@ -1,5 +1,4 @@
 ---
-icon: files
 ---
 
 # Raydium V3 — aggiungere / rimuovere liquidità

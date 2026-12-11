@@ -1,5 +1,4 @@
 ---
-icon: wallet
 ---
 
 # Sicurezza del wallet

@@ -32,7 +32,7 @@ Apri la pagina del bot, tocca in alto a destra per connettere il portafoglio (sc
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Connetti il portafoglio</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Scegli la chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Scegli la chain</p></figcaption></figure>
 
 ### 2. Configurazione di base
 
@@ -60,7 +60,7 @@ Ci sono quattro modalità: pump, dump, volume di scambio e compra sui ribassi e 
 
 Se usi i portafogli in parallelo, prima tocca «`Autorizza`» e poi «`Acquisto con un clic`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parametri della modalità pump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parametri della modalità pump</p></figcaption></figure>
 
 #### Modalità dump:
 
@@ -74,7 +74,7 @@ Se usi i portafogli in parallelo, prima tocca «`Autorizza`» e poi «`Acquisto 
 
 Se usi i portafogli in parallelo, prima tocca «`Autorizza`» e poi «`Vendita con un clic`».
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parametri della modalità dump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parametri della modalità dump</p></figcaption></figure>
 
 #### Modalità volume di scambio:
 
@@ -89,7 +89,7 @@ Se usi i portafogli in parallelo, prima tocca «`Autorizza`» e poi «`Vendita c
 * **Uso dei portafogli:** sequenziale, casuale
 * **gasLimit**_**gasPrice**_**portafogli in parallelo:** più portafogli comprano e vendono insieme (<mark style="color:purple;">la modalità volume non la supporta</mark>), con numero di esecuzioni impostabile (default una)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parametri della modalità volume</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parametri della modalità volume</p></figcaption></figure>
 
 #### Modalità compra sui ribassi e rivendi sui rialzi:
 
@@ -103,7 +103,7 @@ Se usi i portafogli in parallelo, prima tocca «`Autorizza`» e poi «`Vendita c
 * **Uso dei portafogli:** sequenziale, casuale
 * **gasLimit**_**gasPrice**_**portafogli in parallelo:** più portafogli comprano e vendono insieme (<mark style="color:purple;">questa modalità non la supporta</mark>), con numero di esecuzioni impostabile (default una)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parametri della modalità compra sui ribassi e rivendi sui rialzi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parametri della modalità compra sui ribassi e rivendi sui rialzi</p></figcaption></figure>
 
 ### 4. Importa i portafogli
 

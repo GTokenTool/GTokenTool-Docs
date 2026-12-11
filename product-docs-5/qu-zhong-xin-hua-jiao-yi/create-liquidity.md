@@ -38,7 +38,7 @@ Cole o endereço do seu token ERC-20 em “Endereço do token” e clique em `Le
 * Se não houver moeda de base registrada, a página pede para você escolher a moeda de base e a rota.
 * Se o par já existir, o endereço do par aparece na hora; se não existir, ele é criado na proporção informada na hora de entrar no pool.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Adicionar liquidez V2: endereço do token, rota, quantidades dos dois lados e taxa da plataforma</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Adicionar liquidez V2: endereço do token, rota, quantidades dos dois lados e taxa da plataforma</p></figcaption></figure>
 
 ### 3. Escolha a moeda de base, informe as quantidades e o slippage
 
@@ -62,7 +62,7 @@ Vá para a aba “Remover liquidez”:
 
 O lado da moeda nativa é convertido pela rota e volta como BNB para você.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Remover liquidez V2: leia o LP e receba os dois ativos na proporção atual</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Remover liquidez V2: leia o LP e receba os dois ativos na proporção atual</p></figcaption></figure>
 
 ## Resultado e cuidados
 

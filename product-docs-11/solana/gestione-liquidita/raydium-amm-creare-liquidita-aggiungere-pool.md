@@ -1,5 +1,4 @@
 ---
-icon: building
 ---
 
 # Raydium AMM — creare liquidità (aggiungere pool)

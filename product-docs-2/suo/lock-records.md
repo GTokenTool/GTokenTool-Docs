@@ -18,7 +18,7 @@ Khóa token và khóa LP sau khi tạo đều vào 「Lịch sử khóa của t�
 
 Mở [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56), kết nối ví đã tạo khóa và chọn mạng tương ứng.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Lịch sử khóa: khóa token và khóa LP cùng liệt kê</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Lịch sử khóa: khóa token và khóa LP cùng liệt kê</p></figcaption></figure>
 
 Danh sách hiển thị đồng thời khóa token và khóa LP, gồm số bản ghi, loại, địa chỉ token hoặc LP, tên khóa, lượng khóa, đã mở, thời điểm mở và trạng thái.
 
@@ -36,7 +36,7 @@ Chưa đến hạn sẽ không có lối mở khóa, hợp đồng cũng không 
 
 ### 4. Gia hạn khóa
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>Nhấp 「Tăng thời gian khóa」rồi điền thời điểm mở muộn hơn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Nhấp 「Tăng thời gian khóa」rồi điền thời điểm mở muộn hơn</p></figcaption></figure>
 
 Bên phải bản ghi nhấp `Tăng thời gian khóa`, chọn thời điểm muộn hơn thời điểm mở hiện tại. Xác nhận xong, lượng khóa giữ nguyên, chỉ đẩy thời điểm mở ra sau.
 

@@ -32,7 +32,7 @@ Abra a página do bot, clique em conectar carteira no canto superior direito (es
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Conectar a carteira</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Selecionar a rede</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Selecionar a rede</p></figcaption></figure>
 
 ### 2. Configuração básica
 
@@ -60,7 +60,7 @@ São quatro modos: pump (subir o preço), dump (derrubar o preço), gerar volume
 
 Para usar as carteiras operando ao mesmo tempo, clique primeiro em “`autorizar`” e depois em “`comprar com um clique`”.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parâmetros do modo pump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Parâmetros do modo pump</p></figcaption></figure>
 
 #### Modo dump:
 
@@ -74,7 +74,7 @@ Para usar as carteiras operando ao mesmo tempo, clique primeiro em “`autorizar
 
 Para usar as carteiras operando ao mesmo tempo, clique primeiro em “`autorizar`” e depois em “`vender com um clique`”.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parâmetros do modo dump</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Parâmetros do modo dump</p></figcaption></figure>
 
 #### Modo volume:
 
@@ -89,7 +89,7 @@ Para usar as carteiras operando ao mesmo tempo, clique primeiro em “`autorizar
 * **Uso das carteiras:** em ordem ou aleatório
 * **gasLimit**_**gasPrice**_**carteiras operando ao mesmo tempo:** várias carteiras compram e vendem juntas (<mark style="color:purple;">o modo volume não aceita</mark>); dá para definir quantas execuções (padrão: uma)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parâmetros do modo volume</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Parâmetros do modo volume</p></figcaption></figure>
 
 #### Modo comprar na baixa / vender na alta:
 
@@ -103,7 +103,7 @@ Para usar as carteiras operando ao mesmo tempo, clique primeiro em “`autorizar
 * **Uso das carteiras:** em ordem ou aleatório
 * **gasLimit**_**gasPrice**_**carteiras operando ao mesmo tempo:** várias carteiras compram e vendem juntas (<mark style="color:purple;">o modo comprar na baixa / vender na alta não aceita</mark>); dá para definir quantas execuções (padrão: uma)
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parâmetros do modo comprar na baixa / vender na alta</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Parâmetros do modo comprar na baixa / vender na alta</p></figcaption></figure>
 
 ### 4. Importe as carteiras
 

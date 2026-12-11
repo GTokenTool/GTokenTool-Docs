@@ -1,5 +1,4 @@
 ---
-icon: hand-holding-dollar
 ---
 
 # Migrare asset Solana

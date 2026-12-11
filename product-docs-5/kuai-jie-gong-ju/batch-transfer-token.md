@@ -19,19 +19,19 @@ A ferramenta de envio em lote foi feita para quem precisa distribuir tokens em a
 
 Abra o [envio em lote](https://gtokentool.com/sendertoken?chainId=56), conecte a carteira e confirme a rede.
 
-<figure><img src="../.gitbook/assets/batch2-send-connect.png" alt=""><figcaption><p>Conecte a carteira e confirme a rede</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-connect.png" alt=""><figcaption><p>Conecte a carteira e confirme a rede</p></figcaption></figure>
 
 ### 2. Informe os destinatários e a lista
 
 Com o endereço do token em branco, o envio é da moeda nativa; com um endereço ERC-20, a página aprova o valor total uma vez antes. Endereços e valores podem vir de um arquivo CSV/TXT ou ser colados direto, uma linha por item.
 
-<figure><img src="../.gitbook/assets/batch2-send-list.png" alt=""><figcaption><p>Com endereços e valores preenchidos, a página mostra à direita quantas linhas são válidas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-list.png" alt=""><figcaption><p>Com endereços e valores preenchidos, a página mostra à direita quantas linhas são válidas</p></figcaption></figure>
 
 ### 3. Confira a taxa de serviço e envie
 
 Acima de 200 endereços o envio é dividido em lotes automaticamente, e a taxa é cobrada por lote. Confira o valor, clique em enviar e confirme na carteira, lote por lote.
 
-<figure><img src="../.gitbook/assets/batch2-send-submit.png" alt=""><figcaption><p>Confira a taxa de serviço e envie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-send-submit.png" alt=""><figcaption><p>Confira a taxa de serviço e envie</p></figcaption></figure>
 
 ## Resultado e cuidados
 

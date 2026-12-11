@@ -24,11 +24,11 @@ IDO 作成時に時間、枠、レート、紹介報酬などの基本設定を�
 
 [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56) を開き、ウォレットを接続してネットワークを選択します。デプロイ費とプラットフォーム手数料は現在のネットワーク建てで表示されます。
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>IDO パラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>IDO パラメータを入力</p></figcaption></figure>
 
 ### 2. 開始・終了時間を設定
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>購入の開始・終了時間を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>購入の開始・終了時間を設定</p></figcaption></figure>
 
 * **開始時間**：この時刻以降にユーザーが購入できます。
 * **終了時間**：開始時間より後である必要があります。
@@ -37,7 +37,7 @@ IDO 作成時に時間、枠、レート、紹介報酬などの基本設定を�
 
 ### 3. ユーザーの支払通貨と交換レートを選択
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>支払通貨と交換レートを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>支払通貨と交換レートを選択</p></figcaption></figure>
 
 * **ユーザーが支払う通貨（調達通貨）**：ユーザーが何で買うかを決めます。BNB を選ぶか、任意の ERC-20 アドレスを入力できます。ここで選ぶのは、ユーザーが最終的に受け取るプロジェクトトークンではありません。
 * **最小購入 / 最大購入**：1 アドレスあたりの最低・最高投入額。空欄は無制限。
@@ -53,7 +53,7 @@ IDO 作成時に時間、枠、レート、紹介報酬などの基本設定を�
 * **支払通貨で即時支払い**：紹介報酬をユーザーの購入時に参加通貨で紹介者へ直接支払い、即時着金します。
 * **プロジェクトトークンで支払い**：報酬をプロジェクトトークンに換算し、ユーザー自身の購入分と一緒に受け取ります。この場合、先にコンソールでプロジェクトトークンをバインドし、事前預入する必要があります。
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>紹介報酬の段階を設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>紹介報酬の段階を設定</p></figcaption></figure>
 
 ### 5. バニティアドレス（任意）
 
@@ -61,7 +61,7 @@ IDO 作成時に時間、枠、レート、紹介報酬などの基本設定を�
 
 ### 6. プロジェクトサイトのテンプレートを選択
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>プロジェクトサイトのテンプレートを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>プロジェクトサイトのテンプレートを選択</p></figcaption></figure>
 
 作成時にこの IDO 用のプロジェクトサイトテンプレートを選べ、作成後のコンソールはデフォルトで同じものを使います。
 
@@ -71,7 +71,7 @@ IDO 作成時に時間、枠、レート、紹介報酬などの基本設定を�
 * **#4 静序**：米紙の禅意。全幅ポスターと右側の購入カード。
 * **#5 視界**：クリーム紙の質感。スクロールで展開する画面と右側の購入パネル。
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>プロジェクトサイトのテンプレートを選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>プロジェクトサイトのテンプレートを選択</p></figcaption></figure>
 
 ### 7. 費用を確認して作成
 
@@ -79,7 +79,7 @@ IDO 作成時に時間、枠、レート、紹介報酬などの基本設定を�
 
 作成に成功すると、この IDO に一時ドメインが割り当てられ、そのままプロジェクトサイトを開いて確認できます。
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>費用を確認して IDO を作成</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>費用を確認して IDO を作成</p></figcaption></figure>
 
 ## 結果と注意点
 

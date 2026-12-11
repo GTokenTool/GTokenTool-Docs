@@ -1,5 +1,4 @@
 ---
-icon: coins
 ---
 
 # Acquisto nuovo wallet Pump (↑Holders)

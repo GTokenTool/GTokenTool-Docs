@@ -32,7 +32,7 @@ Vào trang, nhấp góc phải trên để kết nối ví (chọn MetaMask), sa
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-55-01.png" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Chọn chuỗi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_15-56-14.png" alt=""><figcaption><p>Chọn chuỗi</p></figcaption></figure>
 
 ### 2. Cấu hình cơ bản
 
@@ -60,7 +60,7 @@ Có bốn chế độ: bơm giá, xả giá, tạo khối lượng, mua thấp b
 
 Dùng ví giao dịch đồng thời thì trước hết nhấp `Ủy quyền`, rồi `Mua một cú nhấp`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Cấu hình chế độ bơm giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-28-52.png" alt=""><figcaption><p>Cấu hình chế độ bơm giá</p></figcaption></figure>
 
 #### Chế độ xả giá:
 
@@ -74,7 +74,7 @@ Dùng ví giao dịch đồng thời thì trước hết nhấp `Ủy quyền`, 
 
 Dùng ví đồng thời thì nhấp `Ủy quyền` rồi `Bán một cú nhấp`.
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Cấu hình chế độ xả giá</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-36-20.png" alt=""><figcaption><p>Cấu hình chế độ xả giá</p></figcaption></figure>
 
 #### Chế độ tạo khối lượng:
 
@@ -89,7 +89,7 @@ Dùng ví đồng thời thì nhấp `Ủy quyền` rồi `Bán một cú nhấp
 * **Cách dùng ví:** tuần tự, ngẫu nhiên
 * **gasLimit / gasPrice / ví giao dịch đồng thời:** nhiều ví mua bán cùng lúc (<mark style="color:purple;">chế độ tạo khối lượng không hỗ trợ</mark>), số lần mặc định 1
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Cấu hình chế độ tạo khối lượng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_16-45-58.png" alt=""><figcaption><p>Cấu hình chế độ tạo khối lượng</p></figcaption></figure>
 
 #### Chế độ mua thấp bán cao:
 
@@ -103,7 +103,7 @@ Dùng ví đồng thời thì nhấp `Ủy quyền` rồi `Bán một cú nhấp
 * **Cách dùng ví:** tuần tự, ngẫu nhiên
 * **gasLimit / gasPrice / ví giao dịch đồng thời:** nhiều ví mua bán cùng lúc (<mark style="color:purple;">mua thấp bán cao không hỗ trợ</mark>), số lần mặc định 1
 
-<figure><img src="../.gitbook/assets/Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Cấu hình chế độ mua thấp bán cao</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-Snipaste_2025-11-19_18-07-57.png" alt=""><figcaption><p>Cấu hình chế độ mua thấp bán cao</p></figcaption></figure>
 
 ### 4. Nhập ví
 

@@ -1,6 +1,5 @@
 ---
 description: Guida creazione NFT Solana
-icon: hexagon
 ---
 
 # Guida creazione NFT Solana

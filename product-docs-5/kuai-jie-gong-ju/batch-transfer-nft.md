@@ -19,19 +19,19 @@ A **ferramenta de envio de NFT em lote do GTokenTool** resolve o trabalho chato 
 
 Abra o [envio de NFT em lote](https://gtokentool.com/sendernft?chainId=56), conecte a carteira e informe o endereço do contrato ERC-721 que vai ser enviado.
 
-<figure><img src="../.gitbook/assets/batch2-nft-contract.png" alt=""><figcaption><p>Informe o endereço do contrato do NFT</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-contract.png" alt=""><figcaption><p>Informe o endereço do contrato do NFT</p></figcaption></figure>
 
 ### 2. Aprove e informe os endereços de destino
 
 Primeiro autorize o contrato da ferramenta em lote a transferir os NFTs desse contrato (uma única vez). Depois preencha linha por linha no formato “endereço de destino,TokenID”, até 200 linhas por lote.
 
-<figure><img src="../.gitbook/assets/batch2-nft-list.png" alt=""><figcaption><p>Informe os endereços de destino e os TokenIDs</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Informe os endereços de destino e os TokenIDs</p></figcaption></figure>
 
 ### 3. Confira e envie
 
 Confira a taxa de serviço, clique em enviar e confirme a transação na carteira.
 
-<figure><img src="../.gitbook/assets/batch2-nft-submit.png" alt=""><figcaption><p>Confira e envie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-nft-submit.png" alt=""><figcaption><p>Confira e envie</p></figcaption></figure>
 
 ## Resultado e cuidados
 

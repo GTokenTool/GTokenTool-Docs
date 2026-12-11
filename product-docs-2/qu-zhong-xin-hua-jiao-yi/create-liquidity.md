@@ -38,7 +38,7 @@ Dán địa chỉ ERC-20 của bạn vào 「Địa chỉ token」, nhấp `Đ�
 * Không có ghi coin bể gốc thì trang nhắc bạn tự chọn coin bể gốc và route.
 * Đã có cặp giao dịch sẽ hiển thị địa chỉ cặp; chưa có thì khi thêm pool sẽ tạo theo tỷ lệ.
 
-<figure><img src="../.gitbook/assets/evm-addliquidity-form.png" alt=""><figcaption><p>Thêm thanh khoản V2: địa chỉ token, route, số lượng hai bên và phí nền tảng</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-addliquidity-form.png" alt=""><figcaption><p>Thêm thanh khoản V2: địa chỉ token, route, số lượng hai bên và phí nền tảng</p></figcaption></figure>
 
 ### 3. Chọn coin bể gốc, điền số lượng và trượt giá
 
@@ -62,7 +62,7 @@ Chuyển sang tab 「Rút thanh khoản」:
 
 Bên coin gốc sẽ được route đổi thành BNB trả lại cho bạn.
 
-<figure><img src="../.gitbook/assets/evm-removeliquidity-form.png" alt=""><figcaption><p>Rút thanh khoản V2: đọc LP rồi lấy lại hai bên theo tỷ lệ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-evm-removeliquidity-form.png" alt=""><figcaption><p>Rút thanh khoản V2: đọc LP rồi lấy lại hai bên theo tỷ lệ</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

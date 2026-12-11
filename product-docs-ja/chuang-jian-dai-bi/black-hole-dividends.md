@@ -26,15 +26,15 @@ description: バーン配当トークン：取引税の一部を焼却し、一�
 
 発行ページ [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) を開き、上部のネットワークメニューでネットワークを選択。右上の「ウォレットを接続」をクリックし、**Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. バーン配当を選んで基本情報を入力
 
 「トークンタイプを選択」で **バーン配当** をクリックし、トークン名、シンボル、精度、発行総量、マーケティングウォレットアドレスを入力します。
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>バーン配当を選んで基本情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>バーン配当を選んで基本情報を入力</p></figcaption></figure>
 
 ### 3. 取引ペアと配当を設定
 
@@ -50,13 +50,13 @@ description: バーン配当トークン：取引税の一部を焼却し、一�
 * **送金手数料**：ウォレット間の送金にも課税します（既定では DEX の売買のみ）。
 * **紹介リベート**：本トークンを 1 枚送って上位アドレスと紐付け、階層に応じてリベートを支払います。
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>取引ペアと配当トークンを選び、機能オプションを必要に応じてオン</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>取引ペアと配当トークンを選び、機能オプションを必要に応じてオン</p></figcaption></figure>
 
 ### 4. 料金を確認してデプロイ
 
 ページ下部の「デプロイ」エリアで、プラットフォームのデプロイサービス料金が **0.01 BNB** であること、ネットワークの手数料が別途かかることを確認します。「トークンを作成」をクリックし、ウォレットでネットワーク、プラットフォーム料金、ガス代を確認して承認し、オンチェーン完了を待ちます。
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
 
 ### 5. デプロイ完了後
 

@@ -28,9 +28,9 @@ description: ERC-20 トークンを指定した日時までロックし、満了
 
 [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56) を開き、ウォレットを接続してネットワークを選択します。
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>トークンロックのパラメータを入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>トークンロックのパラメータを入力</p></figcaption></figure>
 
 ### 2. ロック情報を入力
 
@@ -39,13 +39,13 @@ description: ERC-20 トークンを指定した日時までロックし、満了
 * **ロック解除日時**：将来の日時を指定します。この日時を過ぎるとロック解除できます。
 * **ロック名**：コントラクトに書き込まれます。空欄でもかまいません（例：「チームロック」）。最大 200 文字です。
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>トークンアドレス、ロック量、ロック解除日時、ロック名を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>トークンアドレス、ロック量、ロック解除日時、ロック名を入力</p></figcaption></figure>
 
 ### 3. 送信
 
 初回のロックでは、先にロック用コントラクトへトークンを承認する必要があります。承認済みの数量が足りていれば承認はスキップされ、そのままロックされます。
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>「ロックを確定」を押し、ウォレットで承認とロックを完了</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>「ロックを確定」を押し、ウォレットで承認とロックを完了</p></figcaption></figure>
 
 `ロックを確定` を押し、ウォレットで承認とロックの取引を完了します。成功すると [マイロック記録](https://www.gtokentool.com/lockrecords?chainId=56) にこのロックが表示されます。
 
@@ -59,7 +59,7 @@ description: ERC-20 トークンを指定した日時までロックし、満了
 
 より詳しい手順は [マイロック記録：ロック解除・期間延長・ロック量の追加](lock-records.md) を参照してください。
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>作成後は「マイロック記録」で確認できます</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>作成後は「マイロック記録」で確認できます</p></figcaption></figure>
 
 ## よくある質問
 

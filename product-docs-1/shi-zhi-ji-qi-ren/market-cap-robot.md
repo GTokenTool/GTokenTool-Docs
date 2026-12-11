@@ -21,19 +21,19 @@ description: '시가총액 봇. 본인이 만든 일괄 지갑으로 거래량·
 
 [시가총액 봇](https://www.gtokentool.com/bot/robot?chainId=56)을 열고 상단 네트워크 메뉴에서 체인을 고른 뒤 오른쪽 위 '지갑 연결'에서 **Injected**(MetaMask 같은 브라우저 확장 지갑)를 선택합니다.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. 토큰 주소 입력 및 풀 선택
 
 '1 · 거래 대상'에 토큰 컨트랙트 주소를 붙여 넣으면 패널이 거래 가능한 풀을 자동으로 읽습니다. 노드는 기본 플랫폼 노드(멤버십은 공용 노드로 무료)이며 풀은 '유동성에 따라 자동' 또는 '수동 지정'을 선택할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>토큰 주소 입력, 노드와 풀 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>토큰 주소 입력, 노드와 풀 선택</p></figcaption></figure>
 
 ### 3. 전략 선택 및 파라미터 설정
 
 '2 · 실행 전략'에서 매수, 매도, 거래량 생성, 고점 매도·저점 매수 또는 샌드위치 방지 거래량을 선택합니다. 이어서 건당 금액 구간, 배치 간 간격, 슬리피지를 설정하고 '고급 설정'에서 목표가와 지갑 분배를 구성합니다.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>전략 선택, 금액·간격·슬리피지 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>전략 선택, 금액·간격·슬리피지 설정</p></figcaption></figure>
 
 ### 4. 지갑 준비 후 실행
 
@@ -41,9 +41,9 @@ description: '시가총액 봇. 본인이 만든 일괄 지갑으로 거래량·
 
 실행 방식은 '안정' 또는 '빠름'을 고르고 라운드당 지갑 수를 설정합니다. 첫 실행은 라운드당 지갑 1개, 소액으로 시험해 로그의 체결과 실패 원인이 정상인지 확인한 뒤 규모를 늘리세요.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>봇 지갑: 일괄 지갑 생성 또는 가져오기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>봇 지갑: 일괄 지갑 생성 또는 가져오기</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>실행 방식과 라운드당 지갑 수 설정 후 실행</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>실행 방식과 라운드당 지갑 수 설정 후 실행</p></figcaption></figure>
 
 ### 5. 실행 기록 확인 및 중지
 

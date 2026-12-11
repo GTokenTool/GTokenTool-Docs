@@ -1,5 +1,4 @@
 ---
-icon: wallet
 ---
 
 # Generatore wallet vanity Solana

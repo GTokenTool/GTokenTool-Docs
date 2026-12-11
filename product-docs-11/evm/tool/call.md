@@ -18,19 +18,19 @@ Incolla indirizzo del contratto e ABI: la pagina elenca da sola tutti i metodi l
 
 Nella scheda "Contratto e ABI" inserisci l'indirizzo, incolla l'ABI e clicca `Analizza l'ABI`. A analisi riuscita compare `Metodi leggibili X · metodi scrivibili Y`; i contratti già analizzati finiscono nel menu "Contratti salvati" del browser, così la volta dopo basta sceglierli.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>Incolla l'ABI e ottieni il numero di metodi leggibili e scrivibili</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>Incolla l'ABI e ottieni il numero di metodi leggibili e scrivibili</p></figcaption></figure>
 
 ### 2. Scegli il metodo da chiamare
 
 La scheda "Scegli il metodo" divide i metodi in due gruppi, lettura e scrittura, e sui pulsanti c'è la firma completa, per esempio `balanceOf(address)`, `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Metodi di lettura e di scrittura in due gruppi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Metodi di lettura e di scrittura in due gruppi</p></figcaption></figure>
 
 ### 3. Inserisci i parametri e leggi
 
 Scelto un metodo di lettura, compila i parametri seguendo i campi (gli array si separano con la virgola) e clicca `Leggi`. Il risultato compare nella scheda "Risultato": `1 chiamata: 1 riuscita · 0 fallite`, con numero della chiamata, stato e valore restituito.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Dopo la lettura di balanceOf torna il valore uint256 originale</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Dopo la lettura di balanceOf torna il valore uint256 originale</p></figcaption></figure>
 
 Il valore restituito è quello grezzo on-chain, senza conversione per i decimali: un saldo ERC-20 va diviso per `10^decimals`, quindi il numero dell'immagine va diviso per 10^18 per ottenere la quantità di token.
 
@@ -38,7 +38,7 @@ Il valore restituito è quello grezzo on-chain, senza conversione per i decimali
 
 Scelto un metodo di scrittura compare in più la scheda "Modalità di chiamata": in `Numero di chiamate` 1 è una singola chiamata, il massimo è 50; in `Intervallo tra i cicli (ms)` 0 significa partire subito dopo la fine del ciclo precedente, il massimo è 60000 ms. La firma è una delle due: `Portafoglio connesso (una conferma per transazione)` oppure `Chiave privata locale (nessuna conferma per transazione)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Per i metodi di scrittura puoi impostare numero, intervallo e tipo di firma</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Per i metodi di scrittura puoi impostare numero, intervallo e tipo di firma</p></figcaption></figure>
 
 Prima di scrivere puoi cliccare `Chiamata statica (senza gas)` per fare una prova e ottenere il valore restituito o il motivo preciso del fallimento; se è tutto a posto clicca `Invia la transazione` oppure `Ripeti la transazione N volte`. Se clicchi `Stop` a metà ciclo si fermano solo i cicli successivi: le transazioni già inviate non si annullano.
 

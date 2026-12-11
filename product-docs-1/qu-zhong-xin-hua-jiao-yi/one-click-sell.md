@@ -35,7 +35,7 @@ DEX를 잘못 고르면 견적을 읽지 못합니다.
 
 [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com/FourSell?chainId=56)을 열고 오른쪽 위 네트워크가 **BNB Chain**인지 확인합니다. 페이지는 지갑 연결이 필요 없습니다.
 
-<figure><img src="../.gitbook/assets/kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>원클릭 매도 페이지: 오른쪽 위 BNB Chain 확인</p></figcaption></figure>
 
 'DEX 선택'에서 해당 등급을 누릅니다: FOUR.MEME, SWAP(V2) 또는 SWAP(V3).
 

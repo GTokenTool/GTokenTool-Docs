@@ -18,25 +18,25 @@ description: '토큰 보유자를 빠르게 필터링해 스냅샷을 만들고 
 
 [토큰 스냅샷](https://gtokentool.com/tool/snapshot?chainId=56)을 열고 지갑을 연결한 뒤 스냅샷할 토큰 컨트랙트 주소를 입력합니다. 과거 블록 기준으로 스냅샷하려면 블록 번호를 입력합니다.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>토큰 주소 입력, 블록 번호는 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>토큰 주소 입력, 블록 번호는 선택</p></figcaption></figure>
 
 ### 2. '조회' 클릭
 
 조회하면 보유 주소와 잔액을 읽고 아래 목록에 결과가 표시됩니다.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>조회 결과: 보유 주소와 잔액</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>조회 결과: 보유 주소와 잔액</p></figcaption></figure>
 
 ### 3. 명단 필터링
 
 보유 수량, 주소 등의 조건으로 필터링해 필요 없는 주소를 제거합니다.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>보유 명단 필터링</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>보유 명단 필터링</p></figcaption></figure>
 
 ### 4. 즉시 스냅샷 및 내보내기
 
 명단을 확인하고 '즉시 스냅샷'을 누르면 이후 에어드롭이나 배당에 쓸 표를 내보낼 수 있습니다.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>즉시 스냅샷 후 명단 내보내기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>즉시 스냅샷 후 명단 내보내기</p></figcaption></figure>
 
 ## 결과와 주의사항
 

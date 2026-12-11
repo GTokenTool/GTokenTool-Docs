@@ -18,25 +18,25 @@ description: トークン保有者のスナップショットを素早く抽出�
 
 [トークンスナップショット](https://gtokentool.com/tool/snapshot?chainId=56) を開き、ウォレットを接続し、スナップショット対象のトークンコントラクトアドレスを入力します。過去のブロックでスナップショットする場合はブロック番号も入力します。
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>トークンアドレスを入力。ブロック番号は任意</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>トークンアドレスを入力。ブロック番号は任意</p></figcaption></figure>
 
 ### 2. 「照会」をクリック
 
 照会すると保有アドレスと残高を読み取り、下のリストに結果を表示します。
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>照会結果：保有アドレスと残高</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>照会結果：保有アドレスと残高</p></figcaption></figure>
 
 ### 3. 名簿を絞り込み
 
 保有数量やアドレスなどの条件で絞り込み、不要なアドレスを除外します。
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>保有者名簿を絞り込み</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>保有者名簿を絞り込み</p></figcaption></figure>
 
 ### 4. すぐにスナップショットしてエクスポート
 
 名簿を確認して「すぐにスナップショット」をクリックすると、表をエクスポートして以降のエアドロップや配当に使えます。
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>スナップショットして名簿をエクスポート</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>スナップショットして名簿をエクスポート</p></figcaption></figure>
 
 ## 結果と注意点
 

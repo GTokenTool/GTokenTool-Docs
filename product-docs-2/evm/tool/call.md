@@ -18,19 +18,19 @@ Dán địa chỉ hợp đồng và ABI, trang tự liệt kê mọi phương th
 
 Trong thẻ 「Hợp đồng và ABI」điền địa chỉ, dán ABI, nhấp `Phân giải ABI`. Thành công thì bên dưới hiển thị `Phương thức đọc X · phương thức ghi Y`; hợp đồng đã phân giải được lưu vào danh sách 「Hợp đồng đã lưu」trong trình duyệt, lần sau chọn trực tiếp.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>Dán ABI để phân giải số phương thức đọc / ghi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>Dán ABI để phân giải số phương thức đọc / ghi</p></figcaption></figure>
 
 ### 2. Chọn phương thức cần gọi
 
 Thẻ 「Chọn phương thức」chia hai nhóm đọc và ghi, nút hiển thị chữ ký đầy đủ, ví dụ `balanceOf(address)`, `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Phương thức chỉ đọc và ghi chia hai nhóm</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Phương thức chỉ đọc và ghi chia hai nhóm</p></figcaption></figure>
 
 ### 3. Điền tham số và đọc
 
 Chọn phương thức chỉ đọc, điền tham số theo gợi ý (mảng cách nhau bằng dấu phẩy), nhấp `Đọc`. Kết quả hiện trong thẻ 「Kết quả thực thi」: `Tổng 1 lần: thành công 1 · thất bại 0`, bên dưới là lần thứ mấy, trạng thái và giá trị trả về.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Đọc balanceOf trả về giá trị uint256 gốc</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Đọc balanceOf trả về giá trị uint256 gốc</p></figcaption></figure>
 
 Giá trị trả về là giá trị on-chain gốc, chưa quy đổi theo độ chính xác: số dư ERC-20 phải tự chia `10^decimals`; số trong ảnh chia 10^18 mới ra số token.
 
@@ -38,7 +38,7 @@ Giá trị trả về là giá trị on-chain gốc, chưa quy đổi theo độ
 
 Chọn phương thức ghi sẽ hiện thẻ 「Cách gọi」: `Số lần gọi` điền 1 là một lần, tối đa 50 lần; `Khoảng cách mỗi vòng (ms)` điền 0 là vòng trước xong bắt đầu ngay, tối đa 60000 ms. Cách ký chọn một — `Ví kết nối (xác nhận từng lệnh)` hoặc `Khóa riêng cục bộ (không xác nhận từng lệnh)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Phương thức ghi đặt được số lần, khoảng cách và cách ký</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Phương thức ghi đặt được số lần, khoảng cách và cách ký</p></figcaption></figure>
 
 Trước khi ghi có thể nhấp `Gọi tĩnh (không mất gas)` để chạy thử, nhận giá trị hoặc lý do thất bại cụ thể; xác nhận ổn rồi nhấp `Gửi giao dịch` hoặc `Lặp giao dịch N lần`. Giữa vòng lặp nhấp `Dừng` chỉ ảnh hưởng các vòng sau; giao dịch đã gửi không thu hồi được.
 

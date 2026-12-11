@@ -22,11 +22,11 @@ Na criação da IDO você define o básico: datas, limites, taxa de conversão e
 
 Abra [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), conecte a carteira e escolha a rede. A taxa de implantação e a taxa da plataforma aparecem conforme a rede atual.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Preencha os parâmetros da IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Preencha os parâmetros da IDO</p></figcaption></figure>
 
 ### 2. Defina o início e o fim
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Defina quando a compra começa e termina</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Defina quando a compra começa e termina</p></figcaption></figure>
 
 * **Início**: os usuários só conseguem comprar quando chega esse horário.
 * **Fim**: precisa ser posterior ao início.
@@ -35,7 +35,7 @@ Depois de criada, as duas datas podem ser alteradas no console.
 
 ### 3. Escolha com que o usuário paga e qual é a taxa de conversão
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Escolha a moeda de pagamento e a taxa de conversão</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Escolha a moeda de pagamento e a taxa de conversão</p></figcaption></figure>
 
 * **Moeda que o usuário paga (moeda de captação)**: define com o que o usuário compra; pode ser BNB ou o endereço de qualquer ERC-20. Não é o token do projeto que ele recebe no fim.
 * **Compra mínima / compra máxima**: o mínimo e o máximo por endereço. Em branco significa sem limite.
@@ -51,7 +51,7 @@ A moeda de pagamento tem duas opções:
 * **Pagar na hora, na moeda de pagamento**: a recompensa sai direto na moeda de participação no momento da compra e cai imediatamente na carteira do indicante.
 * **Pagar no token do projeto**: a recompensa é convertida em tokens do projeto e resgatada junto com a cota do próprio usuário. Para isso, primeiro vincule o token do projeto no console e deposite o saldo.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Configure os níveis de recompensa por indicação</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Configure os níveis de recompensa por indicação</p></figcaption></figure>
 
 ### 5. Endereço vanity (opcional)
 
@@ -59,7 +59,7 @@ Em “endereço vanity”, digite um sufixo hexadecimal e clique em `começar a 
 
 ### 6. Escolha o template do site do projeto
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Escolha o template do site do projeto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Escolha o template do site do projeto</p></figcaption></figure>
 
 Na criação você escolhe um template de site para essa rodada de IDO, e o console usa o mesmo por padrão:
 
@@ -69,7 +69,7 @@ Na criação você escolhe um template de site para essa rodada de IDO, e o cons
 * **#4 Ordem Serena**: papel de arroz, clima zen, pôster em tela cheia com o card de compra à direita.
 * **#5 Horizonte**: papel creme, com imagens que se abrem no scroll e o painel de compra à direita.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Escolha o template do site do projeto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Escolha o template do site do projeto</p></figcaption></figure>
 
 ### 7. Confira as taxas e crie
 
@@ -77,7 +77,7 @@ Na parte de baixo da página aparecem a taxa de implantação e o aviso de “2%
 
 Criada a IDO, a página atribui um domínio temporário a ela, que você já pode abrir para ver o site do projeto.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Confira as taxas e crie a IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Confira as taxas e crie a IDO</p></figcaption></figure>
 
 ## Resultado e cuidados
 

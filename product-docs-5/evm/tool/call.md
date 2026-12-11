@@ -18,19 +18,19 @@ Com o endereço do contrato e a ABI colados, a página lista sozinha todos os m�
 
 No cartão “Contrato e ABI”, preencha o endereço, cole a ABI e clique em `Analisar ABI`. Se der certo, aparece `Métodos de leitura: X · de escrita: Y`; os contratos já analisados ficam na lista “Contratos salvos” do navegador desta máquina, para escolher na próxima vez.
 
-<figure><img src="../../.gitbook/assets/tool-call-abi.png" alt=""><figcaption><p>Cole a ABI e a página mostra quantos métodos de leitura e de escrita existem</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-abi.png" alt=""><figcaption><p>Cole a ABI e a página mostra quantos métodos de leitura e de escrita existem</p></figcaption></figure>
 
 ### 2. Escolha o método
 
 O cartão “Escolher método” separa leitura e escrita em dois grupos, e cada botão traz a assinatura completa, como `balanceOf(address)` e `transfer(address,uint256)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-methods.png" alt=""><figcaption><p>Métodos de leitura e de escrita em dois grupos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-methods.png" alt=""><figcaption><p>Métodos de leitura e de escrita em dois grupos</p></figcaption></figure>
 
 ### 3. Preencha os parâmetros e leia
 
 Depois de escolher um método de leitura, preencha os parâmetros conforme os campos (arrays separados por vírgula) e clique em `Ler`. O resultado aparece no cartão “Resultado da execução”: `Total de 1 chamada: 1 sucesso · 0 falhas`, e abaixo qual chamada, o status e o valor retornado.
 
-<figure><img src="../../.gitbook/assets/tool-call-read.png" alt=""><figcaption><p>Depois de ler balanceOf, a página devolve o valor uint256 bruto</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-read.png" alt=""><figcaption><p>Depois de ler balanceOf, a página devolve o valor uint256 bruto</p></figcaption></figure>
 
 O valor retornado é o dado bruto on-chain, sem conversão de decimais: para o saldo de um ERC-20, divida você mesmo por `10^decimals` — no exemplo, o número dividido por 10^18 é a quantidade de tokens.
 
@@ -38,7 +38,7 @@ O valor retornado é o dado bruto on-chain, sem conversão de decimais: para o s
 
 Ao escolher um método de escrita, aparece o cartão “Modo de chamada”: `Número de chamadas` com 1 é uma chamada única, até o máximo de 50; `Intervalo entre rodadas (ms)` com 0 começa a próxima assim que a anterior termina, e o máximo é 60.000 ms. A assinatura é uma das duas: `Carteira conectada (confirma cada transação)` ou `Chave privada local (sem confirmação a cada uma)`.
 
-<figure><img src="../../.gitbook/assets/tool-call-loop.png" alt=""><figcaption><p>Métodos de escrita aceitam repetições, intervalo e forma de assinatura</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-call-loop.png" alt=""><figcaption><p>Métodos de escrita aceitam repetições, intervalo e forma de assinatura</p></figcaption></figure>
 
 Antes de gravar, clique em `Chamada estática (sem gas)` para rodar uma vez e receber o valor de retorno ou o motivo exato da falha; confirmando, use `Enviar transação` ou `Repetir transação N vezes`. Clicar em `Parar` no meio do loop afeta só as rodadas seguintes: transações já enviadas não voltam atrás.
 

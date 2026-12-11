@@ -1,5 +1,4 @@
 ---
-icon: key
 ---
 
 # Registra ApiKey

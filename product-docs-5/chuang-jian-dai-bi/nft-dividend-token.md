@@ -22,15 +22,15 @@ O contrato de NFT precisa ser uma coleção emitida pela plataforma e não queim
 
 Abra a [página de criação](https://www.gtokentool.com/tokenfactory?chainId=56), escolha a rede no menu do topo, clique em “Conectar carteira” no canto superior direito e selecione **Injected** (carteira de extensão do navegador, como a MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha dividendos NFT + LP e preencha os dados básicos
 
 Em “Escolher o tipo de token”, clique em **Dividendos NFT + LP** e preencha nome, símbolo, decimais, oferta total e o endereço da carteira de marketing.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>Escolha dividendos NFT + LP e preencha os dados básicos</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>Escolha dividendos NFT + LP e preencha os dados básicos</p></figcaption></figure>
 
 ### 3. Informe o NFT, o par e a configuração dos dividendos
 
@@ -41,13 +41,13 @@ Preencha na ordem:
 * **Valor mínimo de liquidez**: a quantidade da moeda do par que realmente vai para o Pair; operações abaixo desse valor são revertidas.
 * **Exchange / rota, moeda do pool e moeda de dividendos**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>Informe o contrato de NFT, o valor dos dividendos e o par</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>Informe o contrato de NFT, o valor dos dividendos e o par</p></figcaption></figure>
 
 ### 4. Confira a taxa e implante
 
 Confirme se a taxa de serviço de implantação é de **0.05 BNB**; a taxa de rede da carteira é cobrada à parte. Clique em “Criar token”, confira rede, taxa da plataforma e Gas na carteira e aguarde a confirmação.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
 
 ### 5. Depois da implantação
 

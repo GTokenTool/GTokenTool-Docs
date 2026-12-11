@@ -2,7 +2,6 @@
 description: >-
   Integra l’API Bundle Binance/BSC di GTokenTool—simile a Jito su Solana,
   anti-MEV con tip, 0.001 BNB per hash.
-icon: book
 ---
 
 # Guida all’integrazione del Bundle Binance

@@ -1,5 +1,4 @@
 ---
-icon: files
 ---
 
 # Orca — creare / rimuovere liquidità

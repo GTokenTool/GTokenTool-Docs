@@ -26,15 +26,15 @@ description: "블랙홀 배당 토큰: 거래세 일부 소각·일부는 소각
 
 발행 페이지 [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56)을 열고 상단 네트워크 메뉴에서 네트워크를 선택합니다. 오른쪽 위의 '지갑 연결'을 누르고 **Injected**(MetaMask 같은 브라우저 확장 지갑)를 선택합니다.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. 블랙홀 배당 선택 및 기본 정보 입력
 
 '토큰 유형 선택'에서 **블랙홀 배당**을 누르고 토큰 이름, 심볼, 소수점, 총 발행량, 마케팅 지갑 주소를 입력합니다.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>블랙홀 배당 선택 및 기본 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>블랙홀 배당 선택 및 기본 정보 입력</p></figcaption></figure>
 
 ### 3. 거래 쌍과 배당 입력
 
@@ -50,13 +50,13 @@ description: "블랙홀 배당 토큰: 거래세 일부 소각·일부는 소각
 * **이체 수수료**: 지갑 간 이체에도 세금을 부과합니다(기본은 DEX 매매에만 부과).
 * **추천 리워드**: 사용자가 본 토큰 1개를 보내 상위를 등록하면 단계별로 리워드를 지급합니다.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>거래 쌍과 배당 코인 선택, 기능 옵션은 필요할 때 켜기</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>거래 쌍과 배당 코인 선택, 기능 옵션은 필요할 때 켜기</p></figcaption></figure>
 
 ### 4. 요금 확인 후 배포
 
 페이지 아래 '배포' 영역에서 플랫폼 배포 서비스 요금이 **0.01 BNB**인지 확인합니다. 지갑 네트워크 수수료는 별도입니다. '토큰 생성'을 누르고 지갑에서 네트워크, 플랫폼 요금, Gas를 확인해 거래를 승인한 뒤 온체인 반영을 기다립니다.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
 
 ### 5. 배포 완료 후
 

@@ -1,5 +1,4 @@
 ---
-icon: shuffle
 ---
 
 # Trasferimento SOL via relay

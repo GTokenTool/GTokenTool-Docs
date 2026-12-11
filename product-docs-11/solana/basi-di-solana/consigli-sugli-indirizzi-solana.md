@@ -1,5 +1,4 @@
 ---
-icon: circle-info
 ---
 
 # Consigli sugli indirizzi Solana

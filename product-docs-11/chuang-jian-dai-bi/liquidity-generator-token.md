@@ -26,15 +26,15 @@ Le aliquote di acquisto e di vendita si impostano separatamente; la parte che ri
 
 Apri la pagina di creazione [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), scegli la rete dal menu in alto, clicca "Connetti portafoglio" in alto a destra e scegli **Injected** (portafoglio come estensione del browser, MetaMask per esempio).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli il ritorno marketing e compila i dati di base
 
 In "Scegli il tipo di token" clicca **Token con ritorno marketing**, poi compila nome, simbolo, decimali, offerta totale e indirizzo del portafoglio marketing.
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>Scegli il ritorno marketing e compila i dati di base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>Scegli il ritorno marketing e compila i dati di base</p></figcaption></figure>
 
 ### 3. Compila la coppia di scambio e le opzioni funzioni
 
@@ -42,13 +42,13 @@ In "Coppia di scambio e dividendi" scegli exchange/router e token base, per esem
 
 Le "Opzioni funzioni" si aprono solo se servono: apertura del trading, commissioni di acquisto e vendita (quote marketing / ritorno / burn), anti-bot, aumento dei possessori, limite di acquisto, commissione sui trasferimenti, bonus referral. Se non apri "Commissioni di acquisto e vendita" non si applica nessuna imposta sugli scambi e anche le altre opzioni, limite di acquisto compreso, restano inattive.
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>Scegli la coppia di scambio e configura commissioni e funzioni se ti servono</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>Scegli la coppia di scambio e configura commissioni e funzioni se ti servono</p></figcaption></figure>
 
 ### 4. Controlla i costi e fai il deploy
 
 Verifica che la commissione di servizio per questo deploy sia **0.05 BNB**: le commissioni di rete del portafoglio sono a parte. Clicca "Crea token", controlla nel portafoglio rete, commissione della piattaforma e gas, poi conferma e aspetta che la transazione vada on-chain.
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
 
 ### 5. Dopo il deploy
 

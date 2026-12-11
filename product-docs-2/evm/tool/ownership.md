@@ -18,7 +18,7 @@ Công cụ quyền sở hữu đọc `owner()` của hợp đồng, đưa chủ 
 
 Trong thẻ 「Hợp đồng token」điền địa chỉ token, nhấp `Đọc chủ sở hữu`. Bên dưới hiển thị tên, ký hiệu, độ chính xác tự khai on-chain để xác nhận không chép nhầm; dòng dưới hiển thị `Chủ sở hữu hiện tại: 0x…`. Nếu hợp đồng không có `owner()` trang báo đọc thất bại.
 
-<figure><img src="../../.gitbook/assets/tool-own-read.png" alt=""><figcaption><p>Đọc owner(), bên dưới hiển thị thông tin token và chủ sở hữu hiện tại</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-read.png" alt=""><figcaption><p>Đọc owner(), bên dưới hiển thị thông tin token và chủ sở hữu hiện tại</p></figcaption></figure>
 
 Khi ví hiện tại không phải chủ sở hữu, dưới thẻ báo 「Ví hiện tại 0x… không phải chủ sở hữu hợp đồng (0x…), hãy chuyển sang ví sở hữu rồi thao tác」, hai nút thao tác giữ xám.
 
@@ -26,13 +26,13 @@ Khi ví hiện tại không phải chủ sở hữu, dưới thẻ báo 「Ví h
 
 Trong thẻ 「Chuyển quyền sở hữu」điền địa chỉ chủ mới, nhấp `Chuyển quyền sở hữu`, xác nhận trong ví. Trạng thái đi từ mô phỏng, chờ ký đến đã xác nhận. Ảnh minh họa kết nối không phải chủ hợp đồng nên nút xám; đổi sang ví chủ mới bấm được.
 
-<figure><img src="../../.gitbook/assets/tool-own-transfer.png" alt=""><figcaption><p>Điền địa chỉ chủ mới rồi gửi chuyển</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-transfer.png" alt=""><figcaption><p>Điền địa chỉ chủ mới rồi gửi chuyển</p></figcaption></figure>
 
 ### 3. Từ bỏ quyền sở hữu
 
 Thẻ 「Từ bỏ quyền sở hữu」nêu hậu quả trước: xác nhận ví marketing và chia thưởng đã nhận; phí chỉ tự đổi khi tích đến 「ngưỡng thiết lập」, khối lượng giao dịch thấp, thanh khoản nhỏ hoặc đốt quá nhiều có thể lâu không đạt, từ bỏ rồi không hạ ngưỡng được nữa. Chọn `Tôi hiểu từ bỏ quyền sở hữu là không thể hoàn tác`, rồi nhấp nút đỏ `Từ bỏ quyền sở hữu` (cũng chỉ ví chủ bấm được).
 
-<figure><img src="../../.gitbook/assets/tool-own-renounce.png" alt=""><figcaption><p>Chọn xác nhận mới gửi được lệnh từ bỏ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-own-renounce.png" alt=""><figcaption><p>Chọn xác nhận mới gửi được lệnh từ bỏ</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

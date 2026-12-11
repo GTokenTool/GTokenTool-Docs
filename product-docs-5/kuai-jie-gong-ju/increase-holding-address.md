@@ -19,19 +19,19 @@ A **ferramenta de aumento de holders em lote do GTokenTool** foi feita para melh
 
 Abra o [aumento de holders](https://gtokentool.com/increaseAddr?chainId=56), conecte a carteira e confirme a rede.
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Informe o token e as quantidades
 
 Preencha o endereço do token, a quantidade por endereço e quantos endereços gerar; uma transação atende até 200 endereços, e acima disso o envio é dividido em lotes automaticamente.
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>Informe o token, a quantidade por endereço e o total de endereços</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>Informe o token, a quantidade por endereço e o total de endereços</p></figcaption></figure>
 
 ### 3. Confira a taxa e envie
 
 A taxa é cobrada por lote. Confira, clique em enviar e confirme na carteira.
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>Confira a taxa de serviço e envie</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>Confira a taxa de serviço e envie</p></figcaption></figure>
 
 ## Resultado e cuidados
 

@@ -25,7 +25,7 @@ Bên trái 「Địa chỉ gửi (khóa riêng)」mỗi dòng một khóa, bên 
 
 Rời ô nhập sẽ tự loại trùng, bên dưới hiển thị 「Ví gửi: N / Địa chỉ nhận: N」; hai số bằng nhau mới sang bước tiếp.
 
-<figure><img src="../.gitbook/assets/mm-step1-pairs.png" alt=""><figcaption><p>Điền khóa riêng và địa chỉ nhận theo dòng rồi nhấp 「Tiếp theo」(khóa riêng trong ảnh đã che)</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step1-pairs.png" alt=""><figcaption><p>Điền khóa riêng và địa chỉ nhận theo dòng rồi nhấp 「Tiếp theo」(khóa riêng trong ảnh đã che)</p></figcaption></figure>
 
 ### 2. Chọn chế độ số tiền và khoảng cách gửi
 
@@ -36,7 +36,7 @@ Nhấp 「Tiếp theo」vào trang 「Xác nhận」. Bốn số ở đầu cho 
 
 Bảng liệt kê từng cặp 「Ví gửi / số dư / địa chỉ nhận / số lượng」; cặp không đủ chuyển, phí dịch vụ và Gas sẽ đánh đỏ số lượng, bên dưới ghi lý do; nhấp biểu tượng làm mới cạnh 「Số dư」để đọc lại.
 
-<figure><img src="../.gitbook/assets/mm-step2-confirm.png" alt=""><figcaption><p>Trang xác nhận: chế độ số tiền, khoảng cách gửi và bảng kiểm tra từng cặp</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-step2-confirm.png" alt=""><figcaption><p>Trang xác nhận: chế độ số tiền, khoảng cách gửi và bảng kiểm tra từng cặp</p></figcaption></figure>
 
 ### 3. Kiểm tra phí dịch vụ rồi gửi
 
@@ -44,7 +44,7 @@ Cuối trang ghi phí dịch vụ chuỗi hiện tại, ví dụ trên BNB Chain
 
 Khi gửi, khóa riêng ví nguồn ký cục bộ rồi phát trực tiếp, không cần bấm xác nhận từng lệnh trong ví trình duyệt. Giữa chừng có thể nhấp 「Dừng」, chỉ dừng các cặp sau; cặp thất bại có thể thử lại riêng, kết quả xuất CSV để đối soát.
 
-<figure><img src="../.gitbook/assets/mm-fee.png" alt=""><figcaption><p>Phí dịch vụ mỗi cặp ghi cuối trang, kiểm tra lại trước khi gửi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mm-fee.png" alt=""><figcaption><p>Phí dịch vụ mỗi cặp ghi cuối trang, kiểm tra lại trước khi gửi</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

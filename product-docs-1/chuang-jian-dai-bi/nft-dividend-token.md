@@ -22,15 +22,15 @@ NFT 컨트랙트는 플랫폼이 발행한 소각 불가 컬렉션만 사용할 
 
 발행 페이지 [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56)을 열고 상단 네트워크 메뉴에서 네트워크를 선택합니다. 오른쪽 위의 '지갑 연결'을 누르고 **Injected**(MetaMask 같은 브라우저 확장 지갑)를 선택합니다.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>상단 네트워크 메뉴에서 네트워크 선택</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>지갑 연결 시 Injected 선택</p></figcaption></figure>
 
 ### 2. NFT 배당 + LP 배당 선택 및 기본 정보 입력
 
 '토큰 유형 선택'에서 **NFT 배당 + LP 배당**을 누르고 토큰 이름, 심볼, 소수점, 총 발행량, 마케팅 지갑 주소를 입력합니다.
 
-<figure><img src="../.gitbook/assets/nft-form1-2026-12.png" alt=""><figcaption><p>NFT 배당 + LP 배당 선택 및 기본 정보 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form1-2026-12.png" alt=""><figcaption><p>NFT 배당 + LP 배당 선택 및 기본 정보 입력</p></figcaption></figure>
 
 ### 3. NFT, 거래 쌍, 배당 설정 입력
 
@@ -41,13 +41,13 @@ NFT 컨트랙트는 플랫폼이 발행한 소각 불가 컬렉션만 사용할 
 * **최소 풀 추가 금액**: 거래 쌍 코인이 실제로 Pair에 전입되는 수량으로 입력하며, 이 금액 미만의 풀 추가 거래는 롤백됩니다.
 * **거래소/라우터, 기본 풀 코인, 배당 코인**.
 
-<figure><img src="../.gitbook/assets/nft-form2-2026-12.png" alt=""><figcaption><p>NFT 컨트랙트, 배당 금액, 거래 쌍 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-form2-2026-12.png" alt=""><figcaption><p>NFT 컨트랙트, 배당 금액, 거래 쌍 입력</p></figcaption></figure>
 
 ### 4. 요금 확인 후 배포
 
 '이번 플랫폼 배포 서비스 요금'이 **0.05 BNB**인지 확인합니다. 지갑 네트워크 수수료는 별도입니다. '토큰 생성'을 누르고 지갑에서 네트워크, 플랫폼 요금, Gas를 확인해 거래를 승인한 뒤 온체인 반영을 기다립니다.
 
-<figure><img src="../.gitbook/assets/nft-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-nft-fee-2026-12.png" alt=""><figcaption><p>플랫폼 요금 확인 후 '토큰 생성' 클릭</p></figcaption></figure>
 
 ### 5. 배포 완료 후
 

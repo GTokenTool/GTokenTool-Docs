@@ -18,7 +18,7 @@ description: テキストや 16 進数データをトランザクションの ca
 
 「インスクリプションデータ」カードの右上で `テキストモード` / `16 進数` を切り替えます。`インスクリプションテンプレート` では「汎用テキスト · Raw」「BSC-20 Mint テンプレート」「カスタム JSON」を選べ、`テンプレートを適用` をクリックすると内容欄に入るので、必要に応じて編集します。入力欄の下にはバイト数がリアルタイムで表示されます（例：`59 bytes · 1 件あたり上限 64 KB`）。
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>テンプレートを適用するか手入力し、下にバイト数を表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>テンプレートを適用するか手入力し、下にバイト数を表示</p></figcaption></figure>
 
 ページは UTF-8 のまま符号化し、JSON の順序を変えたり文字を自動で補ったりしません。入力した内容がそのままオンチェーンに載ります。
 
@@ -26,7 +26,7 @@ description: テキストや 16 進数データをトランザクションの ca
 
 右側の「トランザクションプレビュー」に、署名前の重要情報が並びます：送信ウォレット、受信アドレス（現在のウォレット自身）、添付金額 `0 BNB`、ウォレット残高、推定ガス代とガス使用量、そして最終的な Calldata と内容ハッシュです。
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>署名前に最終 calldata と推定ガス代を確認</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>署名前に最終 calldata と推定ガス代を確認</p></figcaption></figure>
 
 Calldata 右上の `コピー` で控えを保存できます。内容ハッシュは、別の場所で確認したデータと一致している必要があります。
 
@@ -34,13 +34,13 @@ Calldata 右上の `コピー` で控えを保存できます。内容ハッシ�
 
 「詳細設定」では `Gas Price（Gwei）`（空欄なら自動）、`Gas Limit`（空欄なら自動見積もり）、`実行回数`（ウォレットごとに 1〜50 回）、最小／最大遅延（秒）を設定できます。一括モードでは `同時実行ウォレット数`（1〜5、既定は 1 で順次実行）も選べます。
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>詳細設定：ガス代、実行回数、遅延、同時実行数</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>詳細設定：ガス代、実行回数、遅延、同時実行数</p></figcaption></figure>
 
 ### 4. 確認して刻印する
 
 `確認して刻印` を押すと「インスクリプショントランザクションの確認」ダイアログが開き、ウォレット、チェーン、受信アドレス、添付金額、データサイズ、書き込むデータ全体が表示されます。問題がなければ `署名して送信` を押し、ウォレットで確認します。
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>確認ダイアログにウォレット、チェーン、データサイズ、内容全体が並ぶ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>確認ダイアログにウォレット、チェーン、データサイズ、内容全体が並ぶ</p></figcaption></figure>
 
 ## 結果と注意点
 

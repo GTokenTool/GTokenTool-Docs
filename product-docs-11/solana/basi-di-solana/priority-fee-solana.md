@@ -1,5 +1,4 @@
 ---
-icon: gauge
 ---
 
 # Priority fee Solana

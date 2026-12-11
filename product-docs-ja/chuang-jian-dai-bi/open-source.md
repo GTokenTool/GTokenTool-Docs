@@ -14,7 +14,7 @@ description: G TOKEN 公式サイト：https://www.gtokentool.com
 
 {% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
 
-<div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
+<div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Core チェーンにアクセスしてコードを検証・オープンソース化します。
 

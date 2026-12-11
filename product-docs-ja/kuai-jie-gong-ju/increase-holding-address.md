@@ -19,19 +19,19 @@ description: 新しいアドレスを生成して少額のトークンを配布�
 
 [保有アドレスの追加](https://gtokentool.com/increaseAddr?chainId=56) を開き、ウォレットを接続してネットワークを確認します。
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. トークンと数量を入力
 
 トークンアドレス、各アドレスへの配布数量、生成するアドレス数を入力します。1 回最大 200 アドレスで、超えると自動で分割されます。
 
-<figure><img src="../.gitbook/assets/batch2-inc-params.png" alt=""><figcaption><p>トークン、アドレスごとの数量、アドレス総数を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-params.png" alt=""><figcaption><p>トークン、アドレスごとの数量、アドレス総数を入力</p></figcaption></figure>
 
 ### 3. サービス料を確認して送信
 
 サービス料はバッチ単位で徴収されます。確認して送信をクリックし、ウォレットで確認します。
 
-<figure><img src="../.gitbook/assets/batch2-inc-submit.png" alt=""><figcaption><p>サービス料を確認して送信</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-batch2-inc-submit.png" alt=""><figcaption><p>サービス料を確認して送信</p></figcaption></figure>
 
 ## 結果と注意点
 

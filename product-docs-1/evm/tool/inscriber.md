@@ -18,7 +18,7 @@ description: 텍스트나 16진수 데이터를 거래 calldata에 기록. 단�
 
 '인스크립션 데이터' 카드 오른쪽 위에서 `텍스트 모드` / `16진수`를 전환하고 `인스크립션 템플릿`에서 '일반 텍스트 · Raw', 'BSC-20 Mint 템플릿', '사용자 정의 JSON'을 선택할 수 있습니다. `템플릿 채우기`를 누르면 내용 상자에 기록되고 필요에 따라 수정합니다. 입력란 아래에 `59 bytes · 건당 최대 64 KB`처럼 바이트 수가 실시간 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/tool-ins-data.png" alt=""><figcaption><p>템플릿 채우기 또는 직접 작성, 아래에 바이트 수 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-data.png" alt=""><figcaption><p>템플릿 채우기 또는 직접 작성, 아래에 바이트 수 표시</p></figcaption></figure>
 
 페이지는 UTF-8로 그대로 인코딩하며 JSON 순서를 바꾸거나 문자를 자동 보충하지 않습니다. 내용이 어떤 모습이든 그대로 온체인에 기록됩니다.
 
@@ -26,7 +26,7 @@ description: 텍스트나 16진수 데이터를 거래 calldata에 기록. 단�
 
 오른쪽 '거래 미리보기'에는 서명 전의 모든 핵심 정보가 나열됩니다: 발신 지갑, 수취 주소(현재 지갑 자신), 첨부 금액 `0 BNB`, 지갑 잔액, 예상 Gas와 Gas 사용량, 최종 Calldata와 내용 해시.
 
-<figure><img src="../../.gitbook/assets/tool-ins-preview.png" alt=""><figcaption><p>서명 전 최종 calldata와 예상 Gas 확인</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-preview.png" alt=""><figcaption><p>서명 전 최종 calldata와 예상 Gas 확인</p></figcaption></figure>
 
 Calldata 오른쪽 위의 `복사`를 눌러 사본을 남길 수 있으며, 내용 해시는 다른 곳에서 확인한 데이터와 일치해야 합니다.
 
@@ -34,13 +34,13 @@ Calldata 오른쪽 위의 `복사`를 눌러 사본을 남길 수 있으며, 내
 
 '고급 설정'에서 `Gas Price(Gwei)`(비우면 자동), `Gas Limit`(비우면 자동 추정), `실행 횟수`(지갑당 1~50회), 최소/최대 지연(초)을 입력할 수 있습니다. 일괄 모드에서는 `동시 지갑 수`(1~5, 기본 1은 순차 실행)도 선택할 수 있습니다.
 
-<figure><img src="../../.gitbook/assets/tool-ins-advanced.png" alt=""><figcaption><p>고급 설정: Gas, 실행 횟수, 지연, 동시 처리</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-advanced.png" alt=""><figcaption><p>고급 설정: Gas, 실행 횟수, 지연, 동시 처리</p></figcaption></figure>
 
 ### 4. 확인 후 인스크립션
 
 `확인 후 인스크립션`을 누르면 '인스크립션 거래 확인' 창이 열립니다. 지갑, 체인, 수취 주소, 첨부 금액, 데이터 크기, 기록할 전체 데이터가 모두 표시됩니다. 확인 후 `서명 및 전송`을 눌러 지갑에서 승인합니다.
 
-<figure><img src="../../.gitbook/assets/tool-ins-confirm.png" alt=""><figcaption><p>확인 창에 지갑, 체인, 데이터 크기, 전체 내용 표시</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-ins-confirm.png" alt=""><figcaption><p>확인 창에 지갑, 체인, 데이터 크기, 전체 내용 표시</p></figcaption></figure>
 
 ## 결과와 주의사항
 

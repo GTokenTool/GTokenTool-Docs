@@ -18,25 +18,25 @@ description: "Snapshot rapidi degli holder di un token: dati di riferimento per 
 
 Apri [Snapshot del token](https://gtokentool.com/tool/snapshot?chainId=56), connetti il portafoglio e inserisci l'indirizzo del contratto del token; se vuoi lo snapshot a un blocco storico, inserisci anche il numero di blocco.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Inserisci l'indirizzo del token, il blocco è facoltativo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Inserisci l'indirizzo del token, il blocco è facoltativo</p></figcaption></figure>
 
 ### 2. Clicca "Cerca"
 
 La ricerca legge indirizzi degli holder e saldi: i risultati compaiono nella lista sotto.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Risultati: indirizzi degli holder e saldi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Risultati: indirizzi degli holder e saldi</p></figcaption></figure>
 
 ### 3. Filtra la lista
 
 Filtra per quantità posseduta, indirizzo e altri criteri, togliendo gli indirizzi che non ti servono.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Filtra la lista degli holder</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Filtra la lista degli holder</p></figcaption></figure>
 
 ### 4. Fai subito lo snapshot ed esporta
 
 Controllata la lista, clicca "Snapshot ora": puoi esportare la tabella per airdrop o dividendi successivi.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Snapshot immediato ed esportazione della lista</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Snapshot immediato ed esportazione della lista</p></figcaption></figure>
 
 ## Risultati e cose da sapere
 

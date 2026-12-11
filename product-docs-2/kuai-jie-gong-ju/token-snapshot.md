@@ -18,25 +18,25 @@ description: "Nhanh chóng lọc snapshot người nắm giữ token, tham khả
 
 Mở [Snapshot token](https://gtokentool.com/tool/snapshot?chainId=56), kết nối ví, điền địa chỉ hợp đồng token cần snapshot; cần snapshot theo khối lịch sử thì điền số khối.
 
-<figure><img src="../.gitbook/assets/batch2-snap-token.png" alt=""><figcaption><p>Điền địa chỉ token, số khối không bắt buộc</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Điền địa chỉ token, số khối không bắt buộc</p></figcaption></figure>
 
 ### 2. Nhấp 「Tra cứu」
 
 Tra cứu đọc địa chỉ nắm giữ và số dư, kết quả hiển thị trong danh sách bên dưới.
 
-<figure><img src="../.gitbook/assets/batch2-snap-result.png" alt=""><figcaption><p>Kết quả: địa chỉ nắm giữ và số dư</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-result.png" alt=""><figcaption><p>Kết quả: địa chỉ nắm giữ và số dư</p></figcaption></figure>
 
 ### 3. Lọc danh sách
 
 Lọc theo số lượng nắm giữ, địa chỉ… để bỏ các địa chỉ không cần.
 
-<figure><img src="../.gitbook/assets/batch2-snap-table.png" alt=""><figcaption><p>Lọc danh sách người nắm giữ</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-table.png" alt=""><figcaption><p>Lọc danh sách người nắm giữ</p></figcaption></figure>
 
 ### 4. Snapshot ngay và xuất
 
 Xác nhận danh sách rồi nhấp 「Snapshot ngay」, xuất được bảng để airdrop hoặc chia thưởng sau này.
 
-<figure><img src="../.gitbook/assets/batch2-snap-bottom.png" alt=""><figcaption><p>Snapshot ngay và xuất danh sách</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Snapshot ngay và xuất danh sách</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

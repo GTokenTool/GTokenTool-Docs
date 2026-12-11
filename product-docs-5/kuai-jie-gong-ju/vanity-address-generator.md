@@ -18,13 +18,13 @@ Aviso: instale antes a extensão da MetaMask. Tutorial: [https://docs.gtokentool
 
 Abra a [ferramenta de endereço vanity de contrato](https://gtokentool.com/tool/vanity?chainId=56), conecte a carteira e confirme a rede.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>Depois de conectar a carteira, você entra na ferramenta de vanity de contrato</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>Depois de conectar a carteira, você entra na ferramenta de vanity de contrato</p></figcaption></figure>
 
 ### 2. Defina prefixo e sufixo e varra
 
 Informe o prefixo ou sufixo desejado para o endereço e clique em iniciar a varredura; o cálculo é local e não tem custo.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Copie o Bytecode e faça o deploy
 

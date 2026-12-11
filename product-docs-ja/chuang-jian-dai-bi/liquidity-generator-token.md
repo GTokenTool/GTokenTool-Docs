@@ -26,15 +26,15 @@ description: マーケティング還流トークン：取引税が自動でマ�
 
 発行ページ [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56) を開き、上部のネットワークメニューでネットワークを選択。右上の「ウォレットを接続」をクリックし、**Injected**（MetaMask などのブラウザ拡張ウォレット）を選びます。
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>上部のネットワークメニューで選択</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>ウォレット接続では Injected を選択</p></figcaption></figure>
 
 ### 2. マーケティング還流トークンを選んで基本情報を入力
 
 「トークンタイプを選択」で **マーケティング還流トークン** をクリックし、トークン名、シンボル、精度、発行総量、マーケティングウォレットアドレスを入力します。
 
-<figure><img src="../.gitbook/assets/marketing-form1-2026-12.png" alt=""><figcaption><p>マーケティング還流トークンを選んで基本情報を入力</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form1-2026-12.png" alt=""><figcaption><p>マーケティング還流トークンを選んで基本情報を入力</p></figcaption></figure>
 
 ### 3. 取引ペアと機能オプションを設定
 
@@ -42,13 +42,13 @@ description: マーケティング還流トークン：取引税が自動でマ�
 
 「機能オプション」は必要に応じてオンにします：取引開始設定、売買手数料設定（マーケティング／還流／バーンの比率）、ボット対策、保有アドレス数の追加、購入制限、送金手数料、紹介リベート。売買手数料設定をオンにしない場合は売買税がかからず、購入制限などのオプションも反映されません。
 
-<figure><img src="../.gitbook/assets/marketing-form2-2026-12.png" alt=""><figcaption><p>取引ペアを選び、手数料と機能を必要に応じて設定</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-form2-2026-12.png" alt=""><figcaption><p>取引ペアを選び、手数料と機能を必要に応じて設定</p></figcaption></figure>
 
 ### 4. 料金を確認してデプロイ
 
 「今回のプラットフォームデプロイサービス料金」が **0.05 BNB** であること、ネットワークの手数料が別途かかることを確認します。「トークンを作成」をクリックし、ウォレットでネットワーク、プラットフォーム料金、ガス代を確認して承認し、オンチェーン完了を待ちます。
 
-<figure><img src="../.gitbook/assets/marketing-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-marketing-fee-2026-12.png" alt=""><figcaption><p>プラットフォーム料金を確認して「トークンを作成」</p></figcaption></figure>
 
 ### 5. デプロイ完了後
 

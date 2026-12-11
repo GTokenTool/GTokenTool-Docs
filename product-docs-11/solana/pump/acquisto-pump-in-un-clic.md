@@ -1,5 +1,4 @@
 ---
-icon: inbox
 ---
 
 # Acquisto Pump in un clic

@@ -1,5 +1,4 @@
 ---
-icon: circle-minus
 ---
 
 # Bruciare un pool di liquidità

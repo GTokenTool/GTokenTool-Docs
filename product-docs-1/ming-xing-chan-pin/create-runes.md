@@ -25,15 +25,15 @@ GTokenTool의 신규 발행 도구는 이 과정을 하나의 양식으로 만�
 
 [https://www.gtokentool.com/createInscription?chainId=56](https://www.gtokentool.com/createInscription?chainId=56)을 열고 오른쪽 위에서 지갑을 연결합니다. 페이지 상단의 네트워크가 이번 배포에 사용할 체인이며 전환하면 서비스 요금과 사용 가능 기능도 바뀝니다.
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>신규 발행 파라미터 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>신규 발행 파라미터 입력</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>Binance AI 전용 선택</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>Binance AI 전용 선택</p></figcaption></figure>
 
 ### 2. 신규 발행 파라미터 입력
 
-<figure><img src="../.gitbook/assets/mx-runes-form.png" alt=""><figcaption><p>토큰 주소, 단가, 1인당 수량, 수취 주소 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-form.png" alt=""><figcaption><p>토큰 주소, 단가, 1인당 수량, 수취 주소 입력</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-ai.png" alt=""><figcaption><p>일반 신규 발행 또는 Binance AI 전용</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-ai.png" alt=""><figcaption><p>일반 신규 발행 또는 Binance AI 전용</p></figcaption></figure>
 
 BNB Chain 기준으로 입력합니다.
 
@@ -49,7 +49,7 @@ BNB Chain 기준으로 입력합니다.
 * **총 민팅 수량(건)**: 전체 민팅 가능 건수.
 * **주소당 민팅 상한(건)**: 한 주소가 민팅할 수 있는 최대 건수로 한 주소가 전부 가져가는 것을 방지합니다.
 
-<figure><img src="../.gitbook/assets/mx-runes-advanced.png" alt=""><figcaption><p>총량과 주소당 상한 설정</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-advanced.png" alt=""><figcaption><p>총량과 주소당 상한 설정</p></figcaption></figure>
 
 ### 4. 요금 확인 후 생성
 
@@ -61,7 +61,7 @@ BNB Chain 기준으로 입력합니다.
 
 확인 후 `생성 확인`을 누르고 지갑에서 배포 요금과 Gas를 지불합니다. 배포 성공 후 신규 발행은 즉시 민팅을 받습니다.
 
-<figure><img src="../.gitbook/assets/mx2-runes-submit.png" alt=""><figcaption><p>배포 요금 확인 후 제출, 지갑에서 승인</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-runes-submit.png" alt=""><figcaption><p>배포 요금 확인 후 제출, 지갑에서 승인</p></figcaption></figure>
 
 ## 결과와 주의사항
 
@@ -69,11 +69,11 @@ BNB Chain 기준으로 입력합니다.
 * [내 신규 발행](https://www.gtokentool.com/createInscription/list?chainId=56)에서 판매 진행 상황을 보고 언제든 `민팅 중지` 또는 `민팅 시작`을 할 수 있습니다. 중지 후 새 민팅은 받지 않으며 이미 발행된 토큰은 영향받지 않습니다.
 * 모든 프로젝트는 [신규 발행 목록](https://www.gtokentool.com/fwlist)에 나타나며 사용자가 토큰 주소로 검색할 수 있습니다.
 
-<figure><img src="../.gitbook/assets/mx-runes-mine.png" alt=""><figcaption><p>'내 신규 발행'에서 민팅 상태 관리</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>'내 신규 발행'에서 민팅 상태 관리</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-list.png" alt=""><figcaption><p>신규 발행 목록</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>신규 발행 목록</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-runes-detail.png" alt=""><figcaption><p>사용자가 보는 신규 발행 상세 페이지</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-detail.png" alt=""><figcaption><p>사용자가 보는 신규 발행 상세 페이지</p></figcaption></figure>
 
 ## 자주 묻는 질문
 

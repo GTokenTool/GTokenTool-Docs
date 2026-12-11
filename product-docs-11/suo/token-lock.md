@@ -28,9 +28,9 @@ La pagina mostra l'indirizzo del contratto di lock della rete selezionata: cambi
 
 Apri [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), connetti il portafoglio e scegli la rete.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Compila i parametri del blocco token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Compila i parametri del blocco token</p></figcaption></figure>
 
 ### 2. Compila i dati del blocco
 
@@ -39,13 +39,13 @@ Apri [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Data di sblocco**: deve essere nel futuro, i token si sbloccano solo alla scadenza.
 * **Nome del blocco**: finisce nel contratto, puoi lasciarlo vuoto; per esempio "Blocco del team", massimo 200 caratteri.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Inserisci indirizzo del token, quantità, data di sblocco e nome del blocco</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Inserisci indirizzo del token, quantità, data di sblocco e nome del blocco</p></figcaption></figure>
 
 ### 3. Invia
 
 Al primo blocco devi autorizzare il token al contratto di lock; se l'autorizzazione già copre la quantità, il passaggio viene saltato.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Clicca "Conferma il blocco" e completa autorizzazione e blocco nel portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Clicca "Conferma il blocco" e completa autorizzazione e blocco nel portafoglio</p></figcaption></figure>
 
 Clicca `Conferma il blocco` e completa nel portafoglio le transazioni di autorizzazione e blocco. A operazione riuscita il blocco compare in [I miei blocchi](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -59,7 +59,7 @@ Clicca `Conferma il blocco` e completa nel portafoglio le transazioni di autoriz
 
 Per il dettaglio completo vedi [I miei blocchi: sblocco, proroga e nuovi blocchi](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Dopo la creazione il blocco è visibile in "I miei blocchi"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Dopo la creazione il blocco è visibile in "I miei blocchi"</p></figcaption></figure>
 
 ## Domande frequenti
 

@@ -24,11 +24,11 @@ Khi tạo IDO, bạn đặt thời gian, hạn mức, tỷ giá và thưởng gi
 
 Mở [https://www.gtokentool.com/idov2?chainId=56](https://www.gtokentool.com/idov2?chainId=56), kết nối ví và chọn mạng. Phí triển khai và phí nền tảng đều hiển thị theo mạng hiện tại.
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Điền tham số IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Điền tham số IDO</p></figcaption></figure>
 
 ### 2. Đặt thời gian bắt đầu và kết thúc
 
-<figure><img src="../.gitbook/assets/mx2-ido-1.png" alt=""><figcaption><p>Đặt thời gian bắt đầu và kết thúc mua</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-1.png" alt=""><figcaption><p>Đặt thời gian bắt đầu và kết thúc mua</p></figcaption></figure>
 
 * **Thời gian bắt đầu**: đến giờ này người dùng mới mua được.
 * **Thời gian kết thúc**: phải sau thời gian bắt đầu.
@@ -37,7 +37,7 @@ Sau khi tạo, cả hai mốc thời gian đều sửa được trong bảng đi
 
 ### 3. Chọn coin người dùng thanh toán và tỷ giá quy đổi
 
-<figure><img src="../.gitbook/assets/mx-ido-form.png" alt=""><figcaption><p>Chọn coin thanh toán và tỷ giá quy đổi</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-form.png" alt=""><figcaption><p>Chọn coin thanh toán và tỷ giá quy đổi</p></figcaption></figure>
 
 * **Coin người dùng trả (coin huy động)**: quyết định người dùng lấy gì để mua, có thể chọn BNB hoặc điền địa chỉ ERC-20 bất kỳ. Đây không phải token dự án mà người dùng nhận cuối cùng.
 * **Mua tối thiểu / Mua tối đa**: mức thấp nhất và cao nhất cho một địa chỉ. Để trống nghĩa là không giới hạn.
@@ -53,7 +53,7 @@ Chọn một trong hai cách phát:
 * **Phát ngay bằng coin thanh toán**: thưởng mời trả thẳng bằng coin tham gia cho người mời ngay khi người dùng mua, nhận được luôn.
 * **Phát bằng token dự án**: thưởng quy đổi thành token dự án và phát cùng lúc người dùng nhận phần mình mua. Chọn cách này cần liên kết token dự án và nạp trước trong bảng điều khiển.
 
-<figure><img src="../.gitbook/assets/mx-ido-referral.png" alt=""><figcaption><p>Đặt bậc thang thưởng giới thiệu</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-referral.png" alt=""><figcaption><p>Đặt bậc thang thưởng giới thiệu</p></figcaption></figure>
 
 ### 5. Địa chỉ vanity (tùy chọn)
 
@@ -61,7 +61,7 @@ Trong 「Địa chỉ vanity」 điền một đoạn hậu tố hex, nhấp `B�
 
 ### 6. Chọn mẫu website dự án
 
-<figure><img src="../.gitbook/assets/mx2-ido-2.png" alt=""><figcaption><p>Chọn mẫu website dự án</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-2.png" alt=""><figcaption><p>Chọn mẫu website dự án</p></figcaption></figure>
 
 Khi tạo có thể chọn một bộ mẫu website cho đợt IDO này; sau đó bảng điều khiển mặc định dùng lại bộ đó:
 
@@ -71,7 +71,7 @@ Khi tạo có thể chọn một bộ mẫu website cho đợt IDO này; sau đ�
 * **#4 Tĩnh lặng**: giấy ngà thiền vị, poster toàn khổ kèm thẻ mua bên phải.
 * **#5 Chân trời**: giấy kem, hình mở dần khi cuộn kèm bảng mua bên phải.
 
-<figure><img src="../.gitbook/assets/mx-ido-templates.png" alt=""><figcaption><p>Chọn mẫu website dự án</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-ido-templates.png" alt=""><figcaption><p>Chọn mẫu website dự án</p></figcaption></figure>
 
 ### 7. Kiểm tra phí và tạo
 
@@ -79,7 +79,7 @@ Cuối trang hiển thị phí dịch vụ triển khai và 「phí nền tảng
 
 Tạo thành công, trang cấp cho đợt IDO một tên miền tạm, mở trực tiếp được để xem website dự án.
 
-<figure><img src="../.gitbook/assets/mx2-ido-submit.png" alt=""><figcaption><p>Kiểm tra phí rồi tạo IDO</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx2-ido-submit.png" alt=""><figcaption><p>Kiểm tra phí rồi tạo IDO</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

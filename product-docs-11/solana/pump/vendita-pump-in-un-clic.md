@@ -1,5 +1,4 @@
 ---
-icon: inbox
 ---
 
 # Vendita Pump in un clic

@@ -28,9 +28,9 @@ Abra a [página de criação de token](https://www.gtokentool.com/tokenfactory?c
 
 Clique em “Conectar carteira” no canto superior direito, escolha **Injected** na janela (carteira de extensão do navegador, como a MetaMask) e confirme que a rede da carteira é a mesma da página.
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Escolha a rede no menu do topo</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha o token padrão e preencha as informações
 
@@ -42,7 +42,7 @@ Em “Escolher o tipo de token”, clique em **Token padrão** e preencha os dad
 * **Oferta total**: quanto será cunhado de uma vez para o endereço do proprietário na implantação.
 * **Endereço do proprietário**: por padrão, a carteira conectada; aceita outro endereço.
 
-<figure><img src="../.gitbook/assets/bsc-form-2026-12.png" alt=""><figcaption><p>Preencha as informações do token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-form-2026-12.png" alt=""><figcaption><p>Preencha as informações do token</p></figcaption></figure>
 
 ### 3. Confira a taxa e implante
 
@@ -53,7 +53,7 @@ Role a página até a área “Implantar”:
 
 Clique em “Criar token”, confira rede, taxa da plataforma e Gas na sua carteira e confirme a transação. Aguarde a confirmação on-chain. Se a carteira ainda não estiver conectada, o botão pede a conexão antes.
 
-<figure><img src="../.gitbook/assets/bsc-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Confira a taxa da plataforma e clique em “Criar token”</p></figcaption></figure>
 
 ### 4. Depois da implantação
 

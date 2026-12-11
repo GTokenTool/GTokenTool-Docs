@@ -1,6 +1,5 @@
 ---
 description: Update token information according to requirements
-icon: arrows-rotate
 ---
 
 # Aggiornare i metadati del token Solana

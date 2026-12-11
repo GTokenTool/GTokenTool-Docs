@@ -20,19 +20,19 @@ description: 目標とするリザーブ総量を入力すると、コントラ�
 
 2 つの `目標リザーブ` に入力するのはプールの**最終的な総量**で、今回追加する数量ではありません。入力欄の下の「現在 …」がオンチェーン上の既存リザーブです。入力後に `プールを読み取って差分を計算` をクリックしてください。この操作をもう一度行わないと、下の「計算明細」は新しい目標で更新されません。
 
-<figure><img src="../../.gitbook/assets/tool-fix-form.png" alt=""><figcaption><p>ファクトリーと通貨を選び、目標リザーブの総量を入力</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-form.png" alt=""><figcaption><p>ファクトリーと通貨を選び、目標リザーブの総量を入力</p></figcaption></figure>
 
 ### 2. 計算明細を確認する
 
 「計算明細」で差分が確定します：取引ペアアドレス、現在のリザーブ、目標リザーブ、今回の追加必要量、獲得 LP の見積もり、そして価格（目標比率が現在とほぼ同じなら価格は変わりません）。差分はオンチェーンの `calculateTokenAmount` から取得し、ページ側でも同じ計算を行って照合します。両者が一致しない場合は、ページが先に確認して続行しないよう警告します。
 
-<figure><img src="../../.gitbook/assets/tool-fix-calc.png" alt=""><figcaption><p>現在のリザーブ、目標リザーブ、今回の追加必要量を一覧表示</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-calc.png" alt=""><figcaption><p>現在のリザーブ、目標リザーブ、今回の追加必要量を一覧表示</p></figcaption></figure>
 
 ### 3. 流動性の修復を実行する
 
 「実行」カードには両側の残高が並び、不足している行は赤く示されます。`流動性の修復を実行` を押すと、進捗に沿って順に処理されます：1 ステップ目でトークンを修復コントラクトに承認し、もう一方もトークンの場合は 2 ステップ目で通貨を承認、最後に修復トランザクションを送信します。ネイティブトークン側は `msg.value` で支払うため承認は不要です。
 
-<figure><img src="../../.gitbook/assets/tool-fix-exec.png" alt=""><figcaption><p>残高不足は赤く表示され、押した後に失敗するのを防ぐ</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-tool-fix-exec.png" alt=""><figcaption><p>残高不足は赤く表示され、押した後に失敗するのを防ぐ</p></figcaption></figure>
 
 ## 結果と注意点
 

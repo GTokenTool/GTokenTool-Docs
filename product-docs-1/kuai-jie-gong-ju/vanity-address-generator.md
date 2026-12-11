@@ -18,13 +18,13 @@ description: '컨트랙트 배니티 주소 도구: CREATE2 salt를 스캔해 �
 
 [컨트랙트 배니티 주소 도구](https://gtokentool.com/tool/vanity?chainId=56)를 열고 지갑을 연결해 네트워크를 확인합니다.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-top.png" alt=""><figcaption><p>지갑 연결 후 컨트랙트 배니티 주소 도구로 진입</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-top.png" alt=""><figcaption><p>지갑 연결 후 컨트랙트 배니티 주소 도구로 진입</p></figcaption></figure>
 
 ### 2. 접두사·접미사 설정 후 스캔
 
 원하는 주소 접두사나 접미사를 입력하고 스캔을 누릅니다. 스캔은 로컬에서 계산되며 무료입니다.
 
-<figure><img src="../.gitbook/assets/batch2-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-vanity-scan.png" alt=""><figcaption><p>undefined</p></figcaption></figure>
 
 ### 3. Bytecode 복사 후 배포
 

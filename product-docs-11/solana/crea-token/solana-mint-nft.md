@@ -1,5 +1,4 @@
 ---
-icon: hexagon-vertical-nft
 ---
 
 # Come creare un NFT su Solana

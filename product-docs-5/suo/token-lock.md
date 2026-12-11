@@ -26,9 +26,9 @@ A página mostra o endereço do contrato de lock da rede atual; cada rede tem o 
 
 Abra [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.com/tokenlock?chainId=56), conecte a carteira e escolha a rede.
 
-<figure><img src="../.gitbook/assets/lock2-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/mx-tokenlock-form.png" alt=""><figcaption><p>Preencha os parâmetros do bloqueio de token</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-tokenlock-form.png" alt=""><figcaption><p>Preencha os parâmetros do bloqueio de token</p></figcaption></figure>
 
 ### 2. Preencha as informações do bloqueio
 
@@ -37,13 +37,13 @@ Abra [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Data de desbloqueio**: tem de ser uma data futura; só depois dela o desbloqueio funciona.
 * **Nome do bloqueio**: vai para o contrato e pode ficar em branco, por exemplo “Lock do time”. Máximo de 200 caracteres.
 
-<figure><img src="../.gitbook/assets/lock2-token-form-2026-12.png" alt=""><figcaption><p>Preencha endereço do token, quantidade, data de desbloqueio e nome do bloqueio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Preencha endereço do token, quantidade, data de desbloqueio e nome do bloqueio</p></figcaption></figure>
 
 ### 3. Envie
 
 No primeiro bloqueio é preciso aprovar o token para o contrato de lock; se a aprovação já cobre a quantidade, esse passo é pulado e o bloqueio vai direto.
 
-<figure><img src="../.gitbook/assets/lock2-token-submit-2026-12.png" alt=""><figcaption><p>Clique em “Confirmar bloqueio” e conclua aprovação e bloqueio na carteira</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Clique em “Confirmar bloqueio” e conclua aprovação e bloqueio na carteira</p></figcaption></figure>
 
 Clique em `Confirmar bloqueio` e conclua na carteira a aprovação e a transação de bloqueio. Quando dá certo, o bloqueio aparece em [Meus bloqueios](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ Clique em `Confirmar bloqueio` e conclua na carteira a aprovação e a transaç�
 
 O detalhamento completo está em [Meus bloqueios: desbloquear, estender e adicionar](lock-records.md).
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>Depois de criar, o bloqueio aparece em “Meus bloqueios”</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Depois de criar, o bloqueio aparece em “Meus bloqueios”</p></figcaption></figure>
 
 ## Perguntas frequentes
 

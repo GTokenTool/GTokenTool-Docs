@@ -1,5 +1,4 @@
 ---
-icon: triangle-exclamation
 ---
 
 # Errori on-chain Solana comuni

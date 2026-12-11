@@ -18,7 +18,7 @@ description: '내 락 기록에서 지갑이 만든 토큰 락과 LP 락 확인:
 
 [https://www.gtokentool.com/lockrecords?chainId=56](https://www.gtokentool.com/lockrecords?chainId=56)을 열고 락을 만들 때 사용한 지갑으로 연결한 뒤 해당 네트워크를 선택합니다.
 
-<figure><img src="../.gitbook/assets/lock2-records-2026-12.png" alt=""><figcaption><p>내 락 기록: 토큰 락과 LP 락 함께 표시</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>내 락 기록: 토큰 락과 LP 락 함께 표시</p></figcaption></figure>
 
 목록에는 토큰 락과 LP 락이 함께 표시되며 기록 번호, 유형, 토큰 또는 LP 주소, 락 이름, 잠금 수량, 해제 완료 수량, 해제 시간, 상태가 포함됩니다.
 
@@ -36,7 +36,7 @@ description: '내 락 기록에서 지갑이 만든 토큰 락과 LP 락 확인:
 
 ### 4. 잠금 기간 연장
 
-<figure><img src="../.gitbook/assets/lock-records-extend.png" alt=""><figcaption><p>'잠금 기간 연장' 클릭 후 더 늦은 해제 시간 입력</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>'잠금 기간 연장' 클릭 후 더 늦은 해제 시간 입력</p></figcaption></figure>
 
 
 기록 오른쪽의 `잠금 기간 연장`을 누르고 현재 해제 시간보다 늦은 시간을 선택합니다. 확인하면 잠금 수량은 그대로이고 해제 시간만 뒤로 미뤄집니다.

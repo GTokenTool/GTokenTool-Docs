@@ -26,15 +26,15 @@ I dividendi dipendono dai volumi reali e dai burn volontari degli utenti: non es
 
 Apri la pagina di creazione [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), scegli la rete dal menu in alto, clicca "Connetti portafoglio" in alto a destra e scegli **Injected** (portafoglio come estensione del browser, MetaMask per esempio).
 
-<figure><img src="../.gitbook/assets/bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Scegli la rete dal menu in alto</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Scegli Injected quando connetti il portafoglio</p></figcaption></figure>
 
 ### 2. Scegli i dividendi black hole e compila i dati di base
 
 In "Scegli il tipo di token" clicca **Dividendi black hole**, poi compila nome, simbolo, decimali, offerta totale e indirizzo del portafoglio marketing.
 
-<figure><img src="../.gitbook/assets/blackhole-form1-2026-12.png" alt=""><figcaption><p>Scegli i dividendi black hole e compila i dati di base</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form1-2026-12.png" alt=""><figcaption><p>Scegli i dividendi black hole e compila i dati di base</p></figcaption></figure>
 
 ### 3. Compila la coppia di scambio e i dividendi
 
@@ -50,13 +50,13 @@ Qui sotto ci sono le "Opzioni funzioni": aprine solo quelle che ti servono, ognu
 * **Commissione sui trasferimenti**: anche i trasferimenti tra portafogli pagano l'imposta (di default l'imposta si applica solo agli scambi su DEX).
 * **Bonus referral**: l'utente trasferisce 1 token per collegarsi a un referrer e riceve bonus per livello.
 
-<figure><img src="../.gitbook/assets/blackhole-form2-2026-12.png" alt=""><figcaption><p>Scegli la coppia di scambio e il token dei dividendi, poi apri le opzioni che ti servono</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-form2-2026-12.png" alt=""><figcaption><p>Scegli la coppia di scambio e il token dei dividendi, poi apri le opzioni che ti servono</p></figcaption></figure>
 
 ### 4. Controlla i costi e fai il deploy
 
 Scorri fino alla sezione "Deploy" e verifica che la commissione di servizio per questo deploy sia **0.01 BNB**: le commissioni di rete del portafoglio sono a parte. Clicca "Crea token", controlla nel portafoglio rete, commissione della piattaforma e gas, poi conferma e aspetta che la transazione vada on-chain.
 
-<figure><img src="../.gitbook/assets/blackhole-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-blackhole-fee-2026-12.png" alt=""><figcaption><p>Controlla la commissione e clicca "Crea token"</p></figcaption></figure>
 
 ### 5. Dopo il deploy
 

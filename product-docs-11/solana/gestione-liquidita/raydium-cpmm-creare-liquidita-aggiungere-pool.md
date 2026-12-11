@@ -1,5 +1,4 @@
 ---
-icon: landmark
 ---
 
 # Raydium CPMM — creare liquidità (aggiungere pool)

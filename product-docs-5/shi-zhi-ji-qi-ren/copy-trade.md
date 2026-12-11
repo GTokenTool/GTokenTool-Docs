@@ -23,7 +23,7 @@ As carteiras de execução são exatamente as mesmas importadas no [bot de valor
 
 Abra o [Copy trade](https://www.gtokentool.com/bot/follow?chainId=56), confirme no menu do topo que está na BNB Chain e clique em “conectar carteira” no canto superior direito, escolhendo **Injected** (carteira de extensão, como a MetaMask). Só depois de conectar você vê as carteiras de execução e consegue enviar transações.
 
-<figure><img src="../.gitbook/assets/ct-01-connect-injected.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-01-connect-injected.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Escolha a DEX, informe o token e a faixa de taxa
 
@@ -31,7 +31,7 @@ Em “configuração do copy trade”, escolha primeiro a DEX (na BNB Chain: Pan
 
 Se a DEX escolhida for V3, escolha também a taxa: PancakeSwap V3 tem 0,01% / 0,05% / 0,25% / 1%, e Uniswap V3 tem 0,01% / 0,05% / 0,3% / 1%; as faixas sem pool nessa DEX ficam cinza. Cada faixa tem um preço diferente, e a escolha é sua. Deixando “moeda de cotação (pool)” em branco, a pool é em moeda nativa (BNB); também dá para escolher USDT e outras moedas de cotação.
 
-<figure><img src="../.gitbook/assets/ct-02-dex-token-pool.png" alt=""><figcaption><p>Escolha a DEX e informe o token; o painel encontra o par e as pools monitoradas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-02-dex-token-pool.png" alt=""><figcaption><p>Escolha a DEX e informe o token; o painel encontra o par e as pools monitoradas</p></figcaption></figure>
 
 ### 3. Defina whitelist, faixa de valor e direção
 
@@ -41,7 +41,7 @@ A **faixa de valor monitorada** é preenchida na moeda de cotação (BNB, no cas
 
 Por último, marque a direção: para compras da origem você pode “seguir comprando” ou “vender ao contrário”; para vendas da origem, “seguir vendendo” ou “comprar ao contrário”. Pode ligar só um dos dois. Repare no aviso logo abaixo: quando a regra bate, a transação sai direto, sem segunda confirmação, e cada operação paga 5% de taxa sobre o valor executado.
 
-<figure><img src="../.gitbook/assets/ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, faixa de valor, proporção, slippage e direção</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-03-rules-whitelist-ratio.png" alt=""><figcaption><p>Whitelist, faixa de valor, proporção, slippage e direção</p></figcaption></figure>
 
 ### 4. Prepare as carteiras de execução
 
@@ -49,19 +49,19 @@ Abra o card “carteiras de execução”: ele lista o mesmo pool de carteiras d
 
 Se faltam carteiras ou você quer trocar o lote, clique em “gerenciar carteiras” no canto direito do card para abrir as “carteiras do bot” e importar chaves privadas ou gerar carteiras novas. Com o copy trade rodando não dá para trocar o pool de carteiras: pare primeiro.
 
-<figure><img src="../.gitbook/assets/ct-04-execution-wallets.png" alt=""><figcaption><p>Carteiras de execução: endereço, saldo e ordem de uso</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-04-execution-wallets.png" alt=""><figcaption><p>Carteiras de execução: endereço, saldo e ordem de uso</p></figcaption></figure>
 
 ### 5. Inicie o copy trade
 
 Clique em “iniciar copy trade” para começar o monitoramento. Enquanto roda, aparece uma faixa vermelha de “copy trade em execução” no topo do painel, com quatro contadores: varridas / compatíveis / executadas / ignoradas. Nesse momento as configurações ficam travadas; para mudar algo, clique em “parar copy trade” antes. Navegar para outras páginas do site não interrompe; fechar ou atualizar a página, ou trocar de rede, interrompe.
 
-<figure><img src="../.gitbook/assets/ct-05-start-run.png" alt=""><figcaption><p>Clique em “iniciar copy trade” para monitorar as operações da pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-05-start-run.png" alt=""><figcaption><p>Clique em “iniciar copy trade” para monitorar as operações da pool</p></figcaption></figure>
 
 ## Resultado e cuidados
 
 Depois de iniciar, o log escreve linha por linha: os pares e a quantidade de pools monitoradas, as configurações que entraram em vigor e o motivo de cada operação seguida ou ignorada.
 
-<figure><img src="../.gitbook/assets/ct-06-running-log.png" alt=""><figcaption><p>Log de execução: pools monitoradas, configurações em vigor e operações filtradas</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ct-06-running-log.png" alt=""><figcaption><p>Log de execução: pools monitoradas, configurações em vigor e operações filtradas</p></figcaption></figure>
 
 * No log, o hash marcado como “origem” é a transação de outra pessoa que disparou o copy trade; o marcado como “operação” é a sua. Os dois abrem no explorer ao clicar.
 * As operações ignoradas aparecem de duas formas: as filtragens (fora da whitelist, endereço excluído, direção não ligada) são agrupadas em uma linha “filtradas no último minuto”, com a contagem; as de valor fora da faixa, saldo insuficiente na carteira ou reserva de gas curta viram uma linha de “ignorada” na hora. “Ocultar ignoradas” esconde essas linhas.

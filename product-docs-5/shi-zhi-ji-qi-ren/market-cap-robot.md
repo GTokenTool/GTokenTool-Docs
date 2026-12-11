@@ -21,19 +21,19 @@ O bot roda na sua própria aba do navegador e não envia nada para servidor nenh
 
 Abra o [Bot de valor de mercado](https://www.gtokentool.com/bot/robot?chainId=56), escolha a rede no menu do topo e clique em “conectar carteira” no canto superior direito, selecionando **Injected** (carteira de extensão do navegador, como a MetaMask).
 
-<figure><img src="../.gitbook/assets/bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-connect-2026-12.png" alt=""><figcaption><p>Na conexão, escolha Injected</p></figcaption></figure>
 
 ### 2. Informe o endereço do token e escolha a pool
 
 Em “1 · ativo negociado”, cole o endereço do contrato do token e o painel lê as pools disponíveis. O nó já vem como o da plataforma (para assinantes, o nó público não é cobrado); a pool pode ser “automática pela liquidez” ou “escolhida manualmente”.
 
-<figure><img src="../.gitbook/assets/bot-target-2026-12.png" alt=""><figcaption><p>Informe o endereço do token e escolha o nó e a pool</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-target-2026-12.png" alt=""><figcaption><p>Informe o endereço do token e escolha o nó e a pool</p></figcaption></figure>
 
 ### 3. Escolha a estratégia e ajuste os parâmetros
 
 Em “2 · estratégia”, escolha uma: comprar, vender, gerar volume, operar as oscilações ou volume com proteção contra sanduíche. Depois defina a faixa de valor por operação, o intervalo entre lotes e o slippage; em “configurações avançadas” você define o preço-alvo e a distribuição das carteiras.
 
-<figure><img src="../.gitbook/assets/bot-strategy-2026-12.png" alt=""><figcaption><p>Escolha a estratégia e ajuste valor, intervalo e slippage</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-strategy-2026-12.png" alt=""><figcaption><p>Escolha a estratégia e ajuste valor, intervalo e slippage</p></figcaption></figure>
 
 ### 4. Prepare as carteiras e comece a rodar
 
@@ -41,9 +41,9 @@ Em “3 · execução”, clique em “gerenciar carteiras” para gerar ou impo
 
 Escolha o modo de execução, “seguro” ou “rápido”, e defina quantas carteiras operam por rodada. Na primeira execução, use 1 carteira por rodada e valores pequenos; confirme no log que as ordens entram e entenda os motivos das falhas antes de aumentar.
 
-<figure><img src="../.gitbook/assets/bot-wallets-2026-12.png" alt=""><figcaption><p>Carteiras do bot: gere ou importe o lote de carteiras</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-wallets-2026-12.png" alt=""><figcaption><p>Carteiras do bot: gere ou importe o lote de carteiras</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/bot-run-2026-12.png" alt=""><figcaption><p>Defina o modo de execução e as carteiras por rodada e comece</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bot-run-2026-12.png" alt=""><figcaption><p>Defina o modo de execução e as carteiras por rodada e comece</p></figcaption></figure>
 
 ### 5. Acompanhe o log e pare quando quiser
 
