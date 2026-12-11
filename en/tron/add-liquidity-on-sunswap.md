@@ -8,33 +8,33 @@ Official docs: [https://docs-zh.sun.io/GETSTART/Exchange/LiquidityPool/HowToAddL
 
 1. Open **Earn** -> **Liquidity**, choose **V3**, then click **Add Liquidity** on the page or **Deposit** next to a pool in the list.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-20-17.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v3.png" alt=""><figcaption><p>Liquidity Pools filtered to V3</p></figcaption></figure>
 
 2. Either button opens the add-liquidity page. The fee tier and price range are fixed here, so you only enter the amount of tokens you want to add, then click **Provide**.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-21-28.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-amount.png" alt=""><figcaption><p>Enter the amount and click Supply</p></figcaption></figure>
 
 3. Confirm the supply and sign the transaction to top up the position. Once you sign, SUNswap shows an "Add Liquidity Completed" prompt, and the position's value and token amounts update on its detail page.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-22-41.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v3-preview.png" alt=""><figcaption><p>Approve USDT, then add liquidity to the pool</p></figcaption></figure>
 
 ### V1/V2 <a href="#v1-v2" id="v1-v2"></a>
 
 1. Open **Earn** -> **Liquidity** and choose **V1** or **V2**, then click **Add Liquidity** on the page or **Deposit** next to a pool in the list.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-23-32.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v2.png" alt=""><figcaption><p>Liquidity Pools filtered to V2</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-20.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-pools-v1.png" alt=""><figcaption><p>Liquidity Pools filtered to V1</p></figcaption></figure>
 
 2. Pick the two tokens you want to provide (with V1 one of them has to be TRX), enter the amount, and click **Provide**.
 
 > Note: SUNswap uses the pool's relative price to work out how much of the second token your amount of the first one requires.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-24-58.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-amount.png" alt=""><figcaption><p>Enter the amount and click Supply</p></figcaption></figure>
 
 3. In the confirmation window, click **Confirm Supply**.
 
-<figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-25-53.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-sun-v2-confirm.png" alt=""><figcaption><p>Approve USDT, then add liquidity to the pool</p></figcaption></figure>
 
 4. The page says the deposit is waiting for your wallet. Click **Accept** in the TronLink signature prompt.
 
