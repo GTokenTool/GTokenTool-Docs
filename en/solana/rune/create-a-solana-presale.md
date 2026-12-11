@@ -44,7 +44,7 @@ On the rune creation page, click **Connect** in the top right corner and select 
 
 ### 3. Click "Confirm" to create the presale
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-13-17.png" alt=""><figcaption><p>First wallet confirmation</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solliq-presale-deploy.png" alt="Deploy card with the Confirm button and the 2% fee"><figcaption><p>Deploy: double-check the numbers, then confirm in your wallet</p></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-14-53.png" alt=""><figcaption><p>Second wallet confirmation</p></figcaption></figure>
 
