@@ -1,11 +1,12 @@
 ---
-icon: circle-question
+description: "Yeni başlayanların token çıkarma hakkında sık sorduğu sorular; temel bilgiler, uygulama, listeleme ve dolaşım ile sık kullanılan araçlar olarak gruplandı"
 ---
 
-# Yeni token oluşturanlar için 100 soru
+# Yeni başlayanlar için sıkça sorulan sorular
 
-{% hint style="info" %}
-Yerelleştirilmiş ekran görüntüleri sonra eklenecek. Üçüncü taraf UI İngilizce olabilir — başlıkta belirtin.
-{% endhint %}
+İlk kez token çıkaracaksanız önce [Özelliklere genel bakış](functions.md) ve [Standart token](chuang-jian-dai-bi/standard-token.md) sayfalarına göz atmanızı öneririz. Aşağıda aşamalara göre düzenlenmiş sık sorulan sorular yer alıyor; her sayfanın başında ilgili rehber bağlantısı var.
 
-Core Q\&A will be expanded to match the Chinese source scope with live UI terms. This page reserves the sidebar slot for the brand-intro section.
+- [Temel bilgiler](questions/basics.md): Token çıkarmak nedir, hangi ağ seçilmeli, kod gerekir mi
+- [Token çıkarma uygulaması](questions/practice.md): Cüzdanı bağlama, parametreleri girme ve ücreti onaylama akışının tamamı
+- [Listeleme ve dolaşım](questions/launch.md): Logo ekleme, havuz açma, kilitleme ve piyasa değeri operasyonu
+- [Sık kullanılan araçlar](questions/tools.md): Toplu transfer, cüzdan yönetimi ve günlük operasyon araçları
