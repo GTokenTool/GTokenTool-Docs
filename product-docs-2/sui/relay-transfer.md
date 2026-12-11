@@ -1,5 +1,5 @@
 ---
-description: Chuyển qua trung gian trên Sui: trung chuyển qua nhiều lớp ví mới, che đường đi của dòng tiền on-chain.
+description: "Chuyển qua trung gian trên Sui: trung chuyển qua nhiều lớp ví mới, che đường đi của dòng tiền on-chain."
 ---
 
 # Hướng dẫn chuyển qua trung gian trên chuỗi Sui

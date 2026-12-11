@@ -1,5 +1,5 @@
 ---
-description: Tạo pool thanh khoản Cetus trên Sui: chọn cặp token, giá khởi điểm và số lượng thêm vào pool.
+description: "Tạo pool thanh khoản Cetus trên Sui: chọn cặp token, giá khởi điểm và số lượng thêm vào pool."
 ---
 
 # Hướng dẫn tạo pool ổn định Cetus trên chuỗi Sui

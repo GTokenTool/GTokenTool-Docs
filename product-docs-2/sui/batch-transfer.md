@@ -1,5 +1,5 @@
 ---
-description: Chuyển khoản hàng loạt trên Sui: một ví chia SUI hoặc token cho nhiều địa chỉ.
+description: "Chuyển khoản hàng loạt trên Sui: một ví chia SUI hoặc token cho nhiều địa chỉ."
 ---
 
 # Hướng dẫn chuyển khoản hàng loạt trên chuỗi Sui

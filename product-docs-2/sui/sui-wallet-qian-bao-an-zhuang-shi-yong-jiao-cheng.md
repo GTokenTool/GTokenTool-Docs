@@ -1,5 +1,5 @@
 ---
-description: Cài và dùng ví Sui Wallet (hiện có tên Slush): tiện ích trình duyệt và bản điện thoại.
+description: "Cài và dùng ví Sui Wallet (hiện có tên Slush): tiện ích trình duyệt và bản điện thoại."
 ---
 
 # Hướng dẫn cài và dùng ví Sui Wallet

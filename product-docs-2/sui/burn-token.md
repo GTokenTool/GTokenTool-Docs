@@ -1,5 +1,5 @@
 ---
-description: Đốt token trên Sui: hủy số token đang giữ ngay trên trang quản lý token.
+description: "Đốt token trên Sui: hủy số token đang giữ ngay trên trang quản lý token."
 ---
 
 # Hướng dẫn đốt token trên chuỗi Sui

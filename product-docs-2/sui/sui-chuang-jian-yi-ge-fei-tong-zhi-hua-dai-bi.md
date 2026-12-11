@@ -1,5 +1,5 @@
 ---
-description: Tạo NFT trên Sui: phát hành một token không thể thay thế mẫu bằng module Move.
+description: "Tạo NFT trên Sui: phát hành một token không thể thay thế mẫu bằng module Move."
 ---
 
 # Tạo một token không thể thay thế trên Sui

@@ -1,5 +1,5 @@
 ---
-description: Từ bỏ quyền trên Sui: từ bỏ quyền mint thêm hoặc quyền đóng băng ngay trên trang quản lý token.
+description: "Từ bỏ quyền trên Sui: từ bỏ quyền mint thêm hoặc quyền đóng băng ngay trên trang quản lý token."
 ---
 
 # Hướng dẫn từ bỏ quyền trên chuỗi Sui

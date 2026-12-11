@@ -1,5 +1,5 @@
 ---
-description: Từng bước theo đúng thứ tự giao diện để tạo NFT trên Solana: kết nối ví, tải ảnh, điền thông tin, thiết lập quyền và xác nhận.
+description: "Từng bước theo đúng thứ tự giao diện để tạo NFT trên Solana: kết nối ví, tải ảnh, điền thông tin, thiết lập quyền và xác nhận."
 hidden: true
 ---
 

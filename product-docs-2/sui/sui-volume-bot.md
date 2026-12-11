@@ -1,5 +1,5 @@
 ---
-description: Bot quản lý vốn hóa chuỗi Sui: ví hàng loạt tự động mua bán, tạo khối lượng, đẩy giá.
+description: "Bot quản lý vốn hóa chuỗi Sui: ví hàng loạt tự động mua bán, tạo khối lượng, đẩy giá."
 ---
 
 # Hướng dẫn bot quản lý vốn hóa chuỗi Sui

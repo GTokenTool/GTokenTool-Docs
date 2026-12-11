@@ -1,5 +1,5 @@
 ---
-description: Những điều người mới cần nắm trước khi phát hành token và thêm pool trên Solana: loại pool, ý nghĩa các quyền, khác biệt giữa nội bộ và phát hành một cú nhấp.
+description: "Những điều người mới cần nắm trước khi phát hành token và thêm pool trên Solana: loại pool, ý nghĩa các quyền, khác biệt giữa nội bộ và phát hành một cú nhấp."
 ---
 
 # Kiến thức thiết yếu cho người mới Solana

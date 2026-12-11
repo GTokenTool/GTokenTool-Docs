@@ -1,5 +1,5 @@
 ---
-description: Khóa thanh khoản trên Sui: gửi LP token vào địa chỉ hố đen để khóa vĩnh viễn.
+description: "Khóa thanh khoản trên Sui: gửi LP token vào địa chỉ hố đen để khóa vĩnh viễn."
 ---
 
 # Hướng dẫn khóa thanh khoản trên chuỗi Sui

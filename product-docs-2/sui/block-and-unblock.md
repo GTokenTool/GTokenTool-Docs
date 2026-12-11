@@ -1,5 +1,5 @@
 ---
-description: Chặn và bỏ chặn trên Sui: đóng băng hoặc bỏ đóng băng tài khoản ngay trên trang quản lý token.
+description: "Chặn và bỏ chặn trên Sui: đóng băng hoặc bỏ đóng băng tài khoản ngay trên trang quản lý token."
 ---
 
 # Hướng dẫn chặn và bỏ chặn trên chuỗi Sui
