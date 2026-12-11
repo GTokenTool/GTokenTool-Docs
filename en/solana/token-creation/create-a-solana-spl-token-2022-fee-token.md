@@ -27,13 +27,13 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. The screenshot uses testnet; use Main for a real token.
 
-<figure><img src="../../.gitbook/assets/image (297).png" alt=""><figcaption><p>Choosing a wallet and connecting to Main</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-picker.png" alt=""><figcaption><p>Phantom detected in the connect modal, with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Choose the token mode, enter the token details, and set the transfer fee
 
 Start with Token mode and choose **Fee token**, then fill in the basics:
 
-<figure><img src="../../.gitbook/assets/image (302).png" alt=""><figcaption><p>Entering the token details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-details.png" alt=""><figcaption><p>Transfer Fee Token selected, with the name, symbol, decimals, supply and logo filled in</p></figcaption></figure>
 
 **Token name**: the name of the token (for example GTOKENTOOL). English, Chinese, or a mix of both, up to 32 characters.
 
@@ -51,7 +51,7 @@ Start with Token mode and choose **Fee token**, then fill in the basics:
 
 Then set up the fee:
 
-<figure><img src="../../.gitbook/assets/image (352).png" alt=""><figcaption><p>Setting the transfer fee rate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Transfer fee rate, the per-transfer fee cap and the fee payout addresses</p></figcaption></figure>
 
 **Transfer fee rate**: the percentage taken from every transaction or transfer.
 
@@ -65,7 +65,7 @@ Then set up the fee:
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need.
 
-<figure><img src="../../.gitbook/assets/image (360).png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Add Social Links filled with the website, Telegram, Twitter and Discord</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -81,7 +81,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 If you don't understand the advanced features below, leave them untouched and keep the defaults.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (361).png" alt=""><figcaption><p>Advanced settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Advanced Settings holds Permanent Delegate, Interest Bearing and Non-transferable</p></figcaption></figure>
 
 **Authority delegation**: delegate the token authority to another address, which can then burn or transfer any amount of the token.
 
@@ -93,7 +93,7 @@ If you don't understand the advanced features below, leave them untouched and ke
 
 **Vanity contract**: to customize the look of the token address, generate a vanity address and then create the token with it.
 
-<figure><img src="../../.gitbook/assets/image (364).png" alt=""><figcaption><p>Generating a vanity contract address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Generate finds a contract address that starts with the prefix</p></figcaption></figure>
 
 **Authority settings**: decide which authorities to revoke at creation:
 
@@ -101,7 +101,7 @@ If you don't understand the advanced features below, leave them untouched and ke
 * **Revoke freeze authority**: you can no longer freeze tokens in holder wallets.
 * **Revoke mint authority**: no new tokens can be minted, so the total supply is fixed. Revoking mint authority usually reassures buyers.
 
-<figure><img src="../../.gitbook/assets/image (362).png" alt=""><figcaption><p>Authority settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Advanced Options holds Revoke Update, Revoke Freeze, Revoke Mint and Mint to a specific address</p></figcaption></figure>
 
 ### 6. Click "Confirm" to create the token
 

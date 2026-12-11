@@ -28,7 +28,7 @@ Open the token creation page: [https://sol.gtokentool.com/en/Token/createToken](
 
 Click **Connect wallet**, approve the connection in your wallet, and select **Main** as the network. The screenshot uses testnet; use Main for a real token.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-20-20.png" alt=""><figcaption><p>Connecting a wallet and choosing the network</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-create-connect.png" alt=""><figcaption><p>Connect a wallet with Solana Mainnet selected</p></figcaption></figure>
 
 ### 2. Choose the token mode, enter the token details, and set the transfer fee
 
@@ -54,7 +54,7 @@ After you choose Holder dividend, the page warns you that this token only works 
 
 Then set up the fee:
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-18-30.png" alt=""><figcaption><p>Setting the transfer fee rate</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-rate.png" alt=""><figcaption><p>Transfer fee rate, the per-transfer fee cap and the fee payout addresses</p></figcaption></figure>
 
 **Transfer fee rate**: the percentage taken from every transaction or transfer.
 
@@ -66,7 +66,7 @@ Then set up the fee:
 
 To show the project's social links, switch on **Add contact info** and fill in the ones you need.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-23-45.png" alt=""><figcaption><p>Adding contact links</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-social.png" alt=""><figcaption><p>Add Social Links filled with the website, Telegram, Twitter and Discord</p></figcaption></figure>
 
 **Website**: the project website.
 
@@ -82,7 +82,7 @@ To show the project's social links, switch on **Add contact info** and fill in t
 If you don't understand the advanced features below, leave them untouched and keep the defaults.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_11-19-34.png" alt=""><figcaption><p>Advanced settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-fee-advanced.png" alt=""><figcaption><p>Advanced Settings holds Permanent Delegate, Interest Bearing and Non-transferable</p></figcaption></figure>
 
 **Authority delegation**: delegate the token authority to another address, which can then burn or transfer any amount of the token.
 
@@ -94,7 +94,7 @@ If you don't understand the advanced features below, leave them untouched and ke
 
 **Vanity contract**: to customize the look of the token address, generate a vanity address and then create the token with it.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-23_15-24-43.png" alt=""><figcaption><p>Generating a vanity contract address</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-vanity-panel.png" alt=""><figcaption><p>Generate finds a contract address that starts with the prefix</p></figcaption></figure>
 
 **Authority settings**: decide which authorities to revoke at creation:
 
@@ -102,7 +102,7 @@ If you don't understand the advanced features below, leave them untouched and ke
 * **Revoke freeze authority**: you can no longer freeze tokens in holder wallets.
 * **Revoke mint authority**: no new tokens can be minted, so the total supply is fixed. Revoking mint authority usually reassures buyers.
 
-<figure><img src="../../.gitbook/assets/Snipaste_2025-08-25_10-49-34.png" alt=""><figcaption><p>Authority settings</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-soltokb-spl-advanced.png" alt=""><figcaption><p>Advanced Options holds Revoke Update, Revoke Freeze, Revoke Mint and Mint to a specific address</p></figcaption></figure>
 
 ### 6. Click "Confirm" to create the token
 
