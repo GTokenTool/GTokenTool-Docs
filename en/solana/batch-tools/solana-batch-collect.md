@@ -2,7 +2,7 @@
 description: "Solana batch collect: pull SOL or tokens out of many wallets into a single receiving address."
 ---
 
-# Solana batch collect
+# Batch collection
 
 GTokenTool's batch collect tool moves SOL or SPL tokens from **many wallets** into **one receiving address**. Import the wallets you want to sweep, choose **Send all / Collect amount / Keep balance**, and run the batch instead of transferring wallet by wallet.
 

@@ -2,7 +2,7 @@
 description: "Solana batch transfer: send SOL or SPL tokens to many addresses in one go."
 ---
 
-# Solana batch transfer
+# Batch transfer
 
 GTokenTool's batch transfer tool sends SOL or SPL tokens from **one wallet** to many addresses: fill in the token, then paste or upload recipients and amounts, confirm, and sign batch by batch. It fits airdrops, reward distribution, and topping up a set of addresses.
 

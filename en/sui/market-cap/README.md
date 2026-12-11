@@ -1,4 +1,4 @@
-# Market cap
+# Volume bot
 
 Run market cap and trading volume for a Sui token with batches of wallets.
 

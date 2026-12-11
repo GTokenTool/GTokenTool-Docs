@@ -2,7 +2,7 @@
 description: "Solana many-to-many transfer: several sending wallets matched row by row to several recipients."
 ---
 
-# Solana many-to-many transfer
+# Many-to-many transfer
 
 GTokenTool's many-to-many transfer moves assets from **many sending wallets to many recipients**: the private key on row N sends to the address on row N. Each pair signs and pays for itself, which suits moving funds between a set of accounts. You can pair it with [batch transfer](solana-batch-transfer.md) (one to many) and then run [batch collect](solana-batch-collect.md) when you want the funds back in one place.
 
