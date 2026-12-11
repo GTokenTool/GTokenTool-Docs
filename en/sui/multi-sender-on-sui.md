@@ -42,9 +42,9 @@ Check that the network in the top right is **Mainnet**; you can also switch over
 * **Sending wallets (private keys)**: one key per line, or upload a file; Ed25519 Sui keys only.
 * **Recipient addresses**: one address per line, or upload a file; duplicates are removed automatically.
 
-<figure><img src="../.gitbook/assets/batch-mm-top.png" alt="Multi-sender settings"><figcaption><p>Amount mode, sending wallets, and recipient addresses</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-setup.png" alt="Multi-sender settings"><figcaption><p>Fixed amount mode, sender wallets and receiver addresses</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/batch-mm-bottom.png" alt="Amounts and send"><figcaption><p>Amount per recipient, balance check, and send/receive mapping</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-multisender-amounts.png" alt="Amounts and send"><figcaption><p>Amount per receiver, the balance check, and the send/receive mapping</p></figcaption></figure>
 
 ### 4. Set the amount per recipient
 

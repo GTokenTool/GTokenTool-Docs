@@ -35,19 +35,19 @@ Check that the network in the top right is **Mainnet**; you can also switch over
 * **Destination address**: tokens collected from every wallet are sent here.
 * **Amount per wallet**: leave it empty to take everything; for native SUI, gas is deducted first.
 
-<figure><img src="../.gitbook/assets/batch-collect-settings.png" alt="Collect settings"><figcaption><p>Collect settings: token, destination address, amount per wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-settings.png" alt="Collection settings"><figcaption><p>Collection settings: token, destination address and amount per wallet</p></figcaption></figure>
 
 ### 3. Check the service fee
 
 The fee is charged per source wallet (0.1 SUI each) and paid together with that wallet's collect transaction. The page shows the estimated total; wallets that are skipped for a low balance or that fail are not charged.
 
-<figure><img src="../.gitbook/assets/batch-collect-fee.png" alt="Service fee"><figcaption><p>Service fee: 0.1 SUI per source wallet</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-fee.png" alt="Service fee"><figcaption><p>Service fee: 0.1 SUI per source wallet, and the 0.102 SUI minimum balance</p></figcaption></figure>
 
 ### 4. Import the source wallets
 
 Under **Import source wallets**, paste one private key per line or upload a file. `suiprivkey…`, Base64, and Hex formats are supported. Keys are used only in local memory for signing; they are never uploaded or written to browser storage.
 
-<figure><img src="../.gitbook/assets/batch-collect-import.png" alt="Import source wallets"><figcaption><p>Import source wallets: keys are used for local signing only</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Import source wallets"><figcaption><p>Import source wallets: keys are used for local signing only</p></figcaption></figure>
 
 ### 5. Start the collect
 

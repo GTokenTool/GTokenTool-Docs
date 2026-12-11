@@ -25,13 +25,13 @@ Generation happens entirely in your browser. Nothing goes through a server, and 
 
 Open [https://sui.gtokentool.com/en/walletManagement/batchCreateWallet](https://sui.gtokentool.com/en/walletManagement/batchCreateWallet)
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet.png" alt="Batch create wallet page"><figcaption><p>Batch create wallet page: enter a count</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-form.png" alt="Batch create wallet page"><figcaption><p>Generate wallets: enter how many you need</p></figcaption></figure>
 
 ### 2. Enter a count and generate
 
 Enter how many wallets you need and click **Generate wallets**. Your browser creates the addresses and private keys locally and lists them in the table below.
 
-<figure><img src="../.gitbook/assets/sui-batch-wallet-generated.png" alt="Generated wallets"><figcaption><p>Generated wallets: address and private key list</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-wallet-batch-generated.png" alt="Generated wallets"><figcaption><p>3 wallets generated: address and private key list, then export to Excel</p></figcaption></figure>
 
 ### 3. Export to Excel and back up
 
