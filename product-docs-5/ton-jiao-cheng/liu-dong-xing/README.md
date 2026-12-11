@@ -1,0 +1,8 @@
+---
+---
+
+# Liquidez na TON
+
+Esta seção cobre as operações de liquidez na TON: criar, adicionar, remover e queimar liquidez na STON.fi, além do tutorial auxiliar para operar direto na interface oficial da STON.fi.
+
+<table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h3><i class="fa-circle-plus">:circle-plus:</i></h3></td><td><strong>Como criar liquidez na TON</strong></td><td></td><td><a href="../ton-chuang-jian-liu-dong-xing-jiao-cheng.md">../ton-chuang-jian-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-circle-down">:circle-down:</i></h3></td><td><strong>Como adicionar liquidez na TON</strong></td><td></td><td><a href="../ton-tian-jia-liu-dong-xing-jiao-cheng.md">../ton-tian-jia-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-circle-arrow-up">:circle-arrow-up:</i></h3></td><td><strong>Como remover liquidez na TON</strong></td><td></td><td><a href="../ton-yi-chu-liu-dong-xing-jiao-cheng.md">../ton-yi-chu-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-fire">:fire:</i></h3></td><td><strong>Como queimar liquidez na TON</strong></td><td></td><td><a href="../ton-xiao-hui-liu-dong-xing-jiao-cheng.md">../ton-xiao-hui-liu-dong-xing-jiao-cheng.md</a></td></tr><tr><td><h3><i class="fa-right-left">:right-left:</i></h3></td><td><strong>Como gerar o token de liquidez na STON.fi</strong></td><td></td><td><a href="../ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md">../ston.fi-sheng-cheng-liu-dong-xing-dai-bi-jiao-cheng.md</a></td></tr></tbody></table>

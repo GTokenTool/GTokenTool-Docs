@@ -4,23 +4,47 @@ icon: book
 
 # Apresentação da marca GTokenTool
 
-Criar um token deveria ser simples. Antes levava semanas: escrever o contrato, achar desenvolvedores, fazer o deploy, abrir o pool e travar a liquidez. O GTokenTool concentra esse fluxo em uma página: sem escrever código, você conecta a carteira, preenche os parâmetros e, em poucos cliques, o token está on-chain.
+Criar um token deveria ser simples. Antes, significava semanas de trabalho: escrever o contrato, encontrar um desenvolvedor, fazer o deploy, abrir o pool, travar a liquidez — com um especialista em cada etapa. O GTokenTool reúne todo esse processo em uma única página web: sem escrever código, você conecta a carteira, preenche os parâmetros, clica algumas vezes e o token já está on-chain.
 
-O GTokenTool é uma plataforma multichain de emissão e operação de tokens para times Web3. **Antes era conhecida como 「鸭公社区」**; em 2024 adotou a marca GTokenTool e o domínio gtokentool.com. O foco é transformar 「emitir → adicionar liquidez → lock → distribuição em lote → operação de market cap」 em ferramentas prontas para usar. Hoje cobre mais de 12 chains públicas e 17 idiomas.
+O GTokenTool é uma plataforma tudo-em-um de emissão e operação de tokens multichain, feita para times Web3. **Antes era conhecida como Comunidade Yagong**, e em 2024 passou a usar oficialmente a marca GTokenTool e o domínio gtokentool.com. O foco é transformar o fluxo "emitir token → adicionar pool → travar liquidez → distribuir em lote → operar o valor de mercado" em ferramentas prontas para usar. Hoje são 14 redes EVM (testnet incluída); Solana, TON, Sui e Tron têm sites próprios, e o site oficial está disponível em 17 idiomas.
 
-### Por que o GTokenTool
+🔗 [https://www.gtokentool.com](https://www.gtokentool.com/)
 
-* Sem programação.
-* Multichain em um só lugar (EVM e não EVM).
-* Fluxo completo: emissão, liquidez, locks, distribuição e bots de volume.
-* Contratos com template fixo, verificáveis no explorador.
-* Taxas exibidas em tempo real em cada página do produto.
+### A origem da marca
 
-### Chains
+O GTokenTool não surgiu do nada. Sua antecessora, a Comunidade Yagong, atuou por anos com ferramentas on-chain e suporte a usuários, e boa parte das funcionalidades atuais da plataforma nasceu de necessidades reais dessa comunidade. Em 2024, o time transformou em produto todo o know-how acumulado em emissão e operação de tokens e reuniu tudo sob a marca GTokenTool: contratos com template fixo, tudo feito no navegador e várias chains em uma só plataforma. Primeiro funcionou dentro da comunidade; depois virou um produto que qualquer pessoa pode usar.
 
-* **EVM**: BSC, Ethereum, Arbitrum, Base, Core, OKB (X Layer), HECO, PEGO etc.
-* **Não EVM**: TON, TRON, SUI, SOL
+### Que problema resolvemos
+
+Criar token, abrir pool, travar liquidez, fazer airdrop e atuar no mercado são passos obrigatórios para qualquer projeto on-chain. O caminho tradicional tem barreira alta e muitas etapas: é preciso saber Solidity, contratar alguém para fazer o deploy, comprar várias ferramentas diferentes e ainda é fácil errar no contrato ou nos parâmetros. O GTokenTool padroniza cada etapa: os contratos seguem templates fixos e toda a operação acontece no navegador, sem escrever uma linha de código.
+
+### Por que escolher o GTokenTool
+
+* **Sem programação**: basta preencher os parâmetros e clicar para emitir e operar o token. Quem está começando também consegue.
+* **Multichain em um só lugar**: redes EVM e não EVM, tudo na mesma plataforma — troque de rede e pronto.
+* **Fluxo completo**: emitir é só o começo. Criação de pool, locks, distribuição em lote e operação de valor de mercado vêm junto.
+* **Contratos de template**: modelo fixo, com código aberto e verificável no explorador de blocos.
+* **Multilíngue**: o site oficial está disponível em 17 idiomas, para usuários do mundo todo.
+* **Preço transparente**: a taxa de serviço de cada ferramenta aparece em tempo real na página, discriminada por chain e por função.
+
+### Redes suportadas
+
+* **Redes EVM**: BSC, Ethereum, Arbitrum, Base, Polygon, opBNB, Core, X Layer, Conflux eSpace, ApeChain, Morph, ARC e Robinhood — 13 mainnets, além da testnet da BNB Chain;
+* **Redes não EVM**: TON, TRON, SUI e SOL;
+* Para redes EVM não listadas, na maioria dos casos dá para emitir usando **Outra EVM**.
+
+### Todos os recursos
+
+A lista completa de ferramentas, da emissão à operação, está em [Visão geral dos recursos](functions.md).
 
 ### Canais oficiais
 
-* Site: [https://www.gtokentool.com](https://www.gtokentool.com)\* Docs: [https://docs.gtokentool.com/pt](https://docs.gtokentool.com/pt)\* Telegram: [https://t.me/gtokentool](https://t.me/gtokentool)\* X: [https://x.com/gtokentool](https://x.com/gtokentool)\* YouTube: [https://www.youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool)\* GitHub: [https://github.com/Gtokentool](https://github.com/Gtokentool)
+* Site oficial: [https://www.gtokentool.com](https://www.gtokentool.com/)
+* Comunidade no Telegram: [https://t.me/gtokentool](https://t.me/gtokentool)
+* X (Twitter): [https://x.com/gtokentool](https://x.com/gtokentool)
+* YouTube: [https://www.youtube.com/@GTokenTool](https://www.youtube.com/@GTokenTool)
+* GitHub: [https://github.com/Gtokentool](https://github.com/Gtokentool)
+
+### Aviso de risco
+
+O preço de criptomoedas oscila muito, e emitir ou negociar tokens envolve riscos. Entenda bem o que está fazendo antes de operar e invista com cautela. A taxa de serviço da plataforma é a que aparece em tempo real na página de cada função.
