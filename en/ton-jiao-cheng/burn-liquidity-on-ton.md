@@ -26,13 +26,13 @@ At the top of the page you can choose the operation mode:
 * **Wallet operation**: use the connected wallet, one signature per step;
 * **Private key operation**: import a private key or mnemonic and sign locally.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-open-2026-12.png" alt="Burn liquidity"><figcaption><p>The burn liquidity page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-open.png" alt="Burn liquidity"><figcaption><p>The Burn LP page with Wallet Operation selected and My liquidity below</p></figcaption></figure>
 
 ### 2. Find the LP position and select it
 
 Connect or import a wallet, then click **Refresh**. **My liquidity** lists the pools the address holds, along with the LP balance and share. Check the pool, then click **Select**.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-list-2026-12.png" alt="LP positions"><figcaption><p>Red box: select the LP position to burn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="LP positions"><figcaption><p>A wallet imported with Private Key Operation, and My liquidity empty until that wallet holds LP</p></figcaption></figure>
 
 ### 3. Enter the burn amount and confirm it is irreversible
 
