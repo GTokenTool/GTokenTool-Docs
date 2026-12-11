@@ -28,7 +28,7 @@ Cliquez sur la connexion en haut à droite, choisissez Phantom, puis sélectionn
 
 Renseignez l’adresse du token à brûler dans le champ prévu. Une fois le chargement terminé, la page affiche les informations du token : vérifiez qu’il s’agit bien du bon.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Saisir le token et charger ses informations</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Saisir le token et charger ses informations</p></figcaption></figure>
 
 ### 3. Définir la quantité à brûler
 
@@ -38,15 +38,14 @@ Saisissez directement la quantité dans « Quantité à brûler », ou cliquez s
 Le burn est irréversible : les tokens détruits quittent définitivement la circulation et ne peuvent pas être récupérés.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Saisir ou sélectionner la quantité à brûler</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Saisir ou sélectionner la quantité à brûler</p></figcaption></figure>
 
 ### 4. Envoyer le burn
 
 Après une dernière vérification de la quantité, cliquez sur « `Confirmer le burn` » et confirmez la transaction dans la fenêtre du portefeuille. Une fois la transaction terminée, la page confirme le burn.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Confirmation dans le portefeuille</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Message de réussite du burn</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Message de réussite du burn</p></figcaption></figure>
 
 ## Résultat et points importants
 

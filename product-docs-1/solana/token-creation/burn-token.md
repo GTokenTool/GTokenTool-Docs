@@ -28,7 +28,7 @@ GTokenTool의 토큰 소각 도구는 본인 지갑의 토큰을 소각합니다
 
 토큰 주소 입력란에 소각할 토큰 주소를 입력합니다. 로드가 끝나면 페이지에 해당 토큰 정보가 표시되므로 조작할 토큰이 맞는지 확인하세요.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>토큰 입력 및 정보 로드</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>토큰 입력 및 정보 로드</p></figcaption></figure>
 
 ### 3. 소각 수량 설정
 
@@ -38,15 +38,14 @@ GTokenTool의 토큰 소각 도구는 본인 지갑의 토큰을 소각합니다
 소각은 취소할 수 없으며 소각된 토큰은 영구히 유통에서 빠지고 복구할 수 없습니다.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>소각 수량 입력 또는 선택</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>소각 수량 입력 또는 선택</p></figcaption></figure>
 
 ### 4. 소각 제출
 
 수량을 다시 확인하고 '`소각 확인`'을 누른 뒤 지갑 창에서 거래를 승인합니다. 거래가 끝나면 페이지에 소각 성공이 표시됩니다.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>지갑 확인</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>소각 성공 안내</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>소각 성공 안내</p></figcaption></figure>
 
 ## 결과와 주의사항
 

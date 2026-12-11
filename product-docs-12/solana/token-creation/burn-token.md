@@ -28,7 +28,7 @@ Klik rechtsboven op wallet verbinden, kies Phantom en selecteer bij de netwerkno
 
 Vul het tokenadres in het invoerveld in. Na het laden toont de pagina de gegevens van het token; controleer of dit het token is dat je wilt aanpakken.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Token invoeren en gegevens laden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Token invoeren en gegevens laden</p></figcaption></figure>
 
 ### 3. Het aantal instellen
 
@@ -38,15 +38,14 @@ Vul bij “Aantal burnen” direct een aantal in, of klik op 25%, 50%, 75% of Al
 Burnen kun je niet terugdraaien: verbrande tokens verlaten definitief de omloop en komen niet terug.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Aantal invoeren of kiezen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Aantal invoeren of kiezen</p></figcaption></figure>
 
 ### 4. De burn versturen
 
 Controleer het aantal nog een keer en klik op “`Burnen bevestigen`”. Bevestig de transactie in het walletvenster dat verschijnt. Daarna meldt de pagina dat het burnen is gelukt.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Bevestigen in de wallet</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Melding dat het burnen is gelukt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Melding dat het burnen is gelukt</p></figcaption></figure>
 
 ## Resultaat en aandachtspunten
 

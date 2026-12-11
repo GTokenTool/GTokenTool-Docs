@@ -28,7 +28,7 @@ GTokenTool のトークンバーンツールは、ウォレット内のトーク
 
 トークンアドレス欄にバーンするトークンのアドレスを入力します。読み込みが完了するとトークン情報が表示されるので、目的のトークンか確認してください。
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>トークンを入力して情報を読み込む</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>トークンを入力して情報を読み込む</p></figcaption></figure>
 
 ### 3. バーン数量を設定
 
@@ -38,15 +38,14 @@ GTokenTool のトークンバーンツールは、ウォレット内のトーク
 バーンは取り消せません。焼却したトークンは永久に流通から外れ、復元できません。
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>バーン数量を入力または選択</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>バーン数量を入力または選択</p></figcaption></figure>
 
 ### 4. バーンを送信
 
 数量をもう一度確認し、「`バーンを確定`」をクリックして、表示されるウォレットウィンドウで取引を確認します。完了するとバーン成功の通知が表示されます。
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>ウォレットで確認</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>バーン成功の通知</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>バーン成功の通知</p></figcaption></figure>
 
 ## 結果と注意点
 

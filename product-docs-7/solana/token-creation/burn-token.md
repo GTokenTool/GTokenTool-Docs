@@ -28,7 +28,7 @@ description: "أحرق كمية محددة من العملات من محفظتك
 
 أدخل عنوان العملة المراد حرقها في حقل عنوان العملة. وبعد اكتمال التحميل تعرض الصفحة بيانات العملة؛ فتأكد من أنها العملة التي تريد العمل عليها.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>أدخل العملة وحمّل بياناتها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>أدخل العملة وحمّل بياناتها</p></figcaption></figure>
 
 ### 3. اضبط كمية الحرق
 
@@ -38,15 +38,14 @@ description: "أحرق كمية محددة من العملات من محفظتك
 عملية الحرق لا يمكن التراجع عنها، والعملات المحروقة تخرج من التداول نهائيًا ولا يمكن استعادتها.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>أدخل كمية الحرق أو اخترها</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>أدخل كمية الحرق أو اخترها</p></figcaption></figure>
 
 ### 4. أرسل الحرق
 
 بعد التحقق من الكمية مرة أخرى اضغط «`تأكيد الحرق`»، وأكّد المعاملة في نافذة المحفظة التي تظهر. وبعد إتمام المعاملة تعرض الصفحة إشعار نجاح الحرق.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>تأكيد المحفظة</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>إشعار نجاح الحرق</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>إشعار نجاح الحرق</p></figcaption></figure>
 
 ## النتيجة والتنبيهات
 
