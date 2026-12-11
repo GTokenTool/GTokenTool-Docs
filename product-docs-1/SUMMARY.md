@@ -121,6 +121,15 @@
   * [Solana 일괄 전송](solana/batch-tools/transfer-token.md)
   * [Solana 다대다 전송](solana/batch-tools/multi-to-multi-transfer.md)
   * [Solana 일괄 수거](solana/batch-tools/batch-collection.md)
+* [지갑 관리](solana/wallet-management/README.md)
+  * [Solana 지갑 주소 일괄 생성](solana/wallet-management/batch-generates-wallet-addresses.md)
+  * [Solana 배니티 지갑 생성](solana/wallet-management/vanity-wallet-generation.md)
+  * [Solana 자산 이전](solana/wallet-management/migrate-assets.md)
+  * [Solana 렌트 회수](solana/wallet-management/rent-withdrawal.md)
+  * [Solana 렌트 일괄 회수](solana/wallet-management/rent-bulk-withdrawal.md)
+  * [Solana 원클릭 전량 매도](solana/wallet-management/swap-all-wallet-tokens.md)
+  * [SOL 중계 전송](solana/wallet-management/sol-relay-transfer.md)
+  * [WSOL 스왑](solana/wallet-management/wsol-exchange.md)
 
 ## Legacy docs
 
