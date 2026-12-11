@@ -26,7 +26,7 @@ Open: [https://sol.gtokentool.com/en/pump/bundle](https://sol.gtokentool.com/en/
 
 The page title is **Pump launch and buy**. Click **Connect** in the top right and confirm the network is **Solana Mainnet**. The language switcher is set to Chinese.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-01-full-unconnected.png" alt="Pump launch and buy page, wallet not connected"><figcaption><p>Full page before connecting: token details, token icon, feature options, buy settings for other wallets, token contract, and issue section; the issue button reads Connect</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-01-full-unconnected.png" alt="Pump launch and buy page, wallet not connected"><figcaption><p>Full page before connecting: token info, token logo, features, other wallet buy parameters, token contract, and launch; the launch button reads Connect</p></figcaption></figure>
 
 ### 2. Fill in the token details and pick the raise currency
 
@@ -38,13 +38,13 @@ In **Token details**, fill in:
 * **Description**
 * **Raise currency**: SOL or USDC
 
-<figure><img src="../../.gitbook/assets/pump-bundle-02-token-fields.png" alt="Token details fields"><figcaption><p>Enter the name, ticker, and buy amount, then choose SOL or USDC as the raise currency</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-02-token-fields.png" alt="Token details fields"><figcaption><p>Token Info: name, symbol, purchase amount, and description, with SOL or USDC for the raise</p></figcaption></figure>
 
 ### 3. Upload the token icon
 
 Drag a logo into **Token icon** or click to upload. 256×256 px is recommended; png, jpg, jpeg, and gif all work. If the upload fails, try switching networks.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-03-logo-upload.png" alt="Empty token icon upload area"><figcaption><p>Token icon upload area: drag a file in or click to upload, 256×256 recommended</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-03-logo-upload.png" alt="Empty token icon upload area"><figcaption><p>Token Logo upload area: drag a file in or click to upload, 256 x 256 px recommended</p></figcaption></figure>
 
 ### 4. Turn on the options you need
 
@@ -57,9 +57,9 @@ Everything in **Feature options** is off by default:
 
 On your first run, leave the last three off until you understand how they change fees and first-buy requirements. Turning on **Add contact details** lets you fill in the website, Telegram, and Twitter fields.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-04-options.png" alt="All feature options off"><figcaption><p>Feature options: add contact details, chaos mode, holder rewards, launch and migrate then buy</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-04-options.png" alt="All feature options off"><figcaption><p>Features: add social links, Mayhem mode, cashback rewards, and launch and migrate buy, all off by default</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/pump-bundle-07-contacts-empty.png" alt="Empty contact fields after expanding"><figcaption><p>With Add contact details expanded you can fill in website, Telegram, and Twitter (optional)</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-07-contacts-empty.png" alt="Empty contact fields after expanding"><figcaption><p>Add Social Links expanded: official website, Telegram, and Twitter fields</p></figcaption></figure>
 
 ### 5. (Optional) Buy first from imported wallets
 
@@ -69,7 +69,7 @@ Under **Buy settings for other wallets**, turn on **Buy first from imported wall
 Imported private keys are only used to sign locally in your browser. Do not send a private key to anyone, and keep it out of tutorial screenshots and chats. Leave each imported wallet some SOL for network fees instead of using up the whole balance.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/pump-bundle-05-import-wallets-off.png" alt="Buy first from imported wallets switched off"><figcaption><p>Settings area with Buy first from imported wallets off; turn it on and import when you need it</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-05-import-wallets-off.png" alt="Buy first from imported wallets switched off"><figcaption><p>Other Wallet Buy Parameters: Import Other Wallets for Priority Purchase is off</p></figcaption></figure>
 
 ### 6. Check the fees and contract options, then create
 
@@ -79,7 +79,7 @@ While you are not connected the issue button reads **Connect**. After connecting
 
 The address cap in the on-page guide and the "up to 12 addresses" text in the form may not match. Go with the wording on the page before you submit.
 
-<figure><img src="../../.gitbook/assets/pump-bundle-06-tip-and-fee.png" alt="Issue section fees and the on-page guide"><figcaption><p>Fee notes in the issue section, plus the address cap and service fee notes from the on-page "how to bundled buy on pump.fun" guide</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-bundle-06-tip-and-fee.png" alt="Issue section fees and the on-page guide"><figcaption><p>Token Contract and Launch cards, plus the address cap, service fee, and Jito tip rows from the on-page guide</p></figcaption></figure>
 
 ## Results and notes
 
