@@ -24,9 +24,9 @@ Go to [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.
 
 Once you're connected, the top right shows your wallet address.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-01.png" alt=""><figcaption><p>The V3 stable pool page</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-page.png" alt=""><figcaption><p>The Create V3 Stable Pool page, with BNB Chain and Connect wallet in the top right</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-stable-02.png" alt=""><figcaption><p>Connecting a wallet: choose the browser wallet and switch to BNB Chain</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-connect-modal.png" alt=""><figcaption><p>Connect wallet dialog: choose Injected for the browser wallet</p></figcaption></figure>
 
 ### 2. Choose the base asset
 
@@ -34,7 +34,7 @@ Exchange is fixed to **PancakeSwap V3**. Under Base asset, pick USDT, USDC, or D
 
 The base asset is the stablecoin on the other side of the pool, and every price you enter later is quoted in it.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03a.png" alt=""><figcaption><p>Choosing the exchange and the base asset</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-base-asset.png" alt=""><figcaption><p>Exchange fixed to PancakeSwap V3, with USDT picked as the Quote token</p></figcaption></figure>
 
 ### 3. Enter the token address
 
@@ -44,7 +44,7 @@ Paste the project token's contract address into Token address. Once the contract
 The stable pool only supports standard tokens. If your token has a tax, a transfer fee, or other mechanics, create a V2 liquidity pool instead of using the stable pool.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03c.png" alt=""><figcaption><p>Entering the token address and checking the ticker, decimals, and balance</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-token-address.png" alt=""><figcaption><p>Token address entered: the page reads back "Cake · 18 decimals" and Balance: 250000</p></figcaption></figure>
 
 ### 4. Enter the price and the amount
 
@@ -53,7 +53,7 @@ The stable pool only supports standard tokens. If your token has a tax, a transf
 
 With the 0.01% fee tier, the page places liquidity on the token side only: when the token is token0 the range opens above the current price, and when it is token1 the range opens below. Check how the token and the base asset are ordered before you set a price, or the range opens the wrong way.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-03.png" alt=""><figcaption><p>Choosing the base asset and entering the token address, price, and amount</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Quote token, token address, Price "1 Cake = 1 USDT", and Amount to add, above Fee: 0.02 BNB</p></figcaption></figure>
 
 ### 5. Click "Add liquidity now"
 
@@ -61,7 +61,7 @@ Check Fee: 0.02 BNB and the amount, then click Add liquidity now.
 
 The first time you use this token you have to approve it to the pool router, so your wallet pops up twice: **Approve** and **Create pool**. When the transaction succeeds, the page shows "Pool created" and the transaction hash.
 
-<figure><img src="../.gitbook/assets/kunbang-stable-04.png" alt=""><figcaption><p>Pool created: the transaction hash is shown</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Pool created: Transaction status confirmed and the Transaction hash</p></figcaption></figure>
 
 ## Results and notes
 

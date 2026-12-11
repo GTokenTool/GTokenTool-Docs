@@ -106,7 +106,7 @@ On success the page shows the **token contract address**. Copy it, or click **Go
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Check the service fee and the buy total, then click Launch & bundle</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/kunbang-four-create-07.png" alt=""><figcaption><p>Created: the token address and the steps that completed</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bz-four-create-created.png" alt=""><figcaption><p>Created: every step shows Done, "5 submitted (3 of them buys)", and the token contract address</p></figcaption></figure>
 
 ## Results and notes
 
