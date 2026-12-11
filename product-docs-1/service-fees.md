@@ -1,5 +1,5 @@
 ---
-description: 플랫폼은 시장 평균보다 낮은 요금으로 블록체인 도구를 제공합니다. (sync test)
+description: 플랫폼은 시장 평균보다 낮은 요금으로 블록체인 도구를 제공합니다.
 icon: coins
 ---
 
