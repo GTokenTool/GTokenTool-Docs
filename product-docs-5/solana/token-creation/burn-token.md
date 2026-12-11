@@ -28,7 +28,7 @@ Clique em conectar carteira no canto superior direito, escolha a Phantom e selec
 
 Preencha o endereço do token no campo. Quando o carregamento termina, a página mostra as informações do token — confirme que é o que você quer queimar.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Informar o token e carregar as informações</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Informar o token e carregar as informações</p></figcaption></figure>
 
 ### 3. Defina a quantidade
 
@@ -38,15 +38,14 @@ Em “Quantidade a queimar”, digite direto ou clique em 25%, 50%, 75% ou tudo 
 A queima não tem volta: os tokens destruídos saem de circulação em definitivo e não podem ser recuperados.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Informar ou escolher a quantidade a queimar</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Informar ou escolher a quantidade a queimar</p></figcaption></figure>
 
 ### 4. Envie a queima
 
 Confira a quantidade mais uma vez, clique em “`Confirmar queima`” e confirme a transação na janela da carteira. Quando a transação termina, a página avisa que a queima deu certo.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Confirmação na carteira</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Aviso de queima concluída</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Aviso de queima concluída</p></figcaption></figure>
 
 ## Resultado e cuidados
 

@@ -28,7 +28,7 @@ Sağ üstten cüzdanı bağla’ya tıklayın, Phantom cüzdanını seçin ve a�
 
 Token adresi kutusuna yakılacak tokenın adresini girin. Yükleme tamamlandığında sayfa tokenla ilgili bilgileri gösterir; işlem yapmak istediğiniz token olduğunu doğrulayın.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Token girme ve bilgilerin yüklenmesi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Token girme ve bilgilerin yüklenmesi</p></figcaption></figure>
 
 ### 3. Yakma miktarını ayarlayın
 
@@ -38,15 +38,14 @@ Token adresi kutusuna yakılacak tokenın adresini girin. Yükleme tamamlandığ
 Yakma işlemi geri alınamaz; yakılan tokenlar dolaşımdan kalıcı olarak çıkar ve geri getirilemez.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Yakma miktarını girme veya seçme</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Yakma miktarını girme veya seçme</p></figcaption></figure>
 
 ### 4. Yakmayı gönderin
 
 Miktarı bir kez daha kontrol edip “`Yakmayı onayla`”ya tıklayın ve açılan cüzdan penceresinde işlemi onaylayın. İşlem tamamlandığında sayfa yakmanın başarılı olduğunu bildirir.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Cüzdanda onaylama</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Yakma başarılı bildirimi</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Yakma başarılı bildirimi</p></figcaption></figure>
 
 ## Sonuç ve önemli notlar
 

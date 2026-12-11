@@ -28,7 +28,7 @@ Click connect in the top right, choose Phantom and select **Main** (mainnet) as 
 
 Fill the token address field with the address of the token you want to burn. Once it loads, the page shows the token's details; confirm it's the one you mean to work with.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Enter the token and load its details</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Enter the token and load its details</p></figcaption></figure>
 
 ### 3. Set the burn amount
 
@@ -38,15 +38,14 @@ Type the amount into **Burn amount**, or click 25%, 50%, 75% or All to fill it i
 A burn can't be undone. Burned tokens leave circulation permanently and can't be recovered.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Enter or pick the burn amount</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Enter or pick the burn amount</p></figcaption></figure>
 
 ### 4. Submit the burn
 
 Check the amount once more, click `Confirm burn` and confirm the transaction in the wallet window. When it goes through, the page reports the burn succeeded.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Confirm in your wallet</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Burn confirmed</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Burn confirmed</p></figcaption></figure>
 
 ## Results and notes
 

@@ -28,7 +28,7 @@ Pulsa conectar arriba a la derecha, elige Phantom y el nodo **Main**. La imagen 
 
 En «Dirección del token» pega la dirección. Al cargar, la página muestra los datos; confirma que es el token correcto.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Introducir el token y cargar los datos</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Introducir el token y cargar los datos</p></figcaption></figure>
 
 ### 3. Indica la cantidad
 
@@ -38,15 +38,14 @@ En «Cantidad a quemar» escribe la cantidad o pulsa 25 %, 50 %, 75 % o todo par
 La quema es irreversible: los tokens destruidos salen para siempre de la circulación.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Introducir o elegir la cantidad</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Introducir o elegir la cantidad</p></figcaption></figure>
 
 ### 4. Envía la quema
 
 Revisa la cantidad y pulsa «`Confirmar quema`»; confirma en el monedero. Al terminar, la página avisa de que la quema salió bien.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Confirmar en el monedero</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Aviso de éxito</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Aviso de éxito</p></figcaption></figure>
 
 ## Resultado y avisos
 

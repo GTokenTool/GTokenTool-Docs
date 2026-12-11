@@ -28,7 +28,7 @@ Klik hubungkan dompet di kanan atas, pilih Phantom, dan pilih node jaringan **Ma
 
 Isi alamat token yang akan dibakar di kotak alamat token. Setelah dimuat, halaman menampilkan info token tersebut; pastikan tokennya benar.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Masukkan token dan muat info</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Masukkan token dan muat info</p></figcaption></figure>
 
 ### 3. Atur jumlah pembakaran
 
@@ -38,15 +38,14 @@ Isi jumlah langsung di "Jumlah pembakaran", atau klik 25%, 50%, 75%, semua untuk
 Pembakaran tidak dapat dibatalkan; token yang dibakar keluar dari peredaran permanen dan tidak bisa dipulihkan.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Masukkan atau pilih jumlah pembakaran</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Masukkan atau pilih jumlah pembakaran</p></figcaption></figure>
 
 ### 4. Kirim pembakaran
 
 Setelah memeriksa jumlah lagi, klik "`Konfirmasi bakar`", lalu konfirmasi transaksi di jendela dompet. Setelah selesai, halaman menampilkan pembakaran berhasil.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Konfirmasi dompet</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Pemberitahuan pembakaran berhasil</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Pemberitahuan pembakaran berhasil</p></figcaption></figure>
 
 ## Hasil dan catatan
 

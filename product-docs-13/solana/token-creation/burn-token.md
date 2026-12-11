@@ -28,7 +28,7 @@ GTokenTool का टोकन बर्न टूल आपके वॉले�
 
 टोकन पता वाले इनपुट बॉक्स में बर्न करने वाले टोकन का पता भरें। लोड होने के बाद पेज उस टोकन की जानकारी दिखाएगा; देख लें कि यही वह टोकन है जिस पर काम करना है।
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>टोकन डालें और जानकारी लोड करें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>टोकन डालें और जानकारी लोड करें</p></figcaption></figure>
 
 ### 3. बर्न की मात्रा सेट करें
 
@@ -38,15 +38,14 @@ GTokenTool का टोकन बर्न टूल आपके वॉले�
 बर्न करना वापस नहीं होता; बर्न किए गए टोकन हमेशा के लिए प्रचलन से बाहर हो जाते हैं और वापस नहीं आते।
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>बर्न मात्रा भरें या चुनें</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>बर्न मात्रा भरें या चुनें</p></figcaption></figure>
 
 ### 4. बर्न सबमिट करें
 
 मात्रा एक बार फिर जाँचें, फिर «`बर्न की पुष्टि करें`» पर क्लिक करें और खुलने वाली वॉलेट विंडो में ट्रांज़ैक्शन की पुष्टि करें। ट्रांज़ैक्शन पूरा होने पर पेज बर्न सफल होने का संदेश दिखाएगा।
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>वॉलेट में पुष्टि</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>बर्न सफल होने का संदेश</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>बर्न सफल होने का संदेश</p></figcaption></figure>
 
 ## परिणाम और ज़रूरी बातें
 

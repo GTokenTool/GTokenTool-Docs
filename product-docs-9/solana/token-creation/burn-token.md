@@ -28,7 +28,7 @@ Klicke oben rechts auf Wallet verbinden, wähle Phantom und als Netzwerk **Main*
 
 Trage die Token-Adresse ins Feld ein. Nach dem Laden zeigt die Seite die Daten des Tokens – prüfe, ob es der richtige ist.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Token eingeben und Daten laden</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Token eingeben und Daten laden</p></figcaption></figure>
 
 ### 3. Menge festlegen
 
@@ -38,15 +38,14 @@ Gib unter „Zu verbrennende Menge“ die Zahl direkt ein oder klicke auf 25 %, 
 Verbrennen lässt sich nicht rückgängig machen: Die Token verschwinden dauerhaft aus dem Umlauf.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Menge eingeben oder anteilig wählen</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Menge eingeben oder anteilig wählen</p></figcaption></figure>
 
 ### 4. Verbrennen absenden
 
 Prüfe die Menge noch einmal, klicke auf „`Verbrennen bestätigen`“ und bestätige die Transaktion im Wallet-Fenster. Danach meldet die Seite den Erfolg.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Bestätigung im Wallet</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Meldung: erfolgreich verbrannt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Meldung: erfolgreich verbrannt</p></figcaption></figure>
 
 ## Ergebnis und Hinweise
 

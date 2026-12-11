@@ -28,7 +28,7 @@ Nhấp kết nối ví ở góc phải trên, chọn ví Phantom và chọn nút
 
 Điền địa chỉ token cần đốt vào ô địa chỉ token. Tải xong, trang sẽ hiển thị thông tin của token, hãy xác nhận đúng là token bạn muốn thao tác.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Nhập token và tải thông tin</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Nhập token và tải thông tin</p></figcaption></figure>
 
 ### 3. Đặt số lượng đốt
 
@@ -38,15 +38,14 @@ Nhấp kết nối ví ở góc phải trên, chọn ví Phantom và chọn nút
 Thao tác đốt không thể hoàn tác; token bị hủy sẽ vĩnh viễn rời khỏi lưu thông và không khôi phục được.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Nhập hoặc chọn số lượng đốt</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Nhập hoặc chọn số lượng đốt</p></figcaption></figure>
 
 ### 4. Gửi lệnh đốt
 
 Kiểm tra lại số lượng rồi nhấp "`Xác nhận đốt`", sau đó xác nhận giao dịch trong cửa sổ ví bật lên. Giao dịch xong, trang sẽ báo đốt thành công.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Thông báo đốt thành công</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Thông báo đốt thành công</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

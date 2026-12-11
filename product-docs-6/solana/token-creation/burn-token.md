@@ -28,7 +28,7 @@ description: Сжигайте указанное количество токен
 
 Введите в поле адрес токена, который нужно сжечь. После загрузки страница покажет данные токена — убедитесь, что это тот токен, с которым вы хотите работать.
 
-<figure><img src="../../.gitbook/assets/image (523).png" alt=""><figcaption><p>Ввод токена и загрузка данных</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-loaded.png" alt=""><figcaption><p>Ввод токена и загрузка данных</p></figcaption></figure>
 
 ### 3. Задайте количество для сжигания
 
@@ -38,15 +38,14 @@ description: Сжигайте указанное количество токен
 Сжигание необратимо: уничтоженные токены навсегда выходят из обращения, вернуть их нельзя.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/image (525).png" alt=""><figcaption><p>Ввод или выбор количества для сжигания</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-amount.png" alt=""><figcaption><p>Ввод или выбор количества для сжигания</p></figcaption></figure>
 
 ### 4. Отправьте сжигание
 
 Ещё раз проверьте количество, нажмите «`Подтвердить сжигание`» и подтвердите транзакцию в появившемся окне кошелька. После завершения страница сообщит об успешном сжигании.
 
-<figure><img src="../../.gitbook/assets/image (526).png" alt=""><figcaption><p>Подтверждение в кошельке</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/image (527).png" alt=""><figcaption><p>Уведомление об успешном сжигании</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solburn-success.png" alt=""><figcaption><p>Уведомление об успешном сжигании</p></figcaption></figure>
 
 ## Результат и важные замечания
 
