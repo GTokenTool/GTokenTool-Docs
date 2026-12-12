@@ -4,10 +4,6 @@ A ferramenta de envio em lote da GTokenTool serve para mandar TRX ou tokens TRC-
 
 A taxa da plataforma é de **30 TRX por lote**, com até **200 endereços** por lote e sem cobrança por endereço; a energia da rede é cobrada à parte. TRX e qualquer token TRC-20 seguem o mesmo fluxo.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Antes de começar
 
 1. TronLink ou qualquer carteira de navegador que injete o objeto da rede Tron.
@@ -118,3 +114,4 @@ No envio de TRC-20, só o total do lote é autorizado ao contrato; o restante do
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

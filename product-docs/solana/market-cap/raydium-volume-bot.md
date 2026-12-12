@@ -6,12 +6,6 @@ description: 從 Raydium 入口進入同一套市值管理工具，預設 DEX �
 
 Raydium 入口開啟的是同一套「市值管理」工具，只是左側導航為 Raydium，右側欄為「本模組 · Raydium 專區」，預設 DEX 為 Raydium AMM。頁面標題仍是「市值管理」，四種模式、錢包列表和執行日誌與 Jup 入口相同。完整的代幣對、模式和費用說明，見 [市值管理機器人教程](jup-volume-bot.md)。
 
-
-
-## 影片演示
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## 準備事項
 
 1. 一臺電腦或一部手機，並已安裝 Solana 錢包（[幻影錢包 Phantom 安裝教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
@@ -78,3 +72,4 @@ Raydium 入口開啟的是同一套「市值管理」工具，只是左側導航
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

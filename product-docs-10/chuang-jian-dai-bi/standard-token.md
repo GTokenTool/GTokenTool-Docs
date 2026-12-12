@@ -8,11 +8,11 @@ description: "Standart token oluşturma akışı: ağı seçin, cüzdanı bağla
 
 Standart token en çok kullanılan türdür: sözleşme temizdir, işlem vergisi ve ek mekanizma yoktur, dağıtım tamamlandıktan sonra cüzdanda, DEX’lerde ve blok gezginlerinde sorunsuz çalışır. 14 EVM ağını destekler; form ve adımlar her ağda birebir aynıdır, tek fark token standardı ve platformun dağıtım ücretidir.
 
-İşlem vergisi veya temettü mekanizması istiyorsanız önce [Token türlerinin karşılaştırması](dai-bi-lei-xing.md) sayfasına bakın; ağ listesi ve ücretler için [Çoklu zincirde tek tıkla token çıkarma](../evm/start/duo-lian-zhi-chi.md).
-
 ## Video rehberi
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+İşlem vergisi veya temettü mekanizması istiyorsanız önce [Token türlerinin karşılaştırması](dai-bi-lei-xing.md) sayfasına bakın; ağ listesi ve ücretler için [Çoklu zincirde tek tıkla token çıkarma](../evm/start/duo-lian-zhi-chi.md).
 
 ## Önkoşullar
 
@@ -106,3 +106,4 @@ Sözleşme adresini kopyalayıp ilgili ağın blok gezgininde aratın; tokenı v
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

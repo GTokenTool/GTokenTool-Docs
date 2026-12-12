@@ -10,8 +10,6 @@ Este guia entra pela entrada “valor de mercado”, onde a DEX padrão é PumpF
 
 ## Demonstração em vídeo
 
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Antes de começar
 
 1. Um computador ou celular com uma carteira Solana instalada ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -125,7 +123,6 @@ Depois de clicar em “Iniciar”, mantenha a página aberta e clique em “Para
 
 **A:** Tudo fica na mesma página de valor de mercado. Veja [Volume anti-sanduíche Pump.fun](pump.fun-market-cap-anti-pinch-brush-amount.md), [Venda rápida multithread](market-cap-multi-threaded-rapid-market-dumping.md) e [Bot de volume Raydium](raydium-volume-bot.md). Bonk é um item da “escolha de DEX”, sem página própria.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -139,3 +136,4 @@ Depois de clicar em “Iniciar”, mantenha a página aberta e clique em “Para
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -8,10 +8,6 @@ Lo strumento di creazione liquidità di GTokenTool crea un pool su Cetus per il 
 
 La commissione di servizio è di **1 SUI per operazione**; il costo di creazione pool di Cetus e il gas di rete sono a parte.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Installa Sui Wallet (oggi si chiama Slush): [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -87,3 +83,4 @@ Ricontrolla coppia, prezzo iniziale, quantità e il "Costo 1 SUI" mostrato in pa
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

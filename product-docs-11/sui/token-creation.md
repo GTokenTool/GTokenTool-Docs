@@ -8,10 +8,6 @@ Con lo strumento di emissione Sui di GTokenTool non serve scrivere una riga di c
 
 La commissione di servizio è di **10 SUI per deploy**, il gas di rete è a parte.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Installa Sui Wallet (oggi si chiama Slush): [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -105,3 +101,4 @@ A deploy completato trovi transazione e informazioni del token su [Sui Explorer]
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

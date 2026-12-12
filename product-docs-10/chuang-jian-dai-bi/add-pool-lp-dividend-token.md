@@ -8,6 +8,10 @@ description: "Havuz ekleme (LP temettüsü) token: işlem vergisi LP ağırlığ
 
 Havuz ekleme (LP temettüsü) token, alım satım işlem ücretinin bir kısmını LP ağırlığına göre gerçek likidite sağlayıcılara dağıtır: havuza likidite eklemiş ve LP elinde tutan adresler paylarına göre temettü alır. Havuzu derinleştirmek, kaymayı azaltmak ve uzun vadeli piyasa yapıcılığını teşvik etmek isteyen projeler için bu tür uygundur.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Temettü yalnızca LP’lere gittiği için önce likidite olması gerekir; sayfadaki «Minimum havuz ekleme tutarı» eşiğin altındaki havuz ekleme işlemlerini engeller.
 
 ## Önkoşullar
@@ -90,3 +94,4 @@ Sayfa sözleşme adresini ve «Token yönetimi» girişini gösterir. Tokenın a
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

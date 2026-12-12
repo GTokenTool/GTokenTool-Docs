@@ -13,8 +13,6 @@ description: "Site oficial da G TOKEN: https://www.gtokentool.com"
 
 ### Tutorial de código aberto na CORE:
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Entre na chain CORE para verificar o código e abrir o fonte.
@@ -50,3 +48,4 @@ description: "Site oficial da G TOKEN: https://www.gtokentool.com"
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

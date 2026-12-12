@@ -8,12 +8,6 @@ description: "De Raydium-ingang opent dezelfde set tools voor marktkapitalisatie
 
 De Raydium-ingang opent dezelfde tool voor «marktkapitalisatiebeheer»; alleen staat links in de navigatie Raydium en rechts «Deze module · Raydium-zone», met Raydium AMM als standaard DEX. De paginatitel blijft «Marktkapitalisatiebeheer», en de vier modi, de walletlijst en het uitvoeringslog zijn gelijk aan de Jup-ingang. De volledige uitleg over handelsparen, modi en kosten staat in [Volume bot voor Jupiter](jup-volume-bot.md).
 
-
-
-## Videodemo
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -80,3 +74,4 @@ De knoppen in «Uitvoeringslog» zijn dezelfde: «Start», «Stop», «Log wisse
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

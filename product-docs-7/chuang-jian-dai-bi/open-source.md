@@ -14,8 +14,6 @@ description: "موقع G TOKEN الرسمي: https://www.gtokentool.com"
 
 ### درس فتح الكود على CORE:
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### ادخل إلى سلسلة CORE للتحقق من الكود وفتحه.
@@ -51,3 +49,4 @@ description: "موقع G TOKEN الرسمي: https://www.gtokentool.com"
 > تحتفظ GTokenTool بحق تعديل هذا الإعلان أو تغييره أو إلغائه في أي وقت ولأي سبب، دون إشعار مسبق.
 >
 > المعلومات أعلاه للاطلاع فقط؛ ولا توصي GTokenTool بأي أصل رقمي أو منتج أو نشاط على هذه المنصة ولا تضمنه. أسعار الأصول الرقمية شديدة التقلب، ويحمل الاستثمار والتداول مخاطر كبيرة. **استثمر بحذر.**
+

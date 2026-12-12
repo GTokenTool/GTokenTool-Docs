@@ -10,10 +10,6 @@ Met marktkapitalisatiebeheer stel je transactieopdrachten vooraf in en voert de 
 
 Dit artikel gaat uit van de ingang «Marktkapitalisatie», waar de standaard DEX PumpFun AMM is, en gebruikt «pumpen» als volledig voorbeeld. Uitleg over anti-MEV-volume, dumpen met meerdere threads en de Raydium-ingang vind je via de links onderaan.
 
-## Videodemo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -140,3 +136,4 @@ Laat de pagina open staan nadat je op «Start» hebt geklikt en klik op «Stop»
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

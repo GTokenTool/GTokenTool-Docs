@@ -6,10 +6,6 @@ GTokenTool's batch sweep tool sweeps TRX or TRC-20 assets from many wallets into
 
 The platform fee is **2 TRX per collected address**, with network energy on top. When a source address has no energy, the tool rents **65,000** energy before sending. Private keys stay in page memory and are used for local signing only.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Before you start
 
 1. A destination address to receive the assets.
@@ -105,3 +101,4 @@ Leave the amount empty and this tool moves every asset out of the wallet. On you
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

@@ -6,11 +6,13 @@ description: "Flujo de creación de un token estándar: elegir red, conectar el 
 
 El token estándar es el tipo más usado: contrato limpio, sin impuesto de transacción ni mecanismos extra, y tras desplegarlo funciona directamente en monederos, DEX y exploradores. Admite 14 redes EVM; el formulario y los pasos son idénticos en todas y solo cambian el estándar del token y la tarifa de despliegue.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
 Si necesitas impuesto de transacción o dividendos, consulta primero [Comparativa de tipos de token](dai-bi-lei-xing.md); la lista de redes y tarifas está en [Compatibilidad multicadena](../evm/start/duo-lian-zhi-chi.md).
 
 ## Tutorial en vídeo
-
-{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Preparación
 
@@ -104,3 +106,4 @@ Copia la dirección del contrato y búscala en el explorador de la red para ver 
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

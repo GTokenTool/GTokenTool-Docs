@@ -11,10 +11,6 @@ Der **Flap-Innenpool von GTokenTool** bündelt „Flap-Token erstellen“ und �
 
 Der ganze Ablauf braucht **keine verbundene Browser-Wallet**: Zahlung und Erstellung laufen über die Wallets, die du auf der Seite importierst oder erzeugst; signiert wird nur lokal.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder ein Handy.
@@ -170,3 +166,4 @@ Nach **Erstellen bestätigen** signiert die Seite lokal und sendet: Plattform-Se
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

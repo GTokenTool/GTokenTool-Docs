@@ -6,10 +6,6 @@ GTokenTool'un toplu toplama aracı, birden çok cüzdandaki TRX veya TRC-20 varl
 
 Platformun hizmet ücreti **toplanan her adres için 2 TRX**'tir; ağ enerjisi ayrıca hesaplanır. Kaynak adreste enerji yoksa araç önce **65.000** enerji kiralayıp öyle gönderir. Özel anahtarlar yalnızca bu sayfanın belleğinde, yerel imzalama için kullanılır.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Önkoşullar
 
 1. Varlıkların aktarılacağı bir hedef adres.
@@ -105,3 +101,4 @@ Tutar girmezseniz bu araç cüzdandaki varlığın tamamını aktarır. İlk kul
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine göre değiştirme, düzenleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlıklara yatırım yapmak ve işlem açmak ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

@@ -10,10 +10,6 @@ GTokenTool's token snapshot tool reads where a token's holdings sit at one momen
 
 Snapshots are commonly used to distribute airdrops, settle voting power or reward lists, and to check holder concentration or identify large holders.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Before you start
 
 1. The contract address (mint address) of the token you want to snapshot.
@@ -88,3 +84,4 @@ When the snapshot finishes, you can review the results on the page and download 
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

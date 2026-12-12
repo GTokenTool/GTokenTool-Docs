@@ -6,11 +6,11 @@ description: Tanpa menulis kode, menerbitkan token SPL di Solana sekali klik, me
 
 Alat penerbitan sekali klik GTokenTool mengubah proses pembuatan token SPL menjadi formulir visual: isi nama, simbol, desimal, supply, dan unggah logo; setelah dikonfirmasi, token terbit di Solana tanpa menulis kode. Alat ini juga mendukung pembuatan alamat kontrak "vanity", serta pilihan melepas otoritas update, freeze, dan mint saat pembuatan.
 
-Artikel ini membahas token SPL standar. Jika memerlukan token dengan pajak transfer, lihat [Solana: membuat token SPL Token-2022 berbiaya](token-2022-creation.md).
-
 ## Tutorial video
 
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
+Artikel ini membahas token SPL standar. Jika memerlukan token dengan pajak transfer, lihat [Solana: membuat token SPL Token-2022 berbiaya](token-2022-creation.md).
 
 ## Persiapan
 
@@ -184,3 +184,4 @@ Setelah berhasil, halaman menampilkan popup berisi alamat token; salin dan simpa
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

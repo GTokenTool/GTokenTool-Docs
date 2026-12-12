@@ -8,10 +8,6 @@ El bot de capitalización de Sui de GTokenTool compra, vende y genera volumen au
 
 La comisión de plataforma es de **0,02 SUI por transacción en cadena**, más gas.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un móvil.
@@ -111,3 +107,4 @@ Vuelve a la pestaña «Bot», marca los monederos y pulsa «Iniciar»; el regist
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

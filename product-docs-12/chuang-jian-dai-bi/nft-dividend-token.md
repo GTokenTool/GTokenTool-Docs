@@ -8,6 +8,10 @@ description: "NFT-dividend + LP-dividendtoken: de transactiekosten gaan tegelijk
 
 Dit type verdeelt de aan- en verkoopkosten over twee groepen tegelijk: adressen die een NFT uit de opgegeven collectie houden, en LP's die liquiditeit aan de pool hebben toegevoegd. Geschikt voor projecten die al een NFT-community hebben en NFT en token aan elkaar willen koppelen.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/QK8DcUxqw9k" %}
+
 Het NFT-contract moet een door het platform uitgegeven, niet-verbrandbare collectie zijn; met een andere ERC-721 kan de kaartscan overslagen worden of kan het dividend niet worden uitbetaald.
 
 ## Vereisten
@@ -93,3 +97,4 @@ De pagina toont het contractadres en de ingang «Tokenbeheer». Wil je kunnen ha
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

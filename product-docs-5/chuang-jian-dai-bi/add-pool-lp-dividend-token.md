@@ -6,6 +6,10 @@ description: "Token com pool (dividendos de LP): o imposto das negociações é 
 
 O token com pool (dividendos de LP) distribui parte do imposto de compra e venda aos provedores de liquidez de verdade, conforme o peso de cada LP: quem adicionou liquidez ao pool e detém LP recebe dividendos na proporção da fatia. É o tipo certo para projetos que querem aprofundar o pool, reduzir o slippage e incentivar a formação de mercado no longo prazo.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Os dividendos vão só para quem tem LP, então é preciso haver liquidez antes. O “Valor mínimo de liquidez” na página serve justamente para barrar operações abaixo do piso.
 
 ## Preparação
@@ -88,3 +92,4 @@ A página mostra o endereço do contrato e o atalho “Gestão de tokens”. Par
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

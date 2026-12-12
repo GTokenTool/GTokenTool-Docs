@@ -8,11 +8,11 @@ description: "Solana’da NFT oluşturun: NFT modunu seçin, görseli yükleyin,
 
 GTokenTool’un NFT oluşturma özelliği Solana’da NFT (değiştirilemez token) basmak için kullanılır: görseli yükleyin, adı, sembolü ve açıklamayı girin; onayladığınızda zincir üstünde benzersiz bir dijital koleksiyon parçası oluşur. Araç Metaplex’in resmi standardına uygundur; protokol ayrıntılarını bilmeniz veya kod yazmanız gerekmez.
 
-Dijital sanatçıların eser yayınlaması, proje ekiplerinin NFT bilet veya üyelik kartı hazırlaması ve sıradan kullanıcıların kendi zincir üstü hatıra eşyalarını basması için uygundur. Arayüzü adım adım ekran görüntüleriyle takip etmek istiyorsanız [Solana’da nasıl NFT oluşturulur](solana-mint-nft.md) sayfasına bakabilirsiniz.
-
 ## Video rehberi
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
+Dijital sanatçıların eser yayınlaması, proje ekiplerinin NFT bilet veya üyelik kartı hazırlaması ve sıradan kullanıcıların kendi zincir üstü hatıra eşyalarını basması için uygundur. Arayüzü adım adım ekran görüntüleriyle takip etmek istiyorsanız [Solana’da nasıl NFT oluşturulur](solana-mint-nft.md) sayfasına bakabilirsiniz.
 
 ## Önkoşullar
 
@@ -116,3 +116,4 @@ Ardından “`Tokenları yönet`” bölümüne girip NFT listesinde yeni oluşt
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

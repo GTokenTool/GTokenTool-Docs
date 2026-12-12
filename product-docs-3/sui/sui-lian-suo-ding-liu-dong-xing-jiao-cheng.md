@@ -6,10 +6,6 @@ description: "Kunci likuiditas Sui: mengirim token LP ke alamat black hole untuk
 
 Cara mengunci likuiditas adalah mengirim token LP pool likuiditas ke alamat black hole agar tidak ada yang bisa mengambilnya kembali, sehingga membuktikan kepada komunitas bahwa likuiditas tidak akan ditarik. Tutorial ini memakai contoh pengiriman langsung dari dompet; sebelum operasi pastikan jaringan benar dan saldo cukup untuk gas.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Persiapan
 
 1. Pasang dan cadangkan dompet Sui Wallet (kini Slush): [Tutorial memasang dan memakai dompet Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -81,3 +77,4 @@ Pilih jumlah yang akan dikirim (yaitu proporsi likuiditas yang dikunci), klik `c
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

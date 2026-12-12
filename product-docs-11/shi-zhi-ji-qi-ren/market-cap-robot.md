@@ -6,6 +6,10 @@ description: "Bot capitalizzazione: fai volume, compra e vendi con i tuoi portaf
 
 Il bot capitalizzazione usa i portafogli che generi o importi per comprare e vendere il tuo token: volume e attività degli holder arrivano da portafogli sotto il tuo controllo, non da portafogli presi in affitto. Le strategie sono acquisto, vendita, volume di scambio e compra sui ribassi per rivendere sui rialzi (anche in versione anti-sandwich); intervalli di importo, pause e slippage sono regolabili e ogni transazione finisce nel log di esecuzione.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 Il bot gira nella tua scheda del browser e non carica nulla su un server; la rete segue il menu in cima alla pagina e funziona su tutte le chain EVM supportate dal sito principale.
 
 ## Preparativi
@@ -92,3 +96,4 @@ Il log mostra ogni ciclo e ogni transazione; l'hash si apre direttamente nell'ex
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

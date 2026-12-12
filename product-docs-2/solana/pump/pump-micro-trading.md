@@ -6,10 +6,6 @@ description: Dùng ví nhập liên tục đặt lệnh mua nhỏ cho token pump
 
 “Giao dịch nhỏ”dùng các ví nhập để lặp lại nhiều lệnh mua nhỏ cho token đã chọn. Bạn đặt được khoảng tiền mỗi lần mua, khoảng cách thực thi, thứ tự ví và có giới hạn số vòng hay không. Việc token có lên trang chủ Pump hay không do quy tắc của nền tảng quyết định, công cụ không bảo đảm kết quả hiển thị. Trong lúc chạy, hãy để trang luôn mở.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Chuẩn bị
 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), mạng là **Solana Mainnet**.
@@ -101,3 +97,4 @@ Khi chưa kết nối, nút là **Connect**; kết nối và tích chọn ví xo
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

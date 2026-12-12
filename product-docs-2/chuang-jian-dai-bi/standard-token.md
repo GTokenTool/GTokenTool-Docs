@@ -6,11 +6,11 @@ description: "Quy trình tạo token chuẩn: chọn mạng, kết nối ví, đ
 
 Token chuẩn là loại dùng phổ biến nhất: hợp đồng sạch, không có thuế giao dịch hay cơ chế thêm, triển khai xong là dùng bình thường trong ví, DEX và trình duyệt khối. Loại này hỗ trợ 14 mạng EVM; biểu mẫu và các bước trên mọi mạng giống hệt nhau, chỉ khác tiêu chuẩn token và phí triển khai nền tảng.
 
-Cần thuế giao dịch hoặc cơ chế chia thưởng thì xem trước [So sánh các loại token](dai-bi-lei-xing.md); danh sách mạng và phí xem tại [Phát hành đa chuỗi](../evm/start/duo-lian-zhi-chi.md).
-
 ## Video hướng dẫn
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Cần thuế giao dịch hoặc cơ chế chia thưởng thì xem trước [So sánh các loại token](dai-bi-lei-xing.md); danh sách mạng và phí xem tại [Phát hành đa chuỗi](../evm/start/duo-lian-zhi-chi.md).
 
 ## Chuẩn bị
 
@@ -104,3 +104,4 @@ Sao chép địa chỉ hợp đồng, tìm trên trình duyệt khối của m�
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

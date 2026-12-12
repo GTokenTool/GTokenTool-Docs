@@ -8,10 +8,6 @@ Die Viele-zu-viele-Überweisung von GTokenTool verteilt gezielt von **mehreren S
 
 Die Servicegebühr der Plattform beträgt **0,001 SOL pro Paar** und wird vom **Sende-Wallet des jeweiligen Paars** gezahlt (zuzüglich Netzwerkgebühr).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) zum Verbinden der Seite (falls die Seite das verlangt).
@@ -102,3 +98,4 @@ Private Schlüssel werden nur lokal zum Signieren verwendet; die Plattform samme
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

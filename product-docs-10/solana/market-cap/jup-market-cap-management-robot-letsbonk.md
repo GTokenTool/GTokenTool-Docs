@@ -11,10 +11,6 @@ hidden: true
 
 Tam adımlar (token çifti seçimi, cüzdan içe aktarma, dört mod, ücretler ve çalışma günlüğü) için [Jup piyasa değeri yönetim botu rehberi](jup-volume-bot.md) sayfasına bakın. Bu sayfa yalnızca Bonk’un nasıl seçileceğini anlatır.
 
-## Video gösterim
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon ve kurulu bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -72,3 +68,4 @@ Parametreleri doğruladıktan sonra "Çalışma günlüğü" bölümünde "Başl
 > GTokenTool bu duyuruyu önceden haber vermeksizin, herhangi bir gerekçeyle ve tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen yatırımınızı dikkatle yapın.**
+

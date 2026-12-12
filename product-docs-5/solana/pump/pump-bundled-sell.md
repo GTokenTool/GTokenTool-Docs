@@ -6,10 +6,6 @@ description: Venda posições da pump.fun em bundle, com várias carteiras, tudo
 
 «Venda em lote com várias carteiras» coloca a venda de até cerca de 34 endereços na mesma execução em bundle, para concentrar a saída no mesmo bloco. A página mostra **0.005 SOL** de taxa por carteira (0.001 SOL para membros). Sobre quem paga o Jito / a gorjeta, a explicação de custos do formulário e a introdução/guia do topo da página não são totalmente coerentes: vale o que a página mostrar antes de enviar (veja os passos e as perguntas abaixo).
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Preparação
 
 1. Um computador ou celular com uma carteira Solana instalada ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -82,7 +78,6 @@ A introdução do topo e a linha «quem paga» do guia ainda dizem: o primeiro e
 
 **A:** Precisam. Cada endereço paga a própria taxa de rede com o próprio saldo, mesmo que a taxa de serviço fique com o primeiro endereço.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -96,3 +91,4 @@ A introdução do topo e a linha «quem paga» do guia ainda dizem: o primeiro e
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

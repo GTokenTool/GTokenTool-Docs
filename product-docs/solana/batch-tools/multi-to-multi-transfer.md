@@ -8,10 +8,6 @@ GTokenTool 的多對多轉賬用於**多個傳送錢包 → 多個收款地址**
 
 平臺服務費為 **0.001 SOL / 對**，由**該對的傳送錢包**支付（另加網路費）。
 
-## 影片教程
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation)），用於連線頁面（若頁面需要）。
@@ -102,3 +98,4 @@ GTokenTool 的多對多轉賬用於**多個傳送錢包 → 多個收款地址**
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

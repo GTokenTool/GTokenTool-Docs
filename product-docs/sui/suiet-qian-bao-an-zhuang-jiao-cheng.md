@@ -8,10 +8,6 @@ Suiet 是 Sui 生態中使用較廣的去中心化開源錢包，由第三方開
 
 如果覺得 Sui Wallet 不好用，GTokenTool 也推薦使用 Suiet 錢包。
 
-## 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備事項
 
 1. 使用 Chrome 或基於 Chromium 的瀏覽器（Edge 等）。
@@ -124,3 +120,4 @@ Suiet 目前沒有中文介面，但頁面結構與常見錢包類似：
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

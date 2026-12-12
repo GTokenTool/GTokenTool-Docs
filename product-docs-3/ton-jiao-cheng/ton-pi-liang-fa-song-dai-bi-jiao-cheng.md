@@ -6,10 +6,6 @@ description: Langkah lengkap transfer massal TON
 
 Dengan alat kirim massal, kirim TON native atau token Jetton ke banyak alamat sekaligus. Isi alamat token, tempel atau unggah daftar penerima, periksa pratinjau, lalu tanda tangani per batch di dompet. Maksimal 100 alamat per batch, biaya layanan 0,02 TON/alamat, gas on-chain terpisah.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Persiapan
 
 1. Dompet Tonkeeper ([Cara memasang dompet Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -112,3 +108,4 @@ Kontrak massal menyiapkan gas; sisa yang tidak terpakai otomatis dikembalikan.
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

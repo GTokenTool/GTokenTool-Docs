@@ -8,10 +8,6 @@ description: "Koop pump.fun-tokens met meerdere geïmporteerde wallets in hetzel
 
 “Batchaankoop met geïmporteerde wallets” laat meerdere wallets via routing samen kopen in hetzelfde Jito-bundle. Volgens de uitleg op de pagina kunnen op de Pump bonding curve en PumpSwap ongeveer **10** wallets mee en op Raydium ongeveer **15**; de servicekosten zijn **0.005 SOL per wallet** (abonnement 0.001 SOL) en worden samen met de Jito-tip door de **eerste geïmporteerde wallet** betaald; de slippage staat vast op 100%.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)) op **Solana Mainnet**.
@@ -95,3 +91,4 @@ Kies bij “03 Versnellingstip” standaard, snel, extreem snel of een eigen tip
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

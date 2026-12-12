@@ -11,10 +11,6 @@ Le token à dividendes repose sur le standard Token-2022 : vous fixez un taux de
 
 Si vous préférez percevoir les frais vous-même et les retirer, consultez [Créer un token SPL Token-2022 avec frais de transfert](token-2022-creation.md).
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone.
@@ -169,3 +165,4 @@ Vous pouvez également rechercher l’adresse du token sur l’explorateur de bl
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

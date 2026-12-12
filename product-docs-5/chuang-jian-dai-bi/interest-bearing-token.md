@@ -6,6 +6,10 @@ description: "Token com juros compostos: o saldo em carteira cresce com juros co
 
 O token com juros compostos faz o saldo que você segura crescer continuamente a uma taxa diária, durante o período configurado: o saldo aumenta sozinho com o tempo, para no fim do prazo e fica no valor final, sem voltar ao principal.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 É o tipo certo para projetos com incentivo claro ao holding de longo prazo. Os parâmetros de juros podem ser definidos já na implantação ou ativados depois, no painel do token; a partir do momento em que os juros começam, os parâmetros ficam travados.
 
 ## Preparação
@@ -89,3 +93,4 @@ A página mostra o endereço do contrato e o atalho “Gestão de tokens”. Par
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

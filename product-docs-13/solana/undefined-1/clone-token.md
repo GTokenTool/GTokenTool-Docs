@@ -24,10 +24,6 @@ The **GTokenTool** platform's **Solana Clone Token** utility enables project man
 No programming required, easily clone an existing Solana token. Simply enter the contract address of the existing token to quickly deploy a new independent token on the Solana blockchain.
 {% endhint %}
 
-### वीडियो ट्यूटोरियल
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## **Preparation**
 
 * A computer or a mobile phone
@@ -132,3 +128,4 @@ The token creation process is greatly affected by the local network environment.
 > **जोखिम अस्वीकरण**
 >
 > जानकारी केवल संदर्भ के लिए है। GTokenTool किसी संपत्ति की सिफारिश या गारंटी नहीं करता। कीमतें अस्थिर हैं — सावधानी से निवेश करें।
+

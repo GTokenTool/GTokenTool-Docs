@@ -6,6 +6,10 @@ description: '통합 유동성 생성 페이지에서 Raydium CLMM 집중 유동
 
 GTokenTool의 **유동성 풀 생성** 도구는 여러 플랫폼 풀 생성을 한 페이지에 모았습니다. 지갑을 연결하고 풀 유형 '**CLMM 스테이블 풀**'을 선택해 토큰 쌍과 수량(또는 가격)을 입력하고 서명하면 온체인에 올라갑니다. 현재 입구는 통합 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)이며 이 글은 **CLMM 스테이블 풀** 절차만 설명합니다. 플랫폼 서비스 요금은 **0.08 SOL/풀**(풀 생성 시 1회)입니다. 온체인 거래 플랫폼 풀 생성비/계정 렌트는 별도로 공식 약 **0.15 SOL**, 약 **0.25 SOL** 예약을 권장합니다. Raydium **CLMM**(집중 유동성). 설정한 가격 구간 주변에 유동성을 공급하는 데 적합하며 단일 자산 풀(대상 토큰만 예치)을 지원합니다.
 
+## 동영상 튜토리얼
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 ## 준비 사항
 
 1. Solana 지갑([Phantom 지갑 설치 튜토리얼](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation))과 **Solana Mainnet** 연결.
@@ -89,3 +93,4 @@ CLMM은 **초기 가격**과 예치 수량을 입력해야 하며 가격 구간�
 > GTokenTool은 사전 통지 없이 언제든지 전적인 재량으로 본 공지를 수정, 변경 또는 취소할 권리를 보유합니다.
 >
 > 위 정보는 참고용이며, GTokenTool은 본 플랫폼의 어떠한 가상 자산, 제품 또는 프로모션에 대해서도 추천이나 보증을 하지 않습니다. 가상 자산의 가격 변동성은 매우 크며, 가상 자산 투자·거래에는 큰 리스크가 따릅니다. **신중하게 투자하세요.**
+

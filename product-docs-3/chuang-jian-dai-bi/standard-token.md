@@ -6,11 +6,11 @@ description: "Alur pembuatan token standar: pilih jaringan, hubungkan dompet, is
 
 Token standar adalah jenis yang paling umum dipakai: kontraknya bersih, tanpa pajak transaksi dan mekanisme tambahan, sehingga setelah deploy bisa langsung dipakai di dompet, DEX, dan block explorer. Jenis ini mendukung 14 jaringan EVM; formulir dan langkahnya identik di semua jaringan, yang berbeda hanya standar token dan biaya deploy platform.
 
-Jika butuh pajak transaksi atau pembagian dividen, lihat dulu [Perbandingan jenis token](dai-bi-lei-xing.md); daftar jaringan dan biaya ada di [Dukungan multi-chain](../evm/start/duo-lian-zhi-chi.md).
-
 ## Tutorial video
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Jika butuh pajak transaksi atau pembagian dividen, lihat dulu [Perbandingan jenis token](dai-bi-lei-xing.md); daftar jaringan dan biaya ada di [Dukungan multi-chain](../evm/start/duo-lian-zhi-chi.md).
 
 ## Persiapan
 
@@ -104,3 +104,4 @@ Salin alamat kontrak dan cari di block explorer jaringan terkait untuk melihat t
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

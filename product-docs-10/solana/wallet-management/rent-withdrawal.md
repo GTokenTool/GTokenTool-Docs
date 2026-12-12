@@ -10,10 +10,6 @@ Solana’da her token hesabı yaklaşık **0.00204 SOL** kira kilitler. GTokenTo
 
 Hizmet ücreti geri alınan tutarın **%5**’idir (hesap başına yaklaşık **0.0001 SOL**). Geri alma yapılabilmesi için cüzdan bakiyesi **0.001 SOL**’den büyük olmalıdır (ağ ücretini karşılamak için).
 
-## Video rehberi
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -93,3 +89,4 @@ Boş olmayan bir hesap yakıldıktan sonra işlem geri alınamaz. Listede değer
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

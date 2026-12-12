@@ -10,8 +10,6 @@ De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van poo
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Vereisten
@@ -101,3 +99,4 @@ Bewaar na het aanmaken het **pooladres** en de transactiehandtekening, controlee
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

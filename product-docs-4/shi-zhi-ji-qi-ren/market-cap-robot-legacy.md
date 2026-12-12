@@ -6,10 +6,6 @@ description: "Bot de capitalización (versión antigua): interfaz y flujo de la 
 
 > Este es el tutorial de la versión antigua del bot. La versión nueva ya está disponible; consulta la interfaz y las funciones en [Bot de capitalización](market-cap-robot.md).
 
-## Videotutorial del bot de capitalización
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Cadenas y swaps compatibles
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +252,4 @@ Pulsa el botón de recolección junto al token para reunir en una dirección los
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -6,6 +6,10 @@ description: Sweep BNB or BEP20 tokens from many wallets into one main address i
 
 **GTokenTool**'s **batch sweep tool** pulls assets from many wallets into one. It targets a specific asset, accepts private keys for as many addresses as you have, and runs the whole sweep automatically, so scattered funds land in a single place. The point is simpler fund management: less admin, much faster consolidation, and almost no learning curve. It suits **Web3 investors, airdrop farmers, and asset managers** running a large set of wallets who want a tidier wallet fleet and an easy way to pull funds back in.
 
+## Video tutorial
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Before you start
 
 * The private keys of the source wallets you want to collect from, one per line.
@@ -65,3 +69,4 @@ Check the destination address and the number of wallets, then click **Start coll
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

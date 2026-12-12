@@ -6,11 +6,9 @@ description: 在統一建立流動性頁選擇 Raydium AMM V4，自動建立 Ope
 
 GTokenTool 的**建立流動性池**工具把多平臺建池收進同一頁面：連線錢包後選擇池型別「**AMM V4**」，填寫代幣對與數量（或價格），簽名即可上鍊。現網入口統一為 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只講解 **AMM V4** 流程。 平臺服務費為 **0.08 SOL / 池**（建池時收取一次）。鏈上另計交易平臺建池費/賬戶租金：主網在報價流動性之外常見合計約 **0.80 SOL** 預留量級（含自動建市場）；測試網因 Raydium 建池費更高可能約 **1.65 SOL**。 Raydium **AMM V4**（文件裡常稱 AMM V2/V4/標準池，本質同一類標準 AMM）。
 
-## 影片教程
+## 影片教學
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## 準備事項
 
@@ -99,3 +97,4 @@ AMM V4 **會在建池過程中自動建立 OpenBook 市場**，無需再單獨�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

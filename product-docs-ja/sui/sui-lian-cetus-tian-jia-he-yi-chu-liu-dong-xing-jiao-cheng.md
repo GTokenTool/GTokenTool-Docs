@@ -6,10 +6,6 @@ description: Sui Cetus で流動性を追加・削除：既存プールでポジ
 
 この記事では、Cetus の既存流動性プールに流動性を追加または削除する方法を説明します。操作前に、ウォレットが正しいネットワークに接続され、Gas を支払える残高があることを確認してください。
 
-## 動画チュートリアル
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備
 
 1. Sui Wallet（現名称 Slush）をインストールしてバックアップ済み：[Sui Wallet のインストールと使い方](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -88,3 +84,4 @@ description: Sui Cetus で流動性を追加・削除：既存プールでポジ
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

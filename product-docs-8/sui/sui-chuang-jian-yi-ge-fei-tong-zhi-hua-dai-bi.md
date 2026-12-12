@@ -6,10 +6,6 @@ description: "Créer un NFT sur Sui : exemple de module Move pour émettre un to
 
 Sur Sui, tout est objet, et un objet est unique, non fongible et doté d’un propriétaire : techniquement, publier un type de base suffit donc à créer un NFT donné. Cet article fournit un module Move d’exemple exécutable tel quel sur le Devnet, qui illustre le mint d’un NFT, son transfert, la mise à jour de sa description et sa destruction.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Prérequis
 
 1. Installez le Sui CLI et un environnement de développement Move.
@@ -159,3 +155,4 @@ Publiez le module avec le Sui CLI, puis appelez `mint_to_sender` en passant le n
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou opération promotionnelle présenté sur sa plateforme. Le prix des actifs virtuels est extrêmement volatil ; investir et négocier des actifs virtuels comporte des risques majeurs. **Investissez avec prudence.**
+

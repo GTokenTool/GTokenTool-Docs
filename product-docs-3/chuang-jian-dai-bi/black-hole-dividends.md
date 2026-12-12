@@ -6,11 +6,11 @@ description: "Token dividen black hole: sebagian pajak transaksi dibakar, sebagi
 
 Token dividen black hole memungut biaya dari transaksi beli dan jual: sebagian ditransfer ke alamat black hole untuk dibakar, sebagian diberikan sebagai hadiah kepada pemegang yang secara aktif mengirim token ke alamat black hole. Token apa yang dipakai untuk dividen dan bagaimana tarif dibagi ditentukan saat deploy; token dividen tidak bisa diubah setelah deploy.
 
-Dividen bergantung pada volume transaksi nyata dan tindakan pembakaran pengguna — tidak muncul dari udara. Logika kontrak jenis ini kompleks, gas transaksi lebih tinggi, dan tidak disarankan dipakai di chain ber-gas mahal seperti ETH.
-
 ## Tutorial video
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Dividen bergantung pada volume transaksi nyata dan tindakan pembakaran pengguna — tidak muncul dari udara. Logika kontrak jenis ini kompleks, gas transaksi lebih tinggi, dan tidak disarankan dipakai di chain ber-gas mahal seperti ETH.
 
 ## Persiapan
 
@@ -101,3 +101,4 @@ Halaman menampilkan alamat kontrak dan pintu masuk "Manajemen token". Setelah di
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

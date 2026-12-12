@@ -8,10 +8,6 @@ Alat snapshot token GTokenTool membaca distribusi kepemilikan sebuah token pada 
 
 Snapshot umum dipakai untuk distribusi airdrop, menentukan hak voting atau daftar reward, dan bisa juga untuk melihat konsentrasi kepemilikan atau mengidentifikasi whale.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Persiapan
 
 1. Alamat kontrak token (Mint Address) yang akan di-snapshot.
@@ -86,3 +82,4 @@ Setelah snapshot selesai, hasil bisa dilihat di halaman dan diunduh (file xlsx, 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

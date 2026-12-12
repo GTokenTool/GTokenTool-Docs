@@ -7,10 +7,6 @@ hidden: true
 
 Saat menerbitkan token, menambah pool, dan mengunci di Solana, Anda akan bertemu berbagai "alamat": alamat dompet, mint token, associated token account (ATA), pool likuiditas, Market ID, signature transaksi, dan lain-lain. Memahami pemetaannya mengurangi kesalahan mengirim ke akun yang salah atau mencari pool yang salah.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Persiapan
 
 1. Buka [Solscan](https://solscan.io) atau [Solana Explorer](https://explorer.solana.com) di browser.
@@ -56,8 +52,6 @@ Jika memakai [asisten dompet lokal](https://sol.gtokentool.com/zh-CN/walletManag
 
 ## FAQ
 
-### Q: Mengapa pintu masuk di video berbeda dengan sekarang?
-
 **A:** Setelah produk dirombak, sebagian alat digabung (misalnya pembuatan pool terpadu di CreatePool). Ikuti URL saat ini dan tabel halaman ini; video hanya referensi konsep.
 
 ## Terhubung dengan GTokenTool
@@ -73,3 +67,4 @@ Jika memakai [asisten dompet lokal](https://sol.gtokentool.com/zh-CN/walletManag
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

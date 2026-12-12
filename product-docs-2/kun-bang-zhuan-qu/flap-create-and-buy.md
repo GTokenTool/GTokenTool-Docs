@@ -11,10 +11,6 @@ description: "Tạo token trên Flap và cho nhiều ví mua đầu cùng khối
 
 Toàn bộ quy trình **không cần kết nối ví trình duyệt**; thanh toán và tạo do ví nhập hoặc tạo trong trang thực hiện, khóa riêng chỉ ký cục bộ.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Chuẩn bị
 
 1. Một máy tính hoặc điện thoại.
@@ -156,3 +152,4 @@ Nhấp **Xác nhận tạo**, trang ký cục bộ và gửi: phí dịch vụ n
 ### Q: Khóa riêng có an toàn không?
 
 **A:** Khóa riêng chỉ ký cục bộ trong trình duyệt, không tải lên máy chủ. Dùng ví mới chuyên dụng, thay ngay sau khi tạo xong.
+

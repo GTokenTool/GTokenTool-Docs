@@ -9,10 +9,6 @@ hidden: true
 
 Solana’da token çıkarma, havuz açma ve kilit oluşturma işlemleri yaparken çeşitli "adres"lerle karşılaşırsınız: cüzdan adresi, token mint, ilişkili token hesabı (ATA), likidite havuzu, Market ID, işlem imzası vb. Bu eşlemeleri netleştirmek, yanlış hesaba transfer ve yanlış havuz arama gibi sorunları azaltır.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Önkoşullar
 
 1. Tarayıcıda [Solscan](https://solscan.io) veya [Solana Explorer](https://explorer.solana.com) açın.
@@ -58,8 +54,6 @@ Adresi veya imzayı Solscan arama kutusuna yapıştırın:
 
 ## Sıkça sorulan sorular
 
-### S: Videodaki girişler neden şu ankiyle aynı değil?
-
 **C:** Ürün yenilendikçe bazı araçlar birleştirildi (örneğin havuz oluşturma CreatePool altında toplandı). Güncel URL’ler ve bu sayfadaki tablo esas alınmalı, video kavramsal referans olarak görülmelidir.
 
 ## GTokenTool ile iletişim
@@ -75,3 +69,4 @@ Adresi veya imzayı Solscan arama kutusuna yapıştırın:
 > GTokenTool bu duyuruyu önceden haber vermeksizin, herhangi bir gerekçeyle ve tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen yatırımınızı dikkatle yapın.**
+

@@ -6,10 +6,6 @@ description: Quy trình phát hành token trên LetsBonk và mua theo bó; giữ
 
 Công cụ này dùng để phát hành token trên LetsBonk và mua theo bó. Thao tác dùng chung biểu mẫu với bài Phát hành PUMP và mua theo bó, có thể mở [Pump mở bán và mua](https://sol.gtokentool.com/zh-CN/pump/bundle). Hướng dẫn/FAQ cùng trang vẫn tách riêng LetsBonk: phần giới hạn địa chỉ ghi Pump tối đa 16 địa chỉ nhập, LetsBonk **12**; FAQ ghi Pump **0.02** SOL/địa chỉ (LetsBonk **0.03**), VIP 0.001. Còn khu phát hành của biểu mẫu ghi “hỗ trợ tối đa 12 địa chỉ”, mỗi địa chỉ 0.02 SOL.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Chuẩn bị
 
 1. Máy tính hoặc điện thoại đã cài ví Solana ([Hướng dẫn cài ví Phantom](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -90,3 +86,4 @@ Có thể mở “Thêm thông tin liên hệ” để điền website/Telegram/
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

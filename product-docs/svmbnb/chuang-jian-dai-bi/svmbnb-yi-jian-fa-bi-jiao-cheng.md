@@ -4,10 +4,6 @@
 
 S鏈上近期熱度持續高升，很多使用者都想嘗試在 Solana 鏈上發行屬於自己的代幣，但是發幣需要了解相關程式碼邏輯，門檻較高。[GTokenTool](https://www.gtokentool.com)實現了視覺化的操作頁面，支援使用者在 Solana上輕鬆建立和管理代幣。本文將詳細介紹如何在 GTokenTool 上1分鐘建立您的專屬SOL發幣流程。
 
-## Solana發幣影片演示
-
-{% embed url="https://youtu.be/10d8ZWXfUro" %}
-
 ## Solana發幣準備事項
 
 1.安裝好幻影（Phantom）錢包外掛，安裝教程（[https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation](https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation)）
@@ -193,3 +189,4 @@ S鏈上近期熱度持續高升，很多使用者都想嘗試在 Solana 鏈上�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

@@ -11,10 +11,6 @@ hidden: true
 
 如果只需要收取手续费、由自己提取，请看 [Solana SPL Token 2022手续费代币创建教程](token-2022-creation.md)。
 
-## 视频教程
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## 准备事项
 
 1. 一台电脑或手机。
@@ -169,3 +165,4 @@ hidden: true
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

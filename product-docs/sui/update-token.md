@@ -6,10 +6,6 @@ description: Sui 鏈更新代幣資訊：在管理代幣頁修改名稱、符號
 
 GTokenTool 的 Sui 代幣管理頁內建「更改資訊」功能：開啟「管理代幣」，搜尋或選擇代幣後，切換到「更改資訊」標籤即可修改名稱、符號、Logo 與簡介，不需要再進入其他頁面。能否修改取決於代幣是否保留後設資料修改許可權。
 
-## 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備事項
 
 1. 安裝 Sui Wallet 錢包（現名 Slush）：[Sui Wallet 錢包安裝使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -78,3 +74,4 @@ GTokenTool 的 Sui 代幣管理頁內建「更改資訊」功能：開啟「管�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

@@ -6,6 +6,10 @@ description: BNB oder BEP20-Token aus vielen Wallets gebündelt auf eine Hauptad
 
 Das **Batch-Sweep-Tool** von **GTokenTool** sammelt Guthaben aus vielen Wallets in einem Rutsch ein: **gezielt ein Asset einsammeln, private Schlüssel vieler Adressen importieren, vollautomatisch ausführen** – verstreute Bestände landen sofort an einer Stelle. Das vereinfacht die Verwaltung, spart Zeit und ist auch ohne Vorkenntnisse bedienbar. Für **Web3-Investoren, Airdrop-Profis und Asset-Management-Teams**, die ihre Wallet-Matrix aufräumen und Gelder effizient zurückholen wollen.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Vorbereitung
 
 * Die privaten Schlüssel der Quell-Wallets, einen pro Zeile.
@@ -65,3 +69,4 @@ Zieladresse und Zahl der Wallets prüfen, dann „Einsammeln starten“. Jede Wa
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

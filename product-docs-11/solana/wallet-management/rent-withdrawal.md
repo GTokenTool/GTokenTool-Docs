@@ -8,10 +8,6 @@ Su Solana ogni conto token tiene bloccati circa **0.00204 SOL** di rent. Lo stru
 
 La commissione è del **5%** dell'importo recuperato (circa **0.0001 SOL** per conto). Per poter recuperare il saldo del portafoglio deve essere superiore a **0.001 SOL**, necessario a pagare le commissioni di rete.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -91,3 +87,4 @@ Passa alla scheda "Importa portafogli in blocco" (l'URL diventa `rentRecovery?mo
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

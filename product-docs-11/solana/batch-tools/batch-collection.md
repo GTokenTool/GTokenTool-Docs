@@ -8,10 +8,6 @@ Lo strumento di raccolta in blocco di GTokenTool porta i SOL o i token SPL di **
 
 La commissione di servizio è di **0.0005 SOL per indirizzo**, calcolata sugli indirizzi effettivamente raccolti. Secondo la pagina, ogni transazione raggruppa circa **8** portafogli con SOL oppure circa **5** portafogli con token; fa fede comunque quanto mostrato prima dell'invio.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) per collegarti alla pagina e controllare l'esito.
@@ -107,3 +103,4 @@ Controlla l'indirizzo di destinazione prima di eseguire. Le chiavi private servo
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

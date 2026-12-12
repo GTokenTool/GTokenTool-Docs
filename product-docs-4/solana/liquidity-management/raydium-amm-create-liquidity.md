@@ -6,13 +6,11 @@ description: "En la página única de creación, elige Raydium AMM V4: crea el m
 
 La herramienta de **creación de pools** de GTokenTool reúne varios DEX en una página: conectas el monedero, eliges el tipo de pool **AMM V4**, indicas el par y las cantidades (o el precio) y firmas. La entrada actual es [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); este artículo solo cubre **AMM V4**.
 
-La comisión es de **0,08 SOL por pool** (una vez al crear). Aparte, la cadena cobra la comisión del DEX y el alquiler de cuentas: en Mainnet suele reservarse un total de unos **0,80 SOL** (incluido el mercado automático); en la red de prueba, con la comisión de Raydium más alta, puede rondar **1,65 SOL**. Raydium **AMM V4** es el pool estándar (en la documentación también AMM V2/V4/estándar).
-
 ## Videotutorial
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
+
+La comisión es de **0,08 SOL por pool** (una vez al crear). Aparte, la cadena cobra la comisión del DEX y el alquiler de cuentas: en Mainnet suele reservarse un total de unos **0,80 SOL** (incluido el mercado automático); en la red de prueba, con la comisión de Raydium más alta, puede rondar **1,65 SOL**. Raydium **AMM V4** es el pool estándar (en la documentación también AMM V2/V4/estándar).
 
 ## Antes de empezar
 
@@ -101,3 +99,4 @@ Guarda la **dirección del pool** y la firma, y confirma que el monedero recibi�
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

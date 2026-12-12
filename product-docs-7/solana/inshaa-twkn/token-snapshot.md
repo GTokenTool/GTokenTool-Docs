@@ -21,8 +21,6 @@ The **GTokenTool** platform's **Solana Token Snapshot** tool enables project man
 
 ## درس فيديو
 
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Solana Token Snapshot Steps
 
 ### 1. Enter the Token Snapshot page
@@ -96,3 +94,4 @@ After the snapshot is completed, the user can view the snapshot results on the p
 > **إخلاء المسؤولية**
 >
 > المعلومات للاطلاع فقط. لا تقدم GTokenTool توصية أو ضمانًا لأي أصل. الأسعار متقلبة — استثمر بحذر.
+

@@ -4,10 +4,6 @@ Alat penerbitan Tron GTokenTool dipakai untuk menerbitkan token TRC-20 standar a
 
 Biaya deploy platform tetap **500 TRX**. Energy yang diperlukan untuk penerbitan disewa otomatis sesuai harga pasar saat tombol buat diklik, tanpa perlu staking lebih dulu: token standar memerlukan sekitar **720.000** energy, token berpajak sekitar **950.000** energy; halaman menampilkan perkiraan total sesuai harga real-time.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Persiapan
 
 1. TronLink, atau dompet browser apa pun yang menginjeksi objek TRON.
@@ -109,3 +105,4 @@ Sewa energy berubah mengikuti pasar; sebelum mengirim, ikuti total "perkiraan ke
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

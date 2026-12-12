@@ -8,11 +8,11 @@ description: Create an SPL token on Solana without writing code, with an optiona
 
 GTokenTool turns SPL token creation into a form: enter the name, symbol, decimals, and supply, upload a logo, and confirm to issue the token on Solana. No code required. The tool can also generate a vanity contract address, and you choose at creation whether to revoke the update, freeze, and mint authorities.
 
-This guide covers the standard SPL token. If you need a token that charges a fee on transfers, see [Create an SPL Token-2022 fee token](create-a-solana-spl-token-2022-fee-token.md).
-
 ## Video tutorial
 
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
+This guide covers the standard SPL token. If you need a token that charges a fee on transfers, see [Create an SPL Token-2022 fee token](create-a-solana-spl-token-2022-fee-token.md).
 
 ## Before you start
 
@@ -186,3 +186,4 @@ When creation succeeds, a popup shows the token address. Copy and save it. You c
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

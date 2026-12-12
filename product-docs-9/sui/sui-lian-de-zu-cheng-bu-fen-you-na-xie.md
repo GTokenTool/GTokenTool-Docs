@@ -6,10 +6,6 @@ description: "Die Bausteine der Sui-Chain: Blockchain, Token, Konsens und Netzwe
 
 Sui spricht man `swē` aus; der Name stammt aus dem Japanischen, wo er das Element Wasser bezeichnet – das zeigt sich in Namen der Blockchain, bei den Token (SUI und MIST) und im Branding. Dieser Artikel stellt die zentralen Bausteine von Sui vor, damit du als Einsteiger schnell ein Gesamtbild bekommst.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Worum es geht
 
 Wenn hier von Sui die Rede ist, sind alle Teile gemeint, aus denen das System besteht: die Blockchain selbst, die verschiedenen Netzwerke (etwa Mainnet), die Aktivität on-chain (Transaktionen und Objekte), die verteilten Instanzen, die diese Aktivität validieren (Validatoren), und die Full Nodes, die Transaktionen ausführen.
@@ -68,3 +64,4 @@ Sui hat mehrere Netzwerke mit unterschiedlichen Zwecken:
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

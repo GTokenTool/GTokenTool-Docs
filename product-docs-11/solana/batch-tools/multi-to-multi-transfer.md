@@ -8,10 +8,6 @@ Il trasferimento molti-a-molti di GTokenTool serve a spostare fondi da **più po
 
 La commissione di servizio è di **0.001 SOL per coppia** e la paga **il portafoglio mittente di quella coppia**, a cui si aggiungono le commissioni di rete.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) da collegare alla pagina, se richiesto.
@@ -102,3 +98,4 @@ Le chiavi private servono solo in locale per la firma: la piattaforma non le rac
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

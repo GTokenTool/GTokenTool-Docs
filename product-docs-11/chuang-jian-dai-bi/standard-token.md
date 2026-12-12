@@ -6,11 +6,11 @@ description: Come creare un token standard passo per passo, dalla scelta della r
 
 Il token standard è il tipo più usato: contratto pulito, senza imposte sulle transazioni né meccanismi aggiuntivi, e appena finito il deploy funziona subito in portafoglio, sui DEX e sui block explorer. È disponibile su 14 reti EVM: campi e passaggi sono identici ovunque, cambiano solo lo standard del token e la commissione di deploy della piattaforma.
 
-Se ti servono imposte o dividendi, parti da [Confrontare i tipi di token](dai-bi-lei-xing.md); l'elenco delle reti con i relativi costi è in [Supporto multi-chain](../evm/start/duo-lian-zhi-chi.md).
-
-## Video tutorial
+## Tutorial video
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Se ti servono imposte o dividendi, parti da [Confrontare i tipi di token](dai-bi-lei-xing.md); l'elenco delle reti con i relativi costi è in [Supporto multi-chain](../evm/start/duo-lian-zhi-chi.md).
 
 ## Preparativi
 
@@ -104,3 +104,4 @@ Copia l'indirizzo del contratto e cercalo sul block explorer della rete per vede
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

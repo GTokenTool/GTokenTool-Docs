@@ -14,10 +14,6 @@ Esta página mostra como renunciar, pelo GTokenTool, às três autoridades de um
 Tokens emitidos pelo GTokenTool com logo enviado vêm com essas três autoridades; tokens emitidos em outras plataformas podem ter só duas ou uma. Não importa onde o token foi criado: dá para renunciar às autoridades pelo GTokenTool.
 {% endhint %}
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Preparação
 
 1. Uma carteira Solana que detenha a autoridade correspondente do token. Só a carteira que hoje tem a autoridade consegue assinar a renúncia.
@@ -99,3 +95,4 @@ Ligue a chave da autoridade a que quer renunciar e clique no botão de confirma�
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

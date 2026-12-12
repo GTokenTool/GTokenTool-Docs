@@ -25,10 +25,6 @@ Page "Solana 權限管理（增發、凍結、棄權）" — id: rLpED6s5SIlyVgR
 在 GTokenTool 發行並上傳了 Logo 的代幣，會帶有這三項許可權；在其他平臺發行的代幣，可能只帶有兩項或一項。不論代幣在哪裡建立，都可以用 GTokenTool 放棄許可權。
 {% endhint %}
 
-### 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ### 準備事項
 
 1. 持有該代幣對應許可權的 Solana 錢包。只有當前持有許可權的錢包才能簽名放棄。
@@ -112,3 +108,4 @@ Page "Solana 權限管理（增發、凍結、棄權）" — id: rLpED6s5SIlyVgR
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
 
 \</cursor\_untrusted\_data\_1337>
+

@@ -6,11 +6,11 @@ description: Tạo token Token-2022 có phí giao dịch mà không cần viết
 
 Token-2022 là chuẩn token mới của Solana. Khác với token SPL thường, nó cho phép đặt "phí giao dịch" ngay ở tầng hợp đồng: mỗi lần chuyển token, một phần phí sẽ tự động bị trừ theo mức bạn đặt, sau đó địa chỉ rút phí thu về, dùng cho chia thưởng dự án, mua lại hay marketing... GTokenTool biến các cấu hình này thành biểu mẫu trực quan, không cần viết code.
 
-Chỉ cần token thường, không có phí, thì xem [Tạo token Solana một cú nhấp](token-creation.md); cách rút phí xem [Rút thuế SPL Token 2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
-
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+Chỉ cần token thường, không có phí, thì xem [Tạo token Solana một cú nhấp](token-creation.md); cách rút phí xem [Rút thuế SPL Token 2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
 
 ## Chuẩn bị
 
@@ -153,3 +153,4 @@ Bạn cũng có thể tìm địa chỉ này trên trình duyệt khối Solana 
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

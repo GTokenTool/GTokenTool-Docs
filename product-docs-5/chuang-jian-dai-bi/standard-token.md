@@ -6,11 +6,11 @@ description: "Como criar um token padrão: escolher a rede, conectar a carteira,
 
 O token padrão é o tipo mais usado: contrato limpo, sem imposto de negociação e sem mecânica extra. Terminada a implantação, ele já funciona na carteira, nos DEXs e nos exploradores de blocos. Está disponível em 14 redes EVM, com formulário e passo a passo idênticos em todas — o que muda é o padrão do token e a taxa de implantação da plataforma.
 
-Se você precisa de imposto de negociação ou de dividendos, comece por [Comparar tipos de token](dai-bi-lei-xing.md). A lista de redes e seus custos está em [Suporte a múltiplas redes](../evm/start/duo-lian-zhi-chi.md).
-
 ## Tutorial em vídeo
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Se você precisa de imposto de negociação ou de dividendos, comece por [Comparar tipos de token](dai-bi-lei-xing.md). A lista de redes e seus custos está em [Suporte a múltiplas redes](../evm/start/duo-lian-zhi-chi.md).
 
 ## Preparação
 
@@ -104,3 +104,4 @@ Copie o endereço do contrato e busque no explorador de blocos da rede para ver 
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

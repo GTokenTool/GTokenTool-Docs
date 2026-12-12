@@ -11,10 +11,6 @@ De batchtransfer-tool van GTokenTool stuurt SOL of SPL-tokens vanaf **één wall
 
 Platformkosten: **0,004 SOL per transactie**. SOL max. **19** adressen/tx; SPL max. **8**. Langere lijsten worden gesplitst en vragen meerdere handtekeningen.
 
-## Videohandleiding
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Voorbereiding
 
 1. Een Solana-wallet ([Phantom-wallet installatiegids](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -111,3 +107,4 @@ Private keys en handtekeningen blijven in de browser; het platform bewaart je pr
 > GTokenTool mag deze kennisgeving op elk moment zonder voorafgaande kennisgeving wijzigen of intrekken.
 >
 > Informatie alleen ter referentie. GTokenTool beveelt geen virtuele assets, producten of acties aan en geeft geen garantie. Prijzen zijn zeer volatiel en het risico is groot. **Investeer voorzichtig.**
+

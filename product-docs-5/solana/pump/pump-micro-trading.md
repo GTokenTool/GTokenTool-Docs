@@ -6,10 +6,6 @@ description: Use carteiras importadas para enviar ordens de compra pequenas e co
 
 O «micro volume» usa as carteiras importadas para enviar compras pequenas repetidas no token escolhido. Você define a faixa de valor por compra, o intervalo, a ordem das carteiras e se quer limitar o número de rodadas. Aparecer na home da Pump depende das regras da plataforma — a ferramenta não garante exposição. Mantenha a página aberta durante a execução.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Preparação
 
 1. Uma carteira Solana ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), na rede **Solana Mainnet**.
@@ -88,7 +84,6 @@ O «Log de execução» fica em 0 enquanto não roda. A tabela vazia explica: ca
 
 **A:** Segundo a página, as carteiras importadas são decodificadas e assinadas localmente no navegador, e só a transação assinada vai on-chain. Faça backup por conta própria e não envie chaves privadas para ninguém.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -102,3 +97,4 @@ O «Log de execução» fica em 0 enquanto não roda. A tabela vazia explica: ca
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

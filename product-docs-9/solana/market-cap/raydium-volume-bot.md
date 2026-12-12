@@ -6,10 +6,6 @@ description: Derselbe Market-Cap-Bot über den Raydium-Einstieg, standardmäßig
 
 Der Raydium-Einstieg öffnet dasselbe Tool zur Marktkapitalisierung, nur mit Raydium in der Navigation links, „dieses Modul · Raydium-Bereich“ rechts und Raydium AMM als voreingestelltem DEX. Der Seitentitel bleibt „Market-Cap-Management“; die vier Modi, die Wallet-Liste und das Laufprotokoll sind identisch mit denen des Jup-Einstiegs. Die vollständigen Angaben zu Token-Paaren, Modi und Gebühren stehen unter [Market-Cap-Bot](jup-volume-bot.md).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Handy mit Solana-Wallet ([Phantom-Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -76,3 +72,4 @@ Die Buttons im „Laufprotokoll“ sind ebenfalls „Start“, „Stop“, „Lo
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

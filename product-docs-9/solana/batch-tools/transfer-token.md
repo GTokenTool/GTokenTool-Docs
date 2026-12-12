@@ -8,10 +8,6 @@ Das Sammeltransfer-Tool von GTokenTool sendet SOL oder SPL-Token von **einer Wal
 
 Die Servicegebühr der Plattform beträgt **0,004 SOL pro Transaktion**. Pro Transaktion sind bis zu **19** Adressen bei SOL und bis zu **8** Adressen bei SPL-Token möglich; längere Listen werden auf mehrere Transaktionen aufgeteilt und brauchen mehrere Signaturen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -108,3 +104,4 @@ Private Schlüssel und Signaturen bleiben im Frontend; die Plattform speichert d
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

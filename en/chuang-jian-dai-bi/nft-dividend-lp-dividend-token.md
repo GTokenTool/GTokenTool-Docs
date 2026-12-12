@@ -8,6 +8,10 @@ description: "NFT dividend + LP dividend token: the trading tax is split between
 
 An NFT dividend + LP dividend token splits the buy and sell fee between two groups: addresses that hold a specific NFT collection, and the LPs that added liquidity to the pool. It fits projects that already have an NFT community and want to tie the NFT to the token.
 
+## Video tutorial
+
+{% embed url="https://youtu.be/QK8DcUxqw9k" %}
+
 The NFT contract has to be a non-burnable collection issued by the platform. Another ERC-721 can make the card scan miss holders or make dividends fail to pay out.
 
 ## Before you start
@@ -93,3 +97,4 @@ The page shows the contract address and a **Token management** entry. To make th
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

@@ -8,10 +8,6 @@ GTokenTool 的 Sui 代幣管理頁內建「放棄許可權」功能：開啟「�
 
 該操作**不收取服務費（費用 0 SUI）**，只需支付網路 Gas。
 
-## 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備事項
 
 1. 安裝 Sui Wallet 錢包（現名 Slush）：[Sui Wallet 錢包安裝使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -83,3 +79,4 @@ GTokenTool 的 Sui 代幣管理頁內建「放棄許可權」功能：開啟「�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

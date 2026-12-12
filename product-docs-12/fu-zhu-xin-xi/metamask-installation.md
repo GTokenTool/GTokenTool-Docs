@@ -8,10 +8,6 @@ MetaMask is een wallet als browserextensie voor Chrome, Edge, Brave en Firefox, 
 
 Deze pagina gaat uit van een desktopbrowser. Na de installatie voeg je **BNB Chain** toe; opmerkingen over de mobiele app staan onderaan.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Vereisten
 
 1. Een computer met Chrome, Edge, Brave of Firefox.
@@ -143,3 +139,4 @@ Telefoon en computer kunnen dezelfde wallet gebruiken: kies op je telefoon «Wal
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

@@ -8,10 +8,6 @@ O modo «muitos para muitos» do envio em lote da GTokenTool permite **combinar 
 
 A taxa da plataforma é a que aparece na página, e o Gas da rede é pago à parte.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Instale a carteira Sui Wallet (hoje chamada Slush): [instalação e uso da Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Clique em «Consultar saldo» para conferir o saldo das carteiras e o detalhamen
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

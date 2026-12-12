@@ -6,10 +6,6 @@ description: Fluxo de lançamento e compra em bundle na LetsBonk; o vídeo origi
 
 Esta ferramenta serve para lançar o token na LetsBonk e comprar em bundle. A operação usa o mesmo formulário do tutorial «Lançar PUMP e comprar em bundle»: abra [Pump: lançar e comprar](https://sol.gtokentool.com/zh-CN/pump/bundle). O guia e o FAQ da página ainda separam a LetsBonk: o guia de limite diz até 16 endereços importados na Pump e **12** na LetsBonk; o FAQ diz **0.02** SOL por endereço na Pump (LetsBonk **0.03**) e VIP 0.001. Já o formulário de lançamento informa «até 12 endereços», a 0.02 SOL por endereço.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Preparação
 
 1. Um computador ou celular com uma carteira Solana instalada ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -77,7 +73,6 @@ Se quiser, abra «Adicionar contatos» e preencha site, Telegram e Twitter:
 
 **A:** Sim; compare com o tutorial «Lançar PUMP e comprar em bundle», que explica os campos em mais detalhe.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -91,3 +86,4 @@ Se quiser, abra «Adicionar contatos» e preencha site, Telegram e Twitter:
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

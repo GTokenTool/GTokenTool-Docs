@@ -10,10 +10,6 @@ Lo strumento di trasferimento batch di GTokenTool invia SOL o token SPL da **un 
 
 Commissioni piattaforma: **0,004 SOL per transazione**. SOL fino a **19** indirizzi/tx; SPL fino a **8**. Liste lunghe si dividono in più transazioni e richiedono più firme.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Prerequisiti
 
 1. Un wallet Solana ([Guida all'installazione del wallet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -110,3 +106,4 @@ Chiavi private e firme restano nel browser; la piattaforma non memorizza la tua 
 > GTokenTool può modificare, cambiare o annullare questo avviso in qualsiasi momento senza preavviso.
 >
 > Informazioni solo di riferimento. GTokenTool non raccomanda né garantisce alcun asset virtuale, prodotto o promozione. I prezzi sono molto volatili e il rischio è elevato. **Investi con cautela.**
+

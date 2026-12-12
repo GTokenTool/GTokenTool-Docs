@@ -8,11 +8,11 @@ description: "Black hole dividend token: part of the trading tax is burned and p
 
 A black hole dividend token takes a fee on buys and sells. Part of it goes to the black hole address and is burned, and part rewards the holders who burn their own tokens by sending them to that address. You choose the dividend currency and the tax split at deployment, and the dividend currency cannot be changed afterward.
 
-Dividends come from real volume and from people burning their own tokens; they do not appear out of nowhere. The contract logic is complex and gas per trade runs high, so avoid it on expensive chains like Ethereum.
-
 ## Video tutorial
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Dividends come from real volume and from people burning their own tokens; they do not appear out of nowhere. The contract logic is complex and gas per trade runs high, so avoid it on expensive chains like Ethereum.
 
 ## Before you start
 
@@ -103,3 +103,4 @@ The page shows the contract address and a **Token management** entry. Right afte
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

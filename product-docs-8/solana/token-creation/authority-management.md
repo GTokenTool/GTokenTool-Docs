@@ -16,10 +16,6 @@ Ce guide explique comment renoncer, via GTokenTool, aux trois autorités d’un 
 Un token émis sur GTokenTool avec un logo importé possède ces trois autorités ; un token émis sur une autre plateforme peut n’en avoir que deux, voire une seule. Quelle que soit la plateforme de création, GTokenTool permet d’y renoncer.
 {% endhint %}
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana qui détient l’autorité concernée du token. Seul le portefeuille qui la détient actuellement peut signer la renonciation.
@@ -101,3 +97,4 @@ Au moins un interrupteur doit être activé pour que le bouton de confirmation s
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

@@ -26,8 +26,6 @@ No programming required, easily clone an existing Solana token. Simply enter the
 
 ### درس فيديو
 
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## **Preparation**
 
 * A computer or a mobile phone
@@ -132,3 +130,4 @@ The token creation process is greatly affected by the local network environment.
 > **إخلاء المسؤولية**
 >
 > المعلومات للاطلاع فقط. لا تقدم GTokenTool توصية أو ضمانًا لأي أصل. الأسعار متقلبة — استثمر بحذر.
+

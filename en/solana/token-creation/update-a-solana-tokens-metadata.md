@@ -10,10 +10,6 @@ This tutorial shows how to change the on-chain display information (metadata) of
 
 Whether you can change it depends on the update authority: only tokens created without revoking the update authority, and where the connected wallet holds that authority, can be updated. Once the authority is revoked, the info is locked.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Before you start
 
 1. A Solana wallet that holds the update authority for the token.
@@ -110,3 +106,4 @@ You can check the token details in your wallet, or search the token address on t
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

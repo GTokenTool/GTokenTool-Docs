@@ -6,6 +6,10 @@ description: Die Holder-Adressen deines Projekts wachsen stetig – und mit ihne
 
 Das **Tool zum Erhöhen der Holder-Adressen** von **GTokenTool** ist auf die On-Chain-Zahlen deines Tokens zugeschnitten: Die Verteilung läuft automatisiert und bringt mehr Halter in den Vertrag. **Verteilung an viele Wallets per Klick, kleine Zufallsbeträge, Fortschritt in Echtzeit im Blick.** So sehen die Holder-Zahlen schnell aufgeräumter aus und das Projekt wirkt auf Markt und Community attraktiver. Gedacht für **Web3-Teams, Marketing und Token-Betreiber**, die ihr Projekt frisch starten oder die Datenlage aufpolieren wollen.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Vorbereitung
 
 * Wallet verbinden und Netzwerk prüfen; native Währung für Servicegebühr und Gas bereithalten.
@@ -67,3 +71,4 @@ Die Gebühr fällt pro Batch an; prüfen, senden und in der Wallet bestätigen.
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

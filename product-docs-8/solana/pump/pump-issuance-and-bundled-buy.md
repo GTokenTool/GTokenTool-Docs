@@ -8,10 +8,6 @@ description: "Créez un token sur Pump.fun et regroupez le premier achat du port
 
 Une fois « Pump : lancement et achat » ouvert, vous pouvez renseigner les informations du token et importer un logo, puis réaliser dans un même Jito Bundle : la création du token pump.fun, le premier achat du portefeuille créateur et, en option, les achats de plusieurs portefeuilles importés. Le bundle s’exécute de façon atomique : tout réussit ou tout échoue. Sans portefeuille connecté, le bouton d’action en bas de page affiche **Connect** ; une fois connecté apparaissent « Créer maintenant » et les paliers de pourboire (bribe).
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)). Vérifiez que le réseau dans la barre supérieure est bien **Solana Mainnet**.
@@ -125,3 +121,4 @@ La limite d’adresses du guide de la même page peut différer du « 12 adresse
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

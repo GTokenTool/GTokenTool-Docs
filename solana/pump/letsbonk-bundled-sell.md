@@ -8,10 +8,6 @@ description: LetsBonk 一键卖出教程；产品页为多钱包批量卖出，�
 
 本工具用于 LetsBonk 一键卖出。打开 [多钱包批量卖出](https://sol.gtokentool.com/zh-CN/pump/pumpSell)，空表单标题为「多钱包批量卖出」。完整步骤与 Pump一键卖出教程 相同，本页保留原视频。
 
-## 视频教程
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## 准备事项
 
 1. 电脑或手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
@@ -80,3 +76,4 @@ description: LetsBonk 一键卖出教程；产品页为多钱包批量卖出，�
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

@@ -7,9 +7,6 @@ hidden: true
 
 Der Pump.fun-Market-Cap-Bot ist ein Botsystem für automatisierten und gebündelten Handel im Pump.fun-Innenpool: Du gibst einen Zielpreis vor, und der Bot kauft und verkauft entsprechend. Er verwaltet viele Konten gleichzeitig, führt Batch-Transaktionen effizient aus und senkt Kosten und Zeitaufwand, damit dein Kapital besser arbeitet.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
 Videotutorial
 {% endembed %}
 
@@ -164,3 +161,4 @@ Hake die Wallets an und klicke auf `Start`, um den Handel zu beginnen. Das Hande
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

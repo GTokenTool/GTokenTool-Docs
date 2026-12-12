@@ -6,10 +6,6 @@ description: Come aggiungere e rimuovere pool sulle interfacce ufficiali Raydium
 
 "Raydium V3" nella documentazione della community indica di solito il percorso dei **pool standard che non richiedono un mercato OpenBook e costano meno (CPMM e simili)**. Le etichette esatte sono quelle dell'interfaccia attuale di Raydium; su GTokenTool corrisponde all'opzione **CPMM** di CreatePool (e a CLMM).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana; il token va preparato secondo le richieste di Raydium su congelamento e mint (di solito bisogna rinunciare al congelamento).
@@ -87,3 +83,4 @@ Se hai impostato un'apertura futura, prima di quell'orario la posizione può non
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

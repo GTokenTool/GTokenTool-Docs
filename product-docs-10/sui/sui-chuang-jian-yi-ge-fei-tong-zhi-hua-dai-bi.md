@@ -6,10 +6,6 @@ description: "Sui’de NFT oluşturma: Move modülüyle değiştirilemez bir tok
 
 Sui’de her şey bir nesnedir ve nesneler benzersizdir, yerine başkası konamaz ve sahiplik taşır; bu nedenle teknik olarak temel bir tür yayınlamak belirli bir NFT oluşturmaya yeter. Bu rehberde Devnet üzerinde doğrudan çalıştırılabilen bir Move örnek modülü verilir ve NFT basma, transfer etme, açıklamayı güncelleme ile yakma işlemleri gösterilir.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Sui CLI ve Move geliştirme ortamını kurun.
@@ -159,3 +155,4 @@ Sui CLI ile modülü yayınlayın, ardından `mint_to_sender` fonksiyonunu çağ
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

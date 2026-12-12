@@ -11,10 +11,6 @@ A ferramenta de envio em lote do GTokenTool envia SOL ou tokens SPL a partir de 
 
 Taxa da plataforma: **0.004 SOL por transação**. SOL até **19** endereços/tx; SPL até **8**. Listas maiores dividem-se em várias transações e precisam de várias assinaturas.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Preparativos
 
 1. Uma carteira Solana ([Guia de instalação da carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -111,3 +107,4 @@ Chaves privadas e assinaturas ficam no browser; a plataforma não guarda a sua c
 > A GTokenTool pode modificar, alterar ou cancelar este aviso a qualquer momento sem aviso prévio.
 >
 > A informação é apenas de referência. A GTokenTool não recomenda nem garante qualquer ativo virtual, produto ou promoção. Os preços são muito voláteis e o risco é elevado. **Invista com cuidado.**
+

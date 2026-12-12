@@ -6,10 +6,6 @@ description: LetsBonk ワンクリック売却。製品ページは複数ウォ�
 
 このツールは LetsBonk のワンクリック売却に使います。[複数ウォレットの一括売却](https://sol.gtokentool.com/zh-CN/pump/pumpSell) を開くと、空フォームのタイトルは「複数ウォレットの一括売却」です。詳しい手順は Pump ワンクリック売却と同じで、このページでは元の動画を残しています。
 
-## 動画チュートリアル
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## 準備
 
 1. パソコンまたはスマートフォン、および Solana ウォレットのインストール（[Phantom ウォレットのインストール](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
@@ -78,3 +74,4 @@ description: LetsBonk ワンクリック売却。製品ページは複数ウォ�
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

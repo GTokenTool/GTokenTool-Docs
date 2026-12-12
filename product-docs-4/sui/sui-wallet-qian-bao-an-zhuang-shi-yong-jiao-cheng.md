@@ -8,10 +8,6 @@ Sui Wallet es el monedero oficial de Sui y ahora se llama **Slush**; tiene exten
 
 Este artículo muestra la instalación con la extensión oficial y el móvil. Si usas otro monedero de extensión, ten en cuenta que Suiet dejó de funcionar en noviembre de 2026 y ya no se recomienda.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Chrome o un navegador basado en Chromium, o Google Play en Android.
@@ -112,3 +108,4 @@ El monedero oficial se llama ahora **Slush** (antes Sui Wallet):
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

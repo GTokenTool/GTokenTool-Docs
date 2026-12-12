@@ -8,6 +8,10 @@ description: "Marktkapitalisatie-bot: voer handelsvolume op, koop, verkoop en ha
 
 De marktkapitalisatie-bot koopt en verkoopt je eigen token met een set wallets die je zelf hebt gegenereerd of geïmporteerd: het handelsvolume en de activiteit van houders komen dus van wallets die jij beheert, niet van gehuurde. Er zijn strategieën voor kopen, verkopen, handelsvolume opvoeren en kopen laag / verkopen hoog (inclusief volume met bescherming tegen sandwiches); bedragen, intervallen en slippage zijn instelbaar en elke transactie komt in het logboek.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 De bot draait in je eigen browsertabblad en gaat niet naar een server; het netwerk volgt het menu bovenin de pagina en alle EVM-ketens die de site ondersteunt werken.
 
 ## Vereisten
@@ -94,3 +98,4 @@ Het logboek toont elke ronde en elke transactie; je kunt een transactiehash dire
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

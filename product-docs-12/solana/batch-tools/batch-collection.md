@@ -10,10 +10,6 @@ Met de bulkinzameling-tool van GTokenTool breng je SOL of SPL-tokens uit **meerd
 
 De servicekosten van het platform bedragen **0.0005 SOL per adres** (gerekend over de adressen die daadwerkelijk worden geïnd). Volgens de uitleg op de pagina gaan er per transactie ongeveer **8** SOL-wallets of ongeveer **5** tokenwallets mee; de melding op de pagina vlak voor het versturen is leidend.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([installatiehandleiding voor de Phantom-wallet](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) om de pagina te verbinden en het resultaat te controleren.
@@ -109,3 +105,4 @@ Controleer het ontvangstadres voordat je begint. Privésleutels worden alleen in
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

@@ -16,10 +16,6 @@ This tutorial shows how to use GTokenTool to revoke three Solana token authoriti
 Tokens launched on GTokenTool with a Logo uploaded carry all three authorities. Tokens issued on other platforms may carry only two, or one. Whichever platform created the token, you can still revoke authorities with GTokenTool.
 {% endhint %}
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Before you start
 
 1. The Solana wallet that holds the authority on that token. Only the wallet currently holding an authority can sign the revocation.
@@ -101,3 +97,4 @@ The confirm button stays disabled until at least one authority toggle is switche
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

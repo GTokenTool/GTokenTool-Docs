@@ -8,12 +8,6 @@ description: "Raydium girişinden aynı piyasa değeri yönetimi aracına ulaş�
 
 Raydium girişi, aynı "Piyasa değeri yönetimi" aracını açar; yalnızca sol menü Raydium olur, sağ sütunda "Bu modül · Raydium özel alanı" görünür ve varsayılan DEX Raydium AMM’dir. Sayfa başlığı yine "Piyasa değeri yönetimi"dir; dört mod, cüzdan listesi ve çalışma günlüğü Jup girişiyle aynıdır. Token çiftleri, modlar ve ücretler hakkında tam açıklama için [Piyasa değeri yönetim botu rehberi](jup-volume-bot.md) sayfasına bakın.
 
-
-
-## Video gösterim
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon ve kurulu bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -80,3 +74,4 @@ Ana rehberle aynıdır: "Token çifti" bölümünde hedef tokeni ve temel tokeni
 > GTokenTool bu duyuruyu önceden haber vermeksizin, herhangi bir gerekçeyle ve tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen yatırımınızı dikkatle yapın.**
+

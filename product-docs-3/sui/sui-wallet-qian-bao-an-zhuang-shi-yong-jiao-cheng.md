@@ -8,10 +8,6 @@ Sui Wallet adalah dompet resmi Sui, kini berganti nama menjadi **Slush**, menduk
 
 Artikel ini mendemonstrasikan pemasangan dengan ekstensi resmi dan ponsel. Jika ingin memakai dompet ekstensi lain, perhatikan Suiet sudah berhenti layanan pada November 2026 dan tidak lagi direkomendasikan.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Persiapan
 
 1. Gunakan Chrome atau browser berbasis Chromium, atau Google Play di perangkat Android.
@@ -112,3 +108,4 @@ Dompet resmi sepenuhnya berganti nama menjadi **Slush** (dulu Sui Wallet):
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

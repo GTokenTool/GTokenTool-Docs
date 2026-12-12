@@ -4,10 +4,6 @@ description: "Dünya çapında ses getiren yeni bir model: swap olmadan takas, i
 
 # ERC314 token
 
-## Video rehberi
-
-{% embed url="https://youtu.be/EJruZv9vP_w" %}
-
 ## 1. Giriş
 
 314 protokolü deneysel bir token standardıdır; amacı kullanıcıların işlem sırasında ödediği yüksek ücretleri ve zahmetli onay akışlarını azaltmaktır. Klasik swap işlemlerinden farklı olarak 314 protokolü «transfer aynı zamanda işlemdir» mantığını getirir.
@@ -97,3 +93,4 @@ Bilgileri girdikten sonra `Token oluştur` düğmesine tıklayıp ağ ücretini 
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

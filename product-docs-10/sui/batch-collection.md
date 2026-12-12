@@ -10,10 +10,6 @@ GTokenTool toplu dağıtım aracının **çoktan bire** modu, **birden fazla cü
 
 Platform hizmet ücreti **kaynak cüzdan başına 0.1 SUI**’dir; ağ ücreti (gas) ayrıca ödenir. Her kaynak cüzdanda en az 0.102 SUI bulunmalıdır (0.1 hizmet ücreti + 0.002 gas payı); bu bakiyenin altındaki cüzdanlar atlanır.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Sui Wallet cüzdanını kurun (yeni adı Slush): [Sui Wallet cüzdanı kurulum ve kullanım rehberi](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -90,3 +86,4 @@ Hizmet ücreti kaynak cüzdan başına alınır (0.1 SUI / cüzdan) ve o cüzdan
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

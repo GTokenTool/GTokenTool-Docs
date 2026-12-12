@@ -8,10 +8,6 @@ GTokenTool の流動性作成ツールは、Cetus 上でトークンの流動性
 
 プラットフォームのサービス料は **1 SUI / 件** で、Cetus 公式のプール作成費とネットワーク Gas は別途です。
 
-## 動画チュートリアル
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備
 
 1. Sui Wallet（現名称 Slush）をインストール：[Sui Wallet のインストールと使い方](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -87,3 +83,4 @@ GTokenTool の流動性作成ツールは、Cetus 上でトークンの流動性
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

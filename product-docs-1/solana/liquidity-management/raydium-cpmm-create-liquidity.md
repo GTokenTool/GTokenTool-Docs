@@ -6,6 +6,10 @@ description: '통합 유동성 생성 페이지에서 Raydium CPMM 선택. OpenB
 
 GTokenTool의 **유동성 풀 생성** 도구는 여러 플랫폼 풀 생성을 한 페이지에 모았습니다. 지갑을 연결하고 풀 유형 '**CPMM**'을 선택해 토큰 쌍과 수량(또는 가격)을 입력하고 서명하면 온체인에 올라갑니다. 현재 입구는 통합 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)이며 이 글은 **CPMM** 절차만 설명합니다. 플랫폼 서비스 요금은 **0.08 SOL/풀**(풀 생성 시 1회)입니다. 온체인 거래 플랫폼 풀 생성비/계정 렌트는 별도로 약 **0.26–0.28 SOL** 규모(네트워크 수수료 별도)이며 페이지 기준입니다. Raydium **CPMM**(상수 곱, 신표준 풀). 페이지 설명: 새 CPMM 생성 시 Raydium 공식이 약 **0.2 SOL** 규모를 받으며(온체인 계정·GAS 포함) 페이지 기준입니다.
 
+## 동영상 튜토리얼
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## 준비 사항
 
 1. Solana 지갑([Phantom 지갑 설치 튜토리얼](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation))과 **Solana Mainnet** 연결.
@@ -85,3 +89,4 @@ CPMM은 OpenBook 마켓 ID가 **필요 없고** 보통 구버전 수동 마켓 �
 > GTokenTool은 사전 통지 없이 언제든지 전적인 재량으로 본 공지를 수정, 변경 또는 취소할 권리를 보유합니다.
 >
 > 위 정보는 참고용이며, GTokenTool은 본 플랫폼의 어떠한 가상 자산, 제품 또는 프로모션에 대해서도 추천이나 보증을 하지 않습니다. 가상 자산의 가격 변동성은 매우 크며, 가상 자산 투자·거래에는 큰 리스크가 따릅니다. **신중하게 투자하세요.**
+

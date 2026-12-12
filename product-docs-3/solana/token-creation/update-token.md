@@ -8,10 +8,6 @@ Tutorial ini menjelaskan cara mengubah info tampilan on-chain (metadata) token y
 
 Kemampuan mengubah bergantung pada otoritas update (Update Authority): hanya bisa jika otoritas update tidak dilepas saat pembuatan dan dompet yang terhubung memegang otoritas tersebut. Setelah otoritas dilepas, info tidak bisa diubah lagi.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Persiapan
 
 1. Dompet Solana yang memegang otoritas update token tersebut.
@@ -108,3 +104,4 @@ Anda bisa melihat info token di dompet, atau mencari alamat token di [block expl
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

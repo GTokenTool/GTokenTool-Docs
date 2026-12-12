@@ -10,10 +10,6 @@ GTokenTool's multi-sender moves assets from **many sending wallets to many recip
 
 The service fee is **0.001 SOL per pair**, paid by **the sending wallet in that pair** (the network fee is on top).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Before you start
 
 1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-setup-guide.md)), used to connect the page if it asks for a connection.
@@ -104,3 +100,4 @@ Private keys are used locally for signing only; the platform never collects or u
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

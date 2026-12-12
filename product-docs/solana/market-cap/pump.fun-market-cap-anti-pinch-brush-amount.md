@@ -8,10 +8,6 @@ description: 市值管理頁面中「防夾刷量」模式的說明，包括代�
 
 可以從 Jup 入口 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) 或 [Raydium 入口](raydium-volume-bot.md) 進入，再在「模式」中點選「防夾刷量」。
 
-## 影片演示
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## 準備事項
 
 1. 一臺電腦或一部手機，並已安裝 Solana 錢包（[幻影錢包 Phantom 安裝教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
@@ -79,3 +75,4 @@ description: 市值管理頁面中「防夾刷量」模式的說明，包括代�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

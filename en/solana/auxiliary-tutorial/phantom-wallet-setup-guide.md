@@ -4,10 +4,6 @@ description: How to download and install Phantom wallet, step by step
 
 # Phantom wallet setup guide
 
-## Phantom wallet setup video
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom is one of the most widely used wallets in the Solana ecosystem. It lets you store, send, receive, stake, and trade tokens on Solana.
 
 It has also become the default wallet for most people working on Solana. If you want to use GTokenTool to create a token, install Phantom first. Here is how.
@@ -97,3 +93,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice. The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. Invest carefully.</mark>_
+

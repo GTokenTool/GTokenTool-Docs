@@ -11,10 +11,6 @@ description: Membuat token di Flap dan melakukan pembelian pertama dari beberapa
 
 Seluruh proses **tidak memerlukan dompet browser**; pembayaran dan pembuatan dilakukan oleh dompet yang diimpor atau dibuat di halaman, dan private key hanya ditandatangani lokal.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel.
@@ -170,3 +166,4 @@ Klik **Konfirmasi buat**; halaman menandatangani dan mengirim secara lokal: biay
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

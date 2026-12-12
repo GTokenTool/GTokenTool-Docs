@@ -14,10 +14,6 @@ Batch rent reclaim is the **same tool** as current-wallet rent reclaim, on a dif
 
 In this mode you import private keys for many wallets and scan and close idle accounts in one run. The service fee is still **5%** of what you reclaim. The page notes that each address needs about **0.00001 GAS** and a balance above **0.001 SOL** to reclaim; it **recommends a payer wallet** that covers GAS for the rest. **USDC is never reclaimed.**
 
-## Video tutorial
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Before you start
 
 1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-setup-guide.md)), to connect and optionally pay gas.
@@ -106,3 +102,4 @@ Check the summary (total accounts, reclaimable SOL, how many are selected, and s
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

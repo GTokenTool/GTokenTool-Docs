@@ -8,10 +8,6 @@ La herramienta de Sui de GTokenTool no requiere código: conectas el monedero, r
 
 La comisión de plataforma es de **10 SUI por operación**, más el gas de la red.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Instala Sui Wallet (ahora Slush): [instalar y usar Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -105,3 +101,4 @@ Si sale bien, puedes ver la transacción y el token en el [explorador de Sui](ht
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

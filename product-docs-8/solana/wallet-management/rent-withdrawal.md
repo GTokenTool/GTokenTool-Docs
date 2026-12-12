@@ -10,10 +10,6 @@ Sur Solana, chaque compte de token immobilise environ **0.00204 SOL** de rent. L
 
 Les frais de service représentent **5 %** du montant récupéré (environ **0.0001 SOL** par compte). Le solde du portefeuille doit dépasser **0.001 SOL** pour lancer la récupération (afin de payer les frais de réseau).
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([Guide d'installation du portefeuille Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -93,3 +89,4 @@ Passez à l’onglet « Importer des portefeuilles par lots » (l’URL devient 
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

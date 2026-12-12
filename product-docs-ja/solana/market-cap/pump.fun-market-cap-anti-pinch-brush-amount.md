@@ -8,10 +8,6 @@ description: 時価総額管理ページの「サンドイッチ対策出来高�
 
 Jup 入口 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) または [Raydium 入口](raydium-volume-bot.md) から入り、「モード」で「サンドイッチ対策出来高生成」を選びます。
 
-## 動画デモ
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## 準備
 
 1. パソコンまたはスマートフォン、および Solana ウォレットのインストール（[Phantom ウォレットのインストール](../auxiliary-tutorial/phantom-wallet-installation.md)）。
@@ -79,3 +75,4 @@ Jup 入口 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtoke
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

@@ -6,7 +6,7 @@ description: V2-Liquidität bei GTokenTool hinzufügen oder zurückziehen – ex
 
 Das V2-Pool-Tool von GTokenTool vereint „Pool anlegen“ und „Pool auflösen“ auf einer Seite: Nach Eingabe der Token-Adresse liest es Pool-Währung und Route automatisch aus, du trägst nur die Mengen beider Seiten ein. Die LP lassen sich später auf derselben Seite zurückziehen. Existiert noch kein Pool, entsteht das Paar aus deinem Einzahlungsverhältnis.
 
-## Videotutorial
+## Video-Tutorial
 
 {% embed url="https://youtu.be/eJKsIdWNktY" %}
 
@@ -107,3 +107,4 @@ Die native Seite wird über die Route in BNB aufgelöst und an dich zurückgezah
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -7,9 +7,6 @@ hidden: true
 
 Pump fun市值机器人，是一个支持pump.fun内盘自动交易、批量交易的机器人系统，可以按照设定好的目标价格进行买卖。松管理多个账户，高效执行批量交易，降低交易成本和时间，优化资金使用效率。
 
-## 视频演示
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
 视频教程
 {% endembed %}
 
@@ -169,3 +166,4 @@ YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTo
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。以上信息内容仅供参考，GTokenTool对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。请谨慎投资。</mark>_
+

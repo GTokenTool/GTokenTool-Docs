@@ -6,10 +6,6 @@ description: "Añadir y retirar liquidez en Cetus (Sui): gestiona la posición e
 
 Este artículo muestra cómo añadir o retirar liquidez en un pool existente de Cetus. Antes de operar, confirma que el monedero está en la red correcta y que tiene saldo para el gas.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Sui Wallet instalado y con copia de seguridad: [instalar y usar Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Cuando esté listo, pulsa el botón y confirma en el monedero.
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

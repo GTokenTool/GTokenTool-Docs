@@ -4,10 +4,6 @@ description: 创建普通预售：在 GTokenTool 填写预售参数并发布的�
 
 # 1️⃣ 创建普通预售
 
-## 创建普通预售视频教程
-
-{% embed url="https://youtu.be/JpeyMy9xQRM" %}
-
 提示：请先安装小狐狸钱包插件，教程：[https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)
 
 ## 创建普通预售流程
@@ -85,3 +81,4 @@ Logo：https://gateway.pinata.cloud/ipfs/bafybeicukchm...（如果没有图片�
 <figure><img src="../.gitbook/assets/066.jpg" alt=""><figcaption></figcaption></figure>
 
 如有不明白或者不清楚的地方，请加入官方电报群：[https://t.me/gtokentool](https://t.me/gtokentool)
+

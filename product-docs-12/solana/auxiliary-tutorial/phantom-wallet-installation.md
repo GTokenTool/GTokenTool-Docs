@@ -4,10 +4,6 @@ description: "Phantom officieel downloaden en installeren, stap voor stap"
 
 # Phantom-wallet installeren
 
-## Video over het installeren van Phantom
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom heet in het Chinees «huan ying qian bao» (spookwallet) en is een van de bekendste wallets in het Solana-ecosysteem. Je kunt er tokens op de Solana-blockchain mee bewaren, versturen, ontvangen, staken en verhandelen.
 
 Phantom is inmiddels de eerste keuze van veel gebruikers die met de Solana-blockchain werken. Wil je met de tools van GTokenTool een token uitgeven, installeer dan eerst Phantom. Hieronder leggen we de installatie uit.
@@ -97,3 +93,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving. Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. Investeer voorzichtig.</mark>_
+

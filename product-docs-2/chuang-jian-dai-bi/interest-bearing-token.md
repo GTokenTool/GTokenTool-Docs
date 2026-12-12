@@ -6,6 +6,10 @@ description: "Token lãi theo số dư (lãi kép): số dư tăng lãi kép the
 
 Token lãi theo số dư (lãi kép) trong thời gian đã đặt giúp số dư nắm giữ tăng lãi kép liên tục theo lãi suất ngày: số dư tự tăng theo thời gian, hết hạn thì dừng tăng và giữ giá trị cuối, không quay về vốn gốc.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 Phù hợp dự án có ưu đãi nắm giữ dài hạn rõ ràng. Tham số lãi kép có thể đặt ngay khi triển khai, hoặc để tắt trước rồi bổ sung trong bảng điều khiển token; sau khi bắt đầu lãi kép tham số bị khóa.
 
 ## Chuẩn bị
@@ -89,3 +93,4 @@ Trang hiển thị địa chỉ hợp đồng và lối vào “Quản lý token
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

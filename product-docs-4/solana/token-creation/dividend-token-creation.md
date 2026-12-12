@@ -9,10 +9,6 @@ El token con dividendos se basa en Token-2022: al crear se fija una tasa de comi
 
 Si solo quieres cobrar la comisión y retirarla tú, consulta [Token-2022 con comisión](token-2022-creation.md).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un móvil.
@@ -157,3 +153,4 @@ También puedes buscarlo en [https://solscan.io](https://solscan.io).
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

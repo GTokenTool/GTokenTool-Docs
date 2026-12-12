@@ -10,10 +10,6 @@ Piyasa değeri yönetimi, işlem talimatlarını önceden tanımlayıp otomatik 
 
 Bu sayfa "Piyasa değeri" girişinden başlar; açıldığında varsayılan DEX PumpFun AMM’dir ve "Fiyat yükselt" modu tam örnek olarak kullanılır. Sandwich korumalı hacim artırma, fiyat düşürme ve çok iş parçacıklı çalışma ile Raydium girişinin açıklaması sayfa sonundaki bağlantılarda yer alır.
 
-## Video gösterim
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon ve kurulu bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -140,3 +136,4 @@ Bu sayfa örnek olarak "Fiyat yükselt"i kullanır: modun "Fiyat yükselt" oldu�
 > GTokenTool bu duyuruyu önceden haber vermeksizin, herhangi bir gerekçeyle ve tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen yatırımınızı dikkatle yapın.**
+

@@ -9,10 +9,6 @@ Se il token che vuoi tradare sta sul venue Bonk, usi sempre la stessa pagina "Ca
 
 I passaggi completi (coppia, importazione portafogli, quattro modalità, costi e registro) sono nella [guida al bot volume](jup-volume-bot.md). Qui spieghiamo solo come arrivare a Bonk.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Preparativi
 
 1. Un computer o un telefono con un portafoglio Solana installato ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -70,3 +66,4 @@ Controllati i parametri, clicca "Avvia" in "Registro esecuzione" e lascia la pag
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

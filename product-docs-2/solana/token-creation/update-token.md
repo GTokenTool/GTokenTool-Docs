@@ -8,10 +8,6 @@ Bài này hướng dẫn cách sửa thông tin hiển thị trên chuỗi (meta
 
 Có sửa được hay không phụ thuộc quyền cập nhật (Update Authority): chỉ khi lúc tạo token bạn không từ bỏ quyền cập nhật và ví đang kết nối đang giữ quyền đó thì mới sửa được. Quyền đã từ bỏ thì thông tin không đổi được nữa.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Chuẩn bị
 
 1. Ví Solana đang giữ quyền cập nhật của token đó.
@@ -108,3 +104,4 @@ Có thể xem thông tin token trong ví, hoặc tìm địa chỉ token trên [
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

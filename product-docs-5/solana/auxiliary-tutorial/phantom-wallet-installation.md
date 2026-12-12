@@ -6,8 +6,6 @@ description: Passo a passo completo do download e da instalação oficial da car
 
 ## Vídeo de instalação da Phantom
 
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 A Phantom, chamada de “carteira fantasma” em chinês, é uma das carteiras mais usadas no ecossistema Solana: com ela você guarda, envia, recebe, faz staking e negocia tokens na blockchain Solana.
 
 Hoje a Phantom é a primeira escolha de quem entra na Solana. Se você quer emitir tokens com as ferramentas do GTokenTool, comece instalando a Phantom; abaixo está o passo a passo.
@@ -97,3 +95,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio. As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. Invista com cautela.</mark>_
+

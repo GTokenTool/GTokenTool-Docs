@@ -6,10 +6,6 @@ description: "Piyasa değeri botu (eski sürüm): eski arayüz ve iş akışı"
 
 > Bu, piyasa değeri botunun eski sürüm rehberidir. Yeni sürüm yayında; arayüz ve özellikler için [Piyasa değeri botu](market-cap-robot.md) sayfasına bakın.
 
-## Piyasa değeri botu video rehberi
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Piyasa değeri botunun desteklediği ağlar ve Swap'lar
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +252,4 @@ Transfer başarılı olduğunda bir bildirim çıkar; `Yenile`ye tıklayarak tra
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, dilediği zaman ve dilediği gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

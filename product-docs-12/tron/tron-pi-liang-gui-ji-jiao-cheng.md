@@ -6,10 +6,6 @@ Met de bulkinzamelingsfunctie van GTokenTool breng je TRX of TRC-20-assets uit m
 
 De servicekosten van het platform zijn **2 TRX per geïncasseerd adres**; netwerkenergie komt er bovenop. Heeft een bronadres geen energie, dan huurt de tool eerst **65,000** energie voordat er iets verstuurd wordt. Privésleutels blijven in het geheugen van deze pagina en worden alleen lokaal gebruikt om te ondertekenen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Vereisten
 
 1. Een doeladres dat de assets ontvangt.
@@ -105,3 +101,4 @@ Vul je geen bedrag in, dan haalt deze tool alles uit de wallets. Test het de eer
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

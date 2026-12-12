@@ -6,11 +6,11 @@ description: 在 Solana 上建立 NFT：選擇 NFT 模式，上傳圖片、填�
 
 GTokenTool 的 NFT 建立功能用於在 Solana 上鑄造 NFT（非同質化代幣）：上傳圖片，填寫名稱、簡稱和描述，確認後即可生成一個鏈上唯一的數字藏品。工具符合 Metaplex 官方標準，不需要了解協議細節或編寫程式碼。
 
+## 影片教學
+
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
 適合數字藝術家釋出作品、專案方製作 NFT 門票或會員卡，以及普通使用者鑄造自己的鏈上紀念品。如需按介面逐步截圖的版本，可參考 [如何在Solana上建立NFT](solana-mint-nft.md)。
-
-## 影片教程
-
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
 
 ## 準備事項
 
@@ -114,3 +114,4 @@ GTokenTool 的 NFT 建立功能用於在 Solana 上鑄造 NFT（非同質化代�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

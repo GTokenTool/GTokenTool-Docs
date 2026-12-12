@@ -6,6 +6,10 @@ description: Send tokens from one address to many recipients at once. Import a C
 
 The batch transfer tool is built for developers and teams that hand out tokens often and at scale. One clean interface takes you from importing addresses to confirming the transfer in under a minute.
 
+## Video tutorial
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Before you start
 
 * Connect your wallet, confirm the network, and keep native coin in it for gas and the service fee.
@@ -73,3 +77,4 @@ GTokenTool is an efficient, secure Solana automation tool that lets you airdrop 
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

@@ -9,10 +9,6 @@ Token chia thưởng dựa trên chuẩn Token-2022: đặt mức phí chuyển 
 
 Chỉ cần thu phí rồi tự rút, thì xem [Tạo token phí giao dịch SPL Token 2022](token-2022-creation.md).
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Chuẩn bị
 
 1. Một máy tính hoặc điện thoại.
@@ -167,3 +163,4 @@ Bạn cũng có thể tìm địa chỉ token trên trình duyệt khối Solana
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

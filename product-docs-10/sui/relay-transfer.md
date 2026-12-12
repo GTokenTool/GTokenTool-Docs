@@ -10,10 +10,6 @@ GTokenTool toplu dağıtım aracının **aktarmalı transfer** modu, **çok kade
 
 Hizmet ücreti aktarma adresi sayısına ve atlama sayısına göre hesaplanır (sayfadaki örnek: her 100 aktarma adresi için yaklaşık 10 SUI); her atlama için ayrıca ağ ücreti (gas) payı gerekir. Hesabınıza ulaşan tutar girdiğiniz tutardan düşük olur; sayfadaki tahmin geçerlidir.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Sui Wallet cüzdanını kurun (yeni adı Slush): [Sui Wallet cüzdanı kurulum ve kullanım rehberi](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -89,3 +85,4 @@ Nihai alıcı adresi (kalan SUI’nin gönderileceği son adres) girin; sayfada 
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

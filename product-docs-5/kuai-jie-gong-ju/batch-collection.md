@@ -6,6 +6,10 @@ description: Reunir BNB ou tokens BEP20 de vários endereços num único endere�
 
 A **ferramenta de coleta em lote do GTokenTool** junta, com um clique, os ativos de várias carteiras num só lugar. Ela oferece **coleta de ativo específico, importação de chaves privadas de vários endereços e execução totalmente automática**, o que concentra em segundos um patrimônio espalhado. A vantagem é simplificar a gestão do caixa, ganhar velocidade na consolidação e exigir quase nada de configuração. É feita para quem tem muitas contas secundárias: **investidores Web3, especialistas em airdrop e gestores de carteira**, e serve como ferramenta para organizar a matriz de carteiras e recuperar fundos com eficiência.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Antes de começar
 
 * Tenha as chaves privadas das carteiras de origem que vão ser coletadas, uma por linha.
@@ -65,3 +69,4 @@ Confira o endereço de destino e o número de carteiras e clique em “Iniciar c
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

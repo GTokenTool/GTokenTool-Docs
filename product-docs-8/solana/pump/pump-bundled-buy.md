@@ -8,10 +8,6 @@ description: "Achetez un token pump.fun avec plusieurs portefeuilles importés d
 
 « Achat par lots avec des portefeuilles importés » permet à plusieurs portefeuilles d’acheter ensemble, via un routage, dans un même Jito Bundle. La page indique : environ **10** portefeuilles maximum pour la plateforme interne Pump et PumpSwap, environ **15** pour Raydium ; **0.005 SOL** de frais de service par portefeuille (0.001 SOL pour les abonnés), payés avec le pourboire Jito par le **premier portefeuille importé** ; slippage fixé à 100 %.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), sur le réseau **Solana Mainnet**.
@@ -95,3 +91,4 @@ Dans « 03 Pourboire d’accélération », choisissez par défaut / rapide / ul
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

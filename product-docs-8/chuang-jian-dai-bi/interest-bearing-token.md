@@ -8,6 +8,10 @@ description: "Token à intérêts composés : le solde détenu croît chaque jou
 
 Le token à intérêts composés fait croître le solde détenu au taux quotidien pendant une durée définie : le solde augmente automatiquement avec le temps, puis cesse de croître à l’échéance en conservant sa valeur finale, sans revenir au capital initial.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 Ce type convient aux projets qui offrent une incitation claire à la détention longue durée. Les paramètres des intérêts composés peuvent être définis dès le déploiement, ou rester désactivés puis être renseignés plus tard dans la console du token ; une fois les intérêts commencés, les paramètres sont verrouillés.
 
 ## Prérequis
@@ -91,3 +95,4 @@ La page affiche l’adresse du contrat ainsi qu’un accès à la « Gestion du 
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

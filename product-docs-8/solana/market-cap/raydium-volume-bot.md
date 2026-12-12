@@ -8,12 +8,6 @@ description: "L’entrée Raydium mène au même outil de gestion de la capitali
 
 L’entrée Raydium ouvre le même outil de « gestion de la capitalisation » ; seule la navigation de gauche est Raydium, la colonne de droite affiche « ce module · espace Raydium » et le DEX par défaut est Raydium AMM. Le titre de la page reste « Gestion de la capitalisation » et les quatre modes, la liste des portefeuilles et le journal d’exécution sont identiques à l’entrée Jup. Pour la description complète des paires, des modes et des frais, voir [Bot de gestion de la capitalisation](jup-volume-bot.md).
 
-
-
-## Démonstration vidéo
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone avec un portefeuille Solana installé ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -80,3 +74,4 @@ Dans le « Journal d’exécution », les boutons sont également « Démarrer �
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

@@ -6,6 +6,10 @@ description: Raccogli in un clic BNB o token BEP20 da più portafogli su un unic
 
 **Lo strumento di raccolta in blocco di GTokenTool** serve a concentrare in un clic gli asset presenti su più portafogli. Supporta **raccolta per singolo asset, importazione delle chiavi private di più indirizzi ed esecuzione completamente automatica**: asset sparsi vengono riuniti in un attimo. Il vantaggio è una gestione dei fondi più semplice, con un'efficienza molto più alta e una soglia d'uso bassissima. È pensato per **investitori Web3, chi lavora con gli airdrop e team che gestiscono capitali** con molti portafogli secondari: lo strumento indispensabile per ottimizzare la matrice di portafogli e recuperare i fondi.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Preparativi
 
 * Prepara le chiavi private dei portafogli di origine, una per riga.
@@ -65,3 +69,4 @@ Controlla indirizzo di destinazione e numero di portafogli, poi clicca "Avvia la
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

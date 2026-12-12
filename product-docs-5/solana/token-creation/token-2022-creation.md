@@ -6,11 +6,11 @@ description: Crie um token Token-2022 com taxa de transferência sem escrever c�
 
 O Token-2022 é a nova geração de padrão de token da Solana. Diferente de um token SPL comum, ele permite definir uma “taxa de transferência” no próprio contrato: a cada transferência, uma parte é descontada automaticamente conforme a alíquota que você definiu, e depois o endereço de retirada resgata esse valor, que pode ir para dividendos do projeto, recompra ou marketing. O GTokenTool transforma essas configurações em um formulário visual, sem precisar escrever código.
 
-Se você só quer um token comum, sem taxa, veja [Emissão Solana com um clique](token-creation.md); para saber como retirar a taxa, veja [Retirar as taxas do SPL Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
-
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+Se você só quer um token comum, sem taxa, veja [Emissão Solana com um clique](token-creation.md); para saber como retirar a taxa, veja [Retirar as taxas do SPL Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
 
 ## Preparação
 
@@ -153,3 +153,4 @@ Você também pode buscar esse endereço no explorador da Solana, em [https://so
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -6,10 +6,6 @@ description: "Do que a rede Sui é feita: blockchain, token, consenso e redes."
 
 Sui se pronuncia `swē` e vem de uma palavra japonesa para o elemento água — dá para perceber isso no nome da blockchain, nas moedas (SUI e MIST) e na identidade visual. Este artigo apresenta os componentes principais da plataforma Sui para quem está começando.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Visão geral
 
 Aqui, «Sui» significa o conjunto inteiro do sistema: a blockchain em si, as redes (como a Mainnet), a atividade on-chain (transações e objetos), as entidades distribuídas que validam tudo (validadores) e os nós completos que executam as transações.
@@ -68,3 +64,4 @@ A Sui tem várias redes, cada uma com um propósito:
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

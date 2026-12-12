@@ -8,10 +8,6 @@ Auf Solana bindet jedes Token-Konto etwa **0,00204 SOL** Miete. Das Tool **Miete
 
 Die Servicegebühr beträgt **5 %** des zurückgeholten Betrags (etwa **0,0001 SOL** pro Konto). Das Wallet-Guthaben muss über **0,001 SOL** liegen, damit die Miete zurückgeholt werden kann (für die Netzwerkgebühr).
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -91,3 +87,4 @@ Wechsle zum Tab „Wallets im Batch importieren“ (die URL wird zu `rentRecover
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

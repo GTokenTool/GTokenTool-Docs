@@ -6,11 +6,11 @@ description: "Crea un token SPL en Solana con un clic, sin código, con opción 
 
 La herramienta de emisión en un clic de GTokenTool convierte la creación de un token SPL en un formulario visual: nombre, símbolo, decimales, suministro y logo; al confirmar, el token se emite en Solana sin escribir código. También permite generar una dirección de contrato «vanity» y elegir al crear si se renuncian a los permisos de actualización, congelación y acuñación.
 
-Este artículo cubre el token SPL estándar. Para un token con comisión de transferencia, consulta [Token-2022 con comisión](token-2022-creation.md).
-
 ## Videotutorial
 
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
+Este artículo cubre el token SPL estándar. Para un token con comisión de transferencia, consulta [Token-2022 con comisión](token-2022-creation.md).
 
 ## Antes de empezar
 
@@ -184,3 +184,4 @@ Si sale bien, la página muestra una ventana con la dirección del token; cópia
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

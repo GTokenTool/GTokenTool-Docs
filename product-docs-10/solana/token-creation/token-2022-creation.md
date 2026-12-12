@@ -8,11 +8,11 @@ description: "Kod yazmadan, transfer ücreti olan Token-2022 tokenı oluşturun;
 
 Token-2022, Solana’nın yeni nesil token standardıdır. Normal SPL tokenlardan farklı olarak sözleşme düzeyinde “transfer ücreti” tanımlanabilir: her token transferinde belirlediğiniz oranda bir ücret otomatik kesilir, bu ücret daha sonra çekim adresi tarafından tahsil edilir ve proje temettüsü, geri alım veya pazarlama gibi amaçlarla kullanılabilir. GTokenTool bu ayarları görsel bir forma dönüştürür; kod yazmanız gerekmez.
 
-Yalnızca ücretsiz, sıradan bir token istiyorsanız [Solana’da tek tıkla token oluşturma rehberi](token-creation.md) sayfasına bakın; ücretlerin nasıl çekileceğini ise [Solana SPL Token 2022 transfer ücretlerini çekme rehberi](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md) anlatıyor.
-
 ## Video rehberi
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+Yalnızca ücretsiz, sıradan bir token istiyorsanız [Solana’da tek tıkla token oluşturma rehberi](token-creation.md) sayfasına bakın; ücretlerin nasıl çekileceğini ise [Solana SPL Token 2022 transfer ücretlerini çekme rehberi](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md) anlatıyor.
 
 ## Önkoşullar
 
@@ -155,3 +155,4 @@ Adresi Solana blok gezgininde [https://solscan.io](https://solscan.io) aratarak 
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

@@ -6,10 +6,6 @@ description: 用匯入錢包對 pump.fun 代幣持續下小額買單，自行控
 
 「微量刷單」會用匯入錢包對所選代幣反覆下小額買單。你可以設定單次買入金額區間、執行間隔、錢包順序，以及是否限制刷單輪數。是否出現在 Pump 首頁由平臺規則決定，工具不能保證曝光結果。執行期間請保持頁面開啟。
 
-## 影片教程
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](../auxiliary-tutorial/phantom-wallet-installation.md)），網路為 **Solana Mainnet**。
@@ -101,3 +97,4 @@ description: 用匯入錢包對 pump.fun 代幣持續下小額買單，自行控
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

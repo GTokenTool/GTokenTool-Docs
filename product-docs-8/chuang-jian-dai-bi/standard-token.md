@@ -8,11 +8,11 @@ description: "Créer un token standard : choisir le réseau, connecter le portef
 
 Le token standard est le type le plus courant : contrat épuré, sans taxe de transaction ni mécanisme additionnel, utilisable immédiatement dans les portefeuilles, les DEX et les explorateurs de blocs après le déploiement. Il est disponible sur 14 réseaux EVM ; formulaires et étapes sont identiques d’un réseau à l’autre, seuls le standard de token et les frais de déploiement changent.
 
-Si vous avez besoin d’une taxe de transaction ou d’un mécanisme de dividendes, consultez d’abord le [Comparatif des types de tokens](dai-bi-lei-xing.md) ; la liste des réseaux et les frais figurent dans [Émission multichaîne](../evm/start/duo-lian-zhi-chi.md).
-
 ## Tutoriel vidéo
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Si vous avez besoin d’une taxe de transaction ou d’un mécanisme de dividendes, consultez d’abord le [Comparatif des types de tokens](dai-bi-lei-xing.md) ; la liste des réseaux et les frais figurent dans [Émission multichaîne](../evm/start/duo-lian-zhi-chi.md).
 
 ## Prérequis
 
@@ -106,3 +106,4 @@ Copiez l’adresse du contrat et recherchez-la dans l’explorateur de blocs du 
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

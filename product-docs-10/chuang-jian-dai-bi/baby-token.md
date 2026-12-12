@@ -8,6 +8,10 @@ description: "Sahiplere temettü veren token: işlem vergisi temettü tokenına 
 
 Sahiplere temettü veren token, alım satım işlem ücretinin bir kısmını belirlediğiniz temettü tokenına çevirir ve minimum elde tutma şartını karşılayan sahiplere sahiplik ağırlıklarına göre dağıtır. Ne kadar çok token tutarsanız ve ne kadar uzun süre tutarsanız o kadar fazla pay alırsınız.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Temettü gerçek işlemlerden gelir; ne kadar temettü dağıtılacağını işlem hacmi belirler. Sözleşmenin mantığı standart tokendan karmaşıktır ve işlem gas’ı yüksektir.
 
 ## Önkoşullar
@@ -91,3 +95,4 @@ Sayfa sözleşme adresini ve «Token yönetimi» girişini gösterir. Tokenın a
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

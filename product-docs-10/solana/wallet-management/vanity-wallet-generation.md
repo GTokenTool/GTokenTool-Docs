@@ -10,10 +10,6 @@ GTokenTool’un **vanity adres üretme** aracı, belirlediğiniz önek ve/veya s
 
 Platformun hizmet ücreti **yoktur**. Karakter kümesi Base58’dir (58 karakter) ve `0`, `O`, `I`, `l` harflerini **içermez**.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar (masaüstü tarayıcı önerilir; iş parçacığı sayısı arttıkça işlem gücü tüketimi de artar).
@@ -92,3 +88,4 @@ Base58’de bulunmayan karakterleri kullanmayın: `0`, `O`, `I`, `l`. Çok uzun 
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

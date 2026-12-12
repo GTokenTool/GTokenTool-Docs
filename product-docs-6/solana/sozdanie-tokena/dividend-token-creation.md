@@ -5,10 +5,6 @@ icon: coins
 
 # Создание токена с дивидендами держателям
 
-### Видеоурок
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Создание токена с дивидендами держателям
 
 No need to write code to easily create Solana tokens that meet the Dividend Token standard. Customize marketing fee to meet the needs of more diverse projects and enjoy a more flexible market strategy customization.
@@ -161,3 +157,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **Отказ от ответственности**
 >
 > Информация носит справочный характер. GTokenTool не рекомендует и не гарантирует активы. Цены волатильны — инвестируйте осторожно.
+

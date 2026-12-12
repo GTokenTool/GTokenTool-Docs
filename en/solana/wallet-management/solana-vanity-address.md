@@ -10,10 +10,6 @@ GTokenTool's **vanity address generator** brute-forces Solana addresses carrying
 
 The service fee is **none**. The character set is Base58 (58 characters), which **excludes** `0`, `O`, `I`, and `l`.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Before you start
 
 1. A computer, desktop browser preferred. The more threads you run, the more CPU it uses.
@@ -92,3 +88,4 @@ A private key is control of the assets. Back it up offline and don't screenshot 
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

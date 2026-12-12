@@ -4,10 +4,6 @@ description: "Phantom cüzdanının resmi indirme ve kurulum adımlarının tama
 
 # Phantom cüzdanı kurulum rehberi
 
-## Phantom cüzdanı kurulum videosu
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom (Türkçede "hayalet cüzdan" olarak da anılır), Solana ekosisteminin en yaygın cüzdanlarından biridir; Solana blok zincirinde token saklamamızı, göndermemizi, almamızı, stake etmemizi ve takas yapmamızı sağlar.
 
 Bugün Phantom, kullanıcıların Solana blok zincirine katılırken ilk tercih ettiği cüzdanlardan biri. GTokenTool ile token çıkarmak istiyorsanız önce Phantom cüzdanını kurmanız gerekir; aşağıda kurulum adımlarını anlatıyoruz:
@@ -97,3 +93,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">bu duyuruyu önceden haber vermeksizin, herhangi bir gerekçeyle ve tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar. Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. Lütfen yatırımınızı dikkatle yapın.</mark>_
+

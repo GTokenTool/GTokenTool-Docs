@@ -8,10 +8,6 @@ A ferramenta de envio em lote do GTokenTool serve para mandar SOL ou tokens SPL 
 
 A taxa de serviço da plataforma é de **0.004 SOL por envio**. Cada envio aceita até **19** endereços quando o ativo é SOL e até **8** quando é um token SPL; se a lista for maior, o sistema divide em várias transações e você assina mais de uma vez.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Antes de começar
 
 1. Uma carteira Solana ([Instalar carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -95,7 +91,6 @@ A chave privada e a assinatura ficam no front-end; a plataforma não guarda a su
 
 **A:** Na maioria das vezes é instabilidade do nó ou da rede. Troque o nó, atualize a página e tente de novo; confirme também se o saldo em SOL cobre a taxa de serviço e a tarifa de rede.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -109,3 +104,4 @@ A chave privada e a assinatura ficam no front-end; a plataforma não guarda a su
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

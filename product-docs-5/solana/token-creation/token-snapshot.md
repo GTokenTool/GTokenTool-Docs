@@ -8,10 +8,6 @@ A ferramenta de snapshot do GTokenTool lê a distribuição de um token no momen
 
 O snapshot costuma ser usado para distribuir airdrops, definir direito de voto ou listas de recompensa, e também para ver a concentração de holders e identificar as baleias.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Preparação
 
 1. O endereço do contrato (Mint Address) do token que será fotografado.
@@ -86,3 +82,4 @@ Quando o snapshot termina, o resultado aparece na página e pode ser baixado (ar
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

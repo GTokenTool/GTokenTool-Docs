@@ -19,10 +19,6 @@ Page "Solana 持幣變異代幣創建教學" — id: klnEo5NT7UsA0kuCO2He, path:
 
 如果只需要收取手續費、由自己提取，請看 [Solana SPL Token 2022手續費代幣建立教程](token-2022-creation.md)。
 
-### 影片教程
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ### 準備事項
 
 1. 一臺電腦或手機。
@@ -179,3 +175,4 @@ Page "Solana 持幣變異代幣創建教學" — id: klnEo5NT7UsA0kuCO2He, path:
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
 
 \</cursor\_untrusted\_data\_1337>
+

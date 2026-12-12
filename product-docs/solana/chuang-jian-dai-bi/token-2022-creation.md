@@ -19,10 +19,6 @@ Token-2022 是 Solana 的新一代代幣標準。和普通 SPL 代幣不同，�
 
 如果只需要不帶手續費的普通代幣，請看 [Solana一鍵發幣教程](token-creation.md)；手續費的提取方法見 [Solana SPL Token 2022稅費提取教程](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)。
 
-### 影片教程
-
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
-
 ### 準備事項
 
 1. 一臺電腦或手機。
@@ -166,3 +162,4 @@ Token-2022 是 Solana 的新一代代幣標準。和普通 SPL 代幣不同，�
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
 
 \</cursor\_untrusted\_data\_1337>
+

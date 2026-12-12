@@ -8,11 +8,11 @@ description: "Marketing-terugvloei-token: de transactiekosten gaan automatisch n
 
 Dit type int kosten op aan- en verkopen. Die gaan automatisch naar het marketingwallet, vloeien terug naar de liquiditeitspool of worden eventueel geburnd. Het marketingbudget groeit zo mee met echte transacties, zonder dat je het elke keer handmatig hoeft te innen — handig voor projecten met een langdurig promotiebudget.
 
-Het aan- en verkooptarief stel je apart in; het deel dat terugvloeit vult de pool aan, zodat de liquiditeit met het handelsvolume meegroeit.
-
 ## Videotutorial
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Het aan- en verkooptarief stel je apart in; het deel dat terugvloeit vult de pool aan, zodat de liquiditeit met het handelsvolume meegroeit.
 
 ## Vereisten
 
@@ -94,3 +94,4 @@ De pagina toont het contractadres en de ingang «Tokenbeheer». Wil je kunnen ha
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

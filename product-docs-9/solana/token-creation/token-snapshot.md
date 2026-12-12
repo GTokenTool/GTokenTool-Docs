@@ -8,10 +8,6 @@ Das Snapshot-Tool von GTokenTool liest die Verteilung eines Tokens zum aktuellen
 
 Snapshots braucht man vor allem für Airdrops sowie für Abstimmungs- oder Belohnungslisten; sie zeigen aber auch, wie konzentriert ein Token verteilt ist und wer die großen Halter sind.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Vorbereitung
 
 1. Die Contract-Adresse (Mint Address) des Tokens, den du erfassen willst.
@@ -86,3 +82,4 @@ Ist der Snapshot fertig, kannst du das Ergebnis auf der Seite ansehen und die Da
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -13,10 +13,6 @@ Le **marché interne Papillon de GTokenTool** regroupe en un seul lot la « cré
 
 Tout le processus **ne demande pas de connecter un portefeuille de navigateur** : le paiement et la création passent par les portefeuilles importés ou générés dans la page, et les clés privées ne servent qu’à signer en local.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone.
@@ -172,3 +168,4 @@ Après avoir cliqué sur **Confirmer la création**, la page signe en local et e
 > GTokenTool se réserve le droit de modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Le prix des actifs virtuels est très volatil ; négocier des actifs virtuels comporte un risque important. **Investissez avec prudence.**
+

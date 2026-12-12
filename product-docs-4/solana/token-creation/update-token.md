@@ -8,10 +8,6 @@ Este tutorial explica cómo cambiar los datos en cadena (metadatos) de un token 
 
 Solo se puede si se conservó el permiso de actualización (Update Authority) y el monedero conectado lo tiene. Si se renunció, los datos ya no se pueden cambiar.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana con el permiso de actualización del token.
@@ -100,3 +96,4 @@ Mira el token en el monedero o búscalo en [Solscan](https://solscan.io/).
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

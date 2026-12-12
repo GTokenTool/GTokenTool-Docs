@@ -8,10 +8,6 @@ description: "Procédure complète pour envoyer des tokens par lots sur TON"
 
 Avec l’outil d’envoi par lots, envoyez du TON natif ou des Jetton à plusieurs adresses en une seule opération. Renseignez l’adresse du token, collez ou importez la liste des destinataires, vérifiez l’aperçu, puis signez lot par lot dans votre portefeuille. Chaque lot compte 100 adresses maximum ; les frais de service sont de 0.02 TON/adresse, gas on-chain en plus.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Prérequis
 
 1. Un portefeuille Tonkeeper ([tutoriel d’installation du portefeuille Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -114,3 +110,4 @@ Le contrat de lots réserve du gas ; le surplus est automatiquement remboursé.
 > GTokenTool se réserve le droit de modifier, changer ou annuler cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et investir ou trader ces actifs comporte un risque majeur. **Investissez avec prudence.**
+

@@ -10,10 +10,6 @@ The Sui token management page has freezing and unfreezing built in: open **Token
 
 This requires the token to have the blocklist feature enabled at launch and the managing wallet to hold the freeze authority. The platform fee is **1 SUI per transaction**, and you pay network gas on top.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Install Sui Wallet (now called Slush): [Sui Wallet setup guide](sui-wallet-setup-and-usage.md).
@@ -92,3 +88,4 @@ When the action succeeds, the page shows a transaction hash. Click it to see the
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

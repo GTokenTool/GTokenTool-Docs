@@ -10,10 +10,6 @@ Ce guide explique comment modifier les informations affichées on-chain d’un t
 
 La modification dépend de l’autorité de mise à jour (Update Authority) : il faut ne pas y avoir renoncé à la création et que le portefeuille connecté la détienne. Une fois l’autorité abandonnée, les informations ne peuvent plus être changées.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana qui détient l’autorité de mise à jour du token.
@@ -110,3 +106,4 @@ Vous pouvez consulter les informations du token dans le portefeuille ou recherch
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

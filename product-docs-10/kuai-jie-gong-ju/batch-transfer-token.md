@@ -6,6 +6,10 @@ description: "Tek adresten birden fazla alıcıya aynı anda token gönderin. CS
 
 Toplu transfer aracı, token dağıtımını yüksek sıklıkta ve büyük hacimde yapması gereken geliştiriciler ve proje ekipleri için tasarlanmıştır. Sade bir arayüz sayesinde adres içe aktarmadan transferi onaylamaya kadar tüm akışı bir dakika içinde tamamlayabilirsiniz.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Önkoşullar
 
 * Cüzdanı bağlayın ve ağı doğrulayın; cüzdanda ağ ücreti ve hizmet ücreti için yerel coin hazır olsun.
@@ -73,3 +77,4 @@ GTokenTool, Solana zincirinde çalışan verimli ve güvenli bir otomasyon arac�
 > GTokenTool, bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine bağlı olarak ve herhangi bir gerekçeyle değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen dikkatli yatırım yapın.**
+

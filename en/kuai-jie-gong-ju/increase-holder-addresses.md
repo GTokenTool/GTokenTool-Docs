@@ -6,6 +6,10 @@ description: With the project ecosystem building, holder addresses climb steadil
 
 **GTokenTool**'s **holder address booster** is built to shape how a token's on-chain data reads, spreading tokens out automatically to raise the holder count. It distributes from many wallets at once, sends small random amounts, and tracks progress in real time. The upside is a holder chart that looks better fast, which makes the project more attractive and credible to traders. It's aimed at **Web3 projects, marketing teams, and token operators** running data campaigns or a cold start, where on-chain weight is what people notice.
 
+## Video tutorial
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Before you start
 
 * Connect your wallet, confirm the network, and keep native coin in it for the service fee and gas.
@@ -67,3 +71,4 @@ The service fee is charged per batch. Check it, click send, and confirm in your 
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

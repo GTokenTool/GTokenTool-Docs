@@ -8,10 +8,6 @@ Sui Wallet là ví chính thức của Sui, nay đã đổi tên thành **Slush*
 
 Bài này hướng dẫn cài đặt với tiện ích chính thức và bản điện thoại. Nếu muốn dùng ví tiện ích khác, hãy lưu ý Suiet đã ngừng dịch vụ từ tháng 11/2026 nên không còn được khuyến nghị.
 
-## Video hướng dẫn
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Chuẩn bị
 
 1. Dùng Chrome hoặc trình duyệt nền Chromium, hoặc thiết bị Android có Google Play.
@@ -112,3 +108,4 @@ Ví chính thức đã đổi hẳn tên thành **Slush** (trước là Sui Wall
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

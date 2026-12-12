@@ -5,10 +5,6 @@ icon: coins
 
 # Crear token de dividendos por tenencia en Solana
 
-### Tutorial en video
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Crear token de dividendos por tenencia en Solana
 
 No need to write code to easily create Solana tokens that meet the Dividend Token standard. Customize marketing fee to meet the needs of more diverse projects and enjoy a more flexible market strategy customization.
@@ -161,3 +157,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **Aviso de riesgo**
 >
 > La información es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo. Los precios son volátiles: invierte con prudencia.
+

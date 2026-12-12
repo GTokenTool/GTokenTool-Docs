@@ -10,10 +10,6 @@ GTokenTool’un Sui token yönetimi sayfasında **Yetkiden vazgeç** işlevi haz
 
 Bu işlem için **hizmet ücreti alınmaz (ücret 0 SUI)**; yalnızca ağ ücreti (gas) ödenir.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Sui Wallet cüzdanını kurun (yeni adı Slush): [Sui Wallet cüzdanı kurulum ve kullanım rehberi](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -85,3 +81,4 @@ Açılan cüzdan penceresinde işlemi onaylayın. Ücret 0 SUI’dir, yalnızca 
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

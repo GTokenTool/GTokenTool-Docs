@@ -12,10 +12,6 @@ Das Zurückholen der Miete im Batch ist ein anderer Tab **desselben Tools** wie 
 
 In diesem Modus importierst du private Schlüssel mehrerer Wallets und schließt ungenutzte Konten in einem Durchgang. Die Servicegebühr bleibt **5 %** des zurückgeholten Betrags. Laut Seite braucht jede Adresse etwa **0,00001 GAS** und ein Guthaben über **0,001 SOL**, damit zurückgeholt werden kann; **empfohlen wird ein Zahler-Wallet**, das das GAS übernimmt. **USDC wird nicht zurückgeholt.**
 
-## Videotutorial
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) zum Verbinden und (optional) als Zahler für das Gas.
@@ -104,3 +100,4 @@ Prüfe die Zusammenfassung (Anzahl aller Konten, zurückholbares SOL, Anzahl der
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

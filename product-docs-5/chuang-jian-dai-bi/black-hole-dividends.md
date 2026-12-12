@@ -6,11 +6,11 @@ description: "Token com dividendos do buraco negro: parte do imposto é queimada
 
 O token com dividendos do buraco negro cobra uma taxa nas compras e vendas: parte vai para o endereço do buraco negro e é queimada, parte premia os holders que transferem tokens para lá por conta própria. A moeda de dividendos e a divisão das alíquotas são definidas na implantação, e a moeda de dividendos não muda depois disso.
 
-Os dividendos dependem de volume real de negociação e de gente queimando de verdade — não surgem do nada. Como a lógica do contrato é complexa, o Gas por transação é mais alto, e por isso não recomendamos usar em chains caras como a Ethereum.
-
 ## Tutorial em vídeo
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Os dividendos dependem de volume real de negociação e de gente queimando de verdade — não surgem do nada. Como a lógica do contrato é complexa, o Gas por transação é mais alto, e por isso não recomendamos usar em chains caras como a Ethereum.
 
 ## Preparação
 
@@ -101,3 +101,4 @@ A página mostra o endereço do contrato e o atalho “Gestão de tokens”. Dep
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

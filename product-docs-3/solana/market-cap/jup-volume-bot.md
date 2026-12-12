@@ -8,10 +8,6 @@ Manajemen kapitalisasi pasar bisa menetapkan dan menjalankan perintah trading ot
 
 Artikel ini masuk lewat pintu "Kapitalisasi pasar"; DEX default PumpFun AMM, dan memakai "Pump" sebagai contoh lengkap. Penjelasan volume anti-MEV, dump dan multi-thread, serta pintu Raydium ada di tautan akhir.
 
-## Demo video
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -138,3 +134,4 @@ Setelah klik "Mulai", biarkan halaman ini terbuka; klik "Berhenti" untuk mengakh
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

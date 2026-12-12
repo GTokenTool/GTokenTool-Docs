@@ -6,10 +6,6 @@ description: Terus mengirim order beli kecil ke token pump.fun dari dompet impor
 
 "Micro volume trading" memakai dompet impor untuk berulang kali mengirim order beli kecil pada token terpilih. Anda bisa mengatur rentang nominal beli per transaksi, interval eksekusi, urutan dompet, dan apakah membatasi jumlah putaran. Apakah token muncul di halaman utama Pump ditentukan aturan platform; alat tidak menjamin hasil eksposur. Selama berjalan, biarkan halaman terbuka.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), jaringan **Solana Mainnet**.
@@ -101,3 +97,4 @@ Sebelum terhubung tombol **Connect**; setelah terhubung dan mencentang dompet, m
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

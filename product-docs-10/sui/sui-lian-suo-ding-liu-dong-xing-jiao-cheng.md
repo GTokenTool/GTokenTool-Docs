@@ -6,10 +6,6 @@ description: "Sui ağında likidite kilitleme: LP tokenlarını kara delik adres
 
 Likiditeyi kilitlemenin yolu, likidite havuzunun LP tokenlarını kara delik adresine göndermektir; böylece kimse bu tokenları sonradan geri alamaz ve topluluğa likiditenin çekilmeyeceği kanıtlanır. Bu rehberde cüzdandan doğrudan gönderme yöntemi anlatılır; işlemden önce ağın doğru olduğundan ve bakiyenin gas ödemeye yettiğinden emin olun.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Sui Wallet cüzdanını (yeni adı Slush) kurup yedeğini alın: [Sui Wallet cüzdanı kurulum ve kullanım rehberi](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -81,3 +77,4 @@ Göndereceğiniz miktarı (yani kilitlenecek likidite oranını) seçin, `confir
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

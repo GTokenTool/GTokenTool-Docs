@@ -21,8 +21,6 @@ GTokenTool NFT 생성은 Solana에서 NFT를 민트합니다. 이미지를 올�
 
 ### 영상 튜토리얼
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
-
 ### 준비물
 
 1. Solana 지갑(Phantom 권장).
@@ -95,3 +93,4 @@ GTokenTool NFT 생성은 Solana에서 NFT를 민트합니다. 이미지를 올�
 > 위 정보는 참고용입니다. GTokenTool은 본 플랫폼의 가상자산·제품·프로모션에 대해 추천하거나 보장하지 않습니다. 가상자산 가격은 크게 변동하며 거래에는 상당한 위험이 따릅니다. **신중히 투자하세요.**
 
 \</cursor\_untrusted\_data\_1337>
+

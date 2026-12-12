@@ -8,10 +8,6 @@ description: "LetsBonk token çıkarma ve toplu alım (bundled buy) akışı; ö
 
 Bu araç LetsBonk’ta token çıkarıp toplu alım yapmak için kullanılır. İşlemler PUMP token çıkarma ve toplu alım (bundled buy) rehberi ile aynı formu kullanır; [Pump lansmanı ve alım](https://sol.gtokentool.com/zh-CN/pump/bundle) sayfasını açabilirsiniz. Aynı sayfadaki kılavuz ve SSS hâlâ LetsBonk’u ayrı ele alıyor: adres üst sınırı kılavuzu Pump için en fazla 16 içe aktarılan adres, LetsBonk için **12** diyor; SSS Pump için adres başına **0.02** SOL (LetsBonk **0.03**), VIP 0.001 yazıyor. Formun ihraç bölümü ise “en fazla 12 adres desteklenir”, adres başına 0.02 SOL diyor.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon ve kurulu bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -92,3 +88,4 @@ Sayfa başlığı “Pump lansmanı ve alım”. Daha ayrıntılı adımlar içi
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

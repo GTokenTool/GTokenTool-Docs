@@ -8,10 +8,6 @@ Na Solana, cada conta de token mantém cerca de **0.00204 SOL** travados como al
 
 A taxa de serviço é de **5% do valor recuperado** (cerca de **0.0001 SOL por conta**). O saldo da carteira precisa ser maior que **0.001 SOL** para a recuperação rodar (é o que paga a tarifa de rede).
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Antes de começar
 
 1. Uma carteira Solana ([Instalar carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -78,7 +74,6 @@ Mude para a aba “importar carteiras em lote” (a URL passa a `rentRecovery?mo
 
 **A:** A carteira precisa de mais de cerca de 0.001 SOL para pagar a tarifa de rede. Transfira um pouco de SOL e tente de novo.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -92,3 +87,4 @@ Mude para a aba “importar carteiras em lote” (a URL passa a `rentRecovery?mo
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -10,10 +10,6 @@ Birden fazla Sui cüzdanını elle oluşturmak, özellikle kurtarma ifadelerini 
 
 Oluşturma işlemi tamamen tarayıcıda gerçekleşir, sunucudan geçmez ve herhangi bir ücret alınmaz.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Güvenilir bir bilgisayar; oluşturmadan önce ağ bağlantısını kesmeniz önerilir.
@@ -74,3 +70,4 @@ Oluşturmak istediğiniz cüzdan sayısını yazın ve **Cüzdan oluştur**’a 
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

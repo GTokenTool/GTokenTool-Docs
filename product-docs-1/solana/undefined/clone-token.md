@@ -19,8 +19,6 @@ Page "Solana 토큰 클론" — id: meJ3KwwqYSZiOkLkTRkN, path: /solana/undefine
 
 ### 영상 튜토리얼
 
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ### 준비물
 
 1. Solana 지갑.
@@ -78,3 +76,4 @@ Mint를 붙여넣고 읽어 온 이름·티커·공급·Logo 등을 확인·수�
 > 위 정보는 참고용입니다. GTokenTool은 본 플랫폼의 가상자산·제품·프로모션에 대해 추천하거나 보장하지 않습니다. 가상자산 가격은 크게 변동하며 거래에는 상당한 위험이 따릅니다. **신중히 투자하세요.**
 
 \</cursor\_untrusted\_data\_1337>
+

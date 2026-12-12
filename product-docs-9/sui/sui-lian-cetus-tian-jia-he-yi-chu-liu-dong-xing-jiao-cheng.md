@@ -6,10 +6,6 @@ description: "Liquidität bei Cetus auf Sui hinzufügen und entfernen: Position 
 
 Diese Anleitung zeigt, wie du bei Cetus in einen bestehenden Pool Liquidität einzahlst oder wieder abziehst. Prüfe vorher, dass die Wallet mit dem richtigen Netzwerk verbunden ist und das Guthaben für das Gas reicht.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush) und sichern: [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Danach auf die Schaltfläche darunter klicken und die Transaktion in der Wallet 
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

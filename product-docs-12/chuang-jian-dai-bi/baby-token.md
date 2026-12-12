@@ -8,6 +8,10 @@ description: "Dividendtoken voor houders: de transactiekosten worden omgezet in 
 
 Dit type zet een deel van de aan- en verkoopkosten om in het gekozen dividendtoken en keert dat uit aan houders die de minimale hoeveelheid aanhouden, naar rato van hun belang. Hoe meer je houdt en hoe langer je houdt, hoe meer je ontvangt.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Het dividend komt uit echte transacties: het handelsvolume bepaalt hoeveel er te verdelen valt. De contractlogica is complexer dan bij een standaardtoken en de gas per transactie is hoger.
 
 ## Vereisten
@@ -91,3 +95,4 @@ De pagina toont het contractadres en de ingang «Tokenbeheer». Wil je kunnen ha
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

@@ -11,10 +11,6 @@ Temettü dağıtan tokenlar Token-2022 standardına dayanır: oluşturma sıras�
 
 Yalnızca ücret toplayıp bunları kendiniz çekmek istiyorsanız [Solana SPL Token 2022 ücretli token oluşturma rehberi](token-2022-creation.md) sayfasına bakın.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon.
@@ -169,3 +165,4 @@ Token adresini Solana blok gezgininde [https://solscan.io](https://solscan.io) a
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

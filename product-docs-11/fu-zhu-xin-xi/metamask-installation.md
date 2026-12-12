@@ -8,10 +8,6 @@ MetaMask è un portafoglio come estensione del browser: funziona su Chrome, Edge
 
 Questa guida parte dall'installazione sul browser desktop e arriva all'aggiunta della rete **BNB Chain**; le note sull'app mobile sono in fondo.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Cosa preparare
 
 1. Un computer con Chrome, Edge, Brave o Firefox installato.
@@ -143,3 +139,4 @@ Telefono e computer possono usare lo stesso portafoglio: sull'app scegli "Import
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

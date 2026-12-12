@@ -6,11 +6,11 @@ description: "Membuat NFT di Solana: pilih mode NFT, unggah gambar, isi nama dan
 
 Fitur pembuatan NFT GTokenTool dipakai untuk mencetak NFT (non-fungible token) di Solana: unggah gambar, isi nama, simbol, dan deskripsi, lalu konfirmasi untuk menghasilkan aset digital unik on-chain. Alat ini mengikuti standar resmi Metaplex; Anda tidak perlu memahami detail protokol atau menulis kode.
 
-Cocok untuk seniman digital yang merilis karya, proyek yang membuat tiket atau kartu anggota NFT, serta pengguna umum yang mencetak suvenir on-chain. Untuk versi dengan tangkapan layar per langkah, lihat [Cara membuat NFT di Solana](solana-mint-nft.md).
-
 ## Tutorial video
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
+Cocok untuk seniman digital yang merilis karya, proyek yang membuat tiket atau kartu anggota NFT, serta pengguna umum yang mencetak suvenir on-chain. Untuk versi dengan tangkapan layar per langkah, lihat [Cara membuat NFT di Solana](solana-mint-nft.md).
 
 ## Persiapan
 
@@ -114,3 +114,4 @@ Selanjutnya masuk ke "`Kelola token`", temukan NFT yang baru dibuat di daftar NF
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

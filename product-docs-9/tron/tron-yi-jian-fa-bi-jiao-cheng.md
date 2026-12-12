@@ -4,10 +4,6 @@ Mit dem Tron-Token-Tool von GTokenTool bringst du auf TRON einen Standard-TRC-20
 
 Die Deployment-Gebühr der Plattform liegt fest bei **500 TRX**. Die Energie, die du zum Erstellen brauchst, wird beim Klick auf „Erstellen“ automatisch zum Marktpreis gemietet – du musst also nichts vorher staken: Ein Standard-Token braucht rund **720.000** Energie, ein Token mit Steuer rund **950.000**. Die Seite zeigt die geschätzte Gesamtsumme zum aktuellen Kurs an.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Vorbereitung
 
 1. TronLink oder eine andere Browser-Wallet, die das TRON-Objekt bereitstellt.
@@ -109,3 +105,4 @@ Die Energiemiete schwankt mit dem Markt. Orientiere dich vor dem Absenden an der
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

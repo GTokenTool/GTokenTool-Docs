@@ -13,8 +13,6 @@ description: "Web oficial de G TOKEN: https://www.gtokentool.com"
 
 ### Tutorial de verificación en CORE
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Entra en la verificación de código de la cadena Core.
@@ -50,3 +48,4 @@ description: "Web oficial de G TOKEN: https://www.gtokentool.com"
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

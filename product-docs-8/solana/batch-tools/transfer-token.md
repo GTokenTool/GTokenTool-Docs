@@ -10,10 +10,6 @@ L’outil d’envoi par lots de GTokenTool permet d’envoyer des SOL ou des tok
 
 Les frais de service de la plateforme sont de **0.004 SOL / transaction**. Une transaction peut contenir jusqu’à **19** adresses pour les SOL et jusqu’à **8** adresses pour les tokens SPL ; au-delà, l’envoi est découpé en plusieurs transactions et nécessite plusieurs signatures.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([Guide d'installation du portefeuille Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -110,3 +106,4 @@ Les clés privées et les signatures restent côté front-end : la plateforme ne
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

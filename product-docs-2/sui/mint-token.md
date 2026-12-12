@@ -8,10 +8,6 @@ Trang quản lý token Sui của GTokenTool có sẵn chức năng mint: mở �
 
 Phí dịch vụ nền tảng là **1 SUI / lệnh** (lấy theo hiển thị trên trang), Gas on-chain trả riêng.
 
-## Video hướng dẫn
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Chuẩn bị
 
 1. Cài ví Sui Wallet (hiện có tên Slush): [Hướng dẫn cài và dùng ví Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -82,3 +78,4 @@ Giao dịch thành công, trang hiển thị mã giao dịch; nhấp vào mã đ
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

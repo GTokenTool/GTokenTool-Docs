@@ -12,10 +12,6 @@
   * **Mode**: controlled by a toggle. **On** = spot mode (buyers receive tokens as soon as they pay); **Off** = presale mode (tokens are handed out manually or later).
 * **Before you start**: you need the token address, enough tokens in the wallet to distribute, and SOL to pay gas.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/yozU3RQlW3I" %}
-
 ## Creating the presale
 
 ### 1. Connect your wallet
@@ -85,3 +81,4 @@ When creation succeeds, a "Created successfully" message appears. You can then f
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

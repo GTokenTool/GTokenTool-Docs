@@ -4,10 +4,6 @@ A ferramenta de coleta em lote da GTokenTool reúne TRX ou ativos TRC-20 de vár
 
 A taxa da plataforma é de **2 TRX por endereço coletado**, com a energia da rede por fora; se o endereço de origem não tiver energia, a ferramenta aluga **65.000** de energia antes de enviar. As chaves privadas ficam apenas na memória desta página, para assinatura local.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Antes de começar
 
 1. Um endereço de destino para receber os ativos.
@@ -103,3 +99,4 @@ Sem informar quantidade, a ferramenta leva todo o ativo das carteiras. Na primei
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

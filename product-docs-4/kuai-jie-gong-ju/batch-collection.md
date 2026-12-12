@@ -6,6 +6,10 @@ description: Reúne en una sola dirección el BNB o los tokens BEP20 de varios m
 
 La **herramienta de recolección en lote** de **GTokenTool** integra de una vez los activos de varios monederos en una dirección central. Permite **recolectar un activo concreto, importar claves privadas de muchas direcciones y ejecutar todo de forma automática**, y reúne al momento fondos dispersos. Simplifica la gestión, acelera la consolidación y tiene un umbral de uso muy bajo. Está pensada para **inversores Web3, especialistas en airdrops y equipos de gestión de activos** con muchas cuentas secundarias.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Antes de empezar
 
 * Prepara las claves privadas de los monederos de origen, una por línea.
@@ -65,3 +69,4 @@ Revisa la dirección de destino y el número de monederos y pulsa «Iniciar reco
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

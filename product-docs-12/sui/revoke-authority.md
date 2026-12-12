@@ -10,10 +10,6 @@ De beheerpagina van GTokenTool voor Sui heeft een ingebouwde functie «Rechten o
 
 Deze actie **kost geen servicekosten (0 SUI)**; je betaalt alleen de netwerkgas.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui Wallet (tegenwoordig Slush): [Sui Wallet installeren en gebruiken](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -85,3 +81,4 @@ Bevestig de transactie in het walletvenster. De vergoeding is 0 SUI; je betaalt 
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

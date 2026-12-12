@@ -6,11 +6,11 @@ description: Token con ritorno marketing, dove l'imposta sugli scambi entra nel 
 
 Il token con ritorno marketing preleva una commissione sugli scambi che finisce automaticamente nel portafoglio marketing, rientra nella pool di liquidità e, se vuoi, viene in parte bruciata. I fondi marketing si accumulano con le transazioni reali, senza doverli incassare a mano ogni volta: la scelta giusta per i progetti con un budget promozionale di lungo periodo.
 
-Le aliquote di acquisto e di vendita si impostano separatamente; la parte che rientra continua a rimpinguare la pool, così la liquidità cresce insieme ai volumi.
-
-## Video tutorial
+## Tutorial video
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Le aliquote di acquisto e di vendita si impostano separatamente; la parte che rientra continua a rimpinguare la pool, così la liquidità cresce insieme ai volumi.
 
 ## Preparativi
 
@@ -92,3 +92,4 @@ La pagina mostra l'indirizzo del contratto e l'accesso a "Gestione token". Perch
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -6,6 +6,10 @@ description: "Market-Cap-Bot: mit eigenen Batch-Wallets Volumen erzeugen, kaufen
 
 Der Market-Cap-Bot handelt deinen eigenen Token über eine Reihe selbst erzeugter oder importierter Wallets: Volumen und Aktivität kommen aus Wallets, die dir gehören – nicht aus gemieteten. Strategien: Buy, Sell, Volumen erzeugen und Swing-Trading (inklusive Anti-MEV-Volumen). Betragsbereich, Takt und Slippage sind einstellbar, jede Transaktion landet im Lauf-Log.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 Der Bot läuft im eigenen Browser-Tab und schickt nichts an einen Server; das Netzwerk folgt dem Menü oben, jede EVM-Chain des Hauptangebots funktioniert.
 
 ## Vorbereitung
@@ -92,3 +96,4 @@ Das Log zeigt jede Runde und jede Transaktion; Transaktions-Hashes öffnen direk
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -10,10 +10,6 @@ Le « volume anti-MEV » est un mode d’exécution de la page « Gestion de la 
 
 Vous pouvez partir de l’entrée Jup [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) ou de [l’entrée Raydium](raydium-volume-bot.md), puis sélectionner « volume anti-MEV » dans « Mode ».
 
-## Démonstration vidéo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone avec un portefeuille Solana installé ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -81,3 +77,4 @@ Dans le « Journal d’exécution », cliquez sur « Démarrer » et, pour termi
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

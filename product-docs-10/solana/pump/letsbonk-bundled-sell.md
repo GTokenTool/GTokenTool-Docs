@@ -8,10 +8,6 @@ description: "LetsBonk tek tıkla satış rehberi; ürün sayfası çok cüzdanl
 
 Bu araç LetsBonk’ta tek tıkla satış için kullanılır. [Çok cüzdanlı toplu satış](https://sol.gtokentool.com/zh-CN/pump/pumpSell) sayfasını açın; boş formun başlığı “Çok cüzdanlı toplu satış”. Adımların tamamı Pump tek tıkla satış rehberi ile aynıdır; bu sayfa özgün videoyu korur.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon ve kurulu bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -80,3 +76,4 @@ Formdaki ücret açıklaması şöyle: hizmet ücreti cüzdan başına 0.005 SOL
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

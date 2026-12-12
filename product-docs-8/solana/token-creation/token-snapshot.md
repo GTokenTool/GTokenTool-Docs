@@ -10,10 +10,6 @@ L’outil de snapshot de GTokenTool lit la répartition des positions d’un tok
 
 Un snapshot sert souvent à préparer un airdrop, à établir une liste de droits de vote ou de récompenses ; il permet aussi de mesurer la concentration des positions et d’identifier les gros détenteurs.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Prérequis
 
 1. L’adresse du contrat du token à snapshoter (Mint Address).
@@ -88,3 +84,4 @@ Une fois le snapshot terminé, vous pouvez consulter le résultat sur la page et
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

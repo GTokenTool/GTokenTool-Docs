@@ -6,10 +6,6 @@ description: Alur LetsBonk terbitkan token dan bundling buy; video asli dipertah
 
 Alat ini dipakai untuk menerbitkan token di LetsBonk dan melakukan bundling buy. Operasinya memakai formulir yang sama dengan tutorial PUMP terbitkan token dan bundling buy; buka [Pump buka pasar dan beli](https://sol.gtokentool.com/zh-CN/pump/bundle). Panduan/FAQ halaman sama masih membedakan LetsBonk: batas alamat di panduan menulis Pump maksimal 16 alamat impor, LetsBonk **12**; FAQ menulis Pump **0,02** SOL/alamat (LetsBonk **0,03**), VIP 0,001. Area penerbitan formulir menulis "maksimal 12 alamat", 0,02 SOL per alamat.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Persiapan
 
 1. Komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -90,3 +86,4 @@ Opsional buka "Tambah kontak" dan isi situs/Telegram/Twitter:
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

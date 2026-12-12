@@ -6,10 +6,6 @@ description: "Crea un token en Pump.fun y mete la primera compra del monedero cr
 
 Al abrir «Apertura y compra en Pump» puedes rellenar los datos y subir el logo y, en el mismo Jito Bundle que crea el token de pump.fun, hacer la primera compra del monedero creador y (opcional) las compras de varios monederos importados. El paquete es atómico: todo sale o todo falla. Sin conectar, el botón inferior es **Connect**; al conectar aparecen «Crear ahora» y los niveles de propina.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)). Confirma **Solana Mainnet** arriba.
@@ -123,3 +119,4 @@ La guía y el formulario pueden no coincidir en el máximo de direcciones; manda
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

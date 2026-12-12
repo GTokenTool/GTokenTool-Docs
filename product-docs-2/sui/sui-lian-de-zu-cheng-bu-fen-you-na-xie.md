@@ -6,10 +6,6 @@ description: "Các thành phần của chuỗi Sui: blockchain, token, đồng t
 
 Sui đọc là `swē`, bắt nguồn từ từ chỉ nguyên tố nước trong tiếng Nhật, ảnh hưởng này thể hiện ở tên blockchain, token (SUI và MIST) cũng như bộ nhận diện thương hiệu. Bài này giới thiệu vài thành phần cốt lõi của nền tảng Sui, giúp người mới nhanh chóng nắm được bức tranh tổng thể.
 
-## Video hướng dẫn
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Nội dung chính
 
 Trong tài liệu này, khi nói Sui là nói tới toàn bộ các phần tạo nên hệ thống blockchain đó: bản thân blockchain, các mạng khác nhau (ví dụ Mainnet), hoạt động on-chain (giao dịch và object), các thực thể phân tán xác thực hoạt động (validator) và các full node thực thi giao dịch.
@@ -68,3 +64,4 @@ Sui có nhiều mạng với mục đích khác nhau:
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

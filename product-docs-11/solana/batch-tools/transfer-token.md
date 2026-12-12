@@ -8,10 +8,6 @@ Lo strumento di invio in blocco di GTokenTool serve a mandare SOL o token SPL da
 
 La commissione di servizio è di **0.004 SOL per invio**. Ogni invio può contenere al massimo **19** indirizzi se mandi SOL e **8** se mandi token SPL: con liste più lunghe la transazione viene spezzata in più invii e devi firmare più volte.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -108,3 +104,4 @@ Chiavi private e firme restano nel browser: la piattaforma non le memorizza. Se 
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

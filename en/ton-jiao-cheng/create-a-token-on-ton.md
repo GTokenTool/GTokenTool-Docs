@@ -10,10 +10,6 @@ description: How creating a token on TON works, step by step
 
 On the GTokenTool TON site, fill in the token name, symbol, decimals, initial mint amount, description and logo, then connect a wallet and sign the deploy transaction to issue a Jetton on TON.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Before you start
 
 1. A Tonkeeper wallet ([Install the Tonkeeper wallet](install-the-tonkeeper-wallet.md)).
@@ -104,3 +100,4 @@ Once the deploy succeeds, the page jumps to the token detail page, where you can
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

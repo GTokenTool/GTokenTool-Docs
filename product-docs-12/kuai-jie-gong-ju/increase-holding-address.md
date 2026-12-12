@@ -6,6 +6,10 @@ description: "Het ecosysteem van je project blijft groeien, het aantal houdersad
 
 De **tool om houdersadressen in bulk toe te voegen van GTokenTool** is gemaakt om de on-chain cijfers van je token er beter uit te laten zien: de tool verdeelt tokens automatisch en verhoogt zo het aantal houders van je project. De tool biedt **verdelen vanaf meerdere wallets met één klik, kleine willekeurige overboekingen en live bewaking van de voortgang**. Het voordeel: je houdersdata ziet er snel netjes uit en de aantrekkingskracht en geloofwaardigheid van je project nemen zichtbaar toe. Vooral handig voor **Web3-projecten, marketingteams en tokenbeheerders** die aan data-optimalisatie en een koude start van hun ecosysteem werken; een efficiënt hulpmiddel om het on-chain gewicht van je project te verhogen.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Vereisten
 
 * Verbind je wallet en controleer het netwerk; houd native coin in de wallet voor de servicekosten en de gas.
@@ -67,3 +71,4 @@ De servicekosten worden per batch gerekend; controleer ze, klik op versturen en 
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als algemene informatie. GTokenTool doet geen aanbeveling of garantie met betrekking tot virtuele activa, producten of acties op dit platform. De prijzen van virtuele activa schommelen sterk en het verhandelen ervan brengt grote risico's met zich mee. **Investeer verstandig.**
+

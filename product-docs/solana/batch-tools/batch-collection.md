@@ -8,10 +8,6 @@ GTokenTool 的批次歸集工具用於把**多個錢包**中的 SOL 或 SPL 代�
 
 平臺服務費為 **0.0005 SOL / 地址**（按實際歸集的地址計）。頁面說明中，大約每筆交易可打包約 **8** 個 SOL 錢包，或約 **5** 個代幣錢包；具體以提交前頁面提示為準。
 
-## 影片教程
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation)），用於連線頁面與核對結果。
@@ -107,3 +103,4 @@ GTokenTool 的批次歸集工具用於把**多個錢包**中的 SOL 或 SPL 代�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

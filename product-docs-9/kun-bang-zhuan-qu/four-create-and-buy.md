@@ -8,10 +8,6 @@ Der **Four-Bereich von GTokenTool** bündelt „Four.meme-Token anlegen“ und �
 
 Der Ablauf braucht **keine verbundene Browser-Wallet**: Zahlung und Erstellung laufen über die Wallets, die du auf der Seite importierst oder erzeugst; signiert wird nur lokal.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder ein Handy.
@@ -155,3 +151,4 @@ Danach zeigt die Seite die **Contract-Adresse des Tokens**; du kannst sie kopier
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

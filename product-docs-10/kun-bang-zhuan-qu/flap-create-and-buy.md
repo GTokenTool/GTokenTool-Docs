@@ -13,10 +13,6 @@ description: "Flap’te token oluşturun ve birden fazla cüzdanla ilk alımı a
 
 Tüm süreçte **tarayıcı cüzdanı bağlamanız gerekmez**; ödeme ve oluşturma işlemleri sayfada içe aktarılan veya oluşturulan cüzdanlarla yapılır, özel anahtarlar yalnızca yerel olarak imzalanır.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya bir telefon.
@@ -172,3 +168,4 @@ Vergiyi kasa kurallarına göre yapılandırmanız gerekiyorsa «Daha fazla ayar
 > GTokenTool, bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine bağlı olarak ve herhangi bir gerekçeyle değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen dikkatli yatırım yapın.**
+

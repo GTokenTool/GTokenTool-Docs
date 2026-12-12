@@ -6,10 +6,6 @@ L’outil d’envoi par lots de GTokenTool permet d’envoyer des TRX ou des tok
 
 Les frais de service sont de **30 TRX par lot**, avec **200** adresses maximum par lot : la facturation ne dépend pas du nombre d’adresses. L’énergie réseau est facturée en plus. Les TRX et n’importe quel token TRC-20 suivent le même parcours.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Prérequis
 
 1. TronLink, ou n’importe quel portefeuille de navigateur qui injecte l’objet Tron.
@@ -120,3 +116,4 @@ Pour un envoi de TRC-20, seul le total du lot est approuvé au contrat d’envoi
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

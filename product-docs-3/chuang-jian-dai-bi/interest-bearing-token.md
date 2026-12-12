@@ -6,6 +6,10 @@ description: "Token bunga majemuk pemegang: saldo bertambah dengan bunga harian 
 
 Dalam periode yang ditentukan, token bunga majemuk pemegang membuat saldo pemegang terus bertambah dengan bunga harian majemuk: saldo otomatis naik seiring waktu, berhenti bertambah saat periode berakhir dan mempertahankan nilai akhir, tanpa turun kembali ke pokok.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 Jenis ini cocok untuk proyek dengan insentif kepemilikan jangka panjang yang jelas. Parameter bunga bisa diatur saat deploy, atau dibiarkan mati dulu lalu diatur kemudian di konsol token; setelah bunga berjalan, parameter terkunci.
 
 ## Persiapan
@@ -89,3 +93,4 @@ Halaman menampilkan alamat kontrak dan pintu masuk "Manajemen token". Agar token
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

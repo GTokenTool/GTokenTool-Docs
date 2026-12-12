@@ -8,10 +8,6 @@ description: Rincian alur penerbitan token TON sekali klik
 
 Di situs TON GTokenTool, isi nama token, simbol, desimal, jumlah mint awal, deskripsi, dan logo; hubungkan dompet lalu tanda tangani transaksi deploy untuk menerbitkan token Jetton di TON tanpa menulis kode.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Persiapan
 
 1. Dompet Tonkeeper ([Cara memasang dompet Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -102,3 +98,4 @@ Setelah berhasil, halaman otomatis beralih ke halaman detail token; alamat kontr
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

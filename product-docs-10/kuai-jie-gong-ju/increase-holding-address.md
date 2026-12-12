@@ -6,6 +6,10 @@ description: "Proje ekosistemi büyümeye devam ediyor; token tutan adres sayıs
 
 **GTokenTool**’un **toplu adres artırma aracı**, tokenın zincir üstü verilerini iyileştirmek için tasarlanmıştır ve otomatik dağıtımla projenin zincir üstü sahip sayısını artırmayı amaçlar. Araç **çok cüzdanlı tek tıkla dağıtım, küçük tutarlı rastgele transfer ve dağıtım ilerlemesini gerçek zamanlı izleme** özelliklerini sunar. Avantajı, sahip verilerini hızlıca düzgünleştirerek projenin piyasa çekiciliğini ve güvenilirliğini belirgin şekilde güçlendirmesidir. Özellikle veri operasyonu ve ekosistemin soğuk başlangıcını yapan **Web3 proje ekipleri, pazarlama ekipleri ve token operatörleri** için uygundur; projenin zincir üstü ağırlığını artıran verimli bir yönetim aracıdır.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Önkoşullar
 
 * Cüzdanı bağlayın ve ağı doğrulayın; cüzdanda hizmet ücreti ve ağ ücreti için yerel coin hazır olsun.
@@ -67,3 +71,4 @@ Hizmet ücreti parti bazında alınır; kontrol ettikten sonra gönder düğmesi
 > GTokenTool, bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine bağlı olarak ve herhangi bir gerekçeyle değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen dikkatli yatırım yapın.**
+

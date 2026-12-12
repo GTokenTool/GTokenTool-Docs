@@ -8,10 +8,6 @@ La herramienta de **generación de monederos en lote** de GTokenTool crea varias
 
 La comisión de plataforma es **ninguna**. Todo se genera en local; la plataforma no puede obtener la frase semilla ni la clave.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un navegador móvil; la herramienta **no requiere conectar monedero**.
@@ -77,3 +73,4 @@ Las claves y la generación son locales; la plataforma no las guarda. Los monede
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -12,10 +12,6 @@ A recuperação em lote e a recuperação na “carteira atual” são **a mesma
 
 Nesse modo você importa as chaves privadas de várias carteiras e varre e fecha as contas ociosas de uma vez. A taxa de serviço continua sendo **5% do valor recuperado**. A página avisa: cada endereço consome cerca de **0.00001 GAS** e o saldo precisa passar de **0.001 SOL** para recuperar; **o recomendado é usar uma carteira pagadora**, que cobre o GAS por todos. **USDC não é recuperado.**
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Antes de começar
 
 1. Uma carteira Solana ([Instalar carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) para conectar e, se quiser, pagar o Gas.
@@ -91,7 +87,6 @@ Confira o resumo (total de contas, SOL a resgatar, quantidade selecionada) e cli
 
 **A:** São duas abas da mesma página. A “carteira atual” trabalha com a carteira conectada; o modo lote aceita várias chaves privadas de uma vez.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -105,3 +100,4 @@ Confira o resumo (total de contas, SOL a resgatar, quantidade selecionada) e cli
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

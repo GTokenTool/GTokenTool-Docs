@@ -4,10 +4,6 @@ Mit dem Batch-Sender von GTokenTool schickst du TRX oder TRC-20-Token von **eine
 
 Die Plattformgebühr beträgt **30 TRX pro Batch**, pro Batch sind bis zu **200** Adressen möglich – abgerechnet wird pro Batch, nicht pro Adresse. Netzwerk-Energie kommt extra. TRX und beliebige TRC-20-Token laufen über denselben Ablauf.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Vorbereitung
 
 1. TronLink oder eine andere Browser-Wallet, die das TRON-Objekt bereitstellt.
@@ -118,3 +114,4 @@ Beim Versand von TRC-20 wird nur die Summe dieses Batches für den Batch-Vertrag
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

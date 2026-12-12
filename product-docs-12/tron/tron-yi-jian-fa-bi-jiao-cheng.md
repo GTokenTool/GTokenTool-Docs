@@ -6,10 +6,6 @@ Met de Tron-tool van GTokenTool maak je op TRON een standaard TRC-20-token of ee
 
 De deploykosten van het platform zijn vast **500 TRX**. De energie die je nodig hebt, huurt het platform op het moment dat je op aanmaken klikt automatisch tegen marktprijs; vooraf staken is niet nodig. Een standaardtoken vraagt ongeveer **720,000** energie, een tax-token ongeveer **950,000**. De pagina toont het verwachte totaal op basis van de actuele prijs.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Vereisten
 
 1. TronLink, of een andere browserextensie die een Tron-object injecteert.
@@ -111,3 +107,4 @@ De prijs van energieleasing beweegt mee met de markt. Het totaal dat de pagina b
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

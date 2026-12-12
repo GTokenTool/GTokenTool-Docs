@@ -6,9 +6,7 @@ description: "Scegli Raydium AMM V4 nella pagina unica di creazione liquidità: 
 
 Lo strumento **Crea pool di liquidità** di GTokenTool raccoglie in un'unica pagina la creazione di pool su più piattaforme: colleghi il portafoglio, scegli il tipo di pool "**AMM V4**", inserisci coppia e quantità (o prezzo) e firmi. L'ingresso attuale è sempre [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); qui vediamo solo il flusso **AMM V4**. La commissione di servizio è di **0.08 SOL per pool**, una volta sola alla creazione. A parte restano le commissioni di creazione pool della piattaforma di trading e il rent degli account: sulla mainnet, oltre alla liquidità quotata, conviene tenere pronti circa **0.80 SOL** in totale (compresa la creazione automatica del mercato); sul testnet, dove Raydium applica commissioni più alte, si può arrivare a circa **1.65 SOL**. Raydium **AMM V4** è quello che nella documentazione compare anche come AMM V2/V4 o "pool standard": è sempre la stessa famiglia di AMM classici.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
+## Tutorial video
 
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
@@ -99,3 +97,4 @@ A creazione riuscita salva l'**indirizzo del pool** e la firma della transazione
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

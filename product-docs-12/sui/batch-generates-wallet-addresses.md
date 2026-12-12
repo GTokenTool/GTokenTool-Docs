@@ -10,10 +10,6 @@ Handmatig veel Sui-wallets aanmaken kost veel tijd, vooral het back-uppen van de
 
 Het genereren gebeurt volledig lokaal in de browser, zonder server en zonder kosten.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Een computer die je vertrouwt; verbreek bij voorkeur eerst de internetverbinding.
@@ -74,3 +70,4 @@ Klik op «Excel exporteren» en sla de adressen en privésleutels lokaal op. Maa
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

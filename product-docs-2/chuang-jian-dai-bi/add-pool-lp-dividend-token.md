@@ -6,6 +6,10 @@ description: "Token thêm pool (chia thưởng LP): thuế giao dịch chia theo
 
 Token thêm pool (chia thưởng LP) chia một phần phí mua bán theo trọng số LP cho những nhà cung cấp thanh khoản thật: địa chỉ đã thêm thanh khoản vào pool và nắm LP sẽ nhận chia theo phần của mình. Loại này phù hợp dự án muốn làm sâu pool, giảm trượt giá và khuyến khích làm market maker lâu dài.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Chia thưởng chỉ phát cho LP nên phải có thanh khoản trước; “Số tiền thêm pool tối thiểu”trên trang dùng để chặn giao dịch thêm pool dưới ngưỡng.
 
 ## Chuẩn bị
@@ -88,3 +92,4 @@ Trang hiển thị địa chỉ hợp đồng và lối vào “Quản lý token
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

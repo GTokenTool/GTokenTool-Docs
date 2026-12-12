@@ -13,10 +13,6 @@ description: Create a Flap token and make the first buys from several wallets in
 
 You never **connect a browser wallet**. You import or generate the wallets in the page, they pay and create, and the private keys only ever sign locally.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Before you start
 
 1. A computer or a phone.
@@ -172,3 +168,4 @@ Click **Confirm and create** and the page signs locally and submits: the platfor
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

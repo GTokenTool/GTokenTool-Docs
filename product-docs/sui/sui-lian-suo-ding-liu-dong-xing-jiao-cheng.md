@@ -6,10 +6,6 @@ description: Sui 鏈鎖定流動性：把 LP 代幣傳送到黑洞地址永久�
 
 鎖定流動性的做法是把流動性池的 LP 代幣傳送到黑洞地址，讓任何人事後都無法取回，從而向社群證明流動性不會被撤走。本教程以錢包直接傳送為例，操作前請確保網路正確、錢包餘額足夠支付 Gas。
 
-## 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備事項
 
 1. 安裝好 Sui Wallet 錢包（現名 Slush）並完成備份：[Sui Wallet 錢包安裝使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -81,3 +77,4 @@ description: Sui 鏈鎖定流動性：把 LP 代幣傳送到黑洞地址永久�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

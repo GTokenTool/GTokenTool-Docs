@@ -6,6 +6,10 @@ description: Token con pool e dividendi LP, con l'imposta sugli scambi distribui
 
 Il token con pool (dividendi LP) distribuisce una parte delle commissioni di acquisto e vendita ai veri fornitori di liquidità: chi ha aggiunto liquidità alla pool e detiene LP riceve i dividendi in proporzione alla sua quota. È il tipo giusto per i progetti che vogliono una pool più profonda, slippage più basso e un market making che dura nel tempo.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 I dividendi vanno solo agli LP, quindi la liquidità deve già esserci; l'"importo minimo di aggiunta alla pool" in pagina serve a bloccare le aggiunte sotto la soglia.
 
 ## Preparativi
@@ -88,3 +92,4 @@ La pagina mostra l'indirizzo del contratto e l'accesso a "Gestione token". Perch
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

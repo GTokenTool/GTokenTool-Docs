@@ -10,10 +10,6 @@ GTokenTool's batch sweep tool moves SOL or SPL tokens from **many wallets** into
 
 The service fee is **0.0005 SOL per address**, counted on the addresses actually collected. Per the page notes, one transaction packs roughly **8** SOL wallets or **5** token wallets; the prompts you see before submitting are the final word.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Before you start
 
 1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-setup-guide.md)), used to connect the page and check results.
@@ -109,3 +105,4 @@ Confirm the destination before you run. Keys are only used in the front end for 
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

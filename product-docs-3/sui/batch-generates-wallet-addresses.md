@@ -8,10 +8,6 @@ Membuat banyak dompet Sui secara manual sangat memakan waktu, terutama proses me
 
 Pembuatan massal sepenuhnya di browser lokal, tidak melewati server, dan tidak memungut biaya.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Persiapan
 
 1. Satu komputer tepercaya; disarankan memutus jaringan sebelum membuat.
@@ -72,3 +68,4 @@ Klik "Ekspor Excel" untuk menyimpan alamat dan private key secara lokal. Disaran
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

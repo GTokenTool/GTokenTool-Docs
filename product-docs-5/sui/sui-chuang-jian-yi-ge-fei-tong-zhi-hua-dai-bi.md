@@ -6,10 +6,6 @@ description: "Criar um NFT na Sui: emitir um token não fungível de exemplo com
 
 Na Sui tudo é um objeto, e objetos são únicos, insubstituíveis e têm dono. Tecnicamente, publicar um tipo básico já basta para criar um NFT. Este artigo traz um módulo Move de exemplo que roda direto na Devnet e mostra a mintagem, a transferência, a atualização da descrição e a queima do NFT.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Instale a Sui CLI e o ambiente de desenvolvimento Move.
@@ -159,3 +155,4 @@ Publique o módulo com a Sui CLI e chame `mint_to_sender` passando nome, descri�
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -8,10 +8,6 @@ A **ferramenta de emissão em um clique da TON** foi feita para projetos e desen
 
 No site da GTokenTool para TON, basta preencher nome, símbolo, decimais, quantidade inicial, descrição e logo, conectar a carteira e assinar a transação de implantação para emitir um Jetton na TON — sem programar.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Antes de começar
 
 1. Uma carteira Tonkeeper ([como instalar a Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -102,3 +98,4 @@ Ao concluir, você é levado automaticamente à página de detalhes do token, on
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

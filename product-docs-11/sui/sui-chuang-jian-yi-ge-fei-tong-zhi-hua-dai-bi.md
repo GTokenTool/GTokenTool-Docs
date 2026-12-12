@@ -6,10 +6,6 @@ description: "Creare un NFT su Sui: un esempio di modulo Move per emettere un to
 
 Su Sui tutto è un oggetto, e un oggetto è unico, non sostituibile e ha un proprietario: tecnicamente basta pubblicare un tipo di base per creare un NFT. Questa pagina propone un modulo Move eseguibile su Devnet che mostra conio, trasferimento, aggiornamento della descrizione e burn dell'NFT.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Installa Sui CLI e l'ambiente di sviluppo Move.
@@ -159,3 +155,4 @@ Pubblica il modulo con Sui CLI e chiama `mint_to_sender` passando nome, descrizi
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

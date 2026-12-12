@@ -6,10 +6,6 @@ description: Tutorial de venda com um clique na LetsBonk; a página do produto �
 
 Esta ferramenta serve para vender na LetsBonk com um clique. Abra [Venda em lote com várias carteiras](https://sol.gtokentool.com/zh-CN/pump/pumpSell): o formulário vazio tem o título «Venda em lote com várias carteiras». Os passos são os mesmos do tutorial «Vender Pump com um clique»; esta página mantém o vídeo original.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Preparação
 
 1. Um computador ou celular com uma carteira Solana instalada ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -65,7 +61,6 @@ A explicação de custos do formulário diz: taxa de serviço de 0.005 SOL por c
 
 **A:** O guia diz até 34 na execução em bundle.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -79,3 +74,4 @@ A explicação de custos do formulário diz: taxa de serviço de 0.005 SOL por c
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

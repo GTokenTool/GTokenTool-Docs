@@ -6,10 +6,6 @@ description: "Guía de apoyo para añadir y retirar liquidez en las interfaces e
 
 En la documentación de la comunidad, «Raydium V3» suele referirse a la ruta de **pool estándar que no exige crear OpenBook y cuesta menos (CPMM, etc.)**. Los botones exactos dependen de la UI actual de Raydium; en GTokenTool corresponde a las opciones **CPMM** (y CLMM) de CreatePool.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana; prepara los permisos de congelación/acuñación según Raydium (normalmente hay que renunciar a congelación).
@@ -87,3 +83,4 @@ Si fijaste una apertura futura, puede que no veas la posición antes.
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

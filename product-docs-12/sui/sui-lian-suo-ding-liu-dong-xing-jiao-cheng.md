@@ -6,10 +6,6 @@ description: "Liquiditeit vergrendelen op Sui: LP-tokens naar het zwarte-gatadre
 
 Liquiditeit vergrendelen betekent dat je de LP-tokens van een liquiditeitspool naar het zwarte-gatadres stuurt, zodat niemand ze later kan terughalen. Zo bewijs je je community dat de liquiditeit niet wordt weggehaald. Deze handleiding laat zien hoe je dat rechtstreeks vanuit je wallet doet; controleer vooraf of het netwerk klopt en of je genoeg saldo hebt voor de gas.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui Wallet (tegenwoordig Slush) en maak een back-up: [Sui Wallet installeren en gebruiken](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -81,3 +77,4 @@ Kies het aantal dat je wilt versturen (dat is het deel van de liquiditeit dat je
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

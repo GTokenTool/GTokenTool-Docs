@@ -6,10 +6,6 @@ description: "Liquiditeit toevoegen en verwijderen op Cetus voor Sui: een positi
 
 Deze handleiding laat zien hoe je liquiditeit toevoegt aan of verwijdert uit een bestaande liquiditeitspool op Cetus. Controleer vooraf of je wallet met het juiste netwerk is verbonden en of er genoeg saldo is om de gas te betalen.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui Wallet (tegenwoordig Slush) en maak een back-up: [Sui Wallet installeren en gebruiken](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Klik daarna op de knop onderaan en bevestig de transactie in je wallet; daarmee 
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

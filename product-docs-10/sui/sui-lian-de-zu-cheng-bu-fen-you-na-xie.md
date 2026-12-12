@@ -6,10 +6,6 @@ description: "Sui ağını oluşturan bileşenler: blok zinciri, token, konsens�
 
 Sui, `swē` şeklinde telaffuz edilir ve Japoncada su elementini ifade eden kelimeden gelir; bu etki blok zincirinin adında, tokenlarında (SUI ve MIST) ve marka kimliğinde görülür. Bu rehberde Sui platformunun temel bileşenleri tanıtılır ve yeni başlayanların genel bir bakış kazanması amaçlanır.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Ana içerik
 
 Bu dokümanda Sui’den söz ederken blok zinciri sistemini oluşturan tüm parçalar kastedilir: blok zincirinin kendisi, çeşitli ağlar (örneğin Mainnet), zincir üstü faaliyetler (işlemler ve nesneler), faaliyetleri doğrulayan dağıtık yapılar (doğrulayıcılar) ve işlemleri yürüten tam düğümler.
@@ -68,3 +64,4 @@ Sui’nin farklı amaçlara hizmet eden birden fazla ağı vardır:
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

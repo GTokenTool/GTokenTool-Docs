@@ -22,8 +22,6 @@ The **GTokenTool** platform's **Solana Mint NFT** tool allows creators to launch
 
 ## درس فيديو
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
-
 ## Solana Mint NFT Process
 
 ### 1. Connect Phantom wallet.
@@ -125,3 +123,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **إخلاء المسؤولية**
 >
 > المعلومات للاطلاع فقط. لا تقدم GTokenTool توصية أو ضمانًا لأي أصل. الأسعار متقلبة — استثمر بحذر.
+

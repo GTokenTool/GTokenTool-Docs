@@ -8,10 +8,6 @@ description: "Pump.fun’da token oluşturun; oluşturan cüzdanın ilk alımı 
 
 “Pump lansmanı ve alım”ı açtığınızda token bilgilerini doldurup logo yükleyebilir; pump.fun tokenını oluşturduğunuz Jito Bundle’ın içinde oluşturan cüzdanın ilk alımını ve (isteğe bağlı olarak) birden fazla içe aktarılan cüzdanın alımını tamamlayabilirsiniz. Paket atomik yürütülür: ya tamamı başarılı olur ya da tamamı başarısız. Cüzdan bağlı değilken sayfanın altındaki işlem düğmesi **Connect** olarak görünür; “Hemen oluştur” ve bahşiş kademeleri ancak bağlandıktan sonra çıkar.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)). Üst çubuktaki ağın **Solana Mainnet** olduğundan emin olun.
@@ -125,3 +121,4 @@ Aynı sayfadaki kılavuzda yazan adres üst sınırı ile formdaki “en fazla 1
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

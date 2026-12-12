@@ -6,6 +6,10 @@ description: "Como os 7 tipos de token da GTokenTool funcionam e qual escolher: 
 
 A escolha é feita uma única vez, em “Escolher o tipo de token” na página de criação, e define a mecânica de negociação e a estrutura de custos do contrato. Tipo errado significa implantar de novo: confira a tabela abaixo antes de decidir.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Tipo | Mecânica | Indicado para | Custo na BSC | Atenção |
 | --- | --- | --- | --- | --- |
 | [Token padrão](../evm/start/duo-lian-zhi-chi.md) | Sem imposto de negociação e sem mecânica extra, contrato limpo | Projetos que querem um contrato genérico e vão operar por conta própria | 0.05 BNB | Carteiras, DEXs e exploradores reconhecem como token padrão |
@@ -45,3 +49,4 @@ Dá. São duas implantações independentes, que geram dois contratos sem relaç
 ### Q: Como combinar tipo e chain?
 
 Os tipos valem para qualquer chain EVM e o processo é idêntico. Escolha o tipo nesta página e depois vá para o [tutorial de criação de token](biao-zhun-dai-bi/README.md) para selecionar a chain e o ponto de entrada.
+

@@ -8,10 +8,6 @@ Alat **generator alamat vanity** GTokenTool melakukan collision lokal untuk meng
 
 Biaya layanan platform **tidak ada**. Kumpulan karakter adalah Base58 (58 karakter), **tidak memuat** `0`, `O`, `I`, `l`.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Persiapan
 
 1. Satu komputer (disarankan browser desktop; semakin tinggi jumlah thread, semakin besar penggunaan komputasi).
@@ -90,3 +86,4 @@ Private key setara kendali aset. Cadangkan offline, jangan menangkap layar dan m
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

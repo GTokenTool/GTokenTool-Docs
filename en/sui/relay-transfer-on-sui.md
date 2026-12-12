@@ -10,10 +10,6 @@ The relay transfer mode in GTokenTool's batch tools moves SUI out of a source wa
 
 The fee depends on the number of relay addresses and hops (the page example: about 10 SUI per 100 relay addresses), and every hop needs network gas on top. The amount that arrives is lower than the amount you enter; go by the page estimate.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Install Sui Wallet (now called Slush): [Sui Wallet setup and usage](sui-wallet-setup-and-usage.md).
@@ -89,3 +85,4 @@ Click **Generate relay addresses**; the browser creates the relay wallets locall
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

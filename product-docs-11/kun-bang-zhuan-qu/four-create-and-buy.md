@@ -8,10 +8,6 @@ description: Creare un token su Four.meme e fare il primo acquisto da più porta
 
 Tutto il processo **non richiede la connessione di un portafoglio browser**: pagamenti e creazione passano dai portafogli che importi o generi in pagina, e le chiavi private firmano solo in locale.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Preparativi
 
 1. Un computer o uno smartphone.
@@ -155,3 +151,4 @@ A operazione riuscita sotto compare **l'indirizzo del contratto del token** crea
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

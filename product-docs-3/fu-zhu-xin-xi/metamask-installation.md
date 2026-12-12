@@ -8,10 +8,6 @@ MetaMask adalah dompet ekstensi browser yang mendukung Chrome, Edge, Brave, dan 
 
 Artikel ini membahas pemasangan dari awal di browser desktop, lalu menambahkan jaringan **BNB Chain**. Catatan untuk aplikasi ponsel ada di bagian akhir.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Persiapan
 
 1. Satu komputer dengan browser Chrome, Edge, Brave, atau Firefox.
@@ -143,3 +139,4 @@ Ponsel dan komputer bisa memakai dompet yang sama: di ponsel pilih "Impor dompet
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

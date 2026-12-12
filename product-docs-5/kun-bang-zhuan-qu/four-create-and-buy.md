@@ -8,10 +8,6 @@ A **área FOUR do GTokenTool** monta “criar o token no Four.meme” e “prime
 
 O processo **não precisa de carteira do navegador**: pagamento e criação saem das carteiras que você importa ou gera na própria página, e a chave privada só assina localmente.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Antes de começar
 
 1. Um computador ou um celular.
@@ -155,3 +151,4 @@ Quando dá certo, a página mostra o **endereço do contrato do token** criado, 
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

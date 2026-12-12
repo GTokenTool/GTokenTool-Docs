@@ -8,10 +8,6 @@ A ferramenta de **geração de carteiras em lote** do GTokenTool cria vários en
 
 A taxa de serviço da plataforma é **nenhuma**. Tudo acontece na sua máquina, então a plataforma não tem acesso à seed phrase nem à chave privada.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Antes de começar
 
 1. Basta um navegador no computador ou no celular (esta ferramenta **não precisa de carteira conectada**).
@@ -64,7 +60,6 @@ A chave privada e a geração rodam no front-end, no seu computador; a plataform
 
 **A:** Não é recomendado. Use como carteiras temporárias; se for mantê-las, faça backup offline da chave/seed e confirme que o backup está completo.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -78,3 +73,4 @@ A chave privada e a geração rodam no front-end, no seu computador; a plataform
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

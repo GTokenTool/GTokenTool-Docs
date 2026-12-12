@@ -6,6 +6,10 @@ description: Mengirim token dari satu alamat ke banyak penerima sekaligus. Mendu
 
 Alat transfer massal dirancang untuk developer dan proyek yang perlu mendistribusikan token dalam jumlah besar dan berulang. Dengan antarmuka sederhana, seluruh alur dari impor alamat hingga konfirmasi transfer bisa selesai dalam satu menit.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Persiapan
 
 * Hubungkan dompet dan pastikan jaringan; siapkan koin native untuk gas dan biaya layanan.
@@ -71,3 +75,4 @@ Lebih dari 200 alamat akan otomatis dibagi per batch, dan biaya layanan dipungut
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

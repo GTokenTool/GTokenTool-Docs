@@ -10,8 +10,6 @@ Dá para entrar pela entrada Jup, [https://sol.gtokentool.com/zh-CN/market/jupMa
 
 ## Demonstração em vídeo
 
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Antes de começar
 
 1. Um computador ou celular com uma carteira Solana instalada ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -66,7 +64,6 @@ No “log de execução”, clique em “Iniciar” e, para encerrar, em “Para
 
 **A:** Cada transação de carteira custa 0.001 SOL de taxa de serviço, ou 0.0001 SOL para membros, mais tarifa de rede, taxa de prioridade, taxa da casa de negociação e slippage. Ao sair da página a tarefa para, e não há servidor continuando a enviar ordens.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -80,3 +77,4 @@ No “log de execução”, clique em “Iniciar” e, para encerrar, em “Para
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

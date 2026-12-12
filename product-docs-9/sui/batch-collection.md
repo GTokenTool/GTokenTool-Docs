@@ -8,10 +8,6 @@ Der Modus „viele an einen“ im Sui-Verteil-Tool bringt Assets aus **mehreren 
 
 Die Plattformgebühr beträgt **0,1 SUI pro Quell-Wallet**, Netzwerk-Gas kommt extra. Jedes Quell-Wallet braucht mindestens 0,102 SUI (0,1 Gebühr + 0,002 Gas-Reserve); Wallets darunter werden übersprungen.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Klicke auf „Einsammeln starten“; signiert und gesendet wird batchweise lokal
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

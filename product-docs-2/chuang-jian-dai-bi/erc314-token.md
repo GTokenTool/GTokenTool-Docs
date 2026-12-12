@@ -4,10 +4,6 @@ description: "Chuẩn token thử nghiệm giao dịch bằng chuyển khoản, 
 
 # Token ERC314
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/EJruZv9vP_w" %}
-
 ## 1. Giới thiệu
 
 Giao thức 314 là một chuẩn token thử nghiệm mới, nhằm giảm phí giao dịch cao và quy trình approve rườm rà. Khác với Swap truyền thống, giao thức 314 hiện thực hóa kiểu “chuyển khoản chính là giao dịch”.
@@ -97,3 +93,4 @@ Lần lượt điền thông tin token, giả sử tạo token tên “G TOKEN�
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

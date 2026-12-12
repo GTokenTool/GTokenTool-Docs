@@ -4,10 +4,6 @@ description: 幻影钱包 Phantom 官方下载与安装完整步骤
 
 # 幻影钱包Phantom安装教程
 
-## 幻影钱包Phantom安装视频
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom中文称之为“幻影钱包”，是Solana生态最常见的钱包之一，可以让我们在 Solana 区块链上存储、发送、接收、质押和交易代币。
 
 目前，幻影钱包Phantom已成为用户参与Solana区块链时的首选钱包。如果你想使用 GTokenTool工具发行代币，可以先安装幻影钱包Phantom钱包，下面给大家介绍一下安装教程：
@@ -97,3 +93,4 @@ YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTo
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。以上信息内容仅供参考，GTokenTool对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。请谨慎投资。</mark>_
+

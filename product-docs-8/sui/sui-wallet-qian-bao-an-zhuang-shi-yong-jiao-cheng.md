@@ -8,10 +8,6 @@ Sui Wallet est le portefeuille officiel de Sui, désormais renommé **Slush** ; 
 
 Ce guide détaille l’installation de l’extension officielle et de la version mobile. Si vous préférez un autre portefeuille en extension, sachez que Suiet a cessé son service en novembre 2026 : nous ne le recommandons plus.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Prérequis
 
 1. Utilisez Chrome ou un navigateur basé sur Chromium, ou un appareil Android avec Google Play.
@@ -112,3 +108,4 @@ Le portefeuille officiel s’appelle désormais **Slush** (anciennement Sui Wall
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou opération promotionnelle présenté sur sa plateforme. Le prix des actifs virtuels est extrêmement volatil ; investir et négocier des actifs virtuels comporte des risques majeurs. **Investissez avec prudence.**
+

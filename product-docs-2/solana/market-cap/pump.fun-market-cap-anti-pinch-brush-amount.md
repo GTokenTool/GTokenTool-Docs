@@ -8,10 +8,6 @@ description: Giải thích chế độ “Volume chống kẹp”trên trang qu�
 
 Có thể vào từ lối Jup [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) hoặc từ [lối Raydium](raydium-volume-bot.md), rồi chọn “Volume chống kẹp”trong “Chế độ”.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Chuẩn bị
 
 1. Một máy tính hoặc điện thoại đã cài ví Solana ([Hướng dẫn cài ví Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -79,3 +75,4 @@ Trong “Nhật ký chạy”, nhấp “Bắt đầu”, cần kết thúc thì
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

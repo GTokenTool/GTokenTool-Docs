@@ -5,10 +5,6 @@ icon: coins
 
 # Solana buat token dividen pemegang
 
-### Tutorial video
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Solana buat token dividen pemegang
 
 No need to write code to easily create Solana tokens that meet the Dividend Token standard. Customize marketing fee to meet the needs of more diverse projects and enjoy a more flexible market strategy customization.
@@ -161,3 +157,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **Peringatan risiko**
 >
 > Informasi hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset apa pun. Harga sangat volatil — berinvestasi dengan hati-hati.
+

@@ -10,10 +10,6 @@ GTokenTool’un toplu transfer aracı, **tek bir cüzdandan** birden fazla adres
 
 Platformun hizmet ücreti **0.004 SOL / işlem**’dir. SOL transferinde her işlem en fazla **19** adres, SPL token transferinde en fazla **8** adres taşır; adres sayısı fazlaysa işlem birden çok partiye bölünür ve birden çok imza gerekir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -110,3 +106,4 @@ Adres sayısı tek işlem sınırını aşarsa birden çok imza gerekir. Tüm pa
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

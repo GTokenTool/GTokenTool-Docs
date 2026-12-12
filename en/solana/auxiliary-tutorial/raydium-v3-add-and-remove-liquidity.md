@@ -8,10 +8,6 @@ description: Adding and removing liquidity on Raydium's standard/CPMM interfaces
 
 In community docs, "Raydium V3" usually refers to the route that uses **standard pools (CPMM and similar), with no OpenBook market to set up yourself and lower fees**. Button labels follow Raydium's current UI; on GTokenTool the equivalent is the **CPMM** option in CreatePool (along with CLMM and others).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Before you start
 
 1. A Solana wallet. Handle your token's freeze and mint authorities the way Raydium requires; revoking the freeze authority is the usual step.
@@ -89,3 +85,4 @@ If you set a future start time, your position may not appear until trading opens
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

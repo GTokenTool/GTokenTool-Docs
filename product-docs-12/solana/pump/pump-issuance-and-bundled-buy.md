@@ -8,10 +8,6 @@ description: "Maak een token op Pump.fun en stop de eerste aankoop van de aanmaa
 
 Open je “Pump: lanceren en kopen”, dan vul je de tokeninfo in en upload je een logo, terwijl de eerste aankoop van de aanmaakwallet en (optioneel) de aankopen van meerdere geïmporteerde wallets in hetzelfde Jito-bundle worden uitgevoerd als waarmee je het pump.fun-token aanmaakt. Het hele bundle wordt atomair uitgevoerd: alles slaagt of alles mislukt. Zonder walletverbinding staat onderaan de pagina **Connect**; pas na het verbinden verschijnen “Nu aanmaken” en de keuzes voor de Jito-tip.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)). Controleer of het netwerk in de bovenbalk **Solana Mainnet** is.
@@ -125,3 +121,4 @@ Het maximumaantal adressen in de gids op dezelfde pagina kan afwijken van “max
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

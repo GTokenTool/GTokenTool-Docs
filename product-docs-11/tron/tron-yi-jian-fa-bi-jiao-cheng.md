@@ -4,10 +4,6 @@ Lo strumento di emissione Tron di GTokenTool serve a creare token TRC-20 standar
 
 Il costo di deploy è fisso: **500 TRX**. L'energia necessaria all'emissione viene noleggiata automaticamente al prezzo di mercato nel momento in cui clicchi, senza bisogno di staking anticipato: un token standard richiede circa **720.000** di energia, uno con imposta circa **950.000**, e la pagina mostra il totale previsto con la quotazione in tempo reale.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Preparativi
 
 1. TronLink, o un qualsiasi portafoglio browser che inietti l'oggetto di TRON.
@@ -109,3 +105,4 @@ Il prezzo del noleggio energia cambia con il mercato: prima di inviare fai fede 
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

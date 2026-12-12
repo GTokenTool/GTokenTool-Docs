@@ -20,10 +20,6 @@ The **GTokenTool** platform's **Solana Token Creation** tool enables the instant
 
 ***
 
-## वीडियो ट्यूटोरियल
-
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
-
 ## तैयारी for Solana's Token Issuance
 
 1. Prepare equipment, a computer or mobile phone
@@ -189,3 +185,4 @@ At this point, the Solana coin issuance process has been basically created. Ever
 > **जोखिम अस्वीकरण**
 >
 > जानकारी केवल संदर्भ के लिए है। GTokenTool किसी संपत्ति की सिफारिश या गारंटी नहीं करता। कीमतें अस्थिर हैं — सावधानी से निवेश करें।
+

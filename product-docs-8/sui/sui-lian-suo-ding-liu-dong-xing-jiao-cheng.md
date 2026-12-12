@@ -6,10 +6,6 @@ description: "Verrouiller la liquidité sur Sui : envoyer les tokens LP vers l�
 
 Verrouiller la liquidité consiste à envoyer les tokens LP du pool vers une adresse black hole, de sorte que personne ne puisse les récupérer ensuite : c’est la preuve, pour la communauté, que la liquidité ne sera pas retirée. Ce guide utilise l’envoi direct depuis le portefeuille ; avant de commencer, vérifiez le réseau et assurez-vous que le solde couvre le gas.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Prérequis
 
 1. Installez le portefeuille Sui Wallet (désormais Slush) et sauvegardez-le : [Guide d’installation et d’utilisation de Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -81,3 +77,4 @@ Sélectionnez la quantité à envoyer (soit la proportion de liquidité verrouil
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou opération promotionnelle présenté sur sa plateforme. Le prix des actifs virtuels est extrêmement volatil ; investir et négocier des actifs virtuels comporte des risques majeurs. **Investissez avec prudence.**
+

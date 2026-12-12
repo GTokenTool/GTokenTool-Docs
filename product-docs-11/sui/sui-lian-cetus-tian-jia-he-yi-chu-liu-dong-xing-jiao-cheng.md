@@ -6,10 +6,6 @@ description: "Aggiungere e rimuovere liquidità su Cetus: aumenti o riduci la po
 
 Questa guida mostra come aggiungere o rimuovere liquidità in un pool Cetus già esistente. Prima di operare controlla che il portafoglio sia collegato alla rete giusta e che il saldo basti a coprire il gas.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Sui Wallet (oggi Slush) installato e con il backup fatto: [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Fatta la scelta clicca il pulsante in basso e conferma nel portafoglio: la rimoz
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

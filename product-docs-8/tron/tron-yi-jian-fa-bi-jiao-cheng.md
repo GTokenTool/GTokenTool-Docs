@@ -6,10 +6,6 @@ L’outil d’émission de GTokenTool pour Tron permet de lancer sur TRON un tok
 
 Les frais de déploiement de la plateforme sont fixes : **500 TRX**. L’énergie nécessaire à l’émission est louée automatiquement au prix du marché au moment où vous cliquez sur « Créer », sans staking préalable : comptez environ **720,000** d’énergie pour un token standard et **950,000** pour un token avec taxe. La page affiche le total estimé au tarif en temps réel.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Prérequis
 
 1. TronLink, ou n’importe quel portefeuille de navigateur qui injecte l’objet Tron.
@@ -111,3 +107,4 @@ Le prix de la location d’énergie varie avec le marché : avant de valider, fi
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

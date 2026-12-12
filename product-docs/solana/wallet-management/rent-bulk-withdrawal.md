@@ -12,10 +12,6 @@ description: 在租金回收頁的「批次匯入錢包」模式中，批次關�
 
 在此模式可匯入多個錢包私鑰，一次掃描並關閉閒置賬戶。服務費仍為回收金額的 **5%**。頁面提示：每個地址需約 **0.00001 GAS**，餘額大於 **0.001 SOL** 才能回收；**推薦使用代付錢包**，由代付錢包支付 GAS。**USDC 不會被回收。**
 
-## 影片教程
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation)），用於連線與（可選）代付 Gas。
@@ -104,3 +100,4 @@ description: 在租金回收頁的「批次匯入錢包」模式中，批次關�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

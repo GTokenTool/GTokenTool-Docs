@@ -10,8 +10,6 @@ MetaMask는 Chrome, Edge, Brave, Firefox를 지원하는 브라우저 확장 지
 
 ## 영상 튜토리얼
 
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## 준비 사항
 
 1. Chrome, Edge, Brave 또는 Firefox 브라우저가 설치된 PC.
@@ -143,3 +141,4 @@ MetaMask는 기본적으로 Ethereum 네트워크를 표시합니다. 지갑 상
 > GTokenTool은 사전 통지 없이 언제든지 전적인 재량으로 본 공지를 수정, 변경 또는 취소할 권리를 보유합니다.
 >
 > 위 정보는 참고용이며, GTokenTool은 본 플랫폼의 어떠한 가상 자산, 제품 또는 프로모션에 대해서도 추천이나 보증을 하지 않습니다. 가상 자산의 가격 변동성은 매우 크며, 가상 자산 투자·거래에는 큰 리스크가 따릅니다. **신중하게 투자하세요.**
+

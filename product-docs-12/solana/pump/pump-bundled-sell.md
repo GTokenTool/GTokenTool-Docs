@@ -8,10 +8,6 @@ description: "Verkoop posities op pump.fun met meerdere wallets gebundeld in het
 
 Met “Batchverkoop met meerdere wallets” zet je de verkopen van maximaal ongeveer 34 adressen in één gebundelde uitvoering, zodat je zoveel mogelijk in hetzelfde blok uitstapt. De pagina toont **0.005 SOL** servicekosten per wallet (abonnement 0.001 SOL). Over de vraag wie de Jito-tip betaalt, zijn de kostenuitleg in het formulier en de introductie of gids boven aan de pagina niet helemaal eens; ga uit van wat de pagina toont vlak voordat je verstuurt (zie de stappen en de FAQ hieronder).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een geïnstalleerde Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -97,3 +93,4 @@ De introductie en de regel “wie betaalt de kosten” in de gids melden daarnaa
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

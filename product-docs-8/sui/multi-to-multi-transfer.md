@@ -10,10 +10,6 @@ Le mode « plusieurs vers plusieurs » de la distribution par lots GTokenTool pe
 
 Les frais de service sont ceux affichés sur la page, auxquels s’ajoute le gas du réseau.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Prérequis
 
 1. Installez le portefeuille Sui Wallet (désormais Slush) : [Guide d’installation et d’utilisation de Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -90,3 +86,4 @@ Cliquez sur « Vérifier les soldes » pour contrôler le solde des portefeuille
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou opération promotionnelle présenté sur sa plateforme. Le prix des actifs virtuels est extrêmement volatil ; investir et négocier des actifs virtuels comporte des risques majeurs. **Investissez avec prudence.**
+

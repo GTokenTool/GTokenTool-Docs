@@ -6,10 +6,6 @@ description: Crie o token na Pump.fun e coloque a primeira compra da carteira cr
 
 Ao abrir «Pump: lançar e comprar», você preenche os dados do token, envia o logo e faz a primeira compra da carteira criadora — além, se quiser, das compras de várias carteiras importadas — dentro do mesmo Jito Bundle que cria o token na pump.fun. O pacote inteiro executa de forma atômica: ou tudo passa, ou tudo falha. Sem carteira conectada, o botão de ação no rodapé aparece como **Connect**; só depois de conectar surgem «Criar agora» e as faixas de gorjeta.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Preparação
 
 1. Uma carteira Solana ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)). Confirme que a rede na barra do topo é **Solana Mainnet**.
@@ -110,7 +106,6 @@ O limite de endereços no guia da mesma página pode divergir do «até 12 ender
 
 **A:** Segundo o guia da página, o bundle é atômico: se nada for on-chain, não há cobrança de criação, compras, taxa de serviço nem gorjeta.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -124,3 +119,4 @@ O limite de endereços no guia da mesma página pode divergir do «até 12 ender
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -6,10 +6,6 @@ description: "Adicionar e remover liquidez na Cetus (Sui): aumentar ou reduzir a
 
 Este guia mostra como adicionar ou remover liquidez em uma pool que já existe na Cetus. Antes de começar, confirme que a carteira está na rede correta e com saldo para o Gas.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Instale e faça o backup da carteira Sui Wallet (hoje chamada Slush): [instalação e uso da Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Depois de escolher, clique no botão abaixo e confirme a transação na carteira
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -4,10 +4,6 @@ Công cụ thu gom hàng loạt của GTokenTool dùng để gom TRX hoặc tài
 
 Phí dịch vụ nền tảng là **2 TRX / mỗi địa chỉ được thu gom**, năng lượng mạng tính riêng; ví nguồn không có năng lượng thì công cụ thuê trước **65,000** năng lượng rồi mới gửi. Private key chỉ dùng trong bộ nhớ của trang này để ký tại máy.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Chuẩn bị
 
 1. Một địa chỉ đích để nhận tài sản.
@@ -103,3 +99,4 @@ Không điền số lượng thì công cụ sẽ chuyển toàn bộ tài sản
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

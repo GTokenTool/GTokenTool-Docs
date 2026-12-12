@@ -6,11 +6,11 @@ description: "Crea un Token-2022 con comisión de transferencia sin código; def
 
 Token-2022 es la nueva generación de estándar de tokens de Solana. A diferencia de un SPL normal, permite fijar una «comisión de transferencia» a nivel de contrato: cada transferencia descuenta automáticamente una parte según la tasa que fijes, y luego el monedero de retirada la extrae para dividendos, recompras o marketing. GTokenTool convierte esta configuración en un formulario, sin código.
 
-Si solo necesitas un token normal sin comisión, consulta [Crear un token en Solana](token-creation.md); para retirar las comisiones, [Retirar tasas de un Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
-
 ## Videotutorial
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+Si solo necesitas un token normal sin comisión, consulta [Crear un token en Solana](token-creation.md); para retirar las comisiones, [Retirar tasas de un Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
 
 ## Antes de empezar
 
@@ -147,3 +147,4 @@ También puedes buscarla en [https://solscan.io](https://solscan.io).
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

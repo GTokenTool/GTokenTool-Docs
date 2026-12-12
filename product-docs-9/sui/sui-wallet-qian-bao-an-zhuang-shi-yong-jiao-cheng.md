@@ -8,10 +8,6 @@ Sui Wallet ist die offizielle Wallet von Sui und heißt heute **Slush**; es gibt
 
 Hier zeige ich die Installation anhand der offiziellen Erweiterung und der App. Wenn du eine andere Erweiterungs-Wallet nutzen willst: Suiet hat den Betrieb im November 2026 eingestellt und wird nicht mehr empfohlen.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Chrome oder ein Chromium-Browser, alternativ Google Play auf einem Android-Gerät.
@@ -112,3 +108,4 @@ Die offizielle Wallet heißt jetzt durchgängig **Slush** (früher Sui Wallet):
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

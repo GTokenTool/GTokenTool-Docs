@@ -6,6 +6,10 @@ description: Menambah jumlah alamat pemegang token secara massal dengan mendistr
 
 Alat tambah alamat pemegang massal GTokenTool dirancang untuk mengoptimalkan data on-chain token dengan menambah jumlah pemegang secara otomatis. Alat ini mendukung **distribusi sekali klik ke banyak dompet, transfer acak nominal kecil, dan pemantauan progres real-time**. Keunggulannya adalah memperbaiki data kepemilikan dengan cepat dan meningkatkan daya tarik serta kredibilitas proyek di pasar. Cocok untuk **proyek Web3, tim pemasaran, dan operator token** yang perlu operasi data atau cold start ekosistem.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Persiapan
 
 * Hubungkan dompet dan pastikan jaringan; siapkan koin native untuk biaya layanan dan gas.
@@ -67,3 +71,4 @@ Biaya layanan dipungut per batch; periksa lalu klik kirim dan konfirmasi di domp
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

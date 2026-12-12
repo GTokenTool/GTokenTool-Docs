@@ -6,10 +6,6 @@ description: Sui 创建 NFT：用 Move 模块发行一个非同质化代币示�
 
 在 Sui 上，一切都是对象，而对象是独一无二、不可替代并具有所有权的，因此从技术上讲，发布一个基础类型就足以创建一个特定的 NFT。本文给出一个可直接在 Devnet 上运行的 Move 示例模块，演示 NFT 的铸造、转移、更新描述与销毁。
 
-## 视频教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 准备事项
 
 1. 安装 Sui CLI 与 Move 开发环境。
@@ -159,3 +155,4 @@ module examples::devnet_nft {
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

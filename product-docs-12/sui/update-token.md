@@ -8,10 +8,6 @@ description: "Tokeninfo bijwerken op Sui: naam, symbool en logo aanpassen vanaf 
 
 De beheerpagina van GTokenTool voor Sui heeft een ingebouwde functie «Info wijzigen»: open «Tokenbeheer», zoek of kies het token en schakel over naar het tabblad «Info wijzigen» om naam, symbool, logo en beschrijving aan te passen. Je hoeft dus niet naar een andere pagina. Of dat lukt, hangt af van het feit of het token het recht om metadata te wijzigen nog heeft.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui Wallet (tegenwoordig Slush): [Sui Wallet installeren en gebruiken](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -80,3 +76,4 @@ Na een geslaagde transactie toont de pagina de transactiehash. Klik erop om het 
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

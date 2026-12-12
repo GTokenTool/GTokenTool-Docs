@@ -10,10 +10,6 @@ GTokenTool's **batch wallet generator** creates Solana addresses and private key
 
 The service fee is **none**. Generation happens entirely on your device, so the platform can't see the mnemonic or the private keys.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Before you start
 
 1. A desktop or mobile browser is all you need; the tool **doesn't require a wallet connection**.
@@ -79,3 +75,4 @@ Keys and generation both happen locally in the front end; the platform doesn't s
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

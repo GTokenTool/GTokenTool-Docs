@@ -8,6 +8,10 @@ description: "Volume bot: boost volume, buy, sell, and buy low/sell high from yo
 
 The volume bot buys and sells your own token from a batch of wallets you generate or import, so trading volume and holder activity come from wallets you control rather than rented ones. Strategies cover buying, selling, volume boosting, and buy low/sell high (including a sandwich-protected volume mode). Amount range, interval, and slippage are all adjustable, and every trade is written to the run log.
 
+## Video tutorial
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 The bot runs in your own browser tab and is never uploaded to a server. It follows the network menu at the top of the page, so any EVM chain the main site supports will work.
 
 ## Before you start
@@ -94,3 +98,4 @@ The log lists every round and every trade, and each transaction hash opens in th
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest with caution.**
+

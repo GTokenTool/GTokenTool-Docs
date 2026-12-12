@@ -6,10 +6,6 @@ description: "Hilfe zum Hinzufügen und Entfernen von Pools in der offiziellen R
 
 „Raydium V3“ meint in Community-Dokumenten meist den Weg über **Standard-Pools ohne eigenen OpenBook-Markt und zu geringeren Kosten (CPMM usw.)**. Die genauen Button-Beschriftungen richten sich nach der aktuellen Oberfläche auf der Raydium-Website; bei GTokenTool entspricht das den Optionen **CPMM** (sowie CLMM usw.) in CreatePool.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet; beim Token freeze-/mint-Berechtigungen nach Raydium-Vorgaben behandeln (üblich ist das Aufgeben der Freeze-Berechtigung).
@@ -87,3 +83,4 @@ Hast du eine Startzeit in der Zukunft gesetzt, ist die Position vor dem Start ev
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

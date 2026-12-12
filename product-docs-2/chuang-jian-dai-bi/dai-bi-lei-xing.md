@@ -6,6 +6,10 @@ description: "Khác biệt cơ chế và gợi ý chọn trong 7 loại token: c
 
 Chọn một lần trong “Chọn loại token”ở trang tạo; loại quyết định cơ chế giao dịch và cấu trúc phí của hợp đồng. Chọn sai chỉ còn cách triển khai lại; hãy đối chiếu bảng dưới để xác nhận nhu cầu trước.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Loại | Cơ chế | Phù hợp | Phí BSC | Lưu ý |
 | --- | --- | --- | --- | --- |
 | [Token chuẩn](../evm/start/duo-lian-zhi-chi.md) | Không thuế giao dịch, không cơ chế thêm, hợp đồng sạch | Dự án cần hợp đồng phổ thông, tự vận hành sau | 0.05 BNB | Ví, DEX, trình duyệt khối đều nhận diện là token chuẩn |
@@ -59,3 +63,4 @@ Loại dùng chung trên các chuỗi EVM, quy trình cũng giống nhau. Chọn
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

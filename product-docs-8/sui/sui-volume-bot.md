@@ -10,10 +10,6 @@ Le bot de capitalisation Sui de GTokenTool utilise des portefeuilles en lot pour
 
 Les frais de service de la plateforme sont de **0.02 SUI par transaction on-chain**, auxquels s’ajoute le gas du réseau.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone.
@@ -113,3 +109,4 @@ Revenez à l’onglet « Bot de capitalisation », cochez les portefeuilles et c
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou opération promotionnelle présenté sur sa plateforme. Le prix des actifs virtuels est extrêmement volatil ; investir et négocier des actifs virtuels comporte des risques majeurs. **Investissez avec prudence.**
+

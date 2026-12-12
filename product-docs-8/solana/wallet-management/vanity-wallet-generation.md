@@ -10,10 +10,6 @@ L’outil de **génération d’adresses vanity** de GTokenTool recherche en loc
 
 Les frais de service de la plateforme sont **nuls**. Le jeu de caractères est Base58 (58 caractères au total) et **exclut** `0`, `O`, `I` et `l`.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Prérequis
 
 1. Un ordinateur (navigateur de bureau recommandé ; plus le nombre de threads est élevé, plus la puissance de calcul utilisée augmente).
@@ -92,3 +88,4 @@ La clé privée donne le contrôle total des actifs. Sauvegardez-la hors ligne, 
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

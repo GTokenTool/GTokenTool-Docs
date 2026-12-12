@@ -6,10 +6,6 @@ description: "Marktkapitalisatie-bot (oud): de interface en werkwijze van de vor
 
 > Dit is de handleiding van de oude marktkapitalisatie-bot. De nieuwe versie is live; interface en functies staan op de pagina [Marktkapitalisatie-bot](market-cap-robot.md).
 
-## Videotutorial marktkapitalisatie-bot
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## De marktkapitalisatie-bot ondersteunt deze ketens en DEX's
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +252,4 @@ Met de inzamelknop naast de betreffende token breng je de tokens van alle wallet
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

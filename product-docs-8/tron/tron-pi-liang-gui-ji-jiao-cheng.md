@@ -6,10 +6,6 @@ L’outil de collecte groupée de GTokenTool rassemble les TRX ou tokens TRC-20 
 
 Les frais de service sont de **2 TRX par adresse collectée** ; l’énergie réseau est facturée en plus. Si une adresse source n’a pas d’énergie, l’outil en loue d’abord **65,000** avant l’envoi. Les clés privées ne servent qu’à la signature locale, dans la mémoire de cette page.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Prérequis
 
 1. Une adresse de destination pour recevoir les actifs.
@@ -105,3 +101,4 @@ Sans montant indiqué, l’outil vide entièrement les portefeuilles. À la prem
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

@@ -6,6 +6,10 @@ description: Più indirizzi che possiedono il token, passo dopo passo, con distr
 
 **Lo strumento di GTokenTool per aumentare in blocco gli indirizzi che possiedono il token** è pensato per migliorare i dati on-chain di un token, aumentando con una distribuzione automatica il numero di holder del progetto. Supporta **distribuzione da più portafogli in un clic, piccoli trasferimenti casuali e monitoraggio in tempo reale dell'avanzamento**. Il vantaggio è che i dati degli holder migliorano in fretta, con un impatto evidente sull'attrattiva e sulla credibilità del progetto sul mercato. È pensato per **team Web3, chi si occupa di marketing e chi gestisce token** che lavorano sui dati e sul lancio a freddo dell'ecosistema: uno strumento efficiente per dare più peso on-chain al progetto.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Preparativi
 
 * Connetti il portafoglio e controlla la rete, con la moneta nativa per commissione di servizio e gas.
@@ -67,3 +71,4 @@ La commissione si paga per batch: controllala, clicca invia e conferma nel porta
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

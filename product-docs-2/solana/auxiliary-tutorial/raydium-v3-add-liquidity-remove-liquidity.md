@@ -6,10 +6,6 @@ description: Hướng dẫn thêm và rút pool trên giao diện chính thức 
 
 “Raydium V3”trong tài liệu cộng đồng thường chỉ đường **pool chuẩn không cần tự tạo OpenBook, phí thấp hơn (CPMM...)**, tương ứng với lựa chọn **CPMM** (và CLMM...) của CreatePool trên GTokenTool. Nhãn nút cụ thể lấy theo giao diện hiện tại của trang Raydium.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Chuẩn bị
 
 1. Ví Solana; xử lý quyền đóng băng/quyền mint của token theo yêu cầu của Raydium (thường phải từ bỏ quyền đóng băng).
@@ -87,3 +83,4 @@ Nếu đã đặt thời điểm mở bán trong tương lai thì trước giờ
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

@@ -10,10 +10,6 @@ description: "Déroulé complet de la création de token en un clic sur TON"
 
 Sur le site TON de GTokenTool, renseignez le nom, le symbole, les décimales, la quantité initiale frappée, la description et le logo du token, connectez votre portefeuille et signez la transaction de déploiement : votre Jetton est émis sur TON, sans écrire de code.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Prérequis
 
 1. Un portefeuille Tonkeeper ([tutoriel d’installation du portefeuille Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -104,3 +100,4 @@ Une fois le déploiement réussi, la page redirige automatiquement vers la fiche
 > GTokenTool se réserve le droit de modifier, changer ou annuler cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et investir ou trader ces actifs comporte un risque majeur. **Investissez avec prudence.**
+

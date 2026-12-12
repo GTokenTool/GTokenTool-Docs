@@ -8,10 +8,6 @@ A ferramenta de **endereços vanity** do GTokenTool gera, por força bruta local
 
 A taxa de serviço da plataforma é **nenhuma**. O conjunto de caracteres é Base58 (58 caracteres), **sem** `0`, `O`, `I` e `l`.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Antes de começar
 
 1. Um computador (navegador de desktop é o ideal; quanto mais threads, mais processamento é consumido).
@@ -77,7 +73,6 @@ A chave privada é o controle do ativo. Faça backup offline e não mande print 
 
 **A:** Não. Nenhum serviço central guarda a sua chave: perdida é perdida em definitivo.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -91,3 +86,4 @@ A chave privada é o controle do ativo. Faça backup offline e não mande print 
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

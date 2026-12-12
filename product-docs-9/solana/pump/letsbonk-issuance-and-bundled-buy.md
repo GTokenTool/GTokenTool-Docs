@@ -6,10 +6,6 @@ description: "Ablauf für Ausgabe und Bundle-Kauf auf LetsBonk; das Originalvide
 
 Dieses Tool erstellt auf LetsBonk einen Token und kauft ihn im Bundle. Es nutzt dasselbe Formular wie das PUMP-Tutorial zum Erstellen und Bundle-Kauf: [Pump: Launch und Kauf](https://sol.gtokentool.com/zh-CN/pump/bundle). Leitfaden und FAQ derselben Seite unterscheiden LetsBonk weiterhin: Das Adresslimit im Leitfaden nennt bei Pump maximal 16 importierte Adressen, bei LetsBonk **12**; die FAQ nennt Pump **0,02** SOL pro Adresse (LetsBonk **0,03**), VIP 0,001. Der Ausgabebereich des Formulars sagt dagegen „maximal 12 Adressen“, 0,02 SOL pro Adresse.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Vorbereitung
 
 1. Rechner oder Smartphone mit installierter Solana-Wallet ([Phantom Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -90,3 +86,4 @@ Optional kannst du „Kontaktangaben hinzufügen“ aufklappen und Website, Tele
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

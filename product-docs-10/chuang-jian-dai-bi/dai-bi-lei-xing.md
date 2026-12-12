@@ -6,6 +6,10 @@ description: "GTokenTool’un 7 token türü arasındaki mekanizma farkları ve 
 
 Türü, oluşturma sayfasındaki «Token türünü seç» bölümünde bir kez seçersiniz; tür, sözleşmenin işlem mekanizmasını ve ücret yapısını belirler. Yanlış tür seçilirse tek çözüm yeniden dağıtmaktır, bu yüzden önce aşağıdaki tabloyla ihtiyacınızı netleştirin.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Tür | Mekanizma | Kimler için | BSC ücreti | Dikkat |
 | --- | --- | --- | --- | --- |
 | [Standart token](../evm/start/duo-lian-zhi-chi.md) | İşlem vergisi ve ek mekanizma yok, sözleşme temiz | Genel amaçlı sözleşme isteyen, sonrasında kendi yöneteceği projeler | 0.05 BNB | Cüzdanlar, DEX’ler ve blok gezginleri tarafından standart token olarak tanınır |
@@ -45,3 +49,4 @@ Evet. İki ayrı dağıtım yaparsınız, birbiriyle ilgisi olmayan iki sözleş
 ### S: Tür ile zinciri nasıl birleştireceğim?
 
 Türler tüm EVM zincirlerinde geçerlidir ve akış aynıdır. Önce bu sayfada türü seçin, ardından [zincire göre tek tıkla token çıkarma rehberlerinden](biao-zhun-dai-bi/README.md) zinciri ve giriş noktasını belirleyin.
+

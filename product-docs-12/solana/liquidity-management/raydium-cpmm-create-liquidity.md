@@ -8,6 +8,10 @@ description: "Kies Raydium CPMM op de pagina voor het aanmaken van liquiditeit; 
 
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest pooltype "**CPMM**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor **CPMM**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: ongeveer **0.26–0.28 SOL** aan kosten voor het aanmaken on-chain (plus netwerkkosten); de pagina is leidend. Raydium **CPMM** (constant product, de nieuwe standaardpool). Volgens de pagina rekent Raydium bij het aanmaken van een nieuwe CPMM zelf ongeveer **0.2 SOL** (inclusief on-chain accounts en gas; de pagina is leidend).
 
+## Videotutorial
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## Vereisten
 
 1. Een Solana-wallet ([installatiehandleiding voor de Phantom-wallet](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), verbonden met **Solana Mainnet**.
@@ -87,3 +91,4 @@ Bewaar na het aanmaken het **pooladres** en de transactiehandtekening, controlee
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

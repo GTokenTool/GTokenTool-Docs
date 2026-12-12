@@ -11,10 +11,6 @@ Handelt je token op de Bonk-locatie, dan gebruik je nog steeds dezelfde pagina �
 
 De volledige stappen (handelspaar kiezen, wallets importeren, de vier modi, kosten en uitvoeringslog) staan in [Volume bot voor Jupiter](jup-volume-bot.md). Dit artikel laat alleen zien hoe je bij Bonk uitkomt.
 
-## Videodemo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -72,3 +68,4 @@ Loop de parameters na, klik in «Uitvoeringslog» op «Start» en laat de pagina
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

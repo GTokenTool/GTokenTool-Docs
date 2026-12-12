@@ -7,10 +7,6 @@ hidden: true
 
 Quando emetti un token, crei un pool o blocchi liquidità su Solana incontri diversi tipi di "indirizzo": indirizzo del portafoglio, mint del token, associated token account (ATA), pool di liquidità, Market ID, firma della transazione. Capire come sono collegati riduce gli errori di invio e i pool cercati invano.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Preparativi
 
 1. Apri [Solscan](https://solscan.io) o [Solana Explorer](https://explorer.solana.com) nel browser.
@@ -56,8 +52,6 @@ Se usi l'[assistente wallet locale](https://sol.gtokentool.com/zh-CN/walletManag
 
 ## Domande frequenti
 
-### D: Perché nel video gli ingressi sono diversi da oggi?
-
 **R:** Dopo il restyling alcuni strumenti sono stati accorpati (per esempio la creazione pool è tutta in CreatePool). Fanno fede gli URL attuali e la tabella di questa pagina; il video serve come riferimento concettuale.
 
 ## Connettiti a GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
@@ -73,3 +67,4 @@ Se usi l'[assistente wallet locale](https://sol.gtokentool.com/zh-CN/walletManag
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

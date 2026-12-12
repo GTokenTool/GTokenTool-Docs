@@ -10,10 +10,6 @@ On Solana, every token account locks about **0.00204 SOL** of rent. GTokenTool's
 
 The service fee is **5%** of what you reclaim, about **0.0001 SOL** per account. Your wallet balance has to be above **0.001 SOL** to reclaim (that covers the network fee).
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Before you start
 
 1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -93,3 +89,4 @@ Switch to the **Batch import wallets** tab (the URL becomes `rentRecovery?mode=b
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

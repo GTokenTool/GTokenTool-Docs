@@ -6,10 +6,6 @@ description: Vende posiciones de pump.fun desde varios monederos en el mismo blo
 
 La «venta en lote con varios monederos» mete la venta de hasta unos 34 direcciones en una sola ejecución en bundle, para concentrar la salida en un bloque. La página muestra **0,005 SOL por monedero** (0,001 con membresía). Sobre quién paga Jito/propina, la caja de comisiones y la introducción/guía no coinciden del todo; manda la página antes de enviar (ver pasos y FAQ).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Antes de empezar
 
 1. Un ordenador o móvil con monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -95,3 +91,4 @@ La introducción y la guía dicen además que el primer monedero paga la comisi�
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -8,11 +8,11 @@ description: "Token met «zwart gat»-dividend: een deel van de transactiekosten
 
 Dit type int kosten op aan- en verkopen. Een deel gaat naar het zwarte-gatadres en wordt geburnd, een deel beloont houders die zelf hun tokens naar het zwarte-gatadres sturen. In welke munt er wordt uitbetaald en hoe de tarieven zijn verdeeld, leg je bij de deployment vast; het dividendtoken kun je daarna niet meer wijzigen.
 
-Het dividend hangt af van echt handelsvolume en van gebruikers die zelf burnen: het ontstaat niet uit het niets. De logica van dit contract is complex en de gas per transactie is hoger; gebruik het daarom niet op ketens waar gas duur is, zoals Ethereum.
-
 ## Videotutorial
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Het dividend hangt af van echt handelsvolume en van gebruikers die zelf burnen: het ontstaat niet uit het niets. De logica van dit contract is complex en de gas per transactie is hoger; gebruik het daarom niet op ketens waar gas duur is, zoals Ethereum.
 
 ## Vereisten
 
@@ -103,3 +103,4 @@ De pagina toont het contractadres en de ingang «Tokenbeheer». Na het maken kun
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

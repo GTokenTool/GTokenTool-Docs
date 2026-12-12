@@ -8,10 +8,6 @@ La **herramienta de emisión en un clic de Ton** está pensada para proyectos y 
 
 En el sitio TON de GTokenTool rellenas nombre, símbolo, decimales, suministro inicial, descripción y logo, conectas el monedero y firmas la transacción de despliegue; el Jetton se emite en TON sin escribir código.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Antes de empezar
 
 1. Monedero Tonkeeper ([tutorial de Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -102,3 +98,4 @@ Si sale bien, la página salta al detalle del token, donde puedes ver el contrat
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -6,11 +6,11 @@ description: "Token hoàn lưu marketing: thuế giao dịch tự vào ví marke
 
 Token hoàn lưu marketing thu phí từ giao dịch mua bán, tự động vào ví marketing, hoàn về bể thanh khoản, cũng có thể chọn đốt. Vốn marketing tích lũy dần theo giao dịch thật, không phụ thuộc việc thu tiền thủ công từng lần, phù hợp dự án cần ngân sách quảng bá dài hạn.
 
-Thuế mua và thuế bán đặt riêng được; phần hoàn lưu tiếp tục bổ sung vào pool, giúp thanh khoản dày lên theo khối lượng giao dịch.
-
 ## Video hướng dẫn
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Thuế mua và thuế bán đặt riêng được; phần hoàn lưu tiếp tục bổ sung vào pool, giúp thanh khoản dày lên theo khối lượng giao dịch.
 
 ## Chuẩn bị
 
@@ -92,3 +92,4 @@ Trang hiển thị địa chỉ hợp đồng và lối vào “Quản lý token
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

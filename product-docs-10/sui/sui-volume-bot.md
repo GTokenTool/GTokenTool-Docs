@@ -10,10 +10,6 @@ GTokenTool’un Sui piyasa değeri botu, toplu cüzdanlarla belirlediğiniz aral
 
 Platform hizmet ücreti zincir üstü işlem başına **0.02 SUI**’dir; ağ ücreti (gas) ayrıca ödenir.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon.
@@ -113,3 +109,4 @@ Sağdaki **Bot cüzdanları** sekmesine (veya **Cüzdan yönetimi** bölümüne)
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

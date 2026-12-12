@@ -6,10 +6,6 @@ description: "Pump.fun-Token mit mehreren importierten Wallets im selben Jito-Bu
 
 „Importierte Wallets im Batch kaufen“ kauft mit mehreren Wallets über Routing im selben Jito-Bundle. Laut Seitenbeschreibung sind auf Pump intern und auf PumpSwap bis zu **10** Wallets möglich, auf Raydium etwa **15**; die Servicegebühr beträgt **0,005 SOL pro Wallet** (Mitglieder 0,001 SOL) und wird zusammen mit dem Jito-Trinkgeld vom **ersten importierten Wallet** gezahlt; der Slippage liegt fest bei 100 %.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)), Netzwerk **Solana Mainnet**.
@@ -93,3 +89,4 @@ Wähle unter „03 Beschleunigungs-Trinkgeld“ Standard / Schnell / Sehr schnel
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

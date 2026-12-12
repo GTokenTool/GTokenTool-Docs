@@ -11,10 +11,6 @@ L’outil de transfert en lot de GTokenTool envoie des SOL ou des tokens SPL dep
 
 Frais plateforme : **0,004 SOL par transaction**. SOL : jusqu’à **19** adresses/tx ; SPL : jusqu’à **8**. Au-delà, découpage en plusieurs transactions et signatures.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([Guide d'installation du portefeuille Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -111,3 +107,4 @@ Clés privées et signatures restent dans le navigateur ; la plateforme ne stock
 > GTokenTool peut modifier, changer ou annuler cet avis à tout moment sans préavis.
 >
 > Informations fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion. Les prix sont très volatils et le risque est élevé. **Investissez avec prudence.**
+

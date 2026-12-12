@@ -6,6 +6,10 @@ description: "Mechanik und Auswahlhilfe für die 7 Token-Typen von GTokenTool: S
 
 Du legst den Typ einmal unter „Token-Typ wählen“ auf der Erstellungsseite fest; er bestimmt Handelsmechanik und Gebührenstruktur des Vertrags. Ein falscher Typ lässt sich nur durch ein neues Deployment korrigieren – prüfe deinen Bedarf deshalb vorher an der Tabelle.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Typ | Mechanik | Passt zu | Gebühr BSC | Hinweis |
 | --- | --- | --- | --- | --- |
 | [Standard-Token](../evm/start/duo-lian-zhi-chi.md) | keine Handelssteuer, keine Zusatzmechanik, sauberer Vertrag | Projekte, die einen universellen Vertrag brauchen und selbst betreiben | 0,05 BNB | Wallet, DEX und Block-Explorer erkennen ihn als Standard-Token |
@@ -45,3 +49,4 @@ Die 0,25 %, die der Blackhole-Token vom Handelsvolumen abzieht, führt der Token
 ### F: Wie kombiniere ich Typ und Chain?
 
 **A:** Der Typ gilt auf allen EVM-Chains, der Ablauf ist identisch. Wähle zuerst hier den Typ und dann Chain und Einstieg in der [Anleitung zur Token-Ausgabe pro Chain](biao-zhun-dai-bi/README.md).
+

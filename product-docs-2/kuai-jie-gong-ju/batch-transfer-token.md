@@ -6,6 +6,10 @@ description: "Gửi token từ một địa chỉ đến nhiều người nhận
 
 Công cụ chuyển khoản hàng loạt dành cho nhà phát triển và dự án cần phân phối token tần suất cao, số lượng lớn. Giao diện gọn cho phép hoàn tất từ nhập địa chỉ đến xác nhận chuyển trong khoảng một phút.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Chuẩn bị
 
 * Kết nối ví và xác nhận mạng; trong ví có coin gốc trả Gas và phí dịch vụ.
@@ -57,3 +61,4 @@ Trên 200 địa chỉ sẽ tự chia lô, phí dịch vụ thu theo lô; kiểm
 ### Q: Gửi thất bại có hoàn lại không?
 
 **A:** Số tiền thất bại tự hoàn lại; phần đã thành công không thu hồi.
+

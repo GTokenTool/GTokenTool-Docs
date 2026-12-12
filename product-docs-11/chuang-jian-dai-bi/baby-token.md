@@ -6,6 +6,10 @@ description: Token con dividendi per i possessori, con l'imposta sugli scambi co
 
 Il token con dividendi per i possessori converte una parte delle commissioni di acquisto e vendita nel token dei dividendi che hai scelto e la distribuisce ai possessori in proporzione alla quota detenuta, purché superino il possesso minimo richiesto. Più token hai e più a lungo li tieni, più ricevi.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 I dividendi arrivano dalle transazioni reali: è il volume a determinare quanto si distribuisce. La logica del contratto è più complessa di quella di un token standard e il gas per transazione è più alto.
 
 ## Preparativi
@@ -89,3 +93,4 @@ La pagina mostra l'indirizzo del contratto e l'accesso a "Gestione token". Perch
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

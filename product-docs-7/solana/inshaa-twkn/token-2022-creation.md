@@ -22,8 +22,6 @@ The **GTokenTool** platform's **Solana Token-2022 Creation** tool empowers users
 
 ## درس فيديو
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
-
 ## التحضيرات
 
 1. Prepare equipment, a computer or mobile phone
@@ -170,3 +168,4 @@ Or go to the SOL blockchain browser ([https://solscan.io](https://solscan.io)) t
 > **إخلاء المسؤولية**
 >
 > المعلومات للاطلاع فقط. لا تقدم GTokenTool توصية أو ضمانًا لأي أصل. الأسعار متقلبة — استثمر بحذر.
+

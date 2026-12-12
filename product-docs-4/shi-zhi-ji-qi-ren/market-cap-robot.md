@@ -6,6 +6,10 @@ description: "Bot de capitalización: genera volumen, compra, vende y opera por 
 
 El bot de capitalización compra y vende tu propio token con un grupo de monederos que generas o importas: el volumen y la actividad de tenencia vienen de monederos que controlas tú, no de alquiler. Las estrategias son compra, venta, volumen y compraventa por bandas (con volumen anti-sándwich), e importes, intervalos y slippage se pueden ajustar; cada transacción queda en el registro de ejecución.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 El bot se ejecuta en tu propia pestaña del navegador y no sube nada al servidor; la red sigue el menú superior de la página y funciona en todas las EVM que admite el sitio principal.
 
 ## Antes de empezar
@@ -92,3 +96,4 @@ El registro muestra cada ronda y cada transacción; puedes abrir el hash en el e
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -6,6 +6,10 @@ description: "Bot kapitalisasi pasar: memakai dompet massal sendiri untuk volume
 
 Bot kapitalisasi pasar memakai sekumpulan dompet yang Anda buat atau impor untuk membeli dan menjual token Anda sendiri: volume transaksi dan aktivitas pemegang berasal dari dompet yang Anda kendalikan, bukan dompet sewaan. Strateginya mencakup beli, jual, volume trading, dan beli rendah jual tinggi (termasuk volume anti-MEV); rentang nominal, interval, dan slippage bisa diatur, dan setiap transaksi tercatat di log.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 Bot berjalan di tab browser Anda sendiri, tidak diunggah ke server; jaringan mengikuti menu jaringan di atas halaman, dan semua chain EVM yang didukung situs utama bisa dipakai.
 
 ## Persiapan
@@ -92,3 +96,4 @@ Log menampilkan per putaran dan per transaksi; hash transaksi bisa diklik untuk 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

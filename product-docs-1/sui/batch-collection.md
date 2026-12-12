@@ -10,8 +10,6 @@ GTokenTool 일괄 분배의 '다대일'은 **여러 지갑**의 자산을 **하�
 
 ## 영상 튜토리얼
 
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 준비 사항
 
 1. Sui Wallet(현재 이름 Slush) 설치: [Sui Wallet 설치 사용 튜토리얼](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +86,4 @@ GTokenTool 일괄 분배의 '다대일'은 **여러 지갑**의 자산을 **하�
 > GTokenTool은 사전 통지 없이 언제든지 전적인 재량으로 본 공지를 수정, 변경 또는 취소할 권리를 보유합니다.
 >
 > 위 정보는 참고용이며, GTokenTool은 본 플랫폼의 어떠한 가상 자산, 제품 또는 프로모션에 대해서도 추천이나 보증을 하지 않습니다. 가상 자산의 가격 변동성은 매우 크며, 가상 자산 투자·거래에는 큰 리스크가 따릅니다. **신중하게 투자하세요.**
+

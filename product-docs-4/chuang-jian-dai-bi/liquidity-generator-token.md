@@ -6,11 +6,13 @@ description: "Token de marketing con recompra: el impuesto entra automáticament
 
 El token de marketing con recompra cobra una comisión en las compras y ventas, la envía automáticamente al monedero de marketing, la devuelve al pool de liquidez o la quema. El fondo de marketing se acumula con las transacciones reales sin cobrar manualmente en cada operación, ideal para proyectos con presupuesto de promoción a largo plazo.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
+
 Las tasas de compra y venta se configuran por separado; la parte de recompra sigue reforzando el pool para que la liquidez crezca con el volumen.
 
 ## Tutorial en vídeo
-
-{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Preparación
 
@@ -92,3 +94,4 @@ La página muestra la dirección del contrato y el acceso a «Gestión de tokens
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

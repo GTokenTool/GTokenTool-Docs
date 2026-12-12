@@ -8,10 +8,6 @@ La herramienta de clonación de GTokenTool lee los parámetros de un token de So
 
 El clon es un token totalmente nuevo e independiente, con otra dirección de contrato y sin relación en cadena con el original. Sirve para proyectos y desarrolladores que necesitan publicar rápido tokens del mismo tipo, hacer prototipos o pruebas.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un móvil.
@@ -107,3 +103,4 @@ Revisa y envía; cuando el monedero pida confirmar, pulsa «`Confirm`». Al term
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

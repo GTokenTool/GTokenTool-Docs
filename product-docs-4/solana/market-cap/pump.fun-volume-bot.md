@@ -9,8 +9,6 @@ El bot de Pump.fun es un sistema que opera y hace lotes en el pool interno de pu
 
 ## Vídeo
 
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un móvil.
@@ -162,3 +160,4 @@ Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://
 YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
 
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;"> se reserva el derecho de modificar, cambiar o cancelar este anuncio sin previo aviso. La información es solo orientativa; no recomienda ni garantiza ningún activo virtual, producto o promoción. Los activos virtuales son muy volátiles; invierte con prudencia.</mark>_
+

@@ -93,3 +93,4 @@ Bên coin gốc sẽ được route đổi thành BNB trả lại cho bạn.
 ### Q: Phí nền tảng và Gas có phải một khoản không?
 
 **A:** Không. Phí nền tảng là phí dịch vụ thêm pool GTokenTool thu; Gas là phí đóng gói giao dịch on-chain; cần chuẩn bị cả hai.
+

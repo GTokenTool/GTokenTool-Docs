@@ -10,10 +10,6 @@ GTokenTool’un çoktan çoğa transfer aracı, **birden çok gönderen cüzdand
 
 Platformun hizmet ücreti **0.001 SOL / çift**’tir ve **o çiftin gönderen cüzdanı** tarafından ödenir (ağ ücreti ayrıca).
 
-## Video rehberi
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Önkoşullar
 
 1. Sayfaya bağlanmak için bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) (sayfa bunu gerektiriyorsa).
@@ -104,3 +100,4 @@ Zincir üstü transferler geri alınamaz. Yanlış alıcı adresi varlıkların 
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

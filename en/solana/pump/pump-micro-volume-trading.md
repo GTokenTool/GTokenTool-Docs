@@ -8,10 +8,6 @@ description: Keep placing small buy orders on a pump.fun token from imported wal
 
 **Micro volume trading** keeps placing small buy orders on the selected token with imported wallets. You set the per-order amount range, the interval, the wallet order, and whether to cap the number of rounds. Whether the trades appear on the Pump home page depends on the platform's rules; the tool cannot guarantee exposure. Keep the page open while it runs.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Before you start
 
 1. A Solana wallet ([Phantom wallet setup guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)) on **Solana Mainnet**.
@@ -103,3 +99,4 @@ The **Execution log** reads 0 until the run starts. Empty state: every execution
 > GTokenTool may change, update, or withdraw this notice at any time at its sole discretion and for any reason, without prior notice.
 >
 > The information above is for reference only. GTokenTool does not recommend or guarantee any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries substantial risk. **Invest with caution.**
+

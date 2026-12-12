@@ -8,10 +8,6 @@ La herramienta de **direcciones vanity** de GTokenTool genera en local direccion
 
 La comisión es **ninguna**. El alfabeto es Base58 (58 caracteres) y **no** incluye `0`, `O`, `I` ni `l`.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Antes de empezar
 
 1. Un ordenador (mejor con navegador de escritorio; más hilos, más CPU).
@@ -90,3 +86,4 @@ La clave equivale al control de los activos. Haz copia offline, no la envíes po
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

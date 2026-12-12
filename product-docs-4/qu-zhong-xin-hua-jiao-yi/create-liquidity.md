@@ -6,9 +6,11 @@ description: Añadir o retirar liquidez V2 en GTokenTool; si el pool no existe, 
 
 La herramienta de añadir liquidez V2 de GTokenTool reúne «crear pool» y «retirar pool» en una sola página: introduces la dirección del token de la plataforma, se leen automáticamente la moneda base y la ruta, rellenas las cantidades de ambos lados y añades liquidez; el LP también se retira en la misma página. Si el pool no existe, la operación crea el par según la proporción que deposites.
 
-## Tutorial en vídeo
+## Videotutorial
 
 {% embed url="https://youtu.be/eJKsIdWNktY" %}
+
+## Tutorial en vídeo
 
 ## Preparación
 
@@ -107,3 +109,4 @@ La ruta convierte la moneda nativa en BNB y te la devuelve.
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

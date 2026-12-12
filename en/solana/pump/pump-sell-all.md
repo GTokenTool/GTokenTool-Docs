@@ -8,10 +8,6 @@ description: Sell pump.fun positions from many wallets in the same block.
 
 **Batch sell from multiple wallets** puts the sells from up to about 34 addresses into one bundle so the exits land in the same block. The page shows a service fee of **0.005 SOL** per wallet (0.001 SOL for members). The form's fee note and the page intro/guide do not fully agree on who pays the Jito bribe tip, so go by what the page shows before you submit (see Steps and FAQ below).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Before you start
 
 1. A computer or phone with a Solana wallet installed ([Phantom wallet setup guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -97,3 +93,4 @@ The page intro and the guide's "who pays" line also say the first address pays t
 > GTokenTool may change, update, or withdraw this notice at any time at its sole discretion and for any reason, without prior notice.
 >
 > The information above is for reference only. GTokenTool does not recommend or guarantee any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries substantial risk. **Invest with caution.**
+

@@ -10,10 +10,6 @@ GTokenTool's Sui volume bot uses batches of wallets to buy, sell, or wash-trade 
 
 The platform fee is **0.02 SUI per on-chain transaction**, and you pay network gas on top.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. A computer or a phone.
@@ -113,3 +109,4 @@ Back on the **Volume bot** tab, check the wallets you want and click **Start**. 
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

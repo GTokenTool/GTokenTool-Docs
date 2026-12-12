@@ -8,6 +8,10 @@ description: "Token met samengestelde rente: je saldo groeit met een dagelijks r
 
 Binnen een ingestelde periode laat dit type je saldo continu groeien met een dagelijks rentepercentage op rente: je saldo wordt vanzelf meer, stopt na het einde van de periode op de eindwaarde en valt niet terug naar de inleg.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 Geschikt voor projecten met een duidelijke prikkel om lang vast te houden. De renteparameters stel je bij de deployment in, of je laat ze uit en vult ze later in de tokenconsole aan; zodra de rente loopt, liggen de parameters vast.
 
 ## Vereisten
@@ -91,3 +95,4 @@ De pagina toont het contractadres en de ingang «Tokenbeheer». Wil je kunnen ha
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

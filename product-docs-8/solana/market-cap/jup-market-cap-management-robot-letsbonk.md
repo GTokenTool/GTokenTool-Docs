@@ -11,10 +11,6 @@ Si le token que vous voulez trader se négocie sur Bonk, vous utilisez toujours 
 
 Les étapes complètes (choix de la paire, import des portefeuilles, quatre modes, frais et journal d’exécution) sont dans [Bot de gestion de la capitalisation](jup-volume-bot.md). Cet article explique seulement comment sélectionner Bonk.
 
-## Démonstration vidéo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone avec un portefeuille Solana installé ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -72,3 +68,4 @@ Après avoir vérifié les paramètres, cliquez sur « Démarrer » dans le « J
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

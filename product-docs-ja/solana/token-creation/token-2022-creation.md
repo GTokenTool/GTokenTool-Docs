@@ -6,11 +6,11 @@ description: コードを書かずに、送金手数料付きの Token-2022 ト�
 
 Token-2022 は Solana の次世代トークン標準です。通常の SPL トークンと異なり、コントラクト層で「送金手数料」を設定できます。トークンを送金するたびに、設定した率で手数料が自動的に差し引かれ、後から出金アドレスで引き出せます。プロジェクトの配当、買い戻し、マーケティングなどに使えます。GTokenTool はこれらの設定をビジュアルなフォームにし、コードを書く必要はありません。
 
-手数料なしの通常トークンだけが必要な場合は [Solana ワンクリック発行](token-creation.md)、手数料の引き出し方は [Solana SPL Token 2022 手数料の抽出](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md) を参照してください。
-
 ## 動画チュートリアル
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+手数料なしの通常トークンだけが必要な場合は [Solana ワンクリック発行](token-creation.md)、手数料の引き出し方は [Solana SPL Token 2022 手数料の抽出](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md) を参照してください。
 
 ## 準備
 
@@ -153,3 +153,4 @@ Solana のブロックエクスプローラー [https://solscan.io](https://sols
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

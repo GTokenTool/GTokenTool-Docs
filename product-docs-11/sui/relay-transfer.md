@@ -8,10 +8,6 @@ La modalità "trasferimento intermedio" della distribuzione in blocco di GTokenT
 
 La commissione dipende dagli indirizzi intermedi e dai passaggi (esempio in pagina: circa 10 SUI ogni 100 indirizzi intermedi) e a ogni passaggio va messo in conto il gas di rete; l'importo che arriva è quindi inferiore a quello inserito, fa fede la stima della pagina.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Installa Sui Wallet (oggi si chiama Slush): [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -87,3 +83,4 @@ Clicca "Genera indirizzi intermedi": il browser crea in locale i portafogli a pi
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

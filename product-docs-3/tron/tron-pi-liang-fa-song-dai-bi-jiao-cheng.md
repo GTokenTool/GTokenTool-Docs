@@ -4,10 +4,6 @@ Alat kirim massal GTokenTool dipakai untuk mengirim TRX atau token TRC-20 dari *
 
 Biaya layanan platform **30 TRX / batch**, maksimal **200** alamat per batch, tidak dihitung per alamat; energy jaringan dihitung terpisah. TRX dan token TRC-20 memakai alur yang sama.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Persiapan
 
 1. TronLink, atau dompet browser apa pun yang menginjeksi objek TRON.
@@ -118,3 +114,4 @@ Saat mengirim TRC-20, hanya total batch ini yang diotorisasi ke kontrak massal; 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

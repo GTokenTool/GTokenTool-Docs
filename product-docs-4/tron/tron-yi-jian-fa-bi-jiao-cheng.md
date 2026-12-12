@@ -8,10 +8,6 @@ La herramienta de Tron de GTokenTool sirve para emitir tokens TRC-20 estándar o
 
 La comisión de despliegue es fija: **500 TRX**. La energía necesaria se alquila automáticamente a precio de mercado al pulsar crear, sin staking previo: un token estándar necesita unos **720.000** de energía y uno con impuestos unos **950.000**; la página muestra el total estimado con la cotización en tiempo real.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Antes de empezar
 
 1. TronLink o cualquier monedero de navegador que inyecte el objeto de Tron.
@@ -113,3 +109,4 @@ El alquiler de energía varía con el mercado; antes de enviar, guíate por el t
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

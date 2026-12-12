@@ -6,10 +6,6 @@ description: "Mit importierten Wallets laufend kleine Kaufaufträge auf einen pu
 
 „Mikro-Trading“ setzt mit importierten Wallets wiederholt kleine Kaufaufträge auf den gewählten Token. Du legst die Spanne pro Kauf, das Intervall, die Reihenfolge der Wallets und optional eine Rundenbegrenzung fest. Ob der Token auf der Pump-Startseite erscheint, entscheiden die Plattformregeln – das Tool kann keine Sichtbarkeit garantieren. Lass die Seite während des Betriebs geöffnet.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)), Netzwerk **Solana Mainnet**.
@@ -101,3 +97,4 @@ Das „Ausführungsprotokoll“ ist im Ruhezustand 0. Der Leerzustand meldet: Je
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

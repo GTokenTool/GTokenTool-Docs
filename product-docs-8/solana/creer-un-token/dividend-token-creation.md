@@ -5,10 +5,6 @@ icon: coins
 
 # Créer un token à dividendes de détention Solana
 
-### Tutoriel vidéo
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Créer un token à dividendes de détention Solana
 
 No need to write code to easily create Solana tokens that meet the Dividend Token standard. Customize marketing fee to meet the needs of more diverse projects and enjoy a more flexible market strategy customization.
@@ -161,3 +157,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **Avertissement**
 >
 > Ces informations sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif. Les prix sont volatils — investissez avec prudence.
+

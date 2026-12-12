@@ -11,10 +11,6 @@ Een dividendtoken is gebaseerd op de Token-2022-standaard: je stelt bij het aanm
 
 Wil je alleen kosten innen en die zelf ophalen, lees dan [Solana SPL Token 2022: token met overdrachtskosten maken](token-2022-creation.md).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Vereisten
 
 1. Een computer of telefoon.
@@ -169,3 +165,4 @@ Je kunt het tokenadres ook opzoeken in de Solana-block-explorer [https://solscan
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

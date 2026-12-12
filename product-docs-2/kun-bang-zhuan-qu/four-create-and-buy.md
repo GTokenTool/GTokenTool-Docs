@@ -8,10 +8,6 @@ description: "Tạo token trên Four.meme và mua lần đầu bằng nhiều v�
 
 Toàn bộ quy trình **không cần kết nối ví trình duyệt**; thanh toán và tạo đều do ví bạn nhập hoặc tạo trong trang thực hiện, khóa riêng chỉ ký cục bộ.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Chuẩn bị
 
 1. Một máy tính hoặc điện thoại.
@@ -141,3 +137,4 @@ Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token**
 ### Q: Khóa riêng có an toàn không?
 
 **A:** Khóa riêng chỉ ký cục bộ trong trình duyệt, không tải lên máy chủ. Dùng ví mới chuyên dụng, thay ngay sau khi tạo xong, không thao tác trên ví giữ tài sản lâu dài.
+

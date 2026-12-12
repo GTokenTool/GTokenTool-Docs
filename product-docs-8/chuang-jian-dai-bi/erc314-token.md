@@ -4,10 +4,6 @@ description: "Un mécanisme innovant qui séduit le monde entier : échange sans
 
 # Token ERC314
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/EJruZv9vP_w" %}
-
 ## 1. Présentation
 
 Le protocole 314 est un nouveau standard de token expérimental, conçu pour réduire les frais de transaction élevés et les approbations fastidieuses. Contrairement aux swaps classiques, le protocole 314 introduit un fonctionnement inédit où « transférer, c’est trader ».
@@ -97,3 +93,4 @@ Une fois les champs remplis, cliquez sur « `Créer le token` » et payez le gas
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

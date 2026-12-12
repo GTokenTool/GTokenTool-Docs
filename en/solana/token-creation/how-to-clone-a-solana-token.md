@@ -10,10 +10,6 @@ GTokenTool's token clone tool reads the parameters of an existing Solana token (
 
 The clone is a brand-new, independent token with a different contract address; the two have no on-chain link. It suits projects and developers who need to ship a similar token quickly, or who want a prototype or test token.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Before you start
 
 1. A computer or phone.
@@ -111,3 +107,4 @@ When everything looks right, submit. Your wallet opens a transaction prompt; cli
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

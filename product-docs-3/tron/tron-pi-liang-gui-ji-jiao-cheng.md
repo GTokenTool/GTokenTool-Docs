@@ -4,10 +4,6 @@ Alat kumpulkan aset massal GTokenTool dipakai untuk mengumpulkan TRX atau TRC-20
 
 Biaya layanan platform **2 TRX / alamat yang dikumpulkan**, energy jaringan dihitung terpisah; jika alamat sumber tidak punya energy, alat menyewa **65.000** energy lebih dulu sebelum mengirim. Private key hanya dipakai di memori halaman ini untuk tanda tangan lokal.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Persiapan
 
 1. Satu alamat tujuan penerima aset.
@@ -103,3 +99,4 @@ Jika jumlah tidak diisi, alat ini memindahkan seluruh aset di dompet. Untuk peng
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

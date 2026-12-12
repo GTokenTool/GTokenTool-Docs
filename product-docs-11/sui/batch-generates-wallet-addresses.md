@@ -8,10 +8,6 @@ Creare a mano decine di portafogli Sui è un lavoro lungo, soprattutto per il ba
 
 La generazione avviene interamente nel browser, senza passare da un server e senza costi.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Un computer affidabile: meglio scollegare la rete prima di generare.
@@ -72,3 +68,4 @@ Clicca "Esporta Excel" e salva indirizzi e chiavi in locale. Meglio un backup of
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

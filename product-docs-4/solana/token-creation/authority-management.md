@@ -14,10 +14,6 @@ Este tutorial explica cómo renunciar desde GTokenTool a los tres permisos de un
 Los tokens emitidos y con logo subido en GTokenTool llevan estos tres permisos; los emitidos en otras plataformas pueden llevar dos o uno. Independientemente de dónde se creara, se pueden renunciar desde GTokenTool.
 {% endhint %}
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana con el permiso correspondiente. Solo el monedero que tiene el permiso puede firmar la renuncia.
@@ -99,3 +95,4 @@ Hay que activar al menos un permiso para que el botón de confirmar se habilite.
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

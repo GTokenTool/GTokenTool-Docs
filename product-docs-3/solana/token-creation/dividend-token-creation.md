@@ -9,10 +9,6 @@ Token dividen pemegang berbasis standar Token-2022: atur tarif pajak transfer sa
 
 Jika hanya ingin memungut pajak dan menariknya sendiri, lihat [Solana: membuat token SPL Token-2022 berbiaya](token-2022-creation.md).
 
-## Tutorial video
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel.
@@ -167,3 +163,4 @@ Anda juga bisa mencari alamat token di block explorer Solana [https://solscan.io
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

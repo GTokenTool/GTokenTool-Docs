@@ -6,10 +6,6 @@ description: "Een NFT maken op Sui: een niet-fungibel token uitgeven met een Mov
 
 Op Sui is alles een object, en objecten zijn uniek, niet vervangbaar en hebben een eigenaar. Technisch gezien is het publiceren van een basistype dus genoeg om een specifieke NFT te maken. Deze pagina geeft een Move-voorbeeldmodule die je direct op Devnet kunt draaien en laat zien hoe je een NFT mint, overdraagt, de beschrijving bijwerkt en hem burnt.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui CLI en een Move-ontwikkelomgeving.
@@ -159,3 +155,4 @@ Publiceer de module met de Sui CLI en roep daarna `mint_to_sender` aan met een n
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

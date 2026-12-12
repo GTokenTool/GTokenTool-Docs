@@ -10,10 +10,6 @@ GTokenTool’un token snapshot aracı bir tokenın belirli bir andaki dağılım
 
 Snapshot’lar genellikle airdrop dağıtımı, oy hakkı veya ödül listesi belirlemek için kullanılır; token yoğunlaşmasını görmek ve büyük sahipleri tespit etmek için de yararlıdır.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Önkoşullar
 
 1. Snapshot alınacak tokenın sözleşme adresi (Mint Address).
@@ -88,3 +84,4 @@ Snapshot tamamlandığında sonucu sayfada görüntüleyebilir ve sonraki airdro
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

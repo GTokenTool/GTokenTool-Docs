@@ -8,10 +8,6 @@ Công cụ thu gom hàng loạt của GTokenTool dùng để gom SOL hoặc toke
 
 Phí dịch vụ nền tảng là **0.0005 SOL / địa chỉ** (tính trên số địa chỉ thực tế được thu gom). Theo mô tả trên trang, mỗi giao dịch đóng được khoảng **8** ví SOL hoặc khoảng **5** ví token; con số cụ thể lấy theo thông báo trước khi gửi.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Chuẩn bị
 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), dùng để kết nối trang và đối chiếu kết quả.
@@ -107,3 +103,4 @@ Hãy chắc chắn địa chỉ nhận đúng trước khi chạy. Khóa riêng 
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

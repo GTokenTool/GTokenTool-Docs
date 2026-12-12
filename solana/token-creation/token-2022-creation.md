@@ -8,11 +8,11 @@ description: 无需编写代码，创建带转账手续费的 Token-2022 代币�
 
 Token-2022 是 Solana 的新一代代币标准。和普通 SPL 代币不同，它可以在合约层面设置“转账手续费”：每次代币转账时，都会按你设定的费率自动扣除一部分手续费，之后由提现地址提取，可用于项目分红、回购或营销等用途。GTokenTool 把这些配置做成了可视化表单，不需要编写代码。
 
-如果只需要不带手续费的普通代币，请看 [Solana一键发币教程](token-creation.md)；手续费的提取方法见 [Solana SPL Token 2022税费提取教程](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)。
-
 ## 视频教程
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+如果只需要不带手续费的普通代币，请看 [Solana一键发币教程](token-creation.md)；手续费的提取方法见 [Solana SPL Token 2022税费提取教程](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)。
 
 ## 准备事项
 
@@ -155,3 +155,4 @@ Token-2022 是 Solana 的新一代代币标准。和普通 SPL 代币不同，�
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

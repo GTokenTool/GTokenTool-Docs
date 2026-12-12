@@ -10,10 +10,6 @@ description: 在市值管理页面选择代币对和 DEX，导入钱包后按拉
 
 本篇从「市值」入口进入，打开后默认 DEX 为 PumpFun AMM，并以「拉盘」作为完整示例。防夹刷量、砸盘与多线程、Raydium 入口的说明见文末链接。
 
-## 视频演示
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## 准备事项
 
 1. 一台电脑或一部手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
@@ -140,3 +136,4 @@ description: 在市值管理页面选择代币对和 DEX，导入钱包后按拉
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

@@ -6,10 +6,6 @@ description: Masuk ke alat manajemen kapitalisasi pasar yang sama lewat pintu Ra
 
 Pintu Raydium membuka alat "Manajemen kapitalisasi pasar" yang sama; hanya navigasi kiri bertuliskan Raydium, panel kanan "Modul ini · Zona Raydium", dan DEX default Raydium AMM. Judul halaman tetap "Manajemen kapitalisasi pasar"; empat mode, daftar dompet, dan log berjalan sama dengan pintu Jupiter. Penjelasan lengkap pasangan token, mode, dan biaya ada di [Bot volume Jupiter](jup-volume-bot.md).
 
-## Demo video
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -76,3 +72,4 @@ Tombol di "Log berjalan" juga "Mulai", "Berhenti", "Kosongkan log", "Cari pool l
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

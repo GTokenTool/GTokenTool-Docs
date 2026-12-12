@@ -8,10 +8,6 @@ description: "Vendez des positions pump.fun avec plusieurs portefeuilles, regrou
 
 « Vente par lots multi-portefeuilles » regroupe les ventes de 34 adresses environ au maximum dans une même exécution groupée, pour concentrer la sortie dans un seul bloc autant que possible. La page affiche **0.005 SOL** de frais de service par portefeuille (0.001 SOL pour les abonnés). Sur la prise en charge des frais de réseau Jito et du pourboire (bribe), les frais indiqués dans le formulaire et l’introduction ou le guide en haut de page ne concordent pas toujours : fiez-vous à ce qui est affiché avant l’envoi (voir les étapes et la FAQ ci-dessous).
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone, avec un portefeuille Solana installé ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -97,3 +93,4 @@ L’introduction en haut de page et le guide, à la ligne « qui paie les frais 
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

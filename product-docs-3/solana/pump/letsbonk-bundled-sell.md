@@ -6,10 +6,6 @@ description: Tutorial jual sekali klik LetsBonk; halaman produk adalah jual mass
 
 Alat ini dipakai untuk jual sekali klik LetsBonk. Buka [Jual massal banyak dompet](https://sol.gtokentool.com/zh-CN/pump/pumpSell); judul formulir kosong "Jual massal banyak dompet". Langkah lengkap sama dengan tutorial Pump jual sekali klik; halaman ini mempertahankan video asli.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Persiapan
 
 1. Komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -78,3 +74,4 @@ Penjelasan biaya formulir: biaya layanan 0,005 SOL per dompet (anggota 0,001), d
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

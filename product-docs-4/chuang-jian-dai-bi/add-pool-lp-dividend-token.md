@@ -6,6 +6,10 @@ description: "Token con dividendos LP: el impuesto se reparte según el peso de 
 
 El token con dividendos LP reparte parte de las comisiones de compra y venta según el peso de LP entre quienes realmente aportan liquidez: las direcciones que han añadido liquidez y tienen LP reciben dividendos en proporción. Encaja en proyectos que quieren profundizar el pool, reducir el slippage y fomentar el market making a largo plazo.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Los dividendos solo van a los LP, así que primero debe existir liquidez; el «importe mínimo para añadir liquidez» de la página sirve para bloquear operaciones por debajo del umbral.
 
 ## Preparación
@@ -88,3 +92,4 @@ La página muestra la dirección del contrato y el acceso a «Gestión de tokens
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -8,10 +8,6 @@ description: TON ワンクリック発行の流れ
 
 GTokenTool の TON サイトでトークン名、シンボル、精度、初回ミント数量、概要、ロゴを入力し、ウォレットを接続してデプロイ取引に署名するだけで、コードを書かずに TON 上で Jetton トークンを発行できます。
 
-## 動画チュートリアル
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## 準備
 
 1. Tonkeeper ウォレット（[Tonkeeper ウォレットのインストール](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)）。
@@ -102,3 +98,4 @@ GTokenTool の TON サイトでトークン名、シンボル、精度、初回�
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

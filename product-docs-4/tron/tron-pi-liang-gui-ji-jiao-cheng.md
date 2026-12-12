@@ -8,10 +8,6 @@ La herramienta de recolección en lote de GTokenTool reúne los TRX o activos TR
 
 La comisión de plataforma es de **2 TRX por cada dirección recolectada**, más la energía; si el origen no tiene energía, la herramienta alquila **65.000** antes de enviar. Las claves privadas solo se usan en la memoria de esta página para firmar en local.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Antes de empezar
 
 1. Una dirección de destino.
@@ -107,3 +103,4 @@ Si no indicas cantidad, la herramienta se lleva todo el activo del monedero. La 
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

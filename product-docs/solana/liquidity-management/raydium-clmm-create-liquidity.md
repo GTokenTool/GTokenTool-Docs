@@ -6,6 +6,10 @@ description: 在統一建立流動性頁選擇 Raydium CLMM 集中流動性；�
 
 GTokenTool 的**建立流動性池**工具把多平臺建池收進同一頁面：連線錢包後選擇池型別「**CLMM 穩定池**」，填寫代幣對與數量（或價格），簽名即可上鍊。現網入口統一為 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只講解 **CLMM 穩定池** 流程。 平臺服務費為 **0.08 SOL / 池**（建池時收取一次）。鏈上另計交易平臺建池費/賬戶租金：官方約 **0.15 SOL**，建議預留約 **0.25 SOL**。 Raydium **CLMM**（集中流動性）。適合圍繞設定價格區間提供流動性；支援單幣池（只存目標代幣）。
 
+## 影片教學
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation)），並連線 **Solana Mainnet**。
@@ -89,3 +93,4 @@ CLMM 需填寫**初始價格**與存入數量，並理解價格區間：只有�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

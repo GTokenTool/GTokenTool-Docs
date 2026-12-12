@@ -8,10 +8,6 @@ description: Create a token on Pump.fun and put the dev wallet's first buy and t
 
 Open the **Pump launch and buy** page, enter your token details, and upload a logo. The tool creates the pump.fun token, makes the dev wallet's first buy, and optionally buys from a set of imported wallets, all in the same Jito bundle. The bundle is atomic: everything lands or nothing does. Before you connect a wallet the button at the bottom of the page reads **Connect**; the create button and the bribe tip tiers only appear after you connect.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Before you start
 
 1. A Solana wallet ([Phantom wallet setup guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)). Confirm the network in the top bar is **Solana Mainnet**.
@@ -125,3 +121,4 @@ The address cap in the on-page guide and the "up to 12 addresses" text in the fo
 > GTokenTool may change, update, or withdraw this notice at any time at its sole discretion and for any reason, without prior notice.
 >
 > The information above is for reference only. GTokenTool does not recommend or guarantee any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries substantial risk. **Invest with caution.**
+

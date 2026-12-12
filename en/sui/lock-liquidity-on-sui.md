@@ -6,10 +6,6 @@ description: "Lock liquidity on Sui: send LP tokens to the burn address to lock 
 
 Locking liquidity means sending a pool's LP tokens to the burn address, where no one can retrieve them later. That proves to your community that the liquidity cannot be pulled. This guide uses a plain transfer from the wallet; before you start, check that the network is correct and the wallet holds enough SUI for gas.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Install Sui Wallet (now called Slush) and back it up: [Sui Wallet setup and usage](sui-wallet-setup-and-usage.md).
@@ -81,3 +77,4 @@ Enter the amount to send (this is the share of liquidity you are locking), click
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

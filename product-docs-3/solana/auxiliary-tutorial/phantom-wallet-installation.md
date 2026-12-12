@@ -4,10 +4,6 @@ description: Langkah lengkap unduh dan pemasangan dompet Phantom resmi
 
 # Memasang dompet Phantom
 
-## Video pemasangan Phantom
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom adalah salah satu dompet paling umum di ekosistem Solana; dompet ini memungkinkan kita menyimpan, mengirim, menerima, melakukan stake, dan memperdagangkan token di blockchain Solana.
 
 Saat ini Phantom menjadi pilihan utama pengguna yang berpartisipasi di blockchain Solana. Jika ingin memakai alat GTokenTool untuk menerbitkan token, pasang dompet Phantom lebih dulu; berikut tutorial pemasangannya:
@@ -98,3 +94,4 @@ Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://
 YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
 
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya. Informasi di atas hanya untuk referensi; GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. Berinvestasilah dengan hati-hati.</mark>_
+

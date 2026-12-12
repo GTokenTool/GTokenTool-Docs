@@ -6,6 +6,10 @@ description: "Verzamel BNB of BEP20-tokens uit meerdere wallets in één keer op
 
 De **bulkinzameling-tool** van **GTokenTool** is een krachtig hulpmiddel om geldstromen te bundelen: assets uit meerdere wallets komen in één keer samen. De tool biedt **inzameling van specifieke assets, import van privésleutels van meerdere adressen en volledig geautomatiseerde uitvoering**, zodat verspreide assets direct bij elkaar staan. Dat maakt het beheer eenvoudiger, het bundelen veel sneller en de drempel om ermee te werken heel laag. Vooral bruikbaar voor **Web3-beleggers met veel sub-accounts, professionele airdrop-boeren en assetmanagement-teams**: het is het standaardgereedschap om je wallet-matrix op te schonen en geld efficiënt terug te halen.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Vereisten
 
 * De privésleutels van de bronwallets, één per regel.
@@ -65,3 +69,4 @@ Controleer het doeladres en het aantal wallets en klik op «Inzameling starten»
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

@@ -6,6 +6,10 @@ description: Token con interessi composti, con il saldo in portafoglio che cresc
 
 Per il periodo impostato, il token con interessi composti fa crescere il saldo tenuto in portafoglio con capitalizzazione giornaliera: il saldo aumenta da solo con il passare del tempo e, alla scadenza, smette di crescere e resta al valore finale, senza tornare al capitale iniziale.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 È il tipo adatto ai progetti con un incentivo chiaro al possesso di lungo periodo. I parametri della capitalizzazione si possono impostare già al deploy, oppure lasciare spenti e configurare più tardi dalla console del token; una volta avviata la capitalizzazione, i parametri si bloccano.
 
 ## Preparativi
@@ -89,3 +93,4 @@ La pagina mostra l'indirizzo del contratto e l'accesso a "Gestione token". Perch
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

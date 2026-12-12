@@ -6,9 +6,7 @@ description: "Auf der einheitlichen Seite für Liquidität den Raydium AMM V4 w�
 
 Das Tool **Liquiditätspool erstellen** von GTokenTool bündelt das Anlegen von Pools mehrerer Plattformen auf einer Seite: Wallet verbinden, Pooltyp „**AMM V4**“ wählen, Token-Paar und Mengen (oder Preis) eintragen, signieren – fertig. Der aktuelle Einstieg ist einheitlich [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); diese Seite beschreibt nur den Ablauf für **AMM V4**. Die Servicegebühr der Plattform beträgt **0,08 SOL pro Pool** (einmalig beim Anlegen). On-chain kommen Anlegegebühren der Handelsplattform und Konto-Miete hinzu: Auf dem Mainnet sind neben der Quote-Liquidität üblicherweise insgesamt etwa **0,80 SOL** einzuplanen (inklusive automatisch erstelltem Markt); im Testnetz können es wegen höherer Raydium-Anlegegebühren etwa **1,65 SOL** sein. Raydium **AMM V4** (in Dokumenten oft AMM V2/V4 oder Standardpool genannt – im Kern derselbe AMM-Typ).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
+## Video-Tutorial
 
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
@@ -99,3 +97,4 @@ Nach dem Anlegen speicherst du **Pool-Adresse** und Transaktionssignatur, prüfs
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

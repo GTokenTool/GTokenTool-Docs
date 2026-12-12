@@ -6,6 +6,10 @@ description: "Token tambah pool (dividen LP): pajak transaksi dibagikan sesuai b
 
 Token tambah pool (dividen LP) membagikan sebagian biaya beli dan jual sesuai bobot LP kepada penyedia likuiditas nyata: alamat yang pernah menambah likuiditas ke pool dan memegang LP mendapat dividen sesuai porsinya. Jenis ini cocok untuk proyek yang ingin memperdalam pool, menurunkan slippage, dan mendorong market making jangka panjang.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Dividen hanya diberikan kepada LP, jadi likuiditas harus ada lebih dulu; "Jumlah tambah pool minimum" di halaman berfungsi menahan transaksi tambah pool di bawah ambang tersebut.
 
 ## Persiapan
@@ -88,3 +92,4 @@ Halaman menampilkan alamat kontrak dan pintu masuk "Manajemen token". Agar token
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

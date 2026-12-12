@@ -10,10 +10,6 @@ De modus «vele naar één» van de GTokenTool-distributietool haalt de assets u
 
 De servicekosten van het platform bedragen **0.1 SUI per bronwallet**; netwerkgas komt daar bovenop. Elke bronwallet heeft minimaal 0.102 SUI nodig (0.1 servicekosten + 0.002 gereserveerd voor gas); wallets met een lager saldo worden overgeslagen.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui Wallet (tegenwoordig Slush): [Sui Wallet installeren en gebruiken](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -90,3 +86,4 @@ Klik op «Inzameling starten»; de transacties worden batch voor batch lokaal on
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

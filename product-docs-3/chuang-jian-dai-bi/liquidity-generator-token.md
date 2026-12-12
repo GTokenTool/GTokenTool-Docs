@@ -6,11 +6,11 @@ description: "Token buyback marketing: pajak transaksi otomatis masuk dompet mar
 
 Token buyback marketing memungut biaya dari transaksi beli dan jual, lalu otomatis memasukkan sebagian ke dompet marketing, mengembalikannya ke pool likuiditas, atau membakarnya. Dana marketing terakumulasi seiring transaksi nyata tanpa perlu menagih manual setiap kali — cocok untuk proyek yang butuh anggaran promosi jangka panjang.
 
-Tarif beli dan jual bisa diatur terpisah; bagian buyback terus menambah isi pool sehingga likuiditas menebal seiring volume transaksi.
-
 ## Tutorial video
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Tarif beli dan jual bisa diatur terpisah; bagian buyback terus menambah isi pool sehingga likuiditas menebal seiring volume transaksi.
 
 ## Persiapan
 
@@ -92,3 +92,4 @@ Halaman menampilkan alamat kontrak dan pintu masuk "Manajemen token". Agar token
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

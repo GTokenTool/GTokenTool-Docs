@@ -6,10 +6,6 @@ description: Membeli token pump.fun dari beberapa dompet impor dalam satu Jito B
 
 "Beli massal dompet impor" mendukung beberapa dompet membeli bersama lewat rute dalam satu Jito Bundle. Pengantar halaman menyatakan: pasar internal Pump dan PumpSwap maksimal sekitar **10** dompet, Raydium sekitar **15**; biaya layanan **0,005 SOL/dompet** (anggota 0,001 SOL), bersama tip Jito dibayar oleh **dompet impor pertama**; slippage tetap 100%.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), jaringan **Solana Mainnet**.
@@ -93,3 +89,4 @@ Di "03 Tip akselerasi" pilih default / cepat / sangat cepat atau tip kustom. Seb
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

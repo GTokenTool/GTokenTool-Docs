@@ -6,10 +6,6 @@ description: "Venta en un clic en LetsBonk; la página del producto es la venta 
 
 Esta herramienta sirve para la venta en un clic en LetsBonk. Abre [Venta en lote con varios monederos](https://sol.gtokentool.com/zh-CN/pump/pumpSell); el título del formulario vacío es «Venta en lote con varios monederos». Los pasos completos son los mismos que en la venta en un clic de Pump; esta página conserva el vídeo.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Antes de empezar
 
 1. Un ordenador o móvil con monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -78,3 +74,4 @@ La caja indica: 0,005 SOL por monedero (0,001 con membresía), descontados una v
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

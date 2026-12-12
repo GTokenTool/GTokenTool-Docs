@@ -6,10 +6,6 @@ description: Vendere posizioni pump.fun da più portafogli in bundle, nello stes
 
 "Vendita in blocco da più portafogli" mette le vendite di un massimo di circa 34 indirizzi in un'unica esecuzione in bundle, così da concentrare l'uscita in un solo blocco. La pagina indica una commissione di servizio di **0.005 SOL per portafoglio** (0.001 SOL per gli abbonati). Su chi paga Jito e la mancia le note dei costi nel modulo e la presentazione in testa alla pagina non dicono esattamente la stessa cosa: fa fede quanto vedi in pagina prima di inviare (vedi i passaggi e le domande frequenti qui sotto).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Preparativi
 
 1. Un computer o uno smartphone con un portafoglio Solana installato ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -95,3 +91,4 @@ La presentazione in testa alla pagina e la riga "Chi paga i costi" della guida a
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

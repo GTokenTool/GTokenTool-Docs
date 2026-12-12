@@ -6,11 +6,11 @@ description: "Token chia thưởng lỗ đen: một phần thuế giao dịch b�
 
 Token chia thưởng lỗ đen thu phí từ giao dịch mua bán: một phần chuyển vào địa chỉ lỗ đen để đốt, một phần thưởng cho người nắm giữ chủ động chuyển token vào địa chỉ lỗ đen. Dùng coin nào để chia, thuế chia thế nào đều chọn khi triển khai; coin chia thưởng không đổi được sau triển khai.
 
-Việc chia thưởng dựa vào khối lượng giao dịch thật và hành vi đốt chủ động của người dùng, không tự sinh ra. Hợp đồng loại này logic phức tạp, Gas giao dịch cao, không khuyến nghị dùng trên chuỗi Gas đắt như ETH.
-
 ## Video hướng dẫn
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Việc chia thưởng dựa vào khối lượng giao dịch thật và hành vi đốt chủ động của người dùng, không tự sinh ra. Hợp đồng loại này logic phức tạp, Gas giao dịch cao, không khuyến nghị dùng trên chuỗi Gas đắt như ETH.
 
 ## Chuẩn bị
 
@@ -101,3 +101,4 @@ Trang hiển thị địa chỉ hợp đồng và lối vào “Quản lý token
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

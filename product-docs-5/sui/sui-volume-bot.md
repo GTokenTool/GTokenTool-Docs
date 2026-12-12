@@ -8,10 +8,6 @@ O bot de valor de mercado da GTokenTool na Sui usa carteiras em lote para compra
 
 A taxa da plataforma é de **0.02 SUI por transação on-chain**, e o Gas da rede é pago à parte.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Um computador ou celular.
@@ -111,3 +107,4 @@ Volte para a aba «Bot de valor de mercado», marque as carteiras e clique em «
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

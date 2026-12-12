@@ -6,11 +6,11 @@ description: "NFT auf Solana anlegen: NFT-Modus wählen, Bild hochladen, Name un
 
 Mit der NFT-Funktion von GTokenTool prägst du NFTs (Non-Fungible Token) auf Solana: Bild hochladen, Name, Symbol und Beschreibung eintragen, bestätigen – fertig ist ein on-chain einzigartiges Sammlerstück. Das Tool folgt dem Metaplex-Standard; Protokolldetails oder Code musst du nicht kennen.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
 Geeignet für Künstler, die Arbeiten veröffentlichen, für Teams, die NFT-Tickets oder Mitgliedskarten ausgeben, und für alle, die sich ein Andenken on-chain prägen wollen. Die Variante mit Screenshot zu jedem Schritt findest du unter [NFT auf Solana erstellen (Schritt für Schritt)](solana-mint-nft.md).
-
-## Videotutorial
-
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Vorbereitung
 
@@ -114,3 +114,4 @@ Danach findest du das NFT unter „`Token verwalten`“ in der NFT-Liste und kan
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

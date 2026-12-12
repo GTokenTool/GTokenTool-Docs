@@ -6,6 +6,10 @@ description: Mengumpulkan BNB atau token BEP-20 dari banyak dompet ke satu alama
 
 Alat kumpulkan aset massal GTokenTool adalah alat konsolidasi dana yang kuat untuk merangkum aset dari banyak dompet sekaligus. Alat ini mendukung **pengumpulan aset tertentu, impor private key banyak alamat, dan eksekusi otomatis**, sehingga aset yang tersebar bisa dikumpulkan dalam sekejap. Keunggulannya adalah menyederhanakan manajemen dana, meningkatkan efisiensi konsolidasi, dan sangat mudah dipakai. Cocok untuk **investor Web3, pemburu airdrop, dan tim manajemen aset** dengan banyak akun kecil.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Persiapan
 
 * Siapkan private key dompet sumber yang akan dikumpulkan, satu per baris.
@@ -65,3 +69,4 @@ Periksa alamat tujuan dan jumlah dompet, lalu klik "Mulai kumpulkan"; setiap dom
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

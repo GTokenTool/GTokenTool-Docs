@@ -6,10 +6,6 @@ description: Sui 链锁定流动性：把 LP 代币发送到黑洞地址永久�
 
 锁定流动性的做法是把流动性池的 LP 代币发送到黑洞地址，让任何人事后都无法取回，从而向社区证明流动性不会被撤走。本教程以钱包直接发送为例，操作前请确保网络正确、钱包余额足够支付 Gas。
 
-## 视频教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 准备事项
 
 1. 安装好 Sui Wallet 钱包（现名 Slush）并完成备份：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -81,3 +77,4 @@ description: Sui 链锁定流动性：把 LP 代币发送到黑洞地址永久�
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

@@ -8,10 +8,6 @@ Cetus 是 Sui 生態中較大的去中心化交易所（DEX），採用類似 Un
 
 注意：Cetus 無法建立 AMM 資金池，只能建立 CLMM 資金池。
 
-## 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備事項
 
 1. 安裝好 Sui Wallet 錢包（現名 Slush）並完成備份：[Sui Wallet 錢包安裝使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -122,3 +118,4 @@ Cetus 是 Sui 生態中較大的去中心化交易所（DEX），採用類似 Un
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

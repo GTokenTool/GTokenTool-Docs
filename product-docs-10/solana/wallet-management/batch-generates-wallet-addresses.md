@@ -10,10 +10,6 @@ GTokenTool’un **toplu cüzdan oluşturma** aracı, tarayıcınızda yerel olar
 
 Platformun hizmet ücreti **yoktur**. Üretim tamamen yerelde yapılır; platform kurtarma ifadenize veya özel anahtarınıza erişemez.
 
-## Video rehberi
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar ya da telefon tarayıcısı yeterlidir (bu araç **cüzdan bağlantısı istemez**).
@@ -79,3 +75,4 @@ Sağ üstte dilin Türkçe, ağın **Solana Mainnet** olduğunu doğrulayın. Sa
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

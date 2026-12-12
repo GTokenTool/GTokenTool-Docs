@@ -8,10 +8,6 @@ Mode "banyak ke satu" pada distribusi massal GTokenTool dipakai untuk mengumpulk
 
 Biaya layanan platform **0,1 SUI / dompet sumber**, gas jaringan terpisah. Setiap dompet sumber memerlukan minimal 0,102 SUI (0,1 biaya layanan + 0,002 cadangan gas); dompet di bawah saldo tersebut dilewati.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Persiapan
 
 1. Pasang dompet Sui Wallet (kini Slush): [Tutorial memasang dan memakai dompet Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Klik "Mulai kumpulkan"; tanda tangani dan kirim per batch secara lokal; halaman 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

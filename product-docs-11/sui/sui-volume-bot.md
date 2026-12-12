@@ -8,10 +8,6 @@ Il bot di capitalizzazione di GTokenTool per Sui usa portafogli in blocco per co
 
 La commissione di servizio è di **0,02 SUI per ogni transazione on-chain**, il gas di rete è a parte.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Un computer o uno smartphone.
@@ -111,3 +107,4 @@ Torna alla scheda "Bot di capitalizzazione", spunta i portafogli e clicca "Avvia
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

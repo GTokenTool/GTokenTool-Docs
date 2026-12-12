@@ -9,10 +9,6 @@ Il token con dividendi per i possessori si basa sullo standard Token-2022: in cr
 
 Se invece vuoi solo incassare tu le commissioni, vedi [Creare un token SPL Token-2022 con commissioni](token-2022-creation.md).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Preparativi
 
 1. Un computer o uno smartphone.
@@ -167,3 +163,4 @@ Puoi anche cercare l'indirizzo del token su [https://solscan.io](https://solscan
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -6,11 +6,11 @@ description: "Marketing- und Liquiditätstoken: Die Handelssteuer fließt automa
 
 Der Marketing- und Liquiditätstoken zieht bei Kauf und Verkauf eine Gebühr ein, die automatisch in die Marketing-Wallet fließt, in den Liquiditätspool zurückläuft oder – wenn du es so einstellst – verbrannt wird. Das Marketingbudget wächst mit dem echten Handel, ohne dass du jedes Mal manuell kassieren musst; ideal für Projekte mit langfristigem Werbebudget.
 
-Kauf- und Verkaufssteuer sind getrennt einstellbar; der zurückfließende Anteil füllt den Pool weiter auf, sodass die Liquidität mit dem Volumen wächst.
-
-## Videotutorial
+## Video-Tutorial
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Kauf- und Verkaufssteuer sind getrennt einstellbar; der zurückfließende Anteil füllt den Pool weiter auf, sodass die Liquidität mit dem Volumen wächst.
 
 ## Vorbereitung
 
@@ -92,3 +92,4 @@ Die Seite zeigt die Contract-Adresse und den Einstieg „Token-Verwaltung“. Da
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

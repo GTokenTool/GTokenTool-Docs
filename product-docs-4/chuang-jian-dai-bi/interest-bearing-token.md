@@ -6,6 +6,10 @@ description: "Token de interés compuesto para tenedores: el saldo crece con int
 
 Durante el periodo configurado, el token de interés compuesto hace que el saldo de los tenedores crezca con interés diario compuesto: el saldo aumenta con el tiempo, deja de crecer al terminar el periodo y conserva el valor final, sin volver al principal.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 Es ideal para proyectos con un incentivo claro de tenencia a largo plazo. Los parámetros se pueden configurar al desplegar o dejar desactivados y configurarlos después en la consola del token; una vez iniciado el interés, los parámetros quedan bloqueados.
 
 ## Preparación
@@ -89,3 +93,4 @@ La página muestra la dirección del contrato y el acceso a «Gestión de tokens
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -8,10 +8,6 @@ Chế độ “Chuyển qua trung gian”của công cụ chia hàng loạt GTok
 
 Phí dịch vụ tính theo số địa chỉ trung gian và số chặng (ví dụ trên trang: khoảng 10 SUI cho mỗi 100 địa chỉ trung gian), mỗi chặng còn phải dự phòng Gas on-chain; số tiền nhận được sẽ thấp hơn số đã nhập, lấy theo ước tính trên trang.
 
-## Video hướng dẫn
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Chuẩn bị
 
 1. Cài ví Sui Wallet (hiện có tên Slush): [Hướng dẫn cài và dùng ví Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -87,3 +83,4 @@ Nhấp “Tạo địa chỉ trung gian”, trình duyệt sẽ tạo các ví t
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

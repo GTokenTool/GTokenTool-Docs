@@ -8,11 +8,11 @@ description: "Kod yazmadan Solana’da tek tıkla SPL token oluşturun; vanity s
 
 GTokenTool’un tek tıkla token oluşturma aracı, SPL token oluşturmayı görsel bir forma dönüştürür: adı, sembolü, ondalık basamağı ve arzı girip logoyu yükleyin; onayladığınızda tokenınız Solana’da yayınlanır, kod yazmanız gerekmez. Araç ayrıca “vanity” sözleşme adresi üretmenize ve oluşturma sırasında güncelleme, dondurma ve mint yetkilerinden vazgeçip vazgeçmeyeceğinizi seçmenize olanak tanır.
 
-Bu sayfa standart SPL tokenını ele alır. Transfer ücreti olan bir token istiyorsanız [Solana SPL Token 2022 ücretli token oluşturma rehberi](token-2022-creation.md) sayfasına bakın.
-
 ## Video rehberi
 
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
+Bu sayfa standart SPL tokenını ele alır. Transfer ücreti olan bir token istiyorsanız [Solana SPL Token 2022 ücretli token oluşturma rehberi](token-2022-creation.md) sayfasına bakın.
 
 ## Önkoşullar
 
@@ -186,3 +186,4 @@ Oluşturma başarılı olduğunda sayfada bir pencere açılır ve token adresi 
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

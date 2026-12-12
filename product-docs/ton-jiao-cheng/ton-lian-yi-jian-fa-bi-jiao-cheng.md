@@ -8,10 +8,6 @@ description: Ton 一鍵發幣流程拆解
 
 在 GTokenTool TON 站填寫代幣名稱、簡稱、精度、初始鑄造數量、簡介和 Logo，連線錢包簽署部署交易，即可在 TON 上發行 Jetton 代幣，不需要編寫程式碼。
 
-## 影片教程
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## 準備事項
 
 1. Tonkeeper 錢包（[Tonkeeper錢包安裝教程](https://docs.gtokentool.com/tw/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)）。
@@ -102,3 +98,4 @@ description: Ton 一鍵發幣流程拆解
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

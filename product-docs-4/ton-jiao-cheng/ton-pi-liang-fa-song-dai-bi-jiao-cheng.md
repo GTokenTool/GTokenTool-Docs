@@ -6,10 +6,6 @@ description: Pasos completos para enviar tokens en lote en TON
 
 La herramienta de envío en lote permite mandar TON nativo o Jetton a muchas direcciones de una vez. Indica el token, pega o sube la lista de destinatarios, revisa la vista previa y firma cada lote en el monedero. Cada lote admite hasta 100 direcciones; la comisión de plataforma es de 0,02 TON por dirección y el gas se paga aparte.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Antes de empezar
 
 1. Monedero Tonkeeper ([tutorial de Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -112,3 +108,4 @@ El contrato de lote reserva gas y devuelve lo que sobre.
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

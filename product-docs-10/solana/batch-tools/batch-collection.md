@@ -10,10 +10,6 @@ GTokenTool’un toplu toplama aracı, **birden çok cüzdandaki** SOL veya SPL t
 
 Platformun hizmet ücreti **0.0005 SOL / adres**’tir (gerçekten toplanan adres sayısına göre). Sayfadaki açıklamaya göre bir işlem yaklaşık **8** SOL cüzdanı veya yaklaşık **5** token cüzdanı paketleyebilir; geçerli olan, göndermeden önce sayfada gösterilen bilgidir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Önkoşullar
 
 1. Sayfaya bağlanmak ve sonucu kontrol etmek için bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -109,3 +105,4 @@ Katılacak cüzdanları işaretleyip “Topla”ya tıklayın. Sistem alıcı ad
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

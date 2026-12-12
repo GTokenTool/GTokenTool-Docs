@@ -6,10 +6,6 @@ description: "Compra continua de importes pequeños con monederos importados en 
 
 El «microvolumen» usa monederos importados para hacer compras pequeñas repetidas del token elegido. Puedes definir el rango por compra, el intervalo, el orden de monederos y si limitas las rondas. Que aparezca en la portada de Pump lo decide la plataforma; la herramienta no garantiza exposición. Mantén la página abierta.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), en **Solana Mainnet**.
@@ -101,3 +97,4 @@ El registro está en 0 sin ejecutar. Vacío indica que cada ejecución aparecer�
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -6,6 +6,10 @@ description: "Zins-Token (Zinseszins): Das Guthaben wächst mit einem täglichen
 
 Der Zins-Token lässt das Guthaben über einen festgelegten Zeitraum mit einem täglichen Zinssatz kontinuierlich wachsen: Der Bestand steigt von selbst, nach Ablauf stoppt das Wachstum auf dem Endwert – er fällt nicht auf den Einsatz zurück.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/i4z7KIMp0WI" %}
+
 Geeignet für Projekte mit einem klaren Anreiz zum langfristigen Halten. Die Zinseszins-Parameter kannst du beim Deployment setzen oder zunächst aus lassen und später im Token-Dashboard nachtragen; ab dem Start sind sie gesperrt.
 
 ## Vorbereitung
@@ -89,3 +93,4 @@ Die Seite zeigt die Contract-Adresse und den Einstieg „Token-Verwaltung“. Da
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

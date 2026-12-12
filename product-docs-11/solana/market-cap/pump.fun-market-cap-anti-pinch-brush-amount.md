@@ -8,10 +8,6 @@ Il "Volume anti-sandwich" è una modalità della pagina "Capitalizzazione", non 
 
 Puoi entrare dall'ingresso [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) oppure dall'[ingresso Raydium](raydium-volume-bot.md) e poi selezionare "Volume anti-sandwich" in "Modalità".
 
-## Video tutorial
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Preparativi
 
 1. Un computer o un telefono con un portafoglio Solana installato ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -79,3 +75,4 @@ In "Registro esecuzione" clicca "Avvia"; per fermare, "Ferma". Se non hai scelto
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

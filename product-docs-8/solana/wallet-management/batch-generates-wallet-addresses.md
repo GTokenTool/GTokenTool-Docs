@@ -10,10 +10,6 @@ L’outil de **génération de portefeuilles par lots** de GTokenTool génère p
 
 Les frais de service de la plateforme sont **nuls**. La génération se fait entièrement en local : la plateforme ne peut récupérer ni la phrase de récupération ni la clé privée.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Prérequis
 
 1. Un simple navigateur sur ordinateur ou mobile suffit (cet outil **ne nécessite pas de connecter un portefeuille**).
@@ -79,3 +75,4 @@ Les clés privées et la génération restent côté front-end, en local : la pl
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

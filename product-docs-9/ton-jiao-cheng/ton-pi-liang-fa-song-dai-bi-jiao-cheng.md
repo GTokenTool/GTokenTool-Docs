@@ -6,10 +6,6 @@ description: TON-Token in Batches senden – die komplette Anleitung
 
 Mit dem Batch-Tool schickst du TON oder Jetton in einem Durchgang an viele Adressen. Token-Adresse eintragen, Empfängerliste einfügen oder hochladen, Vorschau prüfen und dann Batch für Batch in der Wallet signieren. Pro Batch sind bis zu 100 Adressen möglich, die Plattformgebühr beträgt 0,02 TON pro Adresse, Gas on-chain kommt extra.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Vorbereitung
 
 1. Tonkeeper-Wallet ([Tonkeeper installieren](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -112,3 +108,4 @@ Der Batch-Vertrag reserviert Gas; nicht Verbrauchtes wird automatisch zurückers
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

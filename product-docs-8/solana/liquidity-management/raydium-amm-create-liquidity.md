@@ -10,8 +10,6 @@ L’outil de **création de pool de liquidité** de GTokenTool réunit la créat
 
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Prérequis
@@ -101,3 +99,4 @@ Une fois le pool créé, conservez l’**adresse du pool** et la signature de la
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

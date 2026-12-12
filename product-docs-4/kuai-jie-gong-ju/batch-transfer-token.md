@@ -6,6 +6,10 @@ description: "Envía tokens desde una dirección a muchos destinatarios. Importa
 
 La herramienta de transferencia en lote está pensada para desarrolladores y proyectos que reparten tokens con frecuencia y en grandes cantidades. Con una interfaz sencilla, puedes pasar de importar direcciones a confirmar el envío en menos de un minuto.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Antes de empezar
 
 * Conecta el monedero y confirma la red; deja la moneda nativa para el gas y la comisión.
@@ -73,3 +77,4 @@ GTokenTool es una herramienta de automatización para Solana, rápida y segura, 
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

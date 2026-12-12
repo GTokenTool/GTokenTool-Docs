@@ -6,10 +6,6 @@ description: Compre um token da pump.fun com várias carteiras importadas no mes
 
 «Compra em lote com carteiras importadas» permite que várias carteiras comprem juntas, pela rota, na mesma Jito Bundle. A apresentação da página diz: até cerca de **10** carteiras na curva interna da Pump e no PumpSwap, e cerca de **15** na Raydium; a taxa de serviço é de **0.005 SOL por carteira** (0.001 SOL para membros) e, junto com a gorjeta do Jito, sai da **primeira carteira importada**; o slippage é fixo em 100%.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Preparação
 
 1. Uma carteira Solana ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), na rede **Solana Mainnet**.
@@ -80,7 +76,6 @@ Em «03 Gorjeta de aceleração», escolha padrão / rápido / turbo ou um valor
 
 **A:** Segundo a página, a taxa de serviço e a gorjeta fazem parte das transações empacotadas; se o bundle não for on-chain, não há cobrança. Só as transações que realmente entram on-chain pagam a própria taxa de rede.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -94,3 +89,4 @@ Em «03 Gorjeta de aceleração», escolha padrão / rápido / turbo ou um valor
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

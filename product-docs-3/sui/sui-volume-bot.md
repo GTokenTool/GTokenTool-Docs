@@ -8,10 +8,6 @@ Bot volume Sui GTokenTool memakai dompet massal untuk otomatis membeli, menjual,
 
 Biaya layanan **0,02 SUI per transaksi on-chain**, gas jaringan terpisah.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel.
@@ -111,3 +107,4 @@ Kembali ke tab "Bot volume", centang dompet lalu klik "Mulai"; log berjalan dita
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

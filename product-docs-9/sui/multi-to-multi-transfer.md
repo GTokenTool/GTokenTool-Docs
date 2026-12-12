@@ -8,10 +8,6 @@ Der Modus „viele an viele“ im Sui-Verteil-Tool kombiniert **mehrere Sende-Wa
 
 Die Plattformgebühr richtet sich nach der Anzeige auf der Seite, Netzwerk-Gas kommt extra.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Klicke auf „Guthaben abfragen“, prüfe Guthaben der Sende-Wallets und die Zu
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

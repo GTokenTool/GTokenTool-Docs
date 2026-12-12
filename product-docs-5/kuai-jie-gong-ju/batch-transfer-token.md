@@ -6,6 +6,10 @@ description: Envie tokens de um endereço para vários destinatários ao mesmo t
 
 A ferramenta de envio em lote foi feita para quem precisa distribuir tokens em alto volume e com frequência: desenvolvedores e projetos. A interface é direta e dá para ir da importação da lista até a confirmação do envio em menos de um minuto.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Antes de começar
 
 * Conecte a carteira e confirme a rede, com a moeda nativa na carteira para o Gas e a taxa de serviço.
@@ -73,3 +77,4 @@ O GTokenTool é uma ferramenta de automação on-chain eficiente e segura para a
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

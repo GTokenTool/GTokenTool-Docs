@@ -10,8 +10,6 @@ Este artículo explica la instalación desde cero en un navegador de escritorio 
 
 ## Tutorial en vídeo
 
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Preparación
 
 1. Un ordenador con Chrome, Edge, Brave o Firefox.
@@ -143,3 +141,4 @@ El móvil y el ordenador pueden usar el mismo monedero: en el móvil elige «Imp
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

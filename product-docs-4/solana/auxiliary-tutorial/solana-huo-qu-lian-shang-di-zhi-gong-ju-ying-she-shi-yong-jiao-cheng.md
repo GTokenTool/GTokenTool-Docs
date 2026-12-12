@@ -7,10 +7,6 @@ hidden: true
 
 Al emitir, crear pools o bloquear en Solana aparecen varios «tipos de dirección»: dirección de monedero, mint del token, cuenta asociada de token (ATA), pool de liquidez, Market ID y firma de transacción. Entender la relación evita enviar a la cuenta equivocada o buscar el pool incorrecto.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Antes de empezar
 
 1. Abre [Solscan](https://solscan.io) o [Solana Explorer](https://explorer.solana.com).
@@ -73,3 +69,4 @@ Si usas el [asistente local](https://sol.gtokentool.com/zh-CN/walletManagement/w
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

@@ -8,10 +8,6 @@ description: Update Sui token info - change the name, symbol, and logo from the 
 
 The Sui token management page has **Change info** built in: open **Token management**, search for or select a token, then switch to the **Change info** tab to edit the name, symbol, logo, and description without leaving the page. Whether you can edit anything depends on whether the token kept its metadata update authority.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Install Sui Wallet (now called Slush): [Sui Wallet setup guide](sui-wallet-setup-and-usage.md).
@@ -80,3 +76,4 @@ When the transaction succeeds, the page shows a transaction hash. Click it to se
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

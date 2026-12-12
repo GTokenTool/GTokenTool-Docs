@@ -11,10 +11,6 @@ hidden: true
 
 完整步骤（选择代币对、导入钱包、四种模式、费用和运行日志）见 [Jup市值管理机器人教程](jup-volume-bot.md)。本篇只说明如何选到 Bonk。
 
-## 视频演示
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## 准备事项
 
 1. 一台电脑或一部手机，并已安装 Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。
@@ -72,3 +68,4 @@ hidden: true
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

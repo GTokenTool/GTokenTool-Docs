@@ -8,10 +8,6 @@ description: 用多个导入钱包在同一笔 Jito Bundle 里买入 pump.fun �
 
 「导入钱包批量买入」支持多个钱包经路由在同一笔 Jito Bundle 里一起买入。页面介绍写明：Pump 内盘和 PumpSwap 最多约 **10** 个钱包，Raydium 约 **15** 个；服务费 **0.005 SOL/钱包**（会员 0.001 SOL），连同 Jito 小费由**第一个导入钱包**支付；滑点固定 100%。
 
-## 视频教程
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## 准备事项
 
 1. Solana 钱包（[幻影钱包 Phantom 安装教程](../auxiliary-tutorial/phantom-wallet-installation.md)），网络为 **Solana Mainnet**。
@@ -95,3 +91,4 @@ description: 用多个导入钱包在同一笔 Jito Bundle 里买入 pump.fun �
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

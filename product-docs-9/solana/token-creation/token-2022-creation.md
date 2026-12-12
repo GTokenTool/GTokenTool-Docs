@@ -6,11 +6,11 @@ description: Token-2022 mit Transfergebühr anlegen, ohne Code – Satz, Obergre
 
 Token-2022 ist die nächste Generation des Solana-Token-Standards. Anders als ein normaler SPL-Token kann er auf Contract-Ebene eine „Transfergebühr“ tragen: Bei jeder Übertragung wird automatisch ein Teil nach deinem Satz einbehalten und später von der Abhebungsadresse abgehoben – nutzbar für Dividenden, Rückkäufe oder Marketing. GTokenTool macht daraus ein Formular, Code schreibst du keinen.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
 Brauchst du nur einen gewöhnlichen Token ohne Gebühr, nimm [Token auf Solana in einem Klick erstellen](token-creation.md); wie du die Gebühren abhebst, steht unter [Token-2022-Gebühren abheben](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
-
-## Videotutorial
-
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Vorbereitung
 
@@ -153,3 +153,4 @@ Die Adresse kannst du außerdem im Solana-Explorer [https://solscan.io](https://
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

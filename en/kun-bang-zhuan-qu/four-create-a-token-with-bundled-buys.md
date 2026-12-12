@@ -10,10 +10,6 @@ description: Create a Four.meme token and make the first buys from several walle
 
 You never **connect a browser wallet**. You import or generate the wallets in the page, they pay and create, and the private keys only ever sign locally.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Before you start
 
 1. A computer or a phone.
@@ -157,3 +153,4 @@ On success the page shows the **token contract address**. Copy it, or click **Go
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

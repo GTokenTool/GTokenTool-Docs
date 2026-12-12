@@ -8,6 +8,10 @@ description: "Piyasa değeri botu: kendi toplu cüzdanlarınızla hacim üretin,
 
 Piyasa değeri botu, oluşturduğunuz veya içe aktardığınız bir grup cüzdanla kendi tokenınızı alıp satar: işlem hacmi ve holder hareketliliği kiralanmış cüzdanlardan değil, sizin kontrol ettiğiniz cüzdanlardan gelir. Stratejiler arasında alım, satım, hacim üretme ve düşükten alıp yüksekten satma (sandviç saldırısına karşı hacim üretme dahil) yer alır. Tutar aralığı, aralık süresi ve kayma (slippage) ayarlanabilir; her işlem çalıştırma günlüğüne yazılır.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 Bot kendi tarayıcı sekmenizde çalışır, sunucuya yüklenmez. Ağ, sayfanın üst kısmındaki ağ menüsünü takip eder; ana sitenin desteklediği tüm EVM ağlarında kullanılabilir.
 
 ## Önkoşullar
@@ -94,3 +98,4 @@ Bot kendi tarayıcı sekmenizde çalışır, sunucuya yüklenmez. Ağ, sayfanın
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, dilediği zaman ve dilediği gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

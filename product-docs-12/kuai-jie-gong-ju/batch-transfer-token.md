@@ -6,6 +6,10 @@ description: "Verstuur tokens vanaf één adres naar meerdere ontvangers tegelij
 
 De bulkverzendingstool is bedoeld voor ontwikkelaars en projectteams die vaak en veel tokens moeten verdelen. Met een overzichtelijke interface rond je het hele traject — van adressen importeren tot de overdracht bevestigen — binnen een minuut af.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Vereisten
 
 * Verbind je wallet en controleer het netwerk; houd native coin in de wallet voor de gas en de servicekosten.
@@ -73,3 +77,4 @@ GTokenTool is een efficiënte en veilige automatiseringstool voor de Solana-kete
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als algemene informatie. GTokenTool doet geen aanbeveling of garantie met betrekking tot virtuele activa, producten of acties op dit platform. De prijzen van virtuele activa schommelen sterk en het verhandelen ervan brengt grote risico's met zich mee. **Investeer verstandig.**
+

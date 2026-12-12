@@ -6,8 +6,6 @@ description: 'Phantom 지갑 공식 다운로드 및 설치 전 과정.'
 
 ## Phantom 설치 영상
 
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom(한국어로 '환영 지갑'이라고도 함)은 Solana 생태계에서 가장 널리 쓰는 지갑 중 하나로, Solana 블록체인에서 토큰 보관, 전송, 수령, 스테이킹, 거래를 할 수 있게 합니다.
 
 현재 Phantom은 Solana 블록체인에 참여하는 사용자의 첫 선택 지갑이 되었습니다. GTokenTool로 토큰을 발행하려면 먼저 Phantom 지갑을 설치하면 되며, 아래에 설치 튜토리얼을 소개합니다.
@@ -97,3 +95,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">사전 통지 없이 언제든지 전적인 재량으로 본 공지를 수정, 변경 또는 취소할 권리를 보유합니다. 위 정보는 참고용이며 GTokenTool은 본 플랫폼의 어떠한 가상 자산, 제품 또는 프로모션에 대해서도 추천이나 보증을 하지 않습니다. 가상 자산의 가격 변동성은 매우 크며 투자·거래에는 큰 리스크가 따릅니다. 신중하게 투자하세요.</mark>_
+

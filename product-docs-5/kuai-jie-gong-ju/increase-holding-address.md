@@ -6,6 +6,10 @@ description: O ecossistema do projeto segue ativo, o número de holders cresce d
 
 A **ferramenta de aumento de holders em lote do GTokenTool** foi feita para melhorar os dados on-chain do token, ampliando o número de holders por meio de distribuição automatizada. Ela oferece **distribuição com várias carteiras de uma vez, transferências pequenas e aleatórias e acompanhamento da distribuição em tempo real**, o que deixa os dados de holders mais bonitos e aumenta o apelo e a credibilidade do projeto no mercado. É pensada para quem trabalha com dados e arranque de ecossistema: **projetos Web3, times de marketing e operadores de token**, e funciona como um atalho eficiente para ganhar peso on-chain.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Antes de começar
 
 * Conecte a carteira e confirme a rede, com a moeda nativa na carteira para a taxa de serviço e o Gas.
@@ -67,3 +71,4 @@ A taxa é cobrada por lote. Confira, clique em enviar e confirme na carteira.
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

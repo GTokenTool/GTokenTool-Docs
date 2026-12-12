@@ -6,10 +6,6 @@ GTokenTool's TRON token tool issues standard TRC-20 or tax TRC-20 tokens on TRON
 
 The platform fee is a flat **500 TRX**. The energy the deployment needs is rented at market price the moment you click create, so there is nothing to stake up front: a standard token needs about **720,000** energy and a tax token about **950,000**, and the page shows the estimated total at the live rate.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Before you start
 
 1. TronLink, or any browser wallet that injects a TRON provider.
@@ -111,3 +107,4 @@ Energy rental moves with the market. Before you submit, go by the Estimated tota
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

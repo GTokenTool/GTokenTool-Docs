@@ -6,10 +6,6 @@ description: LetsBonk での発行とバンドル購入の流れ。元の動画�
 
 このツールは LetsBonk でトークンを発行し、バンドル購入を行います。操作は PUMP の発行とバンドル購入と同じフォームを使い、[Pump のローンチと購入](https://sol.gtokentool.com/zh-CN/pump/bundle) を開けます。同ページのガイド / FAQ は LetsBonk を区別しており、アドレス上限のガイドには Pump 最大 16 インポートアドレス、LetsBonk **12** とあります。FAQ には Pump **0.02** SOL/アドレス（LetsBonk **0.03**）、VIP 0.001 とあります。フォームの発行エリアには「最大 12 アドレス対応」、各アドレス 0.02 SOL とあります。
 
-## 動画チュートリアル
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## 準備
 
 1. パソコンまたはスマートフォン、および Solana ウォレットのインストール（[Phantom ウォレットのインストール](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
@@ -90,3 +86,4 @@ description: LetsBonk での発行とバンドル購入の流れ。元の動画�
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

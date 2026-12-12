@@ -6,10 +6,6 @@ description: "Aggiornare i dati del token su Sui: nome, simbolo e logo si modifi
 
 La pagina di gestione token di GTokenTool include la funzione "Modifica informazioni": apri "Gestione token", cerca o seleziona il token e passa alla scheda "Modifica informazioni" per cambiare nome, simbolo, logo e descrizione, senza cambiare pagina. Che la modifica sia possibile dipende dal fatto che il token abbia ancora l'autorità sui metadati.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Installa Sui Wallet (oggi si chiama Slush): [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -78,3 +74,4 @@ A transazione riuscita la pagina mostra l'hash: cliccalo per aprire Suiscan e ve
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

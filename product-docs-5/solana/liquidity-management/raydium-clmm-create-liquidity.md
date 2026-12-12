@@ -6,6 +6,10 @@ description: Na página unificada de criação de liquidez, escolha Raydium CLMM
 
 A ferramenta de **criação de pool de liquidez** do GTokenTool reúne a criação de pools de várias plataformas em uma página só: conecte a carteira, escolha o tipo de pool “**CLMM pool estável**”, informe o par de tokens e as quantidades (ou o preço) e assine para subir on-chain. A entrada oficial é a mesma para todos os tipos, [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), e este guia cobre apenas o fluxo **CLMM pool estável**. A taxa de serviço da plataforma é de **0.08 SOL por pool**, cobrada uma vez na criação. On-chain entram ainda a taxa de criação do pool e o aluguel de contas: a taxa oficial gira em torno de **0.15 SOL** e o recomendado é reservar cerca de **0.25 SOL**. Raydium **CLMM** é liquidez concentrada: você fornece liquidez em torno de uma faixa de preço e pode usar pool de moeda única (só com o token alvo).
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 ## Antes de começar
 
 1. Uma carteira Solana ([Instalar carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) conectada à **Solana Mainnet**.
@@ -76,7 +80,6 @@ Depois da criação, salve o **endereço do pool** e a assinatura da transação
 
 **A:** Nele você entra só com o token alvo, dentro de uma faixa de preço, e o outro lado se forma conforme as negociações. Ocupa menos capital, mas depende de o preço ficar dentro da faixa.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -90,3 +93,4 @@ Depois da criação, salve o **endereço do pool** e a assinatura da transação
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

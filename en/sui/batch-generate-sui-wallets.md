@@ -10,10 +10,6 @@ Generating a pile of Sui wallets by hand takes forever, and backing up every mne
 
 Generation happens entirely in your browser. Nothing goes through a server, and there's no fee.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. A computer you trust. Disconnecting from the network before you generate is a good idea.
@@ -74,3 +70,4 @@ Click **Export to Excel** to save the addresses and private keys locally. Back t
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

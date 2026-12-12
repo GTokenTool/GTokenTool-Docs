@@ -6,10 +6,6 @@ description: "Market-Cap-Bot (alte Version): alte Oberfläche und alter Ablauf."
 
 > Dies ist die Anleitung für die alte Version des Market-Cap-Bots. Die neue Version ist live; Oberfläche und Funktionen findest du unter [Market-Cap-Bot](market-cap-robot.md).
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Unterstützte Chains und Swap-DEXs
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +252,4 @@ Der Einsammeln-Button neben dem jeweiligen Token zieht die Token aller Wallets i
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

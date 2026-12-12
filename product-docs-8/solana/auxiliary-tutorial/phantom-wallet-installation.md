@@ -4,10 +4,6 @@ description: "Téléchargement officiel et installation de Phantom, étape par �
 
 # Installer le portefeuille Phantom
 
-## Vidéo d’installation de Phantom
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Surnommé « portefeuille fantôme » en chinois, Phantom est l’un des portefeuilles les plus répandus de l’écosystème Solana : il permet de stocker, envoyer, recevoir, staker et échanger des tokens sur la blockchain Solana.
 
 Phantom est aujourd’hui le portefeuille de référence pour participer à la blockchain Solana. Si vous voulez émettre un token avec GTokenTool, commencez par installer Phantom ; voici comment procéder :
@@ -97,3 +93,4 @@ YouTube : [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTo
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis. Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. Investissez avec prudence.</mark>_
+

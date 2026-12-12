@@ -12,8 +12,6 @@ description: "Officiële website van GTokenTool: https://www.gtokentool.com"
 
 ### Handleiding voor open source op CORE:
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Ga naar de Core-keten om de broncode te verifiëren.
@@ -49,3 +47,4 @@ description: "Officiële website van GTokenTool: https://www.gtokentool.com"
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

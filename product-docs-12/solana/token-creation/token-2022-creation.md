@@ -8,11 +8,11 @@ description: "Maak zonder code een Token-2022-token met overdrachtskosten, met e
 
 Token-2022 is de nieuwe generatie tokenstandaard van Solana. Anders dan bij een gewoon SPL-token stel je op programmaniveau “overdrachtskosten” in: bij elke transfer wordt automatisch een deel van het bedrag ingehouden volgens het tarief dat jij hebt gekozen. Dat bedrag haal je later op met het opneemadres en je kunt het gebruiken voor dividenden, inkoop of marketing. GTokenTool heeft deze instellingen in een invulformulier gezet, dus je hoeft geen code te schrijven.
 
-Wil je alleen een gewoon token zonder kosten, lees dan [Solana-token maken in één klik](token-creation.md). Hoe je de kosten ophaalt, staat in [Solana SPL Token 2022: overdrachtskosten ophalen](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
-
 ## Videotutorial
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+Wil je alleen een gewoon token zonder kosten, lees dan [Solana-token maken in één klik](token-creation.md). Hoe je de kosten ophaalt, staat in [Solana SPL Token 2022: overdrachtskosten ophalen](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
 
 ## Vereisten
 
@@ -155,3 +155,4 @@ Je kunt het adres ook opzoeken in de Solana-block-explorer [https://solscan.io](
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

@@ -6,6 +6,10 @@ description: "Diferencias de mecanismo y consejos para elegir entre los 7 tipos 
 
 Elige una vez en «Seleccionar tipo de token» en la página de creación; el tipo define el mecanismo de transacción y la estructura de comisiones del contrato. Si te equivocas tendrás que desplegar de nuevo, así que contrasta primero la tabla con lo que necesitas.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Tipo | Mecanismo | Adecuado para | Tarifa BSC | Notas |
 | --- | --- | --- | --- | --- |
 | [Token estándar](../evm/start/duo-lian-zhi-chi.md) | Sin impuesto de transacción ni mecanismos extra; contrato limpio | Proyectos que necesitan un contrato genérico y operarlo ellos mismos | 0,05 BNB | Se reconoce como token estándar en monederos, DEX y exploradores |
@@ -45,3 +49,4 @@ Sí. Son dos despliegues independientes, generan dos contratos no relacionados y
 ### P: ¿Cómo combino tipo y cadena?
 
 El tipo sirve en todas las cadenas EVM y el flujo es el mismo. Elige el tipo en esta página y luego la cadena y el acceso en [los tutoriales de emisión por cadena](biao-zhun-dai-bi/README.md).
+

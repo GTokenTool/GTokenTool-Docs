@@ -8,11 +8,11 @@ description: "Token à dividendes « trou noir » : une partie de la taxe de tra
 
 Le token à dividendes « trou noir » prélève des frais sur les achats et les ventes : une partie est envoyée à l’adresse trou noir pour destruction, l’autre récompense les détenteurs qui transfèrent volontairement leurs tokens vers cette adresse. La devise des dividendes et la répartition des taux se choisissent au déploiement ; la devise des dividendes ne peut plus être modifiée ensuite.
 
-Les dividendes dépendent du volume réel de transactions et des destructions volontaires des utilisateurs : ils n’apparaissent pas par magie. Ce type de contrat a une logique complexe et un gas de transaction plus élevé ; il est déconseillé sur les chaînes où le gas coûte cher, comme Ethereum.
-
 ## Tutoriel vidéo
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Les dividendes dépendent du volume réel de transactions et des destructions volontaires des utilisateurs : ils n’apparaissent pas par magie. Ce type de contrat a une logique complexe et un gas de transaction plus élevé ; il est déconseillé sur les chaînes où le gas coûte cher, comme Ethereum.
 
 ## Prérequis
 
@@ -103,3 +103,4 @@ La page affiche l’adresse du contrat ainsi qu’un accès à la « Gestion du 
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

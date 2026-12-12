@@ -12,10 +12,6 @@ Tarik rent massal dan tarik rent "dompet saat ini" adalah **alat yang sama** den
 
 Dalam mode ini Anda bisa mengimpor private key banyak dompet, memindai dan menutup akun idle sekaligus. Biaya layanan tetap **5%** dari jumlah pemulihan. Halaman menjelaskan: setiap alamat memerlukan sekitar **0,00001 GAS**, saldo harus lebih dari **0,001 SOL** untuk memulihkan; **disarankan memakai dompet pembayar**, GAS dibayar dompet pembayar. **USDC tidak akan dipulihkan.**
 
-## Tutorial video
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) untuk menghubungkan dan (opsional) membayar gas.
@@ -104,3 +100,4 @@ Periksa ringkasan (jumlah semua akun, SOL yang bisa diambil, jumlah terpilih, dl
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

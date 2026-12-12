@@ -6,10 +6,6 @@ GTokenTool'un toplu gönderim aracı, **tek bir cüzdandan** birden çok adrese 
 
 Platformun hizmet ücreti **parti başına 30 TRX**'tir; bir parti en fazla **200** adres içerir, ücret adres başına alınmaz. Ağ enerjisi ayrıca hesaplanır. TRX ve herhangi bir TRC-20 token aynı akışla gönderilir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Önkoşullar
 
 1. TronLink ya da TRON nesnesini sayfaya enjekte eden herhangi bir tarayıcı cüzdanı.
@@ -120,3 +116,4 @@ TRC-20 gönderirken toplu gönderim sözleşmesine yalnızca bu partinin toplam 
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine göre değiştirme, düzenleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlıklara yatırım yapmak ve işlem açmak ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

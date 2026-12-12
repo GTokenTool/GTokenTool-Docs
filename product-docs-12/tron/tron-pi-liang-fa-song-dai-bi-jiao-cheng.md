@@ -6,10 +6,6 @@ Met de bulkverzendingsfunctie van GTokenTool stuur je TRX of TRC-20-tokens van *
 
 De servicekosten van het platform zijn **30 TRX per batch**, met maximaal **200** adressen per batch. Je betaalt dus niet per adres; netwerkenergie komt daar bovenop. TRX en elk TRC-20-token doorlopen dezelfde stappen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Vereisten
 
 1. TronLink, of een andere browserextensie die een Tron-object injecteert.
@@ -120,3 +116,4 @@ Bij TRC-20 geef je alleen het totaal van deze batch goedkeuring aan het batchcon
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

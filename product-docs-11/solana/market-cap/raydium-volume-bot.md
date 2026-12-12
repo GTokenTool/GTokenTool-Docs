@@ -6,10 +6,6 @@ description: L'ingresso Raydium apre lo stesso strumento di capitalizzazione, co
 
 L'ingresso Raydium apre lo stesso strumento "Capitalizzazione": cambiano solo la navigazione a sinistra, che mostra Raydium, il pannello a destra con "Questo modulo · Area Raydium" e il DEX predefinito, che è Raydium AMM. Il titolo della pagina resta "Capitalizzazione" e le quattro modalità, l'elenco portafogli e il registro funzionano come dall'ingresso Jup. Coppie, modalità e costi sono descritti in dettaglio nella [guida al bot volume](jup-volume-bot.md).
 
-## Video dimostrativo
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Preparativi
 
 1. Un computer o un telefono con un portafoglio Solana installato ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -76,3 +72,4 @@ Anche nel "Registro esecuzione" i pulsanti sono "Avvia", "Ferma", "Svuota il reg
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -7,10 +7,6 @@ hidden: true
 
 Bot volume Pump.fun adalah sistem bot yang mendukung trading otomatis dan batch di pasar internal pump.fun, bisa membeli dan menjual sesuai harga target yang ditetapkan. Kelola banyak akun, eksekusi transaksi batch secara efisien, kurangi biaya dan waktu transaksi, serta optimalkan penggunaan dana.
 
-## Demo video
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
-
 Dengan alat transaksi batch bot volume Pump.fun, kelola banyak akun dengan mudah, eksekusi transaksi batch secara efisien, kurangi biaya dan waktu, serta optimalkan penggunaan dana.
 
 ## Persiapan
@@ -166,3 +162,4 @@ Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://
 YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
 
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya. Informasi di atas hanya untuk referensi; GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. Berinvestasilah dengan hati-hati.</mark>_
+

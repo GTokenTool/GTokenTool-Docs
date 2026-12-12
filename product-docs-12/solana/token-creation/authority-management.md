@@ -16,10 +16,6 @@ Deze tutorial laat zien hoe je met GTokenTool afstand doet van de drie rechten o
 Tokens die je bij GTokenTool uitgeeft en waarvan je een logo hebt geüpload, hebben deze drie rechten. Tokens van andere platforms hebben er soms maar twee of één. Waar je token ook is gemaakt, met GTokenTool kun je de rechten opgeven.
 {% endhint %}
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Vereisten
 
 1. Een Solana-wallet met het betreffende recht op dit token. Alleen de wallet die het recht nu heeft, kan het opgeven met een handtekening.
@@ -101,3 +97,4 @@ Je moet minstens één recht aanzetten voordat de bevestigingsknop klikbaar word
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

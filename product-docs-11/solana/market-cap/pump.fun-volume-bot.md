@@ -7,9 +7,6 @@ hidden: true
 
 Il bot di capitalizzazione per Pump.fun è un sistema che opera in automatico, anche in blocco, sui token della curva interna di pump.fun e compra o vende al prezzo obiettivo che imposti. Gestisce più account, esegue le operazioni in blocco con efficienza, riduce tempi e costi e ottimizza l'uso del capitale.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
 Video tutorial
 {% endembed %}
 
@@ -168,3 +165,4 @@ Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://
 YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
 
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso. Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. Investi con prudenza.</mark>_
+

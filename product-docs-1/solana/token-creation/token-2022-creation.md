@@ -6,11 +6,13 @@ description: '코드 없이 이체 수수료가 있는 Token-2022 토큰 생성.
 
 Token-2022는 Solana의 차세대 토큰 표준입니다. 일반 SPL 토큰과 달리 컨트랙트 수준에서 '이체 수수료'를 설정할 수 있습니다. 토큰을 이체할 때마다 설정한 요율만큼 수수료가 자동 차감되고 이후 인출 주소가 인출해 프로젝트 배당, 바이백, 마케팅 등에 사용할 수 있습니다. GTokenTool은 이 구성을 시각적 양식으로 만들었으며 코드를 작성할 필요가 없습니다.
 
+## 동영상 튜토리얼
+
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
 수수료 없는 일반 토큰만 필요하면 [Solana 원클릭 발행 튜토리얼](token-creation.md), 수수료 인출 방법은 [Solana SPL Token-2022 세금 인출 튜토리얼](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md)을 참고하세요.
 
 ## 영상 튜토리얼
-
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## 준비 사항
 
@@ -153,3 +155,4 @@ Solana 블록 탐색기 [https://solscan.io](https://solscan.io)에서 주소를
 > GTokenTool은 사전 통지 없이 언제든지 전적인 재량으로 본 공지를 수정, 변경 또는 취소할 권리를 보유합니다.
 >
 > 위 정보는 참고용이며, GTokenTool은 본 플랫폼의 어떠한 가상 자산, 제품 또는 프로모션에 대해서도 추천이나 보증을 하지 않습니다. 가상 자산의 가격 변동성은 매우 크며, 가상 자산 투자·거래에는 큰 리스크가 따릅니다. **신중하게 투자하세요.**
+

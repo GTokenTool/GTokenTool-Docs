@@ -5,10 +5,6 @@ icon: coins
 
 # Solana holding temettü tokeni oluşturma
 
-### Video eğitim
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Solana holding temettü tokeni oluşturma
 
 No need to write code to easily create Solana tokens that meet the Dividend Token standard. Customize marketing fee to meet the needs of more diverse projects and enjoy a more flexible market strategy customization.
@@ -161,3 +157,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **Risk bildirimi**
 >
 > Bilgiler yalnızca referans içindir. GTokenTool hiçbir varlığı önermez veya garanti etmez. Fiyatlar oynaktır — dikkatli yatırım yapın.
+

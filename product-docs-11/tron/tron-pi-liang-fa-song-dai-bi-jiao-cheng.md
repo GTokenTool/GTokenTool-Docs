@@ -4,10 +4,6 @@ Lo strumento di invio in blocco di GTokenTool manda TRX o token TRC-20 da **un p
 
 La commissione di servizio è di **30 TRX per lotto**, ogni lotto arriva a **200** indirizzi e non si paga per indirizzo; l'energia di rete è a parte. TRX e qualsiasi token TRC-20 seguono lo stesso flusso.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Preparativi
 
 1. TronLink, o un qualsiasi portafoglio browser che inietti l'oggetto di TRON.
@@ -118,3 +114,4 @@ Inviando TRC-20 autorizzi il contratto del batch solo per il totale di quel lott
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

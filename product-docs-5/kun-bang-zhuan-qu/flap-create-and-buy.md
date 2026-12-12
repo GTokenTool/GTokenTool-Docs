@@ -11,10 +11,6 @@ A **área Flap (borboleta) do GTokenTool** monta “criar o token na Flap” e �
 
 O fluxo inteiro **não precisa de carteira do navegador**: pagamento e criação saem das carteiras importadas ou geradas na página, e a chave privada só assina localmente.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Antes de começar
 
 1. Um computador ou um celular.
@@ -170,3 +166,4 @@ Ao clicar em **Confirmar criação**, a página assina localmente e envia: taxa 
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

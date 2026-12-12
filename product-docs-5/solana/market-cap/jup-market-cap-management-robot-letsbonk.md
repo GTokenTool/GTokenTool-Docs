@@ -11,8 +11,6 @@ O passo a passo completo (escolher o par, importar carteiras, os quatro modos, t
 
 ## Demonstração em vídeo
 
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Antes de começar
 
 1. Um computador ou celular com uma carteira Solana instalada ([Instalar carteira Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -57,7 +55,6 @@ Depois de conferir os parâmetros, clique em “Iniciar” no “log de execuç�
 
 **A:** Não existe um conjunto de parâmetros próprio. Os quatro modos, a lista de carteiras, o log e as taxas são iguais aos das outras opções de DEX; veja [Bot de volume](jup-volume-bot.md).
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -71,3 +68,4 @@ Depois de conferir os parâmetros, clique em “Iniciar” no “log de execuç�
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

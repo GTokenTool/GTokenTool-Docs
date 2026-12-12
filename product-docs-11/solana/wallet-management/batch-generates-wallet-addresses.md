@@ -8,10 +8,6 @@ Lo strumento **Genera portafogli** di GTokenTool crea più indirizzi Solana con 
 
 La commissione di servizio è **zero**. Tutto avviene in locale: la piattaforma non ha modo di leggere la frase di recupero né le chiavi private.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Preparativi
 
 1. Bastano un computer o il browser di un telefono: lo strumento **non richiede di collegare un portafoglio**.
@@ -77,3 +73,4 @@ Chiavi private e generazione restano nel browser: la piattaforma non le conserva
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

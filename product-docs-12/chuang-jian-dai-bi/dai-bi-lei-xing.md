@@ -6,6 +6,10 @@ description: "De 7 tokentypes van GTokenTool vergeleken: mechanisme, geschikte p
 
 Je kiest het type één keer in «Tokentype kiezen» op de aanmaakpagina; het type bepaalt hoe het contract transacties afhandelt en hoe de kosten zijn opgebouwd. Kies je verkeerd, dan moet je opnieuw deployen. Loop daarom eerst de tabel hieronder langs.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Type | Mechanisme | Geschikt voor | BSC-kosten | Let op |
 | --- | --- | --- | --- | --- |
 | [Standaardtoken](../evm/start/duo-lian-zhi-chi.md) | Geen transactiekosten, geen extra mechanismen; een schoon contract | Projecten die een universeel contract willen en alles zelf regelen | 0.05 BNB | Wallets, DEX'en en block explorers herkennen het als standaardtoken |
@@ -45,3 +49,4 @@ Ja. Dat zijn twee losse deployments met twee onafhankelijke contracten, en per d
 ### Q: Hoe combineer ik type en keten?
 
 De types werken op elke EVM-keten en de flow is overal gelijk. Kies eerst je type op deze pagina en daarna je keten en ingang in [de handleidingen voor token maken per keten](biao-zhun-dai-bi/README.md).
+

@@ -8,10 +8,6 @@ description: "Enchaînez de petits ordres d’achat sur un token pump.fun avec d
 
 Le « micro wash trading » passe en boucle de petits ordres d’achat sur le token choisi, depuis vos portefeuilles importés. Vous définissez la fourchette de montant par achat, l’intervalle d’exécution, l’ordre des portefeuilles et, si besoin, un nombre de cycles maximum. L’apparition en page d’accueil de Pump dépend des règles de la plateforme : l’outil ne garantit aucune visibilité. Gardez la page ouverte pendant toute la durée d’exécution.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), sur le réseau **Solana Mainnet**.
@@ -103,3 +99,4 @@ Le « Journal d’exécution » affiche 0 tant que rien ne tourne. Le tableau vi
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

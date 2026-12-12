@@ -6,6 +6,10 @@ description: "Na página unificada de criação de liquidez, escolha Raydium CPM
 
 A ferramenta de **criação de pool de liquidez** do GTokenTool reúne a criação de pools de várias plataformas em uma página só: conecte a carteira, escolha o tipo de pool “**CPMM**”, informe o par de tokens e as quantidades (ou o preço) e assine para subir on-chain. A entrada oficial é a mesma para todos os tipos, [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), e este guia cobre apenas o fluxo **CPMM**. A taxa de serviço da plataforma é de **0.08 SOL por pool**, cobrada uma vez na criação. On-chain entram ainda a taxa de criação do pool da DEX e o aluguel de contas: algo como **0.26–0.28 SOL** de custo on-chain (mais a tarifa de rede), conforme a página. Raydium **CPMM** é o produto de multiplicação constante, o pool padrão mais novo. A própria página explica: ao criar um CPMM novo, a Raydium cobra algo na ordem de **0.2 SOL** (contas on-chain, GAS etc.; vale o que estiver na tela).
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## Antes de começar
 
 1. Uma carteira Solana ([Instalar carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) conectada à **Solana Mainnet**.
@@ -72,7 +76,6 @@ Depois da criação, salve o **endereço do pool** e a assinatura da transação
 
 **A:** Não. Você recebe LP ou o NFT da posição e depois pode remover a liquidez. Só a queima do LP ou o uso de uma ferramenta de bloqueio impede o resgate.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -86,3 +89,4 @@ Depois da criação, salve o **endereço do pool** e a assinatura da transação
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -6,6 +6,10 @@ description: Le differenze tra i 7 tipi di token di GTokenTool (standard, divide
 
 Scegli il tipo una volta sola, in "Scegli il tipo di token" nella pagina di creazione: da lì dipendono il meccanismo di scambio e la struttura delle commissioni del contratto. Se scegli quello sbagliato devi rifare il deploy, quindi controlla prima la tabella qui sotto.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Tipo | Come funziona | A chi serve | Costo su BSC | Da sapere |
 | --- | --- | --- | --- | --- |
 | [Token standard](../evm/start/duo-lian-zhi-chi.md) | Nessuna imposta sulle transazioni e nessun meccanismo extra: contratto pulito | Progetti che vogliono un contratto generico e gestirsi l'operatività da soli | 0.05 BNB | Portafogli, DEX e block explorer lo trattano come token standard |
@@ -45,3 +49,4 @@ Sì: sono due deploy separati, ottieni due contratti indipendenti e ognuno paga 
 ### D: Come combino tipo e chain?
 
 I tipi valgono su tutte le chain EVM e la procedura è la stessa. Prima scegli il tipo qui, poi passa a [Creare un token su ogni chain](biao-zhun-dai-bi/README.md) per scegliere chain e punto di ingresso.
+

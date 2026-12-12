@@ -6,10 +6,6 @@ description: Guida alla vendita su LetsBonk con un clic; la pagina di prodotto �
 
 Questo strumento serve a vendere su LetsBonk con un clic. Apri [Vendita in blocco da più portafogli](https://sol.gtokentool.com/zh-CN/pump/pumpSell): con il modulo vuoto il titolo è "Vendita in blocco da più portafogli". I passaggi completi sono gli stessi di "Vendere su Pump con un clic"; questa pagina mantiene il video originale.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Preparativi
 
 1. Un computer o uno smartphone con un portafoglio Solana installato ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -78,3 +74,4 @@ Le note sui costi nel modulo dicono: commissione di servizio 0.005 SOL per porta
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -6,6 +6,10 @@ description: "Token dividen NFT + dividen LP: pajak transaksi dibagikan ke pemeg
 
 Token dividen NFT + dividen LP membagikan biaya beli dan jual kepada dua kelompok sekaligus: alamat yang memegang koleksi NFT tertentu, dan LP yang pernah menambah likuiditas ke pool. Jenis ini cocok untuk proyek yang sudah punya komunitas NFT dan ingin mengikat NFT dengan token.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/QK8DcUxqw9k" %}
+
 Kontrak NFT harus berupa koleksi terbitan platform yang tidak bisa dibakar; memakai ERC-721 lain bisa membuat kartu terlewat saat pemindaian atau dividen gagal dikirim.
 
 ## Persiapan
@@ -91,3 +95,4 @@ Halaman menampilkan alamat kontrak dan pintu masuk "Manajemen token". Agar token
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

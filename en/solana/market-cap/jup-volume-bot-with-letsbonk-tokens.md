@@ -11,10 +11,6 @@ If the token you want to trade sits on Bonk, you still use the same **Volume** p
 
 For the full walkthrough (picking the token pair, importing wallets, the four modes, fees, and the run log), see [Volume bot tutorial](jup-volume-bot.md). This guide only covers how to select Bonk.
 
-## Video demo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Before you start
 
 1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -72,3 +68,4 @@ Check your parameters, then click **Start** in **Run log** and keep the page ope
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

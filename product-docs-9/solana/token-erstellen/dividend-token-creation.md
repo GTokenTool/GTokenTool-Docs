@@ -5,10 +5,6 @@ icon: coins
 
 # Solana Holding-Dividenden-Token erstellen
 
-### Video-Tutorial
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Solana Holding-Dividenden-Token erstellen
 
 No need to write code to easily create Solana tokens that meet the Dividend Token standard. Customize marketing fee to meet the needs of more diverse projects and enjoy a more flexible market strategy customization.
@@ -161,3 +157,4 @@ You can check token information in SOL Blockchain Explorer ([https://solscan.io]
 > **Risikohinweis**
 >
 > Die Informationen dienen nur als Referenz. GTokenTool empfiehlt oder garantiert keine Assets. Kurse sind volatil — investieren Sie vorsichtig.
+

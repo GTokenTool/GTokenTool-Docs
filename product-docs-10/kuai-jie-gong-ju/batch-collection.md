@@ -6,6 +6,10 @@ description: "Birden fazla cüzdandaki BNB veya BEP20 tokenını tek tıkla beli
 
 **GTokenTool**’un **toplu toplama aracı**, birden fazla cüzdandaki varlığı tek tıkla hızlıca bir araya getirmek için tasarlanmış güçlü bir fon birleştirme aracıdır. **Belirli bir varlığa odaklı toplama, birden fazla adresin özel anahtarını içe aktarma ve tam otomatik çalışma** özelliklerini sunar; dağınık varlıkları anında tek yerde toplar. Fon yönetimini basitleştirmesi, birleştirme verimliliğini ciddi ölçüde artırması ve kullanım eşiğinin çok düşük olması en büyük avantajıdır. Çok sayıda küçük hesapla çalışan **Web3 yatırımcıları, airdrop uzmanları ve varlık yönetimi ekipleri** için idealdir; cüzdan matrisini düzenlemek ve fonları verimli şekilde geri toplamak isteyenler için vazgeçilmez bir araçtır.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Önkoşullar
 
 * Toplanacak kaynak cüzdanların özel anahtarlarını hazırlayın, her satıra bir tane.
@@ -65,3 +69,4 @@ Hedef adresi ve cüzdan sayısını kontrol edip «Toplamayı başlat»a tıklay
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, dilediği zaman ve dilediği gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

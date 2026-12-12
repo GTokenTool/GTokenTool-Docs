@@ -6,6 +6,10 @@ description: "Perbedaan mekanisme 7 jenis token GTokenTool dan saran memilihnya:
 
 Pilih sekali di bagian "Pilih jenis token" pada halaman pembuatan; jenis menentukan mekanisme transaksi dan struktur biaya kontrak. Salah memilih jenis berarti harus deploy ulang, jadi cocokkan dulu kebutuhan Anda dengan tabel berikut.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Jenis | Mekanisme | Cocok untuk | Biaya BSC | Catatan |
 | --- | --- | --- | --- | --- |
 | [Token standar](../evm/start/duo-lian-zhi-chi.md) | Tanpa pajak transaksi, tanpa mekanisme tambahan, kontrak bersih | Proyek yang butuh kontrak umum dan akan mengoperasikannya sendiri | 0,05 BNB | Dikenali sebagai token standar oleh dompet, DEX, dan block explorer |
@@ -45,3 +49,4 @@ Bisa. Keduanya deploy terpisah, menghasilkan dua kontrak yang tidak saling terka
 ### Q: Bagaimana menggabungkan jenis dan chain?
 
 Jenis berlaku di semua chain EVM dan alurnya sama. Pilih jenis di halaman ini, lalu pilih chain dan pintu masuk di [tutorial penerbitan per chain](biao-zhun-dai-bi/README.md).
+

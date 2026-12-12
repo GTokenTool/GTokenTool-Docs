@@ -6,8 +6,6 @@ description: Descarga e instalación oficial de Phantom
 
 ## Vídeo de instalación
 
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom (conocido como el monedero «fantasma») es uno de los monederos más comunes del ecosistema Solana; permite guardar, enviar, recibir, hacer staking y operar tokens en la cadena de Solana.
 
 Hoy es la opción habitual para participar en Solana. Si quieres emitir tokens con GTokenTool, instala antes Phantom; abajo se explica el proceso.
@@ -96,3 +94,4 @@ Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://
 YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
 
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;"> se reserva el derecho de modificar, cambiar o cancelar este anuncio sin previo aviso. La información es solo orientativa; no recomienda ni garantiza ningún activo virtual, producto o promoción. Los activos virtuales son muy volátiles; invierte con prudencia.</mark>_
+

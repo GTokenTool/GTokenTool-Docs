@@ -12,8 +12,6 @@ description: "Site officiel de G TOKEN : https://www.gtokentool.com"
 
 ### Tutoriel open source sur CORE :
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### Rendez-vous sur la chaîne Core pour vérifier et publier votre code source.
@@ -49,3 +47,4 @@ description: "Site officiel de G TOKEN : https://www.gtokentool.com"
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

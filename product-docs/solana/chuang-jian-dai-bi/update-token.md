@@ -19,10 +19,6 @@ Page "Solana 更改代幣資訊教學" — id: HncNlT6h2xa7GJiORhby, path: /sola
 
 能否修改取決於更新許可權（Update Authority）：只有建立代幣時沒有放棄更新許可權，並且當前連線的錢包持有該許可權，才能修改。許可權一旦放棄，資訊就不能再改。
 
-### 影片教程
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ### 準備事項
 
 1. 持有該代幣更新許可權的 Solana 錢包。
@@ -121,3 +117,4 @@ Page "Solana 更改代幣資訊教學" — id: HncNlT6h2xa7GJiORhby, path: /sola
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
 
 \</cursor\_untrusted\_data\_1337>
+

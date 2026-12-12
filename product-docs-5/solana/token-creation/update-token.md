@@ -8,10 +8,6 @@ Esta página mostra como alterar as informações que aparecem on-chain (os meta
 
 Se dá ou não para alterar depende da autoridade de atualização (Update Authority): só consegue quem não renunciou a ela na criação e cuja carteira conectada ainda a detém. Uma vez renunciada, as informações não mudam mais.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Preparação
 
 1. Uma carteira Solana que detenha a autoridade de atualização do token.
@@ -108,3 +104,4 @@ Você pode olhar as informações do token na carteira ou buscar o endereço del
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

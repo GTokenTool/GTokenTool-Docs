@@ -6,10 +6,6 @@ description: 市值機器人（老版）：舊版介面與流程
 
 > 這是市值機器人老版教程。新版已上線，介面和功能見 [市值機器人](market-cap-robot.md)。
 
-## 市值機器人影片教程
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## 市值機器人支援以下鏈及Swap
 
 * ETH: Uniswap V2、Uniswap V3
@@ -256,3 +252,4 @@ description: 市值機器人（老版）：舊版介面與流程
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

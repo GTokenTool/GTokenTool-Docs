@@ -10,10 +10,6 @@ GTokenTool's batch transfer tool sends SOL or SPL tokens from **one wallet** to 
 
 The service fee is **0.004 SOL per transaction**. One SOL transaction carries up to **19** addresses and one SPL token transaction up to **8**; past that, the tool splits the work into several transactions, so you sign more than once.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Before you start
 
 1. A Solana wallet ([install Phantom](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -110,3 +106,4 @@ Private keys stay in the front end and signing happens there too; the platform n
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

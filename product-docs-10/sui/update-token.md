@@ -8,10 +8,6 @@ description: "Sui ağında token bilgilerini güncelleme: token yönetimi sayfas
 
 GTokenTool’un Sui token yönetimi sayfasında **Bilgileri değiştir** işlevi hazır gelir: **Token yönetimi** bölümünü açın, tokenı arayın veya seçin ve **Bilgileri değiştir** sekmesine geçin; ad, sembol, logo ve açıklamayı başka bir sayfaya gitmeden düzenleyebilirsiniz. Değişiklik yapılıp yapılamayacağı, tokenın meta veri değiştirme yetkisinin elinizde olup olmamasına bağlıdır.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Sui Wallet cüzdanını kurun (yeni adı Slush): [Sui Wallet cüzdanı kurulum ve kullanım rehberi](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -80,3 +76,4 @@ Sayfanın üstündeki **Bilgileri değiştir** sekmesine tıklayın. Tokenın **
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

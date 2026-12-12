@@ -10,10 +10,6 @@ Deze tutorial laat zien hoe je de on-chain informatie (metadata) van een al uitg
 
 Of het kan, hangt af van het updaterecht (update authority): alleen als je bij het aanmaken geen afstand hebt gedaan van het updaterecht én de wallet waarmee je nu verbonden bent dat recht heeft, kun je iets wijzigen. Zodra het recht is opgegeven, blijft de info zoals die is.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Vereisten
 
 1. Een Solana-wallet met het updaterecht op dit token.
@@ -110,3 +106,4 @@ Je kunt de tokeninfo in je wallet bekijken of het tokenadres opzoeken in de [Sol
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

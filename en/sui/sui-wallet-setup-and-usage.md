@@ -8,10 +8,6 @@ Sui Wallet is the official Sui wallet, now renamed **Slush**. It comes as a brow
 
 This guide walks through setup with the official extension and the mobile app. If you were thinking of using another extension wallet, note that Suiet shut down in November 2026 and is no longer recommended.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Chrome or another Chromium-based browser, or Google Play on an Android device.
@@ -112,3 +108,4 @@ The official wallet is now branded **Slush** (formerly Sui Wallet):
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

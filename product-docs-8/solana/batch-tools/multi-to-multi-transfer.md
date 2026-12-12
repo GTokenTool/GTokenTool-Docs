@@ -10,10 +10,6 @@ Le transfert plusieurs vers plusieurs de GTokenTool sert aux transferts ciblés 
 
 Les frais de service de la plateforme sont de **0.001 SOL / paire**, payés par **le portefeuille émetteur de la paire** (frais de réseau en sus).
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([Guide d'installation du portefeuille Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), pour connecter la page si elle le demande.
@@ -104,3 +100,4 @@ La clé privée sert uniquement à signer en local ; la plateforme ne la collect
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

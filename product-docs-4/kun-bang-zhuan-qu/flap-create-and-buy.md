@@ -11,10 +11,6 @@ La **zona Flap (mariposa) de GTokenTool** agrupa «crear un token en Flap» y «
 
 En todo el proceso **no hace falta conectar un monedero del navegador**: el pago y la creación los hacen los monederos que importas o generas en la página, y las claves privadas solo se firman en local.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/_ojrVjQIZ9g" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un móvil.
@@ -170,3 +166,4 @@ Al pulsar **Confirmar creación**, la página firma en local y envía en un bund
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

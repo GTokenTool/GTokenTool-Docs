@@ -8,11 +8,11 @@ description: Create a Token-2022 token that charges a fee on transfers, with a c
 
 Token-2022 is Solana's newer token standard. Unlike a standard SPL token, it can charge a transfer fee at the contract level: every transfer deducts a fee at the rate you set, and a withdrawal address collects those fees later for dividends, buybacks, marketing, and other uses. GTokenTool puts all of this into a form, so there's no code to write.
 
-If you only need a plain token without fees, see [Create a Solana token](create-a-solana-token-vanity-address-supported.md). To collect the fees, see [Withdraw SPL Token-2022 fees](how-to-withdraw-spl-token-2022-transfer-fees.md).
-
 ## Video tutorial
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+If you only need a plain token without fees, see [Create a Solana token](create-a-solana-token-vanity-address-supported.md). To collect the fees, see [Withdraw SPL Token-2022 fees](how-to-withdraw-spl-token-2022-transfer-fees.md).
 
 ## Before you start
 
@@ -155,3 +155,4 @@ You can also search the address on the Solana explorer [https://solscan.io](http
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

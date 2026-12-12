@@ -6,10 +6,6 @@ description: Vào cùng một bộ công cụ quản lý vốn hóa từ lối R
 
 Lối vào Raydium mở đúng bộ công cụ “Quản lý vốn hóa”, chỉ khác là thanh điều hướng bên trái là Raydium, cột bên phải ghi “Mô-đun này · Khu Raydium”, DEX mặc định là Raydium AMM. Tiêu đề trang vẫn là “Quản lý vốn hóa”, bốn chế độ, danh sách ví và nhật ký chạy giống hệt lối Jup. Chi tiết đầy đủ về cặp token, chế độ và phí xem tại [Bot vốn hóa](jup-volume-bot.md).
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Chuẩn bị
 
 1. Một máy tính hoặc điện thoại đã cài ví Solana ([Hướng dẫn cài ví Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -76,3 +72,4 @@ Các nút trong “Nhật ký chạy”cũng là “Bắt đầu”“Dừng”�
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

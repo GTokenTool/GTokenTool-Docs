@@ -8,10 +8,6 @@ A Sui Wallet é a carteira oficial da Sui e hoje se chama **Slush**; existe como
 
 Este guia mostra a instalação tanto da extensão oficial quanto do app. Se você pensa em outra carteira de extensão, saiba que a Suiet encerrou as atividades em novembro de 2026 e não é mais recomendada.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Use o Chrome ou um navegador baseado em Chromium, ou o Google Play em um aparelho Android.
@@ -112,3 +108,4 @@ A carteira oficial passou a se chamar **Slush** (antes Sui Wallet):
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

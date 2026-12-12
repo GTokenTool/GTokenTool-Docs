@@ -6,10 +6,6 @@ description: "Pump.fun-Positionen mit mehreren Wallets im selben Block gebündel
 
 „Mehrere Wallets im Batch verkaufen“ fasst Verkaufsaufträge von bis zu etwa 34 Adressen zu einer gebündelten Ausführung zusammen, damit möglichst viele Verkäufe in einem Block landen. Die Seite zeigt eine Servicegebühr von **0,005 SOL pro Wallet** (Mitglieder 0,001 SOL). Wer das Jito- bzw. Bribe-Trinkgeld zahlt, beschreiben die Gebührenhinweise im Formular und die Einleitung bzw. der Leitfaden am Seitenanfang nicht ganz einheitlich – maßgeblich ist, was die Seite vor dem Absenden anzeigt (siehe Schritte und FAQ unten).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Vorbereitung
 
 1. Rechner oder Smartphone mit installierter Solana-Wallet ([Phantom Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -95,3 +91,4 @@ Einleitung und Leitfaden am Seitenanfang nennen in der Zeile „Wer trägt die G
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

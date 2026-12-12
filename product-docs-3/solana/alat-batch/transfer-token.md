@@ -11,10 +11,6 @@ Alat transfer batch GTokenTool mengirim SOL atau token SPL dari **satu dompet** 
 
 Biaya platform **0.004 SOL per transaksi**. SOL maksimal **19** alamat/tx; SPL maksimal **8**. Daftar panjang dipecah menjadi beberapa transaksi dan perlu beberapa tanda tangan.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Panduan instalasi dompet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -111,3 +107,4 @@ Private key dan tanda tangan diproses di browser; platform tidak menyimpan priva
 > GTokenTool dapat mengubah atau membatalkan pemberitahuan ini kapan saja tanpa pemberitahuan sebelumnya.
 >
 > Informasi hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promo apa pun. Harga sangat volatil dan risikonya besar. **Berinvestasi dengan hati-hati.**
+

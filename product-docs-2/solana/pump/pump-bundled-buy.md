@@ -6,10 +6,6 @@ description: Dùng nhiều ví nhập để mua token pump.fun trong cùng một
 
 “Nhập ví mua hàng loạt”cho phép nhiều ví cùng mua qua router trong một Jito Bundle. Phần giới thiệu trên trang ghi rõ: Pump bonding curve và PumpSwap tối đa khoảng **10** ví, Raydium khoảng **15** ví; phí dịch vụ **0.005 SOL/ví** (hội viên 0.001 SOL), cùng tip Jito do **ví nhập đầu tiên** trả; trượt giá cố định 100%.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Chuẩn bị
 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), mạng là **Solana Mainnet**.
@@ -93,3 +89,4 @@ Trong “03 Tip tăng tốc”, chọn mặc định / nhanh / cực nhanh hoặ
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

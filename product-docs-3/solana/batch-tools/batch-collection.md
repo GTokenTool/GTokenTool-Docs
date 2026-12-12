@@ -8,10 +8,6 @@ Alat kumpulkan aset massal GTokenTool dipakai untuk memindahkan SOL atau token S
 
 Biaya layanan platform **0,0005 SOL / alamat** (dihitung dari alamat yang benar-benar dikumpulkan). Menurut penjelasan halaman, sekitar **8** dompet SOL atau **5** dompet token dapat dikemas per transaksi; jumlah pasti mengikuti petunjuk halaman sebelum dikirim.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) untuk menghubungkan halaman dan memeriksa hasil.
@@ -107,3 +103,4 @@ Pastikan alamat penerima benar sebelum eksekusi. Private key hanya dipakai di fr
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

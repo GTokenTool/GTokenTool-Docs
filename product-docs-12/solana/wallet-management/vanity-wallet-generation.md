@@ -10,10 +10,6 @@ De tool **vanity-adressen genereren** van GTokenTool zoekt lokaal naar Solana-ad
 
 Er zijn **geen** servicekosten. De tekenset is Base58 (58 tekens) en bevat **geen** `0`, `O`, `I` of `l`.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Vereisten
 
 1. Een computer (bij voorkeur een desktopbrowser; meer threads kosten meer rekenkracht).
@@ -92,3 +88,4 @@ Een privésleutel geeft volledige controle over je tegoed. Bewaar hem offline en
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

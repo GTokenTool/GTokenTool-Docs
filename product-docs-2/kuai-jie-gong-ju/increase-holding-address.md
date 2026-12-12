@@ -6,6 +6,10 @@ description: "Hệ sinh thái dự án tiếp tục phát triển, số địa c
 
 **Công cụ tăng địa chỉ nắm giữ hàng loạt của GTokenTool** được thiết kế để cải thiện dữ liệu on-chain của token, tăng số người nắm giữ bằng phân phối tự động. Công cụ hỗ trợ **phân phối nhiều ví một lần, chuyển khoản nhỏ ngẫu nhiên, theo dõi tiến độ phân phối theo thời gian thực**. Ưu điểm là nhanh chóng làm đẹp dữ liệu người nắm giữ, tăng sức hút và độ tin cậy của dự án. Đặc biệt phù hợp **dự án Web3, đội marketing và người vận hành token** cần vận hành dữ liệu, khởi động nguội hệ sinh thái.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Chuẩn bị
 
 * Kết nối ví và xác nhận mạng; trong ví có coin gốc trả phí dịch vụ và Gas.
@@ -53,3 +57,4 @@ Phí dịch vụ thu theo lô; kiểm tra rồi nhấp gửi, xác nhận trong 
 ### Q: Có tiêu token không?
 
 **A:** Có; mỗi địa chỉ nhận một lượng token nhỏ.
+

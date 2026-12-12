@@ -8,10 +8,6 @@ Diese Anleitung zeigt, wie du die on-chain sichtbaren Angaben (Metadaten) eines 
 
 Ob du ändern kannst, hängt am Update-Recht (Update Authority): Nur wenn du beim Erstellen nicht darauf verzichtet hast und das aktuell verbundene Wallet dieses Recht hält, sind Änderungen möglich. Ist das Recht einmal aufgegeben, bleiben die Angaben fix.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Vorbereitung
 
 1. Ein Solana-Wallet, das das Update-Recht des Tokens hält.
@@ -108,3 +104,4 @@ Schau im Wallet nach den Token-Angaben oder suche die Token-Adresse im [Solana-E
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

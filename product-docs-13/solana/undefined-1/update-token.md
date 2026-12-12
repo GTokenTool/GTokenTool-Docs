@@ -5,10 +5,6 @@ icon: arrows-rotate
 
 # Solana टोकन मेटाडेटा अपडेट करें
 
-### वीडियो ट्यूटोरियल
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Solana टोकन मेटाडेटा अपडेट करें
 
 The **GTokenTool** platform's **Solana Update Token** utility allows project managers to modify token metadata with zero coding. It enables instant updates to names, symbols, and logos, ensuring branding remains dynamic. With high execution speed and professional security, it provides a cost-effective way to refine project identity. This is the ideal solution for developers seeking full control and flexibility over their established SPL tokens on the Solana network.
@@ -129,3 +125,4 @@ We can view token information in the wallet or through the [Solana browser](http
 > **जोखिम अस्वीकरण**
 >
 > जानकारी केवल संदर्भ के लिए है। GTokenTool किसी संपत्ति की सिफारिश या गारंटी नहीं करता। कीमतें अस्थिर हैं — सावधानी से निवेश करें।
+

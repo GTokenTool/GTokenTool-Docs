@@ -8,10 +8,6 @@ MetaMask, Chrome, Edge, Brave ve Firefox ile çalışan bir tarayıcı eklentisi
 
 Bu rehberde kurulumu masaüstü tarayıcıda baştan sona yapıyor, ardından **BNB Chain** ağını ekliyoruz. Mobil uygulamayla ilgili notlar sayfanın sonunda.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Önkoşullar
 
 1. Chrome, Edge, Brave veya Firefox kurulu bir bilgisayar.
@@ -143,3 +139,4 @@ Telefon ve bilgisayar aynı cüzdanı kullanabilir: telefonda «Cüzdanı içe a
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

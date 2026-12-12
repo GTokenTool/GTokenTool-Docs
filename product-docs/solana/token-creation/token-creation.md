@@ -6,11 +6,11 @@ description: 無需編寫程式碼，在 Solana 上一鍵建立 SPL 代幣，支
 
 GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化表單：填寫名稱、簡稱、精度、供應量並上傳 Logo，確認後即可在 Solana 上發行代幣，不需要編寫程式碼。工具還支援生成“靚號”合約地址，並可在建立時選擇是否放棄更新、凍結、增發許可權。
 
+## 影片教學
+
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
 本篇介紹標準 SPL 代幣。如需帶轉賬手續費的代幣，請看 [Solana SPL Token 2022手續費代幣建立教程](token-2022-creation.md)。
-
-## 影片教程
-
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
 
 ## 準備事項
 
@@ -184,3 +184,4 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

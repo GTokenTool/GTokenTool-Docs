@@ -8,10 +8,6 @@ La **zona Four de GTokenTool** agrupa «crear un token de Four.meme» y «la pri
 
 En todo el proceso **no hace falta conectar un monedero del navegador**: el pago y la creación los hacen los monederos que importas o generas en la página, y las claves privadas solo se firman en local.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Antes de empezar
 
 1. Un ordenador o un móvil.
@@ -155,3 +151,4 @@ Si todo va bien, debajo verás la **dirección del contrato** del token creado; 
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

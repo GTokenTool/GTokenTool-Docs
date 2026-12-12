@@ -6,6 +6,10 @@ description: "Token com dividendos NFT + LP: o imposto das negociações é divi
 
 O token com dividendos NFT + LP divide o imposto de compra e venda entre dois públicos ao mesmo tempo: quem tem NFTs da coleção indicada e quem adicionou liquidez ao pool. É o tipo certo para projetos que já têm comunidade de NFT e querem amarrar NFT e token.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/QK8DcUxqw9k" %}
+
 O contrato de NFT precisa ser uma coleção emitida pela plataforma e não queimável; com outro ERC-721, a varredura dos NFTs pode falhar ou os dividendos podem não sair.
 
 ## Preparação
@@ -91,3 +95,4 @@ A página mostra o endereço do contrato e o atalho “Gestão de tokens”. Par
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

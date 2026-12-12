@@ -6,10 +6,6 @@ description: 在 Raydium 標準/CPMM 等官方介面加撤池的輔助說明，�
 
 「Raydium V3」在社群文件裡常指\*\*無需自建 OpenBook、費用更低的標準池（CPMM 等）\*\*路徑。具體按鈕文案以 Raydium 官網當前 UI 為準；在 GTokenTool 上對應 CreatePool 的 **CPMM**（以及 CLMM 等）選項。
 
-## 影片教程
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## 準備事項
 
 1. Solana 錢包；代幣按 Raydium 要求處理凍結/鑄幣許可權（常見需放棄凍結）。
@@ -87,3 +83,4 @@ description: 在 Raydium 標準/CPMM 等官方介面加撤池的輔助說明，�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

@@ -8,10 +8,6 @@ description: "TON’da toplu transferin eksiksiz adımları"
 
 Toplu gönderim aracıyla tek seferde birden fazla adrese TON ana parası veya Jetton tokenı gönderirsiniz. Token adresini girin, alıcı listesini yapıştırın veya yükleyin, önizlemeyi kontrol edip her partiyi cüzdanda imzalayın. Parti başına en fazla 100 adres, platform hizmet ücreti 0.02 TON/adres, zincir üstü gas ayrıca ödenir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Önkoşullar
 
 1. Tonkeeper cüzdanı ([Tonkeeper cüzdan kurulumu rehberi](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -114,3 +110,4 @@ Toplu sözleşme gas ayırır; kullanılmayan kısım otomatik iade edilir.
 > GTokenTool bu bildirimi önceden haber vermeksizin, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir dijital varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Dijital varlıkların fiyatları yüksek dalgalanma gösterir; dijital varlık alıp satmak ciddi risk taşır. **Dikkatli yatırım yapın.**
+

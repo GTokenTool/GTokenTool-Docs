@@ -6,6 +6,10 @@ description: "Chọn Raydium CPMM trong trang tạo thanh khoản chung, không 
 
 Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool “**CPMM**”, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **CPMM**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: chi phí tạo pool on-chain cỡ **0.26–0.28 SOL** (chưa tính phí mạng), lấy theo trang. Raydium **CPMM** (tích hằng, pool chuẩn mới). Trang ghi rõ: khi tạo CPMM mới, Raydium chính thức thu cỡ **0.2 SOL** (gồm tài khoản on-chain và GAS, lấy theo trang).
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## Chuẩn bị
 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), kết nối với **Solana Mainnet**.
@@ -85,3 +89,4 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

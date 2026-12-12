@@ -8,10 +8,6 @@ description: "Birden fazla içe aktarılan cüzdanla pump.fun tokenını aynı J
 
 “İçe aktarılan cüzdanlarla toplu alım”, birden fazla cüzdanın yönlendirme üzerinden aynı Jito Bundle’da birlikte alım yapmasını destekler. Sayfadaki tanıtım şunu yazıyor: Pump iç piyasası ve PumpSwap’ta en fazla yaklaşık **10** cüzdan, Raydium’da yaklaşık **15**; hizmet ücreti **cüzdan başına 0.005 SOL** (abonelikte 0.001 SOL) ve Jito bahşişiyle birlikte **ilk içe aktarılan cüzdan** tarafından ödenir; kayma (slippage) 100% olarak sabittir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)), ağ **Solana Mainnet**.
@@ -95,3 +91,4 @@ Sayfa başlığı “İçe aktarılan cüzdanlarla toplu alım”. **Connect** i
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

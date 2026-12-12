@@ -8,10 +8,6 @@ description: "İçe aktarılan cüzdanlarla pump.fun tokenına sürekli küçük
 
 “Mikro işlem”, içe aktarılan cüzdanlarla seçilen tokena tekrar tekrar küçük alım emirleri gönderir. Tek işlem alım tutarı aralığını, uygulama aralığını, cüzdan sırasını ve işlem turu sayısının sınırlanıp sınırlanmayacağını ayarlayabilirsiniz. Pump ana sayfasında görünüp görünmemek platformun kurallarına bağlıdır; araç görünürlük sonucu garanti etmez. Çalışma süresince sayfayı açık tutun.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)), ağ **Solana Mainnet**.
@@ -103,3 +99,4 @@ Bağlantı yokken düğme **Connect** olur; bağlanıp cüzdanları işaretledik
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

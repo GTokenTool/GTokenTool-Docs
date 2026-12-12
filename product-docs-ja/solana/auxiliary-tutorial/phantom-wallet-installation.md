@@ -4,10 +4,6 @@ description: Phantom ウォレットの公式ダウンロードとインスト�
 
 # Phantom ウォレットのインストール
 
-## Phantom インストール動画
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom は Solana エコシステムで最もよく使われるウォレットの 1 つで、Solana ブロックチェーン上でトークンの保管、送信、受取、ステーキング、取引ができます。
 
 現在、Phantom は Solana に参加するユーザーの定番ウォレットです。GTokenTool でトークンを発行する場合は、先に Phantom ウォレットをインストールしてください。以下にインストール手順を説明します。
@@ -101,3 +97,4 @@ YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTo
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。慎重に判断してください。</mark>_
+

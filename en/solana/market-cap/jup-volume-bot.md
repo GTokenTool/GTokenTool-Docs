@@ -10,10 +10,6 @@ Volume lets you preset and automatically execute trading instructions, placing o
 
 This guide starts from the **Volume** entry, where the default DEX is PumpFun AMM, and walks through pump as the full example. The anti-MEV volume, dump with multi-threading, and Raydium entry are linked at the end.
 
-## Video demo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Before you start
 
 1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -140,3 +136,4 @@ After you click **Start**, keep the page open, and click **Stop** when you are d
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

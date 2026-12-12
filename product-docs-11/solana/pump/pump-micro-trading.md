@@ -6,10 +6,6 @@ description: Comprare a ripetizione piccoli importi di un token pump.fun con por
 
 Il "Micro trading" usa i portafogli importati per piazzare di continuo piccoli ordini di acquisto sul token scelto. Puoi impostare l'intervallo degli importi, la pausa tra un'esecuzione e l'altra, l'ordine dei portafogli e se limitare il numero di cicli. La comparsa in home page di Pump dipende dalle regole della piattaforma: lo strumento non può garantirla. Tieni la pagina aperta mentre il ciclo gira.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), con rete **Solana Mainnet**.
@@ -101,3 +97,4 @@ Il "Log delle esecuzioni" è a 0 finché il ciclo non parte. La tabella vuota sp
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

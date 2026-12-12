@@ -6,10 +6,6 @@ description: Guia auxiliar para criar e remover pools nas interfaces oficiais da
 
 Na documentação da comunidade, “Raydium V3” costuma designar o caminho de **pool padrão sem OpenBook próprio e com custo menor (CPMM etc.)**. Os textos dos botões seguem a interface atual do site da Raydium; no GTokenTool, o equivalente é a opção **CPMM** (e também **CLMM**) do CreatePool.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Antes de começar
 
 1. Uma carteira Solana; o token precisa estar de acordo com as exigências da Raydium para autoridades de congelamento/mint (o comum é renunciar ao congelamento).
@@ -74,7 +70,6 @@ Se você definiu um horário de abertura futuro, a posição pode não aparecer 
 
 **A:** Vá em [gestão de token](https://sol.gtokentool.com/zh-CN/Token/management), renuncie ao congelamento e tente de novo; se continuar falhando, limpe o cache ou troque de rede e repita.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -88,3 +83,4 @@ Se você definiu um horário de abertura futuro, a posição pode não aparecer 
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

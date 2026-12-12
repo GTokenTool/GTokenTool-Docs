@@ -14,10 +14,6 @@ La récupération du rent par lots et la récupération du rent sur le « Portef
 
 Dans ce mode, vous pouvez importer les clés privées de plusieurs portefeuilles, puis scanner et fermer les comptes inactifs en une seule fois. Les frais de service restent de **5 %** du montant récupéré. La page précise : chaque adresse nécessite environ **0.00001 GAS** et un solde supérieur à **0.001 SOL** pour lancer la récupération ; **un portefeuille payeur est recommandé**, c’est lui qui règle le GAS. **L’USDC n’est pas récupéré.**
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([Guide d'installation du portefeuille Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), pour la connexion et, éventuellement, le paiement du GAS.
@@ -106,3 +102,4 @@ Vérifiez le récapitulatif (nombre total de comptes, SOL récupérable, nombre 
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

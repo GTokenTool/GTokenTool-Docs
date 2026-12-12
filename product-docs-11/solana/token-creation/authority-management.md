@@ -14,10 +14,6 @@ Questa guida spiega come rinunciare con GTokenTool alle tre autorità di un toke
 I token emessi con GTokenTool con logo caricato hanno tutte e tre le autorità; i token emessi su altre piattaforme possono averne solo due o una. Qualunque sia la piattaforma di creazione, con GTokenTool puoi comunque rinunciare alle autorità.
 {% endhint %}
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana che possiede le autorità del token. Solo il portafoglio che le detiene può firmare la rinuncia.
@@ -99,3 +95,4 @@ Il pulsante di conferma si attiva solo dopo aver aperto almeno un interruttore.
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

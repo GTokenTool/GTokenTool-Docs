@@ -8,10 +8,6 @@ Con la capitalizzazione puoi impostare in anticipo istruzioni di trading ed eseg
 
 Questa guida parte dall'ingresso "Capitalizzazione": la pagina si apre con DEX predefinito PumpFun AMM e usa il **Pump** come esempio completo. Per il volume anti-sandwich, il dump multithread e l'ingresso Raydium trovi i link in fondo.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Preparativi
 
 1. Un computer o un telefono con un portafoglio Solana installato ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -138,3 +134,4 @@ Dopo "Avvia" lascia la pagina aperta e clicca "Ferma" quando devi finire. L'esit
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

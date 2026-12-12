@@ -6,6 +6,10 @@ description: "Holder-Dividenden-Token: Die Handelssteuer wird in die Dividenden-
 
 Der Holder-Dividenden-Token tauscht einen Teil der Handelsgebühr in die gewählte Dividenden-Währung und schüttet sie nach Haltegewicht an alle Holder aus, die den Mindestbestand erreichen. Je mehr du hältst und je länger du hältst, desto mehr bekommst du.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Dividenden stammen aus echten Trades – das Volumen bestimmt ihre Höhe. Die Vertragslogik ist komplexer als beim Standard-Token, das Gas beim Handeln entsprechend höher.
 
 ## Vorbereitung
@@ -89,3 +93,4 @@ Die Seite zeigt die Contract-Adresse und den Einstieg „Token-Verwaltung“. Da
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

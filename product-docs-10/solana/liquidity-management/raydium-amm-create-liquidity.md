@@ -10,8 +10,6 @@ GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda hav
 
 ## Video rehberi
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Önkoşullar
@@ -101,3 +99,4 @@ Oluşturma başarılı olduktan sonra **havuz adresini** ve işlem imzasını ka
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

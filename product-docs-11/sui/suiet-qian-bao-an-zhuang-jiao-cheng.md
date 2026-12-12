@@ -12,10 +12,6 @@ Suiet è stato uno dei portafogli decentralizzati open source più diffusi nell'
 
 Per anni, a chi trovava scomodo Sui Wallet, GTokenTool ha consigliato anche Suiet. Oggi la pagina serve solo a chi vuole recuperare concetti e passaggi storici.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Chrome o un browser basato su Chromium (Edge e simili).
@@ -128,3 +124,4 @@ Per cambiare il nome clicca `Wallet`; per esportare chiave privata o frase di re
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

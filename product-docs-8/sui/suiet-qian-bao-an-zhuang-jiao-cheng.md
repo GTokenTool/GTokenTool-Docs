@@ -8,10 +8,6 @@ Suiet est un portefeuille open source décentralisé largement utilisé dans l�
 
 Si Sui Wallet ne vous convient pas, GTokenTool recommande également Suiet.
 
-## Tutoriel vidéo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Prérequis
 
 1. Utilisez Chrome ou un navigateur basé sur Chromium (Edge, etc.).
@@ -124,3 +120,4 @@ Pour modifier le nom du portefeuille, cliquez sur `Wallet` ; pour exporter la cl
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre purement indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou opération promotionnelle présenté sur sa plateforme. Le prix des actifs virtuels est extrêmement volatil ; investir et négocier des actifs virtuels comporte des risques majeurs. **Investissez avec prudence.**
+

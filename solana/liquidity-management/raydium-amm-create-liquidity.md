@@ -10,9 +10,7 @@ GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面�
 
 ## 视频教程
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## 准备事项
 
@@ -101,3 +99,4 @@ AMM V4 **会在建池过程中自动创建 OpenBook 市场**，无需再单独�
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

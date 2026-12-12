@@ -6,10 +6,6 @@ description: Sui 鏈 Cetus 新增和移除流動性：在已有池子中增減�
 
 本文演示在 Cetus 已有的流動池中新增或移除流動性。操作前請確認錢包已連線到正確的網路，且餘額足夠支付 Gas。
 
-## 影片教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 準備事項
 
 1. 安裝好 Sui Wallet 錢包（現名 Slush）並完成備份：[Sui Wallet 錢包安裝使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -88,3 +84,4 @@ description: Sui 鏈 Cetus 新增和移除流動性：在已有池子中增減�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

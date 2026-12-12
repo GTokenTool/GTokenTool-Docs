@@ -8,12 +8,6 @@ description: The Raydium entry opens the same volume tool, with Raydium AMM as t
 
 The Raydium entry opens the same volume tool. Only the left nav says Raydium, the right panel says "This module · Raydium zone", and the default DEX is Raydium AMM. The page title is still **Volume**, and the four modes, wallet list, and run log are identical to the Jup entry. For the full token pair, mode, and fee details, see [Volume bot tutorial](jup-volume-bot.md).
 
-
-
-## Video demo
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## Before you start
 
 1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -80,3 +74,4 @@ The buttons under **Run log** are **Start**, **Stop**, **Clear log**, and **Chec
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

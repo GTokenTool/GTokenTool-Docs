@@ -7,10 +7,6 @@ hidden: true
 
 Bot vốn hóa Pump fun là hệ bot hỗ trợ giao dịch tự động và giao dịch hàng loạt trong nội bộ pump.fun, cho phép mua bán theo giá mục tiêu đã đặt. Quản lý nhiều tài khoản, thực thi giao dịch hàng loạt hiệu quả, giảm chi phí và thời gian, tối ưu hiệu quả sử dụng vốn.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
-
 Dùng công cụ giao dịch hàng loạt của bot vốn hóa Pump fun để quản lý nhiều tài khoản dễ dàng, thực thi giao dịch hàng loạt hiệu quả, giảm chi phí và thời gian, tối ưu hiệu quả sử dụng vốn.
 
 ## Chuẩn bị
@@ -167,3 +163,4 @@ YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTo
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước. Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. Hãy đầu tư thận trọng.</mark>_
+

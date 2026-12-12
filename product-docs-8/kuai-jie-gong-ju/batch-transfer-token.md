@@ -6,6 +6,10 @@ description: "Envoyez des tokens depuis une même adresse vers plusieurs destina
 
 L’outil d’envoi par lots est conçu pour les développeurs et les équipes projet qui doivent distribuer des tokens fréquemment et en grande quantité. Son interface simple permet de passer de l’import des adresses à la confirmation de l’envoi en moins d’une minute.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Prérequis
 
 * Connectez le portefeuille et vérifiez le réseau ; prévoyez le token natif pour payer le gas et les frais de service.
@@ -73,3 +77,4 @@ GTokenTool est un outil d’automatisation on-chain Solana efficace et sécuris�
 > GTokenTool se réserve le droit de modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Le prix des actifs virtuels est très volatil ; négocier des actifs virtuels comporte un risque important. **Investissez avec prudence.**
+

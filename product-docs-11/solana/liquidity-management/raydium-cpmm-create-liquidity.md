@@ -6,6 +6,10 @@ description: "Scegli Raydium CPMM nella pagina unica di creazione liquidità: ni
 
 Lo strumento **Crea pool di liquidità** di GTokenTool raccoglie in un'unica pagina la creazione di pool su più piattaforme: colleghi il portafoglio, scegli il tipo di pool "**CPMM**", inserisci coppia e quantità (o prezzo) e firmi. L'ingresso attuale è sempre [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); qui vediamo solo il flusso **CPMM**. La commissione di servizio è di **0.08 SOL per pool**, una volta sola alla creazione. A parte restano le commissioni di creazione e il rent degli account della piattaforma di trading, nell'ordine di **0.26–0.28 SOL** (più le commissioni di rete); fa fede la pagina. Raydium **CPMM** è il pool a prodotto costante del nuovo standard. In pagina si legge che per un nuovo CPMM Raydium ufficiale chiede circa **0.2 SOL** (account on-chain, GAS e altro compresi, come mostrato in pagina).
 
+## Tutorial video
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) collegato a **Solana Mainnet**.
@@ -85,3 +89,4 @@ A creazione riuscita salva l'**indirizzo del pool** e la firma della transazione
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

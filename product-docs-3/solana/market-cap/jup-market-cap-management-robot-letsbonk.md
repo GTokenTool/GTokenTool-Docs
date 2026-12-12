@@ -9,10 +9,6 @@ Jika token yang akan ditransaksikan berada di venue Bonk, tetap gunakan halaman 
 
 Langkah lengkap (memilih pasangan token, mengimpor dompet, empat mode, biaya, dan log berjalan) ada di [Bot volume Jupiter](jup-volume-bot.md). Artikel ini hanya menjelaskan cara memilih Bonk.
 
-## Demo video
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -70,3 +66,4 @@ Setelah memeriksa parameter, klik "Mulai" di "Log berjalan" dan biarkan halaman 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

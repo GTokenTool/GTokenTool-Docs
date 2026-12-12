@@ -6,6 +6,10 @@ description: Aumenta el número de tenedores de un token con reparto automático
 
 La **herramienta de aumento de tenedores en lote** de **GTokenTool** está pensada para mejorar los datos en cadena de un token aumentando el número de tenedores mediante reparto automático. Permite **distribuir desde varios monederos, hacer transferencias pequeñas y aleatorias y seguir el progreso en tiempo real**, y ayuda a dar un aspecto más sólido a las métricas de tenencia y a reforzar el atractivo y la credibilidad del proyecto. Está pensada para **proyectos Web3, equipos de marketing y operadores de tokens** que hacen operaciones de datos o arranques de ecosistema.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Antes de empezar
 
 * Conecta el monedero y confirma la red; deja la moneda nativa para la comisión y el gas.
@@ -67,3 +71,4 @@ La comisión se cobra por lote; revísala, pulsa enviar y confirma en el moneder
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

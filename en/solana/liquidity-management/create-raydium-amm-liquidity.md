@@ -10,8 +10,6 @@ GTokenTool's **create liquidity pool** tool puts pool creation for several platf
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Before you start
@@ -101,3 +99,4 @@ After it succeeds, save the **pool address** and the transaction signature, conf
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

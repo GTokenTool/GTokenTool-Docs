@@ -10,10 +10,6 @@ De modus «relay-transfer» van de GTokenTool-distributietool stuurt SUI via **m
 
 De servicekosten worden berekend op basis van het aantal relay-adressen en hops (voorbeeld op de pagina: ongeveer 10 SUI per 100 relay-adressen). Elke hop heeft ook netwerkgas nodig, dus het bedrag dat aankomt is lager dan wat je invoert. De schatting op de pagina is leidend.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Installeer de Sui Wallet (tegenwoordig Slush): [Sui Wallet installeren en gebruiken](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -89,3 +85,4 @@ Klik op «Relay-adressen genereren»; de browser maakt lokaal de relay-wallets a
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

@@ -10,10 +10,6 @@ Op Solana houdt elk tokenaccount ongeveer **0.00204 SOL** aan rente vast. De too
 
 De servicekosten bedragen **5%** van het teruggehaalde bedrag (ongeveer **0.0001 SOL** per account). Je walletsaldo moet hoger zijn dan **0.001 SOL** om te kunnen terugvorderen (voor de netwerkkosten).
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([installatiehandleiding voor de Phantom-wallet](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -93,3 +89,4 @@ Schakel over naar het tabblad "Wallets in bulk importeren" (het adres in de balk
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

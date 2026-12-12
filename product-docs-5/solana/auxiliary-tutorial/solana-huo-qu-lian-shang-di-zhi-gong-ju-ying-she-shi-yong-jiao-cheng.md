@@ -7,10 +7,6 @@ hidden: true
 
 Ao emitir token, criar pool ou bloquear ativos na Solana, você esbarra em vários “endereços”: endereço de carteira, mint do token, conta de token associada (ATA), pool de liquidez, Market ID, assinatura de transação e por aí. Entender esse mapa reduz o risco de mandar para a conta errada ou procurar no pool errado.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Antes de começar
 
 1. Abra o [Solscan](https://solscan.io) ou o [Solana Explorer](https://explorer.solana.com) no navegador.
@@ -60,7 +56,6 @@ Se você usa o [assistente de carteiras local](https://sol.gtokentool.com/zh-CN/
 
 **A:** Depois do redesenho do produto, algumas ferramentas foram unificadas (a criação de pool, por exemplo, foi para o CreatePool). Valem as URLs atuais e a tabela desta página; o vídeo serve como referência conceitual.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -74,3 +69,4 @@ Se você usa o [assistente de carteiras local](https://sol.gtokentool.com/zh-CN/
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

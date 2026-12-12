@@ -4,10 +4,6 @@ Mit dem Sammel-Tool von GTokenTool holst du TRX oder TRC-20 aus mehreren Wallets
 
 Die Plattformgebühr beträgt **2 TRX pro eingesammelter Adresse**, die Netzwerk-Energie kommt extra. Hat eine Quelladresse keine Energie, mietet das Tool zuerst **65.000** Energie und sendet dann. Private Schlüssel bleiben nur im Arbeitsspeicher dieser Seite und werden ausschließlich lokal zum Signieren verwendet.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Vorbereitung
 
 1. Eine Zieladresse, die die Assets empfängt.
@@ -103,3 +99,4 @@ Ohne Betragsangabe überträgt das Tool das gesamte Guthaben der Wallets. Probie
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -8,10 +8,6 @@ A ferramenta de clone do GTokenTool lê os parâmetros de um token Solana existe
 
 O resultado é um token novo e independente: o contrato é diferente do original e os dois não têm nenhuma ligação on-chain. É útil para projetos e desenvolvedores que querem lançar rápido um token do mesmo tipo ou fazer protótipo e testes.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Preparação
 
 1. Um computador ou celular.
@@ -109,3 +105,4 @@ Confira tudo e envie. Quando a carteira pedir a confirmação, clique em “`Con
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

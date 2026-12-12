@@ -8,10 +8,6 @@ La herramienta de GTokenTool reúne el SOL o los tokens SPL de **varios monedero
 
 La comisión es de **0,0005 SOL por dirección** (por dirección recolectada). La página indica que cada transacción puede empaquetar unos **8** monederos de SOL o unos **5** de tokens; manda la página antes de enviar.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) para conectar y comprobar.
@@ -107,3 +103,4 @@ Confirma el destino antes de ejecutar. La clave solo se usa en el frontend; si t
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

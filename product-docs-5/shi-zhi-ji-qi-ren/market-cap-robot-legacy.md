@@ -8,8 +8,6 @@ description: "Bot de valor de mercado (versão antiga): interface e fluxo da ver
 
 ## Vídeo tutorial do bot de valor de mercado
 
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Redes e swaps aceitos pelo bot
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +254,4 @@ Clique no botão de coleta ao lado da moeda para juntar os tokens de todas as ca
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

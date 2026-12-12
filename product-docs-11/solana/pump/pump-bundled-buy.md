@@ -6,10 +6,6 @@ description: Comprare un token di pump.fun da più portafogli importati in un un
 
 "Acquisto in blocco da portafogli importati" permette a più portafogli di comprare insieme, passando dal router, in un unico Jito Bundle. La pagina spiega che su Pump (curva interna) e PumpSwap si possono usare fino a circa **10** portafogli, su Raydium circa **15**; la commissione di servizio è di **0.005 SOL per portafoglio** (0.001 SOL per gli abbonati) e, insieme alla mancia Jito, viene pagata dal **primo portafoglio importato**; lo slippage è fisso al 100%.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), con rete **Solana Mainnet**.
@@ -93,3 +89,4 @@ In "03 Mancia di accelerazione" scegli standard / veloce / ultra oppure un valor
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -8,11 +8,11 @@ description: "Token à retour marketing : la taxe de transaction alimente automa
 
 Le token à retour marketing prélève des frais sur les achats et les ventes : ils alimentent automatiquement le portefeuille marketing, reviennent au pool de liquidité et peuvent aussi être détruits. Les fonds marketing s’accumulent au fil des transactions réelles, sans encaissement manuel à chaque fois : ce type convient aux projets qui ont besoin d’un budget de promotion sur la durée.
 
-Les taux d’achat et de vente se règlent séparément ; la part réinvestie vient épaissir le pool pour que la liquidité augmente avec le volume.
-
 ## Tutoriel vidéo
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Les taux d’achat et de vente se règlent séparément ; la part réinvestie vient épaissir le pool pour que la liquidité augmente avec le volume.
 
 ## Prérequis
 
@@ -94,3 +94,4 @@ La page affiche l’adresse du contrat ainsi qu’un accès à la « Gestion du 
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

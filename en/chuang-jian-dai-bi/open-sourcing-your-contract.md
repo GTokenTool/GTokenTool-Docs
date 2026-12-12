@@ -12,8 +12,6 @@ description: "G TOKEN website: https://www.gtokentool.com"
 
 ### CORE open-source walkthrough:
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/en-image (154).png" alt=""><figcaption><p>Expand Source and constructor parameters on the create card to copy the contract source and constructor arguments</p></figcaption></figure></div>
 
 #### Go to the CORE chain and verify the code.
@@ -49,3 +47,4 @@ description: "G TOKEN website: https://www.gtokentool.com"
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

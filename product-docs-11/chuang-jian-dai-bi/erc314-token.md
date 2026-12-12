@@ -4,10 +4,6 @@ description: Standard innovativo adottato in tutto il mondo, si scambia senza sw
 
 # Token ERC-314
 
-## Video tutorial
-
-{% embed url="https://youtu.be/EJruZv9vP_w" %}
-
 ## 1. Introduzione
 
 Il protocollo 314 è un nuovo standard di token sperimentale: nasce per abbattere le commissioni elevate e il giro di approvazioni che di solito accompagna ogni scambio. A differenza degli swap tradizionali, con il 314 vale la regola "trasferire è scambiare".
@@ -97,3 +93,4 @@ Quando hai finito clicca "`Crea token`", paga il gas e il token è pronto.
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

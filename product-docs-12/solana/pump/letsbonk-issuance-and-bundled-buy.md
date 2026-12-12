@@ -8,10 +8,6 @@ description: "Het traject voor lanceren en gebundeld kopen op LetsBonk; de origi
 
 Deze functie gebruik je om op LetsBonk een token te lanceren en direct gebundeld te kopen. Je werkt met hetzelfde formulier als in Pump: token lanceren en gebundeld kopen (bundled buy); open daarvoor [Pump: lanceren en kopen](https://sol.gtokentool.com/zh-CN/pump/bundle). De gids en FAQ op die pagina maken nog onderscheid tussen beide platforms: het maximum in de gids is Pump 16 geïmporteerde adressen en LetsBonk **12**; de FAQ noemt Pump **0.02** SOL per adres (LetsBonk **0.03**) en VIP 0.001. Het uitgiftegedeelte van het formulier zegt “maximaal 12 adressen” en 0.02 SOL per adres.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een geïnstalleerde Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -92,3 +88,4 @@ Optioneel kun je “Contactgegevens toevoegen” openklappen en website, Telegra
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

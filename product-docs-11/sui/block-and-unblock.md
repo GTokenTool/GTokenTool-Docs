@@ -8,10 +8,6 @@ La pagina di gestione token di GTokenTool include freeze e unfreeze: apri "Gesti
 
 Perché funzioni, il token deve essere stato creato con la blacklist attiva e il portafoglio di gestione deve detenere l'autorità di freeze. La commissione di servizio è di **1 SUI per operazione**, il gas di rete è a parte.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Installa Sui Wallet (oggi si chiama Slush): [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -90,3 +86,4 @@ A operazione riuscita la pagina mostra l'hash: cliccalo per aprire Suiscan e ver
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -10,10 +10,6 @@ GTokenTool 的 Sui 代币管理页内置冻结与解冻功能：打开「管理�
 
 前提是代币在发行时开启了黑名单功能，且管理钱包持有对应的冻结权限。平台服务费为 **1 SUI / 笔**，网络 Gas 另付。
 
-## 视频教程
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## 准备事项
 
 1. 安装 Sui Wallet 钱包（现名 Slush）：[Sui Wallet 钱包安装使用教程](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md)。
@@ -92,3 +88,4 @@ GTokenTool 的 Sui 代币管理页内置冻结与解冻功能：打开「管理�
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

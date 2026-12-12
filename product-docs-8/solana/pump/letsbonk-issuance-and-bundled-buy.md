@@ -8,10 +8,6 @@ description: "Lancement d’un token sur Letsbonk avec achat groupé (bundled bu
 
 Cet outil sert à lancer un token sur Letsbonk avec un achat groupé (bundled buy). Il utilise le même formulaire que le guide Lancement d’un token PUMP et achat groupé (bundled buy) : ouvrez [Pump : lancement et achat](https://sol.gtokentool.com/zh-CN/pump/bundle). Le guide et la FAQ de la même page distinguent toutefois Letsbonk : le guide indique 16 adresses importées maximum pour Pump et **12** pour Letsbonk ; la FAQ indique **0.02** SOL par adresse pour Pump (**0.03** pour Letsbonk) et 0.001 pour VIP. La zone d’émission du formulaire affiche, elle, « 12 adresses maximum » à 0.02 SOL par adresse.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone, avec un portefeuille Solana installé ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -92,3 +88,4 @@ Vous pouvez aussi déplier « Ajouter des liens » pour renseigner le site offic
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

@@ -6,10 +6,6 @@ description: "Bloccare la liquidità su Sui: manda i token LP a un indirizzo bru
 
 Bloccare la liquidità significa mandare i token LP del pool a un indirizzo bruciato, da cui nessuno potrà più recuperarli: è così che dimostri alla community che la liquidità non verrà ritirata. Questa guida mostra l'invio diretto dal portafoglio; prima di operare accertati che la rete sia corretta e che il saldo copra il gas.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Preparativi
 
 1. Sui Wallet (oggi Slush) installato e con il backup fatto: [Installare e usare Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -81,3 +77,4 @@ Scegli la quantità da inviare (cioè la quota di liquidità da bloccare), clicc
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

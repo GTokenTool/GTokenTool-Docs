@@ -10,10 +10,6 @@ L’**Espace Four de GTokenTool** regroupe en un seul lot la « création d’un
 
 Tout le processus **ne demande pas de connecter un portefeuille de navigateur** : le paiement et la création passent par les portefeuilles que vous importez ou générez dans la page, et les clés privées ne servent qu’à signer en local.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone.
@@ -157,3 +153,4 @@ En cas de succès, l’**adresse du contrat du token** créé s’affiche en des
 > GTokenTool se réserve le droit de modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Le prix des actifs virtuels est très volatil ; négocier des actifs virtuels comporte un risque important. **Investissez avec prudence.**
+

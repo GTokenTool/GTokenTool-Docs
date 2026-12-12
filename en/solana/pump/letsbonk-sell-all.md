@@ -8,10 +8,6 @@ description: Sell on LetsBonk. The product page is Batch sell from multiple wall
 
 This tool sells on LetsBonk. Open [Batch sell from multiple wallets](https://sol.gtokentool.com/en/pump/pumpSell); the empty form is titled **Batch sell from multiple wallets**. The full steps are the same as in the Pump sell all guide, and this page keeps the original video.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Before you start
 
 1. A computer or phone with a Solana wallet installed ([Phantom wallet setup guide](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -80,3 +76,4 @@ The form's fee note says: the service fee is 0.005 SOL per wallet (0.001 for mem
 > GTokenTool may change, update, or withdraw this notice at any time at its sole discretion and for any reason, without prior notice.
 >
 > The information above is for reference only. GTokenTool does not recommend or guarantee any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries substantial risk. **Invest with caution.**
+

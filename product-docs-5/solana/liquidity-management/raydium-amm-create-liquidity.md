@@ -8,8 +8,6 @@ A ferramenta de **criação de pool de liquidez** do GTokenTool reúne a criaç�
 
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
 {% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Antes de começar
@@ -86,7 +84,6 @@ Depois da criação, salve o **endereço do pool** e a assinatura da transação
 
 **A:** Um lado de cotação muito baixo pode ser recusado pela Raydium (por exemplo, erro 0x39). Aumente os dois lados ou, no mínimo, o lado de cotação.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -100,3 +97,4 @@ Depois da criação, salve o **endereço do pool** e a assinatura da transação
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

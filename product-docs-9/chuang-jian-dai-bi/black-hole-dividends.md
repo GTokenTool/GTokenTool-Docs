@@ -6,11 +6,11 @@ description: "Blackhole-Dividenden-Token: Ein Teil der Handelssteuer wird verbra
 
 Der Blackhole-Dividenden-Token zieht bei Kauf und Verkauf eine Gebühr ein: Ein Teil wandert in die Blackhole-Adresse und wird verbrannt, ein Teil belohnt die Holder, die ihre Token selbst dorthin schicken. In welcher Währung ausgeschüttet wird und wie die Steuer aufgeteilt ist, legst du beim Deployment fest; die Dividenden-Währung ist danach nicht mehr änderbar.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
 Dividenden entstehen nur aus echtem Handelsvolumen und tatsächlichen Burns – sie fallen nicht vom Himmel. Die Vertragslogik ist komplex und das Gas beim Handeln höher; auf Chains mit teurem Gas wie Ethereum ist der Typ nicht zu empfehlen.
-
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
 
 ## Vorbereitung
 
@@ -101,3 +101,4 @@ Die Seite zeigt die Contract-Adresse und den Einstieg „Token-Verwaltung“. Na
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

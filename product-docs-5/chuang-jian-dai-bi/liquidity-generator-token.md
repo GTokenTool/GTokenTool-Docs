@@ -6,11 +6,11 @@ description: "Token com retorno de marketing: o imposto das negociações entra 
 
 O token com retorno de marketing cobra uma taxa nas compras e vendas e leva o valor para a carteira de marketing, devolve parte como liquidez para o pool e, se você quiser, queima uma parte. O caixa de divulgação cresce junto com o volume real, sem depender de cobrança manual — o que cai bem em projetos com verba de marketing de longo prazo.
 
-As alíquotas de compra e de venda são configuradas separadamente, e a parte devolvida engorda o pool conforme o volume aumenta.
-
 ## Tutorial em vídeo
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+As alíquotas de compra e de venda são configuradas separadamente, e a parte devolvida engorda o pool conforme o volume aumenta.
 
 ## Preparação
 
@@ -92,3 +92,4 @@ A página mostra o endereço do contrato e o atalho “Gestão de tokens”. Par
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

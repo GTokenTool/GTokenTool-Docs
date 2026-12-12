@@ -6,6 +6,10 @@ description: "LP-Dividenden-Token: Die Handelssteuer geht nach LP-Gewicht an die
 
 Der LP-Dividenden-Token verteilt einen Teil der Handelsgebühr nach LP-Gewicht an die tatsächlichen Liquiditätsanbieter: Wer Liquidität in den Pool gelegt hat und LP hält, bekommt anteilig Dividenden. Der Typ passt zu Projekten, die den Pool vertiefen, Slippage senken und langfristiges Market Making fördern wollen.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Dividenden gehen ausschließlich an LPs, also muss zuerst Liquidität vorhanden sein. Der Wert „Mindestbetrag für Liquidität“ auf der Seite hält Zuführungen unterhalb der Schwelle ab.
 
 ## Vorbereitung
@@ -88,3 +92,4 @@ Die Seite zeigt die Contract-Adresse und den Einstieg „Token-Verwaltung“. Da
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

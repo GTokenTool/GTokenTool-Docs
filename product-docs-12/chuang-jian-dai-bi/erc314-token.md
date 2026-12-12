@@ -4,10 +4,6 @@ description: "Een wereldwijd overgenomen, innovatieve aanpak: wisselen zonder sw
 
 # ERC314-token
 
-## Videotutorial
-
-{% embed url="https://youtu.be/EJruZv9vP_w" %}
-
 ## 1. Inleiding
 
 Het 314-protocol is een nieuwe, experimentele tokenstandaard die de hoge transactiekosten en de omslachtige goedkeuringsprocedures bij handelen moet terugdringen. Anders dan bij een klassieke swap werkt 314 volgens het principe «overboeken is handelen».
@@ -97,3 +93,4 @@ Klik na het invullen op «`Token maken`» en betaal de gas; daarmee is het klaar
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

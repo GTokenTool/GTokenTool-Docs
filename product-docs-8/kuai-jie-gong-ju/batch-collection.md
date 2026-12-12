@@ -6,6 +6,10 @@ description: "Rassemblez en un clic les BNB ou tokens BEP20 détenus sur de nomb
 
 L’**outil de collecte groupée** de **GTokenTool** concentre en un clic les actifs disséminés sur de nombreux portefeuilles. Il gère **la collecte d’un actif précis, l’import de clés privées de plusieurs adresses et l’exécution entièrement automatisée**, et regroupe ainsi instantanément des fonds éparpillés. Sa force : simplifier la gestion de trésorerie, accélérer fortement la consolidation et rester très simple à prendre en main. Il vise particulièrement les **investisseurs Web3, les habitués des airdrops et les équipes de gestion** qui pilotent une multitude de petits comptes, et devient l’outil indispensable pour rationaliser un parc de portefeuilles et récupérer les fonds efficacement.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Prérequis
 
 * Les clés privées des portefeuilles sources à vider, une par ligne.
@@ -65,3 +69,4 @@ Vérifiez l’adresse cible et le nombre de portefeuilles, puis cliquez sur « L
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion proposé sur cette plateforme. Le cours des actifs virtuels est très volatil et investir ou négocier des actifs virtuels comporte des risques considérables. **Investissez avec prudence.**
+

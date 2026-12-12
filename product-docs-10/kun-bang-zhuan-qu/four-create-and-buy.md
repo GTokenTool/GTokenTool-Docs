@@ -10,10 +10,6 @@ description: "Four.meme’de token oluştururken birden fazla cüzdanla ilk alı
 
 Tüm süreçte **tarayıcı cüzdanı bağlamanız gerekmez**; ödeme ve oluşturma işlemleri sayfada içe aktardığınız veya oluşturduğunuz cüzdanlarla yapılır, özel anahtarlar yalnızca yerel olarak imzalanır.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya bir telefon.
@@ -157,3 +153,4 @@ Başarılı olduğunda altında bu oluşturmada çıkan **token sözleşme adres
 > GTokenTool, bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine bağlı olarak ve herhangi bir gerekçeyle değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen dikkatli yatırım yapın.**
+

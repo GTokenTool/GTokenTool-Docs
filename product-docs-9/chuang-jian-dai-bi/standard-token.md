@@ -6,11 +6,11 @@ description: "Ablauf für einen Standard-Token: Netzwerk wählen, Wallet verbind
 
 Der Standard-Token ist der häufigste Typ: sauberer Vertrag ohne Transfersteuer oder Zusatzmechanik, sofort nutzbar in Wallet, DEX und Block-Explorer. Er unterstützt 14 EVM-Netzwerke; Formular und Schritte sind identisch, nur Token-Standard und Deployment-Gebühr unterscheiden sich.
 
-Für Steuer oder Dividenden siehe [Token-Typen im Vergleich](dai-bi-lei-xing.md); Netzwerke und Gebühren in [Multi-Chain-Ausgabe](../evm/start/duo-lian-zhi-chi.md).
-
-## Videotutorial
+## Video-Tutorial
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Für Steuer oder Dividenden siehe [Token-Typen im Vergleich](dai-bi-lei-xing.md); Netzwerke und Gebühren in [Multi-Chain-Ausgabe](../evm/start/duo-lian-zhi-chi.md).
 
 ## Vorbereitung
 
@@ -104,3 +104,4 @@ Kopiere die Adresse und suche sie im Block-Explorer des Netzwerks. Neue Token er
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

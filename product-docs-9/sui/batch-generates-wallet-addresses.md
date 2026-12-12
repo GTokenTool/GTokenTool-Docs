@@ -8,10 +8,6 @@ Viele Sui-Wallets von Hand zu erstellen kostet viel Zeit, vor allem das Sichern 
 
 Die Erzeugung läuft komplett im Browser, ohne Server und ohne Gebühr.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Ein vertrauenswürdiger Rechner; trenne vor der Erzeugung am besten die Internetverbindung.
@@ -72,3 +68,4 @@ Klicke auf „Excel exportieren“, um Adressen und Schlüssel lokal zu speicher
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -10,10 +10,6 @@ De kloontool van GTokenTool leest de parameters van een bestaand Solana-token (n
 
 Het gekloonde token is volledig nieuw en zelfstandig: het contractadres verschilt van het origineel en on-chain is er geen enkele band tussen beide. Handig voor projecten en ontwikkelaars die snel een vergelijkbaar token willen uitbrengen, of iets willen prototypen of testen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Vereisten
 
 1. Een computer of telefoon.
@@ -111,3 +107,4 @@ Controleer de gegevens en verstuur ze. Wanneer je wallet om bevestiging van de t
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

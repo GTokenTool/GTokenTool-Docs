@@ -8,10 +8,6 @@ description: "Laat geïmporteerde wallets herhaaldelijk kleine aankooporders op 
 
 “Microtrading” laat geïmporteerde wallets herhaaldelijk kleine aankooporders op een gekozen token plaatsen. Je stelt zelf het bedrag per aankoop, het interval, de volgorde van de wallets en of het aantal rondes beperkt is. Of je token op de homepage van Pump verschijnt, bepaalt het platform; de tool kan dat niet garanderen. Houd de pagina open zolang het loopt.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/0AH0olcxezI" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)) op **Solana Mainnet**.
@@ -103,3 +99,4 @@ Het “Uitvoerlog” staat op 0 zolang er niets loopt. De lege tabel meldt: elke
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

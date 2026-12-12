@@ -6,6 +6,10 @@ description: Invia token da un solo indirizzo a più destinatari in una volta. I
 
 Lo strumento di invio in blocco è pensato per sviluppatori e team di progetto che devono distribuire token spesso e in grandi quantità. Con un'interfaccia essenziale, in un minuto si va dall'importazione degli indirizzi alla conferma del trasferimento.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Preparativi
 
 * Connetti il portafoglio e controlla la rete, con la moneta nativa per gas e commissione di servizio.
@@ -73,3 +77,4 @@ GTokenTool è uno strumento di automazione on-chain per Solana, efficiente e sic
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

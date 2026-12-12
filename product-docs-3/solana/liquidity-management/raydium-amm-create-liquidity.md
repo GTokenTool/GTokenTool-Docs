@@ -6,15 +6,13 @@ description: Memilih Raydium AMM V4 di halaman buat likuiditas terpadu; OpenBook
 
 Alat **buat pool likuiditas** GTokenTool menggabungkan pembuatan pool banyak platform dalam satu halaman: setelah menghubungkan dompet, pilih jenis pool **AMM V4**, isi pasangan token dan jumlah (atau harga), lalu tanda tangani. Pintu masuk resmi terpadu di [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); artikel ini hanya menjelaskan alur **AMM V4**.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
+
 Biaya layanan platform **0,08 SOL / pool** (dipungut sekali saat membuat pool). On-chain ada biaya pembuatan pool/sewa akun platform: di mainnet di luar likuiditas acuan biasanya total sekitar **0,80 SOL** (termasuk pembuatan market otomatis); di testnet karena biaya Raydium lebih tinggi bisa sekitar **1,65 SOL**.
 
 Raydium **AMM V4** (sering disebut AMM V2/V4/pool standar; dasarnya adalah jenis AMM standar yang sama).
-
-## Tutorial video
-
-{% embed url="https://youtu.be/N6rQNz1uoxw" %}
-
-{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Persiapan
 
@@ -103,3 +101,4 @@ Setelah berhasil, simpan **alamat pool** dan signature transaksi, pastikan dompe
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

@@ -12,10 +12,6 @@ A Suiet é uma carteira descentralizada de código aberto bastante usada no ecos
 
 Se você não gosta da Sui Wallet, a GTokenTool também recomendava a Suiet.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Use o Chrome ou um navegador baseado em Chromium (Edge, por exemplo).
@@ -128,3 +124,4 @@ Para mudar o nome, clique em `Wallet`; para exportar a chave privada ou a frase 
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

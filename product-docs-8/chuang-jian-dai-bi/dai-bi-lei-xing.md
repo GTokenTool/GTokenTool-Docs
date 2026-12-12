@@ -6,6 +6,10 @@ description: "Les 7 types de tokens GTokenTool : différences de mécanisme et c
 
 Le type se choisit une fois pour toutes dans « Choisir le type de token » sur la page de création : il détermine le mécanisme de transaction et la structure de frais du contrat. En cas d’erreur, il faut redéployer le contrat ; vérifiez donc votre besoin dans le tableau ci-dessous avant de commencer.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Type | Mécanisme | Pour qui | Frais BSC | À savoir |
 | --- | --- | --- | --- | --- |
 | [Token standard](../evm/start/duo-lian-zhi-chi.md) | Aucune taxe de transaction, aucun mécanisme supplémentaire, contrat épuré | Projets qui ont besoin d’un contrat générique et géreront eux-mêmes la suite | 0.05 BNB | Reconnu comme token standard par les portefeuilles, les DEX et les explorateurs de blocs |
@@ -45,3 +49,4 @@ Oui. Ce sont deux déploiements distincts, qui donnent deux contrats indépendan
 ### Q : Comment combiner type et chaîne ?
 
 Les types fonctionnent sur tous les réseaux EVM et la procédure est identique. Choisissez d’abord le type sur cette page, puis la chaîne et le point d’entrée dans [les guides d’émission par chaîne](biao-zhun-dai-bi/README.md).
+

@@ -9,10 +9,6 @@ Der Dividenden-Token baut auf Token-2022 auf: Beim Erstellen legst du eine Trans
 
 Willst du die Gebühr lieber selbst abheben, nimm [Token-2022 mit Transfergebühr erstellen](token-2022-creation.md).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Handy.
@@ -167,3 +163,4 @@ Die Token-Adresse kannst du außerdem im Solana-Explorer [https://solscan.io](ht
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

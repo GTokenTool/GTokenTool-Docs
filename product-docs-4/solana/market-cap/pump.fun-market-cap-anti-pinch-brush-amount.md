@@ -10,8 +10,6 @@ Puedes entrar por Jup [https://sol.gtokentool.com/zh-CN/market/jupMarket](https:
 
 ## Vídeo
 
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Antes de empezar
 
 1. Un ordenador o móvil con monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -79,3 +77,4 @@ En el registro pulsa «Iniciar» y, para parar, «Detener». Sin token, el preci
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

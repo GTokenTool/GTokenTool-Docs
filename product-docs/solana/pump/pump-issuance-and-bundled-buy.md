@@ -6,10 +6,6 @@ description: 在 Pump.fun 建立代幣，並把建立錢包首買與匯入錢包
 
 開啟「Pump 開盤並買入」後，你可以填寫代幣資訊並上傳 Logo，在建立 pump.fun 代幣的同一筆 Jito Bundle 裡完成建立錢包的首筆買入，以及（可選）多個匯入錢包的買入。整捆交易原子執行：全部成功或全部失敗。未連線錢包時，頁面底部操作按鈕顯示為 **Connect**；連線後才會出現「立即建立」和賄賂小費檔位。
 
-## 影片教程
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](../auxiliary-tutorial/phantom-wallet-installation.md)）。頂欄網路請確認為 **Solana Mainnet**。
@@ -123,3 +119,4 @@ description: 在 Pump.fun 建立代幣，並把建立錢包首買與匯入錢包
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

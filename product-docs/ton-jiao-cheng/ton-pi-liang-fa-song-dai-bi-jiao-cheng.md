@@ -6,10 +6,6 @@ description: TON 批次轉賬完整步驟
 
 用批次傳送工具，一次給多個地址發 TON 主幣或 Jetton 代幣。填寫代幣地址、貼上或上傳收款名單，核對預覽後逐批在錢包裡簽名即可。每批最多 100 個地址，平臺服務費 0.02 TON/地址，鏈上 Gas 另付。
 
-## 影片教程
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## 準備事項
 
 1. Tonkeeper 錢包（[Tonkeeper錢包安裝教程](https://docs.gtokentool.com/tw/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)）。
@@ -112,3 +108,4 @@ description: TON 批次轉賬完整步驟
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

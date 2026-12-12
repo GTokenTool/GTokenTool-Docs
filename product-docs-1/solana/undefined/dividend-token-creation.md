@@ -21,8 +21,6 @@ Page "Solana 보유 배당 토큰 생성" — id: HC02Q0tvsHP9UygMGc2b, path: /s
 
 ### 영상 튜토리얼
 
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ### 준비물
 
 1. PC 또는 모바일.
@@ -90,3 +88,4 @@ Page "Solana 보유 배당 토큰 생성" — id: HC02Q0tvsHP9UygMGc2b, path: /s
 > 위 정보는 참고용입니다. GTokenTool은 본 플랫폼의 가상자산·제품·프로모션에 대해 추천하거나 보장하지 않습니다. 가상자산 가격은 크게 변동하며 거래에는 상당한 위험이 따릅니다. **신중히 투자하세요.**
 
 \</cursor\_untrusted\_data\_1337>
+

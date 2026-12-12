@@ -9,10 +9,6 @@ GTokenTool 的批量轉賬工具用於從**一個錢包**向多個地址發送 S
 
 平台服務費為 **0.004 SOL / 筆**。SOL 每筆最多 **19** 個地址，SPL 代幣每筆最多 **8** 個地址；地址較多時會拆成多筆交易，需多次簽名。
 
-## 影片教學
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## 準備事項
 
 1. Solana 錢包 ([幻影錢包 Phantom 安裝教學](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -109,3 +105,4 @@ GTokenTool 的批量轉賬工具用於從**一個錢包**向多個地址發送 S
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平台上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

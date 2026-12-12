@@ -8,11 +8,11 @@ description: "Marketing and liquidity token: the trading tax goes to the marketi
 
 A marketing and liquidity token takes a fee on buys and sells, sends part to a marketing wallet, puts part back into the liquidity pool, and can burn part as well. The marketing budget builds up from real trading instead of manual top-ups, which suits projects with an ongoing promotion budget.
 
-Buy and sell tax rates are set separately, and the portion that flows back keeps adding to the pool, so liquidity deepens as volume grows.
-
 ## Video tutorial
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Buy and sell tax rates are set separately, and the portion that flows back keeps adding to the pool, so liquidity deepens as volume grows.
 
 ## Before you start
 
@@ -94,3 +94,4 @@ The page shows the contract address and a **Token management** entry. To make th
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

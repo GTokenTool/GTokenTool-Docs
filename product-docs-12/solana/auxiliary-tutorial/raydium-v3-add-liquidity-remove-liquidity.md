@@ -8,10 +8,6 @@ description: "Aanvullende uitleg over liquiditeit toevoegen en verwijderen in de
 
 Met «Raydium V3» bedoelen community-documenten meestal de route van **standaardpools zonder eigen OpenBook-markt en met lagere kosten (CPMM enz.)**. De exacte knopteksten volgen de huidige UI van de Raydium-site; op GTokenTool komt dat overeen met de opties **CPMM** (en CLMM enz.) in CreatePool.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Vereisten
 
 1. Een Solana-wallet; regel de freeze- en mintrechten van je token zoals Raydium dat vraagt (meestal moet je afstand doen van het bevriesrecht).
@@ -89,3 +85,4 @@ Heb je een openingstijd in de toekomst ingesteld, dan zie je je positie mogelijk
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

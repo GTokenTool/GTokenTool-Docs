@@ -8,10 +8,6 @@ description: "شرح نمط «الحجم المضاد للاعتراض» في ص
 
 يمكنك الدخول من مدخل Jup [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) أو من [مدخل Raydium](raydium-volume-bot.md)، ثم اختيار «الحجم المضاد للاعتراض» في «النمط».
 
-## فيديو تعليمي
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## قبل أن تبدأ
 
 1. حاسوب أو هاتف، مع محفظة Solana مثبّتة ([تثبيت محفظة Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -79,3 +75,4 @@ description: "شرح نمط «الحجم المضاد للاعتراض» في ص
 > تحتفظ GTokenTool بحق تعديل هذا الإعلان أو تغييره أو إلغائه في أي وقت ولأي سبب، دون إشعار مسبق.
 >
 > المعلومات أعلاه للاطلاع فقط؛ ولا توصي GTokenTool بأي أصل رقمي أو منتج أو نشاط على هذه المنصة ولا تضمنه. أسعار الأصول الرقمية شديدة التقلب، ويحمل الاستثمار والتداول مخاطر كبيرة. **استثمر بحذر.**
+

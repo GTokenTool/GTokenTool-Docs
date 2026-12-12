@@ -9,10 +9,6 @@ Công cụ gửi hàng loạt của GTokenTool dùng để gửi SOL hoặc toke
 
 Phí nền tảng **0.004 SOL / giao dịch**. SOL tối đa **19** địa chỉ/tx; SPL tối đa **8**. Danh sách dài sẽ tách nhiều giao dịch và cần ký nhiều lần.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Chuẩn bị
 
 1. Ví Solana ([Hướng dẫn cài Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -109,3 +105,4 @@ Khóa riêng và chữ ký xử lý trên trình duyệt; nền tảng không l�
 > GTokenTool có thể sửa, đổi hoặc hủy thông báo này bất cứ lúc nào mà không cần báo trước.
 >
 > Thông tin chỉ để tham khảo. GTokenTool không khuyến nghị hay bảo đảm bất kỳ tài sản ảo, sản phẩm hay khuyến mãi nào. Giá biến động mạnh, rủi ro cao. **Đầu tư thận trọng.**
+

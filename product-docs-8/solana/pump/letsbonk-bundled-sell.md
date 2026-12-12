@@ -8,10 +8,6 @@ description: "Vente en un clic sur Letsbonk ; la page produit correspond à la v
 
 Cet outil sert à vendre en un clic sur Letsbonk. Ouvrez [Vente par lots multi-portefeuilles](https://sol.gtokentool.com/zh-CN/pump/pumpSell) : le titre du formulaire vide est « Vente par lots multi-portefeuilles ». Les étapes sont identiques à celles du guide Vente en un clic sur Pump ; cette page conserve la vidéo d’origine.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Prérequis
 
 1. Un ordinateur ou un téléphone, avec un portefeuille Solana installé ([installer Phantom](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -80,3 +76,4 @@ Le formulaire précise : 0.005 SOL de frais de service par portefeuille (0.001 p
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

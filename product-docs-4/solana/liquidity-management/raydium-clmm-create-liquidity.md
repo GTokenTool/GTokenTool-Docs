@@ -6,6 +6,10 @@ description: "En la página única de creación, elige Raydium CLMM de liquidez 
 
 La herramienta de **creación de pools** reúne varios DEX en una página: conectas el monedero, eliges **CLMM stable**, indicas el par y las cantidades (o el precio) y firmas. La entrada actual es [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); este artículo solo cubre **CLMM stable**.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 La comisión es de **0,08 SOL por pool** (una vez). Aparte, la cadena cobra la creación y el alquiler: oficialmente unos **0,15 SOL**; se recomienda reservar unos **0,25 SOL**. Raydium **CLMM** es liquidez concentrada; sirve para aportar alrededor de un rango de precio y admite pool de una sola moneda (solo el token objetivo).
 
 ## Antes de empezar
@@ -91,3 +95,4 @@ Guarda la **dirección** y la firma, y confirma que recibiste LP o el NFT de pos
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

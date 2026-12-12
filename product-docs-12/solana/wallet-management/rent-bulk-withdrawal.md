@@ -14,10 +14,6 @@ Rente in bulk terugvorderen en rente terugvorderen voor de huidige wallet zijn *
 
 In deze modus importeer je de privésleutels van meerdere wallets en sluit je in één keer alle ongebruikte accounts. De servicekosten blijven **5%** van het teruggehaalde bedrag. De pagina meldt: elk adres heeft ongeveer **0.00001 GAS** nodig en het saldo moet hoger zijn dan **0.001 SOL** om te kunnen terugvorderen; **gebruik bij voorkeur een betaalwallet** die de GAS voor je betaalt. **USDC wordt niet teruggehaald.**
 
-## Videotutorial
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([installatiehandleiding voor de Phantom-wallet](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) om verbinding te maken en (optioneel) de gas te betalen.
@@ -106,3 +102,4 @@ Controleer de samenvatting (aantal accounts in totaal, terug te halen SOL, aanta
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

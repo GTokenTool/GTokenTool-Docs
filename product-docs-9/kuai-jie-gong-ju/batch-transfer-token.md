@@ -6,6 +6,10 @@ description: Token von einer Adresse an viele Empfänger senden. CSV-Import, gle
 
 Das Tool ist für Entwickler und Projektteams gedacht, die Token regelmäßig in großen Mengen verteilen. Über eine schlichte Oberfläche bist du in unter einer Minute vom Adress-Import bis zur bestätigten Überweisung durch.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/_h8hc6uVms8" %}
+
 ## Vorbereitung
 
 * Wallet verbinden und Netzwerk prüfen; native Währung für Gas und Servicegebühr bereithalten.
@@ -73,3 +77,4 @@ GTokenTool ist ein effizientes, sicheres Automatisierungstool für die Solana-Ch
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

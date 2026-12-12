@@ -8,6 +8,10 @@ description: "Token à dividendes aux détenteurs : la taxe de transaction est c
 
 Le token à dividendes aux détenteurs convertit une partie des frais d’achat et de vente en une devise de dividendes définie, puis la distribue aux détenteurs qui atteignent la détention minimale, au prorata de leur position. Plus vous détenez et plus vous conservez longtemps, plus vous recevez.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Les dividendes proviennent des transactions réelles : leur montant dépend du volume. La logique du contrat est plus complexe que celle d’un token standard et le gas de transaction est plus élevé.
 
 ## Prérequis
@@ -91,3 +95,4 @@ La page affiche l’adresse du contrat ainsi qu’un accès à la « Gestion du 
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

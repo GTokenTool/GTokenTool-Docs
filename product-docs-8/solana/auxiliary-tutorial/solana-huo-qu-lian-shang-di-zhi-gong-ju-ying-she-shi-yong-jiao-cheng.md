@@ -9,10 +9,6 @@ hidden: true
 
 Sur Solana, que vous émettiez un token, ajoutiez de la liquidité ou verrouilliez des actifs, vous croisez plusieurs types d’« adresses » : adresse de portefeuille, mint du token, compte de token associé (ATA), pool de liquidité, Market ID, signature de transaction, etc. Bien comprendre ces correspondances évite de créditer le mauvais compte ou de chercher le mauvais pool.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Prérequis
 
 1. Ouvrir [Solscan](https://solscan.io) ou [Solana Explorer](https://explorer.solana.com) dans le navigateur.
@@ -58,8 +54,6 @@ Si vous utilisez [l’assistant de portefeuille local](https://sol.gtokentool.co
 
 ## Questions fréquentes
 
-### Q: Pourquoi les entrées de la vidéo diffèrent-elles de la version actuelle ?
-
 **A:** Après la refonte du produit, certains outils ont été fusionnés (par exemple la création de pool est regroupée dans CreatePool). Fiez-vous aux URL actuelles et au tableau de cette page ; la vidéo sert de référence conceptuelle.
 
 ## Rejoindre GTokenTool
@@ -75,3 +69,4 @@ Si vous utilisez [l’assistant de portefeuille local](https://sol.gtokentool.co
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

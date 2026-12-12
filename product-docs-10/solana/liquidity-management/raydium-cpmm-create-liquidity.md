@@ -8,6 +8,10 @@ description: "Birleşik likidite oluşturma sayfasında Raydium CPMM seçin; Ope
 
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**CPMM**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **CPMM** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: zincir üstü havuz açma maliyeti yaklaşık **0.26–0.28 SOL** düzeyindedir (ağ ücreti hariç); geçerli olan sayfadaki tutardır. Raydium **CPMM** (sabit çarpım, yeni standart havuz). Sayfadaki açıklamaya göre yeni CPMM oluştururken Raydium resmi taraf yaklaşık **0.2 SOL** düzeyinde ücret alır (zincir üstü hesaplar ve GAS dahil; geçerli olan sayfadaki bilgidir).
 
+## Video rehberi
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) ve **Solana Mainnet** bağlantısı.
@@ -87,3 +91,4 @@ Oluşturma başarılı olduktan sonra **havuz adresini** ve işlem imzasını ka
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

@@ -4,10 +4,6 @@ Công cụ phát hành token trên Tron của GTokenTool dùng để phát hành
 
 Phí triển khai nền tảng cố định **500 TRX**. Năng lượng cần cho việc phát hành được thuê tự động theo giá thị trường ngay khi nhấp tạo, không cần stake trước: token chuẩn cần khoảng **720,000** năng lượng, token có thuế khoảng **950,000** năng lượng, trang sẽ hiển thị tổng dự kiến theo báo giá thời gian thực.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Chuẩn bị
 
 1. TronLink, hoặc bất kỳ ví trình duyệt nào inject đối tượng TRON.
@@ -109,3 +105,4 @@ Tiền thuê năng lượng thay đổi theo thị trường, trước khi gửi
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

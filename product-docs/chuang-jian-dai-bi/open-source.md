@@ -12,8 +12,6 @@ description: G TOKEN官網：https://www.gtokentool.com
 
 ### CORE開源教程：
 
-{% embed url="https://www.youtube.com/watch?v=MiZkJJTwL4k" %}
-
 <div data-full-width="false"><figure><img src="../.gitbook/assets/image (154).png" alt=""><figcaption></figcaption></figure></div>
 
 #### 進入core鏈驗證程式碼開源。
@@ -49,3 +47,4 @@ description: G TOKEN官網：https://www.gtokentool.com
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

@@ -5,10 +5,6 @@ icon: lock
 
 # Gestão de autoridades Solana (mint, freeze, revoke)
 
-### Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Gestão de autoridades Solana (mint, freeze, revoke)
 
 The **GTokenTool** platform's **Solana Revoke Token Authority** tool allows project managers to permanently renounce minting, freezing, or metadata update rights with zero coding. By locking these authorities, it enhances investor trust and ensures project decentralization. This high-speed, secure utility provides a professional advantage for teams aiming to demonstrate long-term commitment and transparency. It is the ideal solution for developers seeking to build community confidence on the Solana network.
@@ -133,3 +129,4 @@ Click the corresponding button, and then click "`Confirm`". The wallet page will
 > **Aviso de risco**
 >
 > As informações são apenas para referência. A GTokenTool não recomenda nem garante nenhum ativo. Os preços são voláteis — invista com cuidado.
+

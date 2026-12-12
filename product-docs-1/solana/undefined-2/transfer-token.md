@@ -9,10 +9,6 @@ GTokenTool 일괄 전송 도구는 **하나의 지갑**에서 여러 주소로 S
 
 플랫폼 수수료는 **거래당 0.004 SOL**입니다. SOL은 거래당 최대 **19**개 주소, SPL은 최대 **8**개입니다. 주소가 많으면 여러 거래로 나뉘며 여러 번 서명해야 합니다.
 
-## 동영상 튜토리얼
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## 준비 사항
 
 1. Solana 지갑 ([Phantom 지갑 설치 가이드](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -109,3 +105,4 @@ GTokenTool 일괄 전송 도구는 **하나의 지갑**에서 여러 주소로 S
 > GTokenTool은 사전 고지 없이 본 고지를 수정·변경·취소할 수 있습니다.
 >
 > 본 정보는 참고용입니다. GTokenTool은 플랫폼의 가상자산·상품·프로모션을 추천하거나 보장하지 않습니다. 가격 변동성이 크며 큰 위험이 따릅니다. **신중히 투자하세요.**
+

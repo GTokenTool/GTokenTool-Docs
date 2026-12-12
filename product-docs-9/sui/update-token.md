@@ -6,10 +6,6 @@ description: "Token-Infos auf Sui aktualisieren: Name, Symbol und Logo auf der V
 
 Die Sui-Verwaltungsseite von GTokenTool enthält die Funktion „Infos ändern“: „Token verwalten“ öffnen, Token suchen oder auswählen und auf den Tab „Infos ändern“ wechseln – dort änderst du Name, Symbol, Logo und Beschreibung, ohne auf eine andere Seite zu gehen. Ob das geht, hängt davon ab, ob der Token das Recht zur Änderung der Metadaten behalten hat.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -78,3 +74,4 @@ Nach der Transaktion zeigt die Seite den Hash; ein Klick darauf führt zu Suisca
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

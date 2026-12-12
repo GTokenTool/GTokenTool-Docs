@@ -8,10 +8,6 @@ Mit dem Market-Cap-Management legst du Handelsaufträge vorab fest und lässt si
 
 Diese Anleitung startet über den Einstieg „Market Cap“, dort ist PumpFun AMM der Standard-DEX; als vollständiges Beispiel dient „Pump“. Hinweise zu Anti-Sandwich-Volumen, Dump mit Multithreading und zum Raydium-Einstieg stehen in den Links am Ende.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Handy mit Solana-Wallet ([Phantom-Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -138,3 +134,4 @@ Nach „Start“ lässt du die Seite offen, zum Beenden klickst du auf „Stop�
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -6,6 +6,10 @@ description: "How GTokenTool's 7 token types differ and which one to pick: stand
 
 You choose the type once, under **Select token type** on the create page. It defines the contract's trading mechanics and fee structure. Choosing wrong means deploying again, so check the table below against what you need first.
 
+## Video tutorial
+
+{% embed url="https://youtu.be/ez5duspVQEc" %}
+
 | Type | How it works | Best for | BSC fee | Things to know |
 | --- | --- | --- | --- | --- |
 | [Standard token](../evm/start/multi-chain-support.md) | No trading tax and no extra mechanics, so the contract stays clean | Projects that want a plain contract to run themselves | 0.05 BNB | Wallets, DEXes, and explorers all read it as a standard token |
@@ -45,3 +49,4 @@ Yes. They are two separate deployments with two unrelated contracts, and each on
 ### Q: How do type and chain combine
 
 Types work the same on every EVM chain and the flow is identical. Pick the type on this page first, then choose your chain and entry point in [Create a token on each chain](biao-zhun-dai-bi/README.md).
+

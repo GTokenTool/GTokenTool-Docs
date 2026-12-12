@@ -6,6 +6,10 @@ description: "En la página única de creación, elige Raydium CPMM: sin OpenBoo
 
 La herramienta de **creación de pools** reúne varios DEX en una página: conectas el monedero, eliges **CPMM**, indicas el par y las cantidades (o el precio) y firmas. La entrada actual es [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); este artículo solo cubre **CPMM**.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 La comisión es de **0,08 SOL por pool** (una vez). Aparte, la cadena cobra la creación y el alquiler: unos **0,26–0,28 SOL** de coste en cadena (más red), según la página. Raydium **CPMM** es el pool estándar de producto constante; la página indica que Raydium cobra unos **0,2 SOL** por crear un CPMM nuevo (incluye cuentas y gas; manda la página).
 
 ## Antes de empezar
@@ -87,3 +91,4 @@ Guarda la **dirección** y la firma, y confirma que recibiste LP o el NFT de pos
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

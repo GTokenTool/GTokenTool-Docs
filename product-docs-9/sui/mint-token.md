@@ -8,10 +8,6 @@ Die Sui-Verwaltungsseite von GTokenTool hat eine integrierte Prägefunktion: „
 
 Die Plattformgebühr beträgt **1 SUI pro Vorgang** (maßgeblich ist die Anzeige auf der Seite), Netzwerk-Gas kommt extra.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -82,3 +78,4 @@ Nach der Transaktion zeigt die Seite den Hash; ein Klick darauf führt zu Suisca
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

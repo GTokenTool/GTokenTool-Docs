@@ -10,10 +10,6 @@ GTokenTool’un token klonlama aracı mevcut bir Solana tokenının parametreler
 
 Klonlanan token tamamen yeni ve bağımsız bir tokendır; sözleşme adresi orijinalden farklıdır ve ikisi zincir üstünde birbiriyle ilişkili değildir. Aynı türde tokenı hızlıca yayınlamak, prototip veya test yapmak isteyen proje ekipleri ve geliştiriciler için uygundur.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon.
@@ -111,3 +107,4 @@ Bilgilerin doğru olduğunu kontrol ettikten sonra gönderin. Cüzdanda işlem o
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

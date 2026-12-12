@@ -8,10 +8,6 @@ MetaMask est un portefeuille sous forme d’extension de navigateur, compatible 
 
 Ce guide décrit une installation complète sur navigateur de bureau, puis l’ajout du réseau **BNB Chain** ; les points spécifiques à l’application mobile sont regroupés en fin de page.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Prérequis
 
 1. Un ordinateur avec Chrome, Edge, Brave ou Firefox installé.
@@ -143,3 +139,4 @@ Téléphone et ordinateur peuvent partager le même portefeuille : sur mobile, c
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

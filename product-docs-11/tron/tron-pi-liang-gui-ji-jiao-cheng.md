@@ -4,10 +4,6 @@ Lo strumento di raccolta in blocco di GTokenTool porta TRX o asset TRC-20 da pi�
 
 La commissione di servizio è di **2 TRX per ogni indirizzo raccolto**, l'energia di rete è a parte; se l'indirizzo di origine non ha energia, lo strumento ne noleggia prima **65.000**. Le chiavi private servono solo in memoria su questa pagina per la firma locale.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/yYtEoT5L_wA" %}
-
 ## Preparativi
 
 1. Un indirizzo di destinazione che riceve gli asset.
@@ -103,3 +99,4 @@ Se lasci vuoto l'importo, lo strumento porta via tutto quello che c'è nel porta
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -14,10 +14,6 @@ Tutorial ini menjelaskan cara melepas tiga otoritas token Solana lewat GTokenToo
 Token yang diterbitkan di GTokenTool dan sudah mengunggah logo memiliki ketiga otoritas ini; token dari platform lain mungkin hanya membawa dua atau satu. Di mana pun token dibuat, otoritasnya bisa dilepas dengan GTokenTool.
 {% endhint %}
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Persiapan
 
 1. Dompet Solana yang memegang otoritas terkait token tersebut. Hanya dompet yang memegang otoritas saat ini yang bisa menandatangani pelepasan.
@@ -99,3 +95,4 @@ Setidaknya satu sakelar otoritas harus dinyalakan agar tombol konfirmasi bisa di
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

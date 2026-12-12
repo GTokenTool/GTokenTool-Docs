@@ -6,10 +6,6 @@ description: "De onderdelen van Sui: blockchain, token, consensus en netwerk."
 
 Sui spreek je uit als `swē`, afkomstig van het Japanse woord voor het element water. Die invloed zie je terug in de naam van de blockchain, in de tokens (SUI en MIST) en in de merkuitstraling. Deze pagina behandelt de belangrijkste onderdelen van het Sui-platform, zodat je als beginner snel een goed beeld krijgt.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Belangrijkste onderdelen
 
 Waar in dit document over Sui wordt gesproken, bedoelen we alles wat samen dit blockchainsysteem vormt: de blockchain zelf, de verschillende netwerken (zoals Mainnet), de activiteit on-chain (transacties en objecten), de gedistribueerde partijen die die activiteit valideren (validators) en de volledige nodes die transacties uitvoeren.
@@ -68,3 +64,4 @@ Sui heeft meerdere netwerken met elk een eigen doel:
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

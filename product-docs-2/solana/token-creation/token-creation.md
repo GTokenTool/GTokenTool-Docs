@@ -6,11 +6,11 @@ description: Tạo token SPL trên Solana một cú nhấp, không cần viết 
 
 Công cụ tạo token một cú nhấp của GTokenTool biến việc tạo token SPL thành một biểu mẫu trực quan: điền tên, ký hiệu, độ chính xác, tổng cung và tải Logo lên, xác nhận là token đã lên Solana, không cần viết code. Công cụ còn hỗ trợ tạo địa chỉ hợp đồng "vanity", và ngay khi tạo có thể chọn từ bỏ quyền cập nhật, đóng băng hay mint thêm.
 
-Bài này nói về token SPL chuẩn. Cần token có phí giao dịch thì xem [Tạo token phí giao dịch SPL Token 2022](token-2022-creation.md).
-
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
+Bài này nói về token SPL chuẩn. Cần token có phí giao dịch thì xem [Tạo token phí giao dịch SPL Token 2022](token-2022-creation.md).
 
 ## Chuẩn bị
 
@@ -184,3 +184,4 @@ Tạo thành công, trang sẽ bật hộp thông báo kèm địa chỉ token, 
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

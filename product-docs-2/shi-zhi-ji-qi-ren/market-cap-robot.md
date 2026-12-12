@@ -6,6 +6,10 @@ description: "Bot vốn hóa: dùng ví hàng loạt của bạn để tạo kh�
 
 Bot vốn hóa dùng một loạt ví bạn tạo hoặc nhập để mua bán token của mình: khối lượng giao dịch và độ sôi động người giữ đến từ ví bạn kiểm soát, không phải ví thuê. Chiến lược gồm mua, bán, tạo khối lượng, mua thấp bán cao (kèm chống kẹp), chỉnh được khoảng tiền, khoảng cách và trượt giá; mỗi giao dịch ghi vào nhật ký chạy.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 Bot chạy trong tab trình duyệt của bạn, không tải lên máy chủ; mạng theo menu đầu trang, mọi chuỗi EVM trang chính hỗ trợ đều dùng được.
 
 ## Chuẩn bị
@@ -78,3 +82,4 @@ Nhật ký hiển thị theo vòng, theo lệnh; mã giao dịch nhấp xem đư
 ### Q: Tạo khối lượng tốn bao nhiêu?
 
 **A:** Hao hụt cố định mỗi vòng mua bán xem mục “Kết quả và lưu ý”; mục tiêu là giảm lỗ cố định xuống thấp nhất, không phải kiếm lời.
+

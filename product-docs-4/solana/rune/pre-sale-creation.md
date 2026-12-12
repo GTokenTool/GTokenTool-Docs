@@ -10,10 +10,6 @@
   * **Modo**: interruptor. **Activado** = venta al contado (el pago se entrega al momento); **desactivado** = preventa (entrega manual o posterior).
 * **Requisitos**: el contrato del token, saldo suficiente de tokens para repartir y SOL para el gas.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/yozU3RQlW3I" %}
-
 ## Pasos para crear la preventa
 
 ### 1. Conecta el monedero
@@ -83,3 +79,4 @@ Si sale bien, aparece «Creado con éxito» y puedes ver la preventa en «`Gesti
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

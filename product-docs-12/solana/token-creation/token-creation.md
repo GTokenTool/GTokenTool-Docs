@@ -8,11 +8,11 @@ description: "Maak in één klik een SPL-token op Solana, zonder code, met de op
 
 Met de tokenmaker van GTokenTool wordt het aanmaken van een SPL-token een invulformulier: je vult naam, symbool, decimalen en supply in, uploadt een logo en bevestigt. Daarna staat je token op Solana, zonder dat je code hoeft te schrijven. De tool kan ook een vanity-contractadres genereren en je kiest bij het aanmaken of je afstand doet van het update-, bevries- en mintrecht.
 
-Deze pagina gaat over een standaard SPL-token. Wil je een token waarbij elke transfer een fee afdraagt, lees dan [Solana SPL Token 2022: token met overdrachtskosten maken](token-2022-creation.md).
-
 ## Videotutorial
 
-{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA" %}
+
+Deze pagina gaat over een standaard SPL-token. Wil je een token waarbij elke transfer een fee afdraagt, lees dan [Solana SPL Token 2022: token met overdrachtskosten maken](token-2022-creation.md).
 
 ## Vereisten
 
@@ -186,3 +186,4 @@ Na het aanmaken verschijnt een venster met het tokenadres. Kopieer en bewaar het
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

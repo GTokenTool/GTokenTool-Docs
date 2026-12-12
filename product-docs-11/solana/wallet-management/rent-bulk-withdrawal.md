@@ -12,10 +12,6 @@ Il recupero del rent in blocco e quello sul "Portafoglio attuale" sono **due sch
 
 In questa modalità importi le chiavi private di più portafogli e chiudi in un colpo solo i conti inutilizzati. La commissione resta il **5%** dell'importo recuperato. La pagina avvisa che ogni indirizzo richiede circa **0.00001 GAS** e un saldo superiore a **0.001 SOL**; **conviene usare un portafoglio che paga il GAS** al posto degli altri. **USDC non viene recuperato.**
 
-## Video tutorial
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) per collegarti e, se vuoi, pagare il GAS.
@@ -104,3 +100,4 @@ Controllati il riepilogo (numero totale di conti, SOL ritirabili, quantità sele
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

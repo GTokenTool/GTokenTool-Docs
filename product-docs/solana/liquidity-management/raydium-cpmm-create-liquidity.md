@@ -6,6 +6,10 @@ description: 在統一建立流動性頁選擇 Raydium CPMM，無需 OpenBook，
 
 GTokenTool 的**建立流動性池**工具把多平臺建池收進同一頁面：連線錢包後選擇池型別「**CPMM**」，填寫代幣對與數量（或價格），簽名即可上鍊。現網入口統一為 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只講解 **CPMM** 流程。 平臺服務費為 **0.08 SOL / 池**（建池時收取一次）。鏈上另計交易平臺建池費/賬戶租金：約 **0.26–0.28 SOL** 鏈上建池成本量級（另加網路費），以頁面為準。 Raydium **CPMM**（恆定乘積，新標準池）。頁面說明：建立新 CPMM 時 Raydium 官方約收取 **0.2 SOL** 量級費用（含鏈上賬戶與 GAS 等，以頁面為準）。
 
+## 影片教學
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包 Phantom 安裝教程](https://docs.gtokentool.com/tw/solana/auxiliary-tutorial/phantom-wallet-installation)），並連線 **Solana Mainnet**。
@@ -85,3 +89,4 @@ CPMM **不需要** OpenBook 市場 ID，費用通常低於舊版需手建市場�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

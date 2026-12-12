@@ -4,10 +4,6 @@ description: Padrão experimental em que transferir já é negociar, sem swap, c
 
 # Token ERC-314
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/EJruZv9vP_w" %}
-
 ## 1. Apresentação
 
 O protocolo 314 é um padrão de token experimental que existe para cortar o custo alto das negociações e o caminho cheio de aprovações do fluxo tradicional. Diferente do swap de sempre, o 314 transforma transferência em negociação:
@@ -97,3 +93,4 @@ Depois de preencher, clique em “`Criar token`”, pague o Gas e pronto.
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

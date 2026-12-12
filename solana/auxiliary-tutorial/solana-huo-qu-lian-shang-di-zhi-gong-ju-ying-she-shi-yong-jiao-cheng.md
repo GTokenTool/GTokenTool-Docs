@@ -9,10 +9,6 @@ hidden: true
 
 在 Solana 上操作发币、加池、锁仓时，会遇到多种「地址」：钱包地址、代币 mint、关联代币账户（ATA）、流动性池、Market ID、交易签名等。弄清映射关系，能减少转错账户、找错池子的问题。
 
-## 视频教程
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## 准备事项
 
 1. 浏览器打开 [Solscan](https://solscan.io) 或 [Solana Explorer](https://explorer.solana.com)。
@@ -58,8 +54,6 @@ hidden: true
 
 ## 常见问题
 
-### Q: 为什么视频里的入口和现在不一样？
-
 **A:** 产品改版后部分工具已合并（例如建池统一到 CreatePool）。以现网 URL 与本页表格为准，视频作概念参考。
 
 ## 连接 GTokenTool
@@ -75,3 +69,4 @@ hidden: true
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

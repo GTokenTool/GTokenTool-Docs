@@ -6,6 +6,10 @@ description: Memilih Raydium CPMM di halaman buat likuiditas terpadu, tanpa Open
 
 Alat **buat pool likuiditas** GTokenTool menggabungkan pembuatan pool banyak platform dalam satu halaman: setelah menghubungkan dompet, pilih jenis pool **CPMM**, isi pasangan token dan jumlah (atau harga), lalu tanda tangani. Pintu masuk resmi terpadu di [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); artikel ini hanya menjelaskan alur **CPMM**.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 Biaya layanan platform **0,08 SOL / pool** (dipungut sekali saat membuat pool). On-chain ada biaya pembuatan pool/sewa akun: sekitar **0,26–0,28 SOL** biaya on-chain (ditambah biaya jaringan), ikuti halaman. Raydium **CPMM** (constant product, pool standar baru). Penjelasan halaman: membuat CPMM baru dikenakan biaya resmi Raydium sekitar **0,2 SOL** (termasuk akun on-chain dan GAS, ikuti halaman).
 
 ## Persiapan
@@ -87,3 +91,4 @@ Setelah berhasil, simpan **alamat pool** dan signature transaksi, pastikan dompe
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

@@ -6,6 +6,10 @@ description: "NFT- plus LP-Dividenden-Token: Die Handelssteuer geht gleichzeitig
 
 Der NFT- plus LP-Dividenden-Token verteilt die Handelsgebühr gleichzeitig an zwei Gruppen: Adressen, die ein NFT aus der gewählten Kollektion halten, und LPs, die Liquidität in den Pool gelegt haben. Ideal für Projekte mit bestehender NFT-Community, die NFTs und Token verbinden wollen.
 
+## Video-Tutorial
+
+{% embed url="https://youtu.be/QK8DcUxqw9k" %}
+
 Der NFT-Vertrag muss eine über die Plattform ausgegebene, nicht brennbare Kollektion sein; bei fremden ERC-721 kann der Scan Lücken haben und die Dividenden kommen nicht raus.
 
 ## Vorbereitung
@@ -91,3 +95,4 @@ Die Seite zeigt die Contract-Adresse und den Einstieg „Token-Verwaltung“. Da
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

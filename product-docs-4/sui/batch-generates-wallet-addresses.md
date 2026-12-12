@@ -8,10 +8,6 @@ Generar a mano varios monederos de Sui, y sobre todo hacer copia de seguridad de
 
 La generación es completamente local, no pasa por el servidor y es gratuita.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Un ordenador de confianza; conviene desconectar la red antes de generar.
@@ -72,3 +68,4 @@ Pulsa «Exportar Excel» para guardar direcciones y claves en local. Guárdalo s
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

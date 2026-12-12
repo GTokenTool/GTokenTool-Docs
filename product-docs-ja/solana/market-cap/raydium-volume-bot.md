@@ -6,12 +6,6 @@ description: Raydium 入口から同じ時価総額管理ツールに入りま�
 
 Raydium 入口で開くのは同じ「時価総額管理」ツールで、左ナビが Raydium、右側バーが「本モジュール · Raydium 専用」、デフォルト DEX が Raydium AMM になるだけです。ページタイトルは引き続き「時価総額管理」で、4 つのモード、ウォレット一覧、実行ログは Jup 入口と同じです。トークンペア、モード、費用の詳細は [時価総額管理ボット](jup-volume-bot.md) を参照してください。
 
-
-
-## 動画デモ
-
-{% embed url="https://youtu.be/y7C-xqEpGKQ" %}
-
 ## 準備
 
 1. パソコンまたはスマートフォン、および Solana ウォレットのインストール（[Phantom ウォレットのインストール](../auxiliary-tutorial/phantom-wallet-installation.md)）。
@@ -78,3 +72,4 @@ Raydium 入口を開きます：[https://sol.gtokentool.com/zh-CN/market/jupMark
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

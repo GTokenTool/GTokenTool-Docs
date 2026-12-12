@@ -9,10 +9,6 @@ Liegt der Token, den du handeln willst, auf Bonk, nutzt du weiterhin dieselbe Se
 
 Die vollständigen Schritte (Token-Paar wählen, Wallets importieren, vier Modi, Gebühren und Laufprotokoll) stehen unter [Market-Cap-Bot](jup-volume-bot.md). Hier geht es nur darum, Bonk zu treffen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Handy mit Solana-Wallet ([Phantom-Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -70,3 +66,4 @@ Prüfe die Parameter und klicke im „Laufprotokoll“ auf „Start“; lass die
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

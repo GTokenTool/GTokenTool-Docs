@@ -6,11 +6,11 @@ description: "Creare un NFT su Solana: scegli la modalità NFT, carica l'immagin
 
 La funzione NFT di GTokenTool serve a coniare NFT (token non fungibili) su Solana: carichi l'immagine, inserisci nome, simbolo e descrizione e, dopo la conferma, ottieni un oggetto digitale unico on-chain. Lo strumento segue lo standard Metaplex: non serve conoscere i dettagli del protocollo né scrivere codice.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
 Va bene per artisti digitali che pubblicano opere, per team che creano biglietti o tessere associative in NFT e per chiunque voglia coniare un ricordo on-chain. Se preferisci una versione con screenshot passo per passo, vedi [Come creare un NFT su Solana](solana-mint-nft.md).
-
-## Video tutorial
-
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Preparativi
 
@@ -114,3 +114,4 @@ Da quel momento puoi entrare in "`Gestisci token`" e trovare l'NFT appena creato
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

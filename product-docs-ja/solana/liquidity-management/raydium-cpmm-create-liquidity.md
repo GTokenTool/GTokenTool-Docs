@@ -6,6 +6,10 @@ description: 統一された流動性作成ページで Raydium CPMM を選択�
 
 GTokenTool の**流動性プール作成**ツールは、複数プラットフォームのプール作成を同じページにまとめています。ウォレットを接続し、プール種別「**CPMM**」を選び、トークンペアと数量（または価格）を入力して署名すればオンチェーンされます。現行の入口は [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) に統一されており、この記事では **CPMM** の流れだけを説明します。プラットフォームのサービス料は **0.08 SOL / プール**（プール作成時に 1 回徴収）。オンチェーンでは別途、取引所のプール作成費 / アカウントレントがかかり、約 **0.26〜0.28 SOL** のオンチェーン作成コスト（別途ネットワーク費）が目安です。ページ表示が基準です。Raydium **CPMM**（定積、新標準プール）。ページの説明では、新規 CPMM 作成時に Raydium 公式が約 **0.2 SOL** の費用を徴収する（オンチェーンアカウントと GAS などを含む。ページ表示が基準）とあります。
 
+## 動画チュートリアル
+
+{% embed url="https://youtu.be/LuwCsEjAEJg" %}
+
 ## 準備
 
 1. Solana ウォレット（[Phantom ウォレットのインストール](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）を **Solana Mainnet** に接続。
@@ -85,3 +89,4 @@ CPMM は OpenBook の Market ID が**不要**で、旧版のようにマーケ�
 > GTokenTool は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。
 >
 > 本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。**慎重に判断してください。**
+

@@ -8,10 +8,6 @@ Das Einsammel-Tool von GTokenTool holt SOL oder SPL-Token aus **vielen Wallets**
 
 Die Servicegebühr der Plattform beträgt **0,0005 SOL pro Adresse** (gezählt werden die tatsächlich eingesammelten Adressen). Laut Seitenhinweis passen etwa **8** SOL-Wallets oder etwa **5** Token-Wallets in eine Transaktion; maßgeblich ist der Hinweis auf der Seite vor dem Absenden.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) zum Verbinden der Seite und Prüfen des Ergebnisses.
@@ -107,3 +103,4 @@ Prüfe die Empfängeradresse vor der Ausführung. Private Schlüssel dienen nur 
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -10,10 +10,6 @@ Anti-MEV volume is a mode on the **Volume** page, not a separate URL. Choosing t
 
 You can start from the Jup entry [https://sol.gtokentool.com/en/market/jupMarket](https://sol.gtokentool.com/en/market/jupMarket) or the [Raydium entry](raydium-volume-bot.md), then select anti-MEV volume in **Mode**.
 
-## Video demo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Before you start
 
 1. A computer or a phone with a Solana wallet installed ([Phantom wallet installation guide](../auxiliary-tutorial/phantom-wallet-setup-guide.md)).
@@ -81,3 +77,4 @@ In **Run log**, click **Start**, and click **Stop** when you are done. Before a 
 > GTokenTool reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. **Invest with caution.**
+

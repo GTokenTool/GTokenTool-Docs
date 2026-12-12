@@ -7,10 +7,6 @@ hidden: true
 
 Khi phát hành token, thêm pool hay khóa trên Solana, bạn sẽ gặp nhiều loại “địa chỉ”: địa chỉ ví, mint của token, tài khoản token liên kết (ATA), pool thanh khoản, Market ID, chữ ký giao dịch... Nắm rõ quan hệ ánh xạ sẽ giúp tránh chuyển nhầm tài khoản hay tìm nhầm pool.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Chuẩn bị
 
 1. Mở [Solscan](https://solscan.io) hoặc [Solana Explorer](https://explorer.solana.com) trên trình duyệt.
@@ -56,8 +52,6 @@ Nếu dùng [Trợ lý ví cục bộ](https://sol.gtokentool.com/zh-CN/walletMa
 
 ## Câu hỏi thường gặp
 
-### Q: Sao lối vào trong video khác hiện tại?
-
 **A:** Sau khi sản phẩm đổi mới, một số công cụ đã được gộp lại (ví dụ tạo pool gom về CreatePool). Hãy lấy URL hiện tại và bảng trong trang này làm chuẩn, video chỉ để tham khảo khái niệm.
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
@@ -73,3 +67,4 @@ Nếu dùng [Trợ lý ví cục bộ](https://sol.gtokentool.com/zh-CN/walletMa
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

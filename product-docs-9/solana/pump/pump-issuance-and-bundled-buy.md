@@ -6,10 +6,6 @@ description: "Token auf Pump.fun erstellen und den Erstkauf der neuen Wallet zus
 
 Auf der Seite „Pump: Launch und Kauf“ trägst du die Token-Daten ein und lädst ein Logo hoch. Im selben Jito-Bundle, in dem der pump.fun-Token entsteht, läuft auch der Erstkauf der erstellenden Wallet – und optional der Kauf mehrerer importierter Wallets. Das Bundle wird atomar ausgeführt: alles klappt oder nichts. Ohne verbundene Wallet zeigt der Aktions-Button unten **Connect**; erst nach dem Verbinden erscheinen „Jetzt erstellen“ und die Stufen für das Trinkgeld (Bribe).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Vorbereitung
 
 1. Solana-Wallet ([Phantom Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)). Prüfe in der Kopfleiste, dass das Netzwerk **Solana Mainnet** ist.
@@ -123,3 +119,4 @@ Das Adresslimit im Leitfaden derselben Seite kann von „maximal 12 Adressen“ 
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

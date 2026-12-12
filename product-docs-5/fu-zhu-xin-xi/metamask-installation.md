@@ -8,10 +8,6 @@ A MetaMask é uma carteira em extensão de navegador, compatível com Chrome, Ed
 
 Este tutorial mostra a instalação do zero no navegador do computador e, no final, como adicionar a rede **BNB Chain**. As observações sobre o app de celular ficam no fim da página.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/LWRh4G8Bxkc" %}
-
 ## Antes de começar
 
 1. Um computador com Chrome, Edge, Brave ou Firefox instalado.
@@ -143,3 +139,4 @@ Celular e computador podem usar a mesma carteira: no app, escolha "Importar cart
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

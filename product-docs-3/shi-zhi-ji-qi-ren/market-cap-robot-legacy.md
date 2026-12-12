@@ -6,10 +6,6 @@ description: "Bot kapitalisasi pasar (versi lama): antarmuka dan alur versi sebe
 
 > Ini tutorial bot kapitalisasi pasar versi lama. Versi baru sudah tersedia; untuk antarmuka dan fiturnya lihat [Bot kapitalisasi pasar](market-cap-robot.md).
 
-## Tutorial video bot kapitalisasi pasar
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Chain dan Swap yang didukung bot kapitalisasi pasar
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +252,4 @@ Klik tombol kumpulkan di samping token terkait untuk mengumpulkan token dari sem
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

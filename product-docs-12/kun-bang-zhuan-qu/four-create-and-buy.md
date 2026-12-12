@@ -10,10 +10,6 @@ De **Four-zone van GTokenTool** bundelt «een Four.meme-token aanmaken» en «de
 
 Je hebt voor dit proces **geen browserwallet nodig**: betalen en aanmaken gebeurt met de wallets die je op de pagina importeert of genereert, en de privésleutel wordt alleen lokaal gebruikt om te ondertekenen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Vereisten
 
 1. Een computer of een telefoon.
@@ -157,3 +153,4 @@ Na succes zie je hieronder het **tokencontractadres** van deze aanmaak. Je kunt 
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als algemene informatie. GTokenTool doet geen aanbeveling of garantie met betrekking tot virtuele activa, producten of acties op dit platform. De prijzen van virtuele activa schommelen sterk en het verhandelen ervan brengt grote risico's met zich mee. **Investeer verstandig.**
+

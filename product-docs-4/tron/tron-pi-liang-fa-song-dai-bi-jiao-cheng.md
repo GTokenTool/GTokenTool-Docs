@@ -8,10 +8,6 @@ La herramienta de envío en lote de GTokenTool envía TRX o tokens TRC-20 desde 
 
 La comisión de plataforma es de **30 TRX por lote**, con un máximo de **200** direcciones por lote y sin coste por dirección; la energía se paga aparte. TRX y cualquier TRC-20 usan el mismo flujo.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Antes de empezar
 
 1. TronLink o cualquier monedero de navegador que inyecte el objeto de Tron.
@@ -122,3 +118,4 @@ Al enviar TRC-20 solo se aprueba al contrato de lote el total de este lote; no s
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

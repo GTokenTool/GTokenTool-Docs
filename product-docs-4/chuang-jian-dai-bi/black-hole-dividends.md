@@ -6,11 +6,13 @@ description: "Token de dividendos black hole: parte del impuesto se quema y part
 
 El token de dividendos black hole cobra una comisión en las compras y ventas: una parte se envía a la dirección black hole para quemarla y otra se reparte entre los tenedores que envían activamente sus tokens a la dirección black hole. El token con el que se pagan los dividendos y el reparto de tasas se eligen al desplegar; el token de dividendos no se puede cambiar después.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
 Los dividendos dependen del volumen real y de las quemas de los usuarios; no aparecen de la nada. La lógica del contrato es compleja y el gas es más alto; no se recomienda en cadenas con gas caro como ETH.
 
 ## Tutorial en vídeo
-
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
 
 ## Preparación
 
@@ -101,3 +103,4 @@ La página muestra la dirección del contrato y el acceso a «Gestión de tokens
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

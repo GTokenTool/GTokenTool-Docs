@@ -10,10 +10,6 @@ description: "TON’da tek tıkla token çıkarma akışının adım adım anlat
 
 GTokenTool TON sitesinde token adı, kısaltma, ondalık, başlangıç basım miktarı, açıklama ve logo alanlarını doldurup cüzdanı bağlayarak dağıtım işlemini imzalarsınız; TON üzerinde Jetton tokenı çıkarmak için kod yazmanız gerekmez.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Önkoşullar
 
 1. Tonkeeper cüzdanı ([Tonkeeper cüzdan kurulumu rehberi](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -104,3 +100,4 @@ Dağıtım başarılı olduğunda otomatik olarak token detay sayfasına yönlen
 > GTokenTool bu bildirimi önceden haber vermeksizin, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir dijital varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Dijital varlıkların fiyatları yüksek dalgalanma gösterir; dijital varlık alıp satmak ciddi risk taşır. **Dikkatli yatırım yapın.**
+

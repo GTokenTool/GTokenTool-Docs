@@ -4,10 +4,6 @@ Công cụ gửi hàng loạt của GTokenTool dùng để gửi TRX hoặc toke
 
 Phí dịch vụ nền tảng là **30 TRX / lô**, mỗi lô tối đa **200** địa chỉ, không tính theo địa chỉ; năng lượng mạng tính riêng. TRX và mọi token TRC-20 dùng chung một quy trình.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/DQ1YmRUB7MM" %}
-
 ## Chuẩn bị
 
 1. TronLink, hoặc bất kỳ ví trình duyệt nào inject đối tượng TRON.
@@ -118,3 +114,4 @@ Khi gửi TRC-20, chỉ tổng tiền của lô này được cấp quyền cho 
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

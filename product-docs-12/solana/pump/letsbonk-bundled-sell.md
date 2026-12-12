@@ -8,10 +8,6 @@ description: "Handleiding voor verkopen in één klik op LetsBonk; de productpag
 
 Deze functie gebruik je om op LetsBonk in één klik te verkopen. Open [Batchverkoop met meerdere wallets](https://sol.gtokentool.com/zh-CN/pump/pumpSell); de titel boven het lege formulier is “Batchverkoop met meerdere wallets”. De stappen zijn gelijk aan die in Pump: verkopen in één klik; op deze pagina staat de originele video.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een geïnstalleerde Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation "relative-link")).
@@ -80,3 +76,4 @@ De kostenuitleg in het formulier meldt: servicekosten 0.005 SOL per wallet (abon
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

@@ -6,10 +6,6 @@ description: "Da cosa è composta la rete Sui: blockchain, token, consenso e ret
 
 Sui si pronuncia `swē` e viene da una parola giapponese che indica l'elemento acqua: un'influenza che si ritrova nel nome della blockchain, nei token (SUI e MIST) e nell'immagine del brand. Questa pagina presenta i componenti principali della piattaforma Sui, per dare a chi inizia un quadro d'insieme.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Di cosa parliamo
 
 In questa pagina "Sui" indica l'insieme di tutto ciò che compone il sistema: la blockchain vera e propria, le reti (per esempio la Mainnet), l'attività on-chain (transazioni e oggetti), le entità distribuite che validano l'attività (i validator) e i full node che eseguono le transazioni.
@@ -68,3 +64,4 @@ Sui ha più reti, ognuna con uno scopo diverso:
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

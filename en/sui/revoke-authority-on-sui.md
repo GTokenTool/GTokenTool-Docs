@@ -10,10 +10,6 @@ The Sui token management page has **Revoke authority** built in: open **Token ma
 
 There's **no service fee for this (0 SUI)**; you only pay network gas.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Install Sui Wallet (now called Slush): [Sui Wallet setup guide](sui-wallet-setup-and-usage.md).
@@ -85,3 +81,4 @@ Confirm the transaction in the wallet popup. The fee is 0 SUI; you only pay netw
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

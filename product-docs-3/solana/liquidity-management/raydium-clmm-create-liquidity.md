@@ -6,6 +6,10 @@ description: Memilih Raydium CLMM likuiditas terpusat di halaman buat likuiditas
 
 Alat **buat pool likuiditas** GTokenTool menggabungkan pembuatan pool banyak platform dalam satu halaman: setelah menghubungkan dompet, pilih jenis pool **CLMM stable pool**, isi pasangan token dan jumlah (atau harga), lalu tanda tangani. Pintu masuk resmi terpadu di [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); artikel ini hanya menjelaskan alur **CLMM stable pool**.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 Biaya layanan platform **0,08 SOL / pool** (dipungut sekali saat membuat pool). On-chain ada biaya pembuatan pool/sewa akun: resmi sekitar **0,15 SOL**, disarankan menyiapkan sekitar **0,25 SOL**. Raydium **CLMM** (likuiditas terpusat), cocok untuk menyediakan likuiditas di rentang harga tertentu; mendukung pool satu token (hanya menyetor token tujuan).
 
 ## Persiapan
@@ -91,3 +95,4 @@ Setelah berhasil, simpan **alamat pool** dan signature transaksi, pastikan dompe
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

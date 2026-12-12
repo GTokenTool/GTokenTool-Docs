@@ -6,6 +6,10 @@ description: "Token de dividendos para tenedores: el impuesto se convierte en la
 
 El token de dividendos para tenedores convierte parte de las comisiones de compra y venta en la moneda de dividendos elegida y la reparte según el peso de tenencia entre quienes cumplen el mínimo. Cuanto más y durante más tiempo mantengas, mayor será tu parte.
 
+## Videotutorial
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Los dividendos vienen de transacciones reales; el volumen determina cuánto se reparte. La lógica del contrato es más compleja que un token estándar y el gas es más alto.
 
 ## Preparación
@@ -89,3 +93,4 @@ La página muestra la dirección del contrato y el acceso a «Gestión de tokens
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo sin previo aviso.
 >
 > La información anterior es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. El precio de los activos virtuales es muy volátil y operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

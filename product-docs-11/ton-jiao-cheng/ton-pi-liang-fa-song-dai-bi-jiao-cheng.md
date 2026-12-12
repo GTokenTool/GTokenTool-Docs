@@ -6,10 +6,6 @@ description: "Invio in blocco TON: tutti i passaggi."
 
 Con lo strumento di invio in blocco mandi TON nativo o Jetton a più indirizzi in una volta: inserisci l'indirizzo del token, incolli o carichi la lista dei destinatari, controlli l'anteprima e firmi lotto per lotto nel portafoglio. Ogni lotto arriva a 100 indirizzi, la commissione di servizio è di 0,02 TON per indirizzo e il gas on-chain è a parte.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Preparativi
 
 1. Un portafoglio Tonkeeper ([Installare il portafoglio Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -112,3 +108,4 @@ Il contratto del batch trattiene una riserva per il gas e restituisce la parte n
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

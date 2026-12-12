@@ -8,10 +8,6 @@ Sui Wallet, Sui’nin resmi cüzdanıdır ve artık **Slush** adıyla kullanıl�
 
 Bu rehberde kurulum akışı resmi eklenti ve mobil uygulama üzerinden anlatılır. Başka bir eklenti cüzdanı kullanmak isterseniz unutmayın: Suiet Kasım 2026’da hizmetini durdurdu ve artık önerilmiyor.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Chrome veya Chromium tabanlı bir tarayıcı ya da Android cihazda Google Play kullanın.
@@ -112,3 +108,4 @@ Resmi cüzdan tamamen **Slush** adını aldı (eski adı Sui Wallet):
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

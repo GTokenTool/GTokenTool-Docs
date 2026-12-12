@@ -10,10 +10,6 @@ description: "Het traject van token maken op TON in één klik"
 
 Op de TON-site van GTokenTool vul je de naam, afkorting, decimalen, initiële mint, beschrijving en het logo in, verbind je je wallet en onderteken je de deploy-transactie. Daarna staat je Jetton-token op TON — zonder één regel code.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Vereisten
 
 1. Een Tonkeeper-wallet ([Tonkeeper installeren](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -104,3 +100,4 @@ Na een geslaagde deploy ga je automatisch naar de tokendetailpagina, waar je het
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De bovenstaande informatie is uitsluitend algemeen van aard. GTokenTool doet geen aanbeveling of garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

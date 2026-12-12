@@ -10,10 +10,6 @@
   * **Modus**: ein Schalter. **An** = Sofort-Modus, die Token kommen mit der Zahlung; **Aus** = Presale-Modus, die Ausgabe erfolgt manuell bzw. später.
 * **Was du vorher brauchst**: die Token-Adresse, genug Token im Wallet für die Verteilung und SOL für das Gas.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/yozU3RQlW3I" %}
-
 ## Schritte
 
 ### 1. Wallet verbinden
@@ -83,3 +79,4 @@ Nach dem Anlegen erscheint die Meldung „Erstellt“. Den Stand des Presales si
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

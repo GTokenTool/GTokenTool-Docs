@@ -10,10 +10,6 @@ Met de bulktransfer-tool van GTokenTool stuur je vanaf **één wallet** SOL of S
 
 De servicekosten van het platform bedragen **0.004 SOL per transactie**. Per transactie gaan er bij SOL maximaal **19** adressen mee en bij SPL-tokens maximaal **8**; bij meer adressen splitst de tool de lijst in meerdere transacties en moet je vaker ondertekenen.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([installatiehandleiding voor de Phantom-wallet](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -110,3 +106,4 @@ Je privésleutel en handtekeningen blijven in de browser; het platform bewaart j
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

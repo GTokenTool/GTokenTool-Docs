@@ -8,10 +8,6 @@ Di Solana, setiap akun token mengunci rent sekitar **0,00204 SOL**. Alat **tarik
 
 Biaya layanan **5%** dari jumlah yang dipulihkan (sekitar **0,0001 SOL** per akun). Saldo dompet harus lebih dari **0,001 SOL** untuk memulihkan (untuk biaya jaringan).
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -91,3 +87,4 @@ Beralih ke tab "Impor dompet massal" (URL berubah menjadi `rentRecovery?mode=bat
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

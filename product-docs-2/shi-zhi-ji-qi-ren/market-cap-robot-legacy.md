@@ -6,10 +6,6 @@ description: "Bot vốn hóa (bản cũ): giao diện và quy trình phiên bả
 
 > Đây là hướng dẫn bot vốn hóa bản cũ. Bản mới đã ra mắt; giao diện và tính năng xem [Bot vốn hóa](market-cap-robot.md).
 
-## Video hướng dẫn
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Chuỗi và Swap được hỗ trợ
 
 * ETH: Uniswap V2, Uniswap V3
@@ -234,3 +230,4 @@ Nhấp nút thu gom cạnh token để gom token mọi ví về ví chỉ địn
 * Thiếu cả Gas và coin bể gốc
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-11-24_10-10-19.png" alt=""><figcaption></figcaption></figure>
+

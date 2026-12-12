@@ -6,6 +6,10 @@ description: "Gom BNB hoặc token BEP20 từ nhiều ví về một địa ch�
 
 **Công cụ thu gom hàng loạt của GTokenTool** là giải pháp hợp nhất vốn mạnh mẽ, tổng hợp tài sản nhiều ví một lần. Công cụ hỗ trợ **thu gom theo loại tài sản, nhập khóa riêng nhiều địa chỉ, thực thi hoàn toàn tự động**, gom tài sản phân tán về một nơi. Ưu điểm là đơn giản hóa quản lý vốn, nâng cao hiệu quả hợp nhất và ngưỡng thao tác rất thấp. Đặc biệt phù hợp **nhà đầu tư Web3, người chuyên airdrop và đội quản lý tài sản** có nhiều ví phụ.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/56z-yi6AK6I" %}
+
 ## Chuẩn bị
 
 * Khóa riêng các ví nguồn cần thu gom, mỗi dòng một khóa.
@@ -51,3 +55,4 @@ Kiểm tra địa chỉ đích và số ví, nhấp “Bắt đầu thu gom”; 
 ### Q: Phí bao nhiêu?
 
 **A:** Trang EVM (BNB Chain, Ethereum, Base…) hiện không thu phí dịch vụ nền tảng cho thu gom hàng loạt, chỉ trả Gas on-chain từng ví, nên mỗi ví cần để một ít coin gốc, nếu không giao dịch thất bại. Trang Solana, TON, Sui, Tron thu theo tiêu chuẩn riêng, xem [Phí dịch vụ](../fu-wu-fei-yong.md).
+

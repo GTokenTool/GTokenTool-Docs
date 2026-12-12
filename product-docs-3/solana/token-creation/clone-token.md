@@ -8,10 +8,6 @@ Alat kloning token GTokenTool membaca parameter token Solana yang sudah ada (nam
 
 Hasil kloning adalah token yang benar-benar baru dan independen; alamat kontraknya berbeda dari token asli dan keduanya tidak memiliki kaitan on-chain. Cocok untuk proyek dan developer yang perlu cepat menerbitkan token sejenis, membuat prototipe, atau pengujian.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel.
@@ -109,3 +105,4 @@ Setelah memastikan info, kirim. Saat dompet menampilkan konfirmasi transaksi, kl
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

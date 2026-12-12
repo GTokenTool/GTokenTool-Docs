@@ -8,10 +8,6 @@ description: Anti-Sandwich-Volumen – der Modus auf der Seite für Marktkapital
 
 Der Einstieg führt über [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) oder den [Raydium-Einstieg](raydium-volume-bot.md); danach unter „Modus“ auf „Anti-Sandwich-Volumen“ klicken.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Handy mit Solana-Wallet ([Phantom-Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -79,3 +75,4 @@ Klicke im „Laufprotokoll“ auf „Start“, zum Beenden auf „Stop“. Ohne 
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

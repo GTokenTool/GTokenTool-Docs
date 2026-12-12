@@ -6,6 +6,10 @@ description: "Bot de valor de mercado: gere volume, compre, venda e opere as osc
 
 O bot de valor de mercado usa o lote de carteiras que você gerou ou importou para comprar e vender o seu próprio token: o volume e a movimentação de holders vêm de carteiras que estão sob o seu controle, não de carteiras alugadas. As estratégias são comprar, vender, gerar volume e operar as oscilações (comprar na baixa e vender na alta, inclusive com proteção contra sanduíche). Faixa de valor, intervalo e slippage são ajustáveis, e cada transação vai para o log de execução.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/wogKatGN3Ls" %}
+
 O bot roda na sua própria aba do navegador e não envia nada para servidor nenhum; a rede segue o menu do topo da página e qualquer rede EVM aceita pelo site funciona.
 
 ## Antes de começar
@@ -92,3 +96,4 @@ O log mostra rodada por rodada e operação por operação, e o hash da transaç
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

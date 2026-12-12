@@ -11,10 +11,6 @@ A holder dividend token is built on the Token-2022 standard. You set a transfer 
 
 If you just want to collect the fees yourself, see [Create a Solana SPL Token-2022 fee token](create-a-solana-spl-token-2022-fee-token.md).
 
-## Video tutorial
-
-{% embed url="https://youtu.be/VOwUVTgkgu8?si=HKuPSJwaLkg08YdT" %}
-
 ## Before you start
 
 1. A computer or phone.
@@ -169,3 +165,4 @@ You can also search the token address on the Solana explorer [https://solscan.io
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

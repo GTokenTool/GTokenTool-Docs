@@ -10,10 +10,6 @@ description: 关闭当前钱包的代币账户以回收租金；服务费为回�
 
 服务费为回收金额的 **5%**（约每账户 **0.0001 SOL**）。钱包余额需大于 **0.001 SOL** 才能回收（用于支付网络费）。
 
-## 视频教程
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## 准备事项
 
 1. Solana 钱包（[幻影钱包 Phantom 安装教程](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)）。
@@ -93,3 +89,4 @@ description: 关闭当前钱包的代币账户以回收租金；服务费为回�
 > GTokenTool 保留随时全权酌情因任何理由修改、变更或取消此公告的权利，无需事先通知。
 >
 > 以上信息内容仅供参考，GTokenTool 对本平台上的任何虚拟资产、产品或促销活动不做任何推荐或保证。虚拟资产的价格波动很大，投资交易虚拟资产将面临巨大风险。**请谨慎投资。**
+

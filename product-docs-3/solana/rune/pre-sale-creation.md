@@ -10,10 +10,6 @@
   * **Mode**: dikontrol sakelar. **Nyala** = mode spot (bayar langsung diterima); **Mati** = mode pra-penjualan (dibagikan manual/nanti).
 * **Prasyarat**: punya alamat token, dompet berisi token cukup untuk distribusi, dan SOL untuk gas.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/yozU3RQlW3I" %}
-
 ## Langkah membuat pre-sale
 
 ### 1. Hubungkan dompet
@@ -83,3 +79,4 @@ Setelah berhasil, muncul pemberitahuan "Berhasil dibuat". Selanjutnya Anda bisa 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

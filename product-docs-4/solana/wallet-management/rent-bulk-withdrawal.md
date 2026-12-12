@@ -12,10 +12,6 @@ La recuperación en lote y la de «monedero actual» son **la misma herramienta*
 
 En este modo puedes importar varias claves, escanear y cerrar cuentas inactivas de una vez. La comisión sigue siendo el **5 %** de lo recuperado. La página indica: cada dirección necesita unos **0,00001 GAS** y más de **0,001 SOL** para recuperar; **se recomienda un monedero pagador**. **USDC no se recupera.**
 
-## Videotutorial
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) para conectar y, opcionalmente, pagar el gas.
@@ -104,3 +100,4 @@ Revisa el resumen (cuentas totales, SOL a cobrar, seleccionadas) y pulsa «Recup
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

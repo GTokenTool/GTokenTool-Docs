@@ -8,11 +8,11 @@ description: "Kara delik temettülü token: işlem vergisinin bir kısmı yakıl
 
 Kara delik temettülü token, alım satım işlemlerinden işlem ücreti alır: bir kısmı kara delik adresine aktarılıp yakılır, bir kısmı da tokenını kara delik adresine bizzat gönderen sahiplere ödül olarak dağıtılır. Temettünün hangi tokenla ödeneceği ve verginin nasıl paylaştırılacağı dağıtım sırasında belirlenir; temettü tokenı dağıtımdan sonra değiştirilemez.
 
-Temettü gerçek işlem hacmine ve kullanıcıların kendi isteğiyle yaptığı yakma işlemlerine dayanır; kendiliğinden oluşmaz. Bu tür sözleşmelerin mantığı karmaşıktır ve işlem gas’ı yüksektir; ETH gibi gas’ı pahalı zincirlerde kullanılması önerilmez.
-
 ## Video rehberi
 
-{% embed url="https://www.youtube.com/watch?v=N_6A1fiSdr8" %}
+{% embed url="https://youtu.be/75-_mQAC8ow" %}
+
+Temettü gerçek işlem hacmine ve kullanıcıların kendi isteğiyle yaptığı yakma işlemlerine dayanır; kendiliğinden oluşmaz. Bu tür sözleşmelerin mantığı karmaşıktır ve işlem gas’ı yüksektir; ETH gibi gas’ı pahalı zincirlerde kullanılması önerilmez.
 
 ## Önkoşullar
 
@@ -103,3 +103,4 @@ Sayfa sözleşme adresini ve «Token yönetimi» girişini gösterir. Token olu�
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

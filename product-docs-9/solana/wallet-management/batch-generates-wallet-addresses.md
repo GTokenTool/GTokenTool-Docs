@@ -8,10 +8,6 @@ Das Tool **Wallets im Batch erzeugen** von GTokenTool generiert mehrere Solana-A
 
 Die Servicegebühr der Plattform beträgt **keine**. Die Erzeugung läuft vollständig lokal; die Plattform erhält weder Seed-Phrase noch private Schlüssel.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Smartphone mit Browser genügt (dieses Tool **braucht keine verbundene Wallet**).
@@ -77,3 +73,4 @@ Private Schlüssel und Erzeugung laufen lokal im Frontend; die Plattform speiche
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

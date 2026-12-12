@@ -8,6 +8,10 @@ description: "Birleşik likidite oluşturma sayfasında Raydium CLMM konsantre l
 
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**CLMM stabil havuz**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **CLMM stabil havuz** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: resmi taraf yaklaşık **0.15 SOL** alır; yaklaşık **0.25 SOL** ayırmanız önerilir. Raydium **CLMM** (konsantre likidite). Belirlediğiniz fiyat aralığı çevresinde likidite sağlamak için uygundur; tek tokenlı havuz (yalnızca hedef token yatırılır) desteklenir.
 
+## Video rehberi
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 ## Önkoşullar
 
 1. Bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) ve **Solana Mainnet** bağlantısı.
@@ -91,3 +95,4 @@ Oluşturma başarılı olduktan sonra **havuz adresini** ve işlem imzasını ka
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

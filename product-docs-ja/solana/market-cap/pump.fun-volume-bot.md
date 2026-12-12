@@ -7,9 +7,6 @@ hidden: true
 
 Pump.fun 時価総額ボットは、pump.fun 内盤の自動取引と一括取引に対応するボットシステムで、設定した目標価格に従って売買できます。複数アカウントを管理し、一括取引を効率よく実行して、取引コストと時間を削減し、資金効率を最適化します。
 
-## 動画デモ
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
 動画チュートリアル
 {% endembed %}
 
@@ -169,3 +166,4 @@ YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTo
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">は、理由の如何を問わず、本告知を随時変更・取消する権利を留保します。事前の通知は行いません。本情報は参考目的であり、GTokenTool は本プラットフォーム上のいかなる仮想資産、製品、キャンペーンについても推奨・保証を行いません。仮想資産は価格変動が大きく、取引には大きなリスクが伴います。慎重に判断してください。</mark>_
+

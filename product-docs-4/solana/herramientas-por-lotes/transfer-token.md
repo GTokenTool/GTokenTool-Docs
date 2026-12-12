@@ -11,10 +11,6 @@ La herramienta de transferencia por lotes de GTokenTool envía SOL o tokens SPL 
 
 La comisión de la plataforma es **0.004 SOL por transacción**. SOL admite hasta **19** direcciones por tx; SPL hasta **8**. Si hay más, se divide en varias transacciones y harán falta varias firmas.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Preparativos
 
 1. Una cartera Solana ([Guía de instalación de Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -111,3 +107,4 @@ Las claves privadas y firmas se procesan en el navegador; la plataforma no guard
 > GTokenTool puede modificar, cambiar o cancelar este aviso en cualquier momento sin previo aviso.
 >
 > La información es solo de referencia. GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción. Los precios son muy volátiles y el riesgo es alto. **Invierte con precaución.**
+

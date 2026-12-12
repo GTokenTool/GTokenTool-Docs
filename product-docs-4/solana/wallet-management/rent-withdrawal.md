@@ -8,10 +8,6 @@ En Solana, cada cuenta de token bloquea unos **0,00204 SOL** de alquiler. La her
 
 La comisión es el **5 %** de lo recuperado (unos **0,0001 SOL** por cuenta). El monedero debe tener más de **0,001 SOL** para recuperar (paga la red).
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=uTVSuehvnR8" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -91,3 +87,4 @@ Cambia a «importar varios monederos» (la URL pasa a `rentRecovery?mode=batch`)
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

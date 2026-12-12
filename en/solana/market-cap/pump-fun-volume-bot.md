@@ -9,9 +9,6 @@ hidden: true
 
 The Pump.fun volume bot is a bot system for automated and batch trading on the pump.fun bonding curve, buying and selling at a target price you set. It manages many accounts at once, so batches go out faster and cheaper, and your capital goes further.
 
-## Video demo
-
-{% embed url="https://youtu.be/wwexq1wDYP0" %}
 Video tutorial
 {% endembed %}
 
@@ -171,3 +168,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">reserves the right to change, suspend or cancel this announcement at any time and for any reason at its sole discretion, without prior notice. The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product or promotion on this platform. Virtual asset prices are highly volatile and trading them carries substantial risk. Invest with caution.</mark>_
+

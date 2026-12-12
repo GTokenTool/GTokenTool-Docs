@@ -8,10 +8,6 @@ description: "Raydium standart / CPMM gibi resmi arayüzlerde havuz açma ve kal
 
 Topluluk dokümanlarında "Raydium V3" genellikle **kendi OpenBook marketini oluşturmanın gerekmediği, ücreti daha düşük standart havuz (CPMM vb.)** yolunu ifade eder. Düğme metinleri için Raydium resmi sitesinin güncel arayüzü esas alınmalıdır; GTokenTool’da bu yol CreatePool içindeki **CPMM** (ve CLMM gibi) seçeneklerine karşılık gelir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Önkoşullar
 
 1. Bir Solana cüzdanı; tokenin dondurma/basım yetkileri Raydium’un istediği şekilde düzenlenmeli (genellikle dondurma yetkisinden vazgeçmek gerekir).
@@ -89,3 +85,4 @@ Açılış zamanı için Raydium genellikle UTC ve yerel saat dilimi karşılaş
 > GTokenTool bu duyuruyu önceden haber vermeksizin, herhangi bir gerekçeyle ve tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük ölçüde dalgalanır ve sanal varlık alım satımı ciddi riskler taşır. **Lütfen yatırımınızı dikkatle yapın.**
+

@@ -6,11 +6,11 @@ description: Tanpa menulis kode, membuat token Token-2022 dengan pajak transfer;
 
 Token-2022 adalah standar token generasi baru di Solana. Berbeda dari token SPL biasa, token ini bisa mengatur "pajak transfer" di tingkat kontrak: setiap transfer token otomatis memotong sebagian biaya sesuai tarif yang Anda atur, lalu ditarik oleh alamat penarikan untuk dividen proyek, buyback, atau marketing. GTokenTool mengubah konfigurasi ini menjadi formulir visual, tanpa menulis kode.
 
-Jika hanya perlu token biasa tanpa pajak, lihat [Solana: terbitkan token sekali klik](token-creation.md); cara menarik pajak ada di [Solana: menarik biaya SPL Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
-
 ## Tutorial video
 
-{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4" %}
+
+Jika hanya perlu token biasa tanpa pajak, lihat [Solana: terbitkan token sekali klik](token-creation.md); cara menarik pajak ada di [Solana: menarik biaya SPL Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).
 
 ## Persiapan
 
@@ -153,3 +153,4 @@ Anda juga bisa mencari alamat tersebut di block explorer Solana [https://solscan
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

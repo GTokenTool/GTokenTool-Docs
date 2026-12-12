@@ -6,10 +6,6 @@ description: "Componentes de la cadena Sui: blockchain, token, consenso y red."
 
 Sui se pronuncia `swē` y viene de la palabra japonesa para el agua; esa influencia se ve en el nombre de la blockchain, en el token (SUI y MIST) y en la imagen de marca. Este artículo presenta los componentes principales de Sui para que los principiantes tengan una visión general.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Contenido principal
 
 En este documento, «Sui» se refiere a todas las partes del sistema: la blockchain, las redes (por ejemplo Mainnet), la actividad en cadena (transacciones y objetos), las entidades distribuidas que validan (validadores) y los nodos completos que ejecutan transacciones.
@@ -68,3 +64,4 @@ Sui tiene varias redes con fines distintos:
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

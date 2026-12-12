@@ -10,10 +10,6 @@ description: "Uitleg van de modus «anti-MEV-volume» op de pagina marktkapitali
 
 Je komt binnen via de Jup-ingang [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) of de [Raydium-ingang](raydium-volume-bot.md) en kiest daarna in «Modus» voor «Anti-MEV-volume».
 
-## Videodemo
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Vereisten
 
 1. Een computer of telefoon met een Solana-wallet ([Phantom-wallet installeren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -81,3 +77,4 @@ Klik in «Uitvoeringslog» op «Start» en klik op «Stop» als je wilt stoppen.
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

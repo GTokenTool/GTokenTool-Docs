@@ -8,11 +8,11 @@ description: "Pazarlama geri dönüşlü token: işlem vergisi otomatik olarak p
 
 Pazarlama geri dönüşlü token, alım satım işlemlerinden işlem ücreti alır; bu ücret otomatik olarak pazarlama cüzdanına gider, likidite havuzuna geri döner veya tercihe göre yakılır. Pazarlama bütçesi gerçek işlemlerle kendiliğinden birikir, her seferinde elle para toplamayı gerektirmez; uzun vadeli tanıtım bütçesine ihtiyaç duyan projeler için uygundur.
 
-Alım ve satım vergisi ayrı ayrı ayarlanabilir; geri dönen kısım havuza eklenmeye devam eder, böylece likidite işlem hacmiyle birlikte derinleşir.
-
 ## Video rehberi
 
 {% embed url="https://youtu.be/St1s7sSG4ug" %}
+
+Alım ve satım vergisi ayrı ayrı ayarlanabilir; geri dönen kısım havuza eklenmeye devam eder, böylece likidite işlem hacmiyle birlikte derinleşir.
 
 ## Önkoşullar
 
@@ -94,3 +94,4 @@ Sayfa sözleşme adresini ve «Token yönetimi» girişini gösterir. Tokenın a
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda ve herhangi bir gerekçeyle değiştirme, güncelleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alıp satmak büyük risk taşır. **Yatırımınızı dikkatli yapın.**
+

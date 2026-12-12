@@ -8,10 +8,6 @@ description: Penjelasan mode "Volume anti-MEV" di halaman manajemen kapitalisasi
 
 Anda bisa masuk dari pintu Jupiter [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) atau [pintu Raydium](raydium-volume-bot.md), lalu pilih "Volume anti-MEV" di "Mode".
 
-## Demo video
-
-{% embed url="https://youtu.be/uO_NzeIGos8" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -79,3 +75,4 @@ Di "Log berjalan" klik "Mulai"; klik "Berhenti" untuk mengakhiri. Jika token bel
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

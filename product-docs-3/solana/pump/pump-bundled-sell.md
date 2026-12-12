@@ -6,10 +6,6 @@ description: Menjual posisi pump.fun dari beberapa dompet secara bundling dalam 
 
 "Jual massal banyak dompet" bisa menempatkan penjualan dari sekitar 34 alamat ke dalam satu eksekusi bundling, agar distribusi terkonsentrasi dalam satu blok. Halaman menampilkan biaya layanan **0,005 SOL per dompet** (anggota 0,001 SOL). Mengenai siapa yang membayar tip Jito/bribe, penjelasan biaya di formulir dan pengantar/panduan halaman tidak sepenuhnya sama; ikuti tampilan halaman sebelum mengirim (lihat langkah dan FAQ).
 
-## Tutorial video
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Persiapan
 
 1. Komputer atau ponsel dengan dompet Solana terpasang ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -95,3 +91,4 @@ Pengantar halaman dan baris "Pihak yang menanggung biaya" di panduan juga menuli
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

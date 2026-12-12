@@ -6,10 +6,6 @@ description: Compra un token de pump.fun con varios monederos importados en el m
 
 La «compra en lote con monederos importados» permite que varios monederos compren juntos a través de una ruta en el mismo Jito Bundle. La página indica: Pump pool interno y PumpSwap hasta unos **10** monederos, Raydium unos **15**; comisión **0,005 SOL por monedero** (0,001 con membresía) que, junto con la propina de Jito, paga el **primer monedero importado**; slippage fijo del 100 %.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/XoTYUGJOiRI" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)), en **Solana Mainnet**.
@@ -93,3 +89,4 @@ En «03 Propina de aceleración» elige por defecto / rápida / máxima o person
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

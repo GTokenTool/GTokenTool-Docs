@@ -10,10 +10,6 @@ L’outil de collecte groupée de GTokenTool permet de transférer les SOL ou le
 
 Les frais de service de la plateforme sont de **0.0005 SOL / adresse** (calculés sur les adresses réellement collectées). Selon la page, une transaction regroupe environ **8** portefeuilles SOL ou environ **5** portefeuilles de tokens ; référez-vous aux indications affichées avant la soumission.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/i-dLoyQJiQg" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ([Guide d'installation du portefeuille Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), pour connecter la page et vérifier le résultat.
@@ -109,3 +105,4 @@ Vérifiez l’adresse de réception avant de lancer l’opération. Les clés pr
 > GTokenTool se réserve le droit de modifier, changer ou annuler cette annonce à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif uniquement. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion présent sur cette plateforme. Les prix des actifs virtuels sont très volatils et le trading d’actifs virtuels comporte un risque élevé. **Investissez avec prudence.**
+

@@ -8,10 +8,6 @@ La herramienta de instantánea de GTokenTool lee el reparto de tenencias de un t
 
 Se usa para airdrops, para fijar derechos de voto o listas de recompensas, y también para ver la concentración de tenencias e identificar grandes tenedores.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/_0CcJeQTcHs" %}
-
 ## Antes de empezar
 
 1. La dirección del contrato del token (Mint Address).
@@ -86,3 +82,4 @@ Al terminar puedes ver el resultado y descargar los datos (xlsx, por defecto `wa
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

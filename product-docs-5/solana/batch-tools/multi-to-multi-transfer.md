@@ -8,10 +8,6 @@ A transferência muitos-para-muitos do GTokenTool faz **várias carteiras de ori
 
 A taxa de serviço da plataforma é de **0.001 SOL por par**, paga **pela carteira de origem daquele par** (a tarifa de rede é cobrada à parte).
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Antes de começar
 
 1. Uma carteira Solana ([Instalar carteira Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) para conectar à página, se ela pedir.
@@ -89,7 +85,6 @@ A chave privada é usada só localmente para assinar; a plataforma não coleta n
 
 **A:** Ela é usada apenas para assinar no front-end e não vai para nenhum servidor. Mesmo assim, use uma carteira dedicada com pouco saldo e confirme que está no site oficial.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -103,3 +98,4 @@ A chave privada é usada só localmente para assinar; a plataforma não coleta n
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

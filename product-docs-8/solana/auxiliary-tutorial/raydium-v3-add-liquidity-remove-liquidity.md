@@ -8,10 +8,6 @@ description: "Aide pour ajouter et retirer de la liquidité sur les interfaces o
 
 Dans la documentation communautaire, « Raydium V3 » désigne souvent le parcours **des pools standard sans OpenBook à créer soi-même et à frais réduits (CPMM, etc.)**. Les libellés de boutons exacts dépendent de l’interface actuelle de Raydium ; sur GTokenTool, cela correspond aux options **CPMM** (et CLMM, etc.) de CreatePool.
 
-## Tutoriel vidéo
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Prérequis
 
 1. Un portefeuille Solana ; le token doit respecter les exigences Raydium sur les autorités de gel / de mint (il faut souvent renoncer au gel).
@@ -89,3 +85,4 @@ Si une heure de lancement future est définie, la position peut rester invisible
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

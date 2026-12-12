@@ -8,10 +8,6 @@ Questa guida spiega come modificare le informazioni on-chain (i metadati) di un 
 
 Se puoi farlo o no dipende dall'autorità di aggiornamento (update authority): serve che in creazione tu non abbia rinunciato a quell'autorità e che il portafoglio collegato la possieda. Una volta rinunciato, le informazioni non si cambiano più.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Preparativi
 
 1. Un portafoglio Solana che possiede l'autorità di aggiornamento del token.
@@ -108,3 +104,4 @@ Puoi controllare i dati del token nel portafoglio oppure cercare l'indirizzo del
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

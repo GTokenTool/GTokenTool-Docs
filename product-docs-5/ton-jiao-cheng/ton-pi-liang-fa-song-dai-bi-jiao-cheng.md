@@ -6,10 +6,6 @@ description: Passo a passo completo do envio em lote na TON.
 
 Com a ferramenta de envio em lote, você manda TON nativo ou Jettons para vários endereços de uma vez. Informe o endereço do token, cole ou suba a lista de destinatários, confira a prévia e assine por lotes na carteira. Cada lote aceita até 100 endereços, com taxa de 0.02 TON por endereço e o Gas da rede à parte.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Antes de começar
 
 1. Uma carteira Tonkeeper ([como instalar a Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -112,3 +108,4 @@ O contrato em lote reserva Gas e devolve automaticamente o que não for usado.
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

@@ -9,10 +9,6 @@ hidden: true
 
 Werk je op Solana met token maken, liquiditeit toevoegen of vergrendelen, dan kom je verschillende soorten «adressen» tegen: walletadressen, token-mints, bijbehorende tokenaccounts (ATA's), liquiditeitspools, Market ID's en transactiesignaturen. Als je die verbanden kent, stort je minder snel naar het verkeerde account en zoek je minder snel de verkeerde pool.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Vereisten
 
 1. Open [Solscan](https://solscan.io) of [Solana Explorer](https://explorer.solana.com) in je browser.
@@ -58,8 +54,6 @@ Gebruik je de [lokale wallet-assistent](https://sol.gtokentool.com/zh-CN/walletM
 
 ## Veelgestelde vragen
 
-### Q: Waarom wijken de ingangen in de video af van nu?
-
 **A:** Na een herindeling van het product zijn sommige tools samengevoegd (pool aanmaken zit bijvoorbeeld allemaal in CreatePool). Volg de huidige URL's en de tabel op deze pagina; gebruik de video als conceptuele uitleg.
 
 ## Verbind met GTokenTool
@@ -75,3 +69,4 @@ Gebruik je de [lokale wallet-assistent](https://sol.gtokentool.com/zh-CN/walletM
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, om welke reden dan ook en naar eigen goeddunken te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is alleen bedoeld als algemene informatie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk en beleggen of handelen in virtuele activa brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

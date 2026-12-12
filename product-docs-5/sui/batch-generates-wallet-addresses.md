@@ -8,10 +8,6 @@ Criar várias carteiras Sui na mão dá muito trabalho, principalmente na hora d
 
 Todo o processo roda no navegador, sem passar por servidor, e não tem custo.
 
-## Tutorial em vídeo
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de começar
 
 1. Um computador confiável; de preferência, fique offline durante a geração.
@@ -72,3 +68,4 @@ Clique em «Exportar Excel» para salvar endereços e chaves privadas no seu com
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

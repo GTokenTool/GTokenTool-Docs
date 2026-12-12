@@ -8,10 +8,6 @@ Das **One-Click-Token-Tool für TON** ist ein schneller Weg für Projektteams un
 
 Auf der GTokenTool-TON-Seite trägst du Name, Kürzel, Dezimalstellen, Anfangsprägung, Beschreibung und Logo ein, verbindest deine Wallet und signierst das Deployment – schon ist dein Jetton-Token auf TON ausgegeben, ganz ohne Programmieren.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/O-lJQJFjF0A" %}
-
 ## Vorbereitung
 
 1. Tonkeeper-Wallet ([Tonkeeper installieren](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -102,3 +98,4 @@ Nach erfolgreichem Deployment öffnet sich automatisch die Token-Detailseite; do
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

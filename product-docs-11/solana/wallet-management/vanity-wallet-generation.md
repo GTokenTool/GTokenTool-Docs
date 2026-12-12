@@ -8,10 +8,6 @@ Lo strumento **Genera indirizzo vanity** di GTokenTool cerca in locale un indiri
 
 La commissione di servizio è **zero**. L'alfabeto è Base58 (58 caratteri) e **non comprende** `0`, `O`, `I`, `l`.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Preparativi
 
 1. Un computer, meglio con browser desktop: più thread usi, più potenza richiede.
@@ -90,3 +86,4 @@ La chiave privata è il controllo totale sugli asset. Fai un backup offline e no
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

@@ -14,10 +14,6 @@ Toplu kira geri alma ile “Mevcut cüzdan” kira geri alma **aynı aracın** f
 
 Bu modda birden çok cüzdanın özel anahtarını içe aktarıp atıl hesapları tek seferde tarayabilir ve kapatabilirsiniz. Hizmet ücreti yine geri alınan tutarın **%5**’idir. Sayfadaki bilgiye göre her adres için yaklaşık **0.00001 GAS** gerekir ve geri alma için bakiye **0.001 SOL**’den büyük olmalıdır; **ödemeyi karşılayan (sponsor) cüzdan kullanmanız önerilir**, GAS’ı bu cüzdan öder. **USDC geri alınmaz.**
 
-## Video rehberi
-
-{% embed url="https://youtu.be/gRyFP1W362k" %}
-
 ## Önkoşullar
 
 1. Bağlanmak ve (isteğe bağlı) Gas sponsorluğu yapmak için bir Solana cüzdanı ([Phantom cüzdan kurulum rehberi](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -106,3 +102,4 @@ Varsayılan olarak yalnızca boş hesaplar işlenir. “Tüm hesapları kapat”
 > GTokenTool bu duyuruyu önceden haber vermeksizin, dilediği gerekçeyle tamamen kendi takdirine bağlı olarak değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgilendirme amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

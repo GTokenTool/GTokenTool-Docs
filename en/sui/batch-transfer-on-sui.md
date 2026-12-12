@@ -10,10 +10,6 @@ GTokenTool's batch distribution tool has four modes: **one-to-many, many-to-one,
 
 The platform fee is **2 SUI per transfer** (check the page for the current rate). Network gas is extra.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Before you start
 
 1. Install Sui Wallet (now called Slush): [Sui Wallet setup and usage](sui-wallet-setup-and-usage.md).
@@ -96,3 +92,4 @@ Check the addresses and amounts (the amount list has to line up with the address
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

@@ -6,10 +6,6 @@ description: LetsBonk 發幣並捆綁買入流程；保留原影片並說明費�
 
 本工具用於在 LetsBonk 發幣並捆綁買入。操作與 PUMP發幣和捆綁買入教程 使用同一表單，可開啟 [Pump 開盤並買入](https://sol.gtokentool.com/zh-CN/pump/bundle)。同頁指南/FAQ 仍區分 LetsBonk：地址上限指南寫 Pump 最多 16 個匯入地址、LetsBonk **12** 個；FAQ 寫 Pump **0.02** SOL/地址（LetsBonk **0.03**），VIP 0.001。表單發行區則寫「最多支援 12 個地址」，每個地址 0.02 SOL。
 
-## 影片教程
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## 準備事項
 
 1. 電腦或手機，並已安裝 Solana 錢包（[幻影錢包 Phantom 安裝教程](../auxiliary-tutorial/phantom-wallet-installation "relative-link")）。
@@ -90,3 +86,4 @@ description: LetsBonk 發幣並捆綁買入流程；保留原影片並說明費�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

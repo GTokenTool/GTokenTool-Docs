@@ -6,10 +6,6 @@ GTokenTool'un Tron token oluşturma aracıyla TRON ağında standart TRC-20 ya d
 
 Platformun dağıtım ücreti sabittir: **500 TRX**. Token çıkarmak için gereken enerji, siz «Oluşturmaya başla»ya bastığınızda piyasa fiyatından otomatik olarak kiralanır, önceden stake etmeniz gerekmez: standart token için yaklaşık **720.000**, işlem vergili token için yaklaşık **950.000** enerji gerekir. Sayfa, canlı fiyata göre tahmini toplam tutarı gösterir.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Önkoşullar
 
 1. TronLink ya da TRON nesnesini sayfaya enjekte eden herhangi bir tarayıcı cüzdanı.
@@ -111,3 +107,4 @@ Enerji kirası piyasa koşullarına göre değişir; göndermeden önce sayfada 
 > GTokenTool bu duyuruyu önceden bildirimde bulunmaksızın, herhangi bir zamanda tamamen kendi takdirine göre değiştirme, düzenleme veya yürürlükten kaldırma hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca genel bilgi amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanma gösterir; sanal varlıklara yatırım yapmak ve işlem açmak ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

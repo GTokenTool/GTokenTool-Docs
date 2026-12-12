@@ -6,11 +6,11 @@ description: "Crie um NFT na Solana: escolha o modo NFT, envie a imagem, preench
 
 A criação de NFT do GTokenTool serve para cunhar NFTs na Solana: envie a imagem, preencha nome, símbolo e descrição e confirme — o resultado é um item digital único on-chain. A ferramenta segue o padrão oficial Metaplex, então você não precisa entender os detalhes do protocolo nem escrever código.
 
-Serve para artistas digitais publicarem obras, projetos criarem ingressos ou cartões de membro em NFT e usuários comuns cunharem sua própria lembrança on-chain. Se você prefere um passo a passo com capturas de cada tela, veja [Como criar NFT na Solana](solana-mint-nft.md).
-
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
+Serve para artistas digitais publicarem obras, projetos criarem ingressos ou cartões de membro em NFT e usuários comuns cunharem sua própria lembrança on-chain. Se você prefere um passo a passo com capturas de cada tela, veja [Como criar NFT na Solana](solana-mint-nft.md).
 
 ## Preparação
 
@@ -101,7 +101,6 @@ Depois, você pode ir em “`Gerenciar tokens`” e encontrar o NFT recém-criad
 
 **A:** Não. A plataforma usa armazenamento IPFS e o upload é gratuito.
 
-
 ## Conecte-se ao GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 
 * **Comunidade no Telegram**: [Entre no grupo oficial](https://t.me/gtokentool)
@@ -115,3 +114,4 @@ Depois, você pode ir em “`Gerenciar tokens`” e encontrar o NFT recém-criad
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

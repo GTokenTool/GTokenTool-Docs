@@ -6,10 +6,6 @@ description: "Verkauf per Klick auf LetsBonk; die Produktseite ist „Mehrere Wa
 
 Dieses Tool verkauft Token per Klick auf LetsBonk. Öffne [Mehrere Wallets im Batch verkaufen](https://sol.gtokentool.com/zh-CN/pump/pumpSell); das leere Formular trägt den Titel „Mehrere Wallets im Batch verkaufen“. Die Schritte entsprechen dem Pump-Tutorial zum Ein-Klick-Verkauf, dieses Seite behält ihr Originalvideo.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Vorbereitung
 
 1. Rechner oder Smartphone mit installierter Solana-Wallet ([Phantom Wallet installieren](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -78,3 +74,4 @@ Die Gebührenhinweise im Formular sagen: Servicegebühr 0,005 SOL pro Wallet (Mi
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

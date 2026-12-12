@@ -11,8 +11,6 @@ icon: list
 
 ## درس فيديو
 
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## التحضير
 
 1. محفظة Solana ([دليل تثبيت محفظة Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -109,3 +107,4 @@ icon: list
 > يحق لـ GTokenTool تعديل هذا الإشعار أو تغييره أو إلغاؤه في أي وقت دون إشعار مسبق.
 >
 > المعلومات للمرجع فقط. لا توصي GTokenTool بأي أصل افتراضي أو منتج أو عرض ولا تضمنه. الأسعار شديدة التقلب والمخاطر كبيرة. **استثمر بحذر.**
+

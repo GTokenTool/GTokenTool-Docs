@@ -6,10 +6,6 @@ description: "Komponen chain Sui: blockchain, token, konsensus, dan jaringan."
 
 Sui diucapkan `swē`, berasal dari kata Jepang untuk elemen air; pengaruh ini terlihat pada nama blockchain, token (SUI dan MIST), serta citra merek. Artikel ini menjelaskan beberapa komponen inti platform Sui agar pemula cepat membangun pemahaman menyeluruh.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Isi utama
 
 Dalam dokumen ini, Sui merujuk pada seluruh bagian sistem blockchain: blockchain itu sendiri, berbagai jaringan (misalnya Mainnet), aktivitas on-chain (transaksi dan objek), entitas terdistribusi yang memvalidasi aktivitas (validator), serta full node yang mengeksekusi transaksi.
@@ -68,3 +64,4 @@ Sui memiliki beberapa jaringan dengan kegunaan berbeda:
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

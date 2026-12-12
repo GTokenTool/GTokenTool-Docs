@@ -6,10 +6,6 @@ description: Membuat token di Pump.fun dan menempatkan pembelian pertama dompet 
 
 Setelah membuka "Pump buka pasar dan beli", Anda bisa mengisi info token dan mengunggah logo, lalu menyelesaikan pembelian pertama dompet pembuat dan (opsional) pembelian dari beberapa dompet impor dalam Jito Bundle yang sama dengan pembuatan token pump.fun. Seluruh bundle dieksekusi atomik: semua berhasil atau semua gagal. Sebelum dompet terhubung, tombol operasi di bawah halaman tampil **Connect**; setelah terhubung baru muncul "Buat sekarang" dan pilihan tip bribe.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/RXyiSEgt90o" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)). Pastikan jaringan di bar atas **Solana Mainnet**.
@@ -123,3 +119,4 @@ Batas alamat di panduan halaman dan "maksimal 12 alamat" di formulir bisa berbed
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

@@ -8,11 +8,11 @@ description: "Créez un NFT sur Solana : choisissez le mode NFT, importez l’im
 
 La fonction de création de NFT de GTokenTool sert à minter un NFT (jeton non fongible) sur Solana : importez une image, renseignez le nom, le symbole et la description, puis confirmez pour générer une pièce numérique unique on-chain. L’outil respecte le standard officiel Metaplex : nul besoin de connaître les détails du protocole ni d’écrire du code.
 
-Il convient aux artistes numériques qui publient leurs œuvres, aux projets qui créent des billets ou des cartes de membre en NFT, et aux utilisateurs qui veulent minter leur propre souvenir on-chain. Pour une version illustrée écran par écran, voir [Comment créer un NFT sur Solana](solana-mint-nft.md).
-
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
+Il convient aux artistes numériques qui publient leurs œuvres, aux projets qui créent des billets ou des cartes de membre en NFT, et aux utilisateurs qui veulent minter leur propre souvenir on-chain. Pour une version illustrée écran par écran, voir [Comment créer un NFT sur Solana](solana-mint-nft.md).
 
 ## Prérequis
 
@@ -116,3 +116,4 @@ Vous pouvez ensuite ouvrir « `Gérer les tokens` », retrouver le NFT créé da
 > GTokenTool se réserve le droit de modifier, de changer ou d’annuler cette annonce à tout moment, pour quelque raison que ce soit et à sa seule discrétion, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion disponible sur sa plateforme. Le prix des actifs virtuels est très volatil : investir ou trader des actifs virtuels comporte des risques importants. **Investissez avec prudence.**
+

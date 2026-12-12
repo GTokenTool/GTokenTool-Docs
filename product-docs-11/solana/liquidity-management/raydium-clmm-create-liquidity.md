@@ -6,6 +6,10 @@ description: Scegli Raydium CLMM (liquidità concentrata) nella pagina unica di 
 
 Lo strumento **Crea pool di liquidità** di GTokenTool raccoglie in un'unica pagina la creazione di pool su più piattaforme: colleghi il portafoglio, scegli il tipo di pool "**CLMM pool stabile**", inserisci coppia e quantità (o prezzo) e firmi. L'ingresso attuale è sempre [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool); qui vediamo solo il flusso **CLMM pool stabile**. La commissione di servizio è di **0.08 SOL per pool**, una volta sola alla creazione. A parte restano le commissioni di creazione e il rent degli account della piattaforma di trading: circa **0.15 SOL** ufficiali, con un margine consigliato di **0.25 SOL** circa. Raydium **CLMM** è la liquidità concentrata: fornisci liquidità intorno a una fascia di prezzo e puoi usare anche un pool a token singolo (depositi solo il token di progetto).
 
+## Tutorial video
+
+{% embed url="https://youtu.be/cGobK9dgxZ4" %}
+
 ## Preparativi
 
 1. Un portafoglio Solana ([come installare Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) collegato a **Solana Mainnet**.
@@ -89,3 +93,4 @@ A creazione riuscita salva l'**indirizzo del pool** e la firma della transazione
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

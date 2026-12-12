@@ -6,6 +6,10 @@ description: "Token chia thưởng người giữ: thuế giao dịch đổi th�
 
 Token chia thưởng người giữ đổi một phần phí mua bán thành coin chia thưởng chỉ định, phát theo trọng số nắm giữ cho người đạt yêu cầu nắm tối thiểu. Giữ càng nhiều, giữ càng lâu thì nhận càng nhiều.
 
+## Video hướng dẫn
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Chia thưởng đến từ giao dịch thật, khối lượng giao dịch quyết định lượng chia; hợp đồng logic phức tạp hơn token chuẩn, Gas giao dịch cao hơn.
 
 ## Chuẩn bị
@@ -89,3 +93,4 @@ Trang hiển thị địa chỉ hợp đồng và lối vào “Quản lý token
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

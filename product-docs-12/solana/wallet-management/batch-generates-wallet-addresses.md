@@ -10,10 +10,6 @@ De tool **wallets in bulk genereren** van GTokenTool maakt meerdere Solana-adres
 
 Er zijn **geen** servicekosten. Het genereren gebeurt volledig lokaal; het platform kan je herstelzin of privésleutels niet inzien.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Vereisten
 
 1. Een browser op een computer of telefoon is genoeg (deze tool **vraagt geen walletverbinding**).
@@ -79,3 +75,4 @@ Het genereren en de privésleutels blijven lokaal in de browser; het platform be
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

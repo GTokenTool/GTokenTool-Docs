@@ -8,10 +8,6 @@ description: "Alle stappen voor bulkverzending op TON"
 
 Met de tool voor bulkverzending stuur je in één keer TON of Jetton naar meerdere adressen. Je vult het tokenadres in, plakt of uploadt de lijst met ontvangers, controleert de preview en ondertekent per batch in je wallet. Maximaal 100 adressen per batch, servicekosten 0.02 TON per adres, netwerkkosten apart.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/4CttLC6Gg10" %}
-
 ## Vereisten
 
 1. Een Tonkeeper-wallet ([Tonkeeper installeren](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
@@ -114,3 +110,4 @@ Het bulkcontract reserveert gas; wat je niet gebruikt, komt automatisch terug.
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De bovenstaande informatie is uitsluitend algemeen van aard. GTokenTool doet geen aanbeveling of garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

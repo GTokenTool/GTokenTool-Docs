@@ -8,10 +8,6 @@ Công cụ **tạo địa chỉ vanity** của GTokenTool dò cục bộ để s
 
 Phí dịch vụ nền tảng: **không**. Bộ ký tự là Base58 (58 ký tự), **không có** `0`, `O`, `I`, `l`.
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Chuẩn bị
 
 1. Một máy tính (nên dùng trình duyệt trên desktop; số luồng càng cao càng tốn tài nguyên máy).
@@ -90,3 +86,4 @@ Khóa riêng chính là quyền kiểm soát tài sản. Hãy sao lưu ngoại t
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

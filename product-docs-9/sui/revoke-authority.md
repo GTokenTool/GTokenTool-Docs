@@ -8,10 +8,6 @@ Die Sui-Verwaltungsseite von GTokenTool enthält die Funktion „Rechte abgeben�
 
 Dieser Vorgang **kostet keine Plattformgebühr (0 SUI)**, es fällt nur Netzwerk-Gas an.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -83,3 +79,4 @@ Bestätige die Transaktion im Wallet-Fenster. Die Gebühr beträgt 0 SUI, es fä
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

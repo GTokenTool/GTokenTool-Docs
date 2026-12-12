@@ -8,10 +8,6 @@ Transfer banyak ke banyak GTokenTool dipakai untuk transfer terarah massal **beb
 
 Biaya layanan platform **0,001 SOL / pasangan**, dibayar oleh **dompet pengirim pasangan tersebut** (ditambah biaya jaringan).
 
-## Tutorial video
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) untuk menghubungkan halaman (jika diperlukan).
@@ -102,3 +98,4 @@ Private key hanya dipakai lokal untuk tanda tangan; platform tidak mengumpulkan 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

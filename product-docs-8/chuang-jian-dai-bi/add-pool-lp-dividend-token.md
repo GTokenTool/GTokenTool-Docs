@@ -8,6 +8,10 @@ description: "Ajout de pool (token à dividendes LP) : la taxe de transaction es
 
 Le token à ajout de pool (dividendes LP) reverse une partie des frais d’achat et de vente aux véritables fournisseurs de liquidité, au prorata de leur poids LP : les adresses qui ont ajouté de la liquidité au pool et détiennent des LP reçoivent des dividendes proportionnels à leur part. Ce type convient aux projets qui veulent approfondir le pool, réduire le slippage et encourager le market making sur la durée.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/WJdb8kRyzGc" %}
+
 Les dividendes étant réservés aux LP, il faut d’abord de la liquidité ; le « montant minimum d’ajout au pool » de la page sert à bloquer les ajouts inférieurs au seuil.
 
 ## Prérequis
@@ -90,3 +94,4 @@ La page affiche l’adresse du contrat ainsi qu’un accès à la « Gestion du 
 > GTokenTool peut modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Les prix des actifs virtuels sont très volatils et leur trading comporte un risque important. **Investissez avec prudence.**
+

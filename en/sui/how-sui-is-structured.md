@@ -6,10 +6,6 @@ description: "The parts of Sui: blockchain, token, consensus, and networks."
 
 Sui is pronounced `swē`, from the Japanese word for the element of water. That influence runs through the chain's name, its tokens (SUI and MIST), and its branding. This page covers the core parts of the Sui platform so newcomers can build a quick overall picture.
 
-## Video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## What it covers
 
 On this page, Sui means everything that makes up the blockchain system: the blockchain itself, the various networks (Mainnet, for example), on-chain activity (transactions and objects), the distributed entities that validate activity (validators), and the full nodes that execute transactions.
@@ -68,3 +64,4 @@ Sui runs several networks for different purposes:
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on the platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

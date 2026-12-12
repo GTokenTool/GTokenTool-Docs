@@ -8,10 +8,6 @@ Cetus es uno de los mayores exchanges descentralizados (DEX) del ecosistema Sui.
 
 Atención: Cetus no puede crear pools AMM, solo pools CLMM.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Sui Wallet instalado y con copia de seguridad: [instalar y usar Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -122,3 +118,4 @@ Ya puedes ver los datos del pool recién creado:
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

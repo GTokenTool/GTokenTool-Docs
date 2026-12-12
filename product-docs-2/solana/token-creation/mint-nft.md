@@ -6,11 +6,11 @@ description: "Tạo NFT trên Solana: chọn chế độ NFT, tải ảnh lên, 
 
 Tính năng tạo NFT của GTokenTool dùng để mint NFT (token không thể thay thế) trên Solana: tải ảnh lên, điền tên, ký hiệu và mô tả, xác nhận là có một vật phẩm số duy nhất trên chuỗi. Công cụ theo chuẩn chính thức của Metaplex, không cần hiểu chi tiết giao thức hay viết code.
 
-Phù hợp cho nghệ sĩ số công bố tác phẩm, dự án làm vé NFT hoặc thẻ hội viên, và người dùng thường muốn mint kỷ niệm phẩm on-chain của riêng mình. Cần bản có ảnh chụp từng bước theo giao diện thì xem [Cách tạo NFT trên Solana](solana-mint-nft.md).
-
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw" %}
+
+Phù hợp cho nghệ sĩ số công bố tác phẩm, dự án làm vé NFT hoặc thẻ hội viên, và người dùng thường muốn mint kỷ niệm phẩm on-chain của riêng mình. Cần bản có ảnh chụp từng bước theo giao diện thì xem [Cách tạo NFT trên Solana](solana-mint-nft.md).
 
 ## Chuẩn bị
 
@@ -114,3 +114,4 @@ Sau đó vào "`Quản lý token`", tìm NFT vừa tạo trong danh sách NFT đ
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

@@ -6,10 +6,6 @@ description: Dùng nhiều ví để bán theo bó vị thế pump.fun trong cù
 
 “Bán hàng loạt nhiều ví”đưa lệnh bán của tối đa khoảng 34 địa chỉ vào một lần chạy theo bó, giúp việc xả hàng tập trung trong một block. Trang hiển thị phí dịch vụ **0.005 SOL** mỗi ví (hội viên 0.001 SOL). Về việc ai trả tip Jito / tip ưu tiên, phần phí trong biểu mẫu và phần giới thiệu/hướng dẫn ở đầu trang không hoàn toàn khớp nhau; hãy theo hiển thị trên trang trước khi bạn gửi (xem các bước và câu hỏi thường gặp bên dưới).
 
-## Video hướng dẫn
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Chuẩn bị
 
 1. Máy tính hoặc điện thoại đã cài ví Solana ([Hướng dẫn cài ví Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -95,3 +91,4 @@ Phần giới thiệu đầu trang và dòng “bên chịu phí” trong hướ
 > GTokenTool bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước.
 >
 > Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. **Hãy đầu tư thận trọng.**
+

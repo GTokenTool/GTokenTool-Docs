@@ -56,8 +56,6 @@ description: 本篇内容教大家如何使用一键发币工具平台发币
 
 ### 1.在[Solana 链一键发币](../solana/token-creation/token-creation.md)
 
-{% embed url="https://youtu.be/wN5F1A-dYo4" %}
-
 在 Solana 链上发币，需进行如下准备和操作： 准备工作：安装 Phantom 钱包或欧易 Web3 钱包，准备 Sol 代币，准备手机或电脑等硬件。 发币流程：
 
 1. 打开 Solana 发币官网 GtokenTool。
@@ -78,3 +76,4 @@ description: 本篇内容教大家如何使用一键发币工具平台发币
 准备工作：可能包括安装合适的钱包，确保有足够的资金用于支付相关费用等。 连接平台：登录到支持Ton链一键发币的相关平台。 填写代币信息：如代币名称、符号、发行数量、精度等。 确认并支付费用：完成信息填写后，确认并支付发币所需的费用。
 
 如果您还有其他问题，可以加入GtokenTool一键发币电报群了解，志愿者会给你一些解答：[https://t.me/gtokentool](https://t.me/+P3Z7P_xQxbNlZWZl)
+

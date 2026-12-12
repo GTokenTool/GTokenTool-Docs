@@ -10,10 +10,6 @@ Met de vele-naar-vele-transfer van GTokenTool stuur je in bulk gericht van **mee
 
 De servicekosten van het platform bedragen **0.001 SOL per paar** en worden betaald door **de verzendwallet van dat paar** (plus netwerkkosten).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Vereisten
 
 1. Een Solana-wallet ([installatiehandleiding voor de Phantom-wallet](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) om de pagina te verbinden (als de pagina dat vraagt).
@@ -104,3 +100,4 @@ Privésleutels worden alleen lokaal gebruikt om te ondertekenen; het platform ve
 > GTokenTool behoudt zich het recht voor om deze kennisgeving op elk moment en naar eigen goeddunken, om welke reden dan ook, te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > De informatie hierboven is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele activa, producten of promoties op dit platform. De prijzen van virtuele activa schommelen sterk; beleggen en handelen in virtuele activa brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

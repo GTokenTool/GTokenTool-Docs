@@ -16,10 +16,6 @@ Bu rehber, GTokenTool üzerinden Solana tokenının üç yetkisinden nasıl vazg
 GTokenTool üzerinde oluşturulup logosu yüklenmiş tokenlarda bu üç yetki bulunur; başka platformlarda oluşturulan tokenlarda yalnızca iki ya da bir yetki olabilir. Token nerede oluşturulmuş olursa olsun, yetkilerden vazgeçmek için GTokenTool’u kullanabilirsiniz.
 {% endhint %}
 
-## Video rehberi
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Önkoşullar
 
 1. Söz konusu yetkiyi elinde tutan bir Solana cüzdanı. Vazgeçme işlemini yalnızca yetkiyi hâlâ taşıyan cüzdan imzalayabilir.
@@ -101,3 +97,4 @@ Onay düğmesinin tıklanabilir olması için en az bir yetki anahtarının aç�
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

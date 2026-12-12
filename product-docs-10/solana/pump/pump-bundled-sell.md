@@ -8,10 +8,6 @@ description: "Birden fazla cüzdanın pump.fun pozisyonlarını aynı blokta top
 
 “Çok cüzdanlı toplu satış”, en fazla yaklaşık 34 adresin satışını tek bir bundle yürütmesinde birleştirerek satışların mümkün olduğunca aynı blokta tamamlanmasını sağlar. Sayfada hizmet ücreti cüzdan başına **0.005 SOL** (abonelikte 0.001 SOL) olarak görünür. Jito / bahşiş ücretini kimin ödediği konusunda formdaki ücret açıklaması ile sayfa başındaki tanıtım ve kılavuz tam örtüşmüyor; göndermeden önce sayfada görünen değer geçerlidir (aşağıdaki adımlara ve SSS’ye bakın).
 
-## Video rehberi
-
-{% embed url="https://youtu.be/-DFzeK39Wek" %}
-
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon ve kurulu bir Solana cüzdanı ([Phantom cüzdanı kurulum rehberi](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -97,3 +93,4 @@ Sayfa başındaki tanıtım ve kılavuzun “ücreti kim öder” satırı ayrı
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

@@ -6,10 +6,6 @@ description: "Volume bot (legacy): the old interface and workflow."
 
 > This is the legacy guide for the volume bot. The new version is live; for the current interface and features see [Volume bot](volume-bot.md).
 
-## Volume bot video tutorial
-
-{% embed url="https://www.youtube.com/watch?v=vPbpNPzt8qs" %}
-
 ## Supported chains and swaps
 
 * ETH: Uniswap V2, Uniswap V3
@@ -256,3 +252,4 @@ Click the collect button next to a token to sweep that token from every wallet i
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time, for any reason, at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee regarding any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest with caution.**
+

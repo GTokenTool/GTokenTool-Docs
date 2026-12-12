@@ -8,10 +8,6 @@ Die Sui-Verwaltungsseite von GTokenTool kann Konten einfrieren und wieder freige
 
 Voraussetzung: Der Token wurde bei der Ausgabe mit Blacklist-Funktion erstellt und die verwaltende Wallet hält das passende Freeze-Recht. Die Plattformgebühr beträgt **1 SUI pro Vorgang**, Netzwerk-Gas kommt extra.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -90,3 +86,4 @@ Nach der Aktion zeigt die Seite den Transaktions-Hash; ein Klick darauf führt z
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -4,10 +4,6 @@ A ferramenta de emissão da GTokenTool na Tron cria tokens TRC-20 padrão ou TRC
 
 A taxa de implantação da plataforma é fixa em **500 TRX**. A energia necessária é alugada automaticamente pelo preço de mercado no momento em que você clica em criar, sem precisar de staking antecipado: um token padrão pede cerca de **720.000** de energia e um token com taxa, cerca de **950.000**; a página mostra o total estimado com a cotação do momento.
 
-## Tutorial em vídeo
-
-{% embed url="https://youtu.be/MRlMsS9LBxg" %}
-
 ## Antes de começar
 
 1. TronLink ou qualquer carteira de navegador que injete o objeto da rede Tron.
@@ -109,3 +105,4 @@ O aluguel de energia varia com o mercado; antes de enviar, considere o total «E
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

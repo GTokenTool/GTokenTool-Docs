@@ -7,10 +7,6 @@ hidden: true
 
 Beim Prägen von Token, Anlegen von Pools oder Sperren auf Solana begegnen dir verschiedene „Adressen“: Wallet-Adresse, Token-Mint, Associated Token Account (ATA), Liquiditätspool, Market-ID, Transaktionssignatur und mehr. Wer die Zuordnung kennt, überweist seltener auf das falsche Konto oder sucht im falschen Pool.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Vorbereitung
 
 1. Öffne im Browser [Solscan](https://solscan.io) oder den [Solana Explorer](https://explorer.solana.com).
@@ -56,8 +52,6 @@ Wenn du den [lokalen Wallet-Helfer](https://sol.gtokentool.com/zh-CN/walletManag
 
 ## FAQ
 
-### F: Warum sieht der Einstieg im Video anders aus als heute?
-
 **A:** Nach dem Produkt-Relaunch wurden einige Tools zusammengelegt (z. B. das Pool-Anlegen in CreatePool). Maßgeblich sind die aktuellen URLs und die Tabelle auf dieser Seite; das Video dient als konzeptionelle Referenz.
 
 ## Verbinde dich mit GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
@@ -73,3 +67,4 @@ Wenn du den [lokalen Wallet-Helfer](https://sol.gtokentool.com/zh-CN/walletManag
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

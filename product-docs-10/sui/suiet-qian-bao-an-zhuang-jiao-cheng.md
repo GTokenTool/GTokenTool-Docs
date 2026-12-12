@@ -8,10 +8,6 @@ Suiet, Sui ekosisteminde yaygın kullanılan, merkeziyetsiz ve açık kaynak bir
 
 Sui Wallet’ı kullanışlı bulmuyorsanız GTokenTool Suiet cüzdanını da önerir.
 
-## Video rehber
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Önkoşullar
 
 1. Chrome veya Chromium tabanlı bir tarayıcı (Edge vb.) kullanın.
@@ -124,3 +120,4 @@ Takma adı değiştirmek için `Wallet` seçeneğine tıklayın; özel anahtarı
 > GTokenTool bu duyuruyu herhangi bir zamanda, herhangi bir nedenle, tamamen kendi takdirine bağlı olarak ve önceden bildirimde bulunmaksızın değiştirme, güncelleme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya promosyon için tavsiye ya da garanti vermez. Sanal varlık fiyatları yüksek dalgalanma gösterir; sanal varlık alım satımı ciddi risk taşır. **Lütfen dikkatli yatırım yapın.**
+

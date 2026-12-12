@@ -8,10 +8,6 @@ La transferencia de muchos a muchos de GTokenTool sirve para **varios monederos 
 
 La comisión es de **0,001 SOL por pareja**, pagada por el **monedero emisor de esa pareja** (más la red).
 
-## Videotutorial
-
-{% embed url="https://youtu.be/vBxTNOHb1wE" %}
-
 ## Antes de empezar
 
 1. Un monedero de Solana ([instalar Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)) para conectar la página, si hace falta.
@@ -102,3 +98,4 @@ Las claves solo se usan en local para firmar; la plataforma no las recoge ni las
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

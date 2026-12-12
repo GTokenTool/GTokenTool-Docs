@@ -4,10 +4,6 @@ description: Hướng dẫn đầy đủ cách tải và cài ví Phantom chính
 
 # Cài ví Phantom
 
-## Video cài ví Phantom
-
-{% embed url="https://youtu.be/xSq3DMx-9Ck" %}
-
 Phantom là một trong những ví phổ biến nhất của hệ Solana, cho phép lưu trữ, gửi, nhận, stake và giao dịch token trên blockchain Solana.
 
 Hiện nay Phantom đã là lựa chọn đầu tiên của người dùng khi tham gia blockchain Solana. Nếu bạn muốn dùng GTokenTool để phát hành token, có thể cài ví Phantom trước; dưới đây là hướng dẫn cài đặt:
@@ -97,3 +93,4 @@ YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTok
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước. Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. Hãy đầu tư thận trọng.</mark>_
+

@@ -8,10 +8,6 @@ Alat **buat dompet massal** GTokenTool membuat banyak alamat dan private key Sol
 
 Biaya layanan platform **tidak ada**. Seluruh proses pembuatan dilakukan lokal; platform tidak bisa memperoleh seed phrase atau private key.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=7WbdDzfv_20" %}
-
 ## Persiapan
 
 1. Cukup satu komputer atau browser ponsel (alat ini **tidak perlu menghubungkan dompet**).
@@ -77,3 +73,4 @@ Private key dan pembuatan dilakukan lokal di frontend; platform tidak menyimpan 
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

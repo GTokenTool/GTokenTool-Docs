@@ -8,10 +8,6 @@ description: Membuat token di Four.meme sekaligus melakukan pembelian pertama da
 
 Seluruh proses **tidak memerlukan dompet browser**; pembayaran dan pembuatan dilakukan oleh dompet yang Anda impor atau buat di halaman, dan private key hanya ditandatangani secara lokal.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/Z6dwlMSAwb0?si=6PkKVAq0GoyS4xI9" %}
-
 ## Persiapan
 
 1. Satu komputer atau ponsel.
@@ -155,3 +151,4 @@ Setelah berhasil, di bawah ditampilkan **alamat kontrak token** hasil pembuatan;
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

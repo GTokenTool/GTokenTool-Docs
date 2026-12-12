@@ -6,7 +6,7 @@ description: "Come aggiungere o ritirare liquidità V2 su GTokenTool: se il pool
 
 Lo strumento V2 di GTokenTool tiene "crea pool" e "ritira pool" sulla stessa pagina: inserisci l'indirizzo del token della piattaforma e la pagina legge da sola la moneta di base e il router, poi basta compilare le quantità dei due lati per aggiungere liquidità; da lì puoi anche ritirare gli LP. Se il pool non esiste, l'aggiunta crea la coppia con il rapporto che hai depositato.
 
-## Video tutorial
+## Tutorial video
 
 {% embed url="https://youtu.be/eJKsIdWNktY" %}
 
@@ -107,3 +107,4 @@ Il lato in moneta nativa viene riconvertito dal router e restituito come BNB.
 > GTokenTool si riserva il diritto di modificare, cambiare o annullare questo avviso in qualsiasi momento, a sua esclusiva discrezione e per qualsiasi motivo, senza preavviso.
 >
 > Le informazioni sopra riportate sono solo di riferimento; GTokenTool non fornisce alcuna raccomandazione o garanzia su asset virtuali, prodotti o promozioni su questa piattaforma. Il prezzo degli asset virtuali è molto volatile e investire o negoziare asset virtuali comporta rischi elevati. **Investi con prudenza.**
+

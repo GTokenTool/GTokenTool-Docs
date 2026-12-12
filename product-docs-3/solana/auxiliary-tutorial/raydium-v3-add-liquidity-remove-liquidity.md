@@ -6,10 +6,6 @@ description: Penjelasan pendukung menambah/menarik pool di antarmuka resmi Raydi
 
 "Raydium V3" dalam dokumentasi komunitas sering merujuk pada **jalur pool standar tanpa membuat OpenBook sendiri dan biaya lebih rendah (CPMM, dll.)**. Teks tombol pastinya mengikuti UI Raydium saat ini; di GTokenTool ini setara dengan opsi **CPMM** (serta CLMM) di CreatePool.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/AEkgk44asBI" %}
-
 ## Persiapan
 
 1. Dompet Solana; tangani otoritas freeze/mint token sesuai persyaratan Raydium (umumnya perlu melepas freeze).
@@ -87,3 +83,4 @@ Jika waktu pembukaan diatur di masa depan, posisi mungkin tidak terlihat sebelum
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

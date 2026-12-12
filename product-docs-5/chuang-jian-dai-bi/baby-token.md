@@ -6,6 +6,10 @@ description: "Token com dividendos para holders: o imposto das negociações é 
 
 O token com dividendos para holders converte parte do imposto de compra e venda na moeda de dividendos escolhida e distribui aos holders que atingem a posição mínima, proporcionalmente ao que cada um segura. Quanto mais tokens e quanto mais tempo segurando, maior a fatia.
 
+## Tutorial em vídeo
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Os dividendos saem de negociações reais, então o volume define quanto há para distribuir. A lógica do contrato é mais complexa que a do token padrão e o Gas por transação é mais alto.
 
 ## Preparação
@@ -89,3 +93,4 @@ A página mostra o endereço do contrato e o atalho “Gestão de tokens”. Par
 > O GTokenTool reserva-se o direito de modificar, alterar ou cancelar este aviso a qualquer momento, a seu exclusivo critério e por qualquer motivo, sem aviso prévio.
 >
 > As informações acima são apenas para referência; o GTokenTool não faz qualquer recomendação ou garantia sobre ativos virtuais, produtos ou promoções nesta plataforma. O preço dos ativos virtuais oscila muito e investir ou negociar ativos virtuais envolve riscos elevados. **Invista com cautela.**
+

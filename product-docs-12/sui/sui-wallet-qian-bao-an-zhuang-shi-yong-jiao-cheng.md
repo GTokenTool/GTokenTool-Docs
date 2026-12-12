@@ -8,10 +8,6 @@ Sui Wallet is de officiële wallet van Sui en heet tegenwoordig **Slush**. De wa
 
 Deze handleiding laat de installatie zien aan de hand van de officiële extensie en de mobiele app. Wil je een andere extensiewallet gebruiken, let dan op: Suiet is in november 2026 gestopt en wordt niet meer aangeraden.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vereisten
 
 1. Gebruik Chrome of een browser op Chromium-basis, of Google Play op een Android-toestel.
@@ -112,3 +108,4 @@ De officiële wallet heet nu overal **Slush** (voorheen Sui Wallet):
 > GTokenTool behoudt zich het recht voor deze kennisgeving op elk moment, naar eigen goeddunken en om welke reden dan ook te wijzigen, te veranderen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie dient uitsluitend ter referentie. GTokenTool doet geen aanbevelingen en geeft geen garanties met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets zijn zeer volatiel; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Investeer voorzichtig.**
+

@@ -6,6 +6,10 @@ description: "Token dividen pemegang: pajak transaksi ditukar menjadi koin divid
 
 Token dividen pemegang menukar sebagian biaya beli dan jual menjadi koin dividen yang ditentukan, lalu membagikannya sesuai bobot kepemilikan kepada pemegang yang memenuhi syarat minimum. Semakin banyak dan semakin lama dipegang, semakin besar bagian dividennya.
 
+## Tutorial video
+
+{% embed url="https://youtu.be/iSrT1XM9Aco" %}
+
 Dividen berasal dari transaksi nyata — volume transaksi menentukan besarnya. Logika kontraknya lebih kompleks daripada token standar dan gas transaksinya lebih tinggi.
 
 ## Persiapan
@@ -89,3 +93,4 @@ Halaman menampilkan alamat kontrak dan pintu masuk "Manajemen token". Agar token
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

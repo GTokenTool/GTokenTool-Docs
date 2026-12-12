@@ -14,10 +14,6 @@ Diese Anleitung zeigt, wie du mit GTokenTool auf drei Rechte eines Solana-Tokens
 Token, die über GTokenTool ausgegeben und mit Logo hochgeladen wurden, tragen alle drei Rechte; bei anderen Plattformen sind es unter Umständen nur zwei oder eines. Egal, wo der Token entstanden ist – aufgegeben werden können die Rechte mit GTokenTool immer.
 {% endhint %}
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=6J1c61mLBfI" %}
-
 ## Vorbereitung
 
 1. Ein Solana-Wallet mit dem jeweiligen Recht am Token. Nur das Wallet, das das Recht aktuell hält, kann den Verzicht signieren.
@@ -99,3 +95,4 @@ Mindestens ein Schalter muss aktiv sein, sonst lässt sich die Bestätigung nich
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

@@ -8,11 +8,11 @@ description: "Standaardtoken maken: netwerk kiezen, wallet verbinden, naam en to
 
 Het standaardtoken is het meest gebruikte type: een schoon contract zonder transactiekosten of extra mechanismen, dat na de deployment direct werkt in wallets, DEX'en en block explorers. Het werkt op de 14 EVM-netwerken; formulieren en stappen zijn overal gelijk, alleen de tokenstandaard en de platformkosten verschillen.
 
-Wil je transactiekosten of dividend, kijk dan eerst bij [tokentypes vergelijken](dai-bi-lei-xing.md); de lijst met netwerken en kosten staat in [token maken in één klik op meerdere ketens](../evm/start/duo-lian-zhi-chi.md).
-
 ## Videotutorial
 
 {% embed url="https://youtu.be/vVjm0lt3CGU" %}
+
+Wil je transactiekosten of dividend, kijk dan eerst bij [tokentypes vergelijken](dai-bi-lei-xing.md); de lijst met netwerken en kosten staat in [token maken in één klik op meerdere ketens](../evm/start/duo-lian-zhi-chi.md).
 
 ## Vereisten
 
@@ -106,3 +106,4 @@ Kopieer het contractadres en zoek het op in de block explorer van dat netwerk: d
 > GTokenTool behoudt zich het recht voor deze aankondiging op elk moment en om welke reden dan ook te wijzigen, aan te passen of in te trekken, zonder voorafgaande kennisgeving.
 >
 > Bovenstaande informatie is uitsluitend bedoeld als referentie. GTokenTool doet geen aanbeveling en geeft geen garantie met betrekking tot virtuele assets, producten of promoties op dit platform. De prijzen van virtuele assets schommelen sterk; beleggen en handelen in virtuele assets brengt grote risico's met zich mee. **Beleg voorzichtig.**
+

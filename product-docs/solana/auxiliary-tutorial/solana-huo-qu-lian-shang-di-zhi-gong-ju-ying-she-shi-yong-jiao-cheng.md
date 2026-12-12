@@ -7,10 +7,6 @@ hidden: true
 
 在 Solana 上操作發幣、加池、鎖倉時，會遇到多種「地址」：錢包地址、代幣 mint、關聯代幣賬戶（ATA）、流動性池、Market ID、交易簽名等。弄清對映關係，能減少轉錯賬戶、找錯池子的問題。
 
-## 影片教程
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## 準備事項
 
 1. 瀏覽器開啟 [Solscan](https://solscan.io) 或 [Solana Explorer](https://explorer.solana.com)。
@@ -56,8 +52,6 @@ hidden: true
 
 ## 常見問題
 
-### Q: 為什麼影片裡的入口和現在不一樣？
-
 **A:** 產品改版後部分工具已合併（例如建池統一到 CreatePool）。以現網 URL 與本頁表格為準，影片作概念參考。
 
 ## 連線 GTokenTool
@@ -73,3 +67,4 @@ hidden: true
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

@@ -8,10 +8,6 @@ Das Klon-Tool von GTokenTool liest die Parameter eines bestehenden Solana-Tokens
 
 Der Klon ist ein völlig neuer, eigenständiger Token mit eigener Contract-Adresse; on-chain gibt es keine Verbindung zum Original. Praktisch für Teams und Entwickler, die schnell einen Token gleichen Typs brauchen, ein Prototyp oder ein Testlauf nötig ist.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/MtE9KJR7yBw" %}
-
 ## Vorbereitung
 
 1. Ein Rechner oder Handy.
@@ -109,3 +105,4 @@ Sind die Angaben korrekt, absenden. Bestätige die Transaktion im Wallet mit `Co
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

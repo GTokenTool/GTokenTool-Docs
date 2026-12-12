@@ -8,10 +8,6 @@ Der Modus „Ketten-Transfer“ im Sui-Verteil-Tool schickt SUI über **mehrere 
 
 Die Gebühr richtet sich nach Zwischenadressen und Sprüngen (Beispiel auf der Seite: rund 10 SUI pro 100 Zwischenadressen), dazu kommt pro Sprung Netzwerk-Gas. Der ankommende Betrag ist niedriger als der eingegebene – maßgeblich ist die Schätzung auf der Seite.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Vorbereitung
 
 1. Sui Wallet installieren (heute Slush): [Sui Wallet installieren und nutzen](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -87,3 +83,4 @@ Klicke auf „Zwischenadressen erzeugen“ – der Browser erzeugt lokal die meh
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

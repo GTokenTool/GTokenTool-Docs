@@ -9,10 +9,6 @@ hidden: true
 
 When you create a token, add liquidity, or lock tokens on Solana, you run into several kinds of "address": wallet addresses, token mints, associated token accounts (ATAs), liquidity pools, market IDs, transaction signatures, and so on. Knowing how they map to each other keeps you from sending funds to the wrong account or opening the wrong pool.
 
-## Video tutorial
-
-{% embed url="https://youtu.be/KfXJ33sZi3Y" %}
-
 ## Before you start
 
 1. Open [Solscan](https://solscan.io) or [Solana Explorer](https://explorer.solana.com) in your browser.
@@ -58,8 +54,6 @@ If you use the [local wallet assistant](https://sol.gtokentool.com/en/walletMana
 
 ## FAQ
 
-### Q: Why doesn't the video match the current menus?
-
 **A:** Some tools were merged after a product redesign; pool creation, for example, now lives in CreatePool. Go by the live URLs and the table on this page, and treat the video as a conceptual reference.
 
 ## Connect with GTokenTool
@@ -75,3 +69,4 @@ If you use the [local wallet assistant](https://sol.gtokentool.com/en/walletMana
 > GTokenTool reserves the right to modify, change, or cancel this announcement at any time for any reason at its sole discretion, without prior notice.
 >
 > The information above is for reference only. GTokenTool makes no recommendation or guarantee about any virtual asset, product, or promotion on this platform. Virtual asset prices are highly volatile, and trading them carries significant risk. **Invest carefully.**
+

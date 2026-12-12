@@ -9,10 +9,6 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 
 本篇介紹標準 SPL 代幣。如需帶轉賬手續費的代幣，請看 [Solana SPL Token 2022手續費代幣建立教程](token-2022-creation.md)。
 
-## 影片教程
-
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
-
 ## 準備事項
 
 1. Solana 錢包（[幻影錢包Phantom安裝教程](https://docs.gtokentool.com/auxiliary-tutorial/phantom-wallet-installation)）。
@@ -185,3 +181,4 @@ GTokenTool 的一鍵發幣工具把 SPL 代幣的建立過程做成了視覺化�
 > GTokenTool 保留隨時全權酌情因任何理由修改、變更或取消此公告的權利，無需事先通知。
 >
 > 以上資訊內容僅供參考，GTokenTool 對本平臺上的任何虛擬資產、產品或促銷活動不做任何推薦或保證。虛擬資產的價格波動很大，投資交易虛擬資產將面臨巨大風險。**請謹慎投資。**
+

@@ -8,10 +8,6 @@ Das Tool **Vanity-Adressen erzeugen** von GTokenTool generiert durch lokales Pro
 
 Die Servicegebühr der Plattform beträgt **keine**. Der Zeichensatz ist Base58 (58 Zeichen) und enthält **nicht** `0`, `O`, `I` und `l`.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/2a9Cm-SX23U" %}
-
 ## Vorbereitung
 
 1. Ein Rechner (Desktop-Browser empfohlen; mehr Threads bedeuten mehr Rechenlast).
@@ -90,3 +86,4 @@ Der private Schlüssel bedeutet Kontrolle über die Assets. Sichere ihn offline 
 > GTokenTool behält sich das Recht vor, diese Ankündigung jederzeit und aus beliebigem Grund zu ändern, zu ersetzen oder zu widerrufen, ohne vorherige Ankündigung.
 >
 > Die Angaben dienen nur zur Information; GTokenTool empfiehlt keine virtuellen Assets, Produkte oder Aktionen dieser Plattform und übernimmt dafür keine Garantie. Virtuelle Assets schwanken stark; Investieren und Handeln birgt hohe Risiken. **Investiere vorsichtig.**
+

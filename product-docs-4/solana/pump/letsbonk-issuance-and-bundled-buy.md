@@ -6,10 +6,6 @@ description: "Flujo para crear un token en LetsBonk y comprar en bundle; conserv
 
 Esta herramienta sirve para crear un token en LetsBonk y comprar en bundle. Se usa el mismo formulario que en PUMP: abre [Apertura y compra en Pump](https://sol.gtokentool.com/zh-CN/pump/bundle). La guía y la FAQ de la página distinguen LetsBonk: la guía dice Pump hasta 16 direcciones importadas y LetsBonk **12**; la FAQ dice Pump **0,02** SOL por dirección (LetsBonk **0,03**) y VIP 0,001. El formulario dice «máximo 12 direcciones», 0,02 SOL por dirección.
 
-## Videotutorial
-
-{% embed url="https://youtu.be/6ICoqC45aKA" %}
-
 ## Antes de empezar
 
 1. Un ordenador o móvil con monedero de Solana ([instalar Phantom](../auxiliary-tutorial/phantom-wallet-installation.md)).
@@ -90,3 +86,4 @@ También puedes abrir «Añadir contacto» para web, Telegram y Twitter:
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

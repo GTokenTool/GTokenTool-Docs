@@ -10,10 +10,6 @@ Bu rehber, yayınlanmış bir tokenın zincir üstü görünen bilgilerini (meta
 
 Değişiklik yapıp yapamayacağınız güncelleme yetkisine (Update Authority) bağlıdır: yalnızca token oluşturulurken güncelleme yetkisinden vazgeçilmediyse ve bu yetki şu anda bağlı cüzdanda ise değişiklik yapabilirsiniz. Yetkiden vazgeçildiğinde bilgiler bir daha değiştirilemez.
 
-## Video rehberi
-
-{% embed url="https://youtu.be/6J1c61mLBfI" %}
-
 ## Önkoşullar
 
 1. Bu tokenın güncelleme yetkisini elinde tutan bir Solana cüzdanı.
@@ -110,3 +106,4 @@ Token bilgilerine cüzdandan veya [Solana blok gezgini](https://solscan.io/) üz
 > GTokenTool bu duyuruyu önceden haber vermeden, dilediği zaman ve tamamen kendi takdirine bağlı olarak değiştirme veya iptal etme hakkını saklı tutar.
 >
 > Yukarıdaki bilgiler yalnızca referans amaçlıdır. GTokenTool bu platformdaki hiçbir sanal varlık, ürün veya kampanya için tavsiye ya da garanti vermez. Sanal varlıkların fiyatları büyük dalgalanmalar gösterir; sanal varlıklarda işlem yapmak yüksek risk taşır. **Lütfen dikkatli yatırım yapın.**
+

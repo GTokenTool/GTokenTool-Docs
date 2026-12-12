@@ -6,10 +6,6 @@ description: "Bloquear liquidez en Sui: envía los LP tokens a la dirección de 
 
 La forma de bloquear liquidez es enviar los LP tokens del pool a una dirección de quema, para que nadie pueda recuperarlos después; así se demuestra a la comunidad que la liquidez no se va a retirar. Este tutorial usa el envío directo desde el monedero; antes de operar, confirma la red y el saldo para el gas.
 
-## Videotutorial
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Antes de empezar
 
 1. Sui Wallet instalado y con copia de seguridad: [instalar y usar Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -81,3 +77,4 @@ Indica la cantidad a enviar (la proporción de liquidez a bloquear), pulsa `conf
 > GTokenTool se reserva el derecho de modificar, cambiar o cancelar este anuncio en cualquier momento y por cualquier motivo, sin previo aviso.
 >
 > La información anterior es solo orientativa; GTokenTool no recomienda ni garantiza ningún activo virtual, producto o promoción de esta plataforma. Los activos virtuales son muy volátiles e invertir o operar con ellos conlleva un riesgo elevado. **Invierte con prudencia.**
+

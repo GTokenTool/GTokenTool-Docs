@@ -6,10 +6,6 @@ description: "Cetus Sui: menambah dan menghapus likuiditas di pool yang sudah ad
 
 Artikel ini mendemonstrasikan menambah atau menghapus likuiditas di pool Cetus yang sudah ada. Sebelum operasi, pastikan dompet terhubung ke jaringan yang benar dan saldo cukup untuk gas.
 
-## Tutorial video
-
-{% embed url="https://www.youtube.com/watch?v=DC1uqo8N6UU" %}
-
 ## Persiapan
 
 1. Pasang dan cadangkan dompet Sui Wallet (kini Slush): [Tutorial memasang dan memakai dompet Sui Wallet](sui-wallet-qian-bao-an-zhuang-shi-yong-jiao-cheng.md).
@@ -88,3 +84,4 @@ Setelah dipilih, klik tombol di bawah dan konfirmasi transaksi di dompet untuk m
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

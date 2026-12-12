@@ -8,10 +8,6 @@ Alat transfer massal GTokenTool dipakai untuk mengirim SOL atau token SPL dari *
 
 Biaya layanan platform **0,004 SOL / transaksi**. SOL maksimal **19** alamat per transaksi, token SPL maksimal **8** alamat per transaksi; jika alamat banyak, transaksi dipecah menjadi beberapa dan perlu tanda tangan beberapa kali.
 
-## Tutorial video
-
-{% embed url="https://youtu.be/ohBvBowS-yQ" %}
-
 ## Persiapan
 
 1. Dompet Solana ([Cara memasang dompet Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
@@ -108,3 +104,4 @@ Private key dan tanda tangan dilakukan di frontend; platform tidak menyimpan pri
 > GTokenTool berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya.
 >
 > Informasi di atas hanya untuk referensi. GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. **Berinvestasilah dengan hati-hati.**
+

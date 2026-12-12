@@ -6,6 +6,10 @@ description: "L’écosystème du projet monte en puissance, le nombre d’adres
 
 L’**outil d’ajout d’adresses détentrices en masse** de **GTokenTool** est conçu pour soigner les données on-chain d’un token et augmenter automatiquement le nombre de détenteurs d’un projet. Il prend en charge **la distribution vers plusieurs portefeuilles en un clic, les petits transferts aléatoires et le suivi en temps réel de la progression**. Son atout : embellir rapidement les statistiques de détention et renforcer sensiblement l’attrait et la crédibilité d’un projet sur le marché. Il s’adresse en particulier aux **équipes de projets Web3, aux équipes marketing et aux gestionnaires de tokens** qui travaillent la donnée et amorcent un écosystème, et constitue un outil de gestion efficace pour gagner du poids on-chain.
 
+## Tutoriel vidéo
+
+{% embed url="https://youtu.be/v8xE0QqzvF8" %}
+
 ## Prérequis
 
 * Connectez le portefeuille et vérifiez le réseau ; prévoyez le token natif pour les frais de service et le gas.
@@ -67,3 +71,4 @@ Les frais de service sont facturés au lot ; après vérification, cliquez sur e
 > GTokenTool se réserve le droit de modifier, changer ou retirer cet avis à tout moment, à sa seule discrétion et pour quelque raison que ce soit, sans préavis.
 >
 > Les informations ci-dessus sont fournies à titre indicatif. GTokenTool ne recommande ni ne garantit aucun actif virtuel, produit ou promotion sur cette plateforme. Le prix des actifs virtuels est très volatil ; négocier des actifs virtuels comporte un risque important. **Investissez avec prudence.**
+
