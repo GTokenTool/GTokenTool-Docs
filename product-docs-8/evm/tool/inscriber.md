@@ -4,6 +4,8 @@ description: "Inscrivez du texte ou des données hexadécimales dans le calldata
 
 # Inscriptions EVM
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tool/inscriber?chainId=56)** <!-- tool-cta -->
+
 Une inscription n’appelle aucun contrat de mint : elle place un texte UTF-8 ou des données hexadécimales tels quels dans le calldata de la transaction, envoyée à votre propre portefeuille avec 0 monnaie native. Une transaction réussie signifie seulement que les données sont on-chain ; la validité de l’inscription est déterminée par l’indexeur du protocole concerné.
 
 ## Prérequis

@@ -4,6 +4,8 @@ description: "Bot de capitalisation sur Sui : achats et ventes automatiques avec
 
 # Guide : bot de gestion de capitalisation sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/market)** <!-- tool-cta -->
+
 Le bot de capitalisation Sui de GTokenTool utilise des portefeuilles en lot pour acheter, vendre ou générer du volume à intervalle défini, avec trois modes : pump, dump et volume. Importez d’abord les portefeuilles, choisissez le token de base et le token cible, réglez les paramètres, puis lancez le bot.
 
 Les frais de service de la plateforme sont de **0.02 SUI par transaction on-chain**, auxquels s’ajoute le gas du réseau.

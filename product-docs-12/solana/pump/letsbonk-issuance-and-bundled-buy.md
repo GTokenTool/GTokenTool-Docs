@@ -4,6 +4,8 @@ description: "Het traject voor lanceren en gebundeld kopen op LetsBonk; de origi
 
 # Letsbonk: token lanceren en gebundeld kopen (bundled buy)
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/bundle)** <!-- tool-cta -->
+
 Deze functie gebruik je om op LetsBonk een token te lanceren en direct gebundeld te kopen. Je werkt met hetzelfde formulier als in Pump: token lanceren en gebundeld kopen (bundled buy); open daarvoor [Pump: lanceren en kopen](https://sol.gtokentool.com/zh-CN/pump/bundle). De gids en FAQ op die pagina maken nog onderscheid tussen beide platforms: het maximum in de gids is Pump 16 geïmporteerde adressen en LetsBonk **12**; de FAQ noemt Pump **0.02** SOL per adres (LetsBonk **0.03**) en VIP 0.001. Het uitgiftegedeelte van het formulier zegt “maximaal 12 adressen” en 0.02 SOL per adres.
 
 ## Videotutorial

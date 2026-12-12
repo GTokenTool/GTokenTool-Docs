@@ -4,6 +4,8 @@ description: "Créer un token sur Flap et réaliser le premier achat depuis plus
 
 # Flap : créer un token et acheter en groupe
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/flap)** <!-- tool-cta -->
+
 Le **marché interne Papillon de GTokenTool** regroupe en un seul lot la « création d’un token Flap » et l’« achat sur le marché interne depuis plusieurs portefeuilles », en visant le même bloc pour la création et les achats. La page propose deux modes de lancement :
 
 * **Achat groupé sur le marché interne uniquement** : création et achats internes dans le même bloc, sans passage au marché externe ;

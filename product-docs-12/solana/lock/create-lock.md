@@ -4,6 +4,8 @@ description: "Vergrendel SPL-, Token-2022- of LP-tokens op Solana tot een moment
 
 # Vergrendeling maken op Solana
 
+**[Tool openen](https://sol.gtokentool.com/nl/locks/managementLock)** <!-- tool-cta -->
+
 Met de tool **Vergrendeling maken** van GTokenTool gaat een gekozen aantal SPL- of Token-2022-tokens (inclusief LP) naar een eigen vergrendelingsaccount, tot het ontgrendelmoment dat je zelf instelt. Tijdens de vergrendeling kun je niets eerder opnemen; dit is een **tijdslot** en biedt geen prijsbescherming.
 
 Servicekosten van het platform: **0.02 SOL per vergrendeling** (op de pagina: `Kosten: 0.02 SOL`), plus netwerkkosten en de huur van het vergrendelingsaccount. Bij het opnemen na afloop, in **Vergrendelingen beheren**, betaal je nog **0.0001 SOL** + netwerkkosten.

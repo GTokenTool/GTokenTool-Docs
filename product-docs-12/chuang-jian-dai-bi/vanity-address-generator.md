@@ -1,5 +1,7 @@
 # Een contract met vanity-adres maken
 
+**[Tool openen](https://www.gtokentool.com/nl/tool/vanity?chainId=56)** <!-- tool-cta -->
+
 {% hint style="success" %}
 Een vanity-contractadres wordt vooraf met CREATE2 berekend: vóór de deployment scant de tool salts tot er een adres is met de gezochte begin- of eindtekst, en dan pas deploy je. Het adres staat op het moment van aanmaken vast, kan daarna niet meer veranderen en heeft geen invloed op de veiligheid van het contract.\
 Tool: https://www.gtokentool.com/tool/vanity?chainId=56

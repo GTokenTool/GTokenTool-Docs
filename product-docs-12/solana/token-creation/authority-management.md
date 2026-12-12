@@ -4,6 +4,8 @@ description: "Doe afstand van het mint-, bevries- en updaterecht van een Solana-
 
 # Solana-rechtenbeheer (minten, bevriezen, rechten opgeven)
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/management/actions/permission)** <!-- tool-cta -->
+
 Deze tutorial laat zien hoe je met GTokenTool afstand doet van de drie rechten op een Solana-token: minten, bevriezen en metadata bijwerken. Daarna liggen deze instellingen vast en kan ook het projectteam ze niet meer veranderen. Veel projecten doen dit vlak voordat ze gaan handelen of om vertrouwen in de community op te bouwen.
 
 * **Afstand doen van mintrecht**: de totale supply ligt vast, er kan niet meer bijgemint worden.

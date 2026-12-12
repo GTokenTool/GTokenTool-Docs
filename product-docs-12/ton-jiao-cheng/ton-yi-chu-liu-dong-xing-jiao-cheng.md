@@ -4,6 +4,8 @@ description: "Liquiditeit uit een STON.fi-pool halen en je beide assets terugkri
 
 # Liquiditeit verwijderen op TON
 
+**[Tool openen](https://ton.gtokentool.com/fluidity/remove)** <!-- tool-cta -->
+
 Met de tool voor het verwijderen van liquiditeit haal je liquiditeit uit een STON.fi-pool: kies de LP-positie in je wallet, stel het percentage in en na bevestiging geeft de pool je basis- en quote-token terug naar je LP-aandeel. Je kunt één wallet gebruiken, of meerdere wallets importeren en in bulk uit de pool halen.
 
 De servicekosten zijn **2 TON per walletactie**, netwerkkosten apart.

@@ -4,6 +4,8 @@ description: "Renoncez aux autorités de mint, de gel et de mise à jour des mé
 
 # Gestion des autorités Solana (mint, freeze, renonciation)
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/management/actions/permission)** <!-- tool-cta -->
+
 Ce guide explique comment renoncer, via GTokenTool, aux trois autorités d’un token Solana : mint, gel et mise à jour des métadonnées. Après renonciation, ces paramètres sont figés et l’équipe du projet ne peut plus les modifier : c’est une étape que beaucoup de projets franchissent avant l’ouverture des échanges ou pour gagner la confiance de leur communauté.
 
 * **Renoncer à l’autorité de mint** : l’offre totale est verrouillée, plus aucune émission supplémentaire n’est possible.

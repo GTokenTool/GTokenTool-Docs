@@ -4,6 +4,8 @@ description: "Verplaats native munten en tokens van meerdere oude wallets in Ã©Ã
 
 # Wallet-assets migreren
 
+**[Tool openen](https://www.gtokentool.com/nl/wallet/migrate?chainId=56)** <!-- tool-cta -->
+
 Wallet-assets migreren brengt de tokens en de native munt van oude wallets naar een nieuw adres: eerst scannen, dan de lijst controleren en tot slot de overboeking bevestigen. De native munt gaat als laatste mee, met genoeg over voor de gas.
 
 ## Vereisten

@@ -4,6 +4,8 @@ description: "Pump.fun’da token oluşturun; oluşturan cüzdanın ilk alımı 
 
 # PUMP token çıkarma ve toplu alım (bundled buy) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/bundle)** <!-- tool-cta -->
+
 “Pump lansmanı ve alım”ı açtığınızda token bilgilerini doldurup logo yükleyebilir; pump.fun tokenını oluşturduğunuz Jito Bundle’ın içinde oluşturan cüzdanın ilk alımını ve (isteğe bağlı olarak) birden fazla içe aktarılan cüzdanın alımını tamamlayabilirsiniz. Paket atomik yürütülür: ya tamamı başarılı olur ya da tamamı başarısız. Cüzdan bağlı değilken sayfanın altındaki işlem düğmesi **Connect** olarak görünür; “Hemen oluştur” ve bahşiş kademeleri ancak bağlandıktan sonra çıkar.
 
 ## Video rehberi

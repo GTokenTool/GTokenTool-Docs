@@ -4,6 +4,8 @@ description: "Relay-transfer op Sui: SUI via meerdere nieuwe wallets doorsluizen
 
 # Relay-transfer op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/batchTool/batchTransfer/relay)** <!-- tool-cta -->
+
 De modus «relay-transfer» van de GTokenTool-distributietool stuurt SUI via **meerdere nieuwe wallets in lagen** van de bronwallet naar het uiteindelijke ontvangstadres, zodat dat adres niet direct aan de bron te koppelen is. Relays ondersteunen alleen SUI; het aantal hops is instelbaar van 1 tot 500.
 
 De servicekosten worden berekend op basis van het aantal relay-adressen en hops (voorbeeld op de pagina: ongeveer 10 SUI per 100 relay-adressen). Elke hop heeft ook netwerkgas nodig, dus het bedrag dat aankomt is lager dan wat je invoert. De schatting op de pagina is leidend.

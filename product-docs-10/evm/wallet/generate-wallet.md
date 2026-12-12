@@ -4,6 +4,8 @@ description: "Tarayıcınızda tek seferde birden fazla yeni EVM cüzdanı (adre
 
 # Toplu cüzdan oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/wallet/generate?chainId=56)** <!-- tool-cta -->
+
 Toplu cüzdan oluşturma tek seferde bir grup yepyeni adres verir; her biri kendi özel anahtarı ve adresiyle gelir. Hepsini birden kopyalayabilir, tablo olarak indirip sonra da kullanabilirsiniz. Tüm işlem tarayıcınızda tamamlanır: cüzdan bağlamanız, zincir üstü işlem yapmanız veya ücret ödemeniz gerekmez. Bunun karşılığında özel anahtarlar yalnızca bu cihazda oluşturulur ve sayfada şifreleme seçeneği yoktur; oluşturduğunuz anda dışa aktarıp saklamanız gerekir.
 
 ## Önkoşullar

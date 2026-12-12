@@ -4,6 +4,8 @@ description: "PancakeSwap V3 yoğunlaştırılmış likidite havuzundaki tokenla
 
 # PancakeSwap V3 tek tıkla satış rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool tek tıkla satış**, PancakeSwap V3 yoğunlaştırılmış likidite havuzlarını destekler: birden fazla cüzdanı içe aktardıktan sonra her cüzdan için satış miktarını ayrı ayrı girersiniz; onay, satış ve hizmet ücreti birlikte gönderilir ve mümkün olduğunca aynı bloğa düşer.
 
 V3’ün V2’den farkı, **aynı token çiftinin birden fazla ücret kademesinde** (0.01%, 0.05%, 0.25%, 1%) bulunabilmesidir; satışta gerçek havuzla aynı Fee Tier’ı seçmeniz gerekir, aksi halde teklif okunamaz. Hâlâ FOUR.MEME iç havuzundaki tokenlar için [FOUR tek tıkla satış rehberi](four-sell.md), V2 standart havuzları için [PancakeSwap V2 tek tıkla satış rehberi](pancakeswap-v2-sell.md) sayfasını kullanın.

@@ -4,6 +4,8 @@ hidden: true
 
 # 📤 Solana otomatik satış rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/AutoSell)** <!-- tool-cta -->
+
 ## Önkoşullar
 
 1. Bir bilgisayar veya telefon

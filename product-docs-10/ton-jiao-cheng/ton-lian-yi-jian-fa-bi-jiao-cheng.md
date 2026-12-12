@@ -4,6 +4,8 @@ description: "TON’da tek tıkla token çıkarma akışının adım adım anlat
 
 # TON ağında tek tıkla token çıkarma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/create)** <!-- tool-cta -->
+
 **TON tek tıkla token çıkarma aracı**, proje ekipleri ve geliştiriciler için tasarlanmış verimli bir varlık çıkarma aracıdır; kullanıcıların TON ağında hızla kişiselleştirilmiş token oluşturmasını amaçlar. **Kod gerektirmeyen kullanım, hızlı zincir üstü onay ve yüksek güvenlik ile uyum** özellikleriyle öne çıkar; token parametrelerini özelleştirip sözleşmeyi tek tıkla dağıtabilirsiniz.
 
 GTokenTool TON sitesinde token adı, kısaltma, ondalık, başlangıç basım miktarı, açıklama ve logo alanlarını doldurup cüzdanı bağlayarak dağıtım işlemini imzalarsınız; TON üzerinde Jetton tokenı çıkarmak için kod yazmanız gerekmez.

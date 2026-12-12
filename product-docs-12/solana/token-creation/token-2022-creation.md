@@ -4,6 +4,8 @@ description: "Maak zonder code een Token-2022-token met overdrachtskosten, met e
 
 # Solana SPL Token 2022: token met overdrachtskosten maken
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/createToken)** <!-- tool-cta -->
+
 Token-2022 is de nieuwe generatie tokenstandaard van Solana. Anders dan bij een gewoon SPL-token stel je op programmaniveau “overdrachtskosten” in: bij elke transfer wordt automatisch een deel van het bedrag ingehouden volgens het tarief dat jij hebt gekozen. Dat bedrag haal je later op met het opneemadres en je kunt het gebruiken voor dividenden, inkoop of marketing. GTokenTool heeft deze instellingen in een invulformulier gezet, dus je hoeft geen code te schrijven.
 
 Wil je alleen een gewoon token zonder kosten, lees dan [Solana-token maken in één klik](token-creation.md). Hoe je de kosten ophaalt, staat in [Solana SPL Token 2022: overdrachtskosten ophalen](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).

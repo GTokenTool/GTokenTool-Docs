@@ -4,6 +4,8 @@ description: "Kies op de pagina marktkapitalisatiebeheer een handelspaar en DEX,
 
 # Volume bot voor Jupiter
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/jupMarket)** <!-- tool-cta -->
+
 Met marktkapitalisatiebeheer stel je transactieopdrachten vooraf in en voert de tool ze automatisch uit als batchorders op de gekozen DEX. De tutorials over anti-MEV-volume en dumpen met meerdere threads, en ook de Raydium-ingang, openen allemaal dezelfde pagina «Marktkapitalisatiebeheer»; alleen de standaard DEX of de toegelichte modus verschilt.
 
 Dit artikel gaat uit van de ingang «Marktkapitalisatie», waar de standaard DEX PumpFun AMM is, en gebruikt «pumpen» als volledig voorbeeld. Uitleg over anti-MEV-volume, dumpen met meerdere threads en de Raydium-ingang vind je via de links onderaan.

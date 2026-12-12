@@ -4,6 +4,8 @@ description: "Wat je als beginner op Solana eerst moet weten over pooltypes, rec
 
 # Essentiële basiskennis voor beginners
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Voordat je op Solana tokens en liquiditeit aanmaakt, is het verstandig om de pooltypes, de betekenis van de rechten en het verschil tussen een «interne pool» en «token maken in één klik» te kennen. Dat scheelt een hoop valkuilen.
 
 ## Vereisten

@@ -4,6 +4,8 @@ description: "ERC-20 tokenınızı belirli bir tarihe kadar kilitleyin, süre do
 
 # Token kilidi oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Token kilidi, belirli miktardaki tokenı kilit sözleşmesine koymak demektir; kilit açılma zamanı gelmeden hiç kimse bu tokenları çekemez. Ekip payı, topluluk kasası, yatırımcı tahsisi gibi kamuya açık taahhüt gerektiren durumlarda sık kullanılır.
 
 Kilit kaydı zincire yazılır ve topluluk bunu blok gezgininde doğrulayabilir. Süre dolduğunda [Kilit kayıtlarım](https://www.gtokentool.com/lockrecords?chainId=56) sayfasına dönüp kilidi açarak tokenları geri alabilirsiniz.

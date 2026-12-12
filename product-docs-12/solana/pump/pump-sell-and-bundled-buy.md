@@ -4,6 +4,8 @@ description: "Verkoop met één wallet en koop met meerdere wallets in hetzelfde
 
 # Pump: verkopen en gebundeld kopen (bundled buy)
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpSellAndBuy)** <!-- tool-cta -->
+
 “Verkopen en opnieuw kopen” verkoopt tokens met één wallet en koopt ze met meerdere andere wallets in hetzelfde Jito-bundle; verkopen en kopen gebeuren in hetzelfde blok. Elke aankoopwallet gebruikt zijn eigen geld en zijn eigen bedrag. De pagina toont **0.005 SOL** aan kosten; de kostenuitleg in het formulier meldt: de servicekosten bedragen **0.005 SOL** per aangevinkte aankoopwallet (abonnement 0.001 SOL) en worden in één keer door de **verkoopwallet** betaald; de Jito-tip wordt één keer per ronde gerekend en ook door de verkoopwallet betaald. Het lege formulier heeft geen DEX-keuzelijst.
 
 ## Vereisten

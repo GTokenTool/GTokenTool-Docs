@@ -4,6 +4,8 @@ description: "Achetez d’abord sur la bonding curve de pump.fun, déclenchez la
 
 # Migration Pump puis achat
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpMigrationAndBuy)** <!-- tool-cta -->
+
 « Pump : migration et achat » achète d’abord sur une bonding curve pump.fun arrivée à son terme, déclenche la migration vers PumpSwap, puis continue d’acheter depuis le nouveau pool dans le même Jito Bundle. Les portefeuilles du marché interne et du marché externe forment deux tableaux distincts. L’encadré jaune précise la limite d’adresses et qui paie. Sans connexion, l’action principale est **Connect** et les boutons « Résultat de la simulation » et « Achat groupé (bundled buy) » n’apparaissent pas (ces libellés figurent dans la bande jaune et le guide). Les frais en bas de page sont de **0.005 SOL** (prix unitaire) ; le guide indique que les frais de service sont calculés sur le nombre total de portefeuilles et réglés en une fois par le premier portefeuille du marché externe. Le formulaire vide ne comporte pas de sélecteur DEX / PumpFun.
 
 ## Prérequis

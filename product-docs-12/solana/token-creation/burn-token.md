@@ -4,6 +4,8 @@ description: "Verbrand een gekozen aantal tokens uit je huidige wallet en verlaa
 
 # Solana-tokens burnen
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/management/actions/burn-token)** <!-- tool-cta -->
+
 Met de burnfunctie van GTokenTool vernietig je tokens uit je eigen wallet: na het burnen zijn die tokens permanent uit de wallet verdwenen en daalt de totale supply van het token. Je hoeft geen contract te schrijven; kies het token, vul het aantal in en bevestig in je wallet.
 
 Projecten gebruiken het vaak voor een deflatieplan of een burnactie om de community een langetermijncommitment te tonen. Let wel: burnen is op zichzelf geen garantie dat de koers stijgt.

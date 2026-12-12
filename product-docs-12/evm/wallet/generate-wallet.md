@@ -4,6 +4,8 @@ description: "Genereer lokaal in je browser meerdere gloednieuwe EVM-wallets (ad
 
 # Wallets in bulk genereren
 
+**[Tool openen](https://www.gtokentool.com/nl/wallet/generate?chainId=56)** <!-- tool-cta -->
+
 Met deze tool krijg je in één keer een reeks gloednieuwe adressen, elk met een eigen privésleutel en adres. Je kunt de hele lijst kopiëren of als spreadsheet downloaden en rustig verwerken. Alles gebeurt in je browser: je hoeft geen wallet te verbinden, er gaat geen transactie de keten op en het kost niets. Let wel: de privésleutels ontstaan alleen op dit apparaat, de pagina heeft geen wachtwoord- of versleutelingsoptie, dus je moet ze meteen exporteren en opslaan.
 
 ## Vereisten

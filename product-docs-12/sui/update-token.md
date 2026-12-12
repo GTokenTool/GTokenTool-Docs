@@ -4,6 +4,8 @@ description: "Tokeninfo bijwerken op Sui: naam, symbool en logo aanpassen vanaf 
 
 # Tokeninfo bijwerken op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/Token/management)** <!-- tool-cta -->
+
 De beheerpagina van GTokenTool voor Sui heeft een ingebouwde functie «Info wijzigen»: open «Tokenbeheer», zoek of kies het token en schakel over naar het tabblad «Info wijzigen» om naam, symbool, logo en beschrijving aan te passen. Je hoeft dus niet naar een andere pagina. Of dat lukt, hangt af van het feit of het token het recht om metadata te wijzigen nog heeft.
 
 ## Videotutorial

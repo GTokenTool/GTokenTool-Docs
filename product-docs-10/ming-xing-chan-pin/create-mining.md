@@ -4,6 +4,8 @@ description: "Stake madenciliği havuzu oluşturun: günlük ödül, madencilik 
 
 # Stake madenciliği oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/mining?chainId=56)** <!-- tool-cta -->
+
 Stake madenciliği, tokenları havuza koyup zaman içinde başka bir token kazanma modelidir. Kullanıcı ne kadar çok ve ne kadar uzun süre stake ederse biriken ödülü o kadar artar; ödüller saniye bazında birikir, istediği zaman talep edebilir ve stake çözümünde tokenlarını geri alır.
 
 GTokenTool’un stake madenciliği aracı havuzu tek tıkla dağıtır: başlangıç zamanını, madencilik süresini, günlük ödülü ve kilit süresini girmeniz yeterlidir. Oluşturduktan sonra kullanıcılar havuz sayfasında stake edebilir, stake çözebilir ve ödül talep edebilir; proje ekibi yönetim sayfasından proje bilgilerini ekleyip kilit süresini düzenleyebilir.

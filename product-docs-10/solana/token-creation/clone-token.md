@@ -4,6 +4,8 @@ description: "Mevcut bir tokenın sözleşme adresini girin, bilgileri otomatik 
 
 # Solana token klonlama rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/cloneToken)** <!-- tool-cta -->
+
 GTokenTool’un token klonlama aracı mevcut bir Solana tokenının parametrelerini (ad, sembol, ondalık basamak, toplam arz, açıklama, logo vb.) okur ve oluşturma formuna otomatik doldurur. Bu bilgiler üzerinde değişiklik yapıp tek tıkla yeni bir token oluşturabilirsiniz; kod yazmanız gerekmez ve alanları tek tek elle doldururken oluşabilecek hatalardan kurtulursunuz.
 
 Klonlanan token tamamen yeni ve bağımsız bir tokendır; sözleşme adresi orijinalden farklıdır ve ikisi zincir üstünde birbiriyle ilişkili değildir. Aynı türde tokenı hızlıca yayınlamak, prototip veya test yapmak isteyen proje ekipleri ve geliştiriciler için uygundur.

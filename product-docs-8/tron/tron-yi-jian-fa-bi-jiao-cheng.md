@@ -1,5 +1,7 @@
 # Créer un token sur Tron en un clic
 
+**[Ouvrir l'outil](https://tron.gtokentool.com/createToken)** <!-- tool-cta -->
+
 L’outil d’émission de GTokenTool pour Tron permet de lancer sur TRON un token TRC-20 standard ou un TRC-20 avec taxe : renseignez le nom, le symbole, les décimales, l’offre totale et l’adresse administrateur, puis signez le déploiement avec votre portefeuille. Aucun code à écrire.
 
 Les frais de déploiement de la plateforme sont fixes : **500 TRX**. L’énergie nécessaire à l’émission est louée automatiquement au prix du marché au moment où vous cliquez sur « Créer », sans staking préalable : comptez environ **720,000** d’énergie pour un token standard et **950,000** pour un token avec taxe. La page affiche le total estimé au tarif en temps réel.

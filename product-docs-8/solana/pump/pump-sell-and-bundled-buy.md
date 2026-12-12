@@ -4,6 +4,8 @@ description: "Vendez avec un portefeuille et achetez avec plusieurs autres dans 
 
 # Vente puis achat groupé (bundled buy) sur Pump
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpSellAndBuy)** <!-- tool-cta -->
+
 « Vendre puis racheter » vend le token avec un portefeuille et achète avec plusieurs autres portefeuilles dans le même Jito Bundle : la vente et les achats se font dans le même bloc. Chaque portefeuille acheteur utilise ses propres fonds et sa propre quantité. Les frais affichés sur la page sont de **0.005 SOL** ; le formulaire précise : **0.005 SOL** de frais de service par portefeuille acheteur coché (0.001 SOL pour les abonnés), payés en une fois par le **portefeuille vendeur** ; le pourboire (bribe) est facturé une seule fois par cycle, également par le portefeuille vendeur. Le formulaire vide ne comporte pas de liste déroulante DEX.
 
 ## Prérequis

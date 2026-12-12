@@ -4,6 +4,8 @@ description: "Sahiplere temettü veren token: işlem vergisi temettü tokenına 
 
 # Sahiplere temettü veren token
 
+**[Aracı aç](https://www.gtokentool.com/tr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Sahiplere temettü veren token, alım satım işlem ücretinin bir kısmını belirlediğiniz temettü tokenına çevirir ve minimum elde tutma şartını karşılayan sahiplere sahiplik ağırlıklarına göre dağıtır. Ne kadar çok token tutarsanız ve ne kadar uzun süre tutarsanız o kadar fazla pay alırsınız.
 
 Temettü gerçek işlemlerden gelir; ne kadar temettü dağıtılacağını işlem hacmi belirler. Sözleşmenin mantığı standart tokendan karmaşıktır ve işlem gas’ı yüksektir.

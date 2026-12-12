@@ -4,6 +4,8 @@ description: "Vendre en un clic les tokens sélectionnés du portefeuille contre
 
 # Solana : solder tous les tokens en un clic
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/swapWalletAllToken)** <!-- tool-cta -->
+
 L’outil de **liquidation en un clic** de GTokenTool scanne les positions du portefeuille et vend les tokens cochés contre du SOL. Deux sources sont prises en charge : **portefeuille** (connecté) et **clé privée**, avec l’option « Sélection automatique ≥ $ » pour cocher les tokens par valeur en dollars.
 
 Frais de service de la plateforme : **1 %** des SOL reçus à chaque vente, prélevés dans la transaction ; **aucun frais en cas d’échec du swap**. Les SOL natifs restent dans le portefeuille d’origine ; SPL et Token-2022 sont pris en charge. La liquidation **ne ferme pas** automatiquement les comptes de tokens vides (environ 0.00204 SOL de rent chacun, à récupérer via la [récupération du rent](rent-withdrawal.md)).

@@ -4,6 +4,8 @@ description: "Mettre à jour les informations d’un token sur Sui : modifiez le
 
 # Guide : mettre à jour les informations d’un token sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/Token/management)** <!-- tool-cta -->
+
 La page de gestion des tokens Sui de GTokenTool intègre la fonction « Modifier les informations » : ouvrez « Gérer les tokens », recherchez ou sélectionnez un token, puis basculez sur l’onglet « Modifier les informations » pour changer le nom, le symbole, le logo et la description, sans changer de page. La modification dépend de la permission de mise à jour des métadonnées conservée par le token.
 
 ## Tutoriel vidéo

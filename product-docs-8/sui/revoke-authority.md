@@ -4,6 +4,8 @@ description: "Renoncer aux permissions d’un token sur Sui : abandonnez le mint
 
 # Guide : renoncer aux permissions d’un token sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/Token/management)** <!-- tool-cta -->
+
 La page de gestion des tokens Sui de GTokenTool intègre la fonction « Renoncer aux permissions » : ouvrez « Gérer les tokens », recherchez ou sélectionnez un token, basculez sur l’onglet « Renoncer aux permissions », cochez les permissions à abandonner et validez, sans changer de page. L’abandon d’une permission est irréversible : vérifiez le token et le type de permission avant de valider.
 
 Cette opération **n’entraîne aucuns frais de service (0 SUI)** : seul le gas réseau est à payer.

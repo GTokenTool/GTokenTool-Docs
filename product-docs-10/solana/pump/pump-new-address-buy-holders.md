@@ -4,6 +4,8 @@ description: "Aynı “yeni adresten alım” aracı; “alımdan sonra ana cüz
 
 # Pump yeni adresten alım (↑Holders) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 Bu sayfa “alımdan sonra ana cüzdana geri gönder” **kapalıyken** kullanımı anlatır: alınan tokenlar yeni adreslerde kalır; bu, işlem hareketliliğini ve bağımsız adreslerin alım sayısını artırırken token tutan adres sayısını da yükseltir. Toplamanın açık (varsayılan) olduğu kullanım için Pump yeni adresten alım (↑Makers) rehberine bakın. [Yeni adresten alım](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers) sayfasını açabilirsiniz. Sayfanın altında ücret **0.001 SOL** olarak görünür; kılavuz hizmet ücretini **yeni cüzdan başına 0.001 SOL** olarak yazıyor.
 
 ## Önkoşullar

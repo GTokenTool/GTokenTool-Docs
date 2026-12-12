@@ -4,6 +4,8 @@ description: "Sluit accounts en haal rente terug in de modus Wallets in bulk imp
 
 # Solana: rente in bulk terugvorderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 Rente in bulk terugvorderen en rente terugvorderen voor de huidige wallet zijn **twee tabbladen van dezelfde tool**. Via de bulkingang kom je hier uit:
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)

@@ -4,6 +4,8 @@ description: "Houdt de kooporders van gekozen tokens in de gaten en verkoopt aut
 
 # Copy-sellbot op Solana
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/followUpSell)** <!-- tool-cta -->
+
 De copy-sellbot houdt de kooporders in de gaten van de Solana-tokens die je selecteert en verkoopt volgens je verkoopregels. Je kunt één wallet alle gekozen tokens laten volgen, of wallets en tokens in volgorde één-op-één aan elkaar koppelen. Laat de pagina open staan zodra de bot draait.
 
 ## Vereisten

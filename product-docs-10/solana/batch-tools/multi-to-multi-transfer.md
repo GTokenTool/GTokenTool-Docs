@@ -4,6 +4,8 @@ description: "Solana çoktan çoğa transfer: birden çok gönderen cüzdan, sat
 
 # Solana çoktan çoğa transfer rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/batchTool/batchTransfer/ManyToManyTransfer)** <!-- tool-cta -->
+
 GTokenTool’un çoktan çoğa transfer aracı, **birden çok gönderen cüzdandan birden çok alıcı adrese** hedefli toplu transfer içindir: N. satırdaki gönderen özel anahtarı, N. satırdaki alıcı adresle eşleşir. Her çiftin işlemini o çiftin gönderen cüzdanı imzalar ve ücretini kendisi öder; bu yüzden çok hesap arasında bakiye aktarmak için uygundur. Ayrıca [toplu transfer](transfer-token.md) (birden çoğa) ile birlikte kullanabilir, sonra gerekirse [toplu toplama](batch-collection.md) yapabilirsiniz.
 
 Platformun hizmet ücreti **0.001 SOL / çift**’tir ve **o çiftin gönderen cüzdanı** tarafından ödenir (ağ ücreti ayrıca).

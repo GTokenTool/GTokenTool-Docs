@@ -4,6 +4,8 @@ description: "Hedef toplam rezervi girin; sözleşme yalnızca farkı tamamlayı
 
 # Likidite onarımı: V2 havuzunu hedef rezerve getirme
 
+**[Aracı aç](https://www.gtokentool.com/tr/tool/liquidity?chainId=56)** <!-- tool-cta -->
+
 Likidite onarımında «ne kadar ekleyeceğim» değil, «havuzda sonunda ne kadar olacak» sorulur. Sözleşme zincir üstü rezervi okur, yalnızca «hedef − mevcut» farkını tamamlar ve karşılığında oluşan LP’yi mevcut cüzdana basar. Hedef, mevcut rezervden küçükse işlem doğrudan geri alınır.
 
 ## Önkoşullar

@@ -4,6 +4,8 @@ description: "Bloquer et débloquer des adresses sur Sui : gelez ou dégelez des
 
 # Guide : bloquer et débloquer des adresses sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/Token/management)** <!-- tool-cta -->
+
 La page de gestion des tokens Sui de GTokenTool intègre les fonctions de gel et de dégel : ouvrez « Gérer les tokens », recherchez ou sélectionnez un token, puis basculez sur l’onglet « Geler le compte / Dégeler le compte » pour ajouter une adresse à la liste noire ou l’en retirer. Le blocage global et sa levée sont aussi disponibles, sans changer de page.
 
 Condition indispensable : le token doit avoir été émis avec la fonction de liste noire activée, et le portefeuille de gestion doit détenir la permission de gel correspondante. Les frais de service de la plateforme sont de **1 SUI / transaction**, auxquels s’ajoute le gas du réseau.

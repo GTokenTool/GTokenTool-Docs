@@ -4,6 +4,8 @@ description: "Choisir Meteora DAMM V2 sur la page unifiée de création de liqui
 
 # Meteora DAMM V2 : créer de la liquidité
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 L’outil de **création de pool de liquidité** de GTokenTool réunit la création de pools sur plusieurs plateformes dans une seule page : connectez le portefeuille, choisissez le type de pool « **DAMM V2** », renseignez la paire et les quantités (ou le prix), puis signez pour envoyer la transaction on-chain. L’entrée en production est unifiée sur [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) ; cette page ne détaille que le parcours **DAMM V2**. Les frais de service de la plateforme sont de **0.08 SOL / pool** (facturés une fois à la création). S’y ajoutent on-chain les frais de création de pool et le rent de compte de la plateforme de trading : prévoyez une réserve d’environ **0.2 SOL**. Meteora **DAMM V2** (AMM dynamique). Les positions peuvent se présenter sous forme de NFT : choisissez le type D2 lors du retrait ou de la destruction.
 
 ## Prérequis

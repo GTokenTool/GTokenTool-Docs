@@ -4,6 +4,8 @@ hidden: true
 
 # 📤 Vente automatique Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/AutoSell)** <!-- tool-cta -->
+
 ## Prérequis
 
 1. Un ordinateur ou un téléphone

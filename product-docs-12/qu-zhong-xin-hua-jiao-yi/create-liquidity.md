@@ -4,6 +4,8 @@ description: "Voeg bij GTokenTool V2-liquiditeit toe aan je token of haal die we
 
 # V2-liquiditeit toevoegen en verwijderen
 
+**[Tool openen](https://www.gtokentool.com/nl/addliquidity?chainId=56)** <!-- tool-cta -->
+
 De V2-pooltool van GTokenTool zet pool aanmaken en pool opheffen op één pagina: je vult het adres van je token in, de tool leest de basisvaluta en de route uit, en met de aantallen aan beide kanten voeg je liquiditeit toe. Later haal je je LP op dezelfde pagina weer weg. Bestaat de pool nog niet, dan maakt de tool het handelspaar aan in de verhouding die je stort.
 
 ## Videotutorial

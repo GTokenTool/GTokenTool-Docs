@@ -4,6 +4,8 @@ description: "Start een launch tegen een vaste prijs per eenheid, waarbij overma
 
 # Launch aanmaken (Runes / inscripties)
 
+**[Tool openen](https://www.gtokentool.com/nl/createInscription?chainId=56)** <!-- tool-cta -->
+
 Een launch (vaak ook wel Runes of inscriptie genoemd) is een uitgiftemodel waarbij overmaken meteen mint: de gebruiker stuurt een bedrag in de native munt naar het contractadres en het contract stuurt direct «prijs per eenheid × aantal eenheden» tokens naar het adres van de gebruiker. Geen goedkeuring, geen tweede transactie.
 
 De launch-tool van GTokenTool maakt daar één formulier van: contractadres van de token, prijs per eenheid, tokens per eenheid en ontvangstadres invullen en deployen. Je kunt kiezen tussen een **gewone launch** en een **Binance AI-exclusieve launch**, met optioneel een totale mintlimiet en een maximum per adres.

@@ -4,6 +4,8 @@ description: "Déplacez en une fois la monnaie native et les tokens de plusieurs
 
 # Migrer les actifs d’un portefeuille
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/wallet/migrate?chainId=56)** <!-- tool-cta -->
+
 La migration déplace les tokens et la monnaie native d’anciens portefeuilles vers une nouvelle adresse : elle commence par scanner les actifs, vous fait vérifier la liste, puis confirme le transfert. La monnaie native part en dernier, avec de quoi payer le gas.
 
 ## Prérequis

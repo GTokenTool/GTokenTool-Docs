@@ -4,6 +4,8 @@ description: "Piyasa değeri yönetimi sayfasındaki sandwich korumalı hacim ar
 
 # Sandwich korumalı hacim artırma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/jupMarket)** <!-- tool-cta -->
+
 "Sandwich korumalı hacim artırma", "Piyasa değeri yönetimi" sayfasındaki bir çalışma modudur; ayrı bir web adresi yoktur. Token çiftini seçme, cüzdan içe aktarma, işlem aralığını ayarlama ve günlüğü inceleme adımları [Jup piyasa değeri yönetim botu rehberi](jup-volume-bot.md) ile aynıdır. Bu sayfa yalnızca bu moda özgü ek alanları anlatır.
 
 Jup girişinden [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) veya [Raydium girişinden](raydium-volume-bot.md) girebilir, ardından "Mod" bölümünde "Sandwich korumalı hacim artır" seçeneğini işaretleyebilirsiniz.

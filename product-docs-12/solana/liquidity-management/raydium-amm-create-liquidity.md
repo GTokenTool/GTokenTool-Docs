@@ -4,6 +4,8 @@ description: "Kies Raydium AMM V4 op de pagina voor het aanmaken van liquiditeit
 
 # Raydium AMM: liquiditeit toevoegen (pool aanmaken)
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest pooltype "**AMM V4**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor **AMM V4**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: op mainnet is dat bovenop de quote-liquiditeit meestal in totaal ongeveer **0.80 SOL** aan te reserveren bedrag (inclusief het automatisch aanmaken van de market); op testnet kan dat door de hogere aanmaakkosten van Raydium ongeveer **1.65 SOL** zijn. Raydium **AMM V4** (in documentatie vaak AMM V2/V4 of standaardpool genoemd; het is in essentie hetzelfde type standaard-AMM).
 
 ## Videotutorial

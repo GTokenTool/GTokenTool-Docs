@@ -4,6 +4,8 @@ description: "Elinizdeki FOUR.MEME iç havuz tokenlarını birden fazla adresten
 
 # FOUR tek tıkla satış rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool tek tıkla satış**, birden fazla cüzdandaki tokenları aynı bundle’de satar: her cüzdan için satış miktarı ayrı ayrı girilir; onay, satış ve hizmet ücreti birlikte gönderilir ve mümkün olduğunca aynı bloğa düşer. Bu yazıda FOUR.MEME iç havuz tokenları örnek alınmıştır; PancakeSwap’a mezun olmuş tokenlar için [PancakeSwap V2 tek tıkla satış rehberi](pancakeswap-v2-sell.md) veya [PancakeSwap V3 tek tıkla satış rehberi](pancakeswap-v3-sell.md) sayfasını kullanın.
 
 ## Önkoşullar

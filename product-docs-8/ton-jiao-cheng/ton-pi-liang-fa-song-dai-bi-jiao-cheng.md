@@ -4,6 +4,8 @@ description: "Procédure complète pour envoyer des tokens par lots sur TON"
 
 # Envoyer des tokens par lots sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/send)** <!-- tool-cta -->
+
 Avec l’outil d’envoi par lots, envoyez du TON natif ou des Jetton à plusieurs adresses en une seule opération. Renseignez l’adresse du token, collez ou importez la liste des destinataires, vérifiez l’aperçu, puis signez lot par lot dans votre portefeuille. Chaque lot compte 100 adresses maximum ; les frais de service sont de 0.02 TON/adresse, gas on-chain en plus.
 
 ## Tutoriel vidéo

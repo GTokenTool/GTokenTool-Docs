@@ -4,6 +4,8 @@ description: "Verplaats tokens uit je huidige wallet of uit geïmporteerde walle
 
 # Solana: assets migreren
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/migrateAssets)** <!-- tool-cta -->
+
 Met de tool **walletassets migreren** van GTokenTool breng je tokens uit een bronwallet over naar een ontvangstadres. Je kunt werken met **één wallet** (de wallet die nu verbonden is) of met **meerdere wallets** (importeren en dan in bulk migreren). Handig bij een walletwissel, bij het verzamelen van saldo of om risico's te scheiden.
 
 Het platform rekent, zoals de pagina tijdelijk toont, **ongeveer 0.001 SOL per wallet** (de toelichting spreekt van 0.001 SOL per tokenaccount dat je overboekt; de pagina schat 0.001 SOL per wallet). Heeft de ontvanger nog geen tokenaccount, dan betaalt de verzender daarbovenop ongeveer **0.00204 SOL** rente per account. Deze tool **sluit geen lege tokenaccounts** en **geeft geen rente terug**.

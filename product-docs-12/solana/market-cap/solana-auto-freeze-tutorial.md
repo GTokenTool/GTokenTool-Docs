@@ -4,6 +4,8 @@ description: "Houdt kooporders van tokens in de gaten volgens je eigen regels en
 
 # Automatisch bevriezen op Solana
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/autoFreeze)** <!-- tool-cta -->
+
 Automatisch bevriezen houdt de Solana-tokens in de gaten die je selecteert en behandelt holdings die aan je regels voldoen; je kunt ook eerst een melding via Telegram ontvangen en daarna zelf bevestigen. Je kunt één wallet een hele reeks tokens laten volgen, of wallets en tokens in volgorde aan elkaar koppelen. Laat de pagina open staan zodra de bot draait.
 
 ## Vereisten

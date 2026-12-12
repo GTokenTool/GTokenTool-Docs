@@ -1,5 +1,7 @@
 # Tron'da toplu cüzdan oluşturma rehberi
 
+**[Aracı aç](https://tron.gtokentool.com/wallet)** <!-- tool-cta -->
+
 GTokenTool'un toplu cüzdan oluşturma aracıyla tek seferde birden çok TRON cüzdan adresi ve özel anahtarı üretebilirsiniz: adedi girip «Oluştur»a basın, anahtar çiftleri tarayıcınızda yerel olarak oluşturulur, tablo adresleri ve özel anahtarları birlikte listeler, sonucun tamamını XLSX olarak dışa aktarabilirsiniz. Toplu gönderim ve toplu toplama öncesinde yan cüzdan hazırlamak için idealdir.
 
 Tek seferde oluşturulacak adet için üst sınır yoktur; adet arttıkça süre uzar. Yeni cüzdanların başlangıç bakiyesi **0 TRX, 0 enerji**dir; işlem başlatabilmek için önce TRX aktarmanız gerekir.

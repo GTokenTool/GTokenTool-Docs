@@ -4,6 +4,8 @@ description: "Zet een stakingpool op: dagelijkse beloning, looptijd, vergrendelp
 
 # Stakingpool aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/mining?chainId=56)** <!-- tool-cta -->
+
 Staken betekent dat je tokens in een pool legt die met de tijd een andere token blijven opleveren. Hoe meer en hoe langer een gebruiker staakt, hoe meer beloning hij opbouwt; de beloning loopt per seconde door, je kunt hem op elk moment opnemen en bij het unstaken krijg je je eigen tokens terug.
 
 De stakingstool van GTokenTool deployt een pool in één klik: begintijd, looptijd, dagelijkse beloning en vergrendelperiode instellen is genoeg. Daarna kunnen gebruikers op de poolpagina staken, unstaken en beloningen opnemen, en kan het project op de beheerpagina projectgegevens aanvullen en de vergrendelduur aanpassen.

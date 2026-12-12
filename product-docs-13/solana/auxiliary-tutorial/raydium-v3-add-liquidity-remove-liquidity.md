@@ -4,6 +4,8 @@ description: "Raydium के स्टैंडर्ड/CPMM जैसे आ�
 
 # Raydium V3 में लिक्विडिटी जोड़ने और हटाने का ट्यूटोरियल
 
+**[टूल खोलें](https://sol.gtokentool.com/hi/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 समुदाय के डॉक्स में «Raydium V3» से अक्सर **वह स्टैंडर्ड पूल (CPMM आदि) वाला रास्ता** मतलब होता है जिसमें ख़ुद OpenBook बनाने की ज़रूरत नहीं पड़ती और शुल्क कम होता है। बटन पर लिखा असली टेक्स्ट Raydium की वेबसाइट के मौजूदा UI पर ही निर्भर है; GTokenTool पर यह CreatePool के **CPMM** (और CLMM आदि) विकल्प के बराबर है।
 
 ## वीडियो ट्यूटोरियल

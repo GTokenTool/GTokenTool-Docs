@@ -4,6 +4,8 @@ description: "Vele-naar-vele-transfer op Sui: verzendwallets en ontvangstadresse
 
 # Vele-naar-vele-transfer op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/batchTool/batchTransfer/manyToMany)** <!-- tool-cta -->
+
 De modus «vele naar vele» van de GTokenTool-distributietool laat je **meerdere verzendwallets en meerdere ontvangstadressen vrij combineren**. Je kunt één vast bedrag gebruiken, per ontvangstadres een eigen bedrag instellen, of elke verzendwallet het volledige beschikbare saldo laten overmaken. Handig als je als project meerdere sets wallets en adressen tegelijk wilt bedienen.
 
 De servicekosten staan op de pagina; netwerkgas komt daar bovenop.

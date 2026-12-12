@@ -4,6 +4,8 @@ description: "Mevcut cüzdanın token hesaplarını kapatarak kirayı geri alın
 
 # Solana kira geri alma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/rentRecovery)** <!-- tool-cta -->
+
 Solana’da her token hesabı yaklaşık **0.00204 SOL** kira kilitler. GTokenTool’un **kira geri alma** aracı boş veya artık ihtiyaç duymadığınız token hesaplarını tarar, kapatır ve kirayı cüzdana iade eder. Token-2022 desteklenir. Sayfada “Mevcut cüzdan” ve “Toplu cüzdan içe aktarma” olmak üzere iki mod vardır; toplu kullanım için [toplu kira geri alma rehberine](rent-bulk-withdrawal.md) bakın.
 
 Hizmet ücreti geri alınan tutarın **%5**’idir (hesap başına yaklaşık **0.0001 SOL**). Geri alma yapılabilmesi için cüzdan bakiyesi **0.001 SOL**’den büyük olmalıdır (ağ ücretini karşılamak için).

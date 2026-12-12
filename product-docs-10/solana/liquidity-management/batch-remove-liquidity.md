@@ -4,6 +4,8 @@ description: "Cüzdandaki PumpSwap LP pozisyonlarını toplu kaldırın; seçile
 
 # Solana toplu likidite kaldırma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/batchRemove)** <!-- tool-cta -->
+
 GTokenTool’un **toplu likidite kaldırma** aracı, mevcut cüzdandaki **PumpSwap** LP pozisyonlarını tarar ve birden çok pozisyonu tek tıkla çekmenize olanak verir. Kilitlenmiş kısımlar toplu kaldırmaya girmez; vadesi dolduktan sonra kilit yönetimi ekranından işlem yapmanız gerekir.
 
 Platformun hizmet ücreti **seçilen her pozisyon için 0.001 SOL**’dür (sayfa özeti: `Hizmet ücreti 0.001 SOL × N`). Ağ ücreti ayrıca ödenir.

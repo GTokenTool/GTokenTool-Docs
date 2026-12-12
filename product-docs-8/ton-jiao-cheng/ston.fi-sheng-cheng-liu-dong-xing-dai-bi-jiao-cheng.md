@@ -4,6 +4,8 @@ description: "Ajoutez de la liquidité à un token TON sur STON.fi et générez 
 
 # Générer un token de liquidité sur STON.fi
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 STON.fi est l’un des principaux DEX AMM de l’écosystème TON : il permet de créer un pool, d’ajouter et de retirer de la liquidité avec du TON et n’importe quel Jetton. Après un ajout de liquidité, vous recevez des LP Token qui représentent votre part du pool ; les commissions générées par les échanges se reflètent dans la valeur des LP Token.
 
 Ce tutoriel suit l’ordre « connecter le portefeuille → choisir le token → saisir la quantité → confirmer » et décrit le parcours complet d’ajout de liquidité sur STON.fi jusqu’à la génération des LP Token.

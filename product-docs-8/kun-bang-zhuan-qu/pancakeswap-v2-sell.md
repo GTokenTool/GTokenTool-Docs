@@ -4,6 +4,8 @@ description: "Vendre des tokens d’un pool PancakeSwap V2 depuis plusieurs adre
 
 # PancakeSwap V2 : vendre en un clic
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/FourSell?chainId=56)** <!-- tool-cta -->
+
 La **vente en un clic de GTokenTool** prend en charge les pools de liquidité PancakeSwap V2 : après l’import de plusieurs portefeuilles, vous saisissez la quantité à vendre de chacun, puis approbation, vente et frais de service sont soumis ensemble, dans le même bloc si possible.
 
 Cette page convient aux tokens déjà diplômés sur PancakeSwap V2 ou négociés depuis le départ dans un pool V2. Pour un token encore sur le marché interne FOUR.MEME, utilisez le [guide de vente en un clic FOUR](four-sell.md) ; pour un pool V3 à liquidité concentrée, le [guide de vente en un clic PancakeSwap V3](pancakeswap-v3-sell.md).

@@ -4,6 +4,8 @@ description: "Bir IDO turu oluşturun: süre, kota, kur ve en fazla 8 seviyeli r
 
 # IDO oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/idov2?chainId=56)** <!-- tool-cta -->
+
 IDO, proje ekibinin tokenını zincirde halka açık biçimde sattığı yöntemdir: kullanıcılar belirlenen para birimiyle sabit kur üzerinden proje tokenı alır, toplanan fon anında sizin girdiğiniz alıcı adrese geçer ve kullanıcılar katıldıktan sonra tokenlarını IDO sayfasından talep eder.
 
 IDO oluştururken süre, kota, kur ve referans ödülleri gibi temel ayarları tamamlarsınız; proje adı, logo, banner, sosyal medya bağlantıları ve proje tokenı oluşturduktan sonra konsoldan eklenir. Platform, toplanan tutar üzerinden %2 işlem ücreti alır.

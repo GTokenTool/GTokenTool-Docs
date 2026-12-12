@@ -4,6 +4,8 @@ description: "Genereer lokaal in de browser TON V4R2-walletadressen en privésle
 
 # TON-wallets in bulk aanmaken
 
+**[Tool openen](https://ton.gtokentool.com/send?tab=2)** <!-- tool-cta -->
+
 De tool voor het in bulk aanmaken van wallets genereert in één keer meerdere TON-walletadressen en privésleutels: vul een aantal in, klik op «Wallets genereren»; de sleutelparen worden lokaal in je browser gemaakt, je ziet de voortgang live, je kunt altijd stoppen en het hele resultaat exporteer je naar Excel. Handig om vooraf kleine wallets klaar te zetten voor bulkverzending of bulkinzameling.
 
 Er is geen limiet van 500 wallets; een nieuwe run vervangt de huidige tabel en telt niet op. Nieuwe wallets hebben 0 TON, dus je moet eerst TON storten voordat je een transactie kunt doen.

@@ -4,6 +4,8 @@ description: "Tarayıcınızda yerel olarak özel anahtar tarayın; sonu 8888 gi
 
 # Vanity cüzdan
 
+**[Aracı aç](https://www.gtokentool.com/tr/wallet/vanity?chainId=56)** <!-- tool-cta -->
+
 Vanity cüzdan sürekli özel anahtar üretir, adresi türetir ve karşılaştırır; adres istediğiniz öneki veya soneki taşıyana kadar (en yaygını sonu 8888) devam eder. Sonuçta ortaya çıkan şey sıradan bir EVM cüzdanıdır: ek bir yetkisi yoktur, doğrudan MetaMask’a aktarılıp kullanılabilir.
 
 ## Önkoşullar

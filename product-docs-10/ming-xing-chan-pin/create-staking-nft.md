@@ -4,6 +4,8 @@ description: "NFT stake havuzu oluşturun: kullanıcılar belirlediğiniz NFT ko
 
 # Stake edilebilir NFT madenciliği oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/pledgeNFT?chainId=56)** <!-- tool-cta -->
+
 NFT stake madenciliği, NFT’leri havuza koyup zaman içinde ödül tokenı kazanma modelidir. Kullanıcılar tek seferde birden fazla NFT stake edebilir; ödüller saniye bazında birikir ve istendiği zaman talep edilir, stake çözüldüğünde aynı NFT’ler geri alınır.
 
 Oluşturma akışı [stake madenciliği oluşturma](create-mining.md) ile neredeyse aynıdır; farkı, stake edilen varlığın ERC-20 yerine bir NFT koleksiyonu olmasıdır.

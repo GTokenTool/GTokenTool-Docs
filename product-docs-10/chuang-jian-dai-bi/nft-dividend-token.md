@@ -4,6 +4,8 @@ description: "NFT temettüsü + LP temettüsü token: işlem vergisi hem NFT sah
 
 # NFT temettüsü + LP temettüsü token
 
+**[Aracı aç](https://www.gtokentool.com/tr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 NFT temettüsü + LP temettüsü token, alım satım işlem ücretini aynı anda iki gruba dağıtır: belirlediğiniz NFT koleksiyonunu elinde tutan adresler ve havuza likidite eklemiş LP’ler. NFT topluluğu zaten olan ve NFT’yi tokena bağlamak isteyen projeler için uygundur.
 
 NFT sözleşmesi yalnızca platform tarafından çıkarılmış, yakılamaz bir koleksiyon olabilir; başka bir ERC-721 kullanmak kartların taranmamasına veya temettünün dağıtılamamasına yol açabilir.

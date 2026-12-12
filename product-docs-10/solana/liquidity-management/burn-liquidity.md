@@ -4,6 +4,8 @@ description: "Raydium / PumpSwap / Meteora gibi havuzların LP tokenlarını vey
 
 # Solana likidite havuzu yakma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/burnToken)** <!-- tool-cta -->
+
 GTokenTool’un **likidite yakma** aracı, desteklenen havuzlarda LP tokenlarını veya pozisyon NFT’lerini yakarak ilgili likidite hakkını kalıcı olarak ortadan kaldırır. Havuz rezervleri işlem görmeye devam etmek üzere havuzda kalır; ancak yakılan paylar sonradan geri çekilemez.
 
 Platformun hizmet ücreti **0.01 SOL**’dür (sayfada: `Ücret 0.01 SOL`). Ayrıca Solana ağ ücreti ödenir.

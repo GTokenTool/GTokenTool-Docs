@@ -1,5 +1,7 @@
 # Tron'da tek tıkla token oluşturma rehberi
 
+**[Aracı aç](https://tron.gtokentool.com/createToken)** <!-- tool-cta -->
+
 GTokenTool'un Tron token oluşturma aracıyla TRON ağında standart TRC-20 ya da işlem vergili TRC-20 token çıkarabilirsiniz: ad, sembol, ondalık basamak, toplam arz ve yönetici adresini doldurup cüzdanla imzalayarak dağıtırsınız, kod yazmanız gerekmez.
 
 Platformun dağıtım ücreti sabittir: **500 TRX**. Token çıkarmak için gereken enerji, siz «Oluşturmaya başla»ya bastığınızda piyasa fiyatından otomatik olarak kiralanır, önceden stake etmeniz gerekmez: standart token için yaklaşık **720.000**, işlem vergili token için yaklaşık **950.000** enerji gerekir. Sayfa, canlı fiyata göre tahmini toplam tutarı gösterir.

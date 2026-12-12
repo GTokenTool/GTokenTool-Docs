@@ -4,6 +4,8 @@ description: "Birden fazla içe aktarılan cüzdanla pump.fun tokenını aynı J
 
 # Pump tek tıkla alım rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpBuy)** <!-- tool-cta -->
+
 “İçe aktarılan cüzdanlarla toplu alım”, birden fazla cüzdanın yönlendirme üzerinden aynı Jito Bundle’da birlikte alım yapmasını destekler. Sayfadaki tanıtım şunu yazıyor: Pump iç piyasası ve PumpSwap’ta en fazla yaklaşık **10** cüzdan, Raydium’da yaklaşık **15**; hizmet ücreti **cüzdan başına 0.005 SOL** (abonelikte 0.001 SOL) ve Jito bahşişiyle birlikte **ilk içe aktarılan cüzdan** tarafından ödenir; kayma (slippage) 100% olarak sabittir.
 
 ## Video rehberi

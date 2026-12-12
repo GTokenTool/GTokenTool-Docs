@@ -4,6 +4,8 @@ description: "Vendre des tokens du marché interne FOUR.MEME depuis plusieurs ad
 
 # FOUR : vendre en un clic
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/FourSell?chainId=56)** <!-- tool-cta -->
+
 La **vente en un clic de GTokenTool** réunit dans un même lot la vente des tokens détenus sur plusieurs portefeuilles : vous saisissez la quantité à vendre de chaque portefeuille, puis approbation, vente et frais de service sont soumis ensemble, dans le même bloc si possible. Cette page prend l’exemple d’un token du marché interne FOUR.MEME ; pour un token déjà diplômé sur PancakeSwap, utilisez plutôt le [guide de vente en un clic PancakeSwap V2](pancakeswap-v2-sell.md) ou le [guide de vente en un clic PancakeSwap V3](pancakeswap-v3-sell.md).
 
 ## Prérequis

@@ -4,6 +4,8 @@ description: "Logoyu önce Four.meme gibi herkese açık bir yere yükleyin, sta
 
 # FOURMEME logo yükleme rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/bundle)** <!-- tool-cta -->
+
 GTokenTool Four alanı görselleri saklamaz. Logoyu önce Four.meme’de (veya herkese açık başka bir görsel barındırma hizmetinde) yüklemeniz, `https://static.four.meme/...` biçiminde bir görsel bağlantısı almanız ve bu bağlantıyı Four alanındaki Logo URL alanına girmeniz gerekir.
 
 ## Önkoşullar

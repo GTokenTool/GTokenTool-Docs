@@ -4,6 +4,8 @@ description: "Liquiditeit toevoegen aan een bestaande STON.fi-pool; de andere ka
 
 # Liquiditeit toevoegen op TON
 
+**[Tool openen](https://ton.gtokentool.com/fluidity/add)** <!-- tool-cta -->
+
 Met de tool voor het toevoegen van liquiditeit zet je extra geld in een **bestaande** STON.fi-pool: kies het handelspaar, vul een hoeveelheid aan één kant in, de pagina rekent de andere kant automatisch om naar de huidige poolverhouding en na bevestiging krijg je LP. Handig om je positie na het aanmaken van de pool uit te breiden.
 
 De servicekosten zijn **2 TON per walletactie**, netwerkkosten apart; je kunt een wallet verbinden, of een privésleutel of herstelzin importeren en lokaal ondertekenen.

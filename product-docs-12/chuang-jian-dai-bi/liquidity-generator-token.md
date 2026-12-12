@@ -4,6 +4,8 @@ description: "Marketing-terugvloei-token: de transactiekosten gaan automatisch n
 
 # Marketing-terugvloei-token
 
+**[Tool openen](https://www.gtokentool.com/nl/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Dit type int kosten op aan- en verkopen. Die gaan automatisch naar het marketingwallet, vloeien terug naar de liquiditeitspool of worden eventueel geburnd. Het marketingbudget groeit zo mee met echte transacties, zonder dat je het elke keer handmatig hoeft te innen — handig voor projecten met een langdurig promotiebudget.
 
 Het aan- en verkooptarief stel je apart in; het deel dat terugvloeit vult de pool aan, zodat de liquiditeit met het handelsvolume meegroeit.

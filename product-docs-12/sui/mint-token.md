@@ -4,6 +4,8 @@ description: "Extra tokens minten op Sui: vanaf de beheerpagina nieuwe tokens aa
 
 # Extra tokens minten op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/Token/management)** <!-- tool-cta -->
+
 De beheerpagina van GTokenTool voor Sui heeft een ingebouwde mintfunctie: open «Tokenbeheer», zoek of kies het token en schakel over naar het tabblad «Tokens minten». Je hoeft dus niet naar een andere pagina. Je kunt in één keer extra tokens minten voor meerdere adressen, handig voor het uitdelen van beloningen en het aanvullen van liquiditeit.
 
 De servicekosten van het platform bedragen **1 SUI per transactie** (zoals op de pagina weergegeven); netwerkgas komt daar bovenop.

@@ -4,6 +4,8 @@ description: "Envoi par lots sur Solana : une seule signature pour envoyer des S
 
 # Solana : envoyer des tokens par lots
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/batchTool/batchTransfer)** <!-- tool-cta -->
+
 L’outil d’envoi par lots de GTokenTool permet d’envoyer des SOL ou des tokens SPL depuis **un seul portefeuille** vers plusieurs adresses : renseignez le token, collez ou importez les adresses et les montants, confirmez, puis signez lot par lot. Idéal pour les airdrops, la distribution de récompenses et la répartition entre plusieurs adresses.
 
 Les frais de service de la plateforme sont de **0.004 SOL / transaction**. Une transaction peut contenir jusqu’à **19** adresses pour les SOL et jusqu’à **8** adresses pour les tokens SPL ; au-delà, l’envoi est découpé en plusieurs transactions et nécessite plusieurs signatures.

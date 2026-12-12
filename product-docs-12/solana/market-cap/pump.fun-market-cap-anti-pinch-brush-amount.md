@@ -4,6 +4,8 @@ description: "Uitleg van de modus «anti-MEV-volume» op de pagina marktkapitali
 
 # Anti-MEV-volume draaien
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/jupMarket)** <!-- tool-cta -->
+
 «Anti-MEV-volume» is een uitvoeringsmodus op de pagina «Marktkapitalisatiebeheer», geen aparte URL. De stappen voor het kiezen van een handelspaar, het importeren van wallets, het instellen van het uitvoeringsinterval en het bekijken van het log zijn gelijk aan die in [Volume bot voor Jupiter](jup-volume-bot.md). Dit artikel behandelt alleen de extra velden van deze modus.
 
 Je komt binnen via de Jup-ingang [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) of de [Raydium-ingang](raydium-volume-bot.md) en kiest daarna in «Modus» voor «Anti-MEV-volume».

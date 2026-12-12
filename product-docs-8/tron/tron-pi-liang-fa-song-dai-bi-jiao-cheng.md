@@ -1,5 +1,7 @@
 # Envoyer des tokens par lots sur Tron
 
+**[Ouvrir l'outil](https://tron.gtokentool.com/batchSender)** <!-- tool-cta -->
+
 L’outil d’envoi par lots de GTokenTool permet d’envoyer des TRX ou des tokens TRC-20 depuis **un seul portefeuille** vers plusieurs adresses : collez ou importez la liste des adresses et des montants, vérifiez, puis signez une seule fois pour tout envoyer par lots. Idéal pour les airdrops, la distribution de récompenses et les virements vers plusieurs adresses.
 
 Les frais de service sont de **30 TRX par lot**, avec **200** adresses maximum par lot : la facturation ne dépend pas du nombre d’adresses. L’énergie réseau est facturée en plus. Les TRX et n’importe quel token TRC-20 suivent le même parcours.

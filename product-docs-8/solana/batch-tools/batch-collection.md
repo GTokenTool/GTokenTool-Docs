@@ -4,6 +4,8 @@ description: "Collecte groupée sur Solana : regrouper les SOL ou les tokens de 
 
 # Solana : collecte groupée
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/batchTool/gather)** <!-- tool-cta -->
+
 L’outil de collecte groupée de GTokenTool permet de transférer les SOL ou les tokens SPL de **plusieurs portefeuilles** vers **une même adresse de réception**. Après avoir importé les portefeuilles à collecter, choisissez le mode (« Tout envoyer / Montant à collecter / Conserver un solde ») et lancez l’opération par lots, sans transférer portefeuille par portefeuille.
 
 Les frais de service de la plateforme sont de **0.0005 SOL / adresse** (calculés sur les adresses réellement collectées). Selon la page, une transaction regroupe environ **8** portefeuilles SOL ou environ **5** portefeuilles de tokens ; référez-vous aux indications affichées avant la soumission.

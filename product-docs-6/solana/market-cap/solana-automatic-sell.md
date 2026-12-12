@@ -4,6 +4,8 @@ hidden: true
 
 # 📤 Автопродажа Solana
 
+**[Открыть инструмент](https://sol.gtokentool.com/ru/market/AutoSell)** <!-- tool-cta -->
+
 ## Что понадобится
 
 1. Компьютер или телефон.

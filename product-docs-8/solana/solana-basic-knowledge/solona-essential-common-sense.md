@@ -4,6 +4,8 @@ description: "Ce qu’un débutant doit comprendre avant d’émettre un token o
 
 # Les essentiels Solana pour débuter
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Avant de créer un token et de la liquidité sur Solana, distinguez les types de pools, le rôle des autorités, et la différence entre « marché interne » et « création de token en un clic » : vous éviterez beaucoup d’erreurs.
 
 ## Prérequis

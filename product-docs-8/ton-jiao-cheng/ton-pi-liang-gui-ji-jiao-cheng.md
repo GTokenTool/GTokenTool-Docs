@@ -4,6 +4,8 @@ description: "Rassemblez le TON ou les Jetton de plusieurs portefeuilles TON sur
 
 # Collecte groupée sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/collection)** <!-- tool-cta -->
+
 L’outil de collecte groupée rassemble le TON ou les Jetton de plusieurs portefeuilles sur une même adresse de réception : collez les phrases de récupération ou les clés privées des portefeuilles sources, définissez la destination et le montant, et l’outil signe localement puis envoie pour chaque portefeuille. Idéal pour récupérer les soldes des comptes secondaires vers le portefeuille principal.
 
 Une page traite jusqu’à **200** portefeuilles ; chaque portefeuille collecté avec succès est facturé **0.02 TON** de frais de service, avec un budget de frais réseau d’environ **0.001 TON/portefeuille**. Les clés privées ne servent qu’en mémoire de la page pour la signature locale : elles ne sont jamais transmises.

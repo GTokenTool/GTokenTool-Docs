@@ -4,6 +4,8 @@ description: "Créez sans coder un token Token-2022 avec frais de transfert, en 
 
 # Créer un token SPL Token-2022 avec frais de transfert
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/createToken)** <!-- tool-cta -->
+
 Token-2022 est la nouvelle génération de standard de token sur Solana. Contrairement à un token SPL classique, il permet de définir au niveau du contrat des « frais de transfert » : à chaque transfert, une part calculée selon le taux que vous avez fixé est prélevée automatiquement, puis récupérée par l’adresse de retrait. Ces frais peuvent servir aux dividendes du projet, à des rachats ou à du marketing. GTokenTool transforme cette configuration en formulaire, sans aucune ligne de code.
 
 Si vous avez seulement besoin d’un token sans frais, consultez [Créer un token Solana en un clic](token-creation.md) ; pour récupérer les frais, voir [Retirer les frais SPL Token-2022](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md).

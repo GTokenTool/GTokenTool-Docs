@@ -4,6 +4,8 @@ description: "Sui ağında aktarmalı transfer: çok kademeli yeni cüzdanlarla 
 
 # Sui ağında aktarmalı transfer rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/batchTool/batchTransfer/relay)** <!-- tool-cta -->
+
 GTokenTool toplu dağıtım aracının **aktarmalı transfer** modu, **çok kademeli yeni cüzdanlar** üzerinden SUI’yi kaynak cüzdandan kademe kademe nihai alıcı adrese aktarır; böylece nihai adres ile kaynak adres doğrudan ilişkilendirilmez. Aktarma yalnızca SUI için geçerlidir ve aktarma sayısı 1–500 atlama arasında ayarlanabilir.
 
 Hizmet ücreti aktarma adresi sayısına ve atlama sayısına göre hesaplanır (sayfadaki örnek: her 100 aktarma adresi için yaklaşık 10 SUI); her atlama için ayrıca ağ ücreti (gas) payı gerekir. Hesabınıza ulaşan tutar girdiğiniz tutardan düşük olur; sayfadaki tahmin geçerlidir.

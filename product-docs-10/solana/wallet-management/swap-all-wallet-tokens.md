@@ -4,6 +4,8 @@ description: "Cüzdandaki seçili tokenları tek tıkla SOL’a satın; hizmet �
 
 # Solana tek tıkla pozisyon kapatma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/swapWalletAllToken)** <!-- tool-cta -->
+
 GTokenTool’un **tek tıkla pozisyon kapatma** aracı cüzdanınızdaki varlıkları tarar, işaretlediklerinizi SOL’a satar. **Cüzdan** (bağlı cüzdan) ve **özel anahtar** olmak üzere iki kaynak destekler; “≥ $ tutarındakileri otomatik seç” ile dolar değerine göre toplu seçim yapabilirsiniz.
 
 Platform hizmet ücreti: her satıştan gelen SOL üzerinden **%1**, işlemle birlikte kesilir; **takas başarısız olursa ücret alınmaz**. Yerel SOL cüzdanda kalır; SPL ve Token-2022 desteklenir. Pozisyon kapatma boş token hesaplarını **otomatik kapatmaz** (her biri yaklaşık 0.00204 SOL kira tutar; ayrıca [kira geri alma](rent-withdrawal.md) yapmanız gerekir).

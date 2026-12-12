@@ -1,5 +1,7 @@
 # Energieleasing op TRON
 
+**[Tool openen](https://tron.gtokentool.com/energy)** <!-- tool-cta -->
+
 Met de energieleasing-tool van GTokenTool koop je TRON-energie per uur of per dag: je kiest de hoeveelheid en de looptijd, betaalt met je wallet en de energie wordt aan het betalende adres gedelegeerd. Meestal staat die er binnen ongeveer **6 seconden** op. Een TRC-20-transfer verbruikt ongeveer 32,000 energie, dus energie huren is meestal goedkoper dan TRX verbranden.
 
 Per bestelling huur je vanaf **65,000** energie, met een maximum van **2,000,000,000**. De looptijd is 15 minuten, 1 uur, 3 uur of 1 dag. De prijs volgt de markt en kent een plafond van **100 sun per energie-eenheid**; komt de markt boven dat plafond, dan stopt de bestelling.

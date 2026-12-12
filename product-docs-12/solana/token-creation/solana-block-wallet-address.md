@@ -4,6 +4,8 @@ description: "Bevries of deblokkeer één of meerdere houderaccounts met het bev
 
 # Solana-accounts bevriezen
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/management/actions/freeze)** <!-- tool-cta -->
+
 Met deze functie kan een project dat het bevriesrecht (freeze authority) heeft, het tokenaccount van een bepaalde gebruiker vergrendelen. Een bevroren account kan het token niet ontvangen en niet versturen; het is als het ware een on-chain blokkade. Je kunt het account later weer deblokkeren. Zowel SPL- als Token-2022-tokens worden ondersteund.
 
 Veelvoorkomende toepassingen: gestolen of gecompromitteerde tokens bevriezen zodat ze niet verder verschoven worden, of misbruik door kwaadwillende gebruikers en bots op je token beperken. De functie werkt per adres, maar je kunt ook eerst houderaccounts filteren en dan in bulk bevriezen.

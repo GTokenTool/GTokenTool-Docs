@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında Raydium AMM V4 seçin; O
 
 # Raydium AMM likidite oluşturma (havuza ekleme) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**AMM V4**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **AMM V4** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: ana ağda karşı likiditenin dışında genellikle toplam **0.80 SOL** civarı bir bakiye ayırmak gerekir (otomatik piyasa açma dahil); test ağında Raydium’un havuz açma ücreti daha yüksek olduğu için bu tutar yaklaşık **1.65 SOL** olabilir. Raydium **AMM V4** (dokümanlarda sıkça AMM V2/V4/standart havuz olarak anılır; özünde aynı standart AMM türüdür).
 
 ## Video rehberi

@@ -4,6 +4,8 @@ description: "Массовое закрытие аккаунтов и возвр
 
 # Массовый возврат ренты Solana
 
+**[Открыть инструмент](https://sol.gtokentool.com/ru/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 Массовый возврат ренты и возврат ренты для «Текущего кошелька» — это **один и тот же инструмент** с разными вкладками. Массовый вход ведёт на адрес:
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)

@@ -4,6 +4,8 @@ description: "Zincir üstündeki owner() değerini okuyun; sözleşme sahipliği
 
 # Sahiplik aracı: sözleşme sahipliğini devretme / bırakma
 
+**[Aracı aç](https://www.gtokentool.com/tr/tool/ownership?chainId=56)** <!-- tool-cta -->
+
 Sahiplik aracı önce sözleşmenin `owner()` değerini okur ve mevcut sahibi karşınıza koyar; sonra kime devredeceğinize ya da tamamen bırakacağınıza karar verirsiniz. Bıraktıktan sonra ücret değiştirme, ek basım, kara liste gibi ayarlar herkes için devre dışı kalır — sizin için de. Her iki yazma işlemi de imzadan önce bir kez simüle edilir.
 
 ## Önkoşullar

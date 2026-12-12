@@ -4,6 +4,8 @@ description: "Wissel 1:1 tussen SOL en WSOL; volgens de pagina tijdelijk gratis,
 
 # WSOL omwisselen
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/WSOL)** <!-- tool-cta -->
+
 Met de tool **WSOL omwisselen** van GTokenTool wissel je native SOL en Wrapped SOL (WSOL) om, in de verhouding **1 SOL = 1 WSOL**, zonder AMM en zonder slippage. Handig als je WSOL nodig hebt voor DeFi, market making of bulktransacties.
 
 Op de pagina staan de kosten als **tijdelijk gratis** (geen servicekosten). De eerste keer dat je SOL in WSOL omzet, wordt automatisch een WSOL-tokenaccount aangemaakt waarin ongeveer **0.00204 SOL** rente wordt vastgehouden; die krijg je terug wanneer je uitpakt en het account sluit. Door hoe het mechanisme werkt, kun je **WSOL → SOL alleen volledig omwisselen**.

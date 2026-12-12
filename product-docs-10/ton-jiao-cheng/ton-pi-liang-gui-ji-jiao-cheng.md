@@ -4,6 +4,8 @@ description: "Birden fazla TON cüzdanındaki TON veya Jetton’ı tek bir adres
 
 # TON toplu toplama rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/collection)** <!-- tool-cta -->
+
 Toplu toplama aracı, birden fazla cüzdandaki TON veya Jetton’ı aynı alıcı adresine aktarmak için kullanılır: kaynak cüzdanların kurtarma ifadelerini veya özel anahtarlarını yapıştırırsınız, toplama hedefini ve tutarı belirlersiniz, araç her cüzdanda yerel olarak imzalayıp gönderir. Yan cüzdanlardaki bakiyeyi ana cüzdanda toplamak için uygundur.
 
 Tek sayfada en fazla **200** cüzdan işlenir; başarıyla toplanan her cüzdan için **0.02 TON** platform hizmet ücreti alınır, ağ ücreti bütçesi cüzdan başına yaklaşık **0.001 TON**'dur. Özel anahtarlar yalnızca geçerli sayfanın belleğinde yerel imza için kullanılır, yüklenmez.

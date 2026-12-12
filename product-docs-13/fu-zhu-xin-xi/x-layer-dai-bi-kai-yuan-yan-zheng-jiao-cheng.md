@@ -4,6 +4,8 @@ description: "OKLink एक्सप्लोरर पर X Layer टोकन 
 
 # X Layer टोकन ओपन-सोर्स वेरिफ़िकेशन ट्यूटोरियल
 
+**[टूल खोलें](https://www.gtokentool.com/hi/managetokens?chainId=196)** <!-- tool-cta -->
+
 कई लोग GTokenTool पर टोकन बनाने के बाद समझ नहीं पाते कि उसे ओपन-सोर्स कैसे करें। यह ट्यूटोरियल बताता है कि X Layer (OK चेन) पर बने टोकन का ओपन-सोर्स वेरिफ़िकेशन कैसे करें।
 
 ## **ओपन-सोर्स का मतलब क्या है?** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

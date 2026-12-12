@@ -4,6 +4,8 @@ description: "De modus «dumpen» op de pagina marktkapitalisatiebeheer, plus me
 
 # Snel dumpen met meerdere threads
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/jupMarket)** <!-- tool-cta -->
+
 «Dumpen» is een uitvoeringsmodus op de pagina «Marktkapitalisatiebeheer»; «meerdere threads» is een optie in de «geavanceerde instellingen» van die modus. Het zijn geen aparte tools. De stappen voor het kiezen van een handelspaar, het importeren van wallets en het bekijken van het log staan in [Volume bot voor Jupiter](jup-volume-bot.md). Je kunt ook via de [Raydium-ingang](raydium-volume-bot.md) binnenkomen en daar «Dumpen» kiezen.
 
 ## Vereisten

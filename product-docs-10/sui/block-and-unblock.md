@@ -4,6 +4,8 @@ description: "Sui ağında engelleme ve engeli kaldırma: token yönetimi sayfas
 
 # Sui ağında engelleme ve engeli kaldırma rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/Token/management)** <!-- tool-cta -->
+
 GTokenTool’un Sui token yönetimi sayfasında dondurma ve dondurmayı kaldırma işlevi hazır gelir: **Token yönetimi** bölümünü açın, tokenı arayın veya seçin ve **Hesabı dondur / Hesabın dondurmasını kaldır** sekmesine geçin; adresleri kara listeye ekleyebilir ya da listeden çıkarabilirsiniz. Global engelleme ve global engeli kaldırma da desteklenir, başka bir sayfaya gitmeniz gerekmez.
 
 Bunun için tokenın oluşturulurken kara liste özelliğiyle çıkarılmış olması ve yönetim cüzdanının ilgili dondurma yetkisine sahip olması gerekir. Platform hizmet ücreti **işlem başına 1 SUI**’dir; ağ ücreti (gas) ayrıca ödenir.

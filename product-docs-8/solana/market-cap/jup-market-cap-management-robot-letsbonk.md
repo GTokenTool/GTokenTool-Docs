@@ -5,6 +5,8 @@ hidden: true
 
 # Bot de volume Jup pour les tokens Letsbonk
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/jupMarket)** <!-- tool-cta -->
+
 Si le token que vous voulez trader se négocie sur Bonk, vous utilisez toujours la même page « Gestion de la capitalisation ». Sélectionnez « Bonk » dans « Choix du DEX ». Le menu actuel ne contient ni Letsbonk ni LetsBonk, et il n’existe pas d’interface Letsbonk dédiée.
 
 Les étapes complètes (choix de la paire, import des portefeuilles, quatre modes, frais et journal d’exécution) sont dans [Bot de gestion de la capitalisation](jup-volume-bot.md). Cet article explique seulement comment sélectionner Bonk.

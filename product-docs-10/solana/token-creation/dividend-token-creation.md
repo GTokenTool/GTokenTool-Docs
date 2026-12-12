@@ -5,6 +5,8 @@ hidden: true
 
 # Solana’da temettü dağıtan token oluşturma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/createToken)** <!-- tool-cta -->
+
 Temettü dağıtan tokenlar Token-2022 standardına dayanır: oluşturma sırasında bir transfer ücret oranı belirlersiniz; sonraki her transferde alınan ücret sistem tarafından sahiplerine oransal olarak otomatik dağıtılır ve “işlem yapmak = temettü almak” modeli doğar. Tüm süreç görsel arayüzden tamamlanır, akıllı sözleşme yazmanız gerekmez.
 
 Yalnızca ücret toplayıp bunları kendiniz çekmek istiyorsanız [Solana SPL Token 2022 ücretli token oluşturma rehberi](token-2022-creation.md) sayfasına bakın.

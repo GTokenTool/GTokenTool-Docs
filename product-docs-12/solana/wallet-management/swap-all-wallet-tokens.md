@@ -4,6 +4,8 @@ description: "Verkoop de geselecteerde tokens in je wallet in één klik voor SO
 
 # Solana: wallet in één klik leegverkopen
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/swapWalletAllToken)** <!-- tool-cta -->
+
 De tool **in één klik leegverkopen** van GTokenTool scant je wallet en verkoopt de tokens die je aanvinkt voor SOL. Je kunt werken met een **wallet** (de huidige verbinding) of met een **privésleutel**, en met "Automatisch aanvinken ≥ $" vink je in bulk aan op basis van dollartewaarde.
 
 De servicekosten van het platform bedragen **1%** van de SOL die je per transactie ontvangt en worden samen met de transactie afgeschreven; **bij een mislukte omwisseling betaal je niets**. SOL blijft in je eigen wallet staan; SPL en Token-2022 worden ondersteund. Leegverkopen sluit **geen** lege tokenaccounts automatisch (elk account houdt ongeveer 0.00204 SOL rente vast; gebruik daarvoor [rente terugvorderen](rent-withdrawal.md)).

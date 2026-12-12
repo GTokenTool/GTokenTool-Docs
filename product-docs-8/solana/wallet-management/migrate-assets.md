@@ -4,6 +4,8 @@ description: "Migrer les tokens du portefeuille connecté ou de portefeuilles im
 
 # Solana : migrer des actifs
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/migrateAssets)** <!-- tool-cta -->
+
 L’outil de **migration d’actifs** de GTokenTool transfère les tokens d’un portefeuille source vers une adresse de réception cible. Il prend en charge le mode **portefeuille unique** (le portefeuille connecté) et le mode **plusieurs portefeuilles** (import puis migration par lots). Pratique pour changer de portefeuille, regrouper des fonds ou isoler un risque.
 
 La plateforme facture le tarif affiché sur la page : **environ 0.001 SOL / portefeuille** (l’aide indique 0.001 SOL par compte de token migré, et la page estime 0.001 SOL par portefeuille). Si le destinataire n’a pas encore de compte de token correspondant, l’émetteur paie en plus environ **0.00204 SOL** de rent par compte. Cet outil **ne ferme pas** les comptes de tokens vides et **ne rembourse pas** le rent.

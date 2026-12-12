@@ -4,6 +4,8 @@ description: "Enchaînez de petits ordres d’achat sur un token pump.fun avec d
 
 # Micro wash trading sur Pump
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpMicroTrade)** <!-- tool-cta -->
+
 Le « micro wash trading » passe en boucle de petits ordres d’achat sur le token choisi, depuis vos portefeuilles importés. Vous définissez la fourchette de montant par achat, l’intervalle d’exécution, l’ordre des portefeuilles et, si besoin, un nombre de cycles maximum. L’apparition en page d’accueil de Pump dépend des règles de la plateforme : l’outil ne garantit aucune visibilité. Gardez la page ouverte pendant toute la durée d’exécution.
 
 ## Tutoriel vidéo

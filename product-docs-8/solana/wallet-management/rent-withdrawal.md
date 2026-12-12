@@ -4,6 +4,8 @@ description: "Fermer les comptes de tokens du portefeuille connecté pour récup
 
 # Solana : récupérer le rent
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/rentRecovery)** <!-- tool-cta -->
+
 Sur Solana, chaque compte de token immobilise environ **0.00204 SOL** de rent. L’outil de **récupération du rent** de GTokenTool scanne et ferme les comptes de tokens vides ou devenus inutiles, puis reverse le rent au portefeuille. Token-2022 est pris en charge. La page propose deux modes : « Portefeuille actuel » et « Importer des portefeuilles par lots » ; pour le mode par lots, voir le [guide de récupération du rent par lots](rent-bulk-withdrawal.md).
 
 Les frais de service représentent **5 %** du montant récupéré (environ **0.0001 SOL** par compte). Le solde du portefeuille doit dépasser **0.001 SOL** pour lancer la récupération (afin de payer les frais de réseau).

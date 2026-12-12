@@ -4,6 +4,8 @@ description: "Kara delik temettülü token: işlem vergisinin bir kısmı yakıl
 
 # Kara delik temettülü token çıkarma rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Kara delik temettülü token, alım satım işlemlerinden işlem ücreti alır: bir kısmı kara delik adresine aktarılıp yakılır, bir kısmı da tokenını kara delik adresine bizzat gönderen sahiplere ödül olarak dağıtılır. Temettünün hangi tokenla ödeneceği ve verginin nasıl paylaştırılacağı dağıtım sırasında belirlenir; temettü tokenı dağıtımdan sonra değiştirilemez.
 
 Temettü gerçek işlem hacmine ve kullanıcıların kendi isteğiyle yaptığı yakma işlemlerine dayanır; kendiliğinden oluşmaz. Bu tür sözleşmelerin mantığı karmaşıktır ve işlem gas’ı yüksektir; ETH gibi gas’ı pahalı zincirlerde kullanılması önerilmez.

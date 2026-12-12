@@ -4,6 +4,8 @@ description: "Alle stappen om test-TON te ontvangen"
 
 # Test-TON ontvangen
 
+**[Tool openen](https://ton.gtokentool.com/create?testnet)** <!-- tool-cta -->
+
 Testnet-TON is er alleen om op het TON-testnet dingen als token maken en bulkverzending uit te proberen en heeft geen echte waarde. Via de test-TON-bot op Telegram krijg je per keer 5 testnet-TON. Hieronder staan de stappen om ze te ontvangen en te controleren dat ze aankomen.
 
 ## Vereisten

@@ -5,6 +5,8 @@ hidden: true
 
 # Mapper une adresse on-chain Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/walletAssistant)** <!-- tool-cta -->
+
 Sur Solana, que vous émettiez un token, ajoutiez de la liquidité ou verrouilliez des actifs, vous croisez plusieurs types d’« adresses » : adresse de portefeuille, mint du token, compte de token associé (ATA), pool de liquidité, Market ID, signature de transaction, etc. Bien comprendre ces correspondances évite de créditer le mauvais compte ou de chercher le mauvais pool.
 
 ## Tutoriel vidéo

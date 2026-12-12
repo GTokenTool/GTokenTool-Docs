@@ -4,6 +4,8 @@ description: "Token bilgilerini görüntüleme, transfer, ayrıca ek basım, yak
 
 # TON token yönetimi rehberi (görüntüleme, transfer, ek basım, yakma, sahiplikten vazgeçme)
 
+**[Aracı aç](https://ton.gtokentool.com/management)** <!-- tool-cta -->
+
 Token yönetimi sayfası, cüzdanın elinde tuttuğu veya yönettiği Jetton’ları listeler; token detayına girdiğinizde bakiyeyi, toplam arzı, yöneticiyi ve meta verileri görürsünüz. Token detay sayfasında ayrıca transfer, ek basım, yakma, meta veri güncelleme ve sahiplikten vazgeçme işlemleri bulunur; ek basım ve sahiplikten vazgeçme için 2 TON platform hizmet ücreti alınır, gas ayrıca ödenir.
 
 ## Önkoşullar

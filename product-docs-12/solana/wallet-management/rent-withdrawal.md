@@ -4,6 +4,8 @@ description: "Sluit de tokenaccounts van je huidige wallet en haal de rente teru
 
 # Solana: rent terugvorderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/rentRecovery)** <!-- tool-cta -->
+
 Op Solana houdt elk tokenaccount ongeveer **0.00204 SOL** aan rente vast. De tool **rente terugvorderen** van GTokenTool scant je wallet en sluit lege of overbodige tokenaccounts, waarna de rente terugkomt in je wallet. Token-2022 wordt ondersteund. De pagina heeft twee modi: "Huidige wallet" en "Wallets in bulk importeren"; voor bulkgebruik zie je de [handleiding rente in bulk terugvorderen](rent-bulk-withdrawal.md).
 
 De servicekosten bedragen **5%** van het teruggehaalde bedrag (ongeveer **0.0001 SOL** per account). Je walletsaldo moet hoger zijn dan **0.001 SOL** om te kunnen terugvorderen (voor de netwerkkosten).

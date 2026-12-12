@@ -4,6 +4,8 @@ description: "Een Cetus-liquiditeitspool op Sui aanmaken: tokenpaar, startprijs 
 
 # Stabiele Cetus-pool aanmaken op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/LiquidityManagement/createPool)** <!-- tool-cta -->
+
 Met de liquiditeitstool van GTokenTool maak je op Cetus een liquiditeitspool voor je token: verbind je wallet, kies het basistoken en het quote-token, vul de startprijs en het poolbedrag in en onderteken in je wallet. Daarmee is de pool aangemaakt en voorzien van liquiditeit.
 
 De servicekosten van het platform bedragen **1 SUI per transactie**; de officiële Cetus-kosten voor het aanmaken van een pool en de netwerkgas komen daar bovenop.

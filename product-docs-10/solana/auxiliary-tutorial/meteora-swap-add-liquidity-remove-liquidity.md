@@ -4,6 +4,8 @@ description: "Meteora resmi arayüzünde veya GTokenTool’da DLMM / DAMM likidi
 
 # Meteora swap havuz açma / havuz kaldırma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Meteora, Solana üzerinde likidite altyapısı sunar (dinamik havuzlar, DLMM vb.). Havuz oluşturduktan sonra tokeniniz Jupiter gibi toplayıcılar tarafından rotalanabilir (görünüp görünmemesi Jupiter kurallarına ve havuz kalitesine bağlıdır).
 
 ## Önkoşullar

@@ -4,6 +4,8 @@ description: "Maak een token op Pump.fun en stop de eerste aankoop van de aanmaa
 
 # Pump: token lanceren en gebundeld kopen (bundled buy)
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/bundle)** <!-- tool-cta -->
+
 Open je “Pump: lanceren en kopen”, dan vul je de tokeninfo in en upload je een logo, terwijl de eerste aankoop van de aanmaakwallet en (optioneel) de aankopen van meerdere geïmporteerde wallets in hetzelfde Jito-bundle worden uitgevoerd als waarmee je het pump.fun-token aanmaakt. Het hele bundle wordt atomair uitgevoerd: alles slaagt of alles mislukt. Zonder walletverbinding staat onderaan de pagina **Connect**; pas na het verbinden verschijnen “Nu aanmaken” en de keuzes voor de Jito-tip.
 
 ## Videotutorial

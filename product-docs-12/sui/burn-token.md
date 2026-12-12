@@ -4,6 +4,8 @@ description: "Tokens burnen op Sui: je eigen tokens vernietigen vanaf de beheerp
 
 # Tokens burnen op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/Token/management)** <!-- tool-cta -->
+
 De beheerpagina van GTokenTool voor Sui heeft een ingebouwde burnfunctie: open «Tokenbeheer», zoek of kies het token en schakel over naar het tabblad «Tokens burnen» om tokens uit je wallet te vernietigen. Je hoeft dus niet naar een andere pagina. Burnen verlaagt de totale voorraad permanent en gebeurt volledig on-chain.
 
 De servicekosten van het platform bedragen **1 SUI per transactie**; netwerkgas komt daar bovenop.

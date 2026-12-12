@@ -4,6 +4,8 @@ description: "Dividendtoken voor houders: de transactiekosten worden omgezet in 
 
 # Dividendtoken voor houders
 
+**[Tool openen](https://www.gtokentool.com/nl/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Dit type zet een deel van de aan- en verkoopkosten om in het gekozen dividendtoken en keert dat uit aan houders die de minimale hoeveelheid aanhouden, naar rato van hun belang. Hoe meer je houdt en hoe langer je houdt, hoe meer je ontvangt.
 
 Het dividend komt uit echte transacties: het handelsvolume bepaalt hoeveel er te verdelen valt. De contractlogica is complexer dan bij een standaardtoken en de gas per transactie is hoger.

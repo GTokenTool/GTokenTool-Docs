@@ -4,6 +4,8 @@ description: "Deploy een NFT-verkoopcontract met betaald minten en tot 8 niveaus
 
 # NFT-verkoop
 
+**[Tool openen](https://www.gtokentool.com/nl/nft/sale?chainId=56)** <!-- tool-cta -->
+
 NFT-verkoop deployt een contract op de keten waarmee betaald gemint kan worden: gebruikers minten tegen de prijs en betaalmunt die jij instelt, en verwijzers krijgen per niveau een bonus. Prijs, betaalmunt, maximum aantal en limiet per adres stel je bij het aanmaken in en kun je daarna in de console aanpassen.
 
 Wil je alleen een NFT-collectie waaruit je kunt blijven minten, zonder prijs en bonus, gebruik dan [NFT aanmaken](nft-minting.md).

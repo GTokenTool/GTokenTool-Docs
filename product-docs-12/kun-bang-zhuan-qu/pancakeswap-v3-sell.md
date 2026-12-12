@@ -4,6 +4,8 @@ description: "Verkoop tokens uit een PancakeSwap V3-pool met geconcentreerde liq
 
 # PancakeSwap V3: verkopen in één klik
 
+**[Tool openen](https://www.gtokentool.com/nl/FourSell?chainId=56)** <!-- tool-cta -->
+
 **Verkopen in één klik van GTokenTool** ondersteunt PancakeSwap V3-pools met geconcentreerde liquiditeit: je importeert meerdere wallets, vult per wallet het aantal in dat je wilt verkopen, en goedkeuringen, verkopen en servicekosten worden samen verstuurd zodat ze zo veel mogelijk in hetzelfde blok vallen.
 
 Het verschil met V2 is dat **hetzelfde handelspaar meerdere fee tiers heeft** (0.01%, 0.05%, 0.25%, 1%); bij het verkopen moet je de fee tier van de werkelijke pool kiezen, anders wordt er geen koers gelezen. Zit je token nog op de FOUR.MEME-internemarkt, gebruik dan [FOUR: verkopen in één klik](four-sell.md); voor een standaard V2-pool gebruik je [PancakeSwap V2: verkopen in één klik](pancakeswap-v2-sell.md).

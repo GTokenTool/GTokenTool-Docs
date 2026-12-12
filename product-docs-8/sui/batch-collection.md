@@ -4,6 +4,8 @@ description: "Collecte groupée sur Sui : regrouper les actifs de plusieurs port
 
 # Guide : collecte groupée sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/batchTool/batchTransfer/manyToOne)** <!-- tool-cta -->
+
 Le mode « plusieurs vers un » de la distribution par lots GTokenTool sert à regrouper les actifs de **plusieurs portefeuilles** vers **une seule adresse cible**. Importez les clés privées des portefeuilles sources et indiquez l’adresse de réception pour lancer l’opération : idéal pour récupérer du SUI ou des tokens dispersés dans différents portefeuilles.
 
 Les frais de service de la plateforme sont de **0.1 SUI / portefeuille source**, auxquels s’ajoute le gas réseau. Chaque portefeuille source doit contenir au moins 0.102 SUI (0.1 de frais de service + 0.002 de gas réservé) ; en dessous de ce solde, il est ignoré.

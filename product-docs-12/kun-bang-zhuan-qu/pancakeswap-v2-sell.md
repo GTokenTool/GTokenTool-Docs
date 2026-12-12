@@ -4,6 +4,8 @@ description: "Verkoop tokens uit een PancakeSwap V2-pool vanaf meerdere adressen
 
 # PancakeSwap V2: verkopen in één klik
 
+**[Tool openen](https://www.gtokentool.com/nl/FourSell?chainId=56)** <!-- tool-cta -->
+
 **Verkopen in één klik van GTokenTool** ondersteunt PancakeSwap V2-liquiditeitspools: je importeert meerdere wallets, vult per wallet het aantal in dat je wilt verkopen, en goedkeuringen, verkopen en servicekosten worden samen verstuurd zodat ze zo veel mogelijk in hetzelfde blok vallen.
 
 Deze route is bedoeld voor tokens die al naar PancakeSwap V2 zijn gegradueerd of die altijd al in een V2-pool handelden. Zit je token nog op de FOUR.MEME-internemarkt, gebruik dan [FOUR: verkopen in één klik](four-sell.md); voor een PancakeSwap V3-pool met geconcentreerde liquiditeit gebruik je [PancakeSwap V3: verkopen in één klik](pancakeswap-v3-sell.md).

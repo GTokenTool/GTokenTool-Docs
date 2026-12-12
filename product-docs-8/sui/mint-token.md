@@ -4,6 +4,8 @@ description: "Minter des tokens sur Sui : émettez des tokens supplémentaires d
 
 # Guide : minter des tokens sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/Token/management)** <!-- tool-cta -->
+
 La page de gestion des tokens Sui de GTokenTool intègre le mint : ouvrez « Gérer les tokens », recherchez ou sélectionnez un token, puis basculez sur l’onglet « Minter des tokens » pour émettre des tokens supplémentaires sans changer de page. Vous pouvez minter vers plusieurs adresses en une seule fois, ce qui convient à la distribution de récompenses comme au renforcement de la liquidité.
 
 Les frais de service de la plateforme sont de **1 SUI / transaction** (montant affiché sur la page), auxquels s’ajoute le gas du réseau.

@@ -4,6 +4,8 @@ description: "Vendez des positions pump.fun avec plusieurs portefeuilles, regrou
 
 # Vente en un clic sur Pump
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpSell)** <!-- tool-cta -->
+
 « Vente par lots multi-portefeuilles » regroupe les ventes de 34 adresses environ au maximum dans une même exécution groupée, pour concentrer la sortie dans un seul bloc autant que possible. La page affiche **0.005 SOL** de frais de service par portefeuille (0.001 SOL pour les abonnés). Sur la prise en charge des frais de réseau Jito et du pourboire (bribe), les frais indiqués dans le formulaire et l’introduction ou le guide en haut de page ne concordent pas toujours : fiez-vous à ce qui est affiché avant l’envoi (voir les étapes et la FAQ ci-dessous).
 
 ## Tutoriel vidéo

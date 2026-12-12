@@ -4,6 +4,8 @@ description: "Exportez gratuitement les adresses et les positions des détenteur
 
 # Snapshot d’un token Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/Snapshot)** <!-- tool-cta -->
+
 L’outil de snapshot de GTokenTool lit la répartition des positions d’un token à un instant donné, filtre les adresses de détenteurs selon vos critères et exporte le résultat dans un fichier xlsx. L’outil est gratuit et ne demande aucune connexion de portefeuille.
 
 Un snapshot sert souvent à préparer un airdrop, à établir une liste de droits de vote ou de récompenses ; il permet aussi de mesurer la concentration des positions et d’identifier les gros détenteurs.

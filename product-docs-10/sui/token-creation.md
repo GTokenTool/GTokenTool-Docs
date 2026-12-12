@@ -4,6 +4,8 @@ description: "Sui ağında tek tıkla token oluşturma: cüzdanı bağlayın, bi
 
 # Sui ağında token oluşturma rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool’un Sui token oluşturma aracı kod yazmayı gerektirmez: cüzdanı bağlayın, adı ve sembolü girin, logoyu yükleyin; tek imzayla tokenınız Sui ağına çıkar. Ad, sembol ve ondalık basamak sayısı zincir üstü meta veriye yazılır ve oluşturma sonrasında değiştirilemez; toplam arz ise ilk basım miktarını belirler.
 
 Platform hizmet ücreti **işlem başına 10 SUI**’dir; ağ ücreti (gas) ayrıca ödenir.

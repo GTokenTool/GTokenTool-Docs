@@ -4,6 +4,8 @@ description: "Choisir Meteora DLMM sur la page unifiée de création de liquidit
 
 # Meteora DLMM : créer de la liquidité
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 L’outil de **création de pool de liquidité** de GTokenTool réunit la création de pools sur plusieurs plateformes dans une seule page : connectez le portefeuille, choisissez le type de pool « **Pool stable DLMM** », renseignez la paire et les quantités (ou le prix), puis signez pour envoyer la transaction on-chain. L’entrée en production est unifiée sur [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) ; cette page ne détaille que le parcours **Pool stable DLMM**. Les frais de service de la plateforme sont de **0.08 SOL / pool** (facturés une fois à la création). S’y ajoutent on-chain les frais de création de pool et le rent de compte de la plateforme de trading : environ **0.3 SOL** (réserve conseillée : 0.4 SOL). Meteora **DLMM** (liquidité discrète). Configuration par plage de prix et niveau de frais, avec option de pool mono-token.
 
 ## Prérequis

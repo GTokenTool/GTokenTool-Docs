@@ -4,6 +4,8 @@ description: "GTokenTool ile tokenınıza V2 likidite ekleyin veya çekin; havuz
 
 # V2 likidite ekleme / çekme
 
+**[Aracı aç](https://www.gtokentool.com/tr/addliquidity?chainId=56)** <!-- tool-cta -->
+
 GTokenTool’un V2 likidite aracı «havuz oluşturma» ve «havuzdan çekme» işlemlerini aynı sayfada toplar: proje tokenının adresini girdiğinizde havuz tokenı ve rota otomatik okunur, iki tarafın miktarını yazıp likidite ekleyebilirsiniz; LP’nizi yine aynı sayfadan çekebilirsiniz. Havuz yoksa ekleme işlemi, yatırdığınız orana göre işlem çiftini oluşturur.
 
 ## Video rehberi

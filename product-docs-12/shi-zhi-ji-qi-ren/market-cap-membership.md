@@ -4,6 +4,8 @@ description: "Marktkapitalisatie-abonnement: sluit je af op BNB Chain; daarna he
 
 # Marktkapitalisatie-abonnement (alleen op BNB)
 
+**[Tool openen](https://www.gtokentool.com/nl/bot?chainId=56)** <!-- tool-cta -->
+
 De status van je marktkapitalisatie-abonnement staat on-chain op BNB Chain: hij volgt je wallet, ook als je van apparaat of browser wisselt. Na het afsluiten heeft de [marktkapitalisatie-bot](market-cap-robot.md) een hogere limiet en lagere servicekosten per transactie, en betaal je bij gebruik van de gedeelde nodes niets per transactie meer.
 
 Deze pagina gaat alleen over afsluiten en opvragen; de bot zelf staat op de pagina «Marktkapitalisatie-bot». Je kunt het abonnement alleen op BNB Chain afsluiten; de kosten betaalt de verbonden wallet rechtstreeks aan het contract, zonder enige backend ertussen.

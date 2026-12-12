@@ -4,6 +4,8 @@ description: "Générer des portefeuilles Sui par lots : adresses et clés priv�
 
 # Guide : créer des portefeuilles Sui par lots
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 Créer plusieurs portefeuilles Sui à la main prend beaucoup de temps, en particulier la sauvegarde des phrases de récupération. L’outil de création de portefeuilles par lots de GTokenTool se contente d’un nombre : il génère les adresses et les clés privées directement dans le navigateur et les exporte dans un tableau Excel, prêt à être importé dans les outils d’envoi par lots ou de market making.
 
 La génération se fait entièrement dans le navigateur, sans passer par un serveur, et elle est gratuite.

@@ -4,6 +4,8 @@ description: "Créez un site officiel : renseignez le projet, choisissez un mod�
 
 # Créer un site officiel
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/site/new?chainId=56)** <!-- tool-cta -->
+
 Sur la page [Créer un site officiel](https://www.gtokentool.com/site/new?chainId=56), remplissez le projet à gauche et suivez l’aperçu en direct à droite. Une adresse de contrat renseignée fait lire automatiquement le nom, le symbole et les décimales du token ; le texte est d’abord généré automatiquement, puis, une fois à votre goût et tous les contrôles au vert, vous publiez et obtenez un site autonome sur `{préfixe}.gtokensite.com`.
 
 La publication est actuellement gratuite ; un domaine personnalisé doit être acheté et configuré de votre côté.

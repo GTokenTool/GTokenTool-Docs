@@ -4,6 +4,8 @@ description: "Vul de gewenste totale reserve in; het contract vult alleen het ve
 
 # Liquiditeit repareren: een V2-pool naar de doelreserve brengen
 
+**[Tool openen](https://www.gtokentool.com/nl/tool/liquidity?chainId=56)** <!-- tool-cta -->
+
 Bij liquiditeit repareren vul je niet in «hoeveel erbij», maar «hoeveel de pool uiteindelijk moet hebben». Het contract leest de reserves op de keten, vult alleen het verschil «doel − huidig» aan en mint de extra LP voor de huidige wallet; is het doel kleiner dan de huidige reserve, dan draait het contract de transactie terug.
 
 ## Vereisten

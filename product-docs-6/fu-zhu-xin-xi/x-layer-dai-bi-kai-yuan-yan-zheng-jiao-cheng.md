@@ -4,6 +4,8 @@ description: Как верифицировать исходный код ток�
 
 # Верификация исходного кода токена X Layer
 
+**[Открыть инструмент](https://www.gtokentool.com/ru/managetokens?chainId=196)** <!-- tool-cta -->
+
 Многие создают токен в GTokenTool и не знают, как открыть его код. Это руководство — о том, как пройти верификацию токена в сети X Layer (сеть OK).
 
 ## **Что такое открытый код?** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

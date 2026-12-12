@@ -4,6 +4,8 @@ description: "Maak een PancakeSwap V2-pool aan en doe meteen de eerste aankoop v
 
 # Pool aanmaken en meteen kopen (alleen BNB)
 
+**[Tool openen](https://www.gtokentool.com/nl/createLiquidityAndBuy?chainId=56)** <!-- tool-cta -->
+
 Een token heeft geen prijs zolang er geen handelspaar is: de prijs bestaat alleen in de liquiditeitspool. **Pool aanmaken en meteen kopen** bundelt «V2-liquiditeitspool aanmaken» en «eerste aankoop vanaf meerdere wallets» in één bundle, zodat de pooltransactie en de aankopen van de wallets zo veel mogelijk in hetzelfde blok vallen en bots minder tijd hebben om ertussen te springen.
 
 Je hebt voor dit proces **geen browserwallet nodig**: de pool en de servicekosten worden betaald door de aanmaakwallet waarvan je de privésleutel invult, en de aankoopwallets voeg je toe via een geïmporteerde privésleutel of door ze te genereren. De privésleutel wordt alleen lokaal gebruikt voor het ondertekenen.

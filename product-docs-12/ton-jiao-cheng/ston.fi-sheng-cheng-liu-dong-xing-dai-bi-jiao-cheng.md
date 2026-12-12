@@ -4,6 +4,8 @@ description: "Alle stappen om liquiditeit voor een TON-token toe te voegen op ST
 
 # Liquiditeitstokens genereren op STON.fi
 
+**[Tool openen](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 STON.fi is een van de grootste AMM-decentrale beurzen op TON: je kunt er met TON en elke Jetton een pool aanmaken en liquiditeit toevoegen of verwijderen. Na het toevoegen van liquiditeit krijg je LP-tokens die je aandeel in de pool vertegenwoordigen; de transactiekosten komen tot uiting in de waarde van je LP-tokens.
 
 Deze handleiding volgt de volgorde «wallet verbinden → token kiezen → hoeveelheid invoeren → bevestigen» en laat het hele traject zien om op STON.fi liquiditeit toe te voegen en LP-tokens te genereren.

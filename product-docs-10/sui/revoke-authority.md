@@ -4,6 +4,8 @@ description: "Sui ağında yetkilerden vazgeçme: token yönetimi sayfasından b
 
 # Sui ağında yetkilerden vazgeçme rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/Token/management)** <!-- tool-cta -->
+
 GTokenTool’un Sui token yönetimi sayfasında **Yetkiden vazgeç** işlevi hazır gelir: **Token yönetimi** bölümünü açın, tokenı arayın veya seçin, **Yetkiden vazgeç** sekmesine geçin, bırakmak istediğiniz yetkileri işaretleyip gönderin; başka bir sayfaya gitmeniz gerekmez. Yetkiden vazgeçmek geri alınamaz bir işlemdir, göndermeden önce tokenı ve yetki türünü doğrulayın.
 
 Bu işlem için **hizmet ücreti alınmaz (ücret 0 SUI)**; yalnızca ağ ücreti (gas) ödenir.

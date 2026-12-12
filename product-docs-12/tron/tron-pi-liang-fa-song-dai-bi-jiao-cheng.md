@@ -1,5 +1,7 @@
 # Tokens in bulk versturen op TRON
 
+**[Tool openen](https://tron.gtokentool.com/batchSender)** <!-- tool-cta -->
+
 Met de bulkverzendingsfunctie van GTokenTool stuur je TRX of TRC-20-tokens van **één wallet** naar meerdere adressen: plak of upload de adressen met bedragen, controleer alles en verstuur de batch met één handtekening. Handig voor airdrops, het uitdelen van beloningen en overschrijvingen naar veel adressen.
 
 De servicekosten van het platform zijn **30 TRX per batch**, met maximaal **200** adressen per batch. Je betaalt dus niet per adres; netwerkenergie komt daar bovenop. TRX en elk TRC-20-token doorlopen dezelfde stappen.

@@ -4,6 +4,8 @@ description: "Birden fazla eski cüzdandaki yerel coin ve tokenları tek seferde
 
 # Cüzdan varlıklarını taşıma
 
+**[Aracı aç](https://www.gtokentool.com/tr/wallet/migrate?chainId=56)** <!-- tool-cta -->
+
 Cüzdan varlıklarını taşıma, eski cüzdanlardaki tokenları ve ana coini yeni bir adrese aktarır: önce varlıklar taranır, liste kontrol edilir, sonra transfer onaylanır. Ana coin en son taşınır ve gas için yeterli pay bırakılır.
 
 ## Önkoşullar

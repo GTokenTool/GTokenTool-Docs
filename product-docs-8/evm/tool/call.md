@@ -4,6 +4,8 @@ description: "Collez l’adresse d’un contrat et son ABI pour lire ou écrire 
 
 # Appeler un contrat : lire et écrire avec l’ABI
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tool/call?chainId=56)** <!-- tool-cta -->
+
 Collez l’adresse du contrat et son ABI : la page liste automatiquement toutes les méthodes en lecture et en écriture. Pour une méthode de lecture, saisissez les paramètres et lisez directement, sans signature. Pour une méthode d’écriture, vous pouvez définir un nombre d’exécutions et un intervalle : 1 pour un appel unique, N pour répéter N fois dans l’ordre.
 
 ## Prérequis

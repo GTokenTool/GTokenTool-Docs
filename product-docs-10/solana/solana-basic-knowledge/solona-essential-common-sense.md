@@ -4,6 +4,8 @@ description: "Solana’da token çıkarma ve havuz açmaya başlayanların önce
 
 # Solana’ya yeni başlayanlar için temel bilgiler
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Solana’da token ve likidite işlemlerine başlamadan önce havuz türlerini, yetkilerin ne anlama geldiğini ve "iç piyasa" ile "tek tıkla token oluşturma" arasındaki farkı ayırt etmek, pek çok sorundan kaçınmanızı sağlar.
 
 ## Önkoşullar

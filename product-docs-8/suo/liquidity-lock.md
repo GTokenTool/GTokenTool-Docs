@@ -4,6 +4,8 @@ description: "Verrouiller les jetons LP d’un pool DEX, afficher publiquement v
 
 # Verrouiller la liquidité (LP Lock)
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/lplock?chainId=56)** <!-- tool-cta -->
+
 Verrouiller la liquidité revient à verrouiller les jetons LP du DEX (les jetons de liquidité). Une fois les jetons LP bloqués, personne ne peut retirer le pool avant le déverrouillage : l’équipe peut ainsi afficher publiquement son engagement de liquidité auprès de la communauté.
 
 Ce sont les jetons LP eux-mêmes qui sont verrouillés, pas les deux actifs du pool ; pendant le verrouillage, les utilisateurs peuvent continuer à acheter et à vendre normalement, seule la liquidité ne peut pas être retirée.

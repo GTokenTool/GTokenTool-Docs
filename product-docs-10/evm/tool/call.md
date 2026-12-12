@@ -4,6 +4,8 @@ description: "Sözleşme adresini ve ABI’yi yapıştırın; herhangi bir sözl
 
 # Sözleşme çağrı aracı: ABI yapıştırıp herhangi bir sözleşmeyi okuyup yazma
 
+**[Aracı aç](https://www.gtokentool.com/tr/tool/call?chainId=56)** <!-- tool-cta -->
+
 Sözleşme adresini ve ABI’yi yapıştırın; sayfa ABI’ye göre tüm okunabilir ve yazılabilir metotları otomatik listeler. Okuma metotlarında parametreleri girip doğrudan sonucu alırsınız, imza gerekmez. Yazma metotlarında çalıştırma sayısı ve aralık ayarlanabilir: 1 girerseniz tek çağrı, N girerseniz sırayla N kez tekrar eder.
 
 ## Önkoşullar

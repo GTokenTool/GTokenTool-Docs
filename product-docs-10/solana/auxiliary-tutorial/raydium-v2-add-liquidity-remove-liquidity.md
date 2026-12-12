@@ -4,6 +4,8 @@ description: "Raydium eski sürüm (V2 / AMM) resmi arayüzünde likidite oluşt
 
 # Raydium V2 likidite ekleme ve kaldırma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/management)** <!-- tool-cta -->
+
 Bu sayfa, **Raydium’un resmi eski likidite arayüzünde** (genellikle V2 / standart AMM olarak anılır, OpenBook marketine bağlıdır) havuz açma ve havuz kaldırma akışını özetler. Ağırlıklı olarak GTokenTool kullanıyorsanız platformun havuz oluşturma sayfasını doğrudan kullanmanız daha iyi olur; ücretler ve adımlar mevcut siteye göre geçerlidir.
 
 ## Önkoşullar

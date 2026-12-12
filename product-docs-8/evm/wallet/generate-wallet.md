@@ -4,6 +4,8 @@ description: "Générez en une fois plusieurs portefeuilles EVM inédits (adress
 
 # Générer des portefeuilles par lots
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/wallet/generate?chainId=56)** <!-- tool-cta -->
+
 La génération par lots vous livre d’un coup une série d’adresses neuves, chacune avec sa propre clé privée et son adresse. Vous pouvez tout copier en une fois, ou télécharger un tableau à exploiter plus tard. Tout se passe dans votre navigateur : aucun portefeuille à connecter, aucune transaction on-chain, aucun frais. En contrepartie, les clés privées ne sont générées que sur cet appareil et la page ne propose aucune option de chiffrement : exportez-les et sauvegardez-les immédiatement.
 
 ## Prérequis

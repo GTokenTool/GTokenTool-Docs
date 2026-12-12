@@ -4,6 +4,8 @@ description: "Verkoop FOUR.MEME-internemarkttokens vanaf meerdere adressen tegel
 
 # FOUR: verkopen in één klik
 
+**[Tool openen](https://www.gtokentool.com/nl/FourSell?chainId=56)** <!-- tool-cta -->
+
 **Verkopen in één klik van GTokenTool** zet de tokens van meerdere wallets in dezelfde batch: je vult per wallet het aantal in dat je wilt verkopen, en goedkeuringen, verkopen en servicekosten worden samen verstuurd zodat ze zo veel mogelijk in hetzelfde blok vallen. Deze pagina gaat over tokens op de FOUR.MEME-internemarkt; is je token al gegradueerd naar PancakeSwap, gebruik dan [PancakeSwap V2: verkopen in één klik](pancakeswap-v2-sell.md) of [PancakeSwap V3: verkopen in één klik](pancakeswap-v3-sell.md).
 
 ## Vereisten

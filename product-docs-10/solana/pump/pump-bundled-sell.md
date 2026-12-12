@@ -4,6 +4,8 @@ description: "Birden fazla cüzdanın pump.fun pozisyonlarını aynı blokta top
 
 # Pump tek tıkla satış rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpSell)** <!-- tool-cta -->
+
 “Çok cüzdanlı toplu satış”, en fazla yaklaşık 34 adresin satışını tek bir bundle yürütmesinde birleştirerek satışların mümkün olduğunca aynı blokta tamamlanmasını sağlar. Sayfada hizmet ücreti cüzdan başına **0.005 SOL** (abonelikte 0.001 SOL) olarak görünür. Jito / bahşiş ücretini kimin ödediği konusunda formdaki ücret açıklaması ile sayfa başındaki tanıtım ve kılavuz tam örtüşmüyor; göndermeden önce sayfada görünen değer geçerlidir (aşağıdaki adımlara ve SSS’ye bakın).
 
 ## Video rehberi

@@ -5,6 +5,8 @@ hidden: true
 
 # Solana-dividendtoken maken
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/createToken)** <!-- tool-cta -->
+
 Een dividendtoken is gebaseerd op de Token-2022-standaard: je stelt bij het aanmaken een tarief voor overdrachtskosten in en de kosten die daarna bij elke transfer worden geïnd, verdeelt het systeem automatisch naar verhouding onder de houders. Zo werkt handelen meteen als dividend. Je doorloopt alles in een visuele interface, zonder smart contract te schrijven.
 
 Wil je alleen kosten innen en die zelf ophalen, lees dan [Solana SPL Token 2022: token met overdrachtskosten maken](token-2022-creation.md).

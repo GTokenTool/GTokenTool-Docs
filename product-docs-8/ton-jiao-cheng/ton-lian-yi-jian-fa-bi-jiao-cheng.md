@@ -4,6 +4,8 @@ description: "Déroulé complet de la création de token en un clic sur TON"
 
 # Créer un token sur TON en un clic
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/create)** <!-- tool-cta -->
+
 **L’outil de création de token en un clic sur TON** est une solution d’émission pensée pour les équipes de projet et les développeurs qui veulent lancer un token personnalisé sur TON en quelques instants. Avec **zéro ligne de code, une confirmation on-chain ultra-rapide et un haut niveau de sécurité et de conformité**, il permet de personnaliser les paramètres du token et de déployer le contrat en un clic.
 
 Sur le site TON de GTokenTool, renseignez le nom, le symbole, les décimales, la quantité initiale frappée, la description et le logo du token, connectez votre portefeuille et signez la transaction de déploiement : votre Jetton est émis sur TON, sans écrire de code.

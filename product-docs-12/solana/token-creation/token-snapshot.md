@@ -4,6 +4,8 @@ description: "Exporteer gratis de houderadressen en posities van een Solana-toke
 
 # Solana-tokensnapshot maken
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/Snapshot)** <!-- tool-cta -->
+
 De snapshottool van GTokenTool leest de verdeling van een token op het moment van opvragen, filtert de houderadressen volgens jouw voorwaarden en exporteert het resultaat als xlsx-bestand. De tool is gratis en je hoeft geen wallet te verbinden.
 
 Snapshots gebruik je vaak voor airdrops, het bepalen van stemrechten of een beloningslijst, en om te zien hoe geconcentreerd het bezit is of wie de grote houders zijn.

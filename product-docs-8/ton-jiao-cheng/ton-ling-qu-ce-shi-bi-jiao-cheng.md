@@ -4,6 +4,8 @@ description: "Procédure complète pour obtenir des tokens de test TON"
 
 # Obtenir des tokens de test TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/create?testnet)** <!-- tool-cta -->
+
 Les TON de testnet servent uniquement à tester l’émission, l’envoi par lots et les autres opérations sur le testnet TON ; ils n’ont aucune valeur réelle. Grâce au bot Telegram dédié, vous pouvez recevoir 5 TON de testnet à chaque demande. Voici comment les obtenir et vérifier leur réception.
 
 ## Prérequis

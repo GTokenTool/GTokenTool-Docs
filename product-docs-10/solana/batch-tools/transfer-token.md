@@ -4,6 +4,8 @@ description: "Solana toplu transfer: tek imzayla birden fazla adrese SOL veya SP
 
 # Solana toplu transfer rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/batchTool/batchTransfer)** <!-- tool-cta -->
+
 GTokenTool’un toplu transfer aracı, **tek bir cüzdandan** birden fazla adrese SOL veya SPL token göndermenizi sağlar: tokenı seçin, alıcı adresleri ve miktarları yapıştırın veya dosyadan yükleyin, onaylayın ve işlemleri parti parti imzalayarak gönderin. Airdrop, ödül dağıtımı ve çok adresli bakiye yönetimi için uygundur.
 
 Platformun hizmet ücreti **0.004 SOL / işlem**’dir. SOL transferinde her işlem en fazla **19** adres, SPL token transferinde en fazla **8** adres taşır; adres sayısı fazlaysa işlem birden çok partiye bölünür ve birden çok imza gerekir.

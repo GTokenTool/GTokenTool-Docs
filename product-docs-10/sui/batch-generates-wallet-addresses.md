@@ -4,6 +4,8 @@ description: "Sui ağında toplu cüzdan oluşturma: adresleri ve özel anahtarl
 
 # Sui ağında toplu cüzdan oluşturma rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 Birden fazla Sui cüzdanını elle oluşturmak, özellikle kurtarma ifadelerini yedeklemek çok zaman alır. GTokenTool’un toplu cüzdan oluşturma aracıyla yalnızca adet girerek tarayıcınızda yerel olarak cüzdan adresleri ve özel anahtarlar üretip Excel tablosu olarak dışa aktarabilirsiniz; böylece toplu transfer veya piyasa yapıcı araçlara kolayca aktarabilirsiniz.
 
 Oluşturma işlemi tamamen tarayıcıda gerçekleşir, sunucudan geçmez ve herhangi bir ücret alınmaz.

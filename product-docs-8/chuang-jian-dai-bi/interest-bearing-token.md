@@ -4,6 +4,8 @@ description: "Token à intérêts composés : le solde détenu croît chaque jou
 
 # Token à intérêts composés
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Le token à intérêts composés fait croître le solde détenu au taux quotidien pendant une durée définie : le solde augmente automatiquement avec le temps, puis cesse de croître à l’échéance en conservant sa valeur finale, sans revenir au capital initial.
 
 Ce type convient aux projets qui offrent une incitation claire à la détention longue durée. Les paramètres des intérêts composés peuvent être définis dès le déploiement, ou rester désactivés puis être renseignés plus tard dans la console du token ; une fois les intérêts commencés, les paramètres sont verrouillés.

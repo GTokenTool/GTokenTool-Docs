@@ -4,6 +4,8 @@ description: "Vergrendel DEX-liquiditeitsbewijzen (LP-tokens), maak je liquidite
 
 # Liquiditeit vergrendelen (LP Lock)
 
+**[Tool openen](https://www.gtokentool.com/nl/lplock?chainId=56)** <!-- tool-cta -->
+
 Bij het vergrendelen van liquiditeit vergrendel je de LP-tokens van een DEX, het bewijs van je liquiditeit. Zodra die LP-tokens vastzitten, kan niemand de pool voor de ontgrendeling opheffen, en zo kan een project zijn liquiditeitsbelofte openbaar maken aan de community.
 
 Je vergrendelt de LP-tokens zelf, niet de twee assets in de pool; gebruikers kunnen tijdens de vergrendeling gewoon blijven handelen, alleen de liquiditeit kan niet worden weggehaald.

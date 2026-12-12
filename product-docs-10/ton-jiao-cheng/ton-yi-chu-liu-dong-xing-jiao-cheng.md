@@ -4,6 +4,8 @@ description: "STON.fi havuzundan likidite çekin, LP payınıza göre iki varlı
 
 # TON likidite çıkarma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/fluidity/remove)** <!-- tool-cta -->
+
 Likidite çıkarma aracı, STON.fi havuzundan likidite çekmek için kullanılır: Cüzdanda tuttuğunuz LP pozisyonunu seçersiniz, çıkış oranını belirlersiniz, onaydan sonra havuz LP payınıza göre baz tokenı ve kotasyon tokenını iade eder. Tek cüzdanla işlem yapabilir, birden fazla cüzdan içe aktararak toplu çıkış da yapabilirsiniz.
 
 Platform hizmet ücreti **cüzdan işlemi başına 2 TON**'dur, zincir üstü gas ayrıca ödenir.

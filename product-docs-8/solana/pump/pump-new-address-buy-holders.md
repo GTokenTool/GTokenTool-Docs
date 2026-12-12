@@ -4,6 +4,8 @@ description: "Même outil « Achat depuis de nouvelles adresses » ; désactivez
 
 # Achat depuis de nouvelles adresses sur Pump (↑Holders)
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 Cette page décrit l’utilisation avec « Revendre vers le portefeuille principal après l’achat » **désactivée** : les tokens achetés restent sur les nouvelles adresses, ce qui augmente l’activité de trading et le nombre d’achats depuis des adresses distinctes, tout en augmentant le nombre d’adresses détentrices. La collecte activée (par défaut) est décrite dans le guide Achat depuis de nouvelles adresses sur Pump (↑Makers). Vous pouvez ouvrir [Achat depuis de nouvelles adresses](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers). Les frais affichés en bas de page sont **0.001 SOL** ; le guide indique **0.001 SOL de frais de service par nouveau portefeuille**.
 
 ## Prérequis

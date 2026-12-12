@@ -4,6 +4,8 @@ description: "Retirer de la liquidité des pools directs Raydium / PumpSwap / Me
 
 # Solana : retirer de la liquidité
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/remove)** <!-- tool-cta -->
+
 L’outil de **retrait de liquidité** de GTokenTool recherche vos positions directs à partir du « contrat du token + token de cotation + type de pool » et, après signature, reverse les SOL et tokens correspondants dans votre portefeuille.
 
 Les frais de service de la plateforme sont de **0.005 SOL / opération** (la page affiche `Frais 0.005 SOL`). Les frais de réseau s’y ajoutent.

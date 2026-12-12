@@ -4,6 +4,8 @@ description: "Aide pour créer et retirer de la liquidité sur l’interface off
 
 # Raydium V2 : ajouter / retirer de la liquidité
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/management)** <!-- tool-cta -->
+
 Cette page décrit le déroulé général de l’ajout et du retrait de liquidité sur **l’interface officielle Raydium legacy** (souvent appelée V2 / AMM standard, qui repose sur un marché OpenBook). Si vous utilisez surtout GTokenTool, passez plutôt par la page de création de pool de la plateforme : les frais et les étapes de la version actuelle font foi.
 
 ## Prérequis

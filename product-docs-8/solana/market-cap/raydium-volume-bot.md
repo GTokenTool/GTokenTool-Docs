@@ -4,6 +4,8 @@ description: "L’entrée Raydium mène au même outil de gestion de la capitali
 
 # Bot de gestion de la capitalisation Raydium
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/jupMarket?dex=0)** <!-- tool-cta -->
+
 L’entrée Raydium ouvre le même outil de « gestion de la capitalisation » ; seule la navigation de gauche est Raydium, la colonne de droite affiche « ce module · espace Raydium » et le DEX par défaut est Raydium AMM. Le titre de la page reste « Gestion de la capitalisation » et les quatre modes, la liste des portefeuilles et le journal d’exécution sont identiques à l’entrée Jup. Pour la description complète des paires, des modes et des frais, voir [Bot de gestion de la capitalisation](jup-volume-bot.md).
 
 

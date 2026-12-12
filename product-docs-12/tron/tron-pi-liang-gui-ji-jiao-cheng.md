@@ -1,5 +1,7 @@
 # Bulkinzameling op TRON
 
+**[Tool openen](https://tron.gtokentool.com/collect)** <!-- tool-cta -->
+
 Met de bulkinzamelingsfunctie van GTokenTool breng je TRX of TRC-20-assets uit meerdere wallets naar één adres: plak de privésleutels van de bronwallets, stel het doel en het bedrag in en de tool ondertekent en verstuurt elke transactie.
 
 De servicekosten van het platform zijn **2 TRX per geïncasseerd adres**; netwerkenergie komt er bovenop. Heeft een bronadres geen energie, dan huurt de tool eerst **65,000** energie voordat er iets verstuurd wordt. Privésleutels blijven in het geheugen van deze pagina en worden alleen lokaal gebruikt om te ondertekenen.

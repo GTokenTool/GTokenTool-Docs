@@ -4,6 +4,8 @@ description: "Standaardtoken maken: netwerk kiezen, wallet verbinden, naam en to
 
 # Standaardtoken
 
+**[Tool openen](https://www.gtokentool.com/nl/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Het standaardtoken is het meest gebruikte type: een schoon contract zonder transactiekosten of extra mechanismen, dat na de deployment direct werkt in wallets, DEX'en en block explorers. Het werkt op de 14 EVM-netwerken; formulieren en stappen zijn overal gelijk, alleen de tokenstandaard en de platformkosten verschillen.
 
 Wil je transactiekosten of dividend, kijk dan eerst bij [tokentypes vergelijken](dai-bi-lei-xing.md); de lijst met netwerken en kosten staat in [token maken in één klik op meerdere ketens](../evm/start/duo-lian-zhi-chi.md).

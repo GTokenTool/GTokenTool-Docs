@@ -4,6 +4,8 @@ description: "Marktkapitalisatie-bot voor Sui: bulkwallets kopen en verkopen aut
 
 # Marktkapitalisatie-bot voor Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/market)** <!-- tool-cta -->
+
 De Sui-marktkapitalisatiebot van GTokenTool laat een set bulkwallets met een ingesteld interval automatisch kopen, verkopen of handelsvolume creëren. Er zijn drie modi: koers opdrijven, koers drukken en volume opkrikken. Importeer eerst je wallets, kies het basistoken en het doeltoken, stel de parameters in en start de bot.
 
 De servicekosten van het platform bedragen **0.02 SUI per on-chain transactie**; netwerkgas komt daar bovenop.

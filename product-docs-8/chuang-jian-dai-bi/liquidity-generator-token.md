@@ -4,6 +4,8 @@ description: "Token à retour marketing : la taxe de transaction alimente automa
 
 # Token à retour marketing
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Le token à retour marketing prélève des frais sur les achats et les ventes : ils alimentent automatiquement le portefeuille marketing, reviennent au pool de liquidité et peuvent aussi être détruits. Les fonds marketing s’accumulent au fil des transactions réelles, sans encaissement manuel à chaque fois : ce type convient aux projets qui ont besoin d’un budget de promotion sur la durée.
 
 Les taux d’achat et de vente se règlent séparément ; la part réinvestie vient épaissir le pool pour que la liquidité augmente avec le volume.

@@ -4,6 +4,8 @@ description: "Laat je browser lokaal privésleutels doorzoeken tot er een gewone
 
 # Vanity-wallet
 
+**[Tool openen](https://www.gtokentool.com/nl/wallet/vanity?chainId=56)** <!-- tool-cta -->
+
 Een vanity-wallet genereert steeds nieuwe privésleutels, leidt daar adressen uit af en vergelijkt ze, tot een adres met de gewenste prefix of suffix opduikt (een staart als 8888 komt het vaakst voor). Het resultaat is een gewone EVM-wallet zonder extra rechten die je direct in MetaMask kunt importeren.
 
 ## Vereisten

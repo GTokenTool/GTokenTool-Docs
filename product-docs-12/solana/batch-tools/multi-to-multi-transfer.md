@@ -4,6 +4,8 @@ description: "Solana vele-naar-vele-transfer: meerdere verzendwallets op regel a
 
 # Solana: vele-naar-vele-transfers
 
+**[Tool openen](https://sol.gtokentool.com/nl/batchTool/batchTransfer/ManyToManyTransfer)** <!-- tool-cta -->
+
 Met de vele-naar-vele-transfer van GTokenTool stuur je in bulk gericht van **meerdere verzendwallets naar meerdere ontvangstadressen**: de privésleutel op regel N hoort bij het ontvangstadres op regel N. Elk paar ondertekent en betaalt met zijn eigen verzendwallet, wat handig is om geld tussen meerdere accounts te verdelen. Je kunt dit combineren met [bulkverzending](transfer-token.md) (één naar veel) en daarna indien nodig [bulkinzameling](batch-collection.md) doen.
 
 De servicekosten van het platform bedragen **0.001 SOL per paar** en worden betaald door **de verzendwallet van dat paar** (plus netwerkkosten).

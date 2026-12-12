@@ -4,6 +4,8 @@ description: "Zet een NFT-stakingpool op: gebruikers staken NFT's uit een gekoze
 
 # NFT-stakingpool aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/pledgeNFT?chainId=56)** <!-- tool-cta -->
+
 Bij NFT-staking leg je NFT's in een pool die met de tijd beloningstokens blijven opleveren. Gebruikers kunnen meerdere NFT's tegelijk staken, de beloning loopt per seconde door en is altijd op te nemen, en bij het unstaken krijgen ze dezelfde NFT's terug.
 
 Het aanmaken werkt bijna hetzelfde als bij [Stakingpool aanmaken](create-mining.md); het verschil is dat je geen ERC-20 staket maar NFT's uit een collectie.

@@ -4,6 +4,8 @@ description: "Standart token oluşturma akışı: ağı seçin, cüzdanı bağla
 
 # Standart token
 
+**[Aracı aç](https://www.gtokentool.com/tr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Standart token en çok kullanılan türdür: sözleşme temizdir, işlem vergisi ve ek mekanizma yoktur, dağıtım tamamlandıktan sonra cüzdanda, DEX’lerde ve blok gezginlerinde sorunsuz çalışır. 14 EVM ağını destekler; form ve adımlar her ağda birebir aynıdır, tek fark token standardı ve platformun dağıtım ücretidir.
 
 İşlem vergisi veya temettü mekanizması istiyorsanız önce [Token türlerinin karşılaştırması](dai-bi-lei-xing.md) sayfasına bakın; ağ listesi ve ücretler için [Çoklu zincirde tek tıkla token çıkarma](../evm/start/duo-lian-zhi-chi.md).

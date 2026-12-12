@@ -4,6 +4,8 @@ description: "Orca resmi arayüzünde veya GTokenTool’da likidite oluşturma v
 
 # Orca likidite oluşturma / kaldırma (havuz açma) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca, Solana üzerindeki başlıca DEX’lerden biridir. Orca resmi arayüzünde havuz açabilir veya GTokenTool’daki [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) sayfasında **Orca** seçeneğini seçebilirsiniz.
 
 ## Önkoşullar

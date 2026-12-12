@@ -4,6 +4,8 @@ description: "Koop eerst op de pump.fun bonding curve, migreer naar PumpSwap en 
 
 # Pump: migreren en kopen
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpMigrationAndBuy)** <!-- tool-cta -->
+
 “Pump: migreren en kopen” koopt eerst op de voltooide pump.fun bonding curve, zet daarna de migratie naar PumpSwap in gang en koopt in hetzelfde Jito-bundle door uit de nieuwe pool. De interne fase (bonding curve) en de externe fase (na migratie) hebben elk hun eigen wallettabel. Een gele balk vermeldt het maximumaantal adressen en wie betaalt. Zonder walletverbinding is de hoofdactie **Connect**; de knoppen “Transactieresultaat simuleren” en “Gebundeld kopen (bundled buy)” verschijnen dan niet (die woorden staan in de gele balk en de gids). Onderaan de pagina staat **0.005 SOL** aan kosten (per stuk); de gids zegt dat de servicekosten over alle wallets worden gerekend en in één keer door de eerste externe wallet worden voldaan. Het lege formulier heeft geen DEX- of PumpFun-kiezer.
 
 ## Vereisten

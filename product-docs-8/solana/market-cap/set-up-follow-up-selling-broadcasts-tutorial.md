@@ -4,6 +4,8 @@ description: "Envoyez les résultats d’exécution du bot de copy-sell dans un 
 
 # Configurer les alertes de copy-sell
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/followUpSell)** <!-- tool-cta -->
+
 Le bot de copy-sell peut envoyer les ordres d’achat détectés et les résultats de vente dans le groupe Telegram de votre choix. Pour activer cette fonction, récupérez d’abord l’ID du groupe, ajoutez le bot d’alerte au groupe, puis revenez sur la page de copy-sell pour saisir cet ID.
 
 ## Prérequis

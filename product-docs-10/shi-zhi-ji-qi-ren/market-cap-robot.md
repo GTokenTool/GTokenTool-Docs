@@ -4,6 +4,8 @@ description: "Piyasa değeri botu: kendi toplu cüzdanlarınızla hacim üretin,
 
 # Piyasa değeri botu
 
+**[Aracı aç](https://www.gtokentool.com/tr/bot/robot?chainId=56)** <!-- tool-cta -->
+
 Piyasa değeri botu, oluşturduğunuz veya içe aktardığınız bir grup cüzdanla kendi tokenınızı alıp satar: işlem hacmi ve holder hareketliliği kiralanmış cüzdanlardan değil, sizin kontrol ettiğiniz cüzdanlardan gelir. Stratejiler arasında alım, satım, hacim üretme ve düşükten alıp yüksekten satma (sandviç saldırısına karşı hacim üretme dahil) yer alır. Tutar aralığı, aralık süresi ve kayma (slippage) ayarlanabilir; her işlem çalıştırma günlüğüne yazılır.
 
 Bot kendi tarayıcı sekmenizde çalışır, sunucuya yüklenmez. Ağ, sayfanın üst kısmındaki ağ menüsünü takip eder; ana sitenin desteklediği tüm EVM ağlarında kullanılabilir.

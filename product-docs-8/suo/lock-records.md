@@ -4,6 +4,8 @@ description: "Consulter les verrous de tokens et les verrous LP créés par un p
 
 # Mes verrouillages : déverrouillage, prolongation et ajout
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Les verrous de tokens et les verrous LP apparaissent tous dans « Mes verrouillages ». Cette page regroupe, portefeuille par portefeuille, toutes les entrées que vous avez créées : quantité verrouillée, quantité déverrouillée, date de déverrouillage et statut sont lus directement dans le contrat on-chain.
 
 ## Prérequis

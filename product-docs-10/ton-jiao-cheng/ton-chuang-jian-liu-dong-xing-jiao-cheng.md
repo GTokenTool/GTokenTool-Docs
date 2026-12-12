@@ -4,6 +4,8 @@ description: "STON.fi üzerinde TON tokenı için likidite havuzu oluşturun ve 
 
 # TON likidite oluşturma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 Likidite oluşturma aracı, STON.fi üzerinde TON ile bir Jetton için işlem çifti oluşturmak amacıyla kullanılır: Tokenı seçersiniz, iki taraftaki miktarları girersiniz, ilk yatırımın oranı başlangıç fiyatını belirler; onayladıktan sonra cüzdanda imzalayıp havuzu açarsınız ve LP alırsınız. Token çıktıktan sonra ilk açılış için uygundur.
 
 Platform hizmet ücreti **cüzdan işlemi başına 2 TON**'dur, zincir üstü gas ayrıca ödenir; cüzdan bağlayabilir, dilerseniz özel anahtar veya kurtarma ifadesiyle yerel imza da kullanabilirsiniz.

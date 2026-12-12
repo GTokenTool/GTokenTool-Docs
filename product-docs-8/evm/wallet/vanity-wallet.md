@@ -4,6 +4,8 @@ description: "Balayage local de clés privées dans le navigateur pour obtenir u
 
 # Portefeuille à adresse vanity
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/wallet/vanity?chainId=56)** <!-- tool-cta -->
+
 L’outil d’adresses vanity génère des clés privées en continu, en dérive l’adresse et la compare, jusqu’à obtenir le préfixe ou le suffixe demandé (le suffixe 8888 étant le plus courant). Le résultat est un portefeuille EVM ordinaire, sans privilège particulier, qui s’importe directement dans MetaMask.
 
 ## Prérequis

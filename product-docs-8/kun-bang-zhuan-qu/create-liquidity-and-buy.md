@@ -4,6 +4,8 @@ description: "Créer un pool de liquidité PancakeSwap V2 et réaliser le premie
 
 # Créer le pool et acheter en même temps (BNB uniquement)
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/createLiquidityAndBuy?chainId=56)** <!-- tool-cta -->
+
 Un token fraîchement émis n’a pas de prix tant qu’aucune paire n’existe : le prix n’existe que dans le pool de liquidité. **Créer le pool et acheter en même temps** regroupe en un seul lot la « création du pool de liquidité V2 » et le « premier achat depuis plusieurs portefeuilles ». La transaction de création et les achats de chaque portefeuille visent le même bloc, ce qui réduit la fenêtre pendant laquelle un bot peut passer devant.
 
 Tout le processus **ne demande pas de connecter un portefeuille de navigateur** : la création du pool et les frais de plateforme sont déclenchés par la clé privée du portefeuille créateur que vous saisissez, et les portefeuilles d’achat sont ajoutés par import de clé privée ou par génération. Les clés privées ne servent qu’à signer en local.

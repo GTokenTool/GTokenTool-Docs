@@ -4,6 +4,8 @@ description: "Overzicht van verkopen in één klik: wanneer kies je FOUR.MEME, P
 
 # Verkopen in één klik (FOUR / V2 / V3)
 
+**[Tool openen](https://www.gtokentool.com/nl/FourSell?chainId=56)** <!-- tool-cta -->
+
 Verkopen in één klik werkt via één ingang, met **FOUR.MEME-internemarkt**, **SWAP(V2)** of **SWAP(V3)** als DEX. Je importeert meerdere wallets, vult per wallet het aantal in dat je wilt verkopen, en goedkeuringen, verkopen en servicekosten worden samen verstuurd zodat ze zo veel mogelijk in hetzelfde blok vallen. Zo drukt één grote verkoop de prijs niet in één keer omlaag.
 
 Welke optie je kiest, hangt af van waar de liquiditeit van je token nu zit. De stappen staan per DEX in deze drie pagina's:

@@ -4,6 +4,8 @@ description: "NFT-dividend + LP-dividendtoken: de transactiekosten gaan tegelijk
 
 # NFT-dividend + LP-dividendtoken
 
+**[Tool openen](https://www.gtokentool.com/nl/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Dit type verdeelt de aan- en verkoopkosten over twee groepen tegelijk: adressen die een NFT uit de opgegeven collectie houden, en LP's die liquiditeit aan de pool hebben toegevoegd. Geschikt voor projecten die al een NFT-community hebben en NFT en token aan elkaar willen koppelen.
 
 Het NFT-contract moet een door het platform uitgegeven, niet-verbrandbare collectie zijn; met een andere ERC-721 kan de kaartscan overslagen worden of kan het dividend niet worden uitbetaald.

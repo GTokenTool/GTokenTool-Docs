@@ -4,6 +4,8 @@ description: "Описание режима «Анти-MEV накрутка» н
 
 # Анти-MEV volume-бот Pump.fun
 
+**[Открыть инструмент](https://sol.gtokentool.com/ru/market/jupMarket)** <!-- tool-cta -->
+
 «Анти-MEV накрутка» — это режим работы на странице «Управление капитализацией», а не отдельный адрес. Шаги по выбору торговой пары, импорту кошельков, настройке интервала выполнения и просмотру журнала такие же, как в [руководстве по volume-боту Jupiter](jup-volume-bot.md). Здесь описаны только поля, которые появляются в этом режиме.
 
 Зайти можно через вход Jup [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) или через [вход Raydium](raydium-volume-bot.md), а затем выбрать «Анти-MEV накрутку» в блоке «Режим».

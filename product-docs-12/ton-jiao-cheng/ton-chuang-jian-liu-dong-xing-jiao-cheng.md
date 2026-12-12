@@ -4,6 +4,8 @@ description: "Een liquiditeitspool voor een TON-token aanmaken op STON.fi en de 
 
 # Liquiditeit aanmaken op TON
 
+**[Tool openen](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 Met de tool voor het aanmaken van liquiditeit maak je op STON.fi een handelspaar van TON met een Jetton: kies het token, vul de hoeveelheden aan beide kanten in, de verhouding van de eerste storting bepaalt de startprijs, en na bevestiging in je wallet staat de pool er en heb je LP. Geschikt voor de eerste opening van een token.
 
 De servicekosten zijn **2 TON per walletactie**, netwerkkosten apart; je kunt een wallet verbinden, of een privésleutel of herstelzin importeren en lokaal ondertekenen.

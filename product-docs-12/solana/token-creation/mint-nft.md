@@ -4,6 +4,8 @@ description: "Maak een NFT op Solana: kies de NFT-modus, upload een afbeelding, 
 
 # Solana NFT maken
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/createToken)** <!-- tool-cta -->
+
 Met de NFT-functie van GTokenTool mint je een NFT (non-fungible token) op Solana: je uploadt een afbeelding, vult naam, symbool en beschrijving in en bevestigt. Daarna staat er een uniek digitaal verzamelobject on-chain. De tool volgt de officiële Metaplex-standaard, dus je hoeft de details van het protocol niet te kennen en geen code te schrijven.
 
 Geschikt voor digitale kunstenaars die werk uitbrengen, projecten die NFT-toegangsbewijzen of lidkaarten maken, en gewone gebruikers die hun eigen on-chain aandenken willen minten. Wil je een versie met schermafbeeldingen per stap, lees dan [Een NFT maken op Solana](solana-mint-nft.md).

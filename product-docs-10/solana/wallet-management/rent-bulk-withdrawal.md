@@ -4,6 +4,8 @@ description: "Kira geri alma sayfasının “toplu cüzdan içe aktarma” modun
 
 # Solana toplu kira geri alma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 Toplu kira geri alma ile “Mevcut cüzdan” kira geri alma **aynı aracın** farklı sekmeleridir. Toplu giriş bağlantısını açtığınızda şu adrese yönlendirilirsiniz:
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)

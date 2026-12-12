@@ -4,6 +4,8 @@ description: "Metni veya hex verisini işlem calldata’sına yazın; tek cüzda
 
 # EVM inscription yazımı: metni işlem verisine yazma
 
+**[Aracı aç](https://www.gtokentool.com/tr/tool/inscriber?chainId=56)** <!-- tool-cta -->
+
 Inscription yazımı bir basım sözleşmesini çağırmaz; bunun yerine bir UTF-8 metnini veya hex verisini olduğu gibi işlemin calldata’sına koyar, işlemi cüzdanın kendisine gönderir ve yanına 0 yerel coin ekler. İşlemin başarılı olması yalnızca verinin zincire yazıldığını gösterir; inscription’ın geçerli olup olmadığına ilgili protokolün Indexer’ı karar verir.
 
 ## Önkoşullar

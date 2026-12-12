@@ -5,6 +5,8 @@ hidden: true
 
 # Jup volume bot voor Letsbonk-tokens
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/jupMarket)** <!-- tool-cta -->
+
 Handelt je token op de Bonk-locatie, dan gebruik je nog steeds dezelfde pagina «Marktkapitalisatiebeheer». Kies in «DEX-keuze» gewoon «Bonk». Het huidige dropdownmenu bevat geen Letsbonk of LetsBonk en er is geen aparte Letsbonk-interface.
 
 De volledige stappen (handelspaar kiezen, wallets importeren, de vier modi, kosten en uitvoeringslog) staan in [Volume bot voor Jupiter](jup-volume-bot.md). Dit artikel laat alleen zien hoe je bij Bonk uitkomt.

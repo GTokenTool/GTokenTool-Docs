@@ -4,6 +4,8 @@ description: "PancakeSwap V2 likidite havuzunu oluştururken birden fazla cüzda
 
 # Havuz açarken ilk alımı kapma (yalnızca BNB)
 
+**[Aracı aç](https://www.gtokentool.com/tr/createLiquidityAndBuy?chainId=56)** <!-- tool-cta -->
+
 Bir tokenın fiyatı olmamasının nedeni henüz işlem çiftinin bulunmamasıdır; fiyat yalnızca likidite havuzunda oluşur. **Havuz açarken ilk alımı kapma** işlemi «V2 likidite havuzu oluşturma» ve «birden fazla cüzdanla ilk alım» adımlarını tek bir bundle’a paketler; havuz işlemi ile cüzdanların alımları mümkün olduğunca aynı bloğa düşer, böylece botların araya girme süresi azalır.
 
 Tüm süreçte **tarayıcı cüzdanı bağlamanız gerekmez**: havuzu kuran işlemi ve platform ücretini girdiğiniz oluşturma cüzdanının özel anahtarı başlatır, alım cüzdanları da özel anahtar içe aktarılarak veya oluşturularak eklenir; özel anahtarlar yalnızca yerel olarak imzalanır.

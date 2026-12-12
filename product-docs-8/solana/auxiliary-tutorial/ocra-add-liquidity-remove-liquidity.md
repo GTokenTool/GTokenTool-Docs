@@ -4,6 +4,8 @@ description: "Aide pour créer et retirer de la liquidité sur Orca, via l’int
 
 # Orca : ajouter / retirer de la liquidité
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca est l’un des principaux DEX de Solana. Vous pouvez ajouter de la liquidité sur l’interface officielle d’Orca, ou choisir **Orca** dans [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) de GTokenTool.
 
 ## Prérequis

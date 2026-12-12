@@ -1,5 +1,7 @@
 # Générer des portefeuilles Tron par lots
 
+**[Ouvrir l'outil](https://tron.gtokentool.com/wallet)** <!-- tool-cta -->
+
 L’outil de génération par lots de GTokenTool crée en une fois plusieurs adresses et clés privées Tron : indiquez la quantité, cliquez sur « Générer », les paires de clés sont créées localement dans le navigateur, et le tableau affiche adresses et clés privées, exportables en XLSX. Pratique pour préparer des portefeuilles secondaires avant un envoi par lots ou une collecte groupée.
 
 Le nombre de portefeuilles par génération n’est pas limité ; plus la quantité est élevée, plus la génération prend du temps. Un nouveau portefeuille démarre avec **0 TRX et 0 énergie** : il faut d’abord y transférer des TRX pour pouvoir émettre des transactions.

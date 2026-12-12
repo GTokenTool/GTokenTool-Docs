@@ -4,6 +4,8 @@ description: "Token à dividendes « trou noir » : une partie de la taxe de tra
 
 # Créer un token à dividendes « trou noir »
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Le token à dividendes « trou noir » prélève des frais sur les achats et les ventes : une partie est envoyée à l’adresse trou noir pour destruction, l’autre récompense les détenteurs qui transfèrent volontairement leurs tokens vers cette adresse. La devise des dividendes et la répartition des taux se choisissent au déploiement ; la devise des dividendes ne peut plus être modifiée ensuite.
 
 Les dividendes dépendent du volume réel de transactions et des destructions volontaires des utilisateurs : ils n’apparaissent pas par magie. Ce type de contrat a une logique complexe et un gas de transaction plus élevé ; il est déconseillé sur les chaînes où le gas coûte cher, comme Ethereum.

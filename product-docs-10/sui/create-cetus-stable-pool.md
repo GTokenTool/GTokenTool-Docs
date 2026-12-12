@@ -4,6 +4,8 @@ description: "Sui ağında Cetus likidite havuzu oluşturma: işlem çiftini, a�
 
 # Sui ağında Cetus havuzu oluşturma rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/LiquidityManagement/createPool)** <!-- tool-cta -->
+
 GTokenTool’un likidite oluşturma aracıyla Cetus üzerinde tokenınız için likidite havuzu açabilirsiniz: önce cüzdanı bağlayın, temel tokenı ve kotasyon tokenını seçin, açılış fiyatını ve havuza eklenecek miktarı girin, onayladıktan sonra cüzdanda imzalayarak havuzu oluşturup likiditeyi ekleyin.
 
 Platform hizmet ücreti **işlem başına 1 SUI**’dir; Cetus’un resmi havuz oluşturma ücreti ve ağ ücreti (gas) ayrıca ödenir.

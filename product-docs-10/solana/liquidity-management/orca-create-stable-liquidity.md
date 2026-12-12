@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında Orca seçin; hizmet ücr
 
 # Orca stabil havuz oluşturma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, üstten “**Orca**” platformunu seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **Orca** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: CreatePool sayfasında bu seçeneğin altındaki açıklama geçerlidir (havuz türüne göre zincir üstü maliyet farklıdır). **Orca** stabil havuz. Havuz açıldıktan sonra Orca arayüzünde görülebilir; toplayıcılar tarafından listelendiğinde işlemler yönlendirilebilir.
 
 ## Önkoşullar

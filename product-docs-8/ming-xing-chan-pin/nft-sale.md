@@ -4,6 +4,8 @@ description: "Déployez un contrat de vente NFT avec mint payant et jusqu’à 8
 
 # Vendre un NFT
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/nft/sale?chainId=56)** <!-- tool-cta -->
+
 La vente NFT déploie un contrat avec mint payant : les utilisateurs frappent des NFT au prix et dans la devise que vous fixez, et les parrains touchent une commission par niveau. Prix, devise de paiement, quantité maximale et limite par adresse se définissent à la création, puis restent ajustables dans la console.
 
 Si vous voulez seulement une collection que l’on peut frapper en continu, sans prix ni commission, utilisez [Minter un NFT](nft-minting.md).

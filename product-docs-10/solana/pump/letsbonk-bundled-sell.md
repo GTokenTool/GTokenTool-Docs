@@ -4,6 +4,8 @@ description: "LetsBonk tek tıkla satış rehberi; ürün sayfası çok cüzdanl
 
 # Letsbonk tek tıkla satış rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpSell)** <!-- tool-cta -->
+
 Bu araç LetsBonk’ta tek tıkla satış için kullanılır. [Çok cüzdanlı toplu satış](https://sol.gtokentool.com/zh-CN/pump/pumpSell) sayfasını açın; boş formun başlığı “Çok cüzdanlı toplu satış”. Adımların tamamı Pump tek tıkla satış rehberi ile aynıdır; bu sayfa özgün videoyu korur.
 
 ## Video rehberi

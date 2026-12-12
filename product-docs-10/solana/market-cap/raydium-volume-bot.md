@@ -4,6 +4,8 @@ description: "Raydium girişinden aynı piyasa değeri yönetimi aracına ulaş�
 
 # Raydium piyasa değeri botu rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/jupMarket?dex=0)** <!-- tool-cta -->
+
 Raydium girişi, aynı "Piyasa değeri yönetimi" aracını açar; yalnızca sol menü Raydium olur, sağ sütunda "Bu modül · Raydium özel alanı" görünür ve varsayılan DEX Raydium AMM’dir. Sayfa başlığı yine "Piyasa değeri yönetimi"dir; dört mod, cüzdan listesi ve çalışma günlüğü Jup girişiyle aynıdır. Token çiftleri, modlar ve ücretler hakkında tam açıklama için [Piyasa değeri yönetim botu rehberi](jup-volume-bot.md) sayfasına bakın.
 
 

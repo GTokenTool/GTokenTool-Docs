@@ -4,6 +4,8 @@ description: "Cüzdanınızda oluşturduğunuz token kilitlerini ve LP kilitleri
 
 # Kilit kayıtlarım: kilidi açma, süre uzatma ve ek kilitleme
 
+**[Aracı aç](https://www.gtokentool.com/tr/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Token kilitleri ve LP kilitleri oluşturulduktan sonra «Kilit kayıtlarım» sayfasına düşer. Burada cüzdana göre oluşturduğunuz tüm kayıtlar toplanır; kilit miktarı, kilidi açılmış miktar, kilit açılma zamanı ve durum doğrudan zincirdeki sözleşmeden okunur.
 
 ## Önkoşullar

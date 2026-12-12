@@ -4,6 +4,8 @@ description: "Envoyez les tokens LP à l’adresse de burn pour détruire défin
 
 # Brûler la liquidité sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/fluidity/burn)** <!-- tool-cta -->
+
 L’outil de burn de liquidité envoie les tokens LP STON.fi détenus par votre portefeuille à l’adresse de burn, les retirant définitivement de la circulation. Une fois détruits, plus personne ne peut racheter ces LP et la liquidité correspondante reste verrouillée dans le pool pour toujours : c’est une opération **irréversible**.
 
 Les frais de service sont de **2 TON par opération et par portefeuille**, gas on-chain en plus ; vous pouvez connecter un portefeuille ou importer une clé privée ou une phrase de récupération pour signer localement.

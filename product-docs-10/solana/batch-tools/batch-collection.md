@@ -4,6 +4,8 @@ description: "Solana toplu toplama: birden çok cüzdandaki SOL veya tokenları 
 
 # Solana toplu toplama rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/batchTool/gather)** <!-- tool-cta -->
+
 GTokenTool’un toplu toplama aracı, **birden çok cüzdandaki** SOL veya SPL tokenları **tek bir alıcı adreste** toplar. Toplanacak cüzdanları içe aktardıktan sonra “tümünü gönder / toplanacak miktar / bakiye bırak” yöntemlerinden birini seçip işlemi toplu çalıştırırsınız; böylece tek tek transfer yapmanız gerekmez.
 
 Platformun hizmet ücreti **0.0005 SOL / adres**’tir (gerçekten toplanan adres sayısına göre). Sayfadaki açıklamaya göre bir işlem yaklaşık **8** SOL cüzdanı veya yaklaşık **5** token cüzdanı paketleyebilir; geçerli olan, göndermeden önce sayfada gösterilen bilgidir.

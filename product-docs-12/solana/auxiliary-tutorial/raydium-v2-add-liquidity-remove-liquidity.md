@@ -4,6 +4,8 @@ description: "Aanvullende uitleg over liquiditeit toevoegen en verwijderen in de
 
 # Raydium V2: liquiditeit toevoegen en verwijderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/management)** <!-- tool-cta -->
+
 Dit artikel beschrijft in grote lijnen hoe je in de **officiële oude liquiditeitsinterface van Raydium** (meestal V2 / standaard AMM genoemd, afhankelijk van de OpenBook-markt) een pool toevoegt en leeghaalt. Gebruik je vooral GTokenTool, dan is de poolaanmaakpagina van het platform de betere route; kosten en stappen volgen de actuele site.
 
 ## Vereisten

@@ -4,6 +4,8 @@ hidden: true
 
 # 📤 Solana ऑटो सेल ट्यूटोरियल
 
+**[टूल खोलें](https://sol.gtokentool.com/hi/market/AutoSell)** <!-- tool-cta -->
+
 ## ज़रूरी तैयारी
 
 1. एक कंप्यूटर या एक मोबाइल

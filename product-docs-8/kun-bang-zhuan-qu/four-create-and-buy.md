@@ -4,6 +4,8 @@ description: "Créer un token sur Four.meme et réaliser le premier achat depuis
 
 # FOUR : créer un token et acheter en groupe
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/bundle)** <!-- tool-cta -->
+
 L’**Espace Four de GTokenTool** regroupe en un seul lot la « création d’un token Four.meme » et le « premier achat depuis plusieurs portefeuilles » : la transaction de création et les achats de chaque portefeuille visent le même bloc, ce qui réduit la fenêtre de front-running entre la création et le premier achat.
 
 Tout le processus **ne demande pas de connecter un portefeuille de navigateur** : le paiement et la création passent par les portefeuilles que vous importez ou générez dans la page, et les clés privées ne servent qu’à signer en local.

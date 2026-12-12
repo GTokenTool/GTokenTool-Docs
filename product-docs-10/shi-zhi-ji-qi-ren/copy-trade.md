@@ -4,6 +4,8 @@ description: "Copy trading: bir tokenın V2/V3 havuzlarını izler, beyaz liste,
 
 # Copy trading
 
+**[Aracı aç](https://www.gtokentool.com/tr/bot/follow?chainId=56)** <!-- tool-cta -->
+
 Copy trading tek bir KOL’ün hesabını değil, bir tokenın borsalardaki **tüm V2/V3 havuzlarını** izler (PancakeSwap, Uniswap ve bunların çeşitli ağlardaki kurulumları). Havuzda kurallara uyan bir alım satım gerçekleştiğinde burada da oranlı bir kopyası açılır. Tersi de mümkündür: başkası alırken siz satarsınız, başkası satarken siz alırsınız.
 
 Dört temel ayar var: beyaz liste «kimi takip edeceğinizi», tutar aralığı «hangi büyüklükteki emirlerin kopyalanacağını», oran «ne kadar kopyalanacağını», yön ise «alımı mı satımı mı takip edeceğinizi» belirler. Kural eşleştiğinde işlem doğrudan gönderilir, ikinci bir onay istenmez; bu yüzden varsayılanlar temkinlidir. Önce küçük tutarla doğrulayın, sonra artırın.

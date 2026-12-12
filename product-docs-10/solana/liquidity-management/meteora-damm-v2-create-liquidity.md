@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında Meteora DAMM V2 seçin; 
 
 # Meteora DAMM V2 likidite oluşturma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**DAMM V2**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **DAMM V2** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: yaklaşık **0.2 SOL** ayırmanız önerilir. Meteora **DAMM V2** (dinamik AMM). Pozisyonlar NFT gibi biçimlerde temsil edilebilir; kaldırma/yakma işlemlerinde D2 türünü seçin.
 
 ## Önkoşullar

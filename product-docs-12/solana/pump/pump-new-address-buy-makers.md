@@ -4,6 +4,8 @@ description: "Maak in bulk nieuwe adressen aan met een financieringswallet en la
 
 # Pump: kopen met nieuwe adressen (↑Makers)
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 “Kopen met nieuwe adressen” maakt in bulk nieuwe Solana-adressen aan; één financieringswallet voorziet elk adres van geld en laat het kopen. De aankopen gaan wallet voor wallet, na elkaar. Staat “Na aankoop terug naar de hoofdwallet” aan (de standaard), dan gaan de gekochte tokens automatisch terug naar de hoofdwallet: je verhoogt alleen de handelsactiviteit en het aantal aankopen door afzonderlijke adressen, niet het aantal houderadressen. Onderaan de pagina staan de kosten op **0.001 SOL**; de gids op dezelfde pagina noemt **0.001 SOL per nieuwe wallet** aan servicekosten.
 
 ## Vereisten

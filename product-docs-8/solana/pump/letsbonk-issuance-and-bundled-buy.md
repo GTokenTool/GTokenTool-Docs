@@ -4,6 +4,8 @@ description: "Lancement d’un token sur Letsbonk avec achat groupé (bundled bu
 
 # Lancement d’un token Letsbonk et achat groupé (bundled buy)
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/bundle)** <!-- tool-cta -->
+
 Cet outil sert à lancer un token sur Letsbonk avec un achat groupé (bundled buy). Il utilise le même formulaire que le guide Lancement d’un token PUMP et achat groupé (bundled buy) : ouvrez [Pump : lancement et achat](https://sol.gtokentool.com/zh-CN/pump/bundle). Le guide et la FAQ de la même page distinguent toutefois Letsbonk : le guide indique 16 adresses importées maximum pour Pump et **12** pour Letsbonk ; la FAQ indique **0.02** SOL par adresse pour Pump (**0.03** pour Letsbonk) et 0.001 pour VIP. La zone d’émission du formulaire affiche, elle, « 12 adresses maximum » à 0.02 SOL par adresse.
 
 ## Tutoriel vidéo

@@ -4,6 +4,8 @@ description: "Aanvullende uitleg over liquiditeit toevoegen en verwijderen in de
 
 # Raydium V3: liquiditeit toevoegen en verwijderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Met «Raydium V3» bedoelen community-documenten meestal de route van **standaardpools zonder eigen OpenBook-markt en met lagere kosten (CPMM enz.)**. De exacte knopteksten volgen de huidige UI van de Raydium-site; op GTokenTool komt dat overeen met de opties **CPMM** (en CLMM enz.) in CreatePool.
 
 ## Videotutorial

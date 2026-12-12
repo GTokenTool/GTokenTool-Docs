@@ -4,6 +4,8 @@ description: "Token maken op Sui in één klik: verbind je wallet, vul de parame
 
 # Token maken op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/Token/createToken)** <!-- tool-cta -->
+
 Met de Sui-tool van GTokenTool heb je geen code nodig: je verbindt je wallet, vult de naam en het symbool in, uploadt een logo en zet het token met één handtekening op de Sui-blockchain. Naam, symbool en decimalen worden in de on-chain metadata vastgelegd en kunnen na uitgifte niet meer worden gewijzigd; de totale voorraad bepaalt hoeveel er bij de eerste mint wordt aangemaakt.
 
 De servicekosten van het platform bedragen **10 SUI per transactie**; netwerkkosten (gas) komen daar bovenop.

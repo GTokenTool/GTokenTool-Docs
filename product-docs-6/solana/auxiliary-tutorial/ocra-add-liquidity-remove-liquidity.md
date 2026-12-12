@@ -4,6 +4,8 @@ description: Как создать и вывести ликвидность в �
 
 # Orca: добавить / вывести ликвидность
 
+**[Открыть инструмент](https://sol.gtokentool.com/ru/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca — одна из основных DEX на Solana. Пул можно создать в официальном интерфейсе Orca либо в [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) на GTokenTool, выбрав **Orca**.
 
 ## Что понадобится

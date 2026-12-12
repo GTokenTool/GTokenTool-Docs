@@ -1,5 +1,7 @@
 # Sözleşme vanity adresi oluşturma rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/tool/vanity?chainId=56)** <!-- tool-cta -->
+
 {% hint style="success" %}
 Sözleşme vanity adresi CREATE2 ile önceden hesaplanır: dağıtımdan önce salt taranır, önek veya soneki eşleşen adres bulunduktan sonra dağıtım yapılır. Adres oluşturulduğu anda sabitlenir, sonradan değiştirilemez ve sözleşme güvenliğini etkilemez.\
 Araç adresi: https://www.gtokentool.com/tool/vanity?chainId=56

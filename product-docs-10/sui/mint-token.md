@@ -4,6 +4,8 @@ description: "Sui ağında token basma: token yönetimi sayfasından mevcut bir 
 
 # Sui ağında token basma rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/Token/management)** <!-- tool-cta -->
+
 GTokenTool’un Sui token yönetimi sayfasında basım işlevi hazır gelir: **Token yönetimi** bölümünü açın, tokenı arayın veya seçin ve **Token bas** sekmesine geçin; ek basım için başka bir sayfaya gitmeniz gerekmez. Tek işlemde birden fazla adrese basım yapabilirsiniz; bu, ödül dağıtımı ve likidite takviyesi için idealdir.
 
 Platform hizmet ücreti **işlem başına 1 SUI**’dir (sayfada gösterilen tutar geçerlidir); ağ ücreti (gas) ayrıca ödenir.

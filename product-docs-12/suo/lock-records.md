@@ -4,6 +4,8 @@ description: "Bekijk de token- en LP-vergrendelingen die je wallet heeft aangema
 
 # Mijn lockrecords: ontgrendelen, verlengen en bijvergrendelen
 
+**[Tool openen](https://www.gtokentool.com/nl/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Zowel tokenvergrendelingen als LP-vergrendelingen komen na het aanmaken in «Mijn lockrecords». Daar staan al je records per wallet, en het vergrendelde aantal, het al ontgrendelde aantal, de ontgrendeltijd en de status worden rechtstreeks uit het contract op de blockchain gelezen.
 
 ## Vereisten

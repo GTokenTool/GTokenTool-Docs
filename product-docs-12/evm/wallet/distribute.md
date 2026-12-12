@@ -4,6 +4,8 @@ description: "Stuur startkapitaal in batches via meerdere tussenwallets met will
 
 # Anoniem overboeken
 
+**[Tool openen](https://www.gtokentool.com/nl/wallet/distribute?chainId=56)** <!-- tool-cta -->
+
 Anoniem overboeken stuurt startkapitaal van één gefinancierd adres naar een reeks nieuwe wallets, maar niet rechtstreeks van dat ene adres naar elke wallet. Het geld gaat via een aantal tussenadressen, met willekeurige bedragen en tijdsintervallen en per adres een eigen transactie, zodat niet meteen zichtbaar is dat alles bij elkaar hoort.
 
 Drie stappen: tussenwallets maken → geld sturen → voortgang volgen.

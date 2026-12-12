@@ -4,6 +4,8 @@ hidden: true
 
 # Automatisch verkopen op Solana
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/AutoSell)** <!-- tool-cta -->
+
 ## Vereisten
 
 1. Een computer of een telefoon

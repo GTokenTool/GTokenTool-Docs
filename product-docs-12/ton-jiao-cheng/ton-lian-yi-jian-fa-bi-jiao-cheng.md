@@ -4,6 +4,8 @@ description: "Het traject van token maken op TON in één klik"
 
 # Token maken op TON in één klik
 
+**[Tool openen](https://ton.gtokentool.com/create)** <!-- tool-cta -->
+
 **Token maken op TON in één klik** is een snelle tool voor projectteams en ontwikkelaars die zelf een token op TON willen zetten. De tool is **zonder code, met snelle bevestiging on-chain en veilig en compliant**, laat je de tokenparameters zelf instellen en deployt het contract in één klik.
 
 Op de TON-site van GTokenTool vul je de naam, afkorting, decimalen, initiële mint, beschrijving en het logo in, verbind je je wallet en onderteken je de deploy-transactie. Daarna staat je Jetton-token op TON — zonder één regel code.

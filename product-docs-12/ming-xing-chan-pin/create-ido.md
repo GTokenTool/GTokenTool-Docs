@@ -4,6 +4,8 @@ description: "Zet een IDO op: periode, limieten, wisselkoers en tot 8 niveaus ve
 
 # IDO aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/idov2?chainId=56)** <!-- tool-cta -->
+
 Een IDO is de manier waarop een project tokens publiek on-chain laat inschrijven: gebruikers wisselen een gekozen munt tegen een vaste koers om voor projecttokens, het opgehaalde geld komt direct op het ontvangstadres dat jij invult, en na een geslaagde inschrijving halen gebruikers hun tokens op de IDO-pagina op.
 
 Bij het aanmaken regel je de basis: periode, limieten, wisselkoers en verwijzingsbeloningen. Projectnaam, logo, banner, social links en de projecttoken vul je daarna aan in de console. Het platform rekent 2% kosten over het opgehaalde bedrag.

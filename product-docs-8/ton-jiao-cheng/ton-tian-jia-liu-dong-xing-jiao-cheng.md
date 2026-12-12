@@ -4,6 +4,8 @@ description: "Ajoutez de la liquidité à un pool STON.fi existant ; l’autre c
 
 # Ajouter de la liquidité sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/fluidity/add)** <!-- tool-cta -->
+
 L’outil d’ajout de liquidité sert à alimenter un pool STON.fi **déjà existant** : choisissez la paire, saisissez la quantité d’un côté, la page ajuste automatiquement l’autre côté selon le ratio actuel du pool, et vous recevez des LP après confirmation. Parfait pour renforcer une position après la création du pool.
 
 Les frais de service sont de **2 TON par opération et par portefeuille**, gas on-chain en plus ; vous pouvez connecter un portefeuille ou importer une clé privée ou une phrase de récupération pour signer localement.

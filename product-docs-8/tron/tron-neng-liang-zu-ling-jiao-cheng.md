@@ -1,5 +1,7 @@
 # Louer de l’énergie sur Tron
 
+**[Ouvrir l'outil](https://tron.gtokentool.com/energy)** <!-- tool-cta -->
+
 L’outil de location d’énergie de GTokenTool permet d’acheter de l’énergie Tron à l’heure : choisissez la quantité et la durée, payez avec votre portefeuille, et l’énergie est déléguée à l’adresse payeuse en **6 secondes** environ. Un transfert TRC-20 consomme environ 32,000 d’énergie : louer de l’énergie revient généralement moins cher que brûler des TRX.
 
 La location minimale est de **65,000** d’énergie par commande, jusqu’à **2,000,000,000** ; les durées disponibles sont 15 minutes, 1 heure, 3 heures et 1 jour. Le prix suit le marché, avec un plafond de **100 sun / unité d’énergie** : au-delà, la commande est bloquée.

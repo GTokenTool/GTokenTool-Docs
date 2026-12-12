@@ -4,6 +4,8 @@ description: "Financez une série de nouveaux portefeuilles depuis une adresse u
 
 # Transferts anonymes
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/wallet/distribute?chainId=56)** <!-- tool-cta -->
+
 Le transfert anonyme envoie des fonds de démarrage à une série de nouveaux portefeuilles depuis une adresse approvisionnée, mais sans que cette même adresse ne les alimente directement : l’argent passe par plusieurs adresses relais, avec des montants et des intervalles aléatoires, et chaque adresse reçoit sa propre transaction. L’objectif est de casser le lien visuel entre l’émetteur et un groupe d’adresses.
 
 Trois étapes : générer les relais, envoyer les fonds, suivre la progression.

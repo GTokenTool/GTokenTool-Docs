@@ -4,6 +4,8 @@ description: "Voer het contractadres van een bestaand token in, laat de gegevens
 
 # Solana-token klonen
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/cloneToken)** <!-- tool-cta -->
+
 De kloontool van GTokenTool leest de parameters van een bestaand Solana-token (naam, symbool, decimalen, totale supply, beschrijving, logo enz.) en vult die automatisch in het formulier in. Je past aan wat je wilt en maakt met één klik een nieuw token aan, zonder code en zonder het risico op typefouten bij het handmatig overtypen.
 
 Het gekloonde token is volledig nieuw en zelfstandig: het contractadres verschilt van het origineel en on-chain is er geen enkele band tussen beide. Handig voor projecten en ontwikkelaars die snel een vergelijkbaar token willen uitbrengen, of iets willen prototypen of testen.

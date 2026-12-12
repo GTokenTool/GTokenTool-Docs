@@ -4,6 +4,8 @@ description: "Token alım emirlerini kendi kurallarınıza göre izler; Telegram
 
 # Solana otomatik dondurma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/autoFreeze)** <!-- tool-cta -->
+
 Otomatik dondurma, seçtiğiniz Solana tokenini izler ve kurallara uyan pozisyon hesaplarını işleme alır; dilerseniz önce Telegram üzerinden uyarı gönderip siz onayladıktan sonra işlem yapılmasını sağlayabilirsiniz. Tek bir cüzdanın tüm token kuyruğunu izlemesini ya da cüzdanlarla tokenlerin sırayla eşleşmesini sağlayabilirsiniz. Başlattıktan sonra sayfayı açık tutun.
 
 ## Önkoşullar

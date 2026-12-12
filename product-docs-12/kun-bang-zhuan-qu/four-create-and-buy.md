@@ -4,6 +4,8 @@ description: "Maak op Four.meme een token aan en doe meteen de eerste aankoop va
 
 # FOUR: token maken met gebundelde aankoop
 
+**[Tool openen](https://www.gtokentool.com/nl/bundle)** <!-- tool-cta -->
+
 De **Four-zone van GTokenTool** bundelt «een Four.meme-token aanmaken» en «de eerste aankoop vanaf meerdere wallets» in één bundle: het aanmaken en de aankopen van de wallets vallen zo veel mogelijk in hetzelfde blok, waardoor er minder tijd is voor frontrunning tussen aanmaken en eerste aankoop.
 
 Je hebt voor dit proces **geen browserwallet nodig**: betalen en aanmaken gebeurt met de wallets die je op de pagina importeert of genereert, en de privésleutel wordt alleen lokaal gebruikt om te ondertekenen.
