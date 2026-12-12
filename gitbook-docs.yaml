@@ -104,6 +104,10 @@ site:
     - type: space
       key: space-17
       title: हिन्दी 🇮🇳
+      localizedTitle:
+        en: GTokenTool Hindi Docs
+        hi: GTokenTool हिन्दी दस्तावेज़
       path: hi
       content:
         directory: ./product-docs-13
+        language: hi
