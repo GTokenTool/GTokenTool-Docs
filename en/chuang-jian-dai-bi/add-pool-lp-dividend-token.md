@@ -4,6 +4,8 @@ description: "Add pool (LP dividend) token: the trading tax is paid to liquidity
 
 # Add pool (LP dividend token)
 
+**[Open the tool](https://www.gtokentool.com/en/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 An add pool (LP dividend) token pays part of the buy and sell fee to actual liquidity providers, weighted by LP: addresses that added liquidity to the pool and hold LP tokens get a share. It fits projects that want a deeper pool, lower slippage, and rewards for long-term market making.
 
 Dividends go to LPs only, so liquidity has to exist first. The **minimum add-pool amount** on the page rejects add-liquidity transactions below the threshold.

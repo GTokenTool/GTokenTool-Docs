@@ -4,6 +4,8 @@ description: 部署 ERC-721 NFT 集合：设置名称、简称、描述、数量
 
 # 创建 NFT
 
+**[打开工具](https://www.gtokentool.com/nft?chainId=56)** <!-- tool-cta -->
+
 创建 NFT 是在链上部署一个 ERC-721 集合。集合创建后可以持续向任意地址铸造，名称、简称、描述和封面之后都能在控制台修改。
 
 这个页面只负责创建集合，不带付费发售和邀请返利。想做付费铸造，请看 [NFT 发售](nft-sale.md)。

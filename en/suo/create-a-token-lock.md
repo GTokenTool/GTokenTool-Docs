@@ -4,6 +4,8 @@ description: Lock ERC-20 tokens until a date you set, then unlock them to get th
 
 # Create a token lock
 
+**[Open the tool](https://www.gtokentool.com/en/lockrecords?chainId=56)** <!-- tool-cta -->
+
 A token lock moves a set number of tokens into a lock contract that nobody can withdraw from before the unlock time. Teams use it for allocations, community treasuries, investor allotments, and anything else that needs a public commitment.
 
 Every lock is written on-chain, so your community can check it in a block explorer. Once the unlock time passes, go to [My lock records](https://www.gtokentool.com/lockrecords?chainId=56) and click `Unlock` to get the tokens back.

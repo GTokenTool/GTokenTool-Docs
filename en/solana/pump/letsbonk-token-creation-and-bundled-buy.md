@@ -4,6 +4,8 @@ description: Launch a token on LetsBonk with a bundled buy, keeping the original
 
 # Letsbonk token creation and bundled buy
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/bundle)** <!-- tool-cta -->
+
 This tool creates a token on LetsBonk and buys it in a bundle. It uses the same form as the PUMP token creation and bundled buy guide, so open [Pump launch and buy](https://sol.gtokentool.com/en/pump/bundle). The on-page guide and FAQ still treat LetsBonk separately: the guide's cap says Pump allows up to 16 imported addresses and LetsBonk **12**; the FAQ lists Pump at **0.02** SOL per address (LetsBonk **0.03**), with VIP at 0.001. The form's issue section says up to 12 addresses at 0.02 SOL each.
 
 ## Video tutorial

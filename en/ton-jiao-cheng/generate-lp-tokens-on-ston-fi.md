@@ -4,6 +4,8 @@ description: Full steps for adding liquidity to a TON token on STON.fi and minti
 
 # Generate LP tokens on STON.fi
 
+**[Open the tool](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 STON.fi is one of the main AMM decentralized exchanges on TON, and it supports creating pools, adding liquidity and removing liquidity with TON and any Jetton. Adding liquidity gives you LP tokens that represent your share of the pool, and the fees the pool earns show up in the LP token's value.
 
 This guide follows the flow in order: connect a wallet, choose the token, enter the amounts, confirm. That is everything needed to add liquidity and mint LP tokens on STON.fi.

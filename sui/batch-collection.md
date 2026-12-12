@@ -4,6 +4,8 @@ description: Sui 链批量归集：多个钱包的资产归集到一个地址。
 
 # Sui链批量归集教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne)** <!-- tool-cta -->
+
 GTokenTool 批量分发的「多转一」模式用于把**多个钱包**里的资产归集到**一个目标地址**。导入源钱包私钥、填写归集接收地址即可批量执行，适合收回分散在各钱包中的 SUI 或代币。
 
 平台服务费为 **0.1 SUI / 源钱包**，网络 Gas 另付。每个源钱包至少需要 0.102 SUI（0.1 服务费 + 0.002 Gas 预留），低于该余额的钱包会被跳过。

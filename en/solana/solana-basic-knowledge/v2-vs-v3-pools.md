@@ -4,6 +4,8 @@ description: Understanding V2 standard pools and V3 concentrated liquidity in th
 
 # What's the difference between V2 and V3 pools?
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 When the community says V2 or V3, it is usually borrowing Uniswap's naming:
 
 * **V2 style:** full-range constant product. Adding liquidity is simple, and both tokens go in proportionally.

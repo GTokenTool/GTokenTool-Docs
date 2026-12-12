@@ -4,6 +4,8 @@ description: 在OKLink浏览器为X Layer代币开源
 
 # X Layer代币开源验证教程
 
+**[打开工具](https://www.gtokentool.com/managetokens?chainId=196)** <!-- tool-cta -->
+
 很多人在GTokenTool创建了代币后不知道怎么开源，今天这个教程，就是教大家为X Layer（OK链）代币进行开源验证。
 
 ## **什么是开源？** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

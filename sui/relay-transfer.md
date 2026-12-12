@@ -4,6 +4,8 @@ description: Sui 链中转转账：多级新钱包中转，隐藏链上资金路
 
 # Sui链中转转账教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay)** <!-- tool-cta -->
+
 GTokenTool 批量分发的「中转转账」模式通过**多级新钱包中转**，把 SUI 从来源钱包逐级转到最终接收地址，避免最终地址与来源地址直接关联。中转仅支持 SUI，中转次数可设为 1–500 跳。
 
 服务费按中转地址与跳数计算（页面示例：每 100 个中转地址约 10 SUI），每跳还需预留网络 Gas；到账金额会低于输入金额，以页面预估为准。

@@ -4,6 +4,8 @@ description: "Batch sweep on Sui: sweep assets from many wallets into a single a
 
 # Batch sweep on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToOne)** <!-- tool-cta -->
+
 The many-to-one mode in GTokenTool's batch tools sweeps assets from **many wallets** into **one destination address**. Import the source wallet private keys, enter the destination, and run it: the quick way to pull back SUI or tokens that are spread across wallets.
 
 The platform fee is **0.1 SUI per source wallet**, and network gas is extra. Every source wallet needs at least 0.102 SUI (0.1 service fee + 0.002 gas buffer); wallets below that balance are skipped.

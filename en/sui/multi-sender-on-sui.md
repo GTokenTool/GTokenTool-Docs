@@ -4,6 +4,8 @@ description: "Multi-sender on Sui: pair sending wallets and recipient addresses 
 
 # Multi-sender on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/batchTool/batchTransfer/manyToMany)** <!-- tool-cta -->
+
 The multi-sender mode in GTokenTool's batch tools pairs **any number of sending wallets with any number of recipient addresses**. Send the same amount to everyone, set a custom amount per recipient, or have each sending wallet send its full available balance. It fits a project team running several batches of wallets and addresses at once.
 
 The platform fee is shown on the page, and network gas is extra.

@@ -4,6 +4,8 @@ description: Full steps for getting testnet TON
 
 # Get testnet TON
 
+**[Open the tool](https://ton.gtokentool.com/create?testnet)** <!-- tool-cta -->
+
 Testnet TON is only for testing token creation, batch transfers and other operations on the TON testnet, and has no real value. The Telegram faucet bot hands out 5 testnet TON per request. Here is how to claim it and confirm it arrives.
 
 ## Before you start

@@ -4,6 +4,8 @@ description: Read owner() on-chain, then hand contract ownership to a new addres
 
 # Ownership tool: transfer or renounce contract ownership
 
+**[Open the tool](https://www.gtokentool.com/en/tool/ownership?chainId=56)** <!-- tool-cta -->
+
 The ownership tool reads the contract's `owner()` first, so the current owner is right in front of you before you decide who gets it or whether to give it up entirely. After you renounce, settings like fee changes, minting more and the blocklist stop working for everyone, including you. Both writes are simulated once before you sign.
 
 ## Before you start

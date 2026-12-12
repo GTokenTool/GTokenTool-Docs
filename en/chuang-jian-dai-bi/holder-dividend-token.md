@@ -4,6 +4,8 @@ description: "Holder dividend token: the trading tax is swapped into the dividen
 
 # Holder dividend token
 
+**[Open the tool](https://www.gtokentool.com/en/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 A holder dividend token swaps part of the buy and sell fee into a dividend token you choose, then pays it out to holders who meet the minimum holding, weighted by how much they hold. The more you hold and the longer you hold it, the bigger your share.
 
 Dividends come from real trades, so volume decides how much gets paid out. The contract is more complex than a standard token and gas per trade is higher.

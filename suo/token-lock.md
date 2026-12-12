@@ -4,6 +4,8 @@ description: 把 ERC-20 代币锁定到指定时间，到期解锁取回；支�
 
 # 创建代币锁
 
+**[打开工具](https://www.gtokentool.com/lockrecords?chainId=56)** <!-- tool-cta -->
+
 代币锁是把指定数量的代币放进锁仓合约，在解锁时间之前任何人都不能提前取出。常用于团队份额、社区金库、投资者额度等需要公开承诺的场景。
 
 锁定记录会写在链上，社区可以在区块浏览器上核对。到期后回到 [我的锁定记录](https://www.gtokentool.com/lockrecords?chainId=56) 解锁即可取回。

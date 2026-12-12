@@ -4,6 +4,8 @@ description: View token info and transfer tokens, plus mint more, burn, update m
 
 # Manage a TON token (view, transfer, mint more, burn, renounce ownership)
 
+**[Open the tool](https://ton.gtokentool.com/management)** <!-- tool-cta -->
+
 The token management page lists the Jettons your wallet holds or manages. Open a token to see its balance, total supply, admin and metadata. The token detail page also handles transfers, minting more, burning, updating metadata and renouncing ownership; minting more and renouncing ownership each cost a 2 TON platform service fee, with gas on top.
 
 ## Before you start

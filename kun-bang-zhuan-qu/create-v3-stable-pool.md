@@ -4,6 +4,8 @@ description: 用单币在 PancakeSwap V3 建稳定币交易对池子：选底池
 
 # 创建 V3 稳定池
 
+**[打开工具](https://www.gtokentool.com/stableSwap?chainId=56)** <!-- tool-cta -->
+
 GTokenTool 的 V3 稳定池只存入项目代币，按你填的价格把流动性放到「项目币 × 稳定币」的一侧窄区间里。适配 PancakeSwap V3，费率档固定 0.01%，适合稳定币、同质化代币等价格波动较小的资产。
 
 稳定池只支持**标准代币**；带税收或其他机制的代币请走 V2 加池。

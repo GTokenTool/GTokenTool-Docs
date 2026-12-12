@@ -4,6 +4,8 @@ description: Paste an existing token's contract address, let the tool read its d
 
 # How to clone a Solana token
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/cloneToken)** <!-- tool-cta -->
+
 GTokenTool's token clone tool reads the parameters of an existing Solana token (name, ticker, decimals, total supply, description, Logo and so on) and fills them into the creation form. Edit whatever you need, then create the new token, with no code and no re-entering every field by hand, which is where typos creep in.
 
 The clone is a brand-new, independent token with a different contract address; the two have no on-chain link. It suits projects and developers who need to ship a similar token quickly, or who want a prototype or test token.

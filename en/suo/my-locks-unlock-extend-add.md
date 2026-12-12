@@ -4,6 +4,8 @@ description: See the token locks and LP locks a wallet has created, then unlock 
 
 # My lock records: unlock, extend and add more
 
+**[Open the tool](https://www.gtokentool.com/en/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Token locks and LP locks both land in "My lock records". It groups every record you have created by wallet, and the locked amount, unlocked amount, unlock time, and status are all read straight from the on-chain contract.
 
 ## Before you start

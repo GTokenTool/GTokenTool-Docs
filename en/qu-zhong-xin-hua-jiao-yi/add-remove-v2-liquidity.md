@@ -4,6 +4,8 @@ description: Add or remove V2 liquidity for your token with GTokenTool; if the p
 
 # Add / remove V2 liquidity
 
+**[Open the tool](https://www.gtokentool.com/en/addliquidity?chainId=56)** <!-- tool-cta -->
+
 GTokenTool's V2 liquidity tool puts pool creation and removal on one page: enter your token address and it loads the quote token and router, then you fill in both amounts and add liquidity. You can also pull the LP from the same page later. If the pool doesn't exist yet, adding liquidity creates the pair at the ratio you deposit.
 
 ## Video tutorial

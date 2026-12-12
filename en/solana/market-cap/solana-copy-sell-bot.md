@@ -4,6 +4,8 @@ description: Watch buy orders on the tokens you pick and sell automatically when
 
 # Solana copy-sell bot tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/market/followUpSell)** <!-- tool-cta -->
+
 The copy-sell bot watches buy orders on the Solana tokens you choose and sells according to your sell rules. You can have one wallet watch every selected token, or map wallets to tokens one by one in order. Keep the page open after you start.
 
 ## Before you start

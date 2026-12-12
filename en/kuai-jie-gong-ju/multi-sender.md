@@ -4,6 +4,8 @@ description: An EVM batch transfer tool where each sending wallet has its own re
 
 # Multi-sender
 
+**[Open the tool](https://www.gtokentool.com/en/sendertoken/many-to?chainId=56-many?chainId=56)** <!-- tool-cta -->
+
 Multi-sender doesn't send from one wallet to a whole list. Sending wallet 1 goes to address 1, sending wallet 2 to address 2, and so on, paired by row. Each pair is signed and sent by its own source wallet, and you can use one amount for every pair or set the amount and pacing pair by pair. It's built for spreading the balances in a set of wallets out across a list.
 
 ## Before you start

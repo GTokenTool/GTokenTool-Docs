@@ -4,6 +4,8 @@ description: Buy tokens straight into the wallet addresses you enter, so they ne
 
 # Targeted buy tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/airdropSection/buyToDesignatedAddress)** <!-- tool-cta -->
+
 Targeted buy purchases the token straight into the wallet addresses you enter, one per line, so the tokens never land in the funding wallet first. You can pay with SOL, USDC, or USDT, and choose the venue yourself. Each buy carries a 0.001 SOL service fee, written into that buy transaction. The run tries every address in the list once, then stops.
 
 ## Before you start

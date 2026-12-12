@@ -1,5 +1,7 @@
 # Rent energy on TRON
 
+**[Open the tool](https://tron.gtokentool.com/energy)** <!-- tool-cta -->
+
 GTokenTool's energy rental tool buys TRON energy by the hour: pick an amount and a duration, pay from your wallet, and the energy is delegated to the paying address in about **6 seconds**. A TRC-20 transfer uses roughly 32,000 energy, and renting energy usually costs less than burning TRX for it.
 
 A single order starts at **65,000** energy and goes up to **2,000,000,000**. Durations are 15 minutes, 1 hour, 3 hours, and 1 day. Pricing follows the market, capped at **100 sun / energy**; when the market goes above the cap, the order stops.

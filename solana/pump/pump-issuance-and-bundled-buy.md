@@ -4,6 +4,8 @@ description: 在 Pump.fun 创建代币，并把创建钱包首买与导入钱包
 
 # PUMP发币和捆绑买入教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/bundle)** <!-- tool-cta -->
+
 打开「Pump 开盘并买入」后，你可以填写代币信息并上传 Logo，在创建 pump.fun 代币的同一笔 Jito Bundle 里完成创建钱包的首笔买入，以及（可选）多个导入钱包的买入。整捆交易原子执行：全部成功或全部失败。未连接钱包时，页面底部操作按钮显示为 **Connect**；连接后才会出现「立即创建」和贿赂小费档位。
 
 ## 视频教程

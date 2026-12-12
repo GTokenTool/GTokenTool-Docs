@@ -4,6 +4,8 @@ description: 无需编写代码，在 Solana 上一键创建 SPL 代币，支持
 
 # Solana一键发币教程（可生成靓号）
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool 的一键发币工具把 SPL 代币的创建过程做成了可视化表单：填写名称、简称、精度、供应量并上传 Logo，确认后即可在 Solana 上发行代币，不需要编写代码。工具还支持生成“靓号”合约地址，并可在创建时选择是否放弃更新、冻结、增发权限。
 
 本篇介绍标准 SPL 代币。如需带转账手续费的代币，请看 [Solana SPL Token 2022手续费代币创建教程](token-2022-creation.md)。

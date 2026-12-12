@@ -4,6 +4,8 @@ description: Creating and withdrawing DLMM / DAMM liquidity on Meteora's own app
 
 # Meteora Swap: create and remove a pool
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Meteora provides liquidity infrastructure on Solana, including dynamic pools and DLMM. Once your pool exists, aggregators such as Jupiter may route trades through your token; whether they show it depends on Jupiter's rules and on the quality of the pool.
 
 ## Before you start

@@ -4,6 +4,8 @@ description: TON 领取测试币完整步骤
 
 # TON领取测试币教程
 
+**[打开工具](https://ton.gtokentool.com/create?testnet)** <!-- tool-cta -->
+
 测试网 TON 只用于在 TON 测试网测试发币、批量发送等操作，没有实际价值。通过 Telegram 的测试币机器人，每次可以领取 5 个测试网 TON。下面说明领取和确认到账的步骤。
 
 ## 准备事项

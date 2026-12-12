@@ -4,6 +4,8 @@ description: Creating and removing liquidity on Orca's own app or in GTokenTool.
 
 # Orca: create and remove liquidity (create a pool)
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca is one of the main DEXs on Solana. You can add liquidity in Orca's own interface, or choose **Orca** in GTokenTool [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool).
 
 ## Before you start

@@ -4,6 +4,8 @@ description: 本地生成带自定义前缀或后缀的 Solana 靓号钱包地�
 
 # Solana靓号钱包生成教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao)** <!-- tool-cta -->
+
 GTokenTool 的**靓号地址生成**工具在本地碰撞生成带指定前缀和/或后缀的 Solana 地址。可设置是否区分大小写与线程数，适合品牌收款地址或高辨识度展示地址。
 
 平台服务费为**无**。字符集为 Base58（共 58 个字符），**不含** `0`、`O`、`I`、`l`。

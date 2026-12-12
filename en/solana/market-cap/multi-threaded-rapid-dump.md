@@ -4,6 +4,8 @@ description: The dump mode on the Volume page, and multi-threading in advanced s
 
 # Multi-threaded rapid dump tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/market/jupMarket)** <!-- tool-cta -->
+
 Dump is a mode on the **Volume** page, and multi-threading is an option inside that mode's **Advanced settings**. They are not separate tools. For picking the token pair, importing wallets, and reading the log, see [Volume bot tutorial](jup-volume-bot.md). You can also start from the [Raydium entry](raydium-volume-bot.md) and then select dump.
 
 ## Before you start

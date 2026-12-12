@@ -4,6 +4,8 @@ description: Sui 链燃烧代币：在管理代币页销毁持有的代币。
 
 # Sui链燃烧代币教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/Token/management)** <!-- tool-cta -->
+
 GTokenTool 的 Sui 代币管理页内置燃烧功能：打开「管理代币」，搜索或选择代币后，切换到「燃烧代币」标签即可销毁钱包里的代币份额，不需要再进入其他页面。销毁会永久减少总供应量，过程完全上链。
 
 平台服务费为 **1 SUI / 笔**，网络 Gas 另付。

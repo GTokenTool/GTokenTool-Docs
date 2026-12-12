@@ -4,6 +4,8 @@ description: "Deploy an NFT sale contract with paid minting and up to 8 referral
 
 # NFT sale
 
+**[Open the tool](https://www.gtokentool.com/en/nft/sale?chainId=56)** <!-- tool-cta -->
+
 An NFT sale deploys an on-chain contract with paid minting: users mint at the price and in the payment currency you set, and referrers earn payouts by level. Price, payment currency, max supply, and the per-address limit are all set at creation and stay adjustable in the console.
 
 If you just want a collection you can keep minting from, with no price or referral payouts, use [Create an NFT](mint-an-nft.md).

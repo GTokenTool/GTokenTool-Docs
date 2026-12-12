@@ -4,6 +4,8 @@ description: 先在 Four.meme 等可公开访问的地方上传 Logo，拿到 st
 
 # FOURMEME 上传 Logo 教程
 
+**[打开工具](https://www.gtokentool.com/bundle)** <!-- tool-cta -->
+
 GTokenTool 的 Four 专区不保存图片。Logo 需要先在 Four.meme（或其它可公开访问的图床）上传，拿到 `https://static.four.meme/...` 这类图片链接，再把链接填到 Four 专区的 Logo URL。
 
 ## 准备事项

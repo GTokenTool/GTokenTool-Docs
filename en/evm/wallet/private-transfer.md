@@ -4,6 +4,8 @@ description: Send starting funds in batches through several relay wallets with r
 
 # Private transfer
 
+**[Open the tool](https://www.gtokentool.com/en/wallet/distribute?chainId=56)** <!-- tool-cta -->
+
 Private transfer sends starting funds from one funded address to a batch of new wallets, but not directly. The money passes through a number of relay addresses, with amounts and intervals randomized and a separate transaction for every address, so it no longer looks like one transfer fanning out to a pile of wallets.
 
 Three steps: generate relay wallets, send the funds, then watch the progress.

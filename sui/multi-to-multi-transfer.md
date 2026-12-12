@@ -4,6 +4,8 @@ description: Sui 链多对多转账：发送钱包与接收地址自由组合。
 
 # Sui链多对多转账教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany)** <!-- tool-cta -->
+
 GTokenTool 批量分发的「多对多转账」模式支持**多个发送钱包与多个接收地址自由组合**，可统一金额、按接收地址自定义金额，或让每个发送钱包转出全部可用余额。适合一个项目方同时管理多批钱包与地址的批量分发。
 
 平台服务费以页面显示为准，网络 Gas 另付。

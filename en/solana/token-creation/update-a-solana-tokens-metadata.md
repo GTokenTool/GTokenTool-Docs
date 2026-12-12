@@ -4,6 +4,8 @@ description: Change a token's name, symbol, logo, description, and social links,
 
 # Update a Solana token's metadata
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/management/actions/update)** <!-- tool-cta -->
+
 This tutorial shows how to change the on-chain display information (metadata) of a token you've issued: name, symbol, logo, description, website, and social links. Common reasons are a rebrand, a new logo, or fixing something entered wrong at creation.
 
 Whether you can change it depends on the update authority: only tokens created without revoking the update authority, and where the connected wallet holds that authority, can be updated. Once the authority is revoked, the info is locked.

@@ -4,6 +4,8 @@ description: "Create a staking pool: set the daily reward, duration, lock-up, an
 
 # Create a staking pool
 
+**[Open the tool](https://www.gtokentool.com/en/mining?chainId=56)** <!-- tool-cta -->
+
 Staking means putting tokens into a pool and earning another token over time. The more users stake and the longer they leave it, the more they earn. Rewards accrue by the second, can be claimed at any time, and the staked tokens come back on unstake.
 
 The GTokenTool staking tool deploys a pool in one go: set the start time, duration, daily reward, and lock-up. Users then stake, unstake, and claim on the pool page, while the project can add details and change the lock-up on the management page.

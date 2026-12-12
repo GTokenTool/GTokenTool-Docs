@@ -4,6 +4,8 @@ description: "Create a Raydium AMM V4 pool in one flow: the OpenBook market is b
 
 # Create Raydium AMM liquidity (create a pool)
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **AMM V4**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **AMM V4** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: on mainnet, plan for roughly **0.80 SOL** in total beyond the quote liquidity you deposit (the automatic market creation included); on testnet it can reach about **1.65 SOL**, because Raydium charges more to create a pool. Raydium **AMM V4** is what the docs also call AMM V2/V4 or the standard pool; it is the same class of standard AMM.
 
 ## Video tutorial

@@ -1,5 +1,7 @@
 # Create a token on TRON
 
+**[Open the tool](https://tron.gtokentool.com/createToken)** <!-- tool-cta -->
+
 GTokenTool's TRON token tool issues standard TRC-20 or tax TRC-20 tokens on TRON: fill in the name, symbol, decimals, total supply, and admin address, then sign the deployment with your wallet. No code needed.
 
 The platform fee is a flat **500 TRX**. The energy the deployment needs is rented at market price the moment you click create, so there is nothing to stake up front: a standard token needs about **720,000** energy and a tax token about **950,000**, and the page shows the estimated total at the live rate.

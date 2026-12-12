@@ -4,6 +4,8 @@ description: 免费导出 Solana 代币的持币地址和持仓数据，可按�
 
 # Solana代币快照教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/Snapshot)** <!-- tool-cta -->
+
 GTokenTool 的代币快照工具会读取某个代币在当前时间点的持仓分布，按你设置的条件筛选持币地址，并导出为 xlsx 文件。工具免费使用，不需要连接钱包。
 
 快照常用于空投分发、确定投票权或奖励名单，也可以用来查看持币集中度、识别大户。

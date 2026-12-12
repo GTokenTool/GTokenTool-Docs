@@ -4,6 +4,8 @@ description: "Run a fixed-price launch with transfer-to-mint, open to every wall
 
 # Create a launch (runes / inscriptions)
 
+**[Open the tool](https://www.gtokentool.com/en/createInscription?chainId=56)** <!-- tool-cta -->
+
 A launch (also called runes or inscriptions) is a transfer-to-mint way of issuing a token: the user sends native coin to a contract address and the contract immediately sends tokens back to that address at unit price × number of portions. No approval, no second transaction.
 
 The GTokenTool launch tool puts that into a single form: enter the token address, unit price, tokens per portion, and receiving address, then deploy. Two participation modes are supported, **standard launch** and **Binance AI only**, plus optional caps on total portions and per-address portions.

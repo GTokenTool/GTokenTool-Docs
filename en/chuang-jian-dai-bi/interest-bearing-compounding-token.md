@@ -4,6 +4,8 @@ description: "Interest-bearing (compounding) token: balances compound at a daily
 
 # Interest-bearing (compounding) token
 
+**[Open the tool](https://www.gtokentool.com/en/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 An interest-bearing (compounding) token grows every balance at a daily rate for a set period: balances rise over time, then stop at their final value when the period ends and do not fall back to the principal.
 
 It suits projects with a clear long-term holding incentive. You can set the compounding parameters at deployment, or leave them off and add them later in the token console; once compounding starts the parameters lock.

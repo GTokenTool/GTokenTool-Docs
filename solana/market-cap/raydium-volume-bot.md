@@ -4,6 +4,8 @@ description: 从 Raydium 入口进入同一套市值管理工具，默认 DEX �
 
 # Raydium市值管理机器人教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/jupMarket?dex=0)** <!-- tool-cta -->
+
 Raydium 入口打开的是同一套「市值管理」工具，只是左侧导航为 Raydium，右侧栏为「本模块 · Raydium 专区」，默认 DEX 为 Raydium AMM。页面标题仍是「市值管理」，四种模式、钱包列表和运行日志与 Jup 入口相同。完整的代币对、模式和费用说明，见 [市值管理机器人教程](jup-volume-bot.md)。
 
 

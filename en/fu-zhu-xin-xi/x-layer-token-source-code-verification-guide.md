@@ -4,6 +4,8 @@ description: Verify an X Layer token on the OKLink explorer
 
 # X Layer token source-code verification guide
 
+**[Open the tool](https://www.gtokentool.com/en/managetokens?chainId=196)** <!-- tool-cta -->
+
 Plenty of people create a token on GTokenTool and have no idea how to open-source it. This guide walks you through source-code verification for an X Layer (OKX chain) token.
 
 ## **What does open-source mean?** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

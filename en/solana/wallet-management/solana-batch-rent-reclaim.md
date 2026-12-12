@@ -4,6 +4,8 @@ description: Close accounts and reclaim rent in bulk in the Batch import wallets
 
 # Solana batch rent reclaim
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 Batch rent reclaim is the **same tool** as current-wallet rent reclaim, on a different tab. The batch entry point redirects to:
 
 [https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/en/walletManagement/rentRecovery?mode=batch)

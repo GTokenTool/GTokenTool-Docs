@@ -4,6 +4,8 @@ description: "Create an NFT on Solana: choose NFT mode, upload the image, enter 
 
 # Create a Solana NFT
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool's NFT creation feature mints an NFT (non-fungible token) on Solana: upload an image, enter the name, symbol, and description, and confirm to generate a unique on-chain collectible. The tool follows the official Metaplex standard, so you don't need to know the protocol details or write code.
 
 It works for artists releasing work, projects issuing NFT tickets or membership cards, and anyone minting their own on-chain keepsake. For the screen-by-screen version, see [How to create an NFT on Solana](how-to-create-an-nft-on-solana.md).

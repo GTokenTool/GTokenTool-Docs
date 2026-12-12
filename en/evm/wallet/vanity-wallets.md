@@ -4,6 +4,8 @@ description: Scan private keys in your browser to get an ordinary EVM wallet wit
 
 # Vanity wallets
 
+**[Open the tool](https://www.gtokentool.com/en/wallet/vanity?chainId=56)** <!-- tool-cta -->
+
 The vanity wallet tool keeps generating private keys, deriving addresses, and comparing them, and stops as soon as an address matches your prefix or suffix (a trailing 8888 is the most popular). The result is an ordinary EVM wallet with no extra permissions that imports straight into MetaMask.
 
 ## Before you start

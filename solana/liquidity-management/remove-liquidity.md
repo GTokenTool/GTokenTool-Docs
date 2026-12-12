@@ -4,6 +4,8 @@ description: 从 Raydium / PumpSwap / Meteora 等直连池撤出流动性，服�
 
 # Solana移除流动性教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/remove)** <!-- tool-cta -->
+
 GTokenTool 的**移除流动性**工具按「代币合约 + 报价代币 + 池类型」查找你的直连仓位，签名后把对应 SOL 与代币撤回钱包。
 
 平台服务费为 **0.005 SOL / 次**（页面：`费用 0.005 SOL`）。网络费另付。

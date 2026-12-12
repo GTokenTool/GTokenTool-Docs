@@ -4,6 +4,8 @@ description: Close the token accounts in your wallet and reclaim their rent; the
 
 # Solana reclaim rent
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/rentRecovery)** <!-- tool-cta -->
+
 On Solana, every token account locks about **0.00204 SOL** of rent. GTokenTool's **rent reclaim** tool scans for token accounts that are empty or no longer needed, closes them, and returns the rent to your wallet. Token-2022 is supported. The page has two modes, **Current wallet** and **Batch import wallets**; for the batch workflow see [batch rent reclaim](solana-batch-rent-reclaim.md).
 
 The service fee is **5%** of what you reclaim, about **0.0001 SOL** per account. Your wallet balance has to be above **0.001 SOL** to reclaim (that covers the network fee).

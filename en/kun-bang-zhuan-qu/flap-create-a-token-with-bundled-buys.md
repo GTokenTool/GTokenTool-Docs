@@ -4,6 +4,8 @@ description: Create a Flap token and make the first buys from several wallets in
 
 # Create a Flap token with bundled buys
 
+**[Open the tool](https://www.gtokentool.com/en/flap)** <!-- tool-cta -->
+
 **GTokenTool's Flap bonding curve** bundles Flap token creation with bonding-curve buys from several wallets, so both land in the same block whenever possible. There are two launch modes:
 
 * **Bonding curve only**: creation and the bonding-curve buys happen in the same block, and the token never moves to the external market.

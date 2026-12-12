@@ -4,6 +4,8 @@ description: 在 Meteora 官方界面或 GTokenTool 创建 DLMM / DAMM 流动性
 
 # Meteora swap加池子/撤池子教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Meteora 提供 Solana 上的流动性基础设施（含动态池、DLMM 等）。创建池后，代币有机会被 Jupiter 等聚合器路由（是否展示取决于 Jupiter 规则与池子质量）。
 
 ## 准备事项

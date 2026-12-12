@@ -4,6 +4,8 @@ description: Sell from one wallet and buy from several others in the same Jito b
 
 # Pump sell and bundled buy
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpSellAndBuy)** <!-- tool-cta -->
+
 **Sell and rebuy** sells a token from one wallet and buys it through several other wallets in the same Jito bundle, so the sell and the buys land in the same block. Each buying wallet uses its own funds and amount. The page shows a fee of **0.005 SOL**; the form's fee note says the service fee is **0.005 SOL** for each selected buying wallet (0.001 SOL for members) and is paid in one go by the **selling wallet**, and the bribe tip is charged once per round, also paid by the selling wallet. The empty form has no DEX dropdown.
 
 ## Before you start

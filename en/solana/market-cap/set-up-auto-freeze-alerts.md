@@ -4,6 +4,8 @@ description: Send auto-freeze alerts to a Telegram group.
 
 # Set up auto-freeze alerts
 
+**[Open the tool](https://sol.gtokentool.com/en/market/autoFreeze)** <!-- tool-cta -->
+
 Auto-freeze can post what it catches to a Telegram group you choose, so you can confirm before acting on it, and it can run alongside auto-freeze itself. To use this, first get the group ID, add the alert bot to the group, then go back to the auto-freeze page, turn on notifications, and enter the group ID.
 
 ## Before you start

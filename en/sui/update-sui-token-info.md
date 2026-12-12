@@ -4,6 +4,8 @@ description: Update Sui token info - change the name, symbol, and logo from the 
 
 # Update Sui token info
 
+**[Open the tool](https://sui.gtokentool.com/en/Token/management)** <!-- tool-cta -->
+
 The Sui token management page has **Change info** built in: open **Token management**, search for or select a token, then switch to the **Change info** tab to edit the name, symbol, logo, and description without leaving the page. Whether you can edit anything depends on whether the token kept its metadata update authority.
 
 ## Video tutorial

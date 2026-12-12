@@ -4,6 +4,8 @@ description: Create a Raydium CPMM pool without an OpenBook market, Token-2022 i
 
 # Create Raydium CPMM liquidity (create a pool)
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **CPMM**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **CPMM** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: about **0.26-0.28 SOL** of on-chain creation cost, plus network fees. Go by the page. Raydium **CPMM** is the constant product pool and the new standard. The page notes that Raydium itself charges in the region of **0.2 SOL** to create a CPMM pool (on-chain accounts and gas included; go by the page).
 
 ## Before you start

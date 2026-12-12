@@ -4,6 +4,8 @@ description: Create a Meteora DAMM V2 pool from the unified create liquidity pag
 
 # Create Meteora DAMM V2 liquidity
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the pool type **DAMM V2**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **DAMM V2** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: keep about **0.2 SOL** available. Meteora **DAMM V2** is a dynamic AMM. Positions may show up as NFTs and the like; choose the D2 type when removing or burning.
 
 ## Before you start

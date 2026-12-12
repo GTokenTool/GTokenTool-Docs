@@ -4,6 +4,8 @@ description: "Create a Cetus liquidity pool on Sui: pick the token pair, initial
 
 # Create a Cetus stable pool on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/LiquidityManagement/createPool)** <!-- tool-cta -->
+
 GTokenTool's create-liquidity tool builds a liquidity pool for your token on Cetus. Connect your wallet and pick the base and quote tokens, enter the initial price and the deposit amount, then sign in your wallet to create the pool with liquidity already in it.
 
 The platform fee is **1 SUI per transaction**. Cetus's own pool creation fee and network gas are extra.

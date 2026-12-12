@@ -4,6 +4,8 @@ description: 用多个导入钱包在同一笔 Jito Bundle 里买入 pump.fun �
 
 # Pump一键买入教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/pumpBuy)** <!-- tool-cta -->
+
 「导入钱包批量买入」支持多个钱包经路由在同一笔 Jito Bundle 里一起买入。页面介绍写明：Pump 内盘和 PumpSwap 最多约 **10** 个钱包，Raydium 约 **15** 个；服务费 **0.005 SOL/钱包**（会员 0.001 SOL），连同 Jito 小费由**第一个导入钱包**支付；滑点固定 100%。
 
 ## 视频教程

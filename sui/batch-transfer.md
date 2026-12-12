@@ -4,6 +4,8 @@ description: Sui 链批量转账：一个钱包向多个地址分发 SUI 或代�
 
 # Sui链批量转账教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/Token)** <!-- tool-cta -->
+
 GTokenTool 的批量分发工具包含四种模式：**一转多、多转一、多对多、中转转账**。本教程介绍最常用的「一转多」：从一个钱包向多个地址批量发送 SUI 或代币。支持粘贴地址或上传 Excel / CSV / TXT 名单，可统一金额或按区间随机。
 
 平台服务费为 **2 SUI / 笔**（以页面显示为准），网络 Gas 另付。

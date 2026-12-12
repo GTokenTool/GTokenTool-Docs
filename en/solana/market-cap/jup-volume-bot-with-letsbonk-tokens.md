@@ -5,6 +5,8 @@ hidden: true
 
 # Letsbonk token on the Jup volume page
 
+**[Open the tool](https://sol.gtokentool.com/en/market/jupMarket)** <!-- tool-cta -->
+
 If the token you want to trade sits on Bonk, you still use the same **Volume** page. Just pick **Bonk** in **DEX selection**. The live dropdown has no Letsbonk or LetsBonk entry, and there is no separate Letsbonk interface.
 
 For the full walkthrough (picking the token pair, importing wallets, the four modes, fees, and the run log), see [Volume bot tutorial](jup-volume-bot.md). This guide only covers how to select Bonk.

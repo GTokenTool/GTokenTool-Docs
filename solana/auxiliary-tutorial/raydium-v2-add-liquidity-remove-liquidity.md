@@ -4,6 +4,8 @@ description: 在 Raydium 旧版（V2 / AMM）官方界面创建与移除流动�
 
 # Raydium V2创建流动性 移除流动性教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/management)** <!-- tool-cta -->
+
 本篇说明在 **Raydium 官方旧版流动性界面**（常称 V2 / 标准 AMM，依赖 OpenBook 市场）上加池与撤池的大致流程。若你主要使用 GTokenTool，更推荐直接走平台建池页，费用与步骤以现网为准。
 
 ## 准备事项

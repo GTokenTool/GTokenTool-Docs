@@ -4,6 +4,8 @@ description: Adding and removing liquidity on Raydium's standard/CPMM interfaces
 
 # Raydium V3: add and remove liquidity
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 In community docs, "Raydium V3" usually refers to the route that uses **standard pools (CPMM and similar), with no OpenBook market to set up yourself and lower fees**. Button labels follow Raydium's current UI; on GTokenTool the equivalent is the **CPMM** option in CreatePool (along with CLMM and others).
 
 ## Video tutorial

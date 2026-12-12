@@ -4,6 +4,8 @@ description: 在 STON.fi 为 TON 代币添加流动性，生成 LP Token 的完�
 
 # STON.fi生成流动性代币教程
 
+**[打开工具](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 STON.fi 是 TON 上主要的 AMM 去中心化交易所之一，支持用 TON 和任意 Jetton 建池、添加和移除流动性。添加流动性后你会拿到 LP Token，代表你在池子中的份额；交易产生的手续费会体现在 LP Token 的价值里。
 
 本教程按「连接钱包 → 选择代币 → 输入数量 → 确认」的顺序，说明在 STON.fi 添加流动性、生成 LP Token 的完整流程。

@@ -4,6 +4,8 @@ description: 一键将钱包内选中的代币卖出为 SOL；服务费按成交
 
 # Solana一键清仓教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)** <!-- tool-cta -->
+
 GTokenTool 的**一键清仓**工具用于扫描钱包持仓，勾选后把代币卖出为 SOL。支持**钱包**（当前连接）与**私钥**两种来源，并可用「自动勾选 ≥ $」按美元价值批量勾选。
 
 平台服务费：按每笔成交收到的 SOL 收取 **1%**，随交易划转；**兑换失败不收费**。原生 SOL 留在原钱包；支持 SPL 与 Token-2022。清仓**不会**自动关闭空代币账户（每个约 0.00204 SOL 租金，需另行[租金回收](rent-withdrawal.md)）。

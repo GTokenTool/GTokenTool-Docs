@@ -1,5 +1,7 @@
 # Batch transfer tokens on TRON
 
+**[Open the tool](https://tron.gtokentool.com/batchSender)** <!-- tool-cta -->
+
 GTokenTool's batch transfer tool sends TRX or TRC-20 tokens from **one wallet** to many addresses: paste or upload the addresses and amounts, check them, then sign once and the batch goes out. It is built for airdrops, reward payouts, and transfers to a long list of addresses.
 
 The platform fee is **30 TRX per batch** for up to **200** addresses, so you are not charged per address; network energy is separate. TRX and any TRC-20 token follow the same flow.

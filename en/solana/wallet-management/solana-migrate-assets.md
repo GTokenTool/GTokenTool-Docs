@@ -4,6 +4,8 @@ description: Move tokens from your connected wallet or imported wallets to a des
 
 # Solana migrate assets
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/migrateAssets)** <!-- tool-cta -->
+
 GTokenTool's **asset migration** tool moves tokens out of source wallets into a destination address. It works with a **single wallet** (the connected one) and with **multiple wallets** (import them and migrate in one run). Useful when you switch wallets, collect funds, or isolate risk.
 
 The page currently charges **about 0.001 SOL per wallet**. The help text says 0.001 SOL per token account migrated, and the page estimates 0.001 SOL per wallet. If the recipient has no token account yet, the sender also pays about **0.00204 SOL** of rent per account. This tool **doesn't close** empty token accounts and **doesn't refund** their rent.

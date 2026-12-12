@@ -4,6 +4,8 @@ description: Block and unblock on Sui - freeze or unfreeze accounts from the tok
 
 # Block and unblock addresses on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/Token/management)** <!-- tool-cta -->
+
 The Sui token management page has freezing and unfreezing built in: open **Token management**, search for or select a token, then switch to the **Freeze account / Unfreeze account** tabs to add an address to or remove it from the blocklist. Global block and global unblock are there too, with no separate page.
 
 This requires the token to have the blocklist feature enabled at launch and the managing wallet to hold the freeze authority. The platform fee is **1 SUI per transaction**, and you pay network gas on top.

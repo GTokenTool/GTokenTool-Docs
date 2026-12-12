@@ -4,6 +4,8 @@ description: 在 GTokenTool 给代币添加或撤除 V2 流动性，池子不存
 
 # 添加 / 撤除 V2 流动性
 
+**[打开工具](https://www.gtokentool.com/addliquidity?chainId=56)** <!-- tool-cta -->
+
 GTokenTool 的 V2 加池工具把「建池」和「撤池」放在同一个页面：输入平台代币地址后自动读取底池币和路由，填好两边数量就能加池；之后也可以在同一个页面撤出 LP。池子不存在时，加池会按你存入的比例创建交易对。
 
 ## 视频教程

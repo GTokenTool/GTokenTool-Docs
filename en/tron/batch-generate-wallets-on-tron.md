@@ -1,5 +1,7 @@
 # Batch-generate wallets on TRON
 
+**[Open the tool](https://tron.gtokentool.com/wallet)** <!-- tool-cta -->
+
 GTokenTool's batch-generate wallets tool creates several TRON addresses and private keys at once: enter how many you need, click **Generate**, and the key pairs are created locally in your browser. The table lists every address with its private key and exports to XLSX in one file. It is the tool for preparing a set of small wallets before a batch transfer or a batch sweep.
 
 There is no cap on how many you generate at once; the more you ask for, the longer it takes. A new wallet starts at **0 TRX, 0 energy**, so you have to send TRX in before it can send a transaction.

@@ -4,6 +4,8 @@ description: Sui 链一键发币：连接钱包填写参数，签名即可发行
 
 # Sui链代币创建教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool 的 Sui 发币工具无需写代码：连接钱包、填写名称与符号、上传 Logo，签名一次即可把代币发到 Sui 链上。名称、符号与精度会写进链上元数据，发行后无法修改；发行总量决定首次铸币的数量。
 
 平台服务费为 **10 SUI / 笔**，网络 Gas 另付。

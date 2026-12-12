@@ -4,6 +4,8 @@ description: "Deploy an ERC-721 NFT collection: set the name, symbol, descriptio
 
 # Create an NFT
 
+**[Open the tool](https://www.gtokentool.com/en/nft?chainId=56)** <!-- tool-cta -->
+
 Creating an NFT deploys an ERC-721 collection on-chain. Once the collection exists you can keep minting to any address, and the name, symbol, description, and cover can all be edited later in the console.
 
 This page only creates the collection, without paid minting or referral payouts. For paid minting, see [NFT sale](nft-sale.md).

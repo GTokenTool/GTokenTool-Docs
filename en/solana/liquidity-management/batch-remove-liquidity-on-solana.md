@@ -4,6 +4,8 @@ description: Batch remove the PumpSwap LP positions in a wallet. Service fee 0.0
 
 # Batch remove liquidity on Solana
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/batchRemove)** <!-- tool-cta -->
+
 GTokenTool's **batch remove liquidity** tool scans the current wallet for **PumpSwap** LP positions and lets you select several and pull them in one go. Locked LP is skipped; handle it in Lock management once it matures.
 
 The platform fee is **0.001 SOL per selected position** (the page summary reads `Service fee 0.001 SOL × N`). Network fees are extra.

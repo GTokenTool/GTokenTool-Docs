@@ -4,6 +4,8 @@ description: Create an Orca stable pool from the unified create liquidity page. 
 
 # Create a stable pool on Orca
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the platform **Orca** at the top, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **Orca** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: go by the note under that option on the CreatePool page, since the on-chain cost differs by pool type. **Orca** stable pools. Once created, you can view the pool on the Orca front end, and aggregators can route trades through it once they list it.
 
 ## Before you start

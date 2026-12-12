@@ -4,6 +4,8 @@ description: Solana 批量转账：一次签名向多个地址发送 SOL 或 SPL
 
 # Solana批量转账教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer)** <!-- tool-cta -->
+
 GTokenTool 的批量转账工具用于从**一个钱包**向多个地址发送 SOL 或 SPL 代币：填写代币、粘贴或上传收款地址与数量，确认后按批签名发送。适合空投、奖励分发和多地址调配。
 
 平台服务费为 **0.004 SOL / 笔**。SOL 每笔最多 **19** 个地址，SPL 代币每笔最多 **8** 个地址；地址较多时会拆成多笔交易，需多次签名。

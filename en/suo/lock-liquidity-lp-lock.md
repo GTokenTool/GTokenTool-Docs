@@ -4,6 +4,8 @@ description: Lock DEX liquidity tokens (LP tokens) to make a public liquidity co
 
 # Lock liquidity (LP lock)
 
+**[Open the tool](https://www.gtokentool.com/en/lplock?chainId=56)** <!-- tool-cta -->
+
 Locking liquidity means locking the DEX's LP tokens (the liquidity receipt). Once the LP tokens are locked, nobody can pull the pool before the unlock time, which lets a team make a public liquidity commitment to its community.
 
 What you lock is the LP token itself, not the two assets inside the pool. Trading carries on as usual during the lock; the liquidity just can't be withdrawn.

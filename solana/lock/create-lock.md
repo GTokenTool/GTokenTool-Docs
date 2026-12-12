@@ -4,6 +4,8 @@ description: 在 Solana 上锁定 SPL / Token-2022 或 LP 至指定时间；创�
 
 # 创建锁教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/locks/managementLock)** <!-- tool-cta -->
+
 GTokenTool 的**创建锁**工具把指定数量的 SPL 或 Token-2022 代币（含 LP）转入专属锁仓账户，直到你设定的解锁时间。锁仓期间无法提前领取；这是**时间锁**，不提供价格保护。
 
 平台服务费：**创建 0.02 SOL / 笔**（页面：`费用: 0.02 SOL`），另付网络费与锁仓账户租金。到期在**管理锁**领取时再收 **0.0001 SOL** + 网络费。

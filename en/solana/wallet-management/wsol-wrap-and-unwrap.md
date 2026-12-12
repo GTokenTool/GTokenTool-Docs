@@ -4,6 +4,8 @@ description: Convert between SOL and WSOL at 1:1; the page lists it as free for 
 
 # WSOL wrap and unwrap
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/WSOL)** <!-- tool-cta -->
+
 GTokenTool's **WSOL exchange** converts between native SOL and Wrapped SOL (WSOL) at **1 SOL = 1 WSOL**, without an AMM and without slippage. Useful when you need WSOL for DeFi, market making, or batch trading.
 
 The page lists the fee as **free for a limited time** (no service fee). The first time you wrap SOL into WSOL, a WSOL token account is created and about **0.00204 SOL** of rent is locked; unwrapping and closing the account returns it. Because of how the mechanism works, **WSOL to SOL is all or nothing**.

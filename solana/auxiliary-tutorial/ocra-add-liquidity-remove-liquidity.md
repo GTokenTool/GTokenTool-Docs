@@ -4,6 +4,8 @@ description: 在 Orca 官方或 GTokenTool 创建/撤除流动性的辅助说明
 
 # Orca创建/撤除流动性(加池子)教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca 是 Solana 上的主流 DEX 之一。你可以在 Orca 官方 UI 加池，也可以在 GTokenTool [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) 选择 **Orca**。
 
 ## 准备事项

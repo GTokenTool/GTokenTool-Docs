@@ -4,6 +4,8 @@ description: Buy a pump.fun token from several imported wallets in one Jito bund
 
 # Pump buy all
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpBuy)** <!-- tool-cta -->
+
 **Batch buy from imported wallets** lets several wallets buy together through the router in one Jito bundle. The page intro states: up to about **10** wallets on the Pump bonding curve and PumpSwap, and about **15** on Raydium; the service fee is **0.005 SOL per wallet** (0.001 SOL for members) and, along with the Jito tip, is paid by the **first imported wallet**; slippage is fixed at 100%.
 
 ## Video tutorial

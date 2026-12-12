@@ -4,6 +4,8 @@ description: Create a token on Sui in one pass - connect a wallet, fill in the d
 
 # Create a token on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool's Sui launcher needs no code: connect a wallet, enter a name and symbol, upload a logo, and sign once to put the token on Sui. The name, symbol, and decimals are written into the on-chain metadata and can't be changed after launch, and the total supply sets how many tokens are minted up front.
 
 The platform fee is **10 SUI per transaction**, and you pay network gas on top.

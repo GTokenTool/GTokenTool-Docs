@@ -4,6 +4,8 @@ description: 在浏览器本地扫私钥，生成尾号 8888 这类好记的普�
 
 # 靓号钱包
 
+**[打开工具](https://www.gtokentool.com/wallet/vanity?chainId=56)** <!-- tool-cta -->
+
 靓号钱包会不断生成私钥、推地址、比对，直到地址带上前缀或后缀（尾号 8888 最常见）就停下。生成的是一个普通 EVM 钱包，没有额外权限，可以直接导入 MetaMask 使用。
 
 ## 准备事项

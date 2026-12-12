@@ -4,6 +4,8 @@ description: Use a token's freeze authority to freeze or unfreeze holder account
 
 # How to freeze Solana token accounts
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/management/actions/freeze)** <!-- tool-cta -->
+
 The freeze account tool lets a project that holds freeze authority lock the token accounts of specific users. A frozen account can't receive the token or send it out, which works like an on-chain blocklist. You can unfreeze it whenever you like. Both SPL and Token-2022 tokens are supported.
 
 Common uses: freezing stolen assets during a hack or exploit so they can't be moved further, and stopping malicious users or bots from touching the project's token. The tool handles a single address, or you can filter holder accounts first and act on them in bulk.

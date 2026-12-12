@@ -4,6 +4,8 @@ description: Pull liquidity out of a STON.fi pool and redeem both assets in prop
 
 # Remove liquidity on TON
 
+**[Open the tool](https://ton.gtokentool.com/fluidity/remove)** <!-- tool-cta -->
+
 The remove liquidity tool pulls liquidity out of a STON.fi pool: pick an LP position your wallet holds, set the percentage to withdraw, and the pool returns base and quote tokens in proportion to your LP. It works with a single wallet, and you can also import several wallets and withdraw in bulk.
 
 The platform service fee is **2 TON per wallet operation**, with on-chain gas on top.

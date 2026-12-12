@@ -4,6 +4,8 @@ description: Revoke Sui token authority - give up the mint or freeze authority f
 
 # Revoke authority on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/Token/management)** <!-- tool-cta -->
+
 The Sui token management page has **Revoke authority** built in: open **Token management**, search for or select a token, switch to the **Revoke authority** tab, check the authorities to give up, and submit. There's no separate page. Revoking is irreversible, so confirm the token and the authority type before you submit.
 
 There's **no service fee for this (0 SUI)**; you only pay network gas.

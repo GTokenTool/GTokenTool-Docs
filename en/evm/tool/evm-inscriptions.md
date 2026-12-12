@@ -4,6 +4,8 @@ description: Write text or hex data into transaction calldata, from one wallet o
 
 # EVM inscriptions: write a string into transaction data
 
+**[Open the tool](https://www.gtokentool.com/en/tool/inscriber?chainId=56)** <!-- tool-cta -->
+
 Inscribing doesn't call a mint contract. It puts a chunk of UTF-8 text or hex data into the transaction calldata exactly as written, sends it to the current wallet itself and attaches 0 native coin. A confirmed transaction only means the data is on-chain; whether the inscription counts is up to the indexer for that protocol.
 
 ## Before you start

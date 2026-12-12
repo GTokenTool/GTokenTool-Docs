@@ -4,6 +4,8 @@ description: 把代币直接买进指定钱包地址，代币不会先落到资�
 
 # 定向买入教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/airdropSection/buyToDesignatedAddress)** <!-- tool-cta -->
+
 定向买入会把代币直接买进你填写的钱包地址，一行一个，代币不会先落到资金钱包里。可以用 SOL、USDC 或 USDT 支付，并自行选择交易场所。每笔买入收取 0.001 SOL 服务费，写在该笔买入交易里。列表里的地址各尝试一次后自动停止。
 
 ## 准备事项

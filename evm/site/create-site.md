@@ -4,6 +4,8 @@ description: 创建官网：填项目信息、选模板、自动生成文案、�
 
 # 创建官网
 
+**[打开工具](https://www.gtokentool.com/site/new?chainId=56)** <!-- tool-cta -->
+
 在 [创建官网](https://www.gtokentool.com/site/new?chainId=56) 页面左边填项目信息，右边实时预览。填了合约地址会自动读取代币名称、简称和精度；文案先自动生成一版，改到满意、质检全绿后点发布，就能拿到 `{前缀}.gtokensite.com` 的独立官网。
 
 目前发布免费，自定义域名要自己购买并配置解析。

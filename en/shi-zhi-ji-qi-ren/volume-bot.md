@@ -4,6 +4,8 @@ description: "Volume bot: boost volume, buy, sell, and buy low/sell high from yo
 
 # Volume bot
 
+**[Open the tool](https://www.gtokentool.com/en/bot/robot?chainId=56)** <!-- tool-cta -->
+
 The volume bot buys and sells your own token from a batch of wallets you generate or import, so trading volume and holder activity come from wallets you control rather than rented ones. Strategies cover buying, selling, volume boosting, and buy low/sell high (including a sandwich-protected volume mode). Amount range, interval, and slippage are all adjustable, and every trade is written to the run log.
 
 The bot runs in your own browser tab and is never uploaded to a server. It follows the network menu at the top of the page, so any EVM chain the main site supports will work.

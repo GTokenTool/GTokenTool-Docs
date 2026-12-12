@@ -4,6 +4,8 @@ description: 在 STON.fi 为 TON 代币创建流动性池并设置初始价格�
 
 # TON创建流动性教程
 
+**[打开工具](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 创建流动性工具用于在 STON.fi 上为 TON 和某个 Jetton 创建交易对：选择代币、填入两侧数量，第一笔存入的比例决定初始价格，确认后在钱包里签名即可建池并获得 LP。适合代币发行后第一次开盘。
 
 平台服务费为 **2 TON/钱包操作**，链上 Gas 另付；支持连接钱包，也支持导入私钥或助记词在本地签名。

@@ -5,6 +5,8 @@ hidden: true
 
 # Solana 持币分红代币创建教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/createToken)** <!-- tool-cta -->
+
 持币分红代币基于 Token-2022 标准：创建时设定转账手续费率，之后每次转账收取的手续费，会由系统按比例自动分配给持币者，形成“交易即分红”的模式。整个过程通过可视化界面完成，不需要编写智能合约。
 
 如果只需要收取手续费、由自己提取，请看 [Solana SPL Token 2022手续费代币创建教程](token-2022-creation.md)。

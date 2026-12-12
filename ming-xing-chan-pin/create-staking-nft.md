@@ -4,6 +4,8 @@ description: 创建 NFT 质押矿池：用户质押指定 NFT 集合，按秒挖
 
 # 创建质押 NFT 挖矿
 
+**[打开工具](https://www.gtokentool.com/pledgeNFT?chainId=56)** <!-- tool-cta -->
+
 质押 NFT 挖矿是把 NFT 放进矿池，按时间持续产出奖励代币。用户一次可以质押多个 NFT，奖励按秒累计、随时领取，解押时拿回同一批 NFT。
 
 创建流程和 [创建质押挖矿](create-mining.md) 基本一致，区别是质押物从 ERC-20 换成了 NFT 集合。

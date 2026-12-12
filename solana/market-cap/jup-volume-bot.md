@@ -4,6 +4,8 @@ description: 在市值管理页面选择代币对和 DEX，导入钱包后按拉
 
 # 市值管理机器人教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/jupMarket)** <!-- tool-cta -->
+
 市值管理可以预设并自动执行交易指令，在所选 DEX 上批量下单。文档里的防夹刷量、多线程砸盘教程，以及 Raydium 入口，打开的都是同一个「市值管理」页面，只是默认 DEX 或讲解的模式不同。
 
 本篇从「市值」入口进入，打开后默认 DEX 为 PumpFun AMM，并以「拉盘」作为完整示例。防夹刷量、砸盘与多线程、Raydium 入口的说明见文末链接。

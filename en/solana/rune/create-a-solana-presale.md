@@ -1,5 +1,7 @@
 # Create a Solana presale
 
+**[Open the tool](https://sol.gtokentool.com/en/presale)** <!-- tool-cta -->
+
 ## Key points
 
 * **What it does**: a fair launch / presale configuration tool for tokens on Solana. You set the sale rules and the platform handles distribution.

@@ -5,6 +5,8 @@ hidden: true
 
 # Solana address mapping guide
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/walletAssistant)** <!-- tool-cta -->
+
 When you create a token, add liquidity, or lock tokens on Solana, you run into several kinds of "address": wallet addresses, token mints, associated token accounts (ATAs), liquidity pools, market IDs, transaction signatures, and so on. Knowing how they map to each other keeps you from sending funds to the wrong account or opening the wrong pool.
 
 ## Video tutorial

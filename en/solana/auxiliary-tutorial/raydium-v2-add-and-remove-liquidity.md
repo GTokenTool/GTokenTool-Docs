@@ -4,6 +4,8 @@ description: Creating and removing liquidity on Raydium's legacy (V2 / AMM) inte
 
 # Raydium V2: add and remove liquidity
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/management)** <!-- tool-cta -->
+
 This page walks through creating and removing a pool on **Raydium's legacy liquidity interface** (usually called V2 / standard AMM, which relies on an OpenBook market). If you mostly use GTokenTool, go straight to the platform's pool creation page; fees and steps follow the live site.
 
 ## Before you start

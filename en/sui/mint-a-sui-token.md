@@ -4,6 +4,8 @@ description: Mint more of a Sui token right from the token management page.
 
 # Mint a Sui token
 
+**[Open the tool](https://sui.gtokentool.com/en/Token/management)** <!-- tool-cta -->
+
 The Sui token management page has minting built in: open **Token management**, search for or select a token, then switch to the **Mint token** tab and mint more without leaving the page. You can mint to several addresses in one go, which suits reward payouts and topping up liquidity.
 
 The platform fee is **1 SUI per transaction** (check the page for the current figure), and you pay network gas on top.

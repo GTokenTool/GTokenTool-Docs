@@ -4,6 +4,8 @@ description: Create a token on Pump.fun and put the dev wallet's first buy and t
 
 # PUMP token creation and bundled buy
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/bundle)** <!-- tool-cta -->
+
 Open the **Pump launch and buy** page, enter your token details, and upload a logo. The tool creates the pump.fun token, makes the dev wallet's first buy, and optionally buys from a set of imported wallets, all in the same Jito bundle. The bundle is atomic: everything lands or nothing does. Before you connect a wallet the button at the bottom of the page reads **Connect**; the create button and the bribe tip tiers only appear after you connect.
 
 ## Video tutorial

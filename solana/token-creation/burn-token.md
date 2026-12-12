@@ -4,6 +4,8 @@ description: 从当前钱包销毁指定数量的代币，减少代币总供应�
 
 # Solana代币燃烧教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/management/actions/burn-token)** <!-- tool-cta -->
+
 GTokenTool 的代币燃烧工具用于销毁你钱包中的代币：燃烧后，这部分代币从当前钱包永久移除，代币总供应量随之减少。不需要编写合约，选好代币、填好数量并在钱包中确认即可。
 
 项目方常用它执行通缩计划或销毁活动，向社区表明长期承诺。需要注意，燃烧本身不保证价格上涨。

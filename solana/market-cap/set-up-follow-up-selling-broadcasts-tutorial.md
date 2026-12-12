@@ -4,6 +4,8 @@ description: 把跟卖机器人的执行结果发送到 Telegram 群。
 
 # 设置跟卖播报教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/followUpSell)** <!-- tool-cta -->
+
 跟卖机器人可以把捕捉到的买单和卖出结果发到你指定的 Telegram 群。要使用这个功能，需要先取得群 ID，把播报机器人拉进群，再回到跟卖页面填写群 ID。
 
 ## 准备事项

@@ -4,6 +4,8 @@ description: Solana 发币与加池新手需要先搞清的池类型、权限、
 
 # Solana小白必备常识
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 做 Solana 代币与流动性前，先分清池类型、权限含义，以及「内盘」和「一键发币」的差别，能少踩很多坑。
 
 ## 准备事项

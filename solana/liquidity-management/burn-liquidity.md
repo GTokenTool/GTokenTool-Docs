@@ -4,6 +4,8 @@ description: 销毁 Raydium / PumpSwap / Meteora 等池的 LP 或仓位 NFT，�
 
 # Solana燃烧流动性池教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken)** <!-- tool-cta -->
+
 GTokenTool 的**燃烧流动性**工具用于在支持的池中销毁 LP 代币或仓位 NFT，永久移除对应流动性权益。池子储备仍留在池内供交易，但被销毁的份额之后无法再撤出。
 
 平台服务费为 **0.01 SOL**（页面：`费用 0.01 SOL`）。另付 Solana 网络费。

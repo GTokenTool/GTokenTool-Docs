@@ -4,6 +4,8 @@ hidden: true
 
 # 📤 Solana auto-sell tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/market/AutoSell)** <!-- tool-cta -->
+
 ## Before you start
 
 1. A computer or a phone

@@ -5,6 +5,8 @@ hidden: true
 
 # 如何在Solana上创建NFT
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/createToken)** <!-- tool-cta -->
+
 本篇按创建页面的顺序，逐步说明如何用 GTokenTool 在 Solana 上创建一个 NFT：连接钱包、选择 NFT 模式、上传图片、填写信息、设置权限，最后确认创建。每一步都附有界面截图，适合第一次操作的用户对照使用。
 
 这里介绍的与 [Solana NFT创建教程](mint-nft.md) 是同一个功能，那篇附有视频演示。

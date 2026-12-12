@@ -4,6 +4,8 @@ description: "Relay transfer on Sui: route funds through layers of new wallets t
 
 # Relay transfer on Sui
 
+**[Open the tool](https://sui.gtokentool.com/en/batchTool/batchTransfer/relay)** <!-- tool-cta -->
+
 The relay transfer mode in GTokenTool's batch tools moves SUI out of a source wallet in stages through **layers of new wallets** until it reaches the final address, so the final address is never directly tied to the source. Relays handle SUI only, and the hop count can be set from 1 to 500.
 
 The fee depends on the number of relay addresses and hops (the page example: about 10 SUI per 100 relay addresses), and every hop needs network gas on top. The amount that arrives is lower than the amount you enter; go by the page estimate.

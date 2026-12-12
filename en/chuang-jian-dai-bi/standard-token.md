@@ -4,6 +4,8 @@ description: "Standard token creation: pick a network, connect your wallet, ente
 
 # Standard token
 
+**[Open the tool](https://www.gtokentool.com/en/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Standard token is the type most projects use: a clean contract with no trading tax and no extra mechanics that works in wallets, DEXes, and block explorers as soon as it is deployed. It runs on 14 EVM networks, and the form and steps are identical everywhere; only the token standard and the platform deployment fee change.
 
 If you want a trading tax or dividends, start with [Token types](token-types.md). For the network list and fees, see [Multi-chain token creation](../evm/start/multi-chain-support.md).

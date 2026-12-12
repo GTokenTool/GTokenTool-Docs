@@ -4,6 +4,8 @@ description: Sell on LetsBonk. The product page is Batch sell from multiple wall
 
 # Letsbonk sell all
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpSell)** <!-- tool-cta -->
+
 This tool sells on LetsBonk. Open [Batch sell from multiple wallets](https://sol.gtokentool.com/en/pump/pumpSell); the empty form is titled **Batch sell from multiple wallets**. The full steps are the same as in the Pump sell all guide, and this page keeps the original video.
 
 ## Video tutorial

@@ -4,6 +4,8 @@ description: Burn Sui tokens you hold right from the token management page.
 
 # Burn a Sui token
 
+**[Open the tool](https://sui.gtokentool.com/en/Token/management)** <!-- tool-cta -->
+
 The Sui token management page has burning built in: open **Token management**, search for or select a token, then switch to the **Burn token** tab to destroy tokens in your wallet without leaving the page. Burning permanently cuts the total supply, and the whole process is on-chain.
 
 The platform fee is **1 SUI per transaction**, and you pay network gas on top.

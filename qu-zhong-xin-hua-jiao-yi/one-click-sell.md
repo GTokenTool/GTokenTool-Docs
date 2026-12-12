@@ -4,6 +4,8 @@ description: 一键卖出总览：FOUR.MEME、PancakeSwap V2、PancakeSwap V3 �
 
 # 一键卖出（FOUR / V2 / V3）
 
+**[打开工具](https://www.gtokentool.com/FourSell?chainId=56)** <!-- tool-cta -->
+
 一键卖出是同一个入口，DEX 可选 **FOUR.MEME 内盘**、**SWAP(V2)** 和 **SWAP(V3)**：导入多个钱包后，每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里，避免单笔大额卖出砸盘。
 
 选哪一档，取决于代币现在的流动性在哪里。具体步骤按 DEX 分开写在下面三篇里：

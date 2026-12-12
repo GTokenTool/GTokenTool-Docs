@@ -4,6 +4,8 @@ description: Sui 链铸造代币：在管理代币页给已发行代币增发。
 
 # Sui链铸造代币教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/Token/management)** <!-- tool-cta -->
+
 GTokenTool 的 Sui 代币管理页内置铸造功能：打开「管理代币」，搜索或选择代币后，直接切换到「铸造代币」标签即可增发，不需要再进入其他页面。可以给多个地址一次增发，适合奖励分发与补充流动性。
 
 平台服务费为 **1 SUI / 笔**（以页面显示为准），网络 Gas 另付。

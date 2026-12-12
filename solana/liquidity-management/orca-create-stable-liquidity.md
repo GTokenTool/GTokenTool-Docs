@@ -4,6 +4,8 @@ description: 在统一创建流动性页选择 Orca；平台服务费 0.08 SOL/�
 
 # Orca 创建稳定池教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后在顶部选择平台「**Orca**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **Orca** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：以 CreatePool 页面该选项下的说明为准（不同池型链上成本不同）。 **Orca** 稳定池。创建后可在 Orca 前端查看；被聚合器收录后可路由交易。
 
 ## 准备事项

@@ -4,6 +4,8 @@ description: LetsBonk 发币并捆绑买入流程；保留原视频并说明费�
 
 # Letsbonk发币并捆绑买入教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/bundle)** <!-- tool-cta -->
+
 本工具用于在 LetsBonk 发币并捆绑买入。操作与 PUMP发币和捆绑买入教程 使用同一表单，可打开 [Pump 开盘并买入](https://sol.gtokentool.com/zh-CN/pump/bundle)。同页指南/FAQ 仍区分 LetsBonk：地址上限指南写 Pump 最多 16 个导入地址、LetsBonk **12** 个；FAQ 写 Pump **0.02** SOL/地址（LetsBonk **0.03**），VIP 0.001。表单发行区则写「最多支持 12 个地址」，每个地址 0.02 SOL。
 
 ## 视频教程

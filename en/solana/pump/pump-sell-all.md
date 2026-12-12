@@ -4,6 +4,8 @@ description: Sell pump.fun positions from many wallets in the same block.
 
 # Pump sell all
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpSell)** <!-- tool-cta -->
+
 **Batch sell from multiple wallets** puts the sells from up to about 34 addresses into one bundle so the exits land in the same block. The page shows a service fee of **0.005 SOL** per wallet (0.001 SOL for members). The form's fee note and the page intro/guide do not fully agree on who pays the Jito bribe tip, so go by what the page shows before you submit (see Steps and FAQ below).
 
 ## Video tutorial

@@ -5,6 +5,8 @@ hidden: true
 
 # Letsbonk代币使用Jup市值教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/jupMarket)** <!-- tool-cta -->
+
 如果你要交易的代币在 Bonk 场所，仍使用同一个「市值管理」页面。在「DEX 选择」中选「Bonk」即可。现网下拉菜单里没有 Letsbonk 或 LetsBonk 这个名称，也没有单独的 Letsbonk 界面。
 
 完整步骤（选择代币对、导入钱包、四种模式、费用和运行日志）见 [Jup市值管理机器人教程](jup-volume-bot.md)。本篇只说明如何选到 Bonk。

@@ -4,6 +4,8 @@ description: "Create an NFT staking pool: users stake NFTs from a chosen collect
 
 # Create an NFT staking pool
 
+**[Open the tool](https://www.gtokentool.com/en/pledgeNFT?chainId=56)** <!-- tool-cta -->
+
 NFT staking puts NFTs into a pool and pays out a reward token over time. Users can stake several NFTs at once, rewards accrue by the second and can be claimed at any time, and unstaking returns the exact same NFTs.
 
 The setup matches [Create a staking pool](create-staking.md); the only difference is that users stake NFTs from a collection instead of an ERC-20.

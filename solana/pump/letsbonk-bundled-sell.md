@@ -4,6 +4,8 @@ description: LetsBonk 一键卖出教程；产品页为多钱包批量卖出，�
 
 # Letsbonk一键卖出教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/pumpSell)** <!-- tool-cta -->
+
 本工具用于 LetsBonk 一键卖出。打开 [多钱包批量卖出](https://sol.gtokentool.com/zh-CN/pump/pumpSell)，空表单标题为「多钱包批量卖出」。完整步骤与 Pump一键卖出教程 相同，本页保留原视频。
 
 ## 视频教程

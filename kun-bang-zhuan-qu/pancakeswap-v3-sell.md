@@ -4,6 +4,8 @@ description: 通过多个地址同步卖出 PancakeSwap V3 集中流动性池里
 
 # PancakeSwap V3一键卖出教程
 
+**[打开工具](https://www.gtokentool.com/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool 一键卖出**支持 PancakeSwap V3 集中流动性池：导入多个钱包后，每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。
 
 V3 和 V2 的区别是**同一个代币对会有多个费率档**（0.01%、0.05%、0.25%、1%），卖出时要选和实际池子一致的 Fee Tier，否则读不到报价。还在 FOUR.MEME 内盘的代币请用 [FOUR一键卖出教程](four-sell.md)；V2 标准池请用 [PancakeSwap V2一键卖出教程](pancakeswap-v2-sell.md)。

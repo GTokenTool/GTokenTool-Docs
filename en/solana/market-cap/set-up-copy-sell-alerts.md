@@ -4,6 +4,8 @@ description: Send copy-sell bot results to a Telegram group.
 
 # Set up copy-sell alerts
 
+**[Open the tool](https://sol.gtokentool.com/en/market/followUpSell)** <!-- tool-cta -->
+
 The copy-sell bot can post the buy orders it catches, and the sell results, to a Telegram group you choose. To use this, first get the group ID, add the alert bot to the group, then go back to the copy-sell page and enter the group ID.
 
 ## Before you start

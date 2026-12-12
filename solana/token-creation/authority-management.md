@@ -4,6 +4,8 @@ description: 放弃 Solana 代币的增发、冻结和元数据更新权限。�
 
 # Solana权限管理（增发、冻结、弃权）
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/management/actions/permission)** <!-- tool-cta -->
+
 本教程说明如何通过 GTokenTool 放弃 Solana 代币的三项权限：增发、冻结和元数据更新。放弃后，代币的这几项设置就固定下来，项目方也无法再改动，这是很多项目在上线交易或建立社区信任前会做的一步。
 
 * **放弃增发权限**：锁定总供应量，之后无法再增发代币。

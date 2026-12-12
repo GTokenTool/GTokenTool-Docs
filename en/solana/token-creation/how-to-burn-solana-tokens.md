@@ -4,6 +4,8 @@ description: Burn a set number of tokens from the connected wallet to reduce the
 
 # How to burn Solana tokens
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/management/actions/burn-token)** <!-- tool-cta -->
+
 GTokenTool's burn tool destroys tokens in your wallet: the tokens are permanently removed and the total supply drops by that amount. There's no contract to write; pick the token, enter an amount and confirm in your wallet.
 
 Projects use it to run a deflation plan or a burn event and show the community a long-term commitment. Note that a burn on its own doesn't guarantee a higher price.

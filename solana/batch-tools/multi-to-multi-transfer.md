@@ -4,6 +4,8 @@ description: Solana 多对多转账：多个发送钱包按行对应，向多个
 
 # Solana多对多转账教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)** <!-- tool-cta -->
+
 GTokenTool 的多对多转账用于**多个发送钱包 → 多个收款地址**的批量定向转移：第 N 行发送私钥对应第 N 行收款地址。每对由该发送钱包自行签名并支付费用，适合多账户之间的资金调配。也可与 [批量转账](transfer-token.md)（一转多）配合使用，再按需做 [批量归集](batch-collection.md)。
 
 平台服务费为 **0.001 SOL / 对**，由**该对的发送钱包**支付（另加网络费）。

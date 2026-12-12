@@ -4,6 +4,8 @@ description: 市值管理页面中的「砸盘」模式，以及高级设置里�
 
 # 市值多线程快速砸盘教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/jupMarket)** <!-- tool-cta -->
+
 「砸盘」是「市值管理」页面上的一种运行模式；「多线程」是该模式「高级设置」里的可选项。它们不是单独的工具。选择代币对、导入钱包和查看日志的步骤，见 [Jup市值管理机器人教程](jup-volume-bot.md)。也可以从 [Raydium 入口](raydium-volume-bot.md) 进入后再选「砸盘」。
 
 ## 准备事项

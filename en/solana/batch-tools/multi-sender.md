@@ -4,6 +4,8 @@ description: "Solana multi-sender: several sending wallets matched row by row to
 
 # Multi-sender
 
+**[Open the tool](https://sol.gtokentool.com/en/batchTool/batchTransfer/ManyToManyTransfer)** <!-- tool-cta -->
+
 GTokenTool's multi-sender moves assets from **many sending wallets to many recipients**: the private key on row N sends to the address on row N. Each pair signs and pays for itself, which suits moving funds between a set of accounts. You can pair it with [batch transfer](solana-batch-transfer.md) (one to many) and then run [batch sweep](batch-sweep.md) when you want the funds back in one place.
 
 The service fee is **0.001 SOL per pair**, paid by **the sending wallet in that pair** (the network fee is on top).

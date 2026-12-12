@@ -4,6 +4,8 @@ description: Upload the logo somewhere publicly reachable, such as Four.meme, ge
 
 # Upload a logo for Four.meme
 
+**[Open the tool](https://www.gtokentool.com/en/bundle)** <!-- tool-cta -->
+
 The GTokenTool FOUR section does not store images. Upload the logo to Four.meme (or any other publicly reachable image host) first, grab an image link of the `https://static.four.meme/...` kind, then paste that link into the Logo URL field in the FOUR section.
 
 ## Before you start

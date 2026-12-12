@@ -4,6 +4,8 @@ description: "Create a stablecoin pair on PancakeSwap V3 with a single token: pi
 
 # Create a V3 stable pool
 
+**[Open the tool](https://www.gtokentool.com/en/stableSwap?chainId=56)** <!-- tool-cta -->
+
 GTokenTool's V3 stable pool deposits only your project token and places the liquidity on one side of a token × stablecoin pair, in a narrow range at the price you enter. It targets PancakeSwap V3 with a fixed 0.01% fee tier, which suits stablecoins, homogeneous tokens, and other assets whose price moves little.
 
 The stable pool only supports **standard tokens**. If your token has a tax or other mechanics, use V2 liquidity instead.

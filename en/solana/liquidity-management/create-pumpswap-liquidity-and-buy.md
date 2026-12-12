@@ -4,6 +4,8 @@ description: Create a PumpSwap pool from the unified create liquidity page. Plat
 
 # Create PumpSwap liquidity and buy
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool's **create liquidity pool** tool puts pool creation for several platforms on one page: connect a wallet, pick the platform tab **PumpSwap**, enter the pair and the amounts (or the price), and sign to put it on-chain. Every entry now goes through [CreatePool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool), and this guide covers the **PumpSwap** flow only. The platform fee is **0.08 SOL per pool**, charged once at creation. On-chain creation fees and account rent come on top: around **0.01 SOL** of on-chain cost plus network fees. **PumpSwap** pools. Once created, manage the PumpSwap LP with the remove, burn, and batch remove tools.
 
 ## Before you start

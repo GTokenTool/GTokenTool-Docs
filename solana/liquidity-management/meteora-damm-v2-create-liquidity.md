@@ -4,6 +4,8 @@ description: 在统一创建流动性页选择 Meteora DAMM V2；平台服务费
 
 # Meteora DAMM V2 创建流动性教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后选择池类型「**DAMM V2**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **DAMM V2** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：建议预留约 **0.2 SOL**。 Meteora **DAMM V2**（动态 AMM）。仓位可能以 NFT 等形式体现，移除/燃烧时选 D2 类型。
 
 ## 准备事项

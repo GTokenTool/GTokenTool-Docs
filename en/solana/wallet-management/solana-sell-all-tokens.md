@@ -4,6 +4,8 @@ description: Sell the tokens you select in a wallet for SOL in one pass; the ser
 
 # Solana sell all tokens
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/swapWalletAllToken)** <!-- tool-cta -->
+
 GTokenTool's **sell all tokens** tool scans a wallet's holdings and sells the ones you tick for SOL. It works from a **wallet** (the connected one) or from a **private key**, and **Auto-select ≥ $** ticks tokens by dollar value in bulk.
 
 Service fee: **1%** of the SOL each trade receives, taken with the swap; **failed swaps are free**. Native SOL stays in your wallet; SPL and Token-2022 are supported. Selling everything **doesn't** close empty token accounts (each holds about 0.00204 SOL of rent, so use [reclaim rent](solana-reclaim-rent.md) separately).

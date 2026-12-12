@@ -4,6 +4,8 @@ description: 在 pump.fun 联合曲线上先买入，再迁移到 PumpSwap，并
 
 # Pump迁移并买入教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy)** <!-- tool-cta -->
+
 「Pump 迁移并买入」在已完成的 pump.fun 联合曲线上先买入，再触发迁移到 PumpSwap，并在同一个 Jito Bundle 中从新池继续买入。内盘与外盘是两套钱包表。黄色提示写明地址上限与付费方。未连接时主操作为 **Connect**，不会出现「模拟交易结果」「捆绑买入」按钮（这些文案出现在黄条与指南里）。页面底部费用 **0.005 SOL**（单价）；指南写服务费按全部钱包数计，由第一个外盘钱包一次付清。空表单没有 DEX / PumpFun 选择器。
 
 ## 准备事项

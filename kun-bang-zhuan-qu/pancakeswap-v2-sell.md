@@ -4,6 +4,8 @@ description: 通过多个地址同步卖出 PancakeSwap V2 池子里的代币，
 
 # PancakeSwap V2一键卖出教程
 
+**[打开工具](https://www.gtokentool.com/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool 一键卖出**支持 PancakeSwap V2 流动性池：导入多个钱包后，每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。
 
 适合已经毕业到 PancakeSwap V2、或本来就在 V2 池子里交易的代币。还在 FOUR.MEME 内盘的代币请用 [FOUR一键卖出教程](four-sell.md)；PancakeSwap V3 集中流动性池请用 [PancakeSwap V3一键卖出教程](pancakeswap-v3-sell.md)。

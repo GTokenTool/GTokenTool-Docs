@@ -4,6 +4,8 @@ description: Sui volume bot - batches of wallets buy and sell automatically to r
 
 # Sui volume bot
 
+**[Open the tool](https://sui.gtokentool.com/en/market)** <!-- tool-cta -->
+
 GTokenTool's Sui volume bot uses batches of wallets to buy, sell, or wash-trade on a set interval, with three modes: push the price up, dump, and volume. Import wallets, pick the base and target tokens, set your parameters, and start it.
 
 The platform fee is **0.02 SUI per on-chain transaction**, and you pay network gas on top.

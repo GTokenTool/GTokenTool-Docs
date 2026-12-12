@@ -4,6 +4,8 @@ description: "Volume membership: buy it on BNB Chain and the volume bot gets hig
 
 # Volume membership (BNB only)
 
+**[Open the tool](https://www.gtokentool.com/en/bot?chainId=56)** <!-- tool-cta -->
+
 Your membership is recorded on BNB Chain, so it follows your wallet across devices and browsers. Once it is active, the [volume bot](volume-bot.md) gets higher limits and a lower per-trade service fee, and shared nodes stop charging per trade.
 
 This page covers buying and checking a membership only; the bot itself is on the Volume bot page. Membership can only be bought on BNB Chain, and the fee goes straight from your connected wallet to the contract, with no backend involved.

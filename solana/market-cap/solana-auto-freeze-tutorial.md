@@ -4,6 +4,8 @@ description: 按自定义规则监控代币买单，并通过 Telegram 提醒或
 
 # Solana自动冻结教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/autoFreeze)** <!-- tool-cta -->
+
 自动冻结会监控你选择的 Solana 代币，并按规则处理符合条件的持仓账户；也可以先通过 Telegram 发送提醒，再由你确认。可以让一个钱包监控整个代币队列，也可以让钱包与代币按顺序对应。启动后请保持当前页面打开。
 
 ## 准备事项

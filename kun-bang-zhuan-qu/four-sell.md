@@ -4,6 +4,8 @@ description: 通过多个地址同步卖出持有的 FOUR.MEME 内盘代币，�
 
 # FOUR一键卖出教程
 
+**[打开工具](https://www.gtokentool.com/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool 一键卖出**把多个钱包里的代币放到同一批交易里卖出：每个钱包单独填写卖出数量，授权、卖出和服务费一起提交，尽量落在同一个区块里。本文以 FOUR.MEME 内盘代币为例；已经毕业到 PancakeSwap 的代币，请改用 [PancakeSwap V2 一键卖出教程](pancakeswap-v2-sell.md) 或 [PancakeSwap V3 一键卖出教程](pancakeswap-v3-sell.md)。
 
 ## 准备事项

@@ -4,6 +4,8 @@ description: Pull liquidity out of direct pools on Raydium / PumpSwap / Meteora 
 
 # Remove liquidity on Solana
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/remove)** <!-- tool-cta -->
+
 GTokenTool's **remove liquidity** tool finds your direct positions by token contract, quote token, and pool type. Once you sign, it sends the matching SOL and tokens back to your wallet.
 
 The platform fee is **0.005 SOL per withdrawal** (the page shows `Fee 0.005 SOL`). Network fees are extra.

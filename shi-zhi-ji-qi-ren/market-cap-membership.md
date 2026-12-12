@@ -4,6 +4,8 @@ description: 市值会员：在 BNB Chain 开通，开通后市值机器人在�
 
 # 市值会员（仅 BNB）
 
+**[打开工具](https://www.gtokentool.com/bot?chainId=56)** <!-- tool-cta -->
+
 市值会员的状态记录在 BNB Chain 链上：换设备、换浏览器都跟着钱包走。开通之后，[市值机器人](market-cap-robot.md)的额度更高、单笔服务费更低，使用公用节点时不再按笔收费。
 
 这一页只处理开通与查询，机器人本身在「市值机器人」页。会员只能在 BNB Chain 开通，费用由当前连接的钱包直接支付给合约，不经过任何后端。

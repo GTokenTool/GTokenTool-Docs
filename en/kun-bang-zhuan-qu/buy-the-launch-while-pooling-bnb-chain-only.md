@@ -4,6 +4,8 @@ description: Create a PancakeSwap V2 liquidity pool and make the first buys from
 
 # Create a pool and snipe-buy (BNB only)
 
+**[Open the tool](https://www.gtokentool.com/en/createLiquidityAndBuy?chainId=56)** <!-- tool-cta -->
+
 A freshly issued token has no price because there is no pair yet. Price only exists inside a liquidity pool. **Create pool + snipe-buy** batches "create the V2 liquidity pool" and "first buys from several wallets" into one bundle, so pool creation and each wallet's buy land in the same block as far as possible, shrinking the window bots use to jump the queue.
 
 The whole flow **doesn't need a browser wallet**: pool creation and the platform fee are sent by the private key of the creating wallet you enter, and the buying wallets are added by importing a private key or generating one. Private keys are signed locally only.

@@ -4,6 +4,8 @@ description: 在本地批量生成 Solana 钱包地址与私钥，可导出 Exce
 
 # Solana批量创建钱包地址
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 GTokenTool 的**批量生成钱包**工具在浏览器本地生成多个 Solana 地址与私钥：填写数量后点击「生成钱包」，再可「导出 Excel」。适合临时地址矩阵、空投分发等场景。
 
 平台服务费为**无**。生成过程均在本地完成，平台无法获取助记词或私钥。

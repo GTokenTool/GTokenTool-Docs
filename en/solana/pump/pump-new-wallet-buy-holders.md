@@ -4,6 +4,8 @@ description: The same New wallet buy tool with Send back to main wallet off, lea
 
 # Pump new wallet buy (↑Holders)
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 This page covers **New wallet buy** with **Send back to main wallet** switched **off**: the bought tokens stay in the new addresses, which adds trading activity and independent buyer addresses while also raising the holder count. For the collect-on setup (the default), see the Pump new wallet buy (↑Makers) guide. Open [New wallet buy](https://sol.gtokentool.com/en/pump/pumpMakerBuyers). The fee at the bottom of the page shows **0.001 SOL**; the guide says a service fee of **0.001 SOL per new wallet**.
 
 ## Before you start

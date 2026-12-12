@@ -4,6 +4,8 @@ hidden: true
 
 # 📤 Solana自动卖教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/AutoSell)** <!-- tool-cta -->
+
 ## 准备事项
 
 1. 一台电脑或者一部手机

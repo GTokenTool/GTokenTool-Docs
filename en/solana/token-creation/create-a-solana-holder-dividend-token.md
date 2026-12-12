@@ -5,6 +5,8 @@ hidden: true
 
 # Create a Solana holder dividend token
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/createToken)** <!-- tool-cta -->
+
 A holder dividend token is built on the Token-2022 standard. You set a transfer fee rate at creation, and every transfer from then on is charged that fee, which the system shares out to holders in proportion to their balance. Trading pays dividends. The whole setup runs through the interface, with no smart contract to write.
 
 If you just want to collect the fees yourself, see [Create a Solana SPL Token-2022 fee token](create-a-solana-spl-token-2022-fee-token.md).

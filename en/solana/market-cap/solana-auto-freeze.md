@@ -4,6 +4,8 @@ description: Watch buy orders on a token with your own rules, and either get a T
 
 # Solana auto-freeze tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/market/autoFreeze)** <!-- tool-cta -->
+
 Auto-freeze watches the Solana tokens you choose and acts on qualifying holder accounts by your rules; it can also send a Telegram alert first and let you confirm. You can have one wallet watch the whole token queue, or map wallets to tokens one by one in order. Keep the page open after you start.
 
 ## Before you start

@@ -4,6 +4,8 @@ description: How creating a token on TON works, step by step
 
 # Create a token on TON
 
+**[Open the tool](https://ton.gtokentool.com/create)** <!-- tool-cta -->
+
 **The TON token creator** is built for teams and developers who need to issue an asset quickly. There is no code to write, confirmation is fast, and the flow is built to be safe and compliant, so you set your own token parameters and deploy the contract in one go.
 
 On the GTokenTool TON site, fill in the token name, symbol, decimals, initial mint amount, description and logo, then connect a wallet and sign the deploy transaction to issue a Jetton on TON.

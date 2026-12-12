@@ -4,6 +4,8 @@ description: Generate Solana addresses and private keys in bulk in your browser,
 
 # Solana batch-generate wallets
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 GTokenTool's **batch wallet generator** creates Solana addresses and private keys locally in your browser: enter how many you need and click **Generate wallets**, then **Export to Excel**. It suits temporary address sets, airdrop distribution, and similar work.
 
 The service fee is **none**. Generation happens entirely on your device, so the platform can't see the mnemonic or the private keys.

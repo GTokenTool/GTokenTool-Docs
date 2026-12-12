@@ -4,6 +4,8 @@ description: Create a liquidity pool for a TON token on STON.fi and set its star
 
 # Create liquidity on TON
 
+**[Open the tool](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 The create liquidity tool opens a TON/Jetton pair on STON.fi: pick the token, enter amounts for both sides, and the ratio of that first deposit sets the starting price. Confirm, sign in your wallet, and the pool is live with your LP. It is meant for the first market open after a token launches.
 
 The platform service fee is **2 TON per wallet operation**, with on-chain gas on top. You can connect a wallet, or import a private key or mnemonic and sign locally.

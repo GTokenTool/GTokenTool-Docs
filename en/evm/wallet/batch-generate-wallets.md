@@ -4,6 +4,8 @@ description: Generate multiple brand-new EVM wallets (address + private key) in 
 
 # Batch-generate wallets
 
+**[Open the tool](https://www.gtokentool.com/en/wallet/generate?chainId=56)** <!-- tool-cta -->
+
 Batch wallet generation gives you a batch of brand-new addresses in one run. Each one has its own private key and address, and you can copy the whole batch or download it as a spreadsheet to use later. Everything happens in your browser: no wallet connection, no on-chain transactions, no fee. The trade-off is that the keys are created only on this device, the page offers no encryption, so export them the moment they exist.
 
 ## Before you start

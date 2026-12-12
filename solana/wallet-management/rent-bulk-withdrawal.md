@@ -4,6 +4,8 @@ description: 在租金回收页的「批量导入钱包」模式中，批量关�
 
 # Solana批量租金回收教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 批量租金回收与「当前钱包」租金回收是**同一工具**的不同页签。打开批量入口会跳转到：
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)

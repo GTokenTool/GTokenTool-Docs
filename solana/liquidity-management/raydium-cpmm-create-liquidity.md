@@ -4,6 +4,8 @@ description: 在统一创建流动性页选择 Raydium CPMM，无需 OpenBook，
 
 # Raydium CPMM 创建流动性（加池子）教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后选择池类型「**CPMM**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **CPMM** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：约 **0.26–0.28 SOL** 链上建池成本量级（另加网络费），以页面为准。 Raydium **CPMM**（恒定乘积，新标准池）。页面说明：创建新 CPMM 时 Raydium 官方约收取 **0.2 SOL** 量级费用（含链上账户与 GAS 等，以页面为准）。
 
 ## 准备事项

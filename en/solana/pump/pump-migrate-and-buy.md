@@ -4,6 +4,8 @@ description: Buy on the pump.fun bonding curve, migrate the token to PumpSwap, a
 
 # Pump migrate and buy
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpMigrationAndBuy)** <!-- tool-cta -->
+
 **Pump migrate and buy** buys on a completed pump.fun bonding curve, triggers the migration to PumpSwap, and keeps buying from the new pool, all in the same Jito bundle. The bonding curve and the new pool use separate wallet tables. A yellow notice states the address caps and who pays. While disconnected the main action is **Connect**, and the **Simulate result** and **Bundled buy** buttons do not appear (those labels only exist in the yellow notice and the guide). The fee at the bottom of the page is **0.005 SOL** (unit price); the guide says the service fee is charged on all wallets and paid once by the first new-pool wallet. The empty form has no DEX / PumpFun selector.
 
 ## Before you start

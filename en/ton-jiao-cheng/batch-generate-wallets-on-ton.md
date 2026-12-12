@@ -4,6 +4,8 @@ description: Batch-generate TON V4R2 wallet addresses and private keys in your b
 
 # Batch-generate wallets on TON
 
+**[Open the tool](https://ton.gtokentool.com/send?tab=2)** <!-- tool-cta -->
+
 The batch wallet generator creates many TON wallet addresses and private keys at once: enter a count, click **Generate wallets**, and the keypairs are created locally in your browser. Progress updates live, you can stop at any point, and the whole result exports to Excel. It is meant for preparing burner wallets before batch transfers or batch sweeps.
 
 There is no 500 cap on the count. Generating again replaces the current table with a new batch rather than adding to it. New wallets start at 0 TON, so you need to send TON in before they can make a transaction.

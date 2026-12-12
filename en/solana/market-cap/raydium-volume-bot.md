@@ -4,6 +4,8 @@ description: The Raydium entry opens the same volume tool, with Raydium AMM as t
 
 # Raydium volume bot tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/market/jupMarket?dex=0)** <!-- tool-cta -->
+
 The Raydium entry opens the same volume tool. Only the left nav says Raydium, the right panel says "This module · Raydium zone", and the default DEX is Raydium AMM. The page title is still **Volume**, and the four modes, wallet list, and run log are identical to the Jup entry. For the full token pair, mode, and fee details, see [Volume bot tutorial](jup-volume-bot.md).
 
 

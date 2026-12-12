@@ -4,6 +4,8 @@ description: 把文本或十六进制数据写进交易 calldata，单钱包铭�
 
 # EVM 铭文铭刻：把字符串写进交易数据
 
+**[打开工具](https://www.gtokentool.com/tool/inscriber?chainId=56)** <!-- tool-cta -->
+
 铭刻不调用铸造合约，而是把一段 UTF-8 文本或十六进制数据原样放进交易的 calldata，发送给当前钱包自己、附带 0 原生币。交易成功只代表数据已经上链；铭文是否有效，由对应协议的 Indexer 判断。
 
 ## 准备事项

@@ -4,6 +4,8 @@ description: Sui 链批量生成钱包：本地生成地址与私钥，导出 Ex
 
 # Sui链批量创建钱包教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 手动批量生成多个 Sui 钱包非常耗时，尤其是备份助记词的过程。GTokenTool 的批量创建钱包工具只需输入数量，即可在浏览器本地生成钱包地址与私钥，并导出 Excel 表格，方便导入批量转账或做市工具。
 
 批量生成完全在浏览器本地完成，不经过服务器，也不收取费用。

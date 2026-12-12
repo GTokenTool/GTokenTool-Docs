@@ -4,6 +4,8 @@ description: Export a Solana token's holder addresses and balances for free, fil
 
 # Solana token snapshot: export the holder list
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/Snapshot)** <!-- tool-cta -->
+
 GTokenTool's token snapshot tool reads where a token's holdings sit at one moment in time, filters holder addresses by the criteria you set and exports them to an xlsx file. It's free and needs no wallet connection.
 
 Snapshots are commonly used to distribute airdrops, settle voting power or reward lists, and to check holder concentration or identify large holders.

@@ -4,6 +4,8 @@ description: 把自动冻结的提醒发送到 Telegram 群。
 
 # 设置自动冻结播报教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/autoFreeze)** <!-- tool-cta -->
+
 自动冻结可以把监控到的情况发到你指定的 Telegram 群，便于确认后再处理，也可以配合自动冻结一起使用。要使用这个功能，需要先取得群 ID，把播报机器人拉进群，再回到自动冻结页面打开通知并填写群 ID。
 
 ## 准备事项

@@ -4,6 +4,8 @@ description: Pool types, authorities, and the difference between a bonding-curve
 
 # Solana basics for beginners
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Before you create a Solana token or set up liquidity, get clear on pool types, what each authority does, and how a bonding-curve launch differs from creating a token. It saves you a lot of avoidable mistakes.
 
 ## Before you start

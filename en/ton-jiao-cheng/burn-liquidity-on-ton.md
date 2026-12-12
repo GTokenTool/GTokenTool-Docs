@@ -4,6 +4,8 @@ description: Send LP tokens to the black hole address and permanently destroy th
 
 # Burn liquidity on TON
 
+**[Open the tool](https://ton.gtokentool.com/fluidity/burn)** <!-- tool-cta -->
+
 The burn liquidity tool sends STON.fi LP tokens from your wallet to the black hole address, taking them out of circulation for good. Once burned, nobody can redeem that LP and the matching liquidity stays locked in the pool permanently. The operation is **irreversible**.
 
 The platform service fee is **2 TON per wallet operation**, with on-chain gas on top. You can connect a wallet, or import a private key or mnemonic and sign locally.

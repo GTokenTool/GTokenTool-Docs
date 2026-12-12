@@ -4,6 +4,8 @@ description: "Solana batch transfer: send SOL or SPL tokens to many addresses in
 
 # Batch transfer
 
+**[Open the tool](https://sol.gtokentool.com/en/batchTool/batchTransfer)** <!-- tool-cta -->
+
 GTokenTool's batch transfer tool sends SOL or SPL tokens from **one wallet** to many addresses: fill in the token, then paste or upload recipients and amounts, confirm, and sign batch by batch. It fits airdrops, reward distribution, and topping up a set of addresses.
 
 The service fee is **0.004 SOL per transaction**. One SOL transaction carries up to **19** addresses and one SPL token transaction up to **8**; past that, the tool splits the work into several transactions, so you sign more than once.

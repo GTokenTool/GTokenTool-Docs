@@ -4,6 +4,8 @@ description: "Overview of sell all: how to pick between FOUR.MEME, PancakeSwap V
 
 # Sell all (FOUR / V2 / V3)
 
+**[Open the tool](https://www.gtokentool.com/en/FourSell?chainId=56)** <!-- tool-cta -->
+
 Sell all uses a single entry point, with the DEX set to **FOUR.MEME bonding curve**, **SWAP(V2)**, or **SWAP(V3)**. Import several wallets, give each one its own sell amount, and the approvals, sells, and service fee are submitted together in the same block as far as possible, so one large sell doesn't dump on the price.
 
 Which option you pick depends on where the token's liquidity sits right now. The step-by-step detail is split across these three pages:

@@ -4,6 +4,8 @@ description: Sui 链更新代币信息：在管理代币页修改名称、符号
 
 # Sui链更新代币信息教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/Token/management)** <!-- tool-cta -->
+
 GTokenTool 的 Sui 代币管理页内置「更改信息」功能：打开「管理代币」，搜索或选择代币后，切换到「更改信息」标签即可修改名称、符号、Logo 与简介，不需要再进入其他页面。能否修改取决于代币是否保留元数据修改权限。
 
 ## 视频教程

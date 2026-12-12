@@ -4,6 +4,8 @@ description: Batch-create new addresses from a funding wallet and buy the token 
 
 # Pump new wallet buy (↑Makers)
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 **New wallet buy** batch-creates fresh Solana addresses, and one funding wallet tops up and buys the token from each of them. The buys run wallet by wallet, in sequence. With **Send back to main wallet** on (the default), the bought tokens go back to the main wallet, so the run only adds trading activity and independent buyer addresses, not holders. The fee at the bottom of the page shows **0.001 SOL**; the on-page guide separately says a service fee of **0.001 SOL per new wallet**.
 
 ## Before you start

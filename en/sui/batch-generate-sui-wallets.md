@@ -4,6 +4,8 @@ description: Batch-generate Sui wallets - addresses and private keys are created
 
 # Batch-generate Sui wallets
 
+**[Open the tool](https://sui.gtokentool.com/en/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 Generating a pile of Sui wallets by hand takes forever, and backing up every mnemonic is worse. GTokenTool's batch wallet generator just asks how many you want: it creates the addresses and private keys in your browser and exports them to an Excel sheet you can feed into batch transfer or market-making tools.
 
 Generation happens entirely in your browser. Nothing goes through a server, and there's no fee.

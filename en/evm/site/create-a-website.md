@@ -4,6 +4,8 @@ description: "Create a website: fill in project details, pick a template, genera
 
 # Create a website
 
+**[Open the tool](https://www.gtokentool.com/en/site/new?chainId=56)** <!-- tool-cta -->
+
 On the [Create website](https://www.gtokentool.com/site/new?chainId=56) page, fill in project details on the left and watch the preview on the right update live. Enter a contract address and the token name, symbol, and decimals are read automatically. The copy is generated for you first; edit it until you are happy, get every quality check green, then publish and your site is live at `{prefix}.gtokensite.com`.
 
 Publishing is free for now. A custom domain has to be bought and pointed at us by you.

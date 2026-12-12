@@ -4,6 +4,8 @@ description: 同一「新地址买入」工具；关闭「买入后转回主钱�
 
 # Pump新地址买入(↑Holders)教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 本页说明将「买入后转回主钱包」**关闭**时的用法：买入的代币留在新地址中，可提升交易活跃度与独立地址买入数量，同时增加持币地址数。开启归集（默认 ON）的写法见 Pump新地址买入(↑Makers)教程。可打开 [新地址买入](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers)。页面底部费用显示 **0.001 SOL**；指南写服务费 **0.001 SOL / 新钱包**。
 
 ## 准备事项

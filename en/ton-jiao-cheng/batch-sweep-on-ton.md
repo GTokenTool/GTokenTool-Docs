@@ -4,6 +4,8 @@ description: Sweep TON or Jettons from multiple TON wallets into one address.
 
 # Batch sweep on TON
 
+**[Open the tool](https://ton.gtokentool.com/collection)** <!-- tool-cta -->
+
 The batch sweep tool moves TON or Jettons from multiple wallets into a single receiving address: paste the source wallets' mnemonics or private keys, set the destination and amount, and the tool signs and sends from each wallet locally. It is meant for pulling balances out of burner wallets back into your main wallet.
 
 One page handles up to **200** wallets. Each wallet that collects successfully costs a **0.02 TON** platform service fee, and the network fee budget is about **0.001 TON per wallet**. Private keys live only in page memory for local signing and are never uploaded.

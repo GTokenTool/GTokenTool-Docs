@@ -4,6 +4,8 @@ description: Sell FOUR.MEME bonding-curve tokens held across several addresses a
 
 # Sell all Four.meme tokens from many wallets
 
+**[Open the tool](https://www.gtokentool.com/en/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool sell-all** puts sells from several wallets into one bundle: you enter a sell amount per wallet, and the approvals, sells, and service fee are submitted together so they land in the same block whenever possible. This page uses FOUR.MEME bonding-curve tokens as the example. If your token has already graduated to PancakeSwap, switch to [Sell all PancakeSwap V2 tokens](pancakeswap-v2-sell-all.md) or [Sell all PancakeSwap V3 tokens](pancakeswap-v3-sell-all.md).
 
 ## Before you start

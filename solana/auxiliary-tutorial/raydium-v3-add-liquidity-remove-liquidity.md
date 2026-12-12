@@ -4,6 +4,8 @@ description: 在 Raydium 标准/CPMM 等官方界面加撤池的辅助说明，�
 
 # Raydium V3添加流动性 移除流动性教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 「Raydium V3」在社区文档里常指\*\*无需自建 OpenBook、费用更低的标准池（CPMM 等）\*\*路径。具体按钮文案以 Raydium 官网当前 UI 为准；在 GTokenTool 上对应 CreatePool 的 **CPMM**（以及 CLMM 等）选项。
 
 ## 视频教程

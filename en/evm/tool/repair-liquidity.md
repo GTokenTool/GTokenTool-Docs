@@ -4,6 +4,8 @@ description: Enter the total target reserves and the contract tops up only the g
 
 # Repair liquidity: bring a V2 pool to your target reserves
 
+**[Open the tool](https://www.gtokentool.com/en/tool/liquidity?chainId=56)** <!-- tool-cta -->
+
 Repair liquidity doesn't ask how much you want to add; it asks how much the pool should end up with. The contract reads the on-chain reserves once, adds only the gap between target and current, and mints the extra LP to the current wallet. A target below the current reserves reverts.
 
 ## Before you start

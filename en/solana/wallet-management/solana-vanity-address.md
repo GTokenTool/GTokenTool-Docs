@@ -4,6 +4,8 @@ description: Generate Solana vanity addresses with a custom prefix or suffix on 
 
 # Solana vanity address
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/LiangHao)** <!-- tool-cta -->
+
 GTokenTool's **vanity address generator** brute-forces Solana addresses carrying the prefix and/or suffix you specify, all locally. You can set case sensitivity and the number of threads. It suits brand receiving addresses and any address you want people to recognize at a glance.
 
 The service fee is **none**. The character set is Base58 (58 characters), which **excludes** `0`, `O`, `I`, and `l`.

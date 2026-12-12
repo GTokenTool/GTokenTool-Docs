@@ -4,6 +4,8 @@ description: Sui 链创建 Cetus 流动性池：选择代币对、初始价格�
 
 # Sui链创建 Cetus 稳定池教程
 
+**[打开工具](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool)** <!-- tool-cta -->
+
 GTokenTool 的创建流动性工具可以在 Cetus 上为代币创建流动性池：先连接钱包并选好基础代币与报价代币，填入初始价格和加池数量，确认后在钱包中签名即可完成建池并注入流动性。
 
 平台服务费为 **1 SUI / 笔**，Cetus 官方建池费用与网络 Gas 另付。

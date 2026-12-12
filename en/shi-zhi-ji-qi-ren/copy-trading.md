@@ -4,6 +4,8 @@ description: "Copy trading: watch a token's V2/V3 pools and mirror on-chain trad
 
 # Copy trading
 
+**[Open the tool](https://www.gtokentool.com/en/bot/follow?chainId=56)** <!-- tool-cta -->
+
 Copy trading does not follow some KOL's account. It watches the **full set of V2/V3 pools** for one token across exchanges (PancakeSwap, Uniswap, and their deployments on each chain). When a trade that matches your rules lands in one of those pools, it is mirrored at your chosen ratio. You can also flip it: they buy, you sell; they sell, you buy.
 
 Four settings do the work. The whitelist decides who you follow, the amount range decides how big a trade has to be, the ratio decides how much you mirror, and direction decides whether to copy the buy or the sell. Matching trades are sent immediately with no second confirmation, so the defaults stay conservative: prove it with a small amount before scaling up.

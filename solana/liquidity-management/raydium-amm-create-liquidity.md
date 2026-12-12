@@ -4,6 +4,8 @@ description: 在统一创建流动性页选择 Raydium AMM V4，自动创建 Ope
 
 # Raydium AMM 创建流动性（加池子）教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后选择池类型「**AMM V4**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **AMM V4** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：主网在报价流动性之外常见合计约 **0.80 SOL** 预留量级（含自动建市场）；测试网因 Raydium 建池费更高可能约 **1.65 SOL**。 Raydium **AMM V4**（文档里常称 AMM V2/V4/标准池，本质同一类标准 AMM）。
 
 ## 视频教程

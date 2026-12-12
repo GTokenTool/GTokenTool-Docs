@@ -4,6 +4,8 @@ description: Revoke the mint, freeze and metadata update authorities on a Solana
 
 # Solana authority management (mint, freeze, revoke)
 
+**[Open the tool](https://sol.gtokentool.com/en/Token/management/actions/permission)** <!-- tool-cta -->
+
 This tutorial shows how to use GTokenTool to revoke three Solana token authorities: mint, freeze and metadata update. Once revoked, those settings are locked in and even the project team can't change them, which is a step many projects take before opening trading or building trust with their community.
 
 * **Revoke mint authority**: locks the total supply, so no more tokens can ever be minted.

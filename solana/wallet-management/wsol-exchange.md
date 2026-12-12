@@ -4,6 +4,8 @@ description: 在 SOL 与 WSOL 之间 1:1 互转；页面标注限时免费，解
 
 # WSOL兑换教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/WSOL)** <!-- tool-cta -->
+
 GTokenTool 的 **WSOL 兑换**工具用于原生 SOL 与 Wrapped SOL（WSOL）互转，比例 **1 SOL = 1 WSOL**，不经过 AMM、无滑点。适合需要 WSOL 参与 DeFi、做市或批量交易的场景。
 
 页面费用标注为**限时免费**（服务费无）。首次将 SOL 包装为 WSOL 时，会自动创建 WSOL 代币账户，约锁定 **0.00204 SOL** 租金；解包并关闭账户时退回。因机制限制，**WSOL → SOL 只能全额兑换**。

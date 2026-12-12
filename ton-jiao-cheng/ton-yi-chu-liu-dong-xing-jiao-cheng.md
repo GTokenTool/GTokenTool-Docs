@@ -4,6 +4,8 @@ description: 从 STON.fi 池子撤出流动性，按 LP 份额赎回两种资产
 
 # TON移除流动性教程
 
+**[打开工具](https://ton.gtokentool.com/fluidity/remove)** <!-- tool-cta -->
+
 移除流动性工具用于从 STON.fi 池子撤出流动性：选择钱包里持有的 LP 仓位，设置撤出比例，确认后池子会按你的 LP 份额退回基础代币和报价代币。支持单个钱包操作，也支持导入多个钱包批量撤池。
 
 平台服务费为 **2 TON/钱包操作**，链上 Gas 另付。

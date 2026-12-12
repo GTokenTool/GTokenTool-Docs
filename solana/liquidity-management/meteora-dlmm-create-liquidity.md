@@ -4,6 +4,8 @@ description: 在统一创建流动性页选择 Meteora DLMM；平台服务费 0.
 
 # Meteora DLMM 创建流动性教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool 的**创建流动性池**工具把多平台建池收进同一页面：连接钱包后选择池类型「**DLMM 稳定池**」，填写代币对与数量（或价格），签名即可上链。现网入口统一为 [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)，本篇只讲解 **DLMM 稳定池** 流程。 平台服务费为 **0.08 SOL / 池**（建池时收取一次）。链上另计交易平台建池费/账户租金：约 **0.3 SOL**（建议预留 0.4 SOL）。 Meteora **DLMM**（离散流动性）。支持按价格区间与费率档位配置，可选用单币池。
 
 ## 准备事项

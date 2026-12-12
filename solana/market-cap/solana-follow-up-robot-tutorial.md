@@ -4,6 +4,8 @@ description: 监控指定代币的买单，并按预设规则自动卖出。
 
 # Solana跟卖机器人教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/followUpSell)** <!-- tool-cta -->
+
 跟卖机器人会监控你所选 Solana 代币的买单，并按照卖出规则执行卖出。可以让一个钱包监控全部已选代币，也可以让钱包与代币按顺序一一对应。启动后请保持当前页面打开。
 
 ## 准备事项

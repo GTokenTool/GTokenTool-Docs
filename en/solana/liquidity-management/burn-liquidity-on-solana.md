@@ -4,6 +4,8 @@ description: Destroy the LP tokens or position NFTs of Raydium / PumpSwap / Mete
 
 # Burn liquidity on Solana
 
+**[Open the tool](https://sol.gtokentool.com/en/liquidityManagement/burnToken)** <!-- tool-cta -->
+
 GTokenTool's **burn liquidity** tool destroys LP tokens or position NFTs in a supported pool, permanently giving up the claim on that liquidity. The pool reserves stay in the pool for trading, but the burned share can never be pulled out again.
 
 The platform fee is **0.01 SOL** (the page shows `Fee 0.01 SOL`). Solana network fees are extra.

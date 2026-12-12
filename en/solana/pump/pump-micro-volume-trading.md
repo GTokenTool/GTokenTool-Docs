@@ -4,6 +4,8 @@ description: Keep placing small buy orders on a pump.fun token from imported wal
 
 # Pump micro volume trading
 
+**[Open the tool](https://sol.gtokentool.com/en/pump/pumpMicroTrade)** <!-- tool-cta -->
+
 **Micro volume trading** keeps placing small buy orders on the selected token with imported wallets. You set the per-order amount range, the interval, the wallet order, and whether to cap the number of rounds. Whether the trades appear on the Pump home page depends on the platform's rules; the tool cannot guarantee exposure. Keep the page open while it runs.
 
 ## Video tutorial

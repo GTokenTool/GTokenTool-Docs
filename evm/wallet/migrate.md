@@ -4,6 +4,8 @@ description: 把多个旧钱包的原生币和代币一次搬到新地址，先�
 
 # 迁移钱包资产
 
+**[打开工具](https://www.gtokentool.com/wallet/migrate?chainId=56)** <!-- tool-cta -->
+
 迁移钱包资产把旧钱包里的代币和主币搬到新地址：先扫描资产、核对清单，再确认转账。主币最后搬，并留够 Gas。
 
 ## 准备事项

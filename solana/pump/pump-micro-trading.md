@@ -4,6 +4,8 @@ description: 用导入钱包对 pump.fun 代币持续下小额买单，自行控
 
 # Pump微量刷单教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade)** <!-- tool-cta -->
+
 「微量刷单」会用导入钱包对所选代币反复下小额买单。你可以设置单次买入金额区间、执行间隔、钱包顺序，以及是否限制刷单轮数。是否出现在 Pump 首页由平台规则决定，工具不能保证曝光结果。运行期间请保持页面打开。
 
 ## 视频教程

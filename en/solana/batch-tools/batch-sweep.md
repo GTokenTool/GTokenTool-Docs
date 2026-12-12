@@ -4,6 +4,8 @@ description: "Solana batch sweep: pull SOL or tokens out of many wallets into a 
 
 # Batch sweep
 
+**[Open the tool](https://sol.gtokentool.com/en/batchTool/gather)** <!-- tool-cta -->
+
 GTokenTool's batch sweep tool moves SOL or SPL tokens from **many wallets** into **one receiving address**. Import the wallets you want to sweep, choose **Send all / Collect amount / Keep balance**, and run the batch instead of transferring wallet by wallet.
 
 The service fee is **0.0005 SOL per address**, counted on the addresses actually collected. Per the page notes, one transaction packs roughly **8** SOL wallets or **5** token wallets; the prompts you see before submitting are the final word.

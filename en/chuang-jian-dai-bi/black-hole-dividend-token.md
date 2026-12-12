@@ -4,6 +4,8 @@ description: "Black hole dividend token: part of the trading tax is burned and p
 
 # Create a black hole dividend token
 
+**[Open the tool](https://www.gtokentool.com/en/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 A black hole dividend token takes a fee on buys and sells. Part of it goes to the black hole address and is burned, and part rewards the holders who burn their own tokens by sending them to that address. You choose the dividend currency and the tax split at deployment, and the dividend currency cannot be changed afterward.
 
 Dividends come from real volume and from people burning their own tokens; they do not appear out of nowhere. The contract logic is complex and gas per trade runs high, so avoid it on expensive chains like Ethereum.

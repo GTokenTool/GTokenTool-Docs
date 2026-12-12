@@ -4,6 +4,8 @@ description: NFT 分红 + LP 分红代币：交易税同时分给 NFT 持有者�
 
 # NFT分红+ LP分红代币
 
+**[打开工具](https://www.gtokentool.com/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 NFT 分红 + LP 分红代币会把买卖手续费同时分给两部分人：持有指定 NFT 集合的地址，和往池子里加过流动性的 LP。适合已经有 NFT 社区、想把 NFT 和代币绑定的项目。
 
 NFT 合约只能是平台发行、不可销毁的集合；用其他 ERC-721 可能导致卡牌漏扫或分红发不出去。

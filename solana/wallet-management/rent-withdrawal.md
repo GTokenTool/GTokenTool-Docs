@@ -4,6 +4,8 @@ description: 关闭当前钱包的代币账户以回收租金；服务费为回�
 
 # Solana租金回收教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)** <!-- tool-cta -->
+
 在 Solana 上，每个代币账户会锁定约 **0.00204 SOL** 租金。GTokenTool 的**租金回收**工具可扫描并关闭空置或不再需要的代币账户，把租金退回钱包。支持 Token-2022。页面提供「当前钱包」与「批量导入钱包」两种模式；批量用法见[批量租金回收教程](rent-bulk-withdrawal.md)。
 
 服务费为回收金额的 **5%**（约每账户 **0.0001 SOL**）。钱包余额需大于 **0.001 SOL** 才能回收（用于支付网络费）。

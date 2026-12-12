@@ -4,6 +4,8 @@ description: Lock SPL / Token-2022 tokens or LP on Solana until a set date. Crea
 
 # Create a lock
 
+**[Open the tool](https://sol.gtokentool.com/en/locks/managementLock)** <!-- tool-cta -->
+
 GTokenTool's **create lock** tool moves a set amount of SPL or Token-2022 tokens (LP included) into a dedicated lock account until the unlock time you set. Nothing can be claimed early; this is a **time lock** and it offers no price protection.
 
 Platform fee: **0.02 SOL per lock** (the page shows `Fee: 0.02 SOL`), plus network fees and the lock account rent. Claiming at maturity in **Lock management** costs another **0.0001 SOL** plus network fees.

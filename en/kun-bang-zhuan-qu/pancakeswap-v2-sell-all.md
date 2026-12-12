@@ -4,6 +4,8 @@ description: Sell tokens held across several addresses out of a PancakeSwap V2 p
 
 # Sell all PancakeSwap V2 tokens from many wallets
 
+**[Open the tool](https://www.gtokentool.com/en/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool sell-all** works with PancakeSwap V2 liquidity pools: import several wallets, enter a sell amount for each one, and the approvals, sells, and service fee are submitted together so they land in the same block whenever possible.
 
 It suits tokens that have graduated to PancakeSwap V2, or that already trade in a V2 pool. Tokens still on the FOUR.MEME bonding curve belong on [Sell all Four.meme tokens](four-sell-all.md); for a PancakeSwap V3 concentrated pool, use [Sell all PancakeSwap V3 tokens](pancakeswap-v3-sell-all.md).

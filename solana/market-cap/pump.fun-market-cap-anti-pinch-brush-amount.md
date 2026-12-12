@@ -4,6 +4,8 @@ description: 市值管理页面中「防夹刷量」模式的说明，包括代�
 
 # 市值防夹刷量教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/market/jupMarket)** <!-- tool-cta -->
+
 「防夹刷量」是「市值管理」页面上的一种运行模式，不是单独的网址。选择代币对、导入钱包、设置执行间隔和查看日志的步骤，与 [Jup市值管理机器人教程](jup-volume-bot.md) 相同。本篇只补充这个模式下多出来的字段。
 
 可以从 Jup 入口 [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) 或 [Raydium 入口](raydium-volume-bot.md) 进入，再在「模式」中点选「防夹刷量」。

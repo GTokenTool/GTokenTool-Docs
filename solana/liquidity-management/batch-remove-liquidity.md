@@ -4,6 +4,8 @@ description: 批量移除钱包内 PumpSwap LP 仓位；每个所选仓位服务
 
 # Solana批量移除流动性教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/liquidityManagement/batchRemove)** <!-- tool-cta -->
+
 GTokenTool 的**批量移除流动性**工具会扫描当前钱包中的 **PumpSwap** LP 仓位并支持多选一键撤出。已锁仓部分不会被批量移除，需到期后到管理锁处理。
 
 平台服务费为 **每个所选仓位 0.001 SOL**（页面摘要：`服务费 0.001 SOL × N`）。网络费另付。

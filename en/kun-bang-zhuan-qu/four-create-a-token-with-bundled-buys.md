@@ -4,6 +4,8 @@ description: Create a Four.meme token and make the first buys from several walle
 
 # Create a Four.meme token with bundled buys
 
+**[Open the tool](https://www.gtokentool.com/en/bundle)** <!-- tool-cta -->
+
 **GTokenTool's FOUR section** packs token creation and the first buys from several wallets into one bundle: the create transaction and each wallet's buy land in the same block whenever possible, which shrinks the window for someone to front-run you between launch and first buy.
 
 You never **connect a browser wallet**. You import or generate the wallets in the page, they pay and create, and the private keys only ever sign locally.

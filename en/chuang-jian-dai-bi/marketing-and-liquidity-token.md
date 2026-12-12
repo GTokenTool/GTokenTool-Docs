@@ -4,6 +4,8 @@ description: "Marketing and liquidity token: the trading tax goes to the marketi
 
 # Marketing and liquidity token
 
+**[Open the tool](https://www.gtokentool.com/en/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 A marketing and liquidity token takes a fee on buys and sells, sends part to a marketing wallet, puts part back into the liquidity pool, and can burn part as well. The marketing budget builds up from real trading instead of manual top-ups, which suits projects with an ongoing promotion budget.
 
 Buy and sell tax rates are set separately, and the portion that flows back keeps adding to the pool, so liquidity deepens as volume grows.

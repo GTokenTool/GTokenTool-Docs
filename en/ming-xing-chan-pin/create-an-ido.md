@@ -4,6 +4,8 @@ description: "Create an IDO round: set the schedule, limits, exchange rate, and 
 
 # Create an IDO
 
+**[Open the tool](https://www.gtokentool.com/en/idov2?chainId=56)** <!-- tool-cta -->
+
 An IDO is how a project sells tokens to the public on-chain: users swap a chosen currency for project tokens at a fixed rate, the funds land in the receiving address you set in real time, and users claim their tokens on the IDO page after subscribing.
 
 Creating an IDO covers the essentials: schedule, limits, exchange rate, and referral rewards. The project name, logo, banner, social links, and project token are added in the console afterwards. The platform charges a 2% fee on funds raised.

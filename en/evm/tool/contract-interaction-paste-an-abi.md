@@ -4,6 +4,8 @@ description: Paste a contract address and ABI to read or write any method, once 
 
 # Contract interaction tool: paste an ABI to read or write any contract
 
+**[Open the tool](https://www.gtokentool.com/en/tool/call?chainId=56)** <!-- tool-cta -->
+
 Paste the contract address and ABI and the page lists every readable and writable method from that ABI. Read methods take their arguments and return straight away, with no signature. Write methods can be run a set number of times with a set interval: fill 1 for a single call, or N to repeat the call N times in order.
 
 ## Before you start

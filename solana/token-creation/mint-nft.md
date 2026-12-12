@@ -4,6 +4,8 @@ description: 在 Solana 上创建 NFT：选择 NFT 模式，上传图片、填�
 
 # Solana NFT创建教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool 的 NFT 创建功能用于在 Solana 上铸造 NFT（非同质化代币）：上传图片，填写名称、简称和描述，确认后即可生成一个链上唯一的数字藏品。工具符合 Metaplex 官方标准，不需要了解协议细节或编写代码。
 
 适合数字艺术家发布作品、项目方制作 NFT 门票或会员卡，以及普通用户铸造自己的链上纪念品。如需按界面逐步截图的版本，可参考 [如何在Solana上创建NFT](solana-mint-nft.md)。

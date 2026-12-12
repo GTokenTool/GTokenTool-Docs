@@ -4,6 +4,8 @@ description: 标准代币创建流程：选网络、连接钱包、填写名称�
 
 # 标准代币
 
+**[打开工具](https://www.gtokentool.com/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 标准代币是最常用的类型：合约干净，没有交易税和额外机制，部署完成后即可在钱包、DEX 和区块浏览器中正常使用。它支持 14 条 EVM 网络，各网络的表单和步骤完全相同，区别只有代币标准和平台部署费。
 
 需要交易税或分红玩法，先看 [代币类型对比](dai-bi-lei-xing.md)；各网络列表与费用见 [多链一键发币](../evm/start/duo-lian-zhi-chi.md)。

@@ -4,6 +4,8 @@ description: 在保留更新权限的前提下，修改代币的名称、简称�
 
 # Solana更改代币信息教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/Token/management/actions/update)** <!-- tool-cta -->
+
 本教程说明如何修改已发行代币的链上展示信息（元数据），包括代币名称、简称、Logo、简介、官网和社交媒体链接。常见用途是项目品牌升级、更换 Logo，或修正创建时填错的信息。
 
 能否修改取决于更新权限（Update Authority）：只有创建代币时没有放弃更新权限，并且当前连接的钱包持有该权限，才能修改。权限一旦放弃，信息就不能再改。

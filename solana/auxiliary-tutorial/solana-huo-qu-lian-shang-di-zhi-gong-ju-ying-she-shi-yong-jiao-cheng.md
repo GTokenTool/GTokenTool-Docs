@@ -5,6 +5,8 @@ hidden: true
 
 # solana获取链上地址工具映射使用教程
 
+**[打开工具](https://sol.gtokentool.com/zh-CN/walletManagement/walletAssistant)** <!-- tool-cta -->
+
 在 Solana 上操作发币、加池、锁仓时，会遇到多种「地址」：钱包地址、代币 mint、关联代币账户（ATA）、流动性池、Market ID、交易签名等。弄清映射关系，能减少转错账户、找错池子的问题。
 
 ## 视频教程

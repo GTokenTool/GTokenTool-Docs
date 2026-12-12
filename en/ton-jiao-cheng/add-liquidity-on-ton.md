@@ -4,6 +4,8 @@ description: Add liquidity to an existing STON.fi pool, with the other side matc
 
 # Add liquidity on TON
 
+**[Open the tool](https://ton.gtokentool.com/fluidity/add)** <!-- tool-cta -->
+
 The add liquidity tool tops up a pool that **already exists** on STON.fi: choose the pair, enter an amount on either side, and the page matches the other side to the pool's current ratio before you confirm and collect LP. It is meant for adding to a pool after it has been created.
 
 The platform service fee is **2 TON per wallet operation**, with on-chain gas on top. You can connect a wallet, or import a private key or mnemonic and sign locally.

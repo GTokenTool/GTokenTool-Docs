@@ -4,6 +4,8 @@ description: Pick a token pair and DEX on the Volume page, import wallets, and r
 
 # Volume bot tutorial
 
+**[Open the tool](https://sol.gtokentool.com/en/market/jupMarket)** <!-- tool-cta -->
+
 Volume lets you preset and automatically execute trading instructions, placing orders in bulk on the DEX you choose. The anti-MEV volume and multi-threaded dump guides, and the Raydium entry, all open the same **Volume** page; only the default DEX or the mode covered differs.
 
 This guide starts from the **Volume** entry, where the default DEX is PumpFun AMM, and walks through pump as the full example. The anti-MEV volume, dump with multi-threading, and Raydium entry are linked at the end.

@@ -4,6 +4,8 @@ description: The full batch transfer flow on TON
 
 # Batch transfer tokens on TON
 
+**[Open the tool](https://ton.gtokentool.com/send)** <!-- tool-cta -->
+
 The batch transfer tool sends TON or Jettons to many addresses in one go. Enter the token address, paste or upload the recipient list, check the preview, then sign each batch in your wallet. Each batch takes up to 100 addresses, the platform service fee is 0.02 TON per address, and on-chain gas is on top.
 
 ## Video tutorial

@@ -4,6 +4,8 @@ description: Send SOL through several locally generated relay addresses; the ser
 
 # SOL relay transfer
 
+**[Open the tool](https://sol.gtokentool.com/en/walletManagement/relayTransfer)** <!-- tool-cta -->
+
 GTokenTool's **relay transfer** (it sits in the **Batch tools** section of the sidebar) sends SOL from a paying wallet through several locally generated relay addresses before it reaches the final recipient. Useful when you want to break a direct link between payer and recipient.
 
 The service fee is **0.0001 SOL per relay address**. There's also a base network fee of about **0.000005 SOL** per hop, plus an optional Jito tip (0.0001 by default, or fast 0.0003, faster 0.0008, or your own value). What arrives is roughly: the amount you enter, minus the service fee times the number of relays, minus the base fee per hop, minus the Jito tip per hop.

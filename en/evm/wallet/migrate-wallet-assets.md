@@ -4,6 +4,8 @@ description: "Move native coins and tokens from several old wallets to a new add
 
 # Migrate wallet assets
 
+**[Open the tool](https://www.gtokentool.com/en/wallet/migrate?chainId=56)** <!-- tool-cta -->
+
 Migrate wallet assets moves tokens and native coin from old wallets to a new address: scan the assets, review the list, then confirm the transfer. The native coin moves last, with enough left behind for gas.
 
 ## Before you start
