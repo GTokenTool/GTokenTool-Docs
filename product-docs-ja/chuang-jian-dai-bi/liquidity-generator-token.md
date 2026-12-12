@@ -10,7 +10,7 @@ description: マーケティング還流トークン：取引税が自動でマ�
 
 ## 動画チュートリアル
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## 準備
 

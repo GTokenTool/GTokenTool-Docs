@@ -10,7 +10,7 @@ Token-2022 は Solana の次世代トークン標準です。通常の SPL ト�
 
 ## 動画チュートリアル
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## 準備
 

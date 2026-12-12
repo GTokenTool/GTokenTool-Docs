@@ -10,7 +10,7 @@ Token-2022 هو الجيل الجديد من معيار العملات على So
 
 ## فيديو تعليمي
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## قبل أن تبدأ
 

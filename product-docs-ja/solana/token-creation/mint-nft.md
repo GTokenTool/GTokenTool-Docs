@@ -10,7 +10,7 @@ GTokenTool の NFT 作成機能は、Solana 上で NFT（非代替性トーク�
 
 ## 動画チュートリアル
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## 準備
 

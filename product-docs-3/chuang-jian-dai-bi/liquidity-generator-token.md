@@ -10,7 +10,7 @@ Tarif beli dan jual bisa diatur terpisah; bagian buyback terus menambah isi pool
 
 ## Tutorial video
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Persiapan
 

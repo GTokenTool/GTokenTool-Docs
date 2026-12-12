@@ -10,7 +10,7 @@ description: "마케팅 환류 토큰: 거래세가 자동으로 마케팅 지�
 
 ## 영상 튜토리얼
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## 준비 사항
 

@@ -8,7 +8,7 @@ description: "إضافة سيولة V2 لعملتك أو سحبها على GToke
 
 ## فيديو تعليمي
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## قبل أن تبدأ
 

@@ -12,7 +12,7 @@ Buy and sell tax rates are set separately, and the portion that flows back keeps
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Before you start
 

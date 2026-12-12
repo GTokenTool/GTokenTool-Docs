@@ -10,7 +10,7 @@ Chỉ cần token thường, không có phí, thì xem [Tạo token Solana một
 
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Chuẩn bị
 

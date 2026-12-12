@@ -10,7 +10,7 @@ description: "عملة التسويق وإعادة التغذية: ضريبة ا
 
 ## فيديو تعليمي
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## قبل أن تبدأ
 

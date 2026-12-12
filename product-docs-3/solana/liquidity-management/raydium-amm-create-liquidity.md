@@ -14,7 +14,7 @@ Raydium **AMM V4** (sering disebut AMM V2/V4/pool standar; dasarnya adalah jenis
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Persiapan
 

@@ -8,7 +8,7 @@ Alat tambah pool V2 GTokenTool menempatkan "buat pool" dan "tarik pool" di satu 
 
 ## Tutorial video
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Persiapan
 

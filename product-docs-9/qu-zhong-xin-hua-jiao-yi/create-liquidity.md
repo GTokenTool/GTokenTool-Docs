@@ -8,7 +8,7 @@ Das V2-Pool-Tool von GTokenTool vereint „Pool anlegen“ und „Pool auflösen
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Vorbereitung
 

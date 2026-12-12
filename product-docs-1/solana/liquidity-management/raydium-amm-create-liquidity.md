@@ -10,7 +10,7 @@ GTokenTool의 **유동성 풀 생성** 도구는 여러 플랫폼 풀 생성을 
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## 준비 사항
 

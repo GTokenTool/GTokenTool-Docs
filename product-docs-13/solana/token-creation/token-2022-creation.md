@@ -12,7 +12,7 @@ Token-2022, Solana का नया टोकन स्टैंडर्ड ह
 
 ## वीडियो ट्यूटोरियल
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## ज़रूरी तैयारी
 

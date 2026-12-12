@@ -10,7 +10,7 @@ As alíquotas de compra e de venda são configuradas separadamente, e a parte de
 
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Preparação
 

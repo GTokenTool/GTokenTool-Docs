@@ -22,7 +22,7 @@ The **GTokenTool** platform's **Solana Token-2022 Creation** tool empowers users
 
 ## Video-Tutorial
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Vorbereitung
 

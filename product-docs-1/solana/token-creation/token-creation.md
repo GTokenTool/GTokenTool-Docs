@@ -10,7 +10,7 @@ GTokenTool의 원클릭 발행 도구는 SPL 토큰 생성 과정을 시각적 �
 
 ## 영상 튜토리얼
 
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
 
 ## 준비 사항
 

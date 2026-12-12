@@ -10,7 +10,7 @@ description: "표준 토큰 생성 흐름: 네트워크 선택, 지갑 연결, �
 
 ## 영상 튜토리얼
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## 준비 사항
 

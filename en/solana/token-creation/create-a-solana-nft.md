@@ -12,7 +12,7 @@ It works for artists releasing work, projects issuing NFT tickets or membership 
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Before you start
 

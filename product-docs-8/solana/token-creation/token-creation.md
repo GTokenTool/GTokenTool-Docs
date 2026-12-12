@@ -12,7 +12,7 @@ Cette page traite des tokens SPL standard. Pour un token avec frais de transfert
 
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
 
 ## Prérequis
 

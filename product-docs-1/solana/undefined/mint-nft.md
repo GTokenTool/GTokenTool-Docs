@@ -21,7 +21,7 @@ GTokenTool NFT 생성은 Solana에서 NFT를 민트합니다. 이미지를 올�
 
 ### 영상 튜토리얼
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ### 준비물
 

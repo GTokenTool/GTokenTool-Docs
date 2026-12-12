@@ -12,7 +12,7 @@ description: "Токен с маркетинговым возвратом: то�
 
 ## Видеоинструкция
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Что понадобится
 

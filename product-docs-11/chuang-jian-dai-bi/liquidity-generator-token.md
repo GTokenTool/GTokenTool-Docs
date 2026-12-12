@@ -10,7 +10,7 @@ Le aliquote di acquisto e di vendita si impostano separatamente; la parte che ri
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Preparativi
 

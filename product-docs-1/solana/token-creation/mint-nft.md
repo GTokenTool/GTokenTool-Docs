@@ -10,7 +10,7 @@ GTokenTool의 NFT 생성 기능은 Solana에서 NFT(대체 불가능 토큰)를 
 
 ## 영상 튜토리얼
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## 준비 사항
 

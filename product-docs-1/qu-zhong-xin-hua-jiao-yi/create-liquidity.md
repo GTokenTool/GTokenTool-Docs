@@ -8,7 +8,7 @@ GTokenTool의 V2 풀 도구는 '풀 생성'과 '풀 제거'를 한 페이지에 
 
 ## 영상 튜토리얼
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## 준비 사항
 

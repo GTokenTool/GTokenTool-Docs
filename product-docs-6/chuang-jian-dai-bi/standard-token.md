@@ -12,7 +12,7 @@ description: "Создание стандартного токена: выбор
 
 ## Видеоинструкция
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Что понадобится
 

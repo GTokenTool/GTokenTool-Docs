@@ -12,7 +12,7 @@ If you want a trading tax or dividends, start with [Token types](token-types.md)
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Before you start
 

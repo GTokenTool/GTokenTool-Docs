@@ -12,7 +12,7 @@ description: "मार्केटिंग रिटर्न टोकन: �
 
 ## वीडियो ट्यूटोरियल
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## ज़रूरी तैयारी
 

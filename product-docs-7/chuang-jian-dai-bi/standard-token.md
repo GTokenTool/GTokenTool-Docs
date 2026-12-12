@@ -10,7 +10,7 @@ description: "خطوات إنشاء العملة القياسية: اختر ال
 
 ## فيديو تعليمي
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## قبل أن تبدأ
 

@@ -10,7 +10,7 @@ Se você só quer um token comum, sem taxa, veja [Emissão Solana com um clique]
 
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Preparação
 

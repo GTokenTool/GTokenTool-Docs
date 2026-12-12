@@ -10,7 +10,7 @@ GTokenTool का V2 पूल टूल «पूल बनाना» और «
 
 ## वीडियो ट्यूटोरियल
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## ज़रूरी तैयारी
 

@@ -10,7 +10,7 @@ Jika butuh pajak transaksi atau pembagian dividen, lihat dulu [Perbandingan jeni
 
 ## Tutorial video
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Persiapan
 

@@ -8,7 +8,7 @@ A ferramenta de pool V2 do GTokenTool reúne “criar pool” e “retirar pool�
 
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Antes de começar
 

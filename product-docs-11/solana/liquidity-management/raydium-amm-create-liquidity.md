@@ -10,7 +10,7 @@ Lo strumento **Crea pool di liquidità** di GTokenTool raccoglie in un'unica pag
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Preparativi
 

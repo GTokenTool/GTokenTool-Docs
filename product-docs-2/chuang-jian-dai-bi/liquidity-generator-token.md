@@ -10,7 +10,7 @@ Thuế mua và thuế bán đặt riêng được; phần hoàn lưu tiếp tụ
 
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Chuẩn bị
 
