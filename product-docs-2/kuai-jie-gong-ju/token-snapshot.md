@@ -20,7 +20,7 @@ Mở [Snapshot token](https://gtokentool.com/tool/snapshot?chainId=56), kết n�
 
 <figure><img src="../.gitbook/assets/en-snap-token.png" alt=""><figcaption><p>Điền địa chỉ token, số khối không bắt buộc</p></figcaption></figure>
 
-### 2. Nhấp 「Tra cứu」
+### 2. Nhấp “Tra cứu”
 
 Tra cứu đọc địa chỉ nắm giữ và số dư, kết quả hiển thị trong danh sách bên dưới.
 
@@ -34,7 +34,7 @@ Lọc theo số lượng nắm giữ, địa chỉ… để bỏ các địa ch�
 
 ### 4. Snapshot ngay và xuất
 
-Xác nhận danh sách rồi nhấp 「Snapshot ngay」, xuất được bảng để airdrop hoặc chia thưởng sau này.
+Xác nhận danh sách rồi nhấp “Snapshot ngay”, xuất được bảng để airdrop hoặc chia thưởng sau này.
 
 <figure><img src="../.gitbook/assets/en-snap-bottom.png" alt=""><figcaption><p>Snapshot ngay và xuất danh sách</p></figcaption></figure>
 

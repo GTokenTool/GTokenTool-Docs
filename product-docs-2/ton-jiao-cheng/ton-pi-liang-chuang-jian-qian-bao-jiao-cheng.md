@@ -4,7 +4,7 @@ description: Tạo hàng loạt địa chỉ và private key ví TON V4R2 ngay t
 
 # Hướng dẫn tạo ví TON hàng loạt
 
-Công cụ tạo ví hàng loạt dùng để tạo nhiều địa chỉ và private key ví TON một lần: điền số lượng, nhấp 「Tạo ví」, cặp khóa được tạo ngay trên trình duyệt, quá trình tạo hiển thị tiến độ thời gian thực, dừng được bất cứ lúc nào, kết quả xuất cả bảng ra Excel. Phù hợp để chuẩn bị ví phụ trước khi gửi hàng loạt hoặc thu gom hàng loạt.
+Công cụ tạo ví hàng loạt dùng để tạo nhiều địa chỉ và private key ví TON một lần: điền số lượng, nhấp “Tạo ví”, cặp khóa được tạo ngay trên trình duyệt, quá trình tạo hiển thị tiến độ thời gian thực, dừng được bất cứ lúc nào, kết quả xuất cả bảng ra Excel. Phù hợp để chuẩn bị ví phụ trước khi gửi hàng loạt hoặc thu gom hàng loạt.
 
 Số lượng tạo không có giới hạn 500; tạo lần nữa sẽ thay bảng hiện tại bằng lô mới chứ không cộng dồn. Ví mới có số dư ban đầu 0 TON, phải nạp TON vào mới phát được giao dịch.
 
@@ -27,25 +27,25 @@ Trang không cần kết nối ví, chỉ cần điền số lượng là tạo 
 
 ### 2. Điền số lượng cần tạo
 
-Trong 「Nhập số lượng」điền số ví muốn tạo. Không có giới hạn 500; càng nhiều thì tạo càng lâu.
+Trong “Nhập số lượng”điền số ví muốn tạo. Không có giới hạn 500; càng nhiều thì tạo càng lâu.
 
 <figure><img src="../.gitbook/assets/en-ton2-batch-wallets-count.png" alt="Nhập số lượng cần tạo"><figcaption><p>Điền số lượng vào ô nhập (khung đỏ)</p></figcaption></figure>
 
 ### 3. Nhấp tạo ví
 
-Nhấp 「Tạo ví」, trang hiển thị 「Đang tạo x / tổng」và thanh tiến độ, bảng cập nhật mỗi 25 ví. Trong lúc tạo có thể nhấp 「Dừng」bất cứ lúc nào, các ví đã tạo vẫn được giữ.
+Nhấp “Tạo ví”, trang hiển thị “Đang tạo x / tổng”và thanh tiến độ, bảng cập nhật mỗi 25 ví. Trong lúc tạo có thể nhấp “Dừng”bất cứ lúc nào, các ví đã tạo vẫn được giữ.
 
-<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Tiến độ tạo"><figcaption><p>Khung đỏ: tiến độ và nút 「Dừng」; bên dưới là các ví đã tạo</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-progress.png" alt="Tiến độ tạo"><figcaption><p>Khung đỏ: tiến độ và nút “Dừng”; bên dưới là các ví đã tạo</p></figcaption></figure>
 
 Tạo xong, bảng liệt kê địa chỉ và private key (cụm từ khôi phục) của từng ví, bước tiếp theo là xuất Excel.
 
 ### 4. Xuất Excel và lưu ngoại tuyến
 
-Nhấp 「Xuất Excel」để xuất toàn bộ số ví vừa tạo. Tệp xuất chứa địa chỉ và private key, là thông tin nhạy cảm dạng văn bản rõ, hãy lưu ở nơi ngoại tuyến, không để trên ổ đám mây, lịch sử chat hay kho công khai.
+Nhấp “Xuất Excel”để xuất toàn bộ số ví vừa tạo. Tệp xuất chứa địa chỉ và private key, là thông tin nhạy cảm dạng văn bản rõ, hãy lưu ở nơi ngoại tuyến, không để trên ổ đám mây, lịch sử chat hay kho công khai.
 
 Nếu chuẩn bị tạo lô tiếp theo, hãy xuất lô hiện tại trước; lô mới sẽ thay bảng hiện tại chứ không cộng dồn.
 
-<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Xuất Excel"><figcaption><p>Khung đỏ: tạo xong nhấp 「Xuất Excel」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-wallets-export.png" alt="Xuất Excel"><figcaption><p>Khung đỏ: tạo xong nhấp “Xuất Excel”</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

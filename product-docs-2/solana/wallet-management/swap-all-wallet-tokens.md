@@ -4,7 +4,7 @@ description: "Bán mọi token được chọn trong ví thành SOL bằng một
 
 # Bán toàn bộ token một cú nhấp
 
-Công cụ **bán toàn bộ một cú nhấp** của GTokenTool quét tài sản trong ví, tích chọn rồi bán token thành SOL. Hỗ trợ hai nguồn là **ví** (đang kết nối) và **khóa riêng**, đồng thời có thể dùng 「Tự tích ≥ $」để tích hàng loạt theo giá trị USD.
+Công cụ **bán toàn bộ một cú nhấp** của GTokenTool quét tài sản trong ví, tích chọn rồi bán token thành SOL. Hỗ trợ hai nguồn là **ví** (đang kết nối) và **khóa riêng**, đồng thời có thể dùng “Tự tích ≥ $”để tích hàng loạt theo giá trị USD.
 
 Phí dịch vụ nền tảng: thu **1%** trên SOL nhận được của mỗi lệnh khớp, trừ luôn trong giao dịch; **hoán đổi thất bại không thu phí**. SOL gốc vẫn ở nguyên trong ví; hỗ trợ SPL và Token-2022. Bán hết **không** tự đóng tài khoản token rỗng (mỗi tài khoản khoảng 0.00204 SOL rent, cần [thu hồi rent](rent-withdrawal.md) riêng).
 
@@ -13,7 +13,7 @@ Phí dịch vụ nền tảng: thu **1%** trên SOL nhận được của mỗi 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), hoặc khóa riêng của ví cần bán hết.
 2. Ví còn đủ SOL trả phí mạng và phí dịch vụ.
 3. Chắc chắn token cần bán có thanh khoản; không có thanh khoản có thể hoán đổi thất bại.
-4. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện 「Connect」khi chưa kết nối thật; khi thao tác hãy kết nối và chọn mainnet.
+4. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện “Connect”khi chưa kết nối thật; khi thao tác hãy kết nối và chọn mainnet.
 
 ## Các bước thao tác
 
@@ -21,17 +21,17 @@ Phí dịch vụ nền tảng: thu **1%** trên SOL nhận được của mỗi 
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken](https://sol.gtokentool.com/zh-CN/walletManagement/swapWalletAllToken)
 
-Mặc định ở chế độ 「Ví」: kết nối ví hiện tại rồi bấm 「Làm mới danh sách」.
+Mặc định ở chế độ “Ví”: kết nối ví hiện tại rồi bấm “Làm mới danh sách”.
 
 <figure><img src="../../.gitbook/assets/en-solwal-swap-source.png" alt="Bán toàn bộ ở chế độ ví"><figcaption><p>Ví nguồn: hai chế độ ví / khóa riêng</p></figcaption></figure>
 
-Nếu dùng chế độ 「Khóa riêng」, nhập khóa riêng theo hướng dẫn (đừng thao tác trong môi trường không tin cậy).
+Nếu dùng chế độ “Khóa riêng”, nhập khóa riêng theo hướng dẫn (đừng thao tác trong môi trường không tin cậy).
 
 <figure><img src="../../.gitbook/assets/en-solwal-swap-private-key.png" alt="Bán toàn bộ ở chế độ khóa riêng"><figcaption><p>Chế độ khóa riêng: nhập khóa riêng rồi mới làm mới danh sách</p></figcaption></figure>
 
 ### 2. Tích token cần bán
 
-Danh sách hiển thị ký hiệu token, địa chỉ, giá trị và số dư. Có thể tích tay, hoặc đặt 「Tự tích ≥ $」rồi bấm 「Tích」 (giá trị demo thường là 1, có thể đổi tùy nhu cầu). Trang tổng hợp số token đã chọn, giá trị đã chọn, tổng giá trị ví…
+Danh sách hiển thị ký hiệu token, địa chỉ, giá trị và số dư. Có thể tích tay, hoặc đặt “Tự tích ≥ $”rồi bấm “Tích” (giá trị demo thường là 1, có thể đổi tùy nhu cầu). Trang tổng hợp số token đã chọn, giá trị đã chọn, tổng giá trị ví…
 
 <figure><img src="../../.gitbook/assets/en-solwal-swap-list.png" alt="Danh sách token và tự tích"><figcaption><p>Danh sách token, ngưỡng tự tích và phần tổng hợp</p></figcaption></figure>
 
@@ -63,7 +63,7 @@ Kiểm tra dòng phí (**Phí: 1%**) rồi gửi giao dịch, xác nhận trong 
 
 ### Q: Danh sách trống thì làm sao?
 
-**A:** Bấm 「Làm mới danh sách」. Nếu vẫn trống thì có thể do không có tài sản, node chậm, hoặc token tạm thời không giao dịch được.
+**A:** Bấm “Làm mới danh sách”. Nếu vẫn trống thì có thể do không có tài sản, node chậm, hoặc token tạm thời không giao dịch được.
 
 ### Q: Giao dịch thất bại có bị trừ phí dịch vụ không?
 

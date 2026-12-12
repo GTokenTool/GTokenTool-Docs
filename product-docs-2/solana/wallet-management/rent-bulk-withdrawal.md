@@ -1,10 +1,10 @@
 ---
-description: "Đóng tài khoản và lấy lại rent hàng loạt ở chế độ 「Nhập ví hàng loạt」của trang thu hồi rent; phí dịch vụ 5%."
+description: "Đóng tài khoản và lấy lại rent hàng loạt ở chế độ “Nhập ví hàng loạt”của trang thu hồi rent; phí dịch vụ 5%."
 ---
 
 # Thu hồi rent hàng loạt Solana
 
-Thu hồi rent hàng loạt và thu hồi rent ở 「Ví hiện tại」là **hai tab** của cùng một công cụ. Mở lối hàng loạt sẽ nhảy tới:
+Thu hồi rent hàng loạt và thu hồi rent ở “Ví hiện tại”là **hai tab** của cùng một công cụ. Mở lối hàng loạt sẽ nhảy tới:
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)
 
@@ -29,7 +29,7 @@ Thu hồi rent hàng loạt và thu hồi rent ở 「Ví hiện tại」là **h
 
 Mở: [https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery)
 
-Xác nhận đang ở tab 「Nhập ví hàng loạt」, tiêu đề vẫn là 「Đóng tài khoản - thu hồi Solana」, dòng phụ nói về việc đóng tài khoản nhàn rỗi hàng loạt để lấy lại rent.
+Xác nhận đang ở tab “Nhập ví hàng loạt”, tiêu đề vẫn là “Đóng tài khoản - thu hồi Solana”, dòng phụ nói về việc đóng tài khoản nhàn rỗi hàng loạt để lấy lại rent.
 
 <figure><img src="../../.gitbook/assets/en-solwal-bulk-top.png" alt="Biểu mẫu thu hồi rent hàng loạt"><figcaption><p>Nhập ví hàng loạt: phí dịch vụ, nhập ví và đóng toàn bộ tài khoản</p></figcaption></figure>
 
@@ -37,7 +37,7 @@ Cũng có thể vào bằng cách chuyển tab từ trang [thu hồi rent](rent-
 
 ### 2. Nhập ví
 
-Bấm 「Nhập ví」, chọn 「Trợ lý ví cục bộ」hoặc 「Nhập ví thủ công」. Khi nhập thủ công, dán khóa riêng theo dòng hoặc tải tệp lên, hệ thống tự loại trùng; có thể tích 「Lưu đồng thời vào trợ lý ví cục bộ」.
+Bấm “Nhập ví”, chọn “Trợ lý ví cục bộ”hoặc “Nhập ví thủ công”. Khi nhập thủ công, dán khóa riêng theo dòng hoặc tải tệp lên, hệ thống tự loại trùng; có thể tích “Lưu đồng thời vào trợ lý ví cục bộ”.
 
 <figure><img src="../../.gitbook/assets/en-solwal-bulk-import-modal.png" alt="Hộp nhập hàng loạt"><figcaption><p>Hộp nhập ví (mỗi dòng một khóa riêng)</p></figcaption></figure>
 
@@ -45,21 +45,21 @@ Bấm 「Nhập ví」, chọn 「Trợ lý ví cục bộ」hoặc 「Nhập v�
 Khóa riêng chỉ được ký cục bộ. Sau khi dùng tính năng có liên quan khóa riêng nên đổi ví kịp thời; đừng vì ngại phiền mà bỏ qua an toàn.
 {% endhint %}
 
-Sau khi nhập có thể xem: địa chỉ ví, tổng số tài khoản, tài khoản rỗng, SOL nhận được, trạng thái, số dư… Có thể bấm 「Làm mới ví」để quét lại.
+Sau khi nhập có thể xem: địa chỉ ví, tổng số tài khoản, tài khoản rỗng, SOL nhận được, trạng thái, số dư… Có thể bấm “Làm mới ví”để quét lại.
 
 ### 3. Chọn phạm vi đóng
 
-Mặc định chỉ xử lý tài khoản rỗng. Bật 「Đóng toàn bộ tài khoản」sẽ đóng tất cả tài khoản quét được — **tài khoản còn token sẽ bị hủy token bên trong trước**, không chỉ tài khoản rỗng. Hãy chắc chắn chúng không còn giá trị rồi mới bật.
+Mặc định chỉ xử lý tài khoản rỗng. Bật “Đóng toàn bộ tài khoản”sẽ đóng tất cả tài khoản quét được — **tài khoản còn token sẽ bị hủy token bên trong trước**, không chỉ tài khoản rỗng. Hãy chắc chắn chúng không còn giá trị rồi mới bật.
 
 ### 4. Trả hộ Gas và địa chỉ nhận (khuyến nghị)
 
-Bật 「Trả hộ Gas (khuyến nghị)」để ví có số dư dồi dào thanh toán GAS cần thiết cho từng địa chỉ.
+Bật “Trả hộ Gas (khuyến nghị)”để ví có số dư dồi dào thanh toán GAS cần thiết cho từng địa chỉ.
 
-「Địa chỉ nhận」cho phép đưa SOL thu hồi về một địa chỉ chỉ định; để trống thì về chính tài khoản tương ứng. Cũng có thể chọn 「Ví hiện tại」.
+“Địa chỉ nhận”cho phép đưa SOL thu hồi về một địa chỉ chỉ định; để trống thì về chính tài khoản tương ứng. Cũng có thể chọn “Ví hiện tại”.
 
 ### 5. Xác nhận thu hồi
 
-Kiểm tra phần tổng hợp (tổng số tài khoản, SOL nhận được, số lượng đã chọn…) rồi bấm 「Thu hồi」và hoàn tất ký. Xong bấm 「Làm mới ví」để kiểm tra trạng thái.
+Kiểm tra phần tổng hợp (tổng số tài khoản, SOL nhận được, số lượng đã chọn…) rồi bấm “Thu hồi”và hoàn tất ký. Xong bấm “Làm mới ví”để kiểm tra trạng thái.
 
 <figure><img src="../../.gitbook/assets/en-solwal-bulk-list.png" alt="Danh sách ví hàng loạt"><figcaption><p>Danh sách ví: địa chỉ, số tài khoản, SOL nhận được và trạng thái</p></figcaption></figure>
 
@@ -74,20 +74,20 @@ Kiểm tra phần tổng hợp (tổng số tài khoản, SOL nhận được, s
 ## Kết quả và lưu ý
 
 * Trạng thái cập nhật và SOL đã về (địa chỉ cũ hoặc địa chỉ nhận chỉ định), có thể đối chiếu trên [Solscan](https://solscan.io).
-* Phí dịch vụ 5%; cụ thể lấy theo dòng 「Phí」trên trang.
-* Dùng chung logic đóng tài khoản với chế độ 「Ví hiện tại」, chỉ khác là hỗ trợ nhiều khóa riêng cùng lúc.
+* Phí dịch vụ 5%; cụ thể lấy theo dòng “Phí”trên trang.
+* Dùng chung logic đóng tài khoản với chế độ “Ví hiện tại”, chỉ khác là hỗ trợ nhiều khóa riêng cùng lúc.
 
 ## Câu hỏi thường gặp
 
 ### Q: Có thể gom rent về một địa chỉ không?
 
-**A:** Được. Điền 「Địa chỉ nhận」là xong; để trống thì về từng tài khoản tương ứng.
+**A:** Được. Điền “Địa chỉ nhận”là xong; để trống thì về từng tài khoản tương ứng.
 
 ### Q: Ví nhập vào không có SOL có thu hồi được không?
 
 **A:** Được, nếu bật trả hộ Gas và ví trả hộ thanh toán phí mạng. Nhớ để ví trả hộ đủ số dư.
 
-### Q: Khác gì so với thu hồi rent ở 「Ví hiện tại」?
+### Q: Khác gì so với thu hồi rent ở “Ví hiện tại”?
 
 **A:** Là hai tab của cùng một trang. Ví hiện tại xử lý ví đã kết nối; chế độ hàng loạt nhập được nhiều khóa riêng để xử lý một lần.
 

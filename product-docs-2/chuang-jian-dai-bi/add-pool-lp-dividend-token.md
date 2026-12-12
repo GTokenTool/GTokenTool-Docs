@@ -6,21 +6,21 @@ description: "Token thêm pool (chia thưởng LP): thuế giao dịch chia theo
 
 Token thêm pool (chia thưởng LP) chia một phần phí mua bán theo trọng số LP cho những nhà cung cấp thanh khoản thật: địa chỉ đã thêm thanh khoản vào pool và nắm LP sẽ nhận chia theo phần của mình. Loại này phù hợp dự án muốn làm sâu pool, giảm trượt giá và khuyến khích làm market maker lâu dài.
 
-Chia thưởng chỉ phát cho LP nên phải có thanh khoản trước; 「Số tiền thêm pool tối thiểu」trên trang dùng để chặn giao dịch thêm pool dưới ngưỡng.
+Chia thưởng chỉ phát cho LP nên phải có thanh khoản trước; “Số tiền thêm pool tối thiểu”trên trang dùng để chặn giao dịch thêm pool dưới ngưỡng.
 
 ## Chuẩn bị
 
 1. Một ví EVM: MetaMask hoặc bất kỳ ví trình duyệt nào hỗ trợ mạng đích. Cách cài xem [Hướng dẫn cài ví MetaMask](../fu-zhu-xin-xi/metamask-installation.md).
 2. Phí: trên BSC, phí triển khai nền tảng của token thêm pool (chia thưởng LP) là **0.05 BNB**; mạng khác lấy theo hiển thị trên trang tạo. Gas on-chain trả riêng.
 3. Thông tin token: tên, ký hiệu, độ chính xác (mặc định 18) và tổng cung. Độ chính xác và tổng cung không đổi được sau khi lên chuỗi.
-4. Ví marketing: địa chỉ nhận phí marketing, có thể nhấp 「Dùng ví hiện tại」để điền nhanh.
+4. Ví marketing: địa chỉ nhận phí marketing, có thể nhấp “Dùng ví hiện tại”để điền nhanh.
 5. Cài đặt chia thưởng: số tiền thêm pool tối thiểu, sàn/route, coin bể gốc và coin chia thưởng.
 
 ## Các bước thao tác
 
 ### 1. Chọn mạng và kết nối ví
 
-Mở trang phát hành [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), chọn mạng trong menu ở đầu trang, nhấp 「Kết nối ví」ở góc phải trên và chọn **Injected**.
+Mở trang phát hành [https://www.gtokentool.com/tokenfactory?chainId=56](https://www.gtokentool.com/tokenfactory?chainId=56), chọn mạng trong menu ở đầu trang, nhấp “Kết nối ví”ở góc phải trên và chọn **Injected**.
 
 <figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
 
@@ -28,27 +28,27 @@ Mở trang phát hành [https://www.gtokentool.com/tokenfactory?chainId=56](http
 
 ### 2. Chọn thêm pool (chia thưởng LP) và điền thông tin cơ bản
 
-Trong 「Chọn loại token」nhấp **Thêm pool (token chia thưởng LP)**, điền tên token, ký hiệu, độ chính xác, tổng cung và địa chỉ ví marketing.
+Trong “Chọn loại token”nhấp **Thêm pool (token chia thưởng LP)**, điền tên token, ký hiệu, độ chính xác, tổng cung và địa chỉ ví marketing.
 
 <figure><img src="../.gitbook/assets/en-lp-form1-2026-12.png" alt=""><figcaption><p>Chọn thêm pool (chia thưởng LP) và điền thông tin cơ bản</p></figcaption></figure>
 
 ### 3. Điền cặp giao dịch và cài đặt chia thưởng
 
-「Số tiền thêm pool tối thiểu」điền theo lượng coin của cặp giao dịch thực tế chuyển vào Pair, ví dụ USDT điền 5, BNB điền lượng tương đương; giao dịch thêm pool dưới mức này sẽ bị rollback.
+“Số tiền thêm pool tối thiểu”điền theo lượng coin của cặp giao dịch thực tế chuyển vào Pair, ví dụ USDT điền 5, BNB điền lượng tương đương; giao dịch thêm pool dưới mức này sẽ bị rollback.
 
-Tiếp theo chọn sàn/route, coin bể gốc và coin chia thưởng. Bật 「Cài đặt phí mua bán」rồi đặt thuế mua/bán và tỷ lệ chia thưởng LP.
+Tiếp theo chọn sàn/route, coin bể gốc và coin chia thưởng. Bật “Cài đặt phí mua bán”rồi đặt thuế mua/bán và tỷ lệ chia thưởng LP.
 
 <figure><img src="../.gitbook/assets/en-lp-form2-2026-12.png" alt=""><figcaption><p>Điền số tiền thêm pool tối thiểu và chọn cặp giao dịch</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và triển khai
 
-Xác nhận 「Phí dịch vụ triển khai nền tảng lần này」là **0.05 BNB**, phí mạng của ví tính riêng. Nhấp 「Tạo token」, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi.
+Xác nhận “Phí dịch vụ triển khai nền tảng lần này”là **0.05 BNB**, phí mạng của ví tính riêng. Nhấp “Tạo token”, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi.
 
-<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lp-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp “Tạo token”</p></figcaption></figure>
 
 ### 5. Sau khi triển khai
 
-Trang hiển thị địa chỉ hợp đồng và lối vào 「Quản lý token」. Muốn token mua bán được còn phải tự tạo pool thêm thanh khoản; có LP và khối lượng giao dịch mới phát sinh chia thưởng.
+Trang hiển thị địa chỉ hợp đồng và lối vào “Quản lý token”. Muốn token mua bán được còn phải tự tạo pool thêm thanh khoản; có LP và khối lượng giao dịch mới phát sinh chia thưởng.
 
 ## Kết quả và lưu ý
 

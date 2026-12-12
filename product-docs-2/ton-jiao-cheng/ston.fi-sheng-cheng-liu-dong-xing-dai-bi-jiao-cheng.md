@@ -6,7 +6,7 @@ description: Thêm thanh khoản cho token TON trên STON.fi, các bước đầ
 
 STON.fi là một trong những sàn giao dịch phi tập trung AMM chính trên TON, hỗ trợ tạo pool, thêm và rút thanh khoản với TON và mọi Jetton. Thêm thanh khoản xong bạn nhận LP Token đại diện cho phần vốn của mình trong pool; phí giao dịch phát sinh sẽ thể hiện trong giá trị LP Token.
 
-Hướng dẫn này đi theo thứ tự 「kết nối ví → chọn token → nhập số lượng → xác nhận」, trình bày toàn bộ quy trình thêm thanh khoản và tạo LP Token trên STON.fi.
+Hướng dẫn này đi theo thứ tự “kết nối ví → chọn token → nhập số lượng → xác nhận”, trình bày toàn bộ quy trình thêm thanh khoản và tạo LP Token trên STON.fi.
 
 ## Chuẩn bị
 

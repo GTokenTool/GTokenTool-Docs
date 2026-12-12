@@ -9,7 +9,7 @@ Mỗi lần thuê từ **65,000**, tối đa **2,000,000,000** năng lượng; t
 1. TronLink, hoặc bất kỳ ví trình duyệt nào inject đối tượng TRON.
 2. Trong ví có đủ TRX trả tiền thuê và phí mạng; đối tượng được ủy quyền năng lượng chính là địa chỉ thanh toán.
 3. Xác định lượng năng lượng cần: một giao dịch TRC-20 thông thường khoảng 32,000 năng lượng, mỗi lần thuê tối thiểu 65,000.
-4. Chọn mạng 「Mạng chính thức」.
+4. Chọn mạng “Mạng chính thức”.
 
 ## Các bước thao tác
 
@@ -23,11 +23,11 @@ Trang hiển thị giá năng lượng thị trường hiện tại, khối lư�
 
 ### 2. Kết nối ví
 
-Nhấp 「Kết nối ví」ở góc phải trên và cấp quyền cho TronLink. Năng lượng được ủy quyền cho địa chỉ ví bạn thanh toán; ô 「Nơi nhận thanh toán」trên trang là địa chỉ thu tiền của thị trường, không cần điền.
+Nhấp “Kết nối ví”ở góc phải trên và cấp quyền cho TronLink. Năng lượng được ủy quyền cho địa chỉ ví bạn thanh toán; ô “Nơi nhận thanh toán”trên trang là địa chỉ thu tiền của thị trường, không cần điền.
 
 ### 3. Điền lượng thuê
 
-Trong 「Lượng thuê」điền số năng lượng cần, mỗi lần trong khoảng 65,000–2,000,000,000. Cũng có thể dùng nút nhanh để cộng thêm 65,000, 100,000 hoặc 1,000,000 năng lượng.
+Trong “Lượng thuê”điền số năng lượng cần, mỗi lần trong khoảng 65,000–2,000,000,000. Cũng có thể dùng nút nhanh để cộng thêm 65,000, 100,000 hoặc 1,000,000 năng lượng.
 
 ### 4. Chọn thời hạn thuê
 
@@ -35,7 +35,7 @@ Thời hạn hỗ trợ 15 phút, 1 giờ, 3 giờ và 1 ngày. Thuê lâu hơn 
 
 ### 5. Kiểm tra báo giá
 
-Điền xong, bên phải hiển thị thông tin đơn, số tiền phải trả và số lần 「dự kiến chuyển được」. Báo giá tính theo giá cố định, giá khớp thực tế lấy theo giá thị trường lúc đặt và được bảo vệ bởi mức trần 100 sun / năng lượng.
+Điền xong, bên phải hiển thị thông tin đơn, số tiền phải trả và số lần “dự kiến chuyển được”. Báo giá tính theo giá cố định, giá khớp thực tế lấy theo giá thị trường lúc đặt và được bảo vệ bởi mức trần 100 sun / năng lượng.
 
 Ví dụ: thuê 100,000 năng lượng trong 1 giờ, báo giá khoảng **8.75 TRX**, dự kiến hoàn thành 3 giao dịch TRC-20 thông thường.
 
@@ -43,7 +43,7 @@ Ví dụ: thuê 100,000 năng lượng trong 1 giờ, báo giá khoảng **8.75 
 
 ### 6. Thanh toán và xác nhận nhận năng lượng
 
-Nhấp 「Thanh toán ngay」và xác nhận giao dịch trong ví. Thanh toán thành công, năng lượng thường về sau khoảng 6 giây, trang chờ tối đa 90 giây; nhận được là gửi giao dịch tiếp được.
+Nhấp “Thanh toán ngay”và xác nhận giao dịch trong ví. Thanh toán thành công, năng lượng thường về sau khoảng 6 giây, trang chờ tối đa 90 giây; nhận được là gửi giao dịch tiếp được.
 
 {% hint style="info" %}
 Năng lượng là quyền sử dụng mua theo thời hạn cố định, hết hạn tự mất hiệu lực, không cần stake TRX và không có thời gian chờ mở khóa.

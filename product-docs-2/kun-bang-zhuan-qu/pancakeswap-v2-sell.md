@@ -27,25 +27,25 @@ Trang không cần kết nối ví: ví thêm bằng nhập khóa riêng hoặc 
 
 ### 2. Điền địa chỉ token và chọn SWAP(V2)
 
-Điền địa chỉ hợp đồng token, xác nhận tên, ký hiệu và độ chính xác hiển thị bên dưới, rồi trong 「Chọn DEX」nhấp **SWAP(V2)**.
+Điền địa chỉ hợp đồng token, xác nhận tên, ký hiệu và độ chính xác hiển thị bên dưới, rồi trong “Chọn DEX”nhấp **SWAP(V2)**.
 
 <figure><img src="../.gitbook/assets/en-bz-v2-sell-01.png" alt=""><figcaption><p>Chọn SWAP(V2), điền địa chỉ token và coin bể gốc</p></figcaption></figure>
 
 ### 3. Chọn coin bể gốc
 
-「Chọn coin bể gốc」mặc định WBNB, cũng có thể chọn coin thường dùng trong danh sách hoặc dán địa chỉ hợp đồng coin bể gốc.
+“Chọn coin bể gốc”mặc định WBNB, cũng có thể chọn coin thường dùng trong danh sách hoặc dán địa chỉ hợp đồng coin bể gốc.
 
-Chọn sai coin bể gốc sẽ không đọc được pool: trang báo 「không đọc được báo giá」. Khi đó xác nhận token ghép pool với coin nào trên PancakeSwap V2 (WBNB, USDT, BUSD…), đổi sang coin đúng là được. Thấy 「Đã tìm thấy pool của token này trên SWAP(V2)」thì route dùng được.
+Chọn sai coin bể gốc sẽ không đọc được pool: trang báo “không đọc được báo giá”. Khi đó xác nhận token ghép pool với coin nào trên PancakeSwap V2 (WBNB, USDT, BUSD…), đổi sang coin đúng là được. Thấy “Đã tìm thấy pool của token này trên SWAP(V2)”thì route dùng được.
 
 ### 4. Đặt trượt giá
 
-「Cài đặt trượt giá」mặc định 10%, chiết khấu theo báo giá số lượng bán thực tế từng ví làm mức khớp tối thiểu. Trượt giá quá nhỏ dễ thất bại, quá lớn có thể nhận giá kém.
+“Cài đặt trượt giá”mặc định 10%, chiết khấu theo báo giá số lượng bán thực tế từng ví làm mức khớp tối thiểu. Trượt giá quá nhỏ dễ thất bại, quá lớn có thể nhận giá kém.
 
 ### 5. Nhập hoặc tạo ví
 
-Nhấp 「Tạo ví」hoặc 「Nhập ví」để mở quản lý ví:
+Nhấp “Tạo ví”hoặc “Nhập ví”để mở quản lý ví:
 
-* **Tạo ví**: điền số lượng rồi nhấp 「Tạo」, ví được mã hóa lưu trong trình duyệt máy; tạo xong xuất khóa riêng sao lưu ngay.
+* **Tạo ví**: điền số lượng rồi nhấp “Tạo”, ví được mã hóa lưu trong trình duyệt máy; tạo xong xuất khóa riêng sao lưu ngay.
 * **Nhập ví**: mỗi dòng một khóa riêng.
 
 Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
@@ -54,19 +54,19 @@ Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
 
 ### 6. Điền số lượng bán từng dòng
 
-Ở cột 「Số lượng bán (ký hiệu)」điền cho từng ví:
+Ở cột “Số lượng bán (ký hiệu)”điền cho từng ví:
 
-* Số lượng giống nhau: điền một số vào 「Số lượng bán đồng nhất」, nhấp 「Áp dụng cho tất cả」;
-* Muốn bán hết: nhấp 「Tối đa」dòng đó;
+* Số lượng giống nhau: điền một số vào “Số lượng bán đồng nhất”, nhấp “Áp dụng cho tất cả”;
+* Muốn bán hết: nhấp “Tối đa”dòng đó;
 * Mỗi dòng đều phải điền, để trống sẽ được nhắc đích danh.
 
 <figure><img src="../.gitbook/assets/en-bz-v2-sell-03.png" alt=""><figcaption><p>Ba ví điền số lượng bán riêng, phí dịch vụ tổng theo bậc</p></figcaption></figure>
 
-### 7. Nhấp 「Bán một cú nhấp」
+### 7. Nhấp “Bán một cú nhấp”
 
 Sau khi nhấp, trang lần lượt **lấy báo giá → lấy nonce → mô phỏng cả bó → ký cục bộ → gửi bundle → chờ đóng gói**. Lệnh nào mô phỏng không qua sẽ dừng trước khi ký, không mất tiền.
 
-Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán từng ví và phí dịch vụ ví thứ 1 trả; mã có thể nhấp 「Trình duyệt khối」để xem.
+Thành công thì “Trạng thái”hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán từng ví và phí dịch vụ ví thứ 1 trả; mã có thể nhấp “Trình duyệt khối”để xem.
 
 <figure><img src="../.gitbook/assets/en-bz-v2-sell-04.png" alt=""><figcaption><p>Bán thành công: approve, bán và phí dịch vụ đã lên chuỗi cùng bó</p></figcaption></figure>
 

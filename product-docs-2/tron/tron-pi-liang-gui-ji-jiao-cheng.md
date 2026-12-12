@@ -48,13 +48,13 @@ Private key chỉ dùng trong bộ nhớ của trang này để ký tại máy: 
 
 Địa chỉ không đủ số dư trả phí dịch vụ sẽ được liệt kê là bất thường trước, không ký ngay.
 
-<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Kiểm tra phí"><figcaption><p>Kiểm tra phí 2 TRX / địa chỉ rồi nhấp 「Bắt đầu thu gom」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-collect-fee.png" alt="Kiểm tra phí"><figcaption><p>Kiểm tra phí 2 TRX / địa chỉ rồi nhấp “Bắt đầu thu gom”</p></figcaption></figure>
 
 ### 5. Bắt đầu thu gom
 
-Nhấp 「Bắt đầu thu gom」và xác nhận theo hướng dẫn. Giao dịch được gửi theo lô 5 giao dịch, khi tra số dư thì xử lý song song 4 địa chỉ một lượt.
+Nhấp “Bắt đầu thu gom”và xác nhận theo hướng dẫn. Giao dịch được gửi theo lô 5 giao dịch, khi tra số dư thì xử lý song song 4 địa chỉ một lượt.
 
-「Mỗi ví chuyển bao nhiêu」để trống là toàn bộ số dư; điền số cố định thì mỗi ví nguồn chỉ chuyển đúng số đó, phần còn lại giữ trong ví cũ.
+“Mỗi ví chuyển bao nhiêu”để trống là toàn bộ số dư; điền số cố định thì mỗi ví nguồn chỉ chuyển đúng số đó, phần còn lại giữ trong ví cũ.
 
 {% hint style="warning" %}
 Không điền số lượng thì công cụ sẽ chuyển toàn bộ tài sản trong ví. Lần đầu dùng, nên chạy thử với một ví nhỏ, chắc chắn địa chỉ đích và số lượng đặt đúng rồi mới làm với danh sách lớn.
@@ -64,7 +64,7 @@ Không điền số lượng thì công cụ sẽ chuyển toàn bộ tài sản
 
 * Phí dịch vụ là 2 TRX cho mỗi địa chỉ được thu gom, năng lượng mạng tính riêng.
 * Thu gom TRC-20 không chuyển theo TRX trong ví; thu gom TRX sẽ trừ phí dịch vụ và phí băng thông.
-* 「Mỗi ví chuyển bao nhiêu」để trống nghĩa là toàn bộ số dư; điền số cố định thì phần còn lại giữ trong ví cũ.
+* “Mỗi ví chuyển bao nhiêu”để trống nghĩa là toàn bộ số dư; điền số cố định thì phần còn lại giữ trong ví cũ.
 * Ví nguồn không có năng lượng sẽ được thuê trước 65,000 năng lượng; khi thu gom TRX, khoản này trừ từ ví nguồn.
 * Private key chỉ dùng trong bộ nhớ trang này để ký, không tải lên máy chủ và không ghi vào bộ nhớ trình duyệt.
 
@@ -84,7 +84,7 @@ Không điền số lượng thì công cụ sẽ chuyển toàn bộ tài sản
 
 ### Q: Có giữ lại một ít số dư được không?
 
-**A:** Được, điền số cố định vào 「Mỗi ví chuyển bao nhiêu」, phần còn lại sẽ ở lại ví cũ.
+**A:** Được, điền số cố định vào “Mỗi ví chuyển bao nhiêu”, phần còn lại sẽ ở lại ví cũ.
 
 ### Q: Thu gom TRC-20 có chuyển theo TRX không?
 

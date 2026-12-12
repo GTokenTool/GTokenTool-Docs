@@ -14,7 +14,7 @@ Quy trình tạo về cơ bản giống [Tạo staking đào coin](create-mining
 
 1. Một ví EVM ([Hướng dẫn cài MetaMask](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)), trong ví có coin gốc để trả phí triển khai và Gas.
 2. **Địa chỉ hợp đồng NFT** cần nhận. Pool chỉ nhận NFT thuộc bộ sưu tập này; trước khi stake, người dùng phải approve NFT.
-3. **Token thưởng**: thưởng người dùng đào được, do ví người tạo phát. Chuẩn bị đủ theo 「thưởng mỗi ngày × số ngày」.
+3. **Token thưởng**: thưởng người dùng đào được, do ví người tạo phát. Chuẩn bị đủ theo “thưởng mỗi ngày × số ngày”.
 4. Quyết định có đặt thời gian khóa và hoa hồng giới thiệu hay không.
 
 ## Các bước thao tác

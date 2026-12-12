@@ -23,7 +23,7 @@ Mở [Gửi NFT hàng loạt](https://gtokentool.com/sendernft?chainId=56), kế
 
 ### 2. Approve và điền địa chỉ nhận
 
-Trước hết approve quyền chuyển NFT của hợp đồng cho hợp đồng công cụ hàng loạt (chỉ một lần), rồi điền từng dòng theo 「địa chỉ nhận, TokenID」, mỗi lô tối đa 200 dòng.
+Trước hết approve quyền chuyển NFT của hợp đồng cho hợp đồng công cụ hàng loạt (chỉ một lần), rồi điền từng dòng theo “địa chỉ nhận, TokenID”, mỗi lô tối đa 200 dòng.
 
 <figure><img src="../.gitbook/assets/en-batch2-nft-list.png" alt=""><figcaption><p>Điền địa chỉ nhận và TokenID</p></figcaption></figure>
 

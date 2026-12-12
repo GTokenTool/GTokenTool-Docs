@@ -30,7 +30,7 @@ Mở trang chính thức của Suiet: [https://suiet.app](https://suiet.app), �
 
 <figure><img src="../.gitbook/assets/1 (14).png" alt=""><figcaption><p>Nhấp biểu tượng trình duyệt Chrome</p></figcaption></figure>
 
-Chuyển sang Chrome Web Store, nhấp 「Thêm vào Chrome」:
+Chuyển sang Chrome Web Store, nhấp “Thêm vào Chrome”:
 
 <figure><img src="../.gitbook/assets/2 (11).png" alt=""><figcaption><p>Nhấp thêm vào Chrome</p></figcaption></figure>
 

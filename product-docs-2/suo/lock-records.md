@@ -4,7 +4,7 @@ description: "Xem khóa token và khóa LP mà ví đã tạo: mở khóa, gia h
 
 # Lịch sử khóa của tôi: mở, gia hạn và khóa thêm
 
-Khóa token và khóa LP sau khi tạo đều vào 「Lịch sử khóa của tôi」. Trang tổng hợp mọi bản ghi bạn tạo theo ví; lượng khóa, đã mở, thời điểm mở và trạng thái đọc trực tiếp từ hợp đồng on-chain.
+Khóa token và khóa LP sau khi tạo đều vào “Lịch sử khóa của tôi”. Trang tổng hợp mọi bản ghi bạn tạo theo ví; lượng khóa, đã mở, thời điểm mở và trạng thái đọc trực tiếp từ hợp đồng on-chain.
 
 ## Chuẩn bị
 
@@ -36,7 +36,7 @@ Chưa đến hạn sẽ không có lối mở khóa, hợp đồng cũng không 
 
 ### 4. Gia hạn khóa
 
-<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Nhấp 「Tăng thời gian khóa」rồi điền thời điểm mở muộn hơn</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock-records-extend.png" alt=""><figcaption><p>Nhấp “Tăng thời gian khóa”rồi điền thời điểm mở muộn hơn</p></figcaption></figure>
 
 Bên phải bản ghi nhấp `Tăng thời gian khóa`, chọn thời điểm muộn hơn thời điểm mở hiện tại. Xác nhận xong, lượng khóa giữ nguyên, chỉ đẩy thời điểm mở ra sau.
 

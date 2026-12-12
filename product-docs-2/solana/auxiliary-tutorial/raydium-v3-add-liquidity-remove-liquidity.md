@@ -4,7 +4,7 @@ description: Hướng dẫn thêm và rút pool trên giao diện chính thức 
 
 # Thêm / rút thanh khoản Raydium V3
 
-「Raydium V3」trong tài liệu cộng đồng thường chỉ đường **pool chuẩn không cần tự tạo OpenBook, phí thấp hơn (CPMM...)**, tương ứng với lựa chọn **CPMM** (và CLMM...) của CreatePool trên GTokenTool. Nhãn nút cụ thể lấy theo giao diện hiện tại của trang Raydium.
+“Raydium V3”trong tài liệu cộng đồng thường chỉ đường **pool chuẩn không cần tự tạo OpenBook, phí thấp hơn (CPMM...)**, tương ứng với lựa chọn **CPMM** (và CLMM...) của CreatePool trên GTokenTool. Nhãn nút cụ thể lấy theo giao diện hiện tại của trang Raydium.
 
 ## Video hướng dẫn
 

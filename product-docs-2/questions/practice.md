@@ -32,11 +32,11 @@ Mục này tập trung vào quy trình kỹ thuật phát hành token, từ ch�
 * **Phí hoàn lưu:** một phần token trong giao dịch tự động thêm vào bể thanh khoản, bảo đảm giao dịch luôn có thanh khoản.
 * **Phí chia thưởng người giữ:** một phần token trong giao dịch dùng để mua token chia thưởng và gửi cho người nắm giữ.
 * **Phí chia thưởng LP:** một phần token trong giao dịch dùng để mua token chia thưởng và gửi cho người nắm LP.
-* **Số token nắm giữ tối đa:** một ví tối đa giữ được bao nhiêu token, ngăn 「cá voi」thao túng.
+* **Số token nắm giữ tối đa:** một ví tối đa giữ được bao nhiêu token, ngăn “cá voi”thao túng.
 * **Hoa hồng giới thiệu:** người dùng có thể liên kết quan hệ trên-dưới qua airdrop; khi cấp dưới giao dịch, cấp trên nhận phí giới thiệu. Hoa hồng giới thiệu chỉ thêm được tối đa 3 cấp; đơn vị thuế hoa hồng là %.
 * **Bật giao dịch thủ công:** sau khi tạo bể thanh khoản, phải tự bật tính năng này thì token mới giao dịch được, nếu không sẽ không giao dịch được.
 * **Tăng địa chỉ nắm giữ:** khi người dùng giao dịch, hệ thống airdrop đơn vị token nhỏ nhất đến địa chỉ ngẫu nhiên để tăng số địa chỉ nắm giữ, không vượt quá 10 địa chỉ.
-* **Diệt bot:** khi bật giao dịch, nếu phát hiện địa chỉ mua trong thời gian ngắn sẽ bị coi là 「bot」và đưa vào danh sách đen, ngăn bot xả hàng.
+* **Diệt bot:** khi bật giao dịch, nếu phát hiện địa chỉ mua trong thời gian ngắn sẽ bị coi là “bot”và đưa vào danh sách đen, ngăn bot xả hàng.
 * **Token chuẩn:** không có tính năng/thuế/quyền gì, chỉ là một token thuần, kiểm tra rủi ro toàn xanh.
 * **Chia thưởng người giữ:** người dùng nắm token sẽ nhận cổ tức bằng một loại token khác (như USDT, BNB…).
 * **Token hoàn lưu marketing:** chế độ này cho phép đặt thuế tự động thêm thanh khoản, bảo đảm bể thanh khoản không bao giờ cạn. Cũng có thể đặt thuế marketing để tạo thêm thu nhập cho dự án.

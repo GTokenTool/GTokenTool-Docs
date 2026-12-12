@@ -20,13 +20,13 @@ Hợp đồng chia thưởng khi kiểm tra trên Ave có thể hiện cảnh b�
 * Nhóm Telegram của Ave: [https://t.me/ave\_community\_zh](https://t.me/ave_community_zh)
 * Câu nhắn mẫu: Chào admin, đây là địa chỉ hợp đồng (hợp đồng của bạn) đã từ bỏ quyền, nhờ admin kiểm tra lại giúp, cảm ơn.
 
-Nếu admin không phản hồi thì nghĩa là phải bỏ tiền ra audit. Trong kết quả kiểm tra, Ave gắn cho token nhãn 「đã hoàn thành audit」, mặc định token đã audit đều toàn xanh. Chỉ có điều phải trả phí, khoảng 100U.
+Nếu admin không phản hồi thì nghĩa là phải bỏ tiền ra audit. Trong kết quả kiểm tra, Ave gắn cho token nhãn “đã hoàn thành audit”, mặc định token đã audit đều toàn xanh. Chỉ có điều phải trả phí, khoảng 100U.
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-01-26_16-32-26.png" alt=""><figcaption></figcaption></figure>
 
 ### 3. Thuế mua hiển thị 100% thì xử lý thế nào?
 
-Nếu khi tạo hợp đồng bạn bật tính năng 「mở bán thủ công」 thì trước lúc mở bán, thuế mua sẽ là 100% vì người khác không mua được. Sau khi mở bán, dùng địa chỉ không nằm trong whitelist **(địa chỉ không có quyền và không phải địa chỉ marketing)** mua vài lệnh để chứng minh ai cũng mua được. Ave thấy các giao dịch này sẽ tự hạ thuế mua xuống.
+Nếu khi tạo hợp đồng bạn bật tính năng “mở bán thủ công” thì trước lúc mở bán, thuế mua sẽ là 100% vì người khác không mua được. Sau khi mở bán, dùng địa chỉ không nằm trong whitelist **(địa chỉ không có quyền và không phải địa chỉ marketing)** mua vài lệnh để chứng minh ai cũng mua được. Ave thấy các giao dịch này sẽ tự hạ thuế mua xuống.
 
 ### 4. Vì sao thuế bán hiển thị không chính xác? <a href="#id-4-mai-chu-shuilwei-shen-me-bu-zhun-que" id="id-4-mai-chu-shuilwei-shen-me-bu-zhun-que"></a>
 

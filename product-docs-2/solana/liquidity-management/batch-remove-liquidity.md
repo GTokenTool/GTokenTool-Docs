@@ -32,7 +32,7 @@ Mỗi vị thế tích chọn độc lập. Trang hàng loạt sẽ rút **toàn
 
 ### 4. Xác nhận tóm tắt và ký
 
-Kiểm tra 「Đã chọn」và 「Phí dịch vụ 0.001 SOL × N」rồi bấm thao tác và xác nhận trong ví. Mỗi pool thường là một giao dịch riêng, ví có thể yêu cầu ký liên tiếp.
+Kiểm tra “Đã chọn”và “Phí dịch vụ 0.001 SOL × N”rồi bấm thao tác và xác nhận trong ví. Mỗi pool thường là một giao dịch riêng, ví có thể yêu cầu ký liên tiếp.
 
 ## Kết quả và lưu ý
 

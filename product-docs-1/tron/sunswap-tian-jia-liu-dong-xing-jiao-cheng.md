@@ -6,37 +6,37 @@
 
 ### V3
 
-1. 「Earn」 → 「Liquidity Pools」를 눌러 유동성 풀 페이지로 들어가 「V3」를 선택한 뒤, 풀 페이지의 「Add Liquidity」 버튼 또는 풀 목록 오른쪽의 「Deposit」 버튼을 누릅니다.
+1. “Earn” → “Liquidity Pools”를 눌러 유동성 풀 페이지로 들어가 “V3”를 선택한 뒤, 풀 페이지의 “Add Liquidity” 버튼 또는 풀 목록 오른쪽의 “Deposit” 버튼을 누릅니다.
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-pools-v3.png" alt=""><figcaption></figcaption></figure>
 
-2. 「Add Liquidity」 또는 풀 목록의 「Deposit」을 누르면 유동성 추가 페이지로 이동하며, 수수료 등급과 가격 범위 설정은 조작할 수 없고 추가할 토큰 수량만 입력할 수 있습니다. 수량을 입력한 뒤 「Supply」 버튼을 누릅니다.
+2. “Add Liquidity” 또는 풀 목록의 “Deposit”을 누르면 유동성 추가 페이지로 이동하며, 수수료 등급과 가격 범위 설정은 조작할 수 없고 추가할 토큰 수량만 입력할 수 있습니다. 수량을 입력한 뒤 “Supply” 버튼을 누릅니다.
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-v3-amount.png" alt=""><figcaption></figcaption></figure>
 
-3. 공급을 확인하고 서명하면 유동성 추가가 완료되며 「Liquidity added successfully」 팝업이 뜹니다. 추가가 성공하면 해당 유동성 상세 페이지에서 추가된 유동성 가치와 토큰 수량이 갱신된 것을 볼 수 있습니다.
+3. 공급을 확인하고 서명하면 유동성 추가가 완료되며 “Liquidity added successfully” 팝업이 뜹니다. 추가가 성공하면 해당 유동성 상세 페이지에서 추가된 유동성 가치와 토큰 수량이 갱신된 것을 볼 수 있습니다.
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-v3-preview.png" alt=""><figcaption></figcaption></figure>
 
 ### V1/V2 <a href="#v1-v2" id="v1-v2"></a>
 
-1. 「Earn」 → 「Liquidity Pools」를 눌러 유동성 풀 페이지로 들어가 「V1」 또는 「V2」를 선택한 뒤, 풀 페이지의 「Add Liquidity」 버튼 또는 풀 목록 오른쪽의 「Deposit」 버튼을 누릅니다.
+1. “Earn” → “Liquidity Pools”를 눌러 유동성 풀 페이지로 들어가 “V1” 또는 “V2”를 선택한 뒤, 풀 페이지의 “Add Liquidity” 버튼 또는 풀 목록 오른쪽의 “Deposit” 버튼을 누릅니다.
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-pools-v2.png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-pools-v1.png" alt=""><figcaption></figcaption></figure>
 
-2. 유동성을 추가할 두 토큰을 선택하고(V1은 둘 중 하나가 반드시 TRX) 수량을 입력한 뒤 「Supply」 버튼을 누릅니다.
+2. 유동성을 추가할 두 토큰을 선택하고(V1은 둘 중 하나가 반드시 TRX) 수량을 입력한 뒤 “Supply” 버튼을 누릅니다.
 
 > 참고: 플랫폼은 해당 풀의 토큰 쌍 상대 가격을 기준으로, 입력한 한쪽 토큰 수량에 필요한 반대쪽 토큰 수량을 자동 계산합니다.
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-v2-amount.png" alt=""><figcaption></figcaption></figure>
 
-3. 유동성 공급 확인 창에서 「Confirm Supply」 버튼을 누릅니다.
+3. 유동성 공급 확인 창에서 “Confirm Supply” 버튼을 누릅니다.
 
 <figure><img src="../.gitbook/assets/en-tron2-sun-v2-confirm.png" alt=""><figcaption></figcaption></figure>
 
-4. 페이지에 자금 추가가 지갑 확인을 기다린다고 표시되면 TronLink 서명 요청 팝업에서 「Accept」 버튼을 누릅니다.
+4. 페이지에 자금 추가가 지갑 확인을 기다린다고 표시되면 TronLink 서명 요청 팝업에서 “Accept” 버튼을 누릅니다.
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-26-56.png" alt="" width="375"><figcaption></figcaption></figure>
 
@@ -44,7 +44,7 @@
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-27-42.png" alt=""><figcaption></figcaption></figure>
 
-6. 몇 초 뒤 페이지 오른쪽 위에 유동성 추가 상태가 「Confirmed」로 표시되면 유동성 추가가 완료된 것입니다.
+6. 몇 초 뒤 페이지 오른쪽 위에 유동성 추가 상태가 “Confirmed”로 표시되면 유동성 추가가 완료된 것입니다.
 
 <figure><img src="../.gitbook/assets/Snipaste_2026-01-08_15-28-27.png" alt=""><figcaption></figcaption></figure>
 

@@ -35,7 +35,7 @@ Mở [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 * **Địa chỉ token**: địa chỉ hợp đồng ERC-20 cần khóa. Điền vào sẽ đọc tên, ký hiệu, độ chính xác và số dư ví.
 * **Lượng khóa**: số token khóa, không vượt số dư ví. Nút `Tối đa` bên cạnh điền toàn bộ số dư.
 * **Thời điểm mở khóa**: phải là thời gian tương lai, đến hạn mới mở được.
-* **Tên khóa**: ghi vào hợp đồng, có thể để trống, ví dụ 「Khóa đội ngũ」, tối đa 200 ký tự.
+* **Tên khóa**: ghi vào hợp đồng, có thể để trống, ví dụ “Khóa đội ngũ”, tối đa 200 ký tự.
 
 <figure><img src="../.gitbook/assets/en-lock2-token-form-2026-12.png" alt=""><figcaption><p>Điền địa chỉ token, lượng khóa, thời điểm mở và tên khóa</p></figcaption></figure>
 
@@ -43,7 +43,7 @@ Mở [https://www.gtokentool.com/tokenlock?chainId=56](https://www.gtokentool.co
 
 Lần đầu khóa cần approve token cho hợp đồng khóa; hạn mức approve đủ thì bỏ qua approve và khóa luôn.
 
-<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Nhấp 「Xác nhận khóa」, hoàn tất approve và khóa trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-token-submit-2026-12.png" alt=""><figcaption><p>Nhấp “Xác nhận khóa”, hoàn tất approve và khóa trong ví</p></figcaption></figure>
 
 Nhấp `Xác nhận khóa`, hoàn tất approve và giao dịch khóa trong ví. Thành công thì thấy bản ghi khóa trong [Lịch sử khóa của tôi](https://www.gtokentool.com/lockrecords?chainId=56).
 
@@ -57,7 +57,7 @@ Nhấp `Xác nhận khóa`, hoàn tất approve và giao dịch khóa trong ví.
 
 Chi tiết thao tác xem [Lịch sử khóa: mở, gia hạn và khóa thêm](lock-records.md).
 
-<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong 「Lịch sử khóa của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong “Lịch sử khóa của tôi”</p></figcaption></figure>
 
 ## Câu hỏi thường gặp
 
@@ -67,11 +67,11 @@ Chi tiết thao tác xem [Lịch sử khóa: mở, gia hạn và khóa thêm](lo
 
 ### Q: Thời gian khóa sửa được không?
 
-**A:** Chỉ kéo dài, không đẩy sớm. Trong 「Lịch sử khóa của tôi」nhấp 「Tăng thời gian khóa」và chọn thời điểm muộn hơn.
+**A:** Chỉ kéo dài, không đẩy sớm. Trong “Lịch sử khóa của tôi”nhấp “Tăng thời gian khóa”và chọn thời điểm muộn hơn.
 
 ### Q: Khóa nhiều lần được không?
 
-**A:** Được. Mỗi lần khóa tạo một bản ghi riêng; cũng có thể nhấp 「Khóa thêm」trên bản ghi có sẵn để thêm lượng.
+**A:** Được. Mỗi lần khóa tạo một bản ghi riêng; cũng có thể nhấp “Khóa thêm”trên bản ghi có sẵn để thêm lượng.
 
 ### Q: Dữ liệu khóa có công khai không?
 

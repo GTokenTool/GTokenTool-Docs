@@ -13,7 +13,7 @@ Phí dịch vụ nền tảng là **30 TRX / lô**, mỗi lô tối đa **200** 
 1. TronLink, hoặc bất kỳ ví trình duyệt nào inject đối tượng TRON.
 2. TRX hoặc token TRC-20 cần gửi, cùng danh sách nhận; danh sách chỉ cần hai cột: địa chỉ, số lượng.
 3. Trong ví để đủ TRX: mỗi lô 30 TRX phí dịch vụ, cộng năng lượng mạng; danh sách quá 200 địa chỉ sẽ được chia thành nhiều lô.
-4. Chọn mạng 「Mạng chính thức」. Hợp đồng gửi hàng loạt chỉ triển khai trên mainnet, trên testnet tính năng này đóng.
+4. Chọn mạng “Mạng chính thức”. Hợp đồng gửi hàng loạt chỉ triển khai trên mainnet, trên testnet tính năng này đóng.
 
 ## Các bước thao tác
 
@@ -21,7 +21,7 @@ Phí dịch vụ nền tảng là **30 TRX / lô**, mỗi lô tối đa **200** 
 
 Mở trang: [https://tron.gtokentool.com/batchSender](https://tron.gtokentool.com/batchSender)
 
-Nhấp 「Kết nối ví」ở góc phải trên và cấp quyền cho TronLink, mạng giữ ở 「Mạng chính thức」.
+Nhấp “Kết nối ví”ở góc phải trên và cấp quyền cho TronLink, mạng giữ ở “Mạng chính thức”.
 
 <figure><img src="../.gitbook/assets/en-tron2-batch-connect.png" alt="Kết nối ví"><figcaption><p>Kiểm tra mạng ở góc phải trên và kết nối ví</p></figcaption></figure>
 
@@ -47,7 +47,7 @@ Trang có mẫu danh sách để tải về. Trước khi tính tổng, địa c
 
 Điền xong danh sách thì đặt số lượng, có hai cách:
 
-* **Số lượng đồng nhất**: mọi địa chỉ cùng một số, nhập rồi nhấp 「Áp dụng cho tất cả」.
+* **Số lượng đồng nhất**: mọi địa chỉ cùng một số, nhập rồi nhấp “Áp dụng cho tất cả”.
 * **Ngẫu nhiên trong khoảng**: cho giá trị nhỏ nhất và lớn nhất, phân ngẫu nhiên theo từng dòng, giữ tối đa 6 chữ số thập phân.
 
 Số lượng phải khớp số chữ số thập phân của token.
@@ -56,7 +56,7 @@ Số lượng phải khớp số chữ số thập phân của token.
 
 ### 5. Kiểm tra bản xem trước và phí
 
-「Xem trước ghép cặp」liệt kê từng dòng địa chỉ đi kèm số lượng, hãy kiểm tra từng dòng trước khi gửi.
+“Xem trước ghép cặp”liệt kê từng dòng địa chỉ đi kèm số lượng, hãy kiểm tra từng dòng trước khi gửi.
 
 Chi phí gồm hai phần:
 
@@ -65,11 +65,11 @@ Chi phí gồm hai phần:
 
 Danh sách quá 200 địa chỉ sẽ tự cắt thành các lô liên tiếp, mỗi lô thu 30 TRX.
 
-<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Kiểm tra xem trước và phí"><figcaption><p>Kiểm tra xem trước ghép cặp và phí rồi nhấp 「Bắt đầu airdrop」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-batch-fee.png" alt="Kiểm tra xem trước và phí"><figcaption><p>Kiểm tra xem trước ghép cặp và phí rồi nhấp “Bắt đầu airdrop”</p></figcaption></figure>
 
 ### 6. Ký và gửi
 
-Một danh sách chỉ cần xác nhận ký một lần. Nhấp 「Bắt đầu airdrop」và xác nhận trong cửa sổ TronLink; góc phải dưới trang hiển thị tiến độ gửi và trạng thái giao dịch, xong có thể đối chiếu kết quả từng dòng.
+Một danh sách chỉ cần xác nhận ký một lần. Nhấp “Bắt đầu airdrop”và xác nhận trong cửa sổ TronLink; góc phải dưới trang hiển thị tiến độ gửi và trạng thái giao dịch, xong có thể đối chiếu kết quả từng dòng.
 
 {% hint style="info" %}
 Khi gửi TRC-20, chỉ tổng tiền của lô này được cấp quyền cho hợp đồng hàng loạt, không đụng tới các khoản khác trong ví.

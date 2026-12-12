@@ -4,7 +4,7 @@ description: "Vừa tạo pool thanh khoản PancakeSwap V2 vừa mua lần đ�
 
 # Tạo pool và mua tranh cùng lúc (chỉ BNB)
 
-Token mới phát hành không có giá vì chưa có cặp giao dịch — giá chỉ tồn tại trong bể thanh khoản. **Tạo pool và mua tranh cùng lúc** đóng gói 「tạo pool V2」và 「mua lần đầu bằng nhiều ví」thành một bó giao dịch, sao cho lệnh tạo pool và các lệnh mua rơi vào cùng khối, giảm khoảng thời gian để bot chen ngang.
+Token mới phát hành không có giá vì chưa có cặp giao dịch — giá chỉ tồn tại trong bể thanh khoản. **Tạo pool và mua tranh cùng lúc** đóng gói “tạo pool V2”và “mua lần đầu bằng nhiều ví”thành một bó giao dịch, sao cho lệnh tạo pool và các lệnh mua rơi vào cùng khối, giảm khoảng thời gian để bot chen ngang.
 
 Toàn bộ quy trình **không cần kết nối ví trình duyệt**: tạo pool và phí nền tảng do ví tạo (nhập khóa riêng) khởi tạo, ví mua thêm bằng cách nhập khóa riêng hoặc tạo mới; khóa riêng chỉ ký cục bộ.
 
@@ -29,7 +29,7 @@ Trang không cần kết nối ví; ví tạo pool nhập khóa riêng ở bư�
 
 ### 2. Nhập khóa riêng ví tạo
 
-Điền khóa riêng vào 「Khóa riêng ví tạo thanh khoản」 (64 ký tự hex, có thể kèm 0x).
+Điền khóa riêng vào “Khóa riêng ví tạo thanh khoản” (64 ký tự hex, có thể kèm 0x).
 
 Bên dưới hiển thị **địa chỉ ví** và **số dư BNB**. Tạo pool, phí nền tảng và Gas cho lệnh mua của ví tạo đều trừ từ đây; số dư phải đủ.
 
@@ -52,7 +52,7 @@ Hai số lượng quyết định giá mở bán: `Số lượng TokenA ÷ Số 
 
 ### 4. Đặt công tắc giao dịch (tùy chọn)
 
-Nếu hợp đồng TokenB có phương thức không tham số kiểu 「mở giao dịch」 (ví dụ `openTrading`), có thể chọn 「Công tắc giao dịch」và điền tên phương thức. Sau khi tạo pool sẽ gọi phương thức này, tránh phải mở giao dịch thủ công.
+Nếu hợp đồng TokenB có phương thức không tham số kiểu “mở giao dịch” (ví dụ `openTrading`), có thể chọn “Công tắc giao dịch”và điền tên phương thức. Sau khi tạo pool sẽ gọi phương thức này, tránh phải mở giao dịch thủ công.
 
 Không chắc TokenB có phương thức này thì để trống.
 
@@ -60,18 +60,18 @@ Không chắc TokenB có phương thức này thì để trống.
 
 ### 5. Nhập hoặc tạo ví mua
 
-Trong 「Cài đặt tham số mua · Hộp công cụ」nhấp 「Tạo ví」hoặc 「Nhập ví」:
+Trong “Cài đặt tham số mua · Hộp công cụ”nhấp “Tạo ví”hoặc “Nhập ví”:
 
-* Số tiền mua của từng ví điền trực tiếp ở cột 「Số tiền mua」, mỗi dòng đều phải điền;
-* Số lượng giống nhau dùng 「Số tiền mua đồng nhất」+「Áp dụng cho tất cả」;
+* Số tiền mua của từng ví điền trực tiếp ở cột “Số tiền mua”, mỗi dòng đều phải điền;
+* Số lượng giống nhau dùng “Số tiền mua đồng nhất”+“Áp dụng cho tất cả”;
 * Mỗi ví để dư khoảng 0.001 BNB làm Gas;
 * Phí dịch vụ nền tảng và phí tạo pool do ví tạo phía trên trả chung; ví trong bảng chỉ chịu lệnh mua và Gas của mình.
 
 <figure><img src="../.gitbook/assets/en-bz-liqbuy-buy-wallets.png" alt=""><figcaption><p>Tạo 3 ví mua, điền số tiền mua từng dòng</p></figcaption></figure>
 
-### 6. Nhấp 「Xác nhận」
+### 6. Nhấp “Xác nhận”
 
-Xác nhận 「Tổng phí dịch vụ」 (0.005 BNB/địa chỉ) và tổng mua rồi nhấp 「Xác nhận」.
+Xác nhận “Tổng phí dịch vụ” (0.005 BNB/địa chỉ) và tổng mua rồi nhấp “Xác nhận”.
 
 Trang sẽ mô phỏng toàn bó trước; lệnh nào không qua là dừng, không mất tiền. Mô phỏng qua mới ký cục bộ và gửi:
 
@@ -80,7 +80,7 @@ Trang sẽ mô phỏng toàn bó trước; lệnh nào không qua là dừng, kh
 3. Tạo pool thanh khoản V2;
 4. Mua lần đầu từng ví.
 
-Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên dưới liệt kê từng giao dịch trong bó (ví dụ 3 ví thì tổng 6 lệnh), mã có thể nhấp 「Trình duyệt khối」để xem.
+Thành công thì “Trạng thái”hiển thị **Đã lên chuỗi**, bên dưới liệt kê từng giao dịch trong bó (ví dụ 3 ví thì tổng 6 lệnh), mã có thể nhấp “Trình duyệt khối”để xem.
 
 <figure><img src="../.gitbook/assets/en-bz-liqbuy-on-chain.png" alt=""><figcaption><p>Tạo pool và mua thành công: phí nền tảng, tạo pool và các lệnh mua cùng khối</p></figcaption></figure>
 
@@ -108,7 +108,7 @@ Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên d�
 
 ### Q: Công tắc giao dịch có nhất thiết phải điền?
 
-**A:** Chỉ cần khi hợp đồng TokenB có phương thức không tham số kiểu 「mở giao dịch」; không có thì để trống, không ảnh hưởng tạo pool và mua.
+**A:** Chỉ cần khi hợp đồng TokenB có phương thức không tham số kiểu “mở giao dịch”; không có thì để trống, không ảnh hưởng tạo pool và mua.
 
 ### Q: Trang này hỗ trợ testnet không?
 

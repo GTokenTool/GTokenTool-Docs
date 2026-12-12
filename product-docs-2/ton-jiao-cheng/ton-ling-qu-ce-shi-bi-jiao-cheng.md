@@ -16,19 +16,19 @@ TON trên testnet chỉ dùng để thử phát hành token, gửi hàng loạt 
 
 ### 1. Mở bot nhận coin test
 
-Nhấp vào địa chỉ nhận coin test: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot), nhấp 「`Gửi tin nhắn`」.
+Nhấp vào địa chỉ nhận coin test: [https://t.me/testgiver_ton_bot](https://t.me/testgiver_ton_bot), nhấp “`Gửi tin nhắn`”.
 
 <figure><img src="../.gitbook/assets/en-ton2-telegram-faucet.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 2. Nhấp bắt đầu trong Telegram
 
-Vào khung chat Telegram, nhấp 「`Bắt đầu`」ở phía dưới.
+Vào khung chat Telegram, nhấp “`Bắt đầu`”ở phía dưới.
 
 <figure><img src="../.gitbook/assets/image (334).png" alt="" width="563"><figcaption></figcaption></figure>
 
 ### 3. Chọn nhận 5 TON coin test
 
-Bạn sẽ nhận được một tin nhắn, chọn 「`Get 5 TON in testnet`」.
+Bạn sẽ nhận được một tin nhắn, chọn “`Get 5 TON in testnet`”.
 
 <figure><img src="../.gitbook/assets/image (335).png" alt="" width="563"><figcaption></figcaption></figure>
 

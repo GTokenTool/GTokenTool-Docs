@@ -6,9 +6,9 @@ description: Jito Bundle (bó giao dịch) giúp nhiều giao dịch thực thi 
 
 ## Jito Bundle là gì?
 
-Jito Bundle gom nhiều giao dịch lại, cố gắng thực thi theo thứ tự và **nguyên tử**: các giao dịch trong bó hoặc cùng lên chuỗi theo thiết kế, hoặc tránh được tình huống 「chỉ thành công một nửa」khi thất bại (kết quả cụ thể tùy bên bảo lãnh/xây dựng block).
+Jito Bundle gom nhiều giao dịch lại, cố gắng thực thi theo thứ tự và **nguyên tử**: các giao dịch trong bó hoặc cùng lên chuỗi theo thiết kế, hoặc tránh được tình huống “chỉ thành công một nửa”khi thất bại (kết quả cụ thể tùy bên bảo lãnh/xây dựng block).
 
-Ví dụ dễ hiểu: nếu 「tạo thanh khoản + mua」được gói thành một bó, sẽ giảm rủi ro bị sandwich hoặc bị chen ngang khi hai lệnh lên chuỗi riêng rẽ.
+Ví dụ dễ hiểu: nếu “tạo thanh khoản + mua”được gói thành một bó, sẽ giảm rủi ro bị sandwich hoặc bị chen ngang khi hai lệnh lên chuỗi riêng rẽ.
 
 ## Liên hệ với GTokenTool
 

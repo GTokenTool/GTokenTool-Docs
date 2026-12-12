@@ -1,6 +1,5 @@
 ---
 description: "GTokenTool transforme tout le parcours on-chain « émettre un token → créer le pool → verrouiller → distribuer par lots → animer la capitalisation » en outils prêts à l’emploi : changez de chaîne, et c’est parti."
-icon: list
 ---
 
 # Aperçu des fonctionnalités

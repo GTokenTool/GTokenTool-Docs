@@ -4,7 +4,7 @@ description: "Phát vốn khởi động qua nhiều ví trung gian theo lô, kh
 
 # Chuyển ẩn danh
 
-Chuyển ẩn danh phát vốn khởi động từ một địa chỉ có tiền cho một loạt ví mới, nhưng không để cùng một địa chỉ chuyển trực tiếp cho từng ví: tiền đi qua vài địa chỉ trung gian, số tiền và khoảng thời gian ngẫu nhiên hóa, mỗi địa chỉ một giao dịch riêng, giảm liên hệ trực quan 「một lệnh chuyển là gom chung」.
+Chuyển ẩn danh phát vốn khởi động từ một địa chỉ có tiền cho một loạt ví mới, nhưng không để cùng một địa chỉ chuyển trực tiếp cho từng ví: tiền đi qua vài địa chỉ trung gian, số tiền và khoảng thời gian ngẫu nhiên hóa, mỗi địa chỉ một giao dịch riêng, giảm liên hệ trực quan “một lệnh chuyển là gom chung”.
 
 Ba bước: tạo ví trung gian → chuyển tiền → xem tiến độ.
 
@@ -19,11 +19,11 @@ Ba bước: tạo ví trung gian → chuyển tiền → xem tiến độ.
 
 ### 1. Tạo ví trung gian
 
-Trong STEP 01 điền số trung gian, nhấp 「Tạo 1 trung gian」hoặc tạo theo số lượng. Ví trung gian sinh cục bộ, không cần chuẩn bị trước.
+Trong STEP 01 điền số trung gian, nhấp “Tạo 1 trung gian”hoặc tạo theo số lượng. Ví trung gian sinh cục bộ, không cần chuẩn bị trước.
 
 <figure><img src="../../.gitbook/assets/en-ft-distribute-step1.png" alt=""><figcaption><p>STEP 01: điền số trung gian và tạo ví trung gian</p></figcaption></figure>
 
-Tạo xong trang hiển thị cụm từ khôi phục. Xác nhận đã lưu ngoại tuyến, chọn 「Tôi đã lưu cụm từ khôi phục」rồi nhấp tiếp.
+Tạo xong trang hiển thị cụm từ khôi phục. Xác nhận đã lưu ngoại tuyến, chọn “Tôi đã lưu cụm từ khôi phục”rồi nhấp tiếp.
 
 <figure><img src="../../.gitbook/assets/en-ft-distribute-seed.png" alt=""><figcaption><p>Lưu cụm từ khôi phục sau khi tạo ví trung gian</p></figcaption></figure>
 
@@ -32,7 +32,7 @@ Tạo xong trang hiển thị cụm từ khôi phục. Xác nhận đã lưu ngo
 Vào STEP 02, điền:
 
 * **Khóa riêng ví xuất tiền**: địa chỉ đang giữ số tiền này.
-* **Số tiền chuyển**: chuyển bao nhiêu khỏi ví; nhấp 「Chuyển tất cả」sẽ rút sạch ví đó.
+* **Số tiền chuyển**: chuyển bao nhiêu khỏi ví; nhấp “Chuyển tất cả”sẽ rút sạch ví đó.
 * **Địa chỉ đến**: ví nhận tiền cuối cùng hoặc địa chỉ nạp sàn.
 
 Trang hiển thị Gas trung gian, phí dịch vụ, Gas ví xuất tiền và số dự kiến đến.
@@ -41,13 +41,13 @@ Trang hiển thị Gas trung gian, phí dịch vụ, Gas ví xuất tiền và s
 
 ### 3. Xem tiến độ
 
-Nhấp 「Bắt đầu chuyển tiền」, xác nhận từng lệnh theo hướng dẫn. Vào STEP 03 xem tiến độ và trạng thái giao dịch từng chặng.
+Nhấp “Bắt đầu chuyển tiền”, xác nhận từng lệnh theo hướng dẫn. Vào STEP 03 xem tiến độ và trạng thái giao dịch từng chặng.
 
 ## Kết quả và lưu ý
 
 * Mỗi địa chỉ trung gian thêm thu 0.0001 BNB, Gas mỗi chặng tính riêng; chuỗi khác thu 0.0001 coin chính.
 * Càng nhiều trung gian càng khó nối chuỗi, nhưng càng chậm và đắt; thường 1–5 là đủ.
-* Chỉ giảm liên hệ 「chuyển trực tiếp」, on-chain không có ẩn danh tuyệt đối; thói quen thời gian và số tiền vẫn có thể bị phân tích.
+* Chỉ giảm liên hệ “chuyển trực tiếp”, on-chain không có ẩn danh tuyệt đối; thói quen thời gian và số tiền vẫn có thể bị phân tích.
 * Cụm từ khôi phục trung gian phải lưu ngoại tuyến; mất có thể không tiếp tục được, tiền kẹt ở địa chỉ trung gian.
 
 ## Câu hỏi thường gặp

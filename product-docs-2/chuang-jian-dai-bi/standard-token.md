@@ -26,7 +26,7 @@ Cần thuế giao dịch hoặc cơ chế chia thưởng thì xem trước [So s
 
 Mở [trang tạo token](https://www.gtokentool.com/tokenfactory?chainId=56), chọn mạng muốn triển khai trong menu mạng ở đầu trang; cũng có thể thêm `?chainId=` vào thanh địa chỉ để mở thẳng mạng tương ứng.
 
-Nhấp 「Kết nối ví」ở góc phải trên, chọn **Injected** (ví tiện ích trình duyệt như MetaMask) trong hộp thoại, và xác nhận mạng hiện tại của ví khớp với trang.
+Nhấp “Kết nối ví”ở góc phải trên, chọn **Injected** (ví tiện ích trình duyệt như MetaMask) trong hộp thoại, và xác nhận mạng hiện tại của ví khớp với trang.
 
 <figure><img src="../.gitbook/assets/en-bsc-network-2026-12.png" alt=""><figcaption><p>Chọn mạng trong menu ở đầu trang</p></figcaption></figure>
 
@@ -34,7 +34,7 @@ Nhấp 「Kết nối ví」ở góc phải trên, chọn **Injected** (ví ti�
 
 ### 2. Chọn token chuẩn và điền thông tin
 
-Trong 「Chọn loại token」nhấp **Token chuẩn**, rồi điền thông tin cơ bản:
+Trong “Chọn loại token”nhấp **Token chuẩn**, rồi điền thông tin cơ bản:
 
 * **Tên token**: tên đầy đủ hiển thị trên ví và trang giá, ví dụ `GToken Demo`.
 * **Ký hiệu token**: tên viết tắt, ví dụ `GTD`, thường 3–5 chữ in hoa.
@@ -46,20 +46,20 @@ Trong 「Chọn loại token」nhấp **Token chuẩn**, rồi điền thông ti
 
 ### 3. Kiểm tra phí và triển khai
 
-Cuộn xuống khu vực 「Triển khai」:
+Cuộn xuống khu vực “Triển khai”:
 
-* **Địa chỉ hợp đồng** đã được tạo sẵn, dùng trực tiếp được; muốn địa chỉ dễ nhớ hơn thì nhấp 「Muốn địa chỉ vanity?」để đổi.
-* Xác nhận 「Phí dịch vụ triển khai nền tảng lần này」khớp với mạng đã chọn; phí Gas của ví tính riêng, lấy theo lúc ký.
+* **Địa chỉ hợp đồng** đã được tạo sẵn, dùng trực tiếp được; muốn địa chỉ dễ nhớ hơn thì nhấp “Muốn địa chỉ vanity?”để đổi.
+* Xác nhận “Phí dịch vụ triển khai nền tảng lần này”khớp với mạng đã chọn; phí Gas của ví tính riêng, lấy theo lúc ký.
 
-Nhấp 「Tạo token」, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi. Khi chưa kết nối ví, nút sẽ nhắc kết nối trước.
+Nhấp “Tạo token”, kiểm tra mạng, phí nền tảng và Gas trong ví, xác nhận giao dịch rồi chờ lên chuỗi. Khi chưa kết nối ví, nút sẽ nhắc kết nối trước.
 
-<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp 「Tạo token」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-bsc-fee-2026-12.png" alt=""><figcaption><p>Kiểm tra phí nền tảng rồi nhấp “Tạo token”</p></figcaption></figure>
 
 ### 4. Sau khi triển khai
 
-Giao dịch được xác nhận, trang hiển thị địa chỉ hợp đồng của token mới và lối vào 「Quản lý token」; các thao tác đổi tên, mint thêm sau này đều ở đó.
+Giao dịch được xác nhận, trang hiển thị địa chỉ hợp đồng của token mới và lối vào “Quản lý token”; các thao tác đổi tên, mint thêm sau này đều ở đó.
 
-Sao chép địa chỉ hợp đồng, tìm trên trình duyệt khối của mạng tương ứng là thấy token và giao dịch triển khai. Token mới không tự xuất hiện trong danh sách tài sản của ví; cần 「Thêm token / Nhập token」thủ công trong ví và dán địa chỉ hợp đồng.
+Sao chép địa chỉ hợp đồng, tìm trên trình duyệt khối của mạng tương ứng là thấy token và giao dịch triển khai. Token mới không tự xuất hiện trong danh sách tài sản của ví; cần “Thêm token / Nhập token”thủ công trong ví và dán địa chỉ hợp đồng.
 
 ## Kết quả và lưu ý
 

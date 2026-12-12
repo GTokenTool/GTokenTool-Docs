@@ -13,7 +13,7 @@ Phí nền tảng hiển thị tạm thời trên trang: **khoảng 0.001 SOL / 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
 2. Ví nguồn đủ SOL: trả phí dịch vụ, phí mạng và rent cho tài khoản token mà bên nhận tạo mới.
 3. Địa chỉ nhận chính xác (kiểm tra nhiều lần, giao dịch on-chain không thể đảo ngược).
-4. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện 「Connect」khi chưa kết nối thật; khi thao tác hãy kết nối ví và chọn mainnet.
+4. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện “Connect”khi chưa kết nối thật; khi thao tác hãy kết nối ví và chọn mainnet.
 
 ## Các bước thao tác
 
@@ -21,26 +21,26 @@ Phí nền tảng hiển thị tạm thời trên trang: **khoảng 0.001 SOL / 
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets](https://sol.gtokentool.com/zh-CN/walletManagement/migrateAssets)
 
-Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」để kết nối ví.
+Chọn **Solana Mainnet** ở góc phải trên, bấm “Connect”để kết nối ví.
 
 <figure><img src="../../.gitbook/assets/en-solwal-migrate-source.png" alt="Di chuyển tài sản một ví"><figcaption><p>Ví nguồn: một ví / nhiều ví</p></figcaption></figure>
 
 ### 2. Một ví: tích tài sản và điền địa chỉ nhận
 
-Mặc định chế độ 「Một ví」sẽ quét ví đang kết nối. Có thể bấm 「Làm mới danh sách」, dùng 「Chọn tất cả」hoặc tích từng mục; khi cần thì bật 「Bao gồm chuyển SOL」.
+Mặc định chế độ “Một ví”sẽ quét ví đang kết nối. Có thể bấm “Làm mới danh sách”, dùng “Chọn tất cả”hoặc tích từng mục; khi cần thì bật “Bao gồm chuyển SOL”.
 
-Trong 「Nhập địa chỉ nhận」điền địa chỉ đích. Phần cuối trang tổng hợp số ví đã chọn, số token và phí dự kiến.
+Trong “Nhập địa chỉ nhận”điền địa chỉ đích. Phần cuối trang tổng hợp số ví đã chọn, số token và phí dự kiến.
 
-<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Danh sách token"><figcaption><p>Làm mới danh sách, tích tài sản và 「Bao gồm chuyển SOL」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-migrate-list.png" alt="Danh sách token"><figcaption><p>Làm mới danh sách, tích tài sản và “Bao gồm chuyển SOL”</p></figcaption></figure>
 
 ### 3. Nhiều ví: nhập rồi mới di chuyển (tùy chọn)
 
-Chuyển sang 「Nhiều ví」, bấm 「Nhập ví」, có thể chọn:
+Chuyển sang “Nhiều ví”, bấm “Nhập ví”, có thể chọn:
 
 * **Trợ lý ví cục bộ**
 * **Nhập ví thủ công**
 
-Khi nhập thủ công, dán khóa riêng theo dòng hoặc tải tệp lên; hệ thống tự loại trùng. Cũng có thể tích 「Lưu đồng thời vào trợ lý ví cục bộ」.
+Khi nhập thủ công, dán khóa riêng theo dòng hoặc tải tệp lên; hệ thống tự loại trùng. Cũng có thể tích “Lưu đồng thời vào trợ lý ví cục bộ”.
 
 <figure><img src="../../.gitbook/assets/en-solwal-migrate-multi-wallet.png" alt="Chế độ nhiều ví"><figcaption><p>Chế độ nhiều ví: nhập ví rồi di chuyển hàng loạt</p></figcaption></figure>
 

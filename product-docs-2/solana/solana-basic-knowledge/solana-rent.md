@@ -22,7 +22,7 @@ Solana dùng tài khoản để lưu dữ liệu. Chiếm chỗ lưu trữ thì 
 
 ### Q: Sao tạo pool, tạo thị trường lại cần nhiều SOL ngay?
 
-**A:** Ngoài phí nền tảng, còn phải tạo nhiều tài khoản chương trình và trả rent (ví dụ hàng đợi OpenBook, tài khoản pool). Đây không phải 「thợ đào tự nâng giá」mà là chi phí tạo tài khoản.
+**A:** Ngoài phí nền tảng, còn phải tạo nhiều tài khoản chương trình và trả rent (ví dụ hàng đợi OpenBook, tài khoản pool). Đây không phải “thợ đào tự nâng giá”mà là chi phí tạo tài khoản.
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

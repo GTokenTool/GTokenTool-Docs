@@ -4,7 +4,7 @@ description: Dùng nhiều ví để bán theo bó vị thế pump.fun trong cù
 
 # Bán Pump một cú nhấp
 
-「Bán hàng loạt nhiều ví」đưa lệnh bán của tối đa khoảng 34 địa chỉ vào một lần chạy theo bó, giúp việc xả hàng tập trung trong một block. Trang hiển thị phí dịch vụ **0.005 SOL** mỗi ví (hội viên 0.001 SOL). Về việc ai trả tip Jito / tip ưu tiên, phần phí trong biểu mẫu và phần giới thiệu/hướng dẫn ở đầu trang không hoàn toàn khớp nhau; hãy theo hiển thị trên trang trước khi bạn gửi (xem các bước và câu hỏi thường gặp bên dưới).
+“Bán hàng loạt nhiều ví”đưa lệnh bán của tối đa khoảng 34 địa chỉ vào một lần chạy theo bó, giúp việc xả hàng tập trung trong một block. Trang hiển thị phí dịch vụ **0.005 SOL** mỗi ví (hội viên 0.001 SOL). Về việc ai trả tip Jito / tip ưu tiên, phần phí trong biểu mẫu và phần giới thiệu/hướng dẫn ở đầu trang không hoàn toàn khớp nhau; hãy theo hiển thị trên trang trước khi bạn gửi (xem các bước và câu hỏi thường gặp bên dưới).
 
 ## Video hướng dẫn
 
@@ -23,25 +23,25 @@ description: Dùng nhiều ví để bán theo bó vị thế pump.fun trong cù
 
 Mở: [https://sol.gtokentool.com/zh-CN/pump/pumpSell](https://sol.gtokentool.com/zh-CN/pump/pumpSell)
 
-Tiêu đề trang là 「Bán hàng loạt nhiều ví」. Nhấp **Connect** để kết nối ví và xác nhận **Solana Mainnet**. Trang này không có ô chọn DEX / loại pool; các nhãn PUMP / SEL trên thanh trên cùng chỉ là nhãn tĩnh.
+Tiêu đề trang là “Bán hàng loạt nhiều ví”. Nhấp **Connect** để kết nối ví và xác nhận **Solana Mainnet**. Trang này không có ô chọn DEX / loại pool; các nhãn PUMP / SEL trên thanh trên cùng chỉ là nhãn tĩnh.
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-sell-01-full.png" alt="Toàn trang bán hàng loạt nhiều ví khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: địa chỉ token, danh sách ví và tip tăng tốc; nút thao tác là Connect</p></figcaption></figure>
 
 ### 2. Nhập địa chỉ token
 
-Trong 「01 Địa chỉ token」, điền token cần bán theo gợi ý 「Chọn hoặc nhập địa chỉ token」.
+Trong “01 Địa chỉ token”, điền token cần bán theo gợi ý “Chọn hoặc nhập địa chỉ token”.
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-sell-02-token-empty.png" alt="Ô địa chỉ token đang trống"><figcaption><p>Chọn hoặc nhập token cần bán vào ô địa chỉ token</p></figcaption></figure>
 
 ### 3. Nhập ví bán
 
-Trong 「02 Danh sách ví」, nhấp 「Nhập ví」. Ngoài ra còn có 「Làm mới ví」, 「Xóa tất cả」, 「Chuyển khoản」, 「Thu gom」. Trạng thái trống sẽ gợi ý: chưa nhập ví nào, nhấp 「Nhập ví」 để thêm. Các cột của bảng gồm: #, địa chỉ, số dư SOL, thao tác.
+Trong “02 Danh sách ví”, nhấp “Nhập ví”. Ngoài ra còn có “Làm mới ví”, “Xóa tất cả”, “Chuyển khoản”, “Thu gom”. Trạng thái trống sẽ gợi ý: chưa nhập ví nào, nhấp “Nhập ví” để thêm. Các cột của bảng gồm: #, địa chỉ, số dư SOL, thao tác.
 
 {% hint style="warning" %}
-Chỉ nhập ví ở đúng mục nhập trên trang chính thức, đừng gửi private key cho người khác hay dán vào chat. Nhập xong nên nhấp 「Làm mới ví」 để đối chiếu số dư rồi mới làm tiếp.
+Chỉ nhập ví ở đúng mục nhập trên trang chính thức, đừng gửi private key cho người khác hay dán vào chat. Nhập xong nên nhấp “Làm mới ví” để đối chiếu số dư rồi mới làm tiếp.
 {% endhint %}
 
-<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Danh sách ví đang trống"><figcaption><p>Khi danh sách ví trống, nhấp 「Nhập ví」 để thêm; có thể dùng làm mới ví, xóa tất cả, chuyển khoản, thu gom</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solpump-pump-sell-03-wallets-empty.png" alt="Danh sách ví đang trống"><figcaption><p>Khi danh sách ví trống, nhấp “Nhập ví” để thêm; có thể dùng làm mới ví, xóa tất cả, chuyển khoản, thu gom</p></figcaption></figure>
 
 ### 4. Kiểm tra phí và đặt tip ưu tiên
 
@@ -51,9 +51,9 @@ Phần phí trong danh sách ví ghi rõ:
 * Tip ưu tiên: mỗi lần gửi chỉ trừ một lần, không phụ thuộc số ví; phần giải thích cũng ghi trừ từ **ví đầu tiên**.
 * Phí mạng: trừ riêng cho từng giao dịch, ví nào gửi giao dịch đó thì ví đó trả.
 
-Trong 「03 Tip tăng tốc」, chọn **mặc định 0.0001** / **nhanh 0.0003** / **cực nhanh 0.0008**, hoặc tự nhập mức tip. Khi chưa kết nối, nút dưới cùng là **Connect**; kết nối và tích chọn ví xong, bấm nút trên trang để bán và xác nhận trong ví (bài này không có ảnh kết quả thành công).
+Trong “03 Tip tăng tốc”, chọn **mặc định 0.0001** / **nhanh 0.0003** / **cực nhanh 0.0008**, hoặc tự nhập mức tip. Khi chưa kết nối, nút dưới cùng là **Connect**; kết nối và tích chọn ví xong, bấm nút trên trang để bán và xác nhận trong ví (bài này không có ảnh kết quả thành công).
 
-Phần giới thiệu đầu trang và dòng 「bên chịu phí」 trong hướng dẫn lại ghi: địa chỉ đầu trả phí dịch vụ, **địa chỉ cuối trả tip Jito**. Điều này không khớp với câu 「tip ưu tiên cũng trừ từ ví đầu tiên」trong biểu mẫu. Hãy đọc cả hai chỗ và theo đúng nội dung hiển thị trên trang trước khi gửi.
+Phần giới thiệu đầu trang và dòng “bên chịu phí” trong hướng dẫn lại ghi: địa chỉ đầu trả phí dịch vụ, **địa chỉ cuối trả tip Jito**. Điều này không khớp với câu “tip ưu tiên cũng trừ từ ví đầu tiên”trong biểu mẫu. Hãy đọc cả hai chỗ và theo đúng nội dung hiển thị trên trang trước khi gửi.
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-sell-04-tip-fees.png" alt="Giải thích phí và tip tăng tốc"><figcaption><p>Đối chiếu phí dịch vụ, tip ưu tiên và phí mạng, rồi chọn mức tip tăng tốc</p></figcaption></figure>
 
@@ -72,7 +72,7 @@ Phần giới thiệu đầu trang và dòng 「bên chịu phí」 trong hướ
 
 ### Q: Phí dịch vụ và tip do ai trả?
 
-**A:** Ô phí trong biểu mẫu ghi: phí dịch vụ và tip ưu tiên đều trừ từ ví đầu tiên; phí mạng do ví phát giao dịch đó tự trả. Phần giới thiệu đầu trang và hướng dẫn lại ghi 「địa chỉ cuối trả tip Jito」. Khi hai chỗ lệch nhau, hãy theo hiển thị trên trang trước khi gửi và đảm bảo các ví liên quan đều đủ SOL.
+**A:** Ô phí trong biểu mẫu ghi: phí dịch vụ và tip ưu tiên đều trừ từ ví đầu tiên; phí mạng do ví phát giao dịch đó tự trả. Phần giới thiệu đầu trang và hướng dẫn lại ghi “địa chỉ cuối trả tip Jito”. Khi hai chỗ lệch nhau, hãy theo hiển thị trên trang trước khi gửi và đảm bảo các ví liên quan đều đủ SOL.
 
 ### Q: Hỗ trợ tối đa bao nhiêu địa chỉ?
 

@@ -4,7 +4,7 @@ description: "Rút thanh khoản khỏi pool trực tiếp Raydium / PumpSwap / 
 
 # Hướng dẫn rút thanh khoản Solana
 
-Công cụ **rút thanh khoản** của GTokenTool tìm vị thế trực tiếp của bạn theo 「hợp đồng token + token định giá + loại pool」, sau khi ký sẽ đưa SOL và token tương ứng về ví.
+Công cụ **rút thanh khoản** của GTokenTool tìm vị thế trực tiếp của bạn theo “hợp đồng token + token định giá + loại pool”, sau khi ký sẽ đưa SOL và token tương ứng về ví.
 
 Phí dịch vụ nền tảng là **0.005 SOL / lần** (trên trang ghi: `Phí 0.005 SOL`). Phí mạng trả riêng.
 

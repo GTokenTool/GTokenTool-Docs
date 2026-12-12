@@ -4,7 +4,7 @@ description: "Những điều người mới cần nắm trước khi phát hàn
 
 # Kiến thức thiết yếu cho người mới Solana
 
-Trước khi làm token và thanh khoản trên Solana, hãy phân biệt loại pool, ý nghĩa các quyền, cùng khác biệt giữa 「nội bộ」và 「phát hành một cú nhấp」, sẽ tránh được nhiều sai sót.
+Trước khi làm token và thanh khoản trên Solana, hãy phân biệt loại pool, ý nghĩa các quyền, cùng khác biệt giữa “nội bộ”và “phát hành một cú nhấp”, sẽ tránh được nhiều sai sót.
 
 ## Chuẩn bị
 
@@ -18,7 +18,7 @@ Trước khi làm token và thanh khoản trên Solana, hãy phân biệt loại
 
 * **AMM / AMM V4 (thường gọi là pool chuẩn V2)**: gắn với thị trường OpenBook; chọn AMM V4 trong CreatePool của GTokenTool là tự tạo được thị trường. Đường truyền thống này hỗ trợ Token-2022 yếu hơn.
 * **CPMM**: pool tích hằng mới hơn, thường **không cần** tự tạo OpenBook, hợp với Token-2022 hơn.
-* **CLMM**: thanh khoản tập trung (tư duy giống Uniswap V3), đặt được khoảng giá, tham số phức tạp hơn, cũng làm được vùng tạo lập thị trường 「ổn định」hơn.
+* **CLMM**: thanh khoản tập trung (tư duy giống Uniswap V3), đặt được khoảng giá, tham số phức tạp hơn, cũng làm được vùng tạo lập thị trường “ổn định”hơn.
 
 Trên GTokenTool, các lối vào này đều nằm trong [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool).
 
@@ -43,7 +43,7 @@ Không. Lần nạp đầu chỉ cần một phần tổng cung, để lại bao
 
 ### Pool có bị mua hết về 0 không?
 
-Với tích hằng, token trong pool giảm dần khi có người mua và giá tăng lên, về lý thuyết tiệm cận 0 chứ không 「mua sạch」được. **Đừng** chuyển token thẳng vào địa chỉ pool để nạp; chuyển nhầm có thể gây thiệt hại.
+Với tích hằng, token trong pool giảm dần khi có người mua và giá tăng lên, về lý thuyết tiệm cận 0 chứ không “mua sạch”được. **Đừng** chuyển token thẳng vào địa chỉ pool để nạp; chuyển nhầm có thể gây thiệt hại.
 
 ### Tiền người khác mua token đi vào ví ai?
 

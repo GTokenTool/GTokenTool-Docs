@@ -4,7 +4,7 @@ description: "Chọn Orca trong trang tạo thanh khoản chung; phí nền tả
 
 # Hướng dẫn tạo pool ổn định Orca
 
-Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn nền tảng 「**Orca**」ở đầu trang, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **Orca**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: theo ghi chú dưới lựa chọn này trong trang CreatePool (mỗi loại pool có chi phí on-chain khác nhau). Pool ổn định **Orca**. Tạo xong xem được trên giao diện Orca; khi được các aggregator thu thập thì giao dịch có thể được định tuyến qua đây.
+Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn nền tảng “**Orca**”ở đầu trang, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **Orca**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: theo ghi chú dưới lựa chọn này trong trang CreatePool (mỗi loại pool có chi phí on-chain khác nhau). Pool ổn định **Orca**. Tạo xong xem được trên giao diện Orca; khi được các aggregator thu thập thì giao dịch có thể được định tuyến qua đây.
 
 ## Chuẩn bị
 
@@ -20,13 +20,13 @@ Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool t
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”để kết nối ví đang giữ token.
 
 <figure><img src="../../.gitbook/assets/en-solliq-createpool-orca.png" alt="CreatePool Orca khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Orca (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
-### 2. Chọn tab nền tảng 「Orca」
+### 2. Chọn tab nền tảng “Orca”
 
-Trong các lựa chọn loại pool ở đầu trang, chọn nền tảng **Orca** (nhãn hiện tại là Orca, không phải 「pool ổn định Orca」; phần mô tả biểu mẫu vẫn có thể còn chữ 「pool ổn định」). Mỗi nền tảng ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
+Trong các lựa chọn loại pool ở đầu trang, chọn nền tảng **Orca** (nhãn hiện tại là Orca, không phải “pool ổn định Orca”; phần mô tả biểu mẫu vẫn có thể còn chữ “pool ổn định”). Mỗi nền tảng ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
 
 Điền giá khởi điểm và số lượng nạp theo biểu mẫu pool tập trung/ổn định, kiểm tra trước khi ký.
 
@@ -58,7 +58,7 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 
 ### Q: Tạo pool thanh khoản tốn bao nhiêu phí?
 
-**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục 「Chuẩn bị」của trang này và ghi chú hiện hành trên trang.
+**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục “Chuẩn bị”của trang này và ghi chú hiện hành trên trang.
 
 ### Q: Có hỗ trợ Token-2022 không?
 

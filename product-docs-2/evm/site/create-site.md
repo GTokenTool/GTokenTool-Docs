@@ -20,29 +20,29 @@ Hiện tại phát hành miễn phí; tên miền riêng phải tự mua và t�
 
 ### 1. Kết nối ví
 
-Mở trang phát hành và kết nối ví; góc phải trên hiện địa chỉ ví thì 「Ví sở hữu」 sẽ hiển thị địa chỉ đó, mọi lần lưu và phát hành sau này đều dùng ví này ký.
+Mở trang phát hành và kết nối ví; góc phải trên hiện địa chỉ ví thì “Ví sở hữu” sẽ hiển thị địa chỉ đó, mọi lần lưu và phát hành sau này đều dùng ví này ký.
 
 <figure><img src="../../.gitbook/assets/en-ft-site-form.png" alt=""><figcaption><p>Bên trái điền thông tin, bên phải xem trước theo thời gian thực</p></figcaption></figure>
 
 ### 2. Điền thông tin dự án
 
-Lần lượt điền tên dự án, địa chỉ hợp đồng (tùy chọn), mạng, loại dự án và một câu giới thiệu, rồi điền tiền tố tên miền hoặc nhấp 「Điền theo tên dự án」, cần thì tải Logo lên.
+Lần lượt điền tên dự án, địa chỉ hợp đồng (tùy chọn), mạng, loại dự án và một câu giới thiệu, rồi điền tiền tố tên miền hoặc nhấp “Điền theo tên dự án”, cần thì tải Logo lên.
 
 ### 3. Chọn mẫu và giao diện
 
-Trong 「Mẫu」 nhấp một bộ mẫu, rồi chọn bảng màu trong 「Giao diện」. Danh sách kiểm tra bên phải sẽ kiểm tra đồng thời mẫu, nội dung, tên dự án, tuân thủ và SEO.
+Trong “Mẫu” nhấp một bộ mẫu, rồi chọn bảng màu trong “Giao diện”. Danh sách kiểm tra bên phải sẽ kiểm tra đồng thời mẫu, nội dung, tên dự án, tuân thủ và SEO.
 
 <figure><img src="../../.gitbook/assets/en-ft-site-templates.png" alt=""><figcaption><p>3 bộ mẫu, 3 giao diện, nhấp một cái là đổi</p></figcaption></figure>
 
 ### 4. Chỉnh nội dung, SEO và thông tin liên hệ
 
-「Nội dung」「SEO」「Thông tin liên hệ」mặc định đã được sinh sẵn, mở ra là sửa được; để trống thông tin liên hệ vẫn phát hành được, điền thì hiển thị ở chân trang website. Bước kiểm tra tuân thủ sẽ chặn các từ rủi ro kiểu cam kết lợi nhuận.
+“Nội dung”“SEO”“Thông tin liên hệ”mặc định đã được sinh sẵn, mở ra là sửa được; để trống thông tin liên hệ vẫn phát hành được, điền thì hiển thị ở chân trang website. Bước kiểm tra tuân thủ sẽ chặn các từ rủi ro kiểu cam kết lợi nhuận.
 
 ### 5. Điền tên miền và phát hành
 
-Trong 「Phát hành」 xác nhận tiền tố tên miền phụ; muốn dùng tên miền riêng thì điền tên miền riêng và thêm CNAME ở nhà cung cấp tên miền theo hướng dẫn.
+Trong “Phát hành” xác nhận tiền tố tên miền phụ; muốn dùng tên miền riêng thì điền tên miền riêng và thêm CNAME ở nhà cung cấp tên miền theo hướng dẫn.
 
-Nhấp 「Phát hành website」(hoặc 「Lưu nháp」trước), ký trong ví. Chỉ nên phát hành khi kiểm tra chất lượng xanh hết; phát hành xong địa chỉ là `{tiền tố}.gtokensite.com`.
+Nhấp “Phát hành website”(hoặc “Lưu nháp”trước), ký trong ví. Chỉ nên phát hành khi kiểm tra chất lượng xanh hết; phát hành xong địa chỉ là `{tiền tố}.gtokensite.com`.
 
 <figure><img src="../../.gitbook/assets/en-ft-site-publish.png" alt=""><figcaption><p>Tên miền phụ, tên miền riêng và nút phát hành</p></figcaption></figure>
 

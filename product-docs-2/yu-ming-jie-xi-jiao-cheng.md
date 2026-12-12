@@ -9,7 +9,7 @@ Bài này gồm hai phần: mua tên miền trên GoDaddy, trỏ tên miền v�
 ## Chuẩn bị
 
 1. Một tài khoản GoDaddy và phương thức thanh toán dùng được.
-2. Một dự án IDO đã tạo xong (trong bảng điều khiển mở được 「Cài đặt tên miền」).
+2. Một dự án IDO đã tạo xong (trong bảng điều khiển mở được “Cài đặt tên miền”).
 3. Tên miền đã tính sẵn, ví dụ `thuong-hieu-cua-ban.com`.
 
 ## Phần một: mua tên miền trên GoDaddy
@@ -30,17 +30,17 @@ Bài này gồm hai phần: mua tên miền trên GoDaddy, trỏ tên miền v�
 
 <figure><img src="../.gitbook/assets/image (385).png" alt=""><figcaption><p>Vào giỏ hàng</p></figcaption></figure>
 
-### 5. Nhấp 「Tôi đã sẵn sàng thanh toán」
+### 5. Nhấp “Tôi đã sẵn sàng thanh toán”
 
 <figure><img src="../.gitbook/assets/image (388).png" alt=""><figcaption><p>Sẵn sàng thanh toán</p></figcaption></figure>
 
 ### 6. Hoàn tất thanh toán
 
-Làm theo hướng dẫn trên trang để thanh toán; tên miền sẽ xuất hiện trong 「Sản phẩm của tôi」.
+Làm theo hướng dẫn trên trang để thanh toán; tên miền sẽ xuất hiện trong “Sản phẩm của tôi”.
 
 ## Phần hai: trỏ tên miền về site IDO
 
-### 1. Mở trang 「Sản phẩm của tôi」
+### 1. Mở trang “Sản phẩm của tôi”
 
 [Nhấp để vào trang Sản phẩm của tôi](https://account.godaddy.com/products?go_redirect=disabled)
 
@@ -50,7 +50,7 @@ Làm theo hướng dẫn trên trang để thanh toán; tên miền sẽ xuất 
 
 <figure><img src="../.gitbook/assets/image (390).png" alt=""><figcaption><p>Vào phần cài đặt DNS</p></figcaption></figure>
 
-### 3. Nhấp 「Thêm bản ghi mới」
+### 3. Nhấp “Thêm bản ghi mới”
 
 <figure><img src="../.gitbook/assets/image (391).png" alt=""><figcaption><p>Thêm bản ghi mới</p></figcaption></figure>
 
@@ -64,7 +64,7 @@ Làm theo hướng dẫn trên trang để thanh toán; tên miền sẽ xuất 
 
 ### 5. Gắn tên miền trong bảng điều khiển IDO
 
-Mở 「Cài đặt tên miền」 trong bảng điều khiển IDO, nhập `ido.` + tên miền của bạn (ví dụ `ido.example.com`), nhấp xác nhận.
+Mở “Cài đặt tên miền” trong bảng điều khiển IDO, nhập `ido.` + tên miền của bạn (ví dụ `ido.example.com`), nhấp xác nhận.
 
 <figure><img src="../.gitbook/assets/image (394).png" alt=""><figcaption><p>Gắn tên miền trong bảng điều khiển</p></figcaption></figure>
 

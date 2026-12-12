@@ -17,13 +17,13 @@ Tạo ví hàng loạt cho bạn một loạt địa chỉ hoàn toàn mới, m�
 
 ### 1. Điền số lượng tạo
 
-Mở trang, điền 「Số lượng tạo」trong thẻ 「Tạo ví hàng loạt」. Ô nhập chỉ nhận số nguyên, tối thiểu 1; không điền hoặc điền 0 sẽ báo đỏ và nút 「Tạo」cũng bị chặn.
+Mở trang, điền “Số lượng tạo”trong thẻ “Tạo ví hàng loạt”. Ô nhập chỉ nhận số nguyên, tối thiểu 1; không điền hoặc điền 0 sẽ báo đỏ và nút “Tạo”cũng bị chặn.
 
-<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Điền số lượng; khi chưa tạo, 「Sao chép tất cả」và 「Tải bảng khóa riêng」bị xám</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-form.png" alt=""><figcaption><p>Điền số lượng; khi chưa tạo, “Sao chép tất cả”và “Tải bảng khóa riêng”bị xám</p></figcaption></figure>
 
 ### 2. Nhấp tạo, nhận địa chỉ và khóa riêng
 
-Nhấp 「Tạo」, trình duyệt sinh số ví tương ứng ngay trên máy; mỗi dòng hiển thị địa chỉ và khóa riêng, bên phải có 「Sao chép khóa riêng」. Khóa riêng không qua máy chủ nên tốc độ chỉ phụ thuộc thiết bị.
+Nhấp “Tạo”, trình duyệt sinh số ví tương ứng ngay trên máy; mỗi dòng hiển thị địa chỉ và khóa riêng, bên phải có “Sao chép khóa riêng”. Khóa riêng không qua máy chủ nên tốc độ chỉ phụ thuộc thiết bị.
 
 <figure><img src="../../.gitbook/assets/en-ft-walletgen-result.png" alt=""><figcaption><p>Kết quả: mỗi dòng một ví, địa chỉ trên, khóa riêng dưới (khóa trong ảnh đã che)</p></figcaption></figure>
 
@@ -31,12 +31,12 @@ Nhấp 「Tạo」, trình duyệt sinh số ví tương ứng ngay trên máy; 
 
 Xuất ngay sau khi tạo, hai cách:
 
-* **Sao chép tất cả**: sao chép toàn bộ ví theo dòng 「khóa riêng,địa chỉ」vào clipboard.
-* **Tải bảng khóa riêng**: tải `wallets-N.csv`, tiêu đề 「khóa riêng,địa chỉ」, mở bằng Excel / WPS là hai cột.
+* **Sao chép tất cả**: sao chép toàn bộ ví theo dòng “khóa riêng,địa chỉ”vào clipboard.
+* **Tải bảng khóa riêng**: tải `wallets-N.csv`, tiêu đề “khóa riêng,địa chỉ”, mở bằng Excel / WPS là hai cột.
 
 Nhấp xong trang hiện thông báo xác nhận đã sao chép hoặc đã tải. Kết quả chỉ tồn tại trong trang hiện tại; làm mới hoặc đóng trang là danh sách trống, hãy xuất trước rồi làm việc khác.
 
-<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Thông báo sau khi nhấp 「Sao chép tất cả」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-ft-walletgen-toast.png" alt=""><figcaption><p>Thông báo sau khi nhấp “Sao chép tất cả”</p></figcaption></figure>
 
 Cuối trang còn khối nhắc an toàn: khóa riêng chỉ sinh trên máy, không tải lên, nhưng nằm trên thiết bị này tức là nằm trên thiết bị này.
 
@@ -63,7 +63,7 @@ Cuối trang còn khối nhắc an toàn: khóa riêng chỉ sinh trên máy, kh
 
 ### Q: Làm mới trang ví còn không?
 
-**A:** Không. Kết quả chỉ lưu trong trang hiện tại; làm mới hoặc đóng tab là trống, nên tạo xong phải 「Sao chép tất cả」hoặc 「Tải bảng khóa riêng」ngay.
+**A:** Không. Kết quả chỉ lưu trong trang hiện tại; làm mới hoặc đóng tab là trống, nên tạo xong phải “Sao chép tất cả”hoặc “Tải bảng khóa riêng”ngay.
 
 ### Q: Ví tạo có nhập được vào MetaMask không?
 
@@ -75,4 +75,4 @@ Cuối trang còn khối nhắc an toàn: khóa riêng chỉ sinh trên máy, kh
 
 ### Q: Một lần tạo bao nhiêu ví?
 
-**A:** Ô nhập chỉ giới hạn 「tối thiểu 1」, số lượng không giới hạn. Thực tế bảng càng dài càng khó đối chiếu, nên mỗi lô vài chục đến vài trăm, xuất một lô rồi tạo lô tiếp.
+**A:** Ô nhập chỉ giới hạn “tối thiểu 1”, số lượng không giới hạn. Thực tế bảng càng dài càng khó đối chiếu, nên mỗi lô vài chục đến vài trăm, xuất một lô rồi tạo lô tiếp.

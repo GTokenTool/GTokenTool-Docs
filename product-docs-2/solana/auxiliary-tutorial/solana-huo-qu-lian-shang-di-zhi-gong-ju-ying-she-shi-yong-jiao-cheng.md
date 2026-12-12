@@ -5,7 +5,7 @@ hidden: true
 
 # Ánh xạ địa chỉ on-chain Solana
 
-Khi phát hành token, thêm pool hay khóa trên Solana, bạn sẽ gặp nhiều loại 「địa chỉ」: địa chỉ ví, mint của token, tài khoản token liên kết (ATA), pool thanh khoản, Market ID, chữ ký giao dịch... Nắm rõ quan hệ ánh xạ sẽ giúp tránh chuyển nhầm tài khoản hay tìm nhầm pool.
+Khi phát hành token, thêm pool hay khóa trên Solana, bạn sẽ gặp nhiều loại “địa chỉ”: địa chỉ ví, mint của token, tài khoản token liên kết (ATA), pool thanh khoản, Market ID, chữ ký giao dịch... Nắm rõ quan hệ ánh xạ sẽ giúp tránh chuyển nhầm tài khoản hay tìm nhầm pool.
 
 ## Video hướng dẫn
 
@@ -24,7 +24,7 @@ Khi phát hành token, thêm pool hay khóa trên Solana, bạn sẽ gặp nhi�
 | Loại                 | Là gì              | Dùng để                                 |
 | ------------------ | ---------------- | ------------------------------------ |
 | Địa chỉ ví               | Tài khoản người dùng             | Nhận tiền, kết nối DApp                           |
-| Mint               | Mã định danh 「hợp đồng」của token         | Kết quả phát hành, chọn token khi thêm pool                            |
+| Mint               | Mã định danh “hợp đồng”của token         | Kết quả phát hành, chọn token khi thêm pool                            |
 | ATA                | Tài khoản token của một mint dưới một ví | Nắm giữ, thu hồi rent                              |
 | Pool / AMM ID        | Tài khoản pool thanh khoản           | Giao dịch, rút pool, đốt                             |
 | OpenBook Market ID | Thị trường sổ lệnh (nếu vẫn còn xuất hiện)      | AMM chính thức bản cũ; tạo pool bằng AMM V4 của GTokenTool thường tự tạo sẵn |
@@ -51,8 +51,8 @@ Nếu dùng [Trợ lý ví cục bộ](https://sol.gtokentool.com/zh-CN/walletMa
 
 ## Kết quả và lưu ý
 
-* Địa chỉ Solana ở dạng Base58, thường dài khoảng 32–44 ký tự; **đổi một ký tự vẫn có thể 「trông giống」địa chỉ hợp lệ nhưng không lấy lại được tiền**, nên trước khi chuyển phải đối chiếu đầy đủ. Chi tiết xem [Lưu ý khi dùng địa chỉ Solana](../solana-basic-knowledge/precautions-for-using-solana-addresses.md).
-* Đừng tùy tiện chuyển token vào 「địa chỉ pool」để nạp tiền; thêm pool phải đi qua lệnh thêm pool của nền tảng/công cụ.
+* Địa chỉ Solana ở dạng Base58, thường dài khoảng 32–44 ký tự; **đổi một ký tự vẫn có thể “trông giống”địa chỉ hợp lệ nhưng không lấy lại được tiền**, nên trước khi chuyển phải đối chiếu đầy đủ. Chi tiết xem [Lưu ý khi dùng địa chỉ Solana](../solana-basic-knowledge/precautions-for-using-solana-addresses.md).
+* Đừng tùy tiện chuyển token vào “địa chỉ pool”để nạp tiền; thêm pool phải đi qua lệnh thêm pool của nền tảng/công cụ.
 
 ## Câu hỏi thường gặp
 

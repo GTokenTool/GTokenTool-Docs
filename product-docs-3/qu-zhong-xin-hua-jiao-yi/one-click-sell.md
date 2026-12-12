@@ -8,9 +8,9 @@ Jual sekali klik adalah satu pintu masuk dengan pilihan DEX: **pasar internal FO
 
 Pilihan DEX bergantung pada lokasi likuiditas token saat ini. Langkah detailnya dipecah menjadi tiga artikel berikut:
 
-* [Tutorial jual sekali klik FOUR](../kun-bang-zhuan-qu/four-sell.md)：token masih di pasar internal FOUR.MEME.
-* [Tutorial jual sekali klik PancakeSwap V2](../kun-bang-zhuan-qu/pancakeswap-v2-sell.md)：token berada di pool standar V2.
-* [Tutorial jual sekali klik PancakeSwap V3](../kun-bang-zhuan-qu/pancakeswap-v3-sell.md)：token berada di pool likuiditas terpusat V3 dan perlu memilih Fee Tier.
+* [Tutorial jual sekali klik FOUR](../kun-bang-zhuan-qu/four-sell.md): token masih di pasar internal FOUR.MEME.
+* [Tutorial jual sekali klik PancakeSwap V2](../kun-bang-zhuan-qu/pancakeswap-v2-sell.md): token berada di pool standar V2.
+* [Tutorial jual sekali klik PancakeSwap V3](../kun-bang-zhuan-qu/pancakeswap-v3-sell.md): token berada di pool likuiditas terpusat V3 dan perlu memilih Fee Tier.
 
 ## Persiapan
 

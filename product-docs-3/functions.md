@@ -4,7 +4,7 @@ description: "GTokenTool mengubah alur operasional on-chain \"terbitkan token �
 
 # Ringkasan fitur
 
-### BNB Chain（www.gtokentool.com）
+### BNB Chain (www.gtokentool.com)
 
 | Kategori | Fitur | Ringkasan | Masuk |
 | ------- | -------------- | ------------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -35,7 +35,7 @@ description: "GTokenTool mengubah alur operasional on-chain \"terbitkan token �
 | Alat | Buat NFT | Terbitkan NFT sekali klik | [nft](https://www.gtokentool.com/nft) |
 | Alat | Vanity kontrak | Hasilkan alamat kontrak yang mudah diingat | [tool/vanity](https://www.gtokentool.com/tool/vanity) |
 
-### Solana（sol.gtokentool.com）
+### Solana (sol.gtokentool.com)
 
 | Kategori | Fitur | Ringkasan | Masuk |
 | --- | ------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
@@ -54,10 +54,10 @@ description: "GTokenTool mengubah alur operasional on-chain \"terbitkan token �
 
 ### Jaringan lain (ringkas)
 
-* **Ethereum / Arbitrum / Base / Core / OKB（X Layer）/ Polygon / CFX**: memakai alat penerbitan dan massal yang sama dengan situs utama, cukup ganti jaringan di bagian atas. Penerbitan langsung: [Ethereum](https://www.gtokentool.com/tokenfactory?chainId=1) · [Arbitrum](https://www.gtokentool.com/tokenfactory?chainId=42161) · [Base](https://www.gtokentool.com/tokenfactory?chainId=8453) · [Core](https://www.gtokentool.com/tokenfactory?chainId=1116) · [OKB（X Layer）](https://www.gtokentool.com/tokenfactory?chainId=196) · [Polygon](https://www.gtokentool.com/tokenfactory?chainId=137) · [CFX](https://www.gtokentool.com/tokenfactory?chainId=1030)
-* **TRON**（[tron.gtokentool.com](https://tron.gtokentool.com)）：[terbitkan token (termasuk open source)](https://tron.gtokentool.com/createToken) · [kirim massal](https://tron.gtokentool.com/batchSender) · [kumpulkan massal](https://tron.gtokentool.com/collect) · [sewa energi](https://tron.gtokentool.com/energy)
-* **TON**（[ton.gtokentool.com](https://ton.gtokentool.com)）：[terbitkan token](https://ton.gtokentool.com/create) · [kirim multi-signature](https://ton.gtokentool.com/send?tab=0) · [buat dompet massal](https://ton.gtokentool.com/send?tab=2) · [kumpulkan massal](https://ton.gtokentool.com/collection) · [likuiditas](https://ton.gtokentool.com/fluidity/create)
-* **SUI**（[sui.gtokentool.com](https://sui.gtokentool.com)）：[terbitkan token](https://sui.gtokentool.com/Token/createToken) · [mint](https://sui.gtokentool.com/Token/mint) · [manajemen otoritas / lepas](https://sui.gtokentool.com/Token/management) · [burn](https://sui.gtokentool.com/Token/burn) · [blokir / freeze](https://sui.gtokentool.com/Token/block) · [transfer massal](https://sui.gtokentool.com/batchTool/batchTransfer) · [buat pool dan LP](https://sui.gtokentool.com/LiquidityManagement/createPool) · [bot volume](https://sui.gtokentool.com/market)
+* **Ethereum / Arbitrum / Base / Core / OKB (X Layer)/ Polygon / CFX**: memakai alat penerbitan dan massal yang sama dengan situs utama, cukup ganti jaringan di bagian atas. Penerbitan langsung: [Ethereum](https://www.gtokentool.com/tokenfactory?chainId=1) · [Arbitrum](https://www.gtokentool.com/tokenfactory?chainId=42161) · [Base](https://www.gtokentool.com/tokenfactory?chainId=8453) · [Core](https://www.gtokentool.com/tokenfactory?chainId=1116) · [OKB (X Layer)](https://www.gtokentool.com/tokenfactory?chainId=196) · [Polygon](https://www.gtokentool.com/tokenfactory?chainId=137) · [CFX](https://www.gtokentool.com/tokenfactory?chainId=1030)
+* **TRON** ([tron.gtokentool.com](https://tron.gtokentool.com)): [terbitkan token (termasuk open source)](https://tron.gtokentool.com/createToken) · [kirim massal](https://tron.gtokentool.com/batchSender) · [kumpulkan massal](https://tron.gtokentool.com/collect) · [sewa energi](https://tron.gtokentool.com/energy)
+* **TON** ([ton.gtokentool.com](https://ton.gtokentool.com)): [terbitkan token](https://ton.gtokentool.com/create) · [kirim multi-signature](https://ton.gtokentool.com/send?tab=0) · [buat dompet massal](https://ton.gtokentool.com/send?tab=2) · [kumpulkan massal](https://ton.gtokentool.com/collection) · [likuiditas](https://ton.gtokentool.com/fluidity/create)
+* **SUI** ([sui.gtokentool.com](https://sui.gtokentool.com)): [terbitkan token](https://sui.gtokentool.com/Token/createToken) · [mint](https://sui.gtokentool.com/Token/mint) · [manajemen otoritas / lepas](https://sui.gtokentool.com/Token/management) · [burn](https://sui.gtokentool.com/Token/burn) · [blokir / freeze](https://sui.gtokentool.com/Token/block) · [transfer massal](https://sui.gtokentool.com/batchTool/batchTransfer) · [buat pool dan LP](https://sui.gtokentool.com/LiquidityManagement/createPool) · [bot volume](https://sui.gtokentool.com/market)
 
 ### Batasan dukungan chain
 
@@ -73,4 +73,4 @@ Lihat halaman [Biaya layanan](https://docs.gtokentool.com/fu-wu-fei-yong); angka
 
 * Terbitkan token di BNB → [tokenfactory](https://www.gtokentool.com/tokenfactory)
 * Terbitkan token di Solana → [Token/createToken](https://sol.gtokentool.com/Token/createToken)
-* Sudah punya token dan ingin membuka pasar → [tambah likuiditas](https://www.gtokentool.com/addliquidity)（BNB）· [buat pool](https://sol.gtokentool.com/liquidityManagement/CreatePool)（Solana）
+* Sudah punya token dan ingin membuka pasar → [tambah likuiditas](https://www.gtokentool.com/addliquidity) (BNB)· [buat pool](https://sol.gtokentool.com/liquidityManagement/CreatePool) (Solana)

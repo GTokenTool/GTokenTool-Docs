@@ -17,7 +17,7 @@ Tính năng dùng miễn phí, không cần kết nối ví. Kết quả chỉ m
 
 ### 1. Mở trang phân tích bảo mật hợp đồng và chọn đúng mạng
 
-Trong bộ công cụ Solana của GTokenTool, mở 「Phân tích bảo mật hợp đồng」(mục "Rủi ro bảo mật hợp đồng" trong menu quản lý token bên phải). Kiểm tra mạng ở góc phải trên trang là **Solana Mainnet** (mainnet). Tính năng này dùng được cả khi không kết nối ví.
+Trong bộ công cụ Solana của GTokenTool, mở “Phân tích bảo mật hợp đồng”(mục "Rủi ro bảo mật hợp đồng" trong menu quản lý token bên phải). Kiểm tra mạng ở góc phải trên trang là **Solana Mainnet** (mainnet). Tính năng này dùng được cả khi không kết nối ví.
 
 <figure><img src="../../.gitbook/assets/en-soltokb-audit-page.png" alt=""><figcaption><p>Chọn đúng mạng</p></figcaption></figure>
 

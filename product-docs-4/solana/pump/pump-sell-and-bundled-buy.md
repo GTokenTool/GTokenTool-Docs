@@ -1,5 +1,4 @@
 ---
-icon: arrows-up-down
 ---
 
 # Pump Sell & Bundled Buy

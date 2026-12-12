@@ -1,5 +1,5 @@
 ---
-description: "GTokenTool biến chuỗi vận hành on-chain 「phát hành token → thêm pool → khóa → phân phối hàng loạt → vận hành vốn hóa」 thành công cụ có sẵn: chuyển theo chuỗi, dùng ngay."
+description: "GTokenTool biến chuỗi vận hành on-chain “phát hành token → thêm pool → khóa → phân phối hàng loạt → vận hành vốn hóa” thành công cụ có sẵn: chuyển theo chuỗi, dùng ngay."
 ---
 
 # Tổng quan tính năng

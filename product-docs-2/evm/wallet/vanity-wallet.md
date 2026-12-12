@@ -16,7 +16,7 @@ Ví vanity liên tục sinh khóa riêng, tính địa chỉ, so khớp đến k
 
 ### 1. Điền tiền tố hoặc hậu tố
 
-Mở trang, điền ký tự mong muốn vào 「Hậu tố」; cần tiền tố thì điền 「Tiền tố (tùy chọn)」, không kèm `0x`.
+Mở trang, điền ký tự mong muốn vào “Hậu tố”; cần tiền tố thì điền “Tiền tố (tùy chọn)”, không kèm `0x`.
 
 <figure><img src="../../.gitbook/assets/en-ft-vanity-form.png" alt=""><figcaption><p>Điền tiền tố / hậu tố rồi bắt đầu quét</p></figcaption></figure>
 
@@ -53,4 +53,4 @@ Nhấp `Bắt đầu quét`, trình duyệt liên tục sinh khóa riêng và so
 
 ### Q: Tạo nhiều ví một lần được không?
 
-**A:** Được; dùng 「Tạo ví hàng loạt」để sinh một loạt địa chỉ và khóa riêng.
+**A:** Được; dùng “Tạo ví hàng loạt”để sinh một loạt địa chỉ và khóa riêng.

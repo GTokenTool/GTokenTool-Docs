@@ -87,14 +87,14 @@ Atau lebih langsung, tutorial penerbitan + buka pasar + beli yang lebih mulus: [
 
 **Aman, open source, menghadirkan pengalaman satu atap paling praktis bagi pengguna Solana.** Komunitas GTokenTool:
 
-Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
+Telegram: [**https://t.me/gtokentool**](https://t.me/gtokentool)
 
 Twitter: [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
-Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
+Gitbook: [**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 
-Github：[**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 
-YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
+YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)
 
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">berhak mengubah, memodifikasi, atau membatalkan pengumuman ini kapan saja dengan alasan apa pun tanpa pemberitahuan sebelumnya. Informasi di atas hanya untuk referensi; GTokenTool tidak merekomendasikan atau menjamin aset virtual, produk, atau promosi apa pun di platform ini. Harga aset virtual sangat fluktuatif, dan investasi serta perdagangan aset virtual mengandung risiko besar. Berinvestasilah dengan hati-hati.</mark>_

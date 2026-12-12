@@ -4,7 +4,7 @@ description: "Thu gom hàng loạt trên Sui: gom tài sản từ nhiều ví v�
 
 # Hướng dẫn thu gom hàng loạt trên chuỗi Sui
 
-Chế độ 「Nhiều gửi một」của công cụ chia hàng loạt GTokenTool dùng để gom tài sản trong **nhiều ví** về **một địa chỉ đích**. Chỉ cần nhập private key của các ví nguồn và điền địa chỉ nhận là chạy hàng loạt được, phù hợp để thu hồi SUI hoặc token đang nằm rải rác ở nhiều ví.
+Chế độ “Nhiều gửi một”của công cụ chia hàng loạt GTokenTool dùng để gom tài sản trong **nhiều ví** về **một địa chỉ đích**. Chỉ cần nhập private key của các ví nguồn và điền địa chỉ nhận là chạy hàng loạt được, phù hợp để thu hồi SUI hoặc token đang nằm rải rác ở nhiều ví.
 
 Phí dịch vụ nền tảng là **0.1 SUI / ví nguồn**, Gas on-chain trả riêng. Mỗi ví nguồn cần tối thiểu 0.102 SUI (0.1 phí dịch vụ + 0.002 dự phòng Gas), ví thấp hơn mức này sẽ bị bỏ qua.
 
@@ -25,9 +25,9 @@ Phí dịch vụ nền tảng là **0.1 SUI / ví nguồn**, Gas on-chain trả 
 
 Thu gom hàng loạt: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToOne)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có thể chuyển từ chế độ khác sang qua khối 「Module này」bên phải.
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”; cũng có thể chuyển từ chế độ khác sang qua khối “Module này”bên phải.
 
-<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Chọn token và điền địa chỉ nhận
 
@@ -45,13 +45,13 @@ Phí dịch vụ thu theo từng ví nguồn (0.1 SUI / ví) và được trả 
 
 ### 4. Nhập ví nguồn
 
-Trong 「Nhập ví nguồn」, mỗi dòng dán một private key hoặc tải tệp lên; hỗ trợ định dạng `suiprivkey…`, Base64 hoặc Hex. Private key chỉ dùng trong bộ nhớ máy bạn để ký, không tải lên, không ghi vào bộ nhớ trình duyệt.
+Trong “Nhập ví nguồn”, mỗi dòng dán một private key hoặc tải tệp lên; hỗ trợ định dạng `suiprivkey…`, Base64 hoặc Hex. Private key chỉ dùng trong bộ nhớ máy bạn để ký, không tải lên, không ghi vào bộ nhớ trình duyệt.
 
 <figure><img src="../.gitbook/assets/en-sui3-sweep-import.png" alt="Nhập ví nguồn"><figcaption><p>Nhập ví nguồn: private key chỉ ký tại máy</p></figcaption></figure>
 
 ### 5. Bắt đầu thu gom
 
-Nhấp 「Bắt đầu thu gom」, hệ thống ký và gửi theo từng lô ngay trên máy; trang hiển thị số ví nhận diện được và kết quả thực hiện.
+Nhấp “Bắt đầu thu gom”, hệ thống ký và gửi theo từng lô ngay trên máy; trang hiển thị số ví nhận diện được và kết quả thực hiện.
 
 ## Kết quả và lưu ý
 

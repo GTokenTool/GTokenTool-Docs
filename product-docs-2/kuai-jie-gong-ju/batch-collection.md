@@ -16,7 +16,7 @@ description: "Gom BNB hoặc token BEP20 từ nhiều ví về một địa ch�
 
 ### 1. Điền cài đặt thu gom
 
-Mở [Thu gom hàng loạt](https://gtokentool.com/collection?chainId=56), để trống địa chỉ token là thu gom coin gốc; điền địa chỉ đích 「Thu gom về」, 「Mỗi ví chuyển bao nhiêu」để trống nghĩa là giữ đủ Gas rồi chuyển hết phần còn lại.
+Mở [Thu gom hàng loạt](https://gtokentool.com/collection?chainId=56), để trống địa chỉ token là thu gom coin gốc; điền địa chỉ đích “Thu gom về”, “Mỗi ví chuyển bao nhiêu”để trống nghĩa là giữ đủ Gas rồi chuyển hết phần còn lại.
 
 <figure><img src="../.gitbook/assets/en-ft-sweep-settings.png" alt=""><figcaption><p>Địa chỉ token, đích thu gom và số lượng mỗi ví</p></figcaption></figure>
 
@@ -28,7 +28,7 @@ Mỗi ví một dòng khóa riêng, hoặc cách nhau bằng dấu phẩy/khoả
 
 ### 3. Bắt đầu thu gom và xác nhận trong ví
 
-Kiểm tra địa chỉ đích và số ví, nhấp 「Bắt đầu thu gom」; mỗi ví tự trả Gas, ví không đủ số dư sẽ bị bỏ qua kèm lý do.
+Kiểm tra địa chỉ đích và số ví, nhấp “Bắt đầu thu gom”; mỗi ví tự trả Gas, ví không đủ số dư sẽ bị bỏ qua kèm lý do.
 
 <figure><img src="../.gitbook/assets/en-ft-sweep-submit.png" alt=""><figcaption><p>Kiểm tra rồi bắt đầu thu gom</p></figcaption></figure>
 

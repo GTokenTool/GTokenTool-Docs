@@ -12,11 +12,11 @@ Gắn logo, thêm pool, khóa, vận hành vốn hóa và các câu hỏi thư�
 - [Khóa](../evm/lock/README.md)
 - [Bot vốn hóa](../evm/market/README.md)
 
-Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không phải 「tạo xong là hết」; việc quản lý token, hỗ trợ giao dịch và xử lý sự cố sau đó quyết định dự án có vận hành trơn tru hay không — đây chính là giá trị cốt lõi của phần này.
+Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không phải “tạo xong là hết”; việc quản lý token, hỗ trợ giao dịch và xử lý sự cố sau đó quyết định dự án có vận hành trơn tru hay không — đây chính là giá trị cốt lõi của phần này.
 
 ### 1. Sau khi phát hành, token nằm ở đâu?
 
-* Toàn bộ token vào 「địa chỉ ví đã kết nối khi tạo token」.
+* Toàn bộ token vào “địa chỉ ví đã kết nối khi tạo token”.
 
 ### 2. Vì sao trong ví không thấy token?
 
@@ -66,7 +66,7 @@ Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không ph
 
 * Việc hiển thị giá do nền tảng quyết định:
 * Hỗ trợ hiển thị: sau khi tạo bể thanh khoản và giao dịch, Ave, Dextool, GMGN… có thể hiển thị giá; ví OKX có thể hiển thị;
-* Không hỗ trợ: ví TP… cần đạt 「độ hot giao dịch cao, nhiều người giữ, bể thanh khoản lớn」mới có thể hiển thị, không có tiêu chuẩn chung.
+* Không hỗ trợ: ví TP… cần đạt “độ hot giao dịch cao, nhiều người giữ, bể thanh khoản lớn”mới có thể hiển thị, không có tiêu chuẩn chung.
 
 ### 9. Có cần làm website, whitepaper cho token không?
 
@@ -87,11 +87,11 @@ Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không ph
 ### 12. Phát hành xong không có tiền thêm pool, gắn logo thì có thể pre-sale trước không?
 
 * Được; pre-sale bản chất là dùng token của bạn huy động trước một phần vốn, rồi dùng vốn đó để marketing token.
-* [Pre-sale rune](https://www.gtokentool.com/createInscription)、[IDO private pre-sale](https://www.gtokentool.com/idov2?chainId=56).
+* [Pre-sale rune](https://www.gtokentool.com/createInscription), [IDO private pre-sale](https://www.gtokentool.com/idov2?chainId=56).
 
 ### 13. Ai được tạo bể thanh khoản?
 
-* Về lý thuyết, bất kỳ địa chỉ nào có token đều tạo được, nhưng thường là dự án tự tạo. Nếu bạn bật tính năng 「bật giao dịch thủ công」thì ngoài dự án, người khác không tạo được.
+* Về lý thuyết, bất kỳ địa chỉ nào có token đều tạo được, nhưng thường là dự án tự tạo. Nếu bạn bật tính năng “bật giao dịch thủ công”thì ngoài dự án, người khác không tạo được.
 
 ### 14. Sau khi tôi tạo bể thanh khoản, người dùng giao dịch ở đâu?
 
@@ -103,7 +103,7 @@ Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không ph
 
 ### 16. Tạo bể thanh khoản cần bỏ bao nhiêu vốn? Có mức tối thiểu không?
 
-* Khi tạo bể thanh khoản lần đầu, không có 「ngưỡng tối thiểu」thống nhất toàn mạng — về lý thuyết bạn có thể bỏ rất ít. Số vốn cụ thể (USDT, BNB, ETH…) hoàn toàn tùy ngân sách và mục tiêu dự án, không có tiêu chuẩn bắt buộc.
+* Khi tạo bể thanh khoản lần đầu, không có “ngưỡng tối thiểu”thống nhất toàn mạng — về lý thuyết bạn có thể bỏ rất ít. Số vốn cụ thể (USDT, BNB, ETH…) hoàn toàn tùy ngân sách và mục tiêu dự án, không có tiêu chuẩn bắt buộc.
 
 ### 17. Bỏ vốn nhiều hay ít có ảnh hưởng, khác biệt gì?
 
@@ -114,7 +114,7 @@ Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không ph
 ### 18. Có cách nào bỏ ít vốn mà người dùng vẫn mua được nhiều không?
 
 * Bình thường, bể cần có lượng USDT tương đương thì người dùng mới mua được. Nhưng chế độ pool ổn định làm được điều này.
-* Với Solana, có thể [tạo pool ổn định CLMM](https://docs.gtokentool.com/solana/liquidity-management/raydium-clmm-create-liquidity). Chỉ cần 「thêm pool bằng một token」, thêm token của bạn, không cần USDT — vẫn cho người dùng mua, tức là đạt được kiểu giao dịch 「pool nhỏ, giá trị lớn」.
+* Với Solana, có thể [tạo pool ổn định CLMM](https://docs.gtokentool.com/solana/liquidity-management/raydium-clmm-create-liquidity). Chỉ cần “thêm pool bằng một token”, thêm token của bạn, không cần USDT — vẫn cho người dùng mua, tức là đạt được kiểu giao dịch “pool nhỏ, giá trị lớn”.
 
 ### 19. Tạo bể thanh khoản có phải đưa hết token vào không? Có thể giữ lại không?
 
@@ -122,7 +122,7 @@ Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không ph
 
 ### 20. Token trong pool có bị mua hết không? Mua hết thì sao?
 
-* Theo logic hợp đồng của bể, 「token trong pool bị mua hết」không xảy ra. Token trong pool giảm dần khi có người mua nhưng giá sẽ tăng dần. Do đó lượng token trong pool tiến dần về 0, giá token tiến dần đến vô cùng. Vậy nên số token trong pool không hoàn toàn về 0 mà giảm dần, và giá càng cao thì mua được càng ít. Muốn tăng lượng token trong pool, thêm thanh khoản là được.
+* Theo logic hợp đồng của bể, “token trong pool bị mua hết”không xảy ra. Token trong pool giảm dần khi có người mua nhưng giá sẽ tăng dần. Do đó lượng token trong pool tiến dần về 0, giá token tiến dần đến vô cùng. Vậy nên số token trong pool không hoàn toàn về 0 mà giảm dần, và giá càng cao thì mua được càng ít. Muốn tăng lượng token trong pool, thêm thanh khoản là được.
 
 * <mark style="color:blue;">Lưu ý quan trọng:</mark> không chuyển token trực tiếp đến địa chỉ pool, nếu không USDT trong bể sẽ bị rút sạch.
 
@@ -172,7 +172,7 @@ Token sau khi phát hành cần lưu thông mới tạo ra giá trị, không ph
 
 * Openbook Market ID là một ID duy nhất cho phép token của bạn giao dịch trên nền tảng DeFi. Qua ID này, các sàn nhận diện thanh khoản của bạn; một ID chỉ tương ứng một cặp giao dịch (như USDT/SOL). Đây là sản phẩm lịch sử, không bắt buộc.
 
-* [Công cụ tạo market ID](https://sol.gtokentool.com/zh-CN/liquidityManagement/createMarket)、[hướng dẫn tạo market ID](https://docs.gtokentool.com/solana/liquidity-management/openbook-marketplace-id-creation).
+* [Công cụ tạo market ID](https://sol.gtokentool.com/zh-CN/liquidityManagement/createMarket), [hướng dẫn tạo market ID](https://docs.gtokentool.com/solana/liquidity-management/openbook-marketplace-id-creation).
 
 ### 28. Vì sao đã tạo bể thanh khoản mà giao dịch token vẫn báo thiếu thanh khoản?
 

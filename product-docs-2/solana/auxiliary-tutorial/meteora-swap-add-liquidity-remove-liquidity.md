@@ -44,7 +44,7 @@ Trên trang pool chính thức chọn **Withdraw**, hoặc dùng [Rút thanh kho
 
 ### Q: Có bắt buộc đủ 500 USD thanh khoản không?
 
-**A:** Đó là ngưỡng kinh nghiệm trong tài liệu cũ để 「dễ lên Jupiter」, không phải điều kiện on-chain bắt buộc khi tạo pool; hãy theo yêu cầu niêm yết/định tuyến mới nhất của Jupiter.
+**A:** Đó là ngưỡng kinh nghiệm trong tài liệu cũ để “dễ lên Jupiter”, không phải điều kiện on-chain bắt buộc khi tạo pool; hãy theo yêu cầu niêm yết/định tuyến mới nhất của Jupiter.
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

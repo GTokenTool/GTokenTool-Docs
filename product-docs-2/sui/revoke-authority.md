@@ -4,7 +4,7 @@ description: "Từ bỏ quyền trên Sui: từ bỏ quyền mint thêm hoặc q
 
 # Hướng dẫn từ bỏ quyền trên chuỗi Sui
 
-Trang quản lý token Sui của GTokenTool có sẵn chức năng 「Từ bỏ quyền」: mở 「Quản lý token」, tìm hoặc chọn token rồi chuyển sang tab 「Từ bỏ quyền」, tích chọn quyền muốn bỏ và gửi là xong, không cần vào trang khác. Từ bỏ quyền là thao tác không thể đảo ngược, hãy xác nhận đúng token và loại quyền trước khi gửi.
+Trang quản lý token Sui của GTokenTool có sẵn chức năng “Từ bỏ quyền”: mở “Quản lý token”, tìm hoặc chọn token rồi chuyển sang tab “Từ bỏ quyền”, tích chọn quyền muốn bỏ và gửi là xong, không cần vào trang khác. Từ bỏ quyền là thao tác không thể đảo ngược, hãy xác nhận đúng token và loại quyền trước khi gửi.
 
 Thao tác này **không thu phí dịch vụ (phí 0 SUI)**, chỉ trả Gas on-chain.
 
@@ -24,24 +24,24 @@ Thao tác này **không thu phí dịch vụ (phí 0 SUI)**, chỉ trả Gas on-
 
 Quản lý token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”, nhấp “Kết nối ví”, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Tìm hoặc chọn token
 
-Nhập địa chỉ token vào 「Tìm token」rồi nhấp 「Tìm」, hoặc nhấp thẳng token muốn thao tác trong 「Token của tôi」.
+Nhập địa chỉ token vào “Tìm token”rồi nhấp “Tìm”, hoặc nhấp thẳng token muốn thao tác trong “Token của tôi”.
 
-<figure><img src="../.gitbook/assets/sui-manage-revoke-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ 「Token của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-revoke-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ “Token của tôi”</p></figcaption></figure>
 
-### 3. Chuyển sang 「Từ bỏ quyền」và tích quyền
+### 3. Chuyển sang “Từ bỏ quyền”và tích quyền
 
-Nhấp tab 「Từ bỏ quyền」ở phía trên trang, trang sẽ hiển thị địa chỉ token hiện tại và hai công tắc:
+Nhấp tab “Từ bỏ quyền”ở phía trên trang, trang sẽ hiển thị địa chỉ token hiện tại và hai công tắc:
 
 * **Từ bỏ quyền đóng băng**
 * **Từ bỏ quyền mint thêm**
 
-Tích chọn theo nhu cầu, kiểm tra rồi nhấp 「Từ bỏ quyền đã chọn」. Trang sẽ nhắc 「Thao tác này không thể đảo ngược, chỉ nên bỏ những quyền chắc chắn không dùng nữa」.
+Tích chọn theo nhu cầu, kiểm tra rồi nhấp “Từ bỏ quyền đã chọn”. Trang sẽ nhắc “Thao tác này không thể đảo ngược, chỉ nên bỏ những quyền chắc chắn không dùng nữa”.
 
 <figure><img src="../.gitbook/assets/en-sui2-manage-revoke.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
 
@@ -60,7 +60,7 @@ Xác nhận giao dịch trong cửa sổ ví. Phí là 0 SUI, chỉ cần Gas on
 
 ### Q: Chỗ từ bỏ quyền nằm ở đâu?
 
-**A:** Mở 「Quản lý token」, chọn token rồi nhấp tab 「Từ bỏ quyền」là được, không cần vào trang riêng.
+**A:** Mở “Quản lý token”, chọn token rồi nhấp tab “Từ bỏ quyền”là được, không cần vào trang riêng.
 
 ### Q: Từ bỏ quyền rồi có lấy lại được không?
 

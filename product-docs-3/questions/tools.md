@@ -13,8 +13,8 @@ Pertanyaan seputar transfer massal, manajemen dompet, dan alat operasional haria
 
 ### 1. Alat massal
 
-* Solana：[transfer SOL massal](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL), [transfer token massal](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token), [transfer banyak ke banyak](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer), [kumpulkan aset massal](https://sol.gtokentool.com/zh-CN/batchTool/gather)
-* BSC：[kirim token massal](https://www.gtokentool.com/sendertoken), [kirim NFT massal](https://www.gtokentool.com/sendernft), [cek saldo dompet massal](https://www.gtokentool.com/batchCheckBalance), [kumpulkan aset massal](https://robotv2.gtokentool.com/#/collect), [buat dompet massal](https://robotv2.gtokentool.com/#/createwallet), [unggah gambar massal](https://www.gtokentool.com/uploadImage), [tambah alamat pemegang](https://www.gtokentool.com/increaseAddr)
+* Solana: [transfer SOL massal](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL), [transfer token massal](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token), [transfer banyak ke banyak](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer), [kumpulkan aset massal](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+* BSC: [kirim token massal](https://www.gtokentool.com/sendertoken), [kirim NFT massal](https://www.gtokentool.com/sendernft), [cek saldo dompet massal](https://www.gtokentool.com/batchCheckBalance), [kumpulkan aset massal](https://robotv2.gtokentool.com/#/collect), [buat dompet massal](https://robotv2.gtokentool.com/#/createwallet), [unggah gambar massal](https://www.gtokentool.com/uploadImage), [tambah alamat pemegang](https://www.gtokentool.com/increaseAddr)
 
 ### 2. Bot kapitalisasi pasar
 

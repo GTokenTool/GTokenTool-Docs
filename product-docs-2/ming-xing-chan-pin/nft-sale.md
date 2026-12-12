@@ -68,7 +68,7 @@ Xác nhận rồi nhấp `Tạo đợt bán NFT`, trả phí và Gas trong ví. 
 
 ## Kết quả và lưu ý
 
-* Trong [NFT đang bán của tôi](https://www.gtokentool.com/nft/sales?chainId=56) xem toàn bộ hợp đồng bán đã tạo, nhấp 「Bảng điều khiển」 để quản lý.
+* Trong [NFT đang bán của tôi](https://www.gtokentool.com/nft/sales?chainId=56) xem toàn bộ hợp đồng bán đã tạo, nhấp “Bảng điều khiển” để quản lý.
 * Trong bảng điều khiển sửa được giá mint, hoa hồng mời, hạn mức mint và mint tiếp được.
 * Gửi liên kết đợt bán cho người dùng, họ tham gia mint theo đúng quy tắc bạn đặt.
 

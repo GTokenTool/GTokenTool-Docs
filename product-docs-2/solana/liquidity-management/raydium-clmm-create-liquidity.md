@@ -4,7 +4,7 @@ description: "Chọn Raydium CLMM (thanh khoản tập trung) trong trang tạo 
 
 # Hướng dẫn thêm thanh khoản stablecoin (CLMM) Solana
 
-Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool 「**CLMM stable pool**」, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **CLMM stable pool**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: chính thức khoảng **0.15 SOL**, nên để dư khoảng **0.25 SOL**. Raydium **CLMM** (thanh khoản tập trung). Phù hợp cung cấp thanh khoản quanh một khoảng giá đặt trước; hỗ trợ pool một token (chỉ nạp token mục tiêu).
+Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool “**CLMM stable pool**”, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **CLMM stable pool**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: chính thức khoảng **0.15 SOL**, nên để dư khoảng **0.25 SOL**. Raydium **CLMM** (thanh khoản tập trung). Phù hợp cung cấp thanh khoản quanh một khoảng giá đặt trước; hỗ trợ pool một token (chỉ nạp token mục tiêu).
 
 ## Chuẩn bị
 
@@ -20,11 +20,11 @@ Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool t
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”để kết nối ví đang giữ token.
 
 <figure><img src="../../.gitbook/assets/en-solliq-createpool-clmm-stable.png" alt="CreatePool CLMM khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium CLMM stable pool (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
-### 2. Chọn loại pool 「CLMM stable pool」
+### 2. Chọn loại pool “CLMM stable pool”
 
 Trong các lựa chọn loại pool ở đầu trang, chọn **CLMM stable pool**. Mỗi lựa chọn ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
 
@@ -58,7 +58,7 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 
 ### Q: Tạo pool thanh khoản tốn bao nhiêu phí?
 
-**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục 「Chuẩn bị」của trang này và ghi chú hiện hành trên trang.
+**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục “Chuẩn bị”của trang này và ghi chú hiện hành trên trang.
 
 ### Q: Có hỗ trợ Token-2022 không?
 

@@ -4,7 +4,7 @@ description: "Chọn Raydium AMM V4 trong trang tạo thanh khoản chung, tự 
 
 # Hướng dẫn tạo thanh khoản Raydium AMM (thêm pool)
 
-Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool 「**AMM V4**」, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **AMM V4**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: ở mainnet, ngoài phần thanh khoản định giá thường phải để dư cỡ **0.80 SOL** (đã gồm tự tạo market); ở testnet, do phí tạo pool của Raydium cao hơn, có thể cần cỡ **1.65 SOL**. Raydium **AMM V4** (tài liệu hay gọi là AMM V2/V4/pool chuẩn, bản chất là cùng một loại AMM chuẩn).
+Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool “**AMM V4**”, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **AMM V4**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: ở mainnet, ngoài phần thanh khoản định giá thường phải để dư cỡ **0.80 SOL** (đã gồm tự tạo market); ở testnet, do phí tạo pool của Raydium cao hơn, có thể cần cỡ **1.65 SOL**. Raydium **AMM V4** (tài liệu hay gọi là AMM V2/V4/pool chuẩn, bản chất là cùng một loại AMM chuẩn).
 
 ## Video hướng dẫn
 
@@ -26,11 +26,11 @@ Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool t
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”để kết nối ví đang giữ token.
 
 <figure><img src="../../.gitbook/assets/en-solliq-createpool-amm-v4.png" alt="CreatePool AMM V4 khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium AMM V4 (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
-### 2. Chọn loại pool 「AMM V4」
+### 2. Chọn loại pool “AMM V4”
 
 Trong các lựa chọn loại pool ở đầu trang, chọn **AMM V4**. Mỗi lựa chọn ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
 
@@ -64,7 +64,7 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 
 ### Q: Tạo pool thanh khoản tốn bao nhiêu phí?
 
-**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục 「Chuẩn bị」của trang này và ghi chú hiện hành trên trang.
+**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục “Chuẩn bị”của trang này và ghi chú hiện hành trên trang.
 
 ### Q: Có hỗ trợ Token-2022 không?
 

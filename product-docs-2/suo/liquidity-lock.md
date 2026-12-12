@@ -42,7 +42,7 @@ Cũng có thể chuyển sang chế độ thủ công, điền trực tiếp đ�
 
 * **Lượng khóa (token LP)**: số token LP khóa, không vượt số dư ví.
 * **Thời điểm mở khóa**: phải là thời gian tương lai.
-* **Tên khóa**: ghi vào hợp đồng, có thể để trống, ví dụ 「Khóa thanh khoản 2 năm」.
+* **Tên khóa**: ghi vào hợp đồng, có thể để trống, ví dụ “Khóa thanh khoản 2 năm”.
 
 <figure><img src="../.gitbook/assets/en-lock2-lp-form-2026-12.png" alt=""><figcaption><p>Chọn cặp, phân giải LP và điền tham số khóa</p></figcaption></figure>
 
@@ -52,7 +52,7 @@ Lần đầu khóa cần approve token LP cho hợp đồng khóa; hạn mức a
 
 Nhấp `Xác nhận khóa thanh khoản`, hoàn tất approve và giao dịch khóa trong ví. Thành công thì thấy bản ghi LP trong [Lịch sử khóa của tôi](https://www.gtokentool.com/lockrecords?chainId=56).
 
-<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Kiểm tra đúng rồi nhấp 「Gửi」, approve và khóa trong ví</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-lp-submit-2026-12.png" alt=""><figcaption><p>Kiểm tra đúng rồi nhấp “Gửi”, approve và khóa trong ví</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
@@ -61,7 +61,7 @@ Nhấp `Xác nhận khóa thanh khoản`, hoàn tất approve và giao dịch kh
 * Chưa hết hạn có thể `Tăng thời gian khóa` hoặc `Khóa thêm`; hợp đồng không hỗ trợ giảm lượng khóa.
 * Khóa không ảnh hưởng giao dịch; người dùng vẫn mua bán bình thường, chỉ là thanh khoản của pool không rút được trước khi hết hạn.
 
-<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong 「Lịch sử khóa của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-lock2-records-2026-12.png" alt=""><figcaption><p>Tạo xong xem được trong “Lịch sử khóa của tôi”</p></figcaption></figure>
 
 ## Câu hỏi thường gặp
 
@@ -79,7 +79,7 @@ Nhấp `Xác nhận khóa thanh khoản`, hoàn tất approve và giao dịch kh
 
 ### Q: Thời gian khóa sửa được không?
 
-**A:** Chỉ kéo dài, không sớm hơn. Trong 「Lịch sử khóa của tôi」nhấp 「Tăng thời gian khóa」.
+**A:** Chỉ kéo dài, không sớm hơn. Trong “Lịch sử khóa của tôi”nhấp “Tăng thời gian khóa”.
 
 ### Q: Vì sao không phân giải được địa chỉ LP?
 

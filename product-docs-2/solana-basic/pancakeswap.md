@@ -30,13 +30,13 @@ Chọn MetaMask và xác nhận trong ví.
 
 ### 2. Mở trang thanh khoản và chọn V2
 
-Trong menu tìm 「Earn」→「Farm / Liquidity」, hoặc mở thẳng [trang vị thế thanh khoản](https://pancakeswap.finance/liquidity/positions).
+Trong menu tìm “Earn”→“Farm / Liquidity”, hoặc mở thẳng [trang vị thế thanh khoản](https://pancakeswap.finance/liquidity/positions).
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-liquidity-pools.png" alt=""><figcaption><p>Vào thanh khoản</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-positions.png" alt=""><figcaption><p>Trang vị thế thanh khoản</p></figcaption></figure>
 
-Nhấp 「Thêm thanh khoản」.
+Nhấp “Thêm thanh khoản”.
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-add-liquidity.png" alt=""><figcaption><p>Thêm thanh khoản</p></figcaption></figure>
 
@@ -48,7 +48,7 @@ Chọn hai token: thường bên trái chọn BNB hoặc USDT, bên phải chọ
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-token-search.png" alt=""><figcaption><p>Tìm token của bạn</p></figcaption></figure>
 
-Chọn xong cặp, nhớ chọn 「Thêm thanh khoản V2」. V3 chỉ phù hợp token chuẩn; token có cơ chế phải thêm V2.
+Chọn xong cặp, nhớ chọn “Thêm thanh khoản V2”. V3 chỉ phù hợp token chuẩn; token có cơ chế phải thêm V2.
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-choose-v2.png" alt=""><figcaption><p>Chọn V2</p></figcaption></figure>
 
@@ -62,17 +62,17 @@ Lần lượt approve USDT và token của bạn.
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-enable-usdt.png" alt=""><figcaption><p>Approve token</p></figcaption></figure>
 
-Approve thành công thì nhấp 「Thêm」và xác nhận trong ví. Xong quay lại trang thanh khoản là thấy thông tin pool.
+Approve thành công thì nhấp “Thêm”và xác nhận trong ví. Xong quay lại trang thanh khoản là thấy thông tin pool.
 
 <figure><img src="../.gitbook/assets/14.jpg" alt=""><figcaption><p>Thêm hoàn tất</p></figcaption></figure>
 
 ### 5. Rút thanh khoản (rút pool)
 
-Tìm vị thế của bạn trên trang thanh khoản, nhấp 「Quản lý cặp này」.
+Tìm vị thế của bạn trên trang thanh khoản, nhấp “Quản lý cặp này”.
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-position-actions.png" alt=""><figcaption><p>Quản lý vị thế</p></figcaption></figure>
 
-Nhấp 「Rút」.
+Nhấp “Rút”.
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-remove-form.png" alt=""><figcaption><p>Rút thanh khoản</p></figcaption></figure>
 
@@ -86,7 +86,7 @@ Nhấp approve và phê duyệt trong ví.
 
 <figure><img src="../.gitbook/assets/19.jpg" alt=""><figcaption><p>Xác nhận trong ví</p></figcaption></figure>
 
-Nhấp 「Rút」, xác nhận từng bước để rút thanh khoản. Về trang thanh khoản, vị thế sẽ biến mất.
+Nhấp “Rút”, xác nhận từng bước để rút thanh khoản. Về trang thanh khoản, vị thế sẽ biến mất.
 
 <figure><img src="../.gitbook/assets/en-solb-pancake-remove-confirm.png" alt=""><figcaption><p>Xác nhận rút</p></figcaption></figure>
 
@@ -102,8 +102,8 @@ Nhấp 「Rút」, xác nhận từng bước để rút thanh khoản. Về tra
 
 * Thêm pool thành công, bạn nhận token LP và kiếm phí cặp giao dịch theo phần.
 * Chỉ rút được phần của mình; không rút được thanh khoản người khác thêm vào.
-* Không chuyển token trực tiếp đến địa chỉ pool; muốn thêm pool chỉ dùng 「Thêm thanh khoản」.
-* Pool càng lớn giao dịch càng mượt. PancakeSwap một lệnh thường không vượt 25% dự trữ pool; pool quá nhỏ dễ báo 「thiếu thanh khoản」.
+* Không chuyển token trực tiếp đến địa chỉ pool; muốn thêm pool chỉ dùng “Thêm thanh khoản”.
+* Pool càng lớn giao dịch càng mượt. PancakeSwap một lệnh thường không vượt 25% dự trữ pool; pool quá nhỏ dễ báo “thiếu thanh khoản”.
 * Token có thuế chuyển khoản, chia thưởng hoặc callback chỉ thêm V2; thêm V3 có thể không hoạt động đúng.
 
 ## Câu hỏi thường gặp
@@ -122,7 +122,7 @@ Nhấp 「Rút」, xác nhận từng bước để rút thanh khoản. Về tra
 
 ### Q: Chuyển coin trực tiếp vào địa chỉ pool được không?
 
-**A:** Không. Chuyển trực tiếp sẽ bị bot arbitrage lợi dụng; cách đúng là 「Thêm thanh khoản」trong PancakeSwap.
+**A:** Không. Chuyển trực tiếp sẽ bị bot arbitrage lợi dụng; cách đúng là “Thêm thanh khoản”trong PancakeSwap.
 
 ### Q: Chọn V2 hay V3?
 

@@ -30,21 +30,21 @@ Mở trang: [https://ton.gtokentool.com/fluidity/burn](https://ton.gtokentool.co
 
 ### 2. Tìm vị thế LP và chọn
 
-Kết nối hoặc nhập ví xong, nhấp 「Làm mới」, trang liệt kê trong 「Thanh khoản của tôi」các pool mà địa chỉ đang giữ, số dư LP và tỷ trọng. Kiểm tra đúng pool rồi nhấp 「Chọn」.
+Kết nối hoặc nhập ví xong, nhấp “Làm mới”, trang liệt kê trong “Thanh khoản của tôi”các pool mà địa chỉ đang giữ, số dư LP và tỷ trọng. Kiểm tra đúng pool rồi nhấp “Chọn”.
 
 <figure><img src="../.gitbook/assets/en-ton3-liq-burn-wallet.png" alt="Vị thế LP"><figcaption><p>Khung đỏ: chọn vị thế LP cần đốt</p></figcaption></figure>
 
 ### 3. Nhập số lượng đốt và xác nhận không thể đảo ngược
 
-Chọn 25%, 50%, 75%, 100%, hoặc nhập số LP tùy chỉnh. Trang sẽ hiển thị số LP sẽ đốt, giá trị bị khóa vĩnh viễn, cùng thông báo 「Đốt sẽ chuyển LP vào địa chỉ hố đen, không ai lấy lại được」.
+Chọn 25%, 50%, 75%, 100%, hoặc nhập số LP tùy chỉnh. Trang sẽ hiển thị số LP sẽ đốt, giá trị bị khóa vĩnh viễn, cùng thông báo “Đốt sẽ chuyển LP vào địa chỉ hố đen, không ai lấy lại được”.
 
 <figure><img src="../.gitbook/assets/ton-liq-burn-percent-2026-12.png" alt="Số lượng đốt"><figcaption><p>Khung đỏ: chọn 100% hoặc nhập số lượng; bên dưới là cảnh báo không thể đảo ngược</p></figcaption></figure>
 
 ### 4. Ký đốt
 
-Kiểm tra pool, số LP và cảnh báo tổn thất tạm thời rồi nhấp 「Đốt LP từ N ví」, xác nhận giao dịch trong ví. Xong thì đối chiếu trên trình duyệt khối TON, số dư LP sẽ giảm.
+Kiểm tra pool, số LP và cảnh báo tổn thất tạm thời rồi nhấp “Đốt LP từ N ví”, xác nhận giao dịch trong ví. Xong thì đối chiếu trên trình duyệt khối TON, số dư LP sẽ giảm.
 
-<figure><img src="../.gitbook/assets/ton-liq-burn-submit-2026-12.png" alt="Nút đốt"><figcaption><p>Khung đỏ: kiểm tra rồi nhấp 「Đốt LP từ 1 ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-liq-burn-submit-2026-12.png" alt="Nút đốt"><figcaption><p>Khung đỏ: kiểm tra rồi nhấp “Đốt LP từ 1 ví”</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

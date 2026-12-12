@@ -10,7 +10,7 @@ description: "Chuẩn token thử nghiệm giao dịch bằng chuyển khoản, 
 
 ## 1. Giới thiệu
 
-Giao thức 314 là một chuẩn token thử nghiệm mới, nhằm giảm phí giao dịch cao và quy trình approve rườm rà. Khác với Swap truyền thống, giao thức 314 hiện thực hóa kiểu 「chuyển khoản chính là giao dịch」.
+Giao thức 314 là một chuẩn token thử nghiệm mới, nhằm giảm phí giao dịch cao và quy trình approve rườm rà. Khác với Swap truyền thống, giao thức 314 hiện thực hóa kiểu “chuyển khoản chính là giao dịch”.
 
 * Mua: người dùng chuyển BNB vào địa chỉ hợp đồng là nhận được token
 * Bán: người dùng chuyển token vào địa chỉ hợp đồng là nhận được BNB
@@ -27,19 +27,19 @@ Vào trang tạo: [https://token.gtokentool.com/#/](https://token.gtokentool.com
 
 Lưu ý: chuỗi mặc định là chuỗi mà ví đang ở.
 
-Xong sẽ thấy 「địa chỉ ví」của bạn như hình dưới:
+Xong sẽ thấy “địa chỉ ví”của bạn như hình dưới:
 
 <figure><img src="https://lh7-us.googleusercontent.com/2gNL5Tmk66SC-5n-yP0q19PqA9mMByVVBFVPL06RtlpuPGp4dEzc1c7pNFsAV9SFE-9jfi-XGST3CXL4XZ524Jd2rHHPLsjaObZ-2doNmmVO4DZvMmjZDrlrcwKdYdLDnH4a9hUHSpjFIUreeHG3dF4" alt=""><figcaption><p>Kết nối ví</p></figcaption></figure>
 
 ### (2) Chọn chế độ token
 
-Nhấp hộp thả xuống, chọn 「ERC314」.
+Nhấp hộp thả xuống, chọn “ERC314”.
 
 <figure><img src="https://lh7-us.googleusercontent.com/qvc8KnVqywG9WzZDdcABeWpjHI5qO6CEHBQbDGj4r3lxOMc7HRcIUpQeqBqp-OecfoB6W6m2fbnxEX1OuJfHmIPE1PKqx_9oI9DZGUrUTJfRWHC-2dmQi6oOytQRWcorwnctEYmX3mEAlXYV5Pd4PlI" alt=""><figcaption><p>Chọn ERC314</p></figcaption></figure>
 
 ### (3) Điền thông tin token
 
-Lần lượt điền thông tin token, giả sử tạo token tên 「G TOKEN」với các giá trị:
+Lần lượt điền thông tin token, giả sử tạo token tên “G TOKEN”với các giá trị:
 
 * **Tên đầy đủ:** G TOKEN
 * **Ký hiệu:** G T
@@ -56,7 +56,7 @@ Lần lượt điền thông tin token, giả sử tạo token tên 「G TOKEN�
 
 <figure><img src="https://lh7-us.googleusercontent.com/8b8YwuccKdRGR7aP1j0k-ae-xjdyBDw7Ylspd1UZQxkG86WRUVu49i5MNrK_ELZVMN3nT9rgsuXcSGAar794UxHt2rLLULRwZ9ovb1BLUmQFREvBTo2qtaAOWrej4rQOCxFalzf9LgOJfAACh_KEaHk" alt="" width="563"><figcaption><p>Điền thông tin token</p></figcaption></figure>
 
-Điền xong, nhấp 「`Tạo token`」và trả phí gas là hoàn tất.
+Điền xong, nhấp “`Tạo token`”và trả phí gas là hoàn tất.
 
 ## Câu hỏi thường gặp
 
@@ -74,7 +74,7 @@ Lần lượt điền thông tin token, giả sử tạo token tên 「G TOKEN�
 
 ### Q: Giá token khởi điểm tính thế nào?
 
-**A:** Giá khởi điểm = 「Số dư token thanh khoản」: 「Lượng BNB nạp lần đầu」
+**A:** Giá khởi điểm = “Số dư token thanh khoản”: “Lượng BNB nạp lần đầu”
 
 ### Q: Giao thức 314 dùng USDT hoặc WBNB giao dịch/ghép cặp được không?
 

@@ -4,7 +4,7 @@ description: "Khác biệt cơ chế và gợi ý chọn trong 7 loại token: c
 
 # Loại token (7 loại)
 
-Chọn một lần trong 「Chọn loại token」ở trang tạo; loại quyết định cơ chế giao dịch và cấu trúc phí của hợp đồng. Chọn sai chỉ còn cách triển khai lại; hãy đối chiếu bảng dưới để xác nhận nhu cầu trước.
+Chọn một lần trong “Chọn loại token”ở trang tạo; loại quyết định cơ chế giao dịch và cấu trúc phí của hợp đồng. Chọn sai chỉ còn cách triển khai lại; hãy đối chiếu bảng dưới để xác nhận nhu cầu trước.
 
 | Loại | Cơ chế | Phù hợp | Phí BSC | Lưu ý |
 | --- | --- | --- | --- | --- |

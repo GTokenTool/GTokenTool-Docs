@@ -17,4 +17,3 @@ Thông báo nền tảng, hoạt động và tin ngành. Muốn tìm hiểu thê
 - [Công cụ phát hành một cú nhấp đầu tiên trên Sui chính thức ra mắt, GTokenTool đồng hành cùng hệ sinh thái Sui bùng nổ](./shou-jia-sui-lian-yi-jian-fa-bi-gong-ju-qiang-shi-shang-xian-gtokentool-hu-hang-sui-lian-sheng-tai-b.md)
 - [Stablecoin trả lãi: sự kết hợp hoàn hảo giữa ổn định và lợi suất](./fu-xi-xing-wen-ding-bi-wen-ding-xing-yu-shou-yi-de-wan-mei-jie-he.md)
 
-- [Đại gia đình an toàn, ấm áp: cộng đồng Yagong giúp bạn giải quyết mọi vấn đề](../an-quan-wen-xin-da-jia-ting-ya-gong-she-qu-bang-zhu-ni-jie-jue-ren-he-wen-ti.md)

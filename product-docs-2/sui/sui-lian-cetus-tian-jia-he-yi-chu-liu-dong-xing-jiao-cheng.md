@@ -24,7 +24,7 @@ Mở [https://app.cetus.zone/pools](https://app.cetus.zone/pools):
 
 {% embed url="https://app.cetus.zone/pools" %}
 
-Nhập địa chỉ token cần tìm và nhấp 「Tất cả pool」:
+Nhập địa chỉ token cần tìm và nhấp “Tất cả pool”:
 
 <figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 

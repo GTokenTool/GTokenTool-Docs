@@ -1,6 +1,6 @@
 # Hướng dẫn tạo ví Tron hàng loạt
 
-Công cụ tạo ví hàng loạt của GTokenTool dùng để tạo nhiều địa chỉ và private key TRON một lần: điền số lượng, nhấp 「Tạo」, cặp khóa được tạo ngay trên trình duyệt, bảng liệt kê địa chỉ và private key, có thể xuất cả bảng ra XLSX. Phù hợp để chuẩn bị ví phụ trước khi gửi hàng loạt hoặc thu gom hàng loạt.
+Công cụ tạo ví hàng loạt của GTokenTool dùng để tạo nhiều địa chỉ và private key TRON một lần: điền số lượng, nhấp “Tạo”, cặp khóa được tạo ngay trên trình duyệt, bảng liệt kê địa chỉ và private key, có thể xuất cả bảng ra XLSX. Phù hợp để chuẩn bị ví phụ trước khi gửi hàng loạt hoặc thu gom hàng loạt.
 
 Số lượng mỗi lần không giới hạn; càng nhiều thì tạo càng lâu. Ví mới có số dư ban đầu **0 TRX, 0 năng lượng**, phải nạp TRX vào mới phát được giao dịch.
 
@@ -23,17 +23,17 @@ Trang không cần kết nối ví, chỉ cần điền số lượng là tạo 
 
 ### 2. Điền số lượng cần tạo
 
-Trong 「Số lượng ví cần tạo」điền số ví muốn tạo, mỗi lần không giới hạn.
+Trong “Số lượng ví cần tạo”điền số ví muốn tạo, mỗi lần không giới hạn.
 
 ### 3. Nhấp tạo
 
-Nhấp 「Tạo」, cặp khóa được tạo trong trang bằng số ngẫu nhiên cục bộ, đi theo đúng đường secp256k1 như TronWeb, không tải lên máy chủ. Trong lúc tạo sẽ hiển thị 「Đang tạo… x / tổng」và thanh tiến độ; số lượng lớn có thể nhấp 「Dừng」bất cứ lúc nào, các ví đã tạo vẫn được giữ. Tạo xong, bảng sẽ liệt kê địa chỉ và private key của từng ví.
+Nhấp “Tạo”, cặp khóa được tạo trong trang bằng số ngẫu nhiên cục bộ, đi theo đúng đường secp256k1 như TronWeb, không tải lên máy chủ. Trong lúc tạo sẽ hiển thị “Đang tạo… x / tổng”và thanh tiến độ; số lượng lớn có thể nhấp “Dừng”bất cứ lúc nào, các ví đã tạo vẫn được giữ. Tạo xong, bảng sẽ liệt kê địa chỉ và private key của từng ví.
 
 <figure><img src="../.gitbook/assets/en-tron2-wallet-result.png" alt="Kết quả tạo ví"><figcaption><p>Kết quả tạo ví (private key trong ảnh đã được che)</p></figcaption></figure>
 
 ### 4. Xuất hoặc sao chép
 
-* **Tải về**: nhấp 「Tải về」để xuất toàn bộ kết quả ra XLSX, gồm hai cột địa chỉ và private key.
+* **Tải về**: nhấp “Tải về”để xuất toàn bộ kết quả ra XLSX, gồm hai cột địa chỉ và private key.
 * **Sao chép một địa chỉ**: nhấp vào ô địa chỉ của một dòng để chỉ sao chép địa chỉ đó.
 
 ### 5. Lưu ngoại tuyến

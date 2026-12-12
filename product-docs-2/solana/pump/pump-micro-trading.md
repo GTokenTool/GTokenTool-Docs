@@ -4,7 +4,7 @@ description: Dùng ví nhập liên tục đặt lệnh mua nhỏ cho token pump
 
 # Tạo giao dịch nhỏ Pump
 
-「Giao dịch nhỏ」dùng các ví nhập để lặp lại nhiều lệnh mua nhỏ cho token đã chọn. Bạn đặt được khoảng tiền mỗi lần mua, khoảng cách thực thi, thứ tự ví và có giới hạn số vòng hay không. Việc token có lên trang chủ Pump hay không do quy tắc của nền tảng quyết định, công cụ không bảo đảm kết quả hiển thị. Trong lúc chạy, hãy để trang luôn mở.
+“Giao dịch nhỏ”dùng các ví nhập để lặp lại nhiều lệnh mua nhỏ cho token đã chọn. Bạn đặt được khoảng tiền mỗi lần mua, khoảng cách thực thi, thứ tự ví và có giới hạn số vòng hay không. Việc token có lên trang chủ Pump hay không do quy tắc của nền tảng quyết định, công cụ không bảo đảm kết quả hiển thị. Trong lúc chạy, hãy để trang luôn mở.
 
 ## Video hướng dẫn
 
@@ -23,19 +23,19 @@ description: Dùng ví nhập liên tục đặt lệnh mua nhỏ cho token pump
 
 Mở: [https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade](https://sol.gtokentool.com/zh-CN/pump/pumpMicroTrade)
 
-Tiêu đề trang là 「Giao dịch nhỏ」. Nhấp **Connect** để kết nối ví.
+Tiêu đề trang là “Giao dịch nhỏ”. Nhấp **Connect** để kết nối ví.
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-micro-01-full.png" alt="Toàn trang giao dịch nhỏ khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: token giao dịch, danh sách ví, thiết lập giao dịch và log thực thi đang trống</p></figcaption></figure>
 
 ### 2. Chọn token và sàn giao dịch
 
-Trong 「01 Token giao dịch」, điền token theo gợi ý 「Chọn hoặc nhập địa chỉ token」 và xác nhận sàn giao dịch (trong ảnh là **Pump**). Danh sách chọn gồm Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca... Nếu token đã rời đường cong liên kết, trang có thể không chạy tiếp được; khi đó phải chọn đúng sàn token đang nằm.
+Trong “01 Token giao dịch”, điền token theo gợi ý “Chọn hoặc nhập địa chỉ token” và xác nhận sàn giao dịch (trong ảnh là **Pump**). Danh sách chọn gồm Raydium, Pump, PumpSwap, BonkFun, BoopFun, Moonit, Meteora, Orca... Nếu token đã rời đường cong liên kết, trang có thể không chạy tiếp được; khi đó phải chọn đúng sàn token đang nằm.
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-micro-02-token.png" alt="Ô token giao dịch đang trống và ô chọn sàn"><figcaption><p>Điền địa chỉ token giao dịch và xác nhận sàn (ví dụ Pump)</p></figcaption></figure>
 
 ### 3. Nhập ví giao dịch
 
-Trong 「02 Danh sách ví」, nhấp 「Nhập ví」. Trạng thái trống gợi ý: chưa nhập ví nào, nhấp 「Nhập ví」 để thêm. Các cột của bảng gồm: #, địa chỉ, số dư SOL, số lần giao dịch, thao tác. Khu tổng hợp hiển thị số địa chỉ, số dư SOL và số dư GTOKENTOOL.
+Trong “02 Danh sách ví”, nhấp “Nhập ví”. Trạng thái trống gợi ý: chưa nhập ví nào, nhấp “Nhập ví” để thêm. Các cột của bảng gồm: #, địa chỉ, số dư SOL, số lần giao dịch, thao tác. Khu tổng hợp hiển thị số địa chỉ, số dư SOL và số dư GTOKENTOOL.
 
 {% hint style="warning" %}
 Đừng dán private key vào chat. Nhập xong có thể làm mới để đối chiếu số dư; ví nào có số dư thấp hơn tiền một lệnh cộng khoản dự phòng thì có thể bị bỏ qua.
@@ -45,12 +45,12 @@ Trong 「02 Danh sách ví」, nhấp 「Nhập ví」. Trạng thái trống g�
 
 ### 4. Đặt tham số giao dịch
 
-Trong 「03 Thiết lập giao dịch」, cấu hình (khi nhiệm vụ chưa bắt đầu):
+Trong “03 Thiết lập giao dịch”, cấu hình (khi nhiệm vụ chưa bắt đầu):
 
-* **Số tiền mua mỗi lần**: đặt được khoảng (ví dụ mặc định trên trang khoảng 0.01～0.02); hai đầu bằng nhau là số tiền cố định. Có công tắc 「Ngẫu nhiên」.
+* **Số tiền mua mỗi lần**: đặt được khoảng (ví dụ mặc định trên trang khoảng 0.01–0.02); hai đầu bằng nhau là số tiền cố định. Có công tắc “Ngẫu nhiên”.
 * **Khoảng cách thực thi (giây)**
-* **Thứ tự thực thi của ví**: 「Theo thứ tự」hoặc 「Ngẫu nhiên」
-* **Thêm phí thợ đào (Gas)**: 「Mặc định」hoặc 「Nhanh」...
+* **Thứ tự thực thi của ví**: “Theo thứ tự”hoặc “Ngẫu nhiên”
+* **Thêm phí thợ đào (Gas)**: “Mặc định”hoặc “Nhanh”...
 * **Số vòng giao dịch**: tắt thì chạy liên tục đến khi bạn dừng tay; bật thì đặt số vòng và tự dừng
 
 Khi chưa kết nối, nút là **Connect**; kết nối và tích chọn ví xong, bấm nút trên trang để bắt đầu. Phí hiển thị là **0.001 SOL / lệnh**. Cần đổi tham số thì dừng trước rồi bắt đầu lại.
@@ -59,7 +59,7 @@ Khi chưa kết nối, nút là **Connect**; kết nối và tích chọn ví xo
 
 ### 5. Xem log thực thi
 
-「Log thực thi」bằng 0 khi chưa chạy. Bảng trống có ghi chú: mỗi lần thực thi sẽ hiện ở đây kèm ví, thời gian và mã giao dịch. Bài này chỉ đăng log trống, không chụp mã giao dịch thật.
+“Log thực thi”bằng 0 khi chưa chạy. Bảng trống có ghi chú: mỗi lần thực thi sẽ hiện ở đây kèm ví, thời gian và mã giao dịch. Bài này chỉ đăng log trống, không chụp mã giao dịch thật.
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-micro-05-log-empty.png" alt="Log thực thi đang trống"><figcaption><p>Log thực thi trống khi chưa bắt đầu; bắt đầu xong sẽ hiện thời gian, ví và mã giao dịch theo từng lệnh</p></figcaption></figure>
 

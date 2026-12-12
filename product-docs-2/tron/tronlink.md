@@ -47,7 +47,7 @@ Mở tiện ích, nhấp tạo ví, trang điều khoản hiện ra, nhấp đ�
 
 <figure><img src="../.gitbook/assets/6 (6).png" alt=""><figcaption></figcaption></figure>
 
-Ở đây cần sao lưu cụm từ khôi phục để phòng khi mất ví. Nhấp nút 「Sao lưu ví」, nhập mật khẩu xác nhận rồi nhấp 「Bắt đầu sao lưu」để sang bước tiếp theo.
+Ở đây cần sao lưu cụm từ khôi phục để phòng khi mất ví. Nhấp nút “Sao lưu ví”, nhập mật khẩu xác nhận rồi nhấp “Bắt đầu sao lưu”để sang bước tiếp theo.
 
 <figure><img src="../.gitbook/assets/7 (3).png" alt=""><figcaption><p>Sao lưu ví</p></figcaption></figure>
 

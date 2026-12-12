@@ -22,7 +22,7 @@ Bài này hướng dẫn cài đặt với tiện ích chính thức và bản �
 
 ### 1. Cài tiện ích ví chính thức
 
-Mở Chrome Web Store, tìm `Sui Wallet` hoặc `Slush`, chọn bản chính thức rồi nhấp 「Thêm vào Chrome」:
+Mở Chrome Web Store, tìm `Sui Wallet` hoặc `Slush`, chọn bản chính thức rồi nhấp “Thêm vào Chrome”:
 
 [https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil](https://chromewebstore.google.com/detail/sui-wallet/opcgpfmipidbgpenhmajoajpbobppdil)
 
@@ -68,10 +68,10 @@ Nhấp `Profile` → `Network` ở góc trái dưới để chuyển giữa `Mai
 
 Ví chính thức đã đổi hẳn tên thành **Slush** (trước là Sui Wallet):
 
-* Người dùng Android tìm 「Slush」trên Google Play; người dùng iOS tìm 「Slush」trên App Store.
+* Người dùng Android tìm “Slush”trên Google Play; người dùng iOS tìm “Slush”trên App Store.
 * Bản Sui Wallet cũ sẽ ngừng hỗ trợ từ **17/02/2026**, hãy dùng bản Slush mới.
-* Quy trình tạo tài khoản trên điện thoại giống tiện ích: chọn 「Passphrase」để tạo hoặc nhập tài khoản 12 từ (cũng có thể đăng nhập mạng xã hội/nhập private key), lưu cụm khôi phục và đặt mật khẩu.
-* Nhà phát triển chuyển Mainnet / Testnet / Devnet ở 「Profile → Network」; SUI test lấy từ faucet chính thức của Sui: [https://faucet.sui.io/](https://faucet.sui.io/).
+* Quy trình tạo tài khoản trên điện thoại giống tiện ích: chọn “Passphrase”để tạo hoặc nhập tài khoản 12 từ (cũng có thể đăng nhập mạng xã hội/nhập private key), lưu cụm khôi phục và đặt mật khẩu.
+* Nhà phát triển chuyển Mainnet / Testnet / Devnet ở “Profile → Network”; SUI test lấy từ faucet chính thức của Sui: [https://faucet.sui.io/](https://faucet.sui.io/).
 
 <figure><img src="../.gitbook/assets/en-sui4-slush-mobile-welcome.png" alt="Trang chào mừng Slush bản điện thoại"><figcaption><p>Slush bản điện thoại: trang chào mừng</p></figcaption></figure>
 
@@ -80,7 +80,7 @@ Ví chính thức đã đổi hẳn tên thành **Slush** (trước là Sui Wall
 ## Kết quả và lưu ý
 
 * Giữ an toàn cả mật khẩu và cụm từ khôi phục: mật khẩu để mở khóa, cụm từ để phục hồi, mất là không lấy lại được.
-* Cài tiện ích xong, quay lại trang GTokenTool nhấp 「Kết nối ví」, chọn Sui Wallet (Slush) là kết nối được.
+* Cài tiện ích xong, quay lại trang GTokenTool nhấp “Kết nối ví”, chọn Sui Wallet (Slush) là kết nối được.
 * SUI trên testnet không có giá trị thật; phát hành và giao dịch trên mainnet cần SUI thật.
 * Ví chính thức đã đổi tên thành Slush, khi cài tìm `Sui Wallet` hay `Slush` đều được.
 * Nên thao tác trên thiết bị đáng tin cậy, không tạo ví trong cửa sổ ẩn danh hay trên máy tính công cộng.

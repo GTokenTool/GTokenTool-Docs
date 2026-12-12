@@ -18,13 +18,13 @@ Di chuyển tài sản ví chuyển token và coin chính trong ví cũ sang đ�
 
 ### 1. Điền khóa riêng ví nguồn và địa chỉ đích
 
-Trong 「Khóa riêng ví nguồn」mỗi dòng một khóa; trong 「Địa chỉ đích」điền địa chỉ ví mới. Địa chỉ sao chép từ trang rút tiền Binance không có `0x` vẫn dán được.
+Trong “Khóa riêng ví nguồn”mỗi dòng một khóa; trong “Địa chỉ đích”điền địa chỉ ví mới. Địa chỉ sao chép từ trang rút tiền Binance không có `0x` vẫn dán được.
 
 <figure><img src="../../.gitbook/assets/en-ft-migrate-form.png" alt=""><figcaption><p>Điền khóa riêng ví nguồn và địa chỉ đích</p></figcaption></figure>
 
 ### 2. Bật trả Gas hộ khi cần
 
-Ví nguồn chỉ còn token, không có coin chính trả Gas thì bật 「Ví trả Gas hộ ứng trước」. Ví trả hộ chỉ ứng cho ví nguồn một lượng coin chính vừa đủ; ví nguồn tự ký gửi, khóa riêng không giao cho bên trả hộ.
+Ví nguồn chỉ còn token, không có coin chính trả Gas thì bật “Ví trả Gas hộ ứng trước”. Ví trả hộ chỉ ứng cho ví nguồn một lượng coin chính vừa đủ; ví nguồn tự ký gửi, khóa riêng không giao cho bên trả hộ.
 
 ### 3. Đặt điều kiện quét và quét
 
@@ -33,7 +33,7 @@ Ví nguồn chỉ còn token, không có coin chính trả Gas thì bật 「Ví
 * **Bổ sung hợp đồng token**: token quét sót có thể dán địa chỉ hợp đồng để thêm.
 * **Bao gồm token rủi ro cao**: mặc định không chuyển coin rác airdrop và token không bán được; bật thì chuyển hết.
 
-Nhấp 「Quét tài sản」, trang liệt kê token, số dư, độ chính xác và phí dịch vụ.
+Nhấp “Quét tài sản”, trang liệt kê token, số dư, độ chính xác và phí dịch vụ.
 
 <figure><img src="../../.gitbook/assets/en-ft-migrate-scan.png" alt=""><figcaption><p>Quét xong kiểm tra danh sách tài sản</p></figcaption></figure>
 
@@ -64,4 +64,4 @@ Xác nhận từng tài sản cần chuyển; token rủi ro cao mặc định l
 
 ### Q: Ví nguồn không có BNB trả Gas thì sao?
 
-**A:** Bật 「Ví trả Gas hộ ứng trước」, dùng một ví có tiền ứng cho ví nguồn lượng coin chính vừa đủ.
+**A:** Bật “Ví trả Gas hộ ứng trước”, dùng một ví có tiền ứng cho ví nguồn lượng coin chính vừa đủ.

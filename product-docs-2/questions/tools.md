@@ -13,12 +13,12 @@ Câu hỏi về chuyển khoản hàng loạt, quản lý ví và các công c�
 
 ### 1. Công cụ hàng loạt
 
-* Solana: [Chuyển SOL hàng loạt](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL) 、[Chuyển token hàng loạt](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token) 、[Chuyển nhiều-nhiều](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)、[Thu gom hàng loạt](https://sol.gtokentool.com/zh-CN/batchTool/gather)
-* BSC: [Gửi token hàng loạt](https://www.gtokentool.com/sendertoken)、[Gửi NFT hàng loạt](https://www.gtokentool.com/sendernft)、[Kiểm tra số dư ví hàng loạt](https://www.gtokentool.com/batchCheckBalance)、[Thu gom hàng loạt](https://robotv2.gtokentool.com/#/collect)、[Tạo ví hàng loạt](https://robotv2.gtokentool.com/#/createwallet)、[Upload ảnh hàng loạt](https://www.gtokentool.com/uploadImage)、[Tăng địa chỉ nắm giữ](https://www.gtokentool.com/increaseAddr)
+* Solana: [Chuyển SOL hàng loạt](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/SOL) , [Chuyển token hàng loạt](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/Token) , [Chuyển nhiều-nhiều](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer), [Thu gom hàng loạt](https://sol.gtokentool.com/zh-CN/batchTool/gather)
+* BSC: [Gửi token hàng loạt](https://www.gtokentool.com/sendertoken), [Gửi NFT hàng loạt](https://www.gtokentool.com/sendernft), [Kiểm tra số dư ví hàng loạt](https://www.gtokentool.com/batchCheckBalance), [Thu gom hàng loạt](https://robotv2.gtokentool.com/#/collect), [Tạo ví hàng loạt](https://robotv2.gtokentool.com/#/createwallet), [Upload ảnh hàng loạt](https://www.gtokentool.com/uploadImage), [Tăng địa chỉ nắm giữ](https://www.gtokentool.com/increaseAddr)
 
 ### 2. Bot vốn hóa
 
-* Solana: [Vốn hóa Jup](https://sol.gtokentool.com/zh-CN/market/jupMarket)、[Vốn hóa Raydium](https://sol.gtokentool.com/zh-CN/market/marketManagement)、[Vốn hóa Pump](https://sol.gtokentool.com/zh-CN/market/pumpMarket)
+* Solana: [Vốn hóa Jup](https://sol.gtokentool.com/zh-CN/market/jupMarket), [Vốn hóa Raydium](https://sol.gtokentool.com/zh-CN/market/marketManagement), [Vốn hóa Pump](https://sol.gtokentool.com/zh-CN/market/pumpMarket)
 * [Vốn hóa dùng chung BSC và nhiều chuỗi](https://robotv2.gtokentool.com/#/marketbot)
 
 ### Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
