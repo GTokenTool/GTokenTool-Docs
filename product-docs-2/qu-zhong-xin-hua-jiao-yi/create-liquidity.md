@@ -4,7 +4,7 @@ description: "Thêm hoặc rút thanh khoản V2 trên GTokenTool; chưa có poo
 
 # Thêm / rút thanh khoản V2
 
-Công cụ thêm pool V2 của GTokenTool gom 「tạo pool」và 「rút pool」vào cùng một trang: nhập địa chỉ token của nền tảng là tự đọc coin bể gốc và route, điền số lượng hai bên là thêm pool được; sau đó cũng rút LP trên trang này. Chưa có pool thì thêm pool sẽ tạo cặp giao dịch theo tỷ lệ bạn nạp.
+Công cụ thêm pool V2 của GTokenTool gom “tạo pool”và “rút pool”vào cùng một trang: nhập địa chỉ token của nền tảng là tự đọc coin bể gốc và route, điền số lượng hai bên là thêm pool được; sau đó cũng rút LP trên trang này. Chưa có pool thì thêm pool sẽ tạo cặp giao dịch theo tỷ lệ bạn nạp.
 
 ## Video hướng dẫn
 
@@ -28,11 +28,11 @@ Token có thuế chuyển khoản, callback, chia thưởng hoặc giới hạn 
 
 Mở: [https://www.gtokentool.com/addliquidity?chainId=56](https://www.gtokentool.com/addliquidity?chainId=56)
 
-Kết nối ví ở góc phải trên và xác nhận mạng đúng chuỗi muốn thêm pool. Đầu trang có hai tab 「Thêm thanh khoản」và 「Rút thanh khoản」.
+Kết nối ví ở góc phải trên và xác nhận mạng đúng chuỗi muốn thêm pool. Đầu trang có hai tab “Thêm thanh khoản”và “Rút thanh khoản”.
 
 ### 2. Điền địa chỉ token và đọc bể gốc / route
 
-Dán địa chỉ ERC-20 của bạn vào 「Địa chỉ token」, nhấp `Đọc bể gốc / route`.
+Dán địa chỉ ERC-20 của bạn vào “Địa chỉ token”, nhấp `Đọc bể gốc / route`.
 
 * Token chuẩn do nền tảng tạo nếu có ghi coin bể gốc sẽ tự điền coin bể gốc và route.
 * Không có ghi coin bể gốc thì trang nhắc bạn tự chọn coin bể gốc và route.
@@ -54,7 +54,7 @@ Lần đầu thêm pool cho một ERC-20 cần approve trước; bên coin gốc
 
 ### 5. Rút thanh khoản (tùy chọn)
 
-Chuyển sang tab 「Rút thanh khoản」:
+Chuyển sang tab “Rút thanh khoản”:
 
 1. Điền địa chỉ LP (cặp giao dịch), nhấp `Đọc pool`; trang đọc ra hai coin, số dư LP của bạn và lượng nhận theo tỷ lệ.
 2. Điền số lượng LP muốn rút; nhấp `Tất cả` để rút hết.

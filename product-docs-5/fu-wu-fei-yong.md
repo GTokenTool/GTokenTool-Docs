@@ -1,6 +1,5 @@
 ---
 description: Taxas reais da plataforma para emitir tokens em cada rede, NFT, pré-venda, IDO, mineração e ferramentas do dia a dia.
-icon: coins
 ---
 
 # Taxas de serviço

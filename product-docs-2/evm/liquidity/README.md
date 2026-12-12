@@ -6,9 +6,9 @@ description: "Hướng dẫn thêm/rút thanh khoản và tạo pool trên các 
 
 Mục này giới thiệu cách thêm/rút thanh khoản và tạo bể thanh khoản trên các chuỗi EVM, gồm PancakeSwap, Uniswap V2/V3, SushiSwap và các DEX phổ biến trên Arbitrum.
 
-Mỗi hướng dẫn viết theo thứ tự 「Chuẩn bị → Các bước thao tác → Kết quả và lưu ý → Câu hỏi thường gặp」. Phần lớn thao tác cần kết nối ví EVM (như MetaMask) và chuyển sang mạng tương ứng; Gas và lượng token cần thiết lấy theo mục 「Chuẩn bị」từng bài.
+Mỗi hướng dẫn viết theo thứ tự “Chuẩn bị → Các bước thao tác → Kết quả và lưu ý → Câu hỏi thường gặp”. Phần lớn thao tác cần kết nối ví EVM (như MetaMask) và chuyển sang mạng tương ứng; Gas và lượng token cần thiết lấy theo mục “Chuẩn bị”từng bài.
 
-## Công cụ 「tạo pool và mua bán」của nền tảng
+## Công cụ “tạo pool và mua bán”của nền tảng
 
 | Công cụ | Mục đích | Hướng dẫn |
 | --- | --- | --- |

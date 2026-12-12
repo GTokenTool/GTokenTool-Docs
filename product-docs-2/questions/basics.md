@@ -14,7 +14,7 @@ Phát hành token là gì, chọn chuỗi nào, có cần code không — nhữn
 
 Mục này tập trung vào khái niệm cốt lõi và logic nền tảng của việc phát hành token, giúp người mới hình thành nhận thức đúng và tránh vấp vì nhầm lẫn khái niệm. Các câu hỏi chính gồm:
 
-### 1. 「Phát hành token」mà chúng ta hay nói cụ thể là gì?
+### 1. “Phát hành token”mà chúng ta hay nói cụ thể là gì?
 
 * **Phát hành token:** là tạo một Token trên một blockchain, tên và số lượng của token hoàn toàn do bạn quyết định; bạn chính là người sáng lập của đồng coin đó.
 

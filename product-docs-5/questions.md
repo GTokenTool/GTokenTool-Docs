@@ -1,6 +1,5 @@
 ---
 description: Dúvidas mais comuns de quem vai emitir o primeiro token, organizadas por conceitos básicos, prática de emissão, lançamento e circulação e ferramentas do dia a dia
-icon: circle-question
 ---
 
 # Perguntas frequentes para iniciantes

@@ -4,7 +4,7 @@ description: "Phát hành pre-sale giá cố định, hỗ trợ chuyển khoả
 
 # Tạo pre-sale (rune / inscription)
 
-Pre-sale (thường gọi rune, inscription) là cách phát hành 「chuyển khoản là mint」: người dùng chuyển một khoản coin gốc cho địa chỉ hợp đồng, hợp đồng lập tức phát token theo 「đơn giá × số phần」, không cần approve, không chờ lệnh thứ hai.
+Pre-sale (thường gọi rune, inscription) là cách phát hành “chuyển khoản là mint”: người dùng chuyển một khoản coin gốc cho địa chỉ hợp đồng, hợp đồng lập tức phát token theo “đơn giá × số phần”, không cần approve, không chờ lệnh thứ hai.
 
 Công cụ pre-sale của GTokenTool biến quy trình thành một biểu mẫu: điền địa chỉ token, đơn giá, số lượng mỗi phần và địa chỉ nhận là triển khai được. Hỗ trợ **pre-sale thường** và **AI độc quyền Binance**, có thể đặt tổng số mint và hạn mức mỗi địa chỉ.
 
@@ -15,7 +15,7 @@ Hai cách tham gia: **pre-sale thường** mọi ví đều tham gia; **AI độ
 1. Một ví EVM ([Hướng dẫn cài MetaMask](https://docs.gtokentool.com/fu-zhu-xin-xi/metamask-installation)), trong ví có ít coin gốc trả phí triển khai và Gas.
 2. Token ERC-20 dùng để phát hành, ví tạo giữ đủ lượng:
    * Pre-sale phát token theo số phần người dùng mint; ví tạo cần approve token cho hợp đồng sắp triển khai.
-   * Nên chuẩn bị theo 「tổng số mint × số lượng mỗi phần」; không đặt tổng thì ít nhất đủ lượng thực bán.
+   * Nên chuẩn bị theo “tổng số mint × số lượng mỗi phần”; không đặt tổng thì ít nhất đủ lượng thực bán.
 3. Giao dịch token phải tắt. Nếu không, người dùng có thể thêm pool token pre-sale để arbitrage rồi quay lại tham gia.
 4. Quyền sở hữu token không được mất, nếu không hợp đồng có thể không phát được.
 
@@ -40,7 +40,7 @@ Ví dụ trên BNB Chain, điền:
 
 ### 3. Cài đặt nâng cao (tùy chọn)
 
-Mở 「Nâng cao: đặt tổng số mint và hạn mức mỗi địa chỉ」để giới hạn:
+Mở “Nâng cao: đặt tổng số mint và hạn mức mỗi địa chỉ”để giới hạn:
 
 * **Tổng số mint (phần)**: tổng cộng mint được bao nhiêu phần.
 * **Hạn mức mỗi địa chỉ (phần)**: mỗi địa chỉ mint tối đa bao nhiêu phần, chống một địa chỉ mua hết.
@@ -65,7 +65,7 @@ Xác nhận đúng rồi nhấp `Xác nhận tạo`, trả phí triển khai và
 * Trong [Pre-sale của tôi](https://www.gtokentool.com/createInscription/list?chainId=56) xem tiến độ bán, `Đóng mint` hoặc `Mở mint` bất cứ lúc nào. Đóng xong không nhận mint mới, token đã phát không ảnh hưởng.
 * Mọi dự án xuất hiện trong [Danh sách pre-sale](https://www.gtokentool.com/fwlist), người dùng tìm theo địa chỉ token.
 
-<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Quản lý trạng thái mint trong 「Pre-sale của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-mx-runes-mine.png" alt=""><figcaption><p>Quản lý trạng thái mint trong “Pre-sale của tôi”</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/en-mx-runes-list.png" alt=""><figcaption><p>Danh sách pre-sale</p></figcaption></figure>
 
@@ -75,7 +75,7 @@ Xác nhận đúng rồi nhấp `Xác nhận tạo`, trả phí triển khai và
 
 ### Q: Pre-sale, rune, inscription có phải một thứ không?
 
-**A:** Trên nền tảng là cùng một loại sản phẩm: đơn giá cố định, chuyển khoản là mint. Trang gọi 「pre-sale」, người dùng cũ gọi 「rune」hoặc 「inscription」.
+**A:** Trên nền tảng là cùng một loại sản phẩm: đơn giá cố định, chuyển khoản là mint. Trang gọi “pre-sale”, người dùng cũ gọi “rune”hoặc “inscription”.
 
 ### Q: Tiền người dùng trả có qua nền tảng không?
 

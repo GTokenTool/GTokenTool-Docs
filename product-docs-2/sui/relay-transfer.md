@@ -4,7 +4,7 @@ description: "Chuyển qua trung gian trên Sui: trung chuyển qua nhiều lớ
 
 # Hướng dẫn chuyển qua trung gian trên chuỗi Sui
 
-Chế độ 「Chuyển qua trung gian」của công cụ chia hàng loạt GTokenTool dùng **nhiều lớp ví mới trung chuyển** để đưa SUI từ ví nguồn qua từng lớp đến địa chỉ nhận cuối, tránh việc địa chỉ cuối bị liên kết trực tiếp với ví nguồn. Trung chuyển chỉ hỗ trợ SUI, số lần có thể đặt từ 1 đến 500 chặng.
+Chế độ “Chuyển qua trung gian”của công cụ chia hàng loạt GTokenTool dùng **nhiều lớp ví mới trung chuyển** để đưa SUI từ ví nguồn qua từng lớp đến địa chỉ nhận cuối, tránh việc địa chỉ cuối bị liên kết trực tiếp với ví nguồn. Trung chuyển chỉ hỗ trợ SUI, số lần có thể đặt từ 1 đến 500 chặng.
 
 Phí dịch vụ tính theo số địa chỉ trung gian và số chặng (ví dụ trên trang: khoảng 10 SUI cho mỗi 100 địa chỉ trung gian), mỗi chặng còn phải dự phòng Gas on-chain; số tiền nhận được sẽ thấp hơn số đã nhập, lấy theo ước tính trên trang.
 
@@ -25,13 +25,13 @@ Phí dịch vụ tính theo số địa chỉ trung gian và số chặng (ví d
 
 Chuyển qua trung gian: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/relay)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có thể chuyển sang từ khối 「Module này」bên phải. Trang đi theo ba bước 「Tạo → Kiểm tra lại → Trung chuyển」.
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”; cũng có thể chuyển sang từ khối “Module này”bên phải. Trang đi theo ba bước “Tạo → Kiểm tra lại → Trung chuyển”.
 
-<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Chọn nguồn và token
 
-* **Nguồn**: chọn 「Ví」(ví đang kết nối) hoặc 「Private key」;
+* **Nguồn**: chọn “Ví”(ví đang kết nối) hoặc “Private key”;
 * **Token**: trung chuyển chỉ hỗ trợ SUI.
 
 ### 3. Điền số tiền và số lần trung chuyển
@@ -51,7 +51,7 @@ Nhập địa chỉ nhận cuối (địa chỉ nhận phần SUI còn lại), t
 
 ### 5. Tạo địa chỉ trung gian và trung chuyển từng lớp
 
-Nhấp 「Tạo địa chỉ trung gian」, trình duyệt sẽ tạo các ví trung gian nhiều lớp ngay trên máy. Trước khi bắt đầu chuyển, hãy xuất và lưu giữ private key của các ví trung gian; sau đó ký từng lớp theo hướng dẫn trên trang để hoàn tất.
+Nhấp “Tạo địa chỉ trung gian”, trình duyệt sẽ tạo các ví trung gian nhiều lớp ngay trên máy. Trước khi bắt đầu chuyển, hãy xuất và lưu giữ private key của các ví trung gian; sau đó ký từng lớp theo hướng dẫn trên trang để hoàn tất.
 
 ## Kết quả và lưu ý
 

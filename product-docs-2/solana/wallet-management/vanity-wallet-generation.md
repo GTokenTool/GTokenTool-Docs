@@ -32,12 +32,12 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https:/
 ### 2. Điền tiền tố, hậu tố và các tùy chọn
 
 * **Tiền tố vanity** / **Hậu tố vanity**: điền theo nhu cầu; có thể chỉ điền một, hoặc điền cả hai (khi điền cả hai thì địa chỉ phải khớp cả đầu lẫn cuối).
-* **Phân biệt hoa thường**: mặc định 「Không」; cần khớp chính xác hoa thường thì chuyển sang 「Có」.
+* **Phân biệt hoa thường**: mặc định “Không”; cần khớp chính xác hoa thường thì chuyển sang “Có”.
 * **Số luồng**: chọn 1 / 4 / 8 / 16, mặc định 1. Máy đủ khỏe có thể tăng để dò nhanh hơn.
 
 <figure><img src="../../.gitbook/assets/en-solwal-vanity-pattern.png" alt="Tiền tố và hậu tố"><figcaption><p>Điền tiền tố và hậu tố vanity</p></figcaption></figure>
 
-<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Bật phân biệt hoa thường"><figcaption><p>Đặt 「Phân biệt hoa thường」thành 「Có」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-case-sensitive.png" alt="Bật phân biệt hoa thường"><figcaption><p>Đặt “Phân biệt hoa thường”thành “Có”</p></figcaption></figure>
 
 {% hint style="warning" %}
 Đừng dùng những ký tự bị Base58 loại: `0`, `O`, `I`, `l`. Số ký tự tự đặt quá dài có thể rất lâu vẫn không khớp.
@@ -45,9 +45,9 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/LiangHao](https:/
 
 ### 3. Tạo và lưu khóa riêng
 
-Bấm 「Tạo」, trang hiển thị số lượng đã tạo, tốc độ, độ khó và thời gian dự kiến. Khi khớp, **lưu khóa riêng ngay**, rồi nhập vào Phantom hoặc ví khác. Cần dừng thì bấm 「Dừng」.
+Bấm “Tạo”, trang hiển thị số lượng đã tạo, tốc độ, độ khó và thời gian dự kiến. Khi khớp, **lưu khóa riêng ngay**, rồi nhập vào Phantom hoặc ví khác. Cần dừng thì bấm “Dừng”.
 
-<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Tạo và dừng"><figcaption><p>Số luồng và nút 「Tạo / Dừng」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-vanity-generate.png" alt="Tạo và dừng"><figcaption><p>Số luồng và nút “Tạo / Dừng”</p></figcaption></figure>
 
 {% hint style="danger" %}
 Khóa riêng chính là quyền kiểm soát tài sản. Hãy sao lưu ngoại tuyến, đừng chụp màn hình gửi vào ứng dụng chat; mất là không lấy lại được. Địa chỉ vanity càng nổi bật càng phải giữ kín.

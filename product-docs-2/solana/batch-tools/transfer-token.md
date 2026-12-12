@@ -17,7 +17,7 @@ Phí dịch vụ nền tảng là **0.004 SOL / giao dịch**. Mỗi giao dịch
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
 2. SOL hoặc token SPL cần gửi, cùng danh sách địa chỉ nhận.
 3. Để dư SOL trong ví: ngoài phí dịch vụ còn phải trả phí mạng; nếu địa chỉ nhận là địa chỉ mới, khi gửi SOL sẽ tốn thêm khoảng **0.001 SOL** rent mở tài khoản.
-4. Chọn mạng **Mainnet (Main)**. Ảnh demo có thể vẫn hiện 「Connect」dù chưa kết nối thật — khi thao tác thật, hãy kết nối ví và chọn mainnet.
+4. Chọn mạng **Mainnet (Main)**. Ảnh demo có thể vẫn hiện “Connect”dù chưa kết nối thật — khi thao tác thật, hãy kết nối ví và chọn mainnet.
 
 ## Các bước thao tác
 
@@ -25,35 +25,35 @@ Phí dịch vụ nền tảng là **0.004 SOL / giao dịch**. Mỗi giao dịch
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer)
 
-Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」 để kết nối ví. Kết nối xong, khung xác nhận sẽ hiện số dư và các thông tin liên quan.
+Chọn **Solana Mainnet** ở góc phải trên, bấm “Connect” để kết nối ví. Kết nối xong, khung xác nhận sẽ hiện số dư và các thông tin liên quan.
 
 <figure><img src="../../.gitbook/assets/en-solliq-batch-transfer-form.png" alt="Biểu mẫu gửi hàng loạt"><figcaption><p>Biểu mẫu gửi hàng loạt (tài sản gửi / địa chỉ nhận / xác nhận)</p></figcaption></figure>
 
 ### 2. Chọn tài sản cần gửi
 
-Trong 「Tài sản gửi」, điền địa chỉ Mint của token; **để trống thì gửi SOL hàng loạt**. Điền xong sẽ thấy số dư tương ứng. Hỗ trợ cả token có phí của SPL Token-2022.
+Trong “Tài sản gửi”, điền địa chỉ Mint của token; **để trống thì gửi SOL hàng loạt**. Điền xong sẽ thấy số dư tương ứng. Hỗ trợ cả token có phí của SPL Token-2022.
 
 Trang cũng nhắc: địa chỉ mới lần đầu nhận SOL cần khoảng **0.001 SOL** rent; khi gửi SOL tới địa chỉ mới nên gửi hơn **0.002 SOL**, tránh để số dư quá thấp khó dùng về sau.
 
 ### 3. Điền địa chỉ nhận và số lượng
 
-Trong vùng soạn 「Địa chỉ nhận」, điền mỗi dòng một mục theo định dạng:
+Trong vùng soạn “Địa chỉ nhận”, điền mỗi dòng một mục theo định dạng:
 
 ```
 Địa chỉ,Số lượng
 ```
 
-Cũng có thể chỉ điền địa chỉ rồi bấm 「Tự điền số lượng」để bổ sung số lượng chung cho tất cả. Hỗ trợ:
+Cũng có thể chỉ điền địa chỉ rồi bấm “Tự điền số lượng”để bổ sung số lượng chung cho tất cả. Hỗ trợ:
 
-* **Tải tệp lên**: nhập danh sách địa chỉ hoặc cặp 「địa chỉ,số lượng」
+* **Tải tệp lên**: nhập danh sách địa chỉ hoặc cặp “địa chỉ,số lượng”
 * **Xóa trắng**: xóa toàn bộ nội dung đang soạn
 * **+ Địa chỉ ngẫu nhiên**: tạo địa chỉ ngẫu nhiên để thử (khi gửi thật hãy thay bằng địa chỉ nhận thật)
 
-Hệ thống tự loại địa chỉ trùng và hiển thị số địa chỉ còn lại. Khung 「Xác nhận」bên phải tổng hợp tổng lượng cần gửi, số dư và số địa chỉ.
+Hệ thống tự loại địa chỉ trùng và hiển thị số địa chỉ còn lại. Khung “Xác nhận”bên phải tổng hợp tổng lượng cần gửi, số dư và số địa chỉ.
 
 ### 4. Tự điền số lượng (tùy chọn)
 
-Bấm 「Tự điền số lượng」, chọn:
+Bấm “Tự điền số lượng”, chọn:
 
 * **Số lượng đồng nhất**: mọi địa chỉ nhận cùng một số lượng
 * **Ngẫu nhiên theo khoảng**: mỗi địa chỉ nhận số lượng ngẫu nhiên trong khoảng min / max
@@ -64,7 +64,7 @@ Bấm 「Tự điền số lượng」, chọn:
 
 ### 5. Đối chiếu rồi gửi giao dịch
 
-Khi khung tổng hợp bên phải đã đúng, bấm nút gửi cạnh 「Connect」 (khi đã kết nối, nút này là gửi giao dịch). Ví sẽ bật hộp xác nhận; ký theo từng lô là xong.
+Khi khung tổng hợp bên phải đã đúng, bấm nút gửi cạnh “Connect” (khi đã kết nối, nút này là gửi giao dịch). Ví sẽ bật hộp xác nhận; ký theo từng lô là xong.
 
 * SOL: tối đa 19 địa chỉ mỗi giao dịch
 * SPL: tối đa 8 địa chỉ mỗi giao dịch
@@ -85,11 +85,11 @@ Khóa riêng và việc ký đều diễn ra trên trình duyệt, nền tảng 
 
 ### Q: Mỗi địa chỉ có thể nhận số lượng khác nhau không?
 
-**A:** Được. Điền từng dòng theo `Địa chỉ,Số lượng`, hoặc dùng 「Ngẫu nhiên theo khoảng」để tự điền số lượng khác nhau.
+**A:** Được. Điền từng dòng theo `Địa chỉ,Số lượng`, hoặc dùng “Ngẫu nhiên theo khoảng”để tự điền số lượng khác nhau.
 
 ### Q: Nhập danh sách địa chỉ nhận bằng cách nào?
 
-**A:** Có thể dán tay hoặc bấm 「Tải tệp lên」. Hỗ trợ danh sách chỉ có địa chỉ, hoặc định dạng 「địa chỉ,số lượng」.
+**A:** Có thể dán tay hoặc bấm “Tải tệp lên”. Hỗ trợ danh sách chỉ có địa chỉ, hoặc định dạng “địa chỉ,số lượng”.
 
 ### Q: Địa chỉ và số dư đều đúng, sao vẫn thất bại?
 

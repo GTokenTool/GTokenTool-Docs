@@ -4,7 +4,7 @@ description: "Thu gom Solana hàng loạt: gom SOL hoặc token trong nhiều v�
 
 # Hướng dẫn thu gom hàng loạt Solana
 
-Công cụ thu gom hàng loạt của GTokenTool dùng để gom SOL hoặc token SPL trong **nhiều ví** về **cùng một địa chỉ nhận**. Sau khi nhập các ví cần thu gom, chọn cách chạy 「gửi toàn bộ / số lượng thu gom / giữ lại số dư」rồi thực hiện hàng loạt, đỡ phải chuyển từng ví một.
+Công cụ thu gom hàng loạt của GTokenTool dùng để gom SOL hoặc token SPL trong **nhiều ví** về **cùng một địa chỉ nhận**. Sau khi nhập các ví cần thu gom, chọn cách chạy “gửi toàn bộ / số lượng thu gom / giữ lại số dư”rồi thực hiện hàng loạt, đỡ phải chuyển từng ví một.
 
 Phí dịch vụ nền tảng là **0.0005 SOL / địa chỉ** (tính trên số địa chỉ thực tế được thu gom). Theo mô tả trên trang, mỗi giao dịch đóng được khoảng **8** ví SOL hoặc khoảng **5** ví token; con số cụ thể lấy theo thông báo trước khi gửi.
 
@@ -15,9 +15,9 @@ Phí dịch vụ nền tảng là **0.0005 SOL / địa chỉ** (tính trên s�
 ## Chuẩn bị
 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), dùng để kết nối trang và đối chiếu kết quả.
-2. Khóa riêng của các ví cần thu gom (hoặc ví đã lưu trong 「Trợ lý ví cục bộ」), cùng địa chỉ nhận cuối cùng.
+2. Khóa riêng của các ví cần thu gom (hoặc ví đã lưu trong “Trợ lý ví cục bộ”), cùng địa chỉ nhận cuối cùng.
 3. Mỗi ví gửi để lại ít SOL trả phí mạng; phí dịch vụ tính theo địa chỉ được thu gom.
-4. Chọn mạng **Mainnet (Main)**. Ảnh demo có thể vẫn hiện 「Connect」; khi thao tác thật hãy kết nối và chọn mainnet.
+4. Chọn mạng **Mainnet (Main)**. Ảnh demo có thể vẫn hiện “Connect”; khi thao tác thật hãy kết nối và chọn mainnet.
 5. Trước khi nhập khóa riêng nên dùng ví ít tiền, chuyên để thu gom; khóa riêng chỉ ký trên trình duyệt, không tải lên máy chủ, nhưng vẫn phải tự giữ an toàn thiết bị và môi trường.
 
 ## Các bước thao tác
@@ -26,7 +26,7 @@ Phí dịch vụ nền tảng là **0.0005 SOL / địa chỉ** (tính trên s�
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/batchTool/gather](https://sol.gtokentool.com/zh-CN/batchTool/gather)
 
-Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」để kết nối ví nếu cần.
+Chọn **Solana Mainnet** ở góc phải trên, bấm “Connect”để kết nối ví nếu cần.
 
 <figure><img src="../../.gitbook/assets/en-solliq-gather-form-top.png" alt="Phần trên trang thu gom hàng loạt"><figcaption><p>Thu gom hàng loạt: thiết lập nhận và danh sách ví</p></figcaption></figure>
 
@@ -37,7 +37,7 @@ Chọn **Solana Mainnet** ở góc phải trên, bấm 「Connect」để kết 
 
 ### 3. Nhập các ví cần thu gom
 
-Trong danh sách ví bấm 「Nhập ví」. Có thể chọn:
+Trong danh sách ví bấm “Nhập ví”. Có thể chọn:
 
 * **Trợ lý ví cục bộ**: dùng ví đã lưu trên máy
 * **Nhập thủ công**: dán hoặc tải lên khóa riêng (mỗi dòng một khóa)
@@ -52,11 +52,11 @@ Trong hộp nhập, dán khóa riêng hoặc tải tệp lên, có thể chọn 
 
 <figure><img src="../../.gitbook/assets/en-solliq-gather-import-dialog.png" alt="Hộp nhập ví thủ công"><figcaption><p>Nhập ví thủ công</p></figcaption></figure>
 
-Sau khi nhập, danh sách hiện địa chỉ, số dư SOL và các thông tin khác. Dùng 「Làm mới」để cập nhật số dư, xóa bớt những ví không cần.
+Sau khi nhập, danh sách hiện địa chỉ, số dư SOL và các thông tin khác. Dùng “Làm mới”để cập nhật số dư, xóa bớt những ví không cần.
 
 ### 4. Chọn cách thu gom
 
-Trong 「Chọn cách thu gom」chọn một mục (đừng đặt các mục xung đột nhau):
+Trong “Chọn cách thu gom”chọn một mục (đừng đặt các mục xung đột nhau):
 
 * **Gửi toàn bộ / Gom toàn bộ**: chuyển tối đa số dư khả dụng của token (hoặc SOL)
 * **Số lượng thu gom**: mỗi ví chuyển một lượng cố định
@@ -68,7 +68,7 @@ Trong 「Chọn cách thu gom」chọn một mục (đừng đặt các mục xu
 
 ### 5. Chọn ví và thực hiện thu gom
 
-Tích các ví muốn tham gia rồi bấm 「Thu gom」. Hệ thống sẽ hỏi lại địa chỉ nhận — **trên chuỗi không thể đảo ngược, hãy kiểm tra thật kỹ**. Xác nhận rồi chờ chạy xong; có thể làm mới để xem số dư đã về địa chỉ nhận chưa.
+Tích các ví muốn tham gia rồi bấm “Thu gom”. Hệ thống sẽ hỏi lại địa chỉ nhận — **trên chuỗi không thể đảo ngược, hãy kiểm tra thật kỹ**. Xác nhận rồi chờ chạy xong; có thể làm mới để xem số dư đã về địa chỉ nhận chưa.
 
 {% hint style="warning" %}
 Hãy chắc chắn địa chỉ nhận đúng trước khi chạy. Khóa riêng chỉ dùng cục bộ để ký; nếu lo về an toàn, hãy thử bằng ví mới với số tiền nhỏ trước khi chạy hàng loạt.

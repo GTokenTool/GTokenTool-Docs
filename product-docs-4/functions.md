@@ -4,7 +4,7 @@ description: "GTokenTool convierte todo el proceso operativo on-chain «emitir t
 
 # Resumen de funciones
 
-### BNB Chain（www.gtokentool.com）
+### BNB Chain (www.gtokentool.com)
 
 | Categoría | Función | En una frase | Acceso |
 | ------- | -------------- | ------------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -35,7 +35,7 @@ description: "GTokenTool convierte todo el proceso operativo on-chain «emitir t
 | Herramientas | Crear NFT | Acuñar NFT en un clic | [nft](https://www.gtokentool.com/nft) |
 | Herramientas | Vanity de contrato | Generar direcciones de contrato fáciles de recordar | [tool/vanity](https://www.gtokentool.com/tool/vanity) |
 
-### Solana（sol.gtokentool.com）
+### Solana (sol.gtokentool.com)
 
 | Categoría | Función | En una frase | Acceso |
 | --- | ------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
@@ -54,10 +54,10 @@ description: "GTokenTool convierte todo el proceso operativo on-chain «emitir t
 
 ### Otras cadenas (resumen)
 
-* **Ethereum / Arbitrum / Base / Core / OKB（X Layer）/ Polygon / CFX**: usan las mismas herramientas de emisión y masivas del sitio principal; basta con cambiar de red arriba. Emisión directa: [Ethereum](https://www.gtokentool.com/tokenfactory?chainId=1) · [Arbitrum](https://www.gtokentool.com/tokenfactory?chainId=42161) · [Base](https://www.gtokentool.com/tokenfactory?chainId=8453) · [Core](https://www.gtokentool.com/tokenfactory?chainId=1116) · [OKB（X Layer）](https://www.gtokentool.com/tokenfactory?chainId=196) · [Polygon](https://www.gtokentool.com/tokenfactory?chainId=137) · [CFX](https://www.gtokentool.com/tokenfactory?chainId=1030)
-* **TRON**（[tron.gtokentool.com](https://tron.gtokentool.com)）：[emitir token (incluye open source)](https://tron.gtokentool.com/createToken) · [envío masivo](https://tron.gtokentool.com/batchSender) · [recolección masiva](https://tron.gtokentool.com/collect) · [alquiler de energía](https://tron.gtokentool.com/energy)
-* **TON**（[ton.gtokentool.com](https://ton.gtokentool.com)）：[emitir token](https://ton.gtokentool.com/create) · [envío multifirma](https://ton.gtokentool.com/send?tab=0) · [crear monederos en masa](https://ton.gtokentool.com/send?tab=2) · [recolección masiva](https://ton.gtokentool.com/collection) · [liquidez](https://ton.gtokentool.com/fluidity/create)
-* **SUI**（[sui.gtokentool.com](https://sui.gtokentool.com)）：[emitir token](https://sui.gtokentool.com/Token/createToken) · [emitir más](https://sui.gtokentool.com/Token/mint) · [gestión de autoridad / renunciar](https://sui.gtokentool.com/Token/management) · [quemar](https://sui.gtokentool.com/Token/burn) · [bloquear / congelar](https://sui.gtokentool.com/Token/block) · [transferencia masiva](https://sui.gtokentool.com/batchTool/batchTransfer) · [crear pool y LP](https://sui.gtokentool.com/LiquidityManagement/createPool) · [bot de volumen](https://sui.gtokentool.com/market)
+* **Ethereum / Arbitrum / Base / Core / OKB (X Layer)/ Polygon / CFX**: usan las mismas herramientas de emisión y masivas del sitio principal; basta con cambiar de red arriba. Emisión directa: [Ethereum](https://www.gtokentool.com/tokenfactory?chainId=1) · [Arbitrum](https://www.gtokentool.com/tokenfactory?chainId=42161) · [Base](https://www.gtokentool.com/tokenfactory?chainId=8453) · [Core](https://www.gtokentool.com/tokenfactory?chainId=1116) · [OKB (X Layer)](https://www.gtokentool.com/tokenfactory?chainId=196) · [Polygon](https://www.gtokentool.com/tokenfactory?chainId=137) · [CFX](https://www.gtokentool.com/tokenfactory?chainId=1030)
+* **TRON** ([tron.gtokentool.com](https://tron.gtokentool.com)): [emitir token (incluye open source)](https://tron.gtokentool.com/createToken) · [envío masivo](https://tron.gtokentool.com/batchSender) · [recolección masiva](https://tron.gtokentool.com/collect) · [alquiler de energía](https://tron.gtokentool.com/energy)
+* **TON** ([ton.gtokentool.com](https://ton.gtokentool.com)): [emitir token](https://ton.gtokentool.com/create) · [envío multifirma](https://ton.gtokentool.com/send?tab=0) · [crear monederos en masa](https://ton.gtokentool.com/send?tab=2) · [recolección masiva](https://ton.gtokentool.com/collection) · [liquidez](https://ton.gtokentool.com/fluidity/create)
+* **SUI** ([sui.gtokentool.com](https://sui.gtokentool.com)): [emitir token](https://sui.gtokentool.com/Token/createToken) · [emitir más](https://sui.gtokentool.com/Token/mint) · [gestión de autoridad / renunciar](https://sui.gtokentool.com/Token/management) · [quemar](https://sui.gtokentool.com/Token/burn) · [bloquear / congelar](https://sui.gtokentool.com/Token/block) · [transferencia masiva](https://sui.gtokentool.com/batchTool/batchTransfer) · [crear pool y LP](https://sui.gtokentool.com/LiquidityManagement/createPool) · [bot de volumen](https://sui.gtokentool.com/market)
 
 ### Límites de compatibilidad
 
@@ -73,4 +73,4 @@ Consulta [Tarifas de servicio](https://docs.gtokentool.com/fu-wu-fei-yong); el i
 
 * Emitir un token en BNB → [tokenfactory](https://www.gtokentool.com/tokenfactory)
 * Emitir un token en Solana → [Token/createToken](https://sol.gtokentool.com/Token/createToken)
-* Ya tienes token y quieres abrir el mercado → [añadir liquidez](https://www.gtokentool.com/addliquidity)（BNB）· [crear pool](https://sol.gtokentool.com/liquidityManagement/CreatePool)（Solana）
+* Ya tienes token y quieres abrir el mercado → [añadir liquidez](https://www.gtokentool.com/addliquidity) (BNB)· [crear pool](https://sol.gtokentool.com/liquidityManagement/CreatePool) (Solana)

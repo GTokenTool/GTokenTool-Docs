@@ -10,7 +10,7 @@ Muốn dùng các công cụ on-chain như GTokenTool, bước đầu thường 
 
 ### Ví Web3 là gì?
 
-Công cụ để lưu trữ, gửi, nhận tài sản mã hóa và NFT, đồng thời kết nối với ứng dụng phi tập trung (DApp). Tài sản nằm trên chuỗi và do khóa của bạn kiểm soát, không phải một 「số dư tài khoản」do công ty nào đó giữ.
+Công cụ để lưu trữ, gửi, nhận tài sản mã hóa và NFT, đồng thời kết nối với ứng dụng phi tập trung (DApp). Tài sản nằm trên chuỗi và do khóa của bạn kiểm soát, không phải một “số dư tài khoản”do công ty nào đó giữ.
 
 ### Khác gì tài khoản tập trung
 
@@ -21,7 +21,7 @@ Công cụ để lưu trữ, gửi, nhận tài sản mã hóa và NFT, đồng 
 
 * Lộ cụm từ khôi phục hoặc private key = tài sản có thể bị chuyển đi.
 * Mất mà không có bản sao lưu = không lấy lại được.
-* Trang lừa đảo sẽ giả làm 「đồng bộ ví」「xác minh」để dụ bạn xuất cụm từ khôi phục.
+* Trang lừa đảo sẽ giả làm “đồng bộ ví”“xác minh”để dụ bạn xuất cụm từ khôi phục.
 
 ## Gợi ý thao tác
 

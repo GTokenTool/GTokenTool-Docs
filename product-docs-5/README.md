@@ -1,5 +1,4 @@
 ---
-icon: book
 ---
 
 # Apresentação da marca GTokenTool

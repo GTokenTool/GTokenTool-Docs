@@ -9,7 +9,7 @@ Công cụ **tạo khóa** của GTokenTool chuyển một lượng SPL hoặc T
 Phí dịch vụ nền tảng: **tạo 0.02 SOL / lệnh** (trên trang ghi: `Phí: 0.02 SOL`), cộng phí mạng và rent tài khoản khóa. Khi đáo hạn, nhận ở **quản lý khóa** sẽ thu thêm **0.0001 SOL** + phí mạng.
 
 {% hint style="info" %}
-Cây tài liệu hiện chỉ có một trang 「Hướng dẫn tạo khóa」. Bài này viết rõ cả hai bước **tạo khóa** và **quản lý khóa**; lối vào quản lý khóa: https://sol.gtokentool.com/zh-CN/locks/managementLock
+Cây tài liệu hiện chỉ có một trang “Hướng dẫn tạo khóa”. Bài này viết rõ cả hai bước **tạo khóa** và **quản lý khóa**; lối vào quản lý khóa: https://sol.gtokentool.com/zh-CN/locks/managementLock
 {% endhint %}
 
 ## Chuẩn bị
@@ -27,13 +27,13 @@ Cây tài liệu hiện chỉ có một trang 「Hướng dẫn tạo khóa」. 
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/locks/createLock](https://sol.gtokentool.com/zh-CN/locks/createLock)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và **Solana Mainnet**, bấm 「Connect」.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và **Solana Mainnet**, bấm “Connect”.
 
 <figure><img src="../../.gitbook/assets/en-solliq-lock-create.png" alt="Biểu mẫu tạo khóa khi chưa có dữ liệu"><figcaption><p>Tạo khóa (chưa kết nối / phí: 0.02 SOL)</p></figcaption></figure>
 
 ### 2. Chọn token hoặc LP
 
-Trong 「Token hoặc LP」chọn từ danh sách, hoặc dán thẳng địa chỉ mint. Kiểm tra số dư khả dụng rồi mới điền số lượng.
+Trong “Token hoặc LP”chọn từ danh sách, hoặc dán thẳng địa chỉ mint. Kiểm tra số dư khả dụng rồi mới điền số lượng.
 
 ### 3. Điền tên khóa, số lượng khóa và ngày mở khóa
 
@@ -61,7 +61,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/locks/managementLock](https://sol.
 
 ### 6. Tìm khoản khóa cần xử lý
 
-Có thể tìm theo địa chỉ token hoặc LP, lọc theo khóa token, khóa LP và trạng thái. Kiểm tra số lượng khóa và ngày mở khóa; chỉ khi hiện 「Có thể nhận」mới nhận được — đáo hạn không tự chuyển tài sản về ví.
+Có thể tìm theo địa chỉ token hoặc LP, lọc theo khóa token, khóa LP và trạng thái. Kiểm tra số lượng khóa và ngày mở khóa; chỉ khi hiện “Có thể nhận”mới nhận được — đáo hạn không tự chuyển tài sản về ví.
 
 ### 7. Nhận sau khi đáo hạn
 

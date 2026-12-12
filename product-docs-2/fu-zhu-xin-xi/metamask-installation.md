@@ -28,13 +28,13 @@ Chỉ cài từ trang chính thức `metamask.io` hoặc cửa hàng ứng dụn
 
 Mở [trang tải MetaMask chính thức](https://metamask.io/download/), chọn trình duyệt của bạn; cũng có thể tìm **MetaMask** trực tiếp trong Chrome Web Store.
 
-Xác nhận biểu tượng ví Cáo và nhà phát hành `metamask.io`, nhấp 「Add to Chrome」→「Thêm tiện ích」; cài xong hãy ghim biểu tượng lên thanh công cụ để mở nhanh lần sau.
+Xác nhận biểu tượng ví Cáo và nhà phát hành `metamask.io`, nhấp “Add to Chrome”→“Thêm tiện ích”; cài xong hãy ghim biểu tượng lên thanh công cụ để mở nhanh lần sau.
 
 <figure><img src="../.gitbook/assets/en-aux-metamask-webstore-search.png" alt=""><figcaption><p>Tìm MetaMask trong Chrome Web Store, xác nhận nhà phát hành metamask.io</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Nhấp 「Add to Chrome」để cài tiện ích</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-metamask-download-chrome.png" alt=""><figcaption><p>Nhấp “Add to Chrome”để cài tiện ích</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Nhấp 「Thêm tiện ích」trong hộp thoại của trình duyệt</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/3 (1).png" alt=""><figcaption><p>Nhấp “Thêm tiện ích”trong hộp thoại của trình duyệt</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/4 (1).png" alt=""><figcaption><p>Cài xong, ghim biểu tượng MetaMask lên thanh công cụ</p></figcaption></figure>
 
@@ -64,23 +64,23 @@ Mất cụm từ khôi phục là mất ví và tài sản, không thể khôi p
 
 MetaMask mặc định hiển thị mạng Ethereum. Nhấp bộ chọn mạng ở đầu ví, tìm **Binance Smart Chain / BNB Chain** trong danh sách:
 
-* Nếu hiện 「Thêm」thì nhấp, rồi nhấp 「Phê duyệt」trong hộp thoại ví;
+* Nếu hiện “Thêm”thì nhấp, rồi nhấp “Phê duyệt”trong hộp thoại ví;
 * Nếu đã bật sẵn thì chọn trực tiếp.
 
 Thêm thành công, chuyển sang BNB Chain; địa chỉ ví không đổi, đơn vị số dư chuyển thành BNB.
 
 <figure><img src="../.gitbook/assets/5 (30).png" alt=""><figcaption><p>Nhấp bộ chọn mạng ở đầu ví</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/6 (29).png" alt=""><figcaption><p>Tìm Binance Smart Chain trong danh sách, nhấp 「Thêm」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/6 (29).png" alt=""><figcaption><p>Tìm Binance Smart Chain trong danh sách, nhấp “Thêm”</p></figcaption></figure>
 
-<figure><img src="../.gitbook/assets/7 (22).png" alt=""><figcaption><p>Kiểm tra thông tin mạng trong hộp thoại và nhấp 「Phê duyệt」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/7 (22).png" alt=""><figcaption><p>Kiểm tra thông tin mạng trong hộp thoại và nhấp “Phê duyệt”</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/8 (17).png" alt=""><figcaption><p>Chuyển sang Binance Smart Chain</p></figcaption></figure>
 
 <figure><img src="../.gitbook/assets/9 (15).png" alt=""><figcaption><p>Sau khi chuyển, địa chỉ không đổi, số dư hiển thị bằng BNB</p></figcaption></figure>
 
 {% hint style="info" %}
-Nếu danh sách không có BNB Chain, nhấp 「Thêm mạng tùy chỉnh」và điền:
+Nếu danh sách không có BNB Chain, nhấp “Thêm mạng tùy chỉnh”và điền:
 
 * Tên mạng: BNB Chain
 * RPC URL: `https://bsc-dataseed.binance.org/`
@@ -95,7 +95,7 @@ Lưu lại rồi chuyển sang mạng đó.
 
 Trên điện thoại, tìm **MetaMask** trong App Store hoặc Google Play, xác nhận nhà phát hành; cũng có thể quét mã trên trang tải chính thức.
 
-Điện thoại và máy tính dùng chung một ví: trên điện thoại chọn 「Nhập ví」, nhập cùng 12 từ khôi phục là thấy cùng địa chỉ và tài sản. Không nhập cụm từ khôi phục trên điện thoại của người khác hoặc thiết bị không tin cậy.
+Điện thoại và máy tính dùng chung một ví: trên điện thoại chọn “Nhập ví”, nhập cùng 12 từ khôi phục là thấy cùng địa chỉ và tài sản. Không nhập cụm từ khôi phục trên điện thoại của người khác hoặc thiết bị không tin cậy.
 
 ## Kết quả và lưu ý
 
@@ -112,7 +112,7 @@ Trên điện thoại, tìm **MetaMask** trong App Store hoặc Google Play, xá
 
 ### Q: Quên mật khẩu đăng nhập thì sao?
 
-**A:** Mật khẩu chỉ để mở khóa trên máy này. Trên trang đăng nhập MetaMask chọn 「Quên mật khẩu」, nhập lại ví bằng cụm từ khôi phục và đặt mật khẩu mới.
+**A:** Mật khẩu chỉ để mở khóa trên máy này. Trên trang đăng nhập MetaMask chọn “Quên mật khẩu”, nhập lại ví bằng cụm từ khôi phục và đặt mật khẩu mới.
 
 ### Q: Mất cụm từ khôi phục có tìm lại được không?
 
@@ -124,7 +124,7 @@ Trên điện thoại, tìm **MetaMask** trong App Store hoặc Google Play, xá
 
 ### Q: Có nhất thiết phải thêm BNB Chain không?
 
-**A:** Cần khi dùng công cụ BSC của GTokenTool. MetaMask bản mới có thể đã có BNB Chain trong danh sách mạng; chỉ cần chọn hoặc nhấp 「Thêm」.
+**A:** Cần khi dùng công cụ BSC của GTokenTool. MetaMask bản mới có thể đã có BNB Chain trong danh sách mạng; chỉ cần chọn hoặc nhấp “Thêm”.
 
 ### Q: Máy tính và điện thoại có phải cùng một ví không?
 

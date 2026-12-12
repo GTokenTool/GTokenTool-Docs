@@ -6,7 +6,7 @@
 Dưới đây là các vấn đề thường gặp xếp theo tình huống, mỗi mục gồm vài bước kiểm tra nhanh và cách xử lý khả thi. Gặp sự cố gấp thì kiểm tra theo trang này trước; vẫn chưa xong thì vào [nhóm Telegram chính thức](https://t.me/gtokentool) của cộng đồng nhờ hỗ trợ.
 
 {% hint style="warning" %}
-Trước khi thực hiện bất kỳ thao tác 「Reset」 hay 「Remove」 nào, hãy chắc chắn bạn đã sao lưu đúng cụm từ khôi phục / khóa riêng tư! Một thao tác nhầm có thể khiến tài sản không khôi phục được.
+Trước khi thực hiện bất kỳ thao tác “Reset” hay “Remove” nào, hãy chắc chắn bạn đã sao lưu đúng cụm từ khôi phục / khóa riêng tư! Một thao tác nhầm có thể khiến tài sản không khôi phục được.
 {% endhint %}
 
 ### 1. Vấn đề kết nối ví
@@ -47,7 +47,7 @@ Trước khi thực hiện bất kỳ thao tác 「Reset」 hay 「Remove」 nà
 
 1. Xác nhận trong tài khoản có đủ coin gốc (coin trả Gas của chain, ví dụ ETH/BNB/OKB/XPL), không phải số dư token.
 2. Với các chain hỗ trợ trả hộ hoặc trả bằng stablecoin, kiểm tra xem có cần thêm một ít coin gốc làm phí tối thiểu không.
-3. Nếu giao dịch pending quá lâu, dùng 「Speed up」(tăng phí để thay thế) hoặc 「Cancel」(gửi một tx rỗng cùng nonce với Gas cao hơn để thay thế) trong ví.
+3. Nếu giao dịch pending quá lâu, dùng “Speed up”(tăng phí để thay thế) hoặc “Cancel”(gửi một tx rỗng cùng nonce với Gas cao hơn để thay thế) trong ví.
 4. Nếu ví không ước lượng được Gas, thử đổi RPC (tạm chuyển sang Infura/Alchemy/node công cộng) rồi gửi lại.
 5. Nếu ước lượng thất bại thường xuyên, có thể do node RPC hoặc hợp đồng tính toán quá nhiều khiến ước lượng quá thời gian; nên dùng node trả phí hoặc chia nhỏ lời gọi hợp đồng (giảm độ phức tạp mỗi lần).
 
@@ -58,8 +58,8 @@ Trước khi thực hiện bất kỳ thao tác 「Reset」 hay 「Remove」 nà
 **Cách kiểm tra:**
 
 1. Trên trình duyệt khối, so Gas Price của giao dịch với Gas Price trung bình của chain xem có thấp hơn không.
-2. Nếu thấp hơn, dùng tính năng Speed Up của ví để thay bằng mức Gas Price cao hơn; hoặc dùng 「thay thế giao dịch」(same nonce, higher fee) ở ví nâng cao.
-3. Muốn hủy thì gửi một giao dịch 「hủy」 cùng nonce, Gas Price cao hơn nhưng không thực hiện thao tác gì (chú ý rủi ro, và chắc chắn đã sao lưu cụm từ khôi phục trước khi làm).
+2. Nếu thấp hơn, dùng tính năng Speed Up của ví để thay bằng mức Gas Price cao hơn; hoặc dùng “thay thế giao dịch”(same nonce, higher fee) ở ví nâng cao.
+3. Muốn hủy thì gửi một giao dịch “hủy” cùng nonce, Gas Price cao hơn nhưng không thực hiện thao tác gì (chú ý rủi ro, và chắc chắn đã sao lưu cụm từ khôi phục trước khi làm).
 4. Nếu node RPC có vấn đề (node không đồng bộ), đổi node rồi tra lại.
 
 ### 5. Đã chuyển token nhưng không hiện số dư / hợp đồng chưa xác minh
@@ -88,9 +88,9 @@ Trước khi thực hiện bất kỳ thao tác 「Reset」 hay 「Remove」 nà
 2. Không cấp phê duyệt unlimited (vô hạn) cho hợp đồng lạ; ưu tiên đặt hạn mức tối thiểu hoặc phê duyệt một lần.
 3. Định kỳ kiểm tra danh sách phê duyệt, cần thì thu hồi các khoản rủi ro cao.
 
-### 7. Ví báo 「sai mạng」 hoặc tham số chain sai
+### 7. Ví báo “sai mạng” hoặc tham số chain sai
 
-**Biểu hiện:** MetaMask báo lỗi 「đã kết nối sai mạng」 hoặc giao dịch thất bại với thông báo chain ID không khớp.
+**Biểu hiện:** MetaMask báo lỗi “đã kết nối sai mạng” hoặc giao dịch thất bại với thông báo chain ID không khớp.
 
 **Cách kiểm tra:**
 
@@ -112,7 +112,7 @@ Trước khi thực hiện bất kỳ thao tác 「Reset」 hay 「Remove」 nà
 ### 9. Lệnh tự cứu thường dùng (người dùng nâng cao)
 
 * Đổi RPC: thêm/chuyển sang node ổn định (Infura/Alchemy/QuickNode) trong cài đặt mạng của ví.
-* Reset tài khoản MetaMask (chỉ xóa lịch sử giao dịch cục bộ, không xóa tài sản): 「Settings → Advanced → Reset Account」. Trước khi reset nhớ chắc chắn đã sao lưu cụm từ khôi phục.
+* Reset tài khoản MetaMask (chỉ xóa lịch sử giao dịch cục bộ, không xóa tài sản): “Settings → Advanced → Reset Account”. Trước khi reset nhớ chắc chắn đã sao lưu cụm từ khôi phục.
 * Xem nonce và thay thế giao dịch: dùng trình duyệt khối xem nonce mới nhất rồi gửi giao dịch mới cùng nonce để ghi đè giao dịch cũ.
 
 **Lưu ý:** Khi dùng GTokenTool, 90% vấn đề đến từ **cấu hình ví** hoặc **vấn đề mạng**.

@@ -10,7 +10,7 @@ description: Gửi cảnh báo đóng băng tự động về nhóm Telegram.
 
 1. Một tài khoản Telegram đang dùng được, cùng một nhóm để nhận cảnh báo (nên dùng nhóm test trước).
 2. ID nhóm. Có thể lấy bằng bot, cách làm ở các bước bên dưới. ID của supergroup thường bắt đầu bằng `-100`.
-3. Trang đóng băng tự động đã mở sẵn để điền 「ID nhóm」. Cách cài xem [Đóng băng tự động Solana](solana-auto-freeze-tutorial.md).
+3. Trang đóng băng tự động đã mở sẵn để điền “ID nhóm”. Cách cài xem [Đóng băng tự động Solana](solana-auto-freeze-tutorial.md).
 
 ## Các bước thao tác
 
@@ -29,15 +29,15 @@ This group ID: -100xxxxxxxxxx
 
 ### 2. Mời bot thông báo đóng băng tự động
 
-Trong cùng nhóm đó, mời <mark style="color:purple;">@OfflineTxBot</mark>. Sau khi mời xong, vẫn cần bật 「Thông báo Telegram」và điền ID nhóm trên trang đóng băng tự động thì mới có cảnh báo.
+Trong cùng nhóm đó, mời <mark style="color:purple;">@OfflineTxBot</mark>. Sau khi mời xong, vẫn cần bật “Thông báo Telegram”và điền ID nhóm trên trang đóng băng tự động thì mới có cảnh báo.
 
 ### 3. Bật thông báo và điền ID nhóm trên trang đóng băng tự động
 
 Mở trang đóng băng tự động: [https://sol.gtokentool.com/zh-CN/market/autoFreeze](https://sol.gtokentool.com/zh-CN/market/autoFreeze)
 
-Trong 「Cài đặt theo dõi」, mở 「Cài đặt nâng cao」 (không bắt buộc, mặc định thu gọn). 「Thông báo Telegram」ở trang này mặc định tắt, cần bật thủ công, sau đó điền ID nhóm đã sao chép ở bước trên vào ô 「ID nhóm」, gợi ý trong ô là 「Nhập ID nhóm Telegram của bạn」.
+Trong “Cài đặt theo dõi”, mở “Cài đặt nâng cao” (không bắt buộc, mặc định thu gọn). “Thông báo Telegram”ở trang này mặc định tắt, cần bật thủ công, sau đó điền ID nhóm đã sao chép ở bước trên vào ô “ID nhóm”, gợi ý trong ô là “Nhập ID nhóm Telegram của bạn”.
 
-<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Bật thông báo Telegram và điền ID nhóm"><figcaption><p>Trang đóng băng tự động mặc định tắt thông báo Telegram, bật lên rồi điền 「ID nhóm」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-af-telegram.png" alt="Bật thông báo Telegram và điền ID nhóm"><figcaption><p>Trang đóng băng tự động mặc định tắt thông báo Telegram, bật lên rồi điền “ID nhóm”</p></figcaption></figure>
 
 Đóng băng tự động và cảnh báo Telegram là hai công tắc độc lập: có thể chỉ gửi cảnh báo, chỉ bật đóng băng tự động, hoặc bật cả hai. Sau khi điền, hãy giữ trang luôn mở. Ảnh dưới là mẫu định dạng thông báo cũ, chỉ để đối chiếu cấu trúc tin nhắn, không phải kết quả của lần thao tác này.
 
@@ -45,7 +45,7 @@ Trong 「Cài đặt theo dõi」, mở 「Cài đặt nâng cao」 (không bắ
 
 ## Kết quả và lưu ý
 
-* Điền sai ID nhóm, không mời <mark style="color:purple;">@OfflineTxBot</mark>, hoặc không bật 「Thông báo Telegram」 đều có thể khiến bạn không nhận được tin nhắn.
+* Điền sai ID nhóm, không mời <mark style="color:purple;">@OfflineTxBot</mark>, hoặc không bật “Thông báo Telegram” đều có thể khiến bạn không nhận được tin nhắn.
 * Thông báo Telegram trên trang đóng băng tự động mặc định tắt, khác với trang bán theo dõi (mặc định bật), nên phải bật công tắc trước rồi mới điền ID nhóm.
 * Trong lúc đóng băng tự động chạy, hãy giữ trang luôn mở, nếu không việc theo dõi và cảnh báo có thể bị ngắt.
 * Đừng đăng ID cá nhân hay ID nhóm thật ở nơi công khai.
@@ -54,7 +54,7 @@ Trong 「Cài đặt theo dõi」, mở 「Cài đặt nâng cao」 (không bắ
 
 ### Q: Sao vẫn không nhận được cảnh báo?
 
-**A:** Hãy kiểm tra lần lượt: đã mời <mark style="color:purple;">@OfflineTxBot</mark> vào nhóm chưa; trang đóng băng tự động đã mở 「Cài đặt nâng cao」, bật 「Thông báo Telegram」và điền đúng ID nhóm chưa; theo dõi đã khởi động và trang vẫn đang mở chưa.
+**A:** Hãy kiểm tra lần lượt: đã mời <mark style="color:purple;">@OfflineTxBot</mark> vào nhóm chưa; trang đóng băng tự động đã mở “Cài đặt nâng cao”, bật “Thông báo Telegram”và điền đúng ID nhóm chưa; theo dõi đã khởi động và trang vẫn đang mở chưa.
 
 ### Q: Không bật đóng băng tự động, chỉ bật thông báo Telegram được không?
 
@@ -62,7 +62,7 @@ Trong 「Cài đặt theo dõi」, mở 「Cài đặt nâng cao」 (không bắ
 
 ### Q: Điền ID nhóm ở đâu trên trang đóng băng tự động?
 
-**A:** Trên trang tương ứng trong [Đóng băng tự động Solana](solana-auto-freeze-tutorial.md), mở 「Cài đặt nâng cao」, dùng 「Thông báo Telegram」và 「ID nhóm」.
+**A:** Trên trang tương ứng trong [Đóng băng tự động Solana](solana-auto-freeze-tutorial.md), mở “Cài đặt nâng cao”, dùng “Thông báo Telegram”và “ID nhóm”.
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

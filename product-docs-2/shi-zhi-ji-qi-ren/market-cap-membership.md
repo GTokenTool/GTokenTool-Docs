@@ -6,7 +6,7 @@ description: "Hội viên vốn hóa: mở trên BNB Chain; sau khi mở, bot v�
 
 Trạng thái hội viên ghi on-chain trên BNB Chain: đổi thiết bị, đổi trình duyệt vẫn theo ví. Sau khi mở, [bot vốn hóa](market-cap-robot.md) có hạn mức cao hơn, phí mỗi lệnh thấp hơn, dùng node công cộng không thu theo lệnh.
 
-Trang này chỉ xử lý mở và tra cứu; bot nằm ở trang 「Bot vốn hóa」. Hội viên chỉ mở trên BNB Chain, phí do ví đang kết nối trả trực tiếp cho hợp đồng, không qua backend.
+Trang này chỉ xử lý mở và tra cứu; bot nằm ở trang “Bot vốn hóa”. Hội viên chỉ mở trên BNB Chain, phí do ví đang kết nối trả trực tiếp cho hợp đồng, không qua backend.
 
 ## Chuẩn bị
 
@@ -19,25 +19,25 @@ Trang này chỉ xử lý mở và tra cứu; bot nằm ở trang 「Bot vốn h
 
 ### 1. Kết nối ví và xác nhận BNB Chain
 
-Mở [Hội viên vốn hóa](https://www.gtokentool.com/bot?chainId=56), kết nối ví trên BNB Chain. Trang hiển thị 「Thời gian hết hạn」và 「Trạng thái giao dịch」, địa chỉ ví mặc định là ví hiện tại.
+Mở [Hội viên vốn hóa](https://www.gtokentool.com/bot?chainId=56), kết nối ví trên BNB Chain. Trang hiển thị “Thời gian hết hạn”và “Trạng thái giao dịch”, địa chỉ ví mặc định là ví hiện tại.
 
 <figure><img src="../.gitbook/assets/en-vip-form-2026-12.png" alt=""><figcaption><p>Kết nối ví rồi điền địa chỉ cần mở</p></figcaption></figure>
 
 ### 2. Chọn loại mở
 
-Trong 「Loại mở」chọn hội viên tháng; 「Giá phí」bên phải đọc thời gian thực từ hợp đồng.
+Trong “Loại mở”chọn hội viên tháng; “Giá phí”bên phải đọc thời gian thực từ hợp đồng.
 
 <figure><img src="../.gitbook/assets/en-vip-type-2026-12.png" alt=""><figcaption><p>Chọn loại mở, giá đọc thời gian thực</p></figcaption></figure>
 
 ### 3. Tùy chọn: điền người giới thiệu hoặc dùng link mời
 
-Điền địa chỉ người giới thiệu hợp lệ, sau khi mở bạn và người giới thiệu mỗi bên nhận 20% thời gian. 「Link mời của tôi」cuối trang tự sinh sau khi kết nối ví; gửi link đi, người mở sẽ tự điền bạn làm người giới thiệu.
+Điền địa chỉ người giới thiệu hợp lệ, sau khi mở bạn và người giới thiệu mỗi bên nhận 20% thời gian. “Link mời của tôi”cuối trang tự sinh sau khi kết nối ví; gửi link đi, người mở sẽ tự điền bạn làm người giới thiệu.
 
 <figure><img src="../.gitbook/assets/en-vip-invite-2026-12.png" alt=""><figcaption><p>Kết nối ví xong sinh link mời của mình</p></figcaption></figure>
 
 ### 4. Kiểm tra giá và mở
 
-Xác nhận địa chỉ ví và giá đúng, nhấp 「Mở hội viên」, ký và thanh toán trong ví. Mở xong dùng 「Tra thời gian hết hạn hội viên」để xem; cuối trang hiển thị địa chỉ cấp dưới và thời hạn từng người.
+Xác nhận địa chỉ ví và giá đúng, nhấp “Mở hội viên”, ký và thanh toán trong ví. Mở xong dùng “Tra thời gian hết hạn hội viên”để xem; cuối trang hiển thị địa chỉ cấp dưới và thời hạn từng người.
 
 ## Kết quả và lưu ý
 

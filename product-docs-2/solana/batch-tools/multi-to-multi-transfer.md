@@ -17,30 +17,30 @@ Phí dịch vụ nền tảng là **0.001 SOL / cặp**, do **ví gửi của c�
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)), dùng để kết nối trang (nếu trang yêu cầu).
 2. **Khóa riêng của từng địa chỉ gửi** và **địa chỉ nhận** tương ứng (thứ tự dòng phải khớp: khóa riêng dòng N → địa chỉ nhận dòng N).
 3. Mỗi ví gửi để đủ SOL trả phí dịch vụ **0.001 SOL**, phí mạng, và đủ tài sản cần chuyển.
-4. Chọn mạng **Mainnet (Main)**. Ảnh demo có thể hiện 「Connect」khi chưa kết nối; khi thao tác thật hãy chọn mainnet.
+4. Chọn mạng **Mainnet (Main)**. Ảnh demo có thể hiện “Connect”khi chưa kết nối; khi thao tác thật hãy chọn mainnet.
 5. Khóa riêng nhập vào chỉ được ký trên trình duyệt, không tải lên; dù vậy vẫn nên dùng ví phụ số dư nhỏ và kiểm tra đúng tên miền chính thức.
 
 ## Các bước thao tác
 
 Trang chia ba bước: **Chuẩn bị → Xác định → Gửi**. Bước 1 dưới đây có ảnh chụp giao diện mới; bước 2 và 3 chưa có ảnh mới nên phần mô tả dựa trên chữ hiện có trên trang — khi thao tác, hãy theo biểu mẫu thực tế.
 
-### 1. Mở trang và hoàn tất bước 「Chuẩn bị」
+### 1. Mở trang và hoàn tất bước “Chuẩn bị”
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer](https://sol.gtokentool.com/zh-CN/batchTool/batchTransfer/ManyToManyTransfer)
 
-Chọn **Solana Mainnet** ở góc phải trên. Trong 「Chuẩn bị」điền:
+Chọn **Solana Mainnet** ở góc phải trên. Trong “Chuẩn bị”điền:
 
 * **Địa chỉ token**: Mint của token cần chuyển; **để trống thì chuyển SOL**
 * **Địa chỉ gửi (khóa riêng)**: mỗi dòng một khóa riêng; có thể tải tệp lên hoặc xóa trắng để nhập lại
 * **Địa chỉ nhận**: mỗi dòng một địa chỉ công khai, khớp từng dòng với khóa riêng bên trái
 
-Kiểm tra số dòng hai bên bằng nhau và địa chỉ không sai, rồi bấm 「Tiếp theo」. Cuối trang hiển thị mức phí khoảng **0.001 SOL** (tính theo cặp).
+Kiểm tra số dòng hai bên bằng nhau và địa chỉ không sai, rồi bấm “Tiếp theo”. Cuối trang hiển thị mức phí khoảng **0.001 SOL** (tính theo cặp).
 
 <figure><img src="../../.gitbook/assets/en-solliq-m2m-prepare.png" alt="Bước chuẩn bị chuyển nhiều-nhiều"><figcaption><p>Chuyển nhiều-nhiều · Bước 1 chuẩn bị</p></figcaption></figure>
 
-### 2. 「Xác định」: đặt số lượng và khoảng cách
+### 2. “Xác định”: đặt số lượng và khoảng cách
 
-Vào 「Xác định」, trang tổng hợp thông tin token, số cặp địa chỉ và phí dự kiến. Tại đây thiết lập:
+Vào “Xác định”, trang tổng hợp thông tin token, số cặp địa chỉ và phí dự kiến. Tại đây thiết lập:
 
 **Số lượng chuyển (chọn một):**
 
@@ -61,9 +61,9 @@ Làm mới số dư, chắc chắn các ví gửi đủ tài sản rồi bấm n
 Giao dịch trên chuỗi không thể đảo ngược. Địa chỉ nhận sai sẽ mất tài sản vĩnh viễn, hãy soát từng dòng trước khi gửi.
 {% endhint %}
 
-### 3. 「Gửi」và xem kết quả
+### 3. “Gửi”và xem kết quả
 
-Thực hiện giao dịch ở bước 「Gửi」. Càng nhiều cặp địa chỉ càng lâu, đừng tải lại trang trong lúc chạy. Xong có thể xem trạng thái và mã giao dịch từng lệnh, dán sang [Solscan](https://solscan.io) để đối chiếu.
+Thực hiện giao dịch ở bước “Gửi”. Càng nhiều cặp địa chỉ càng lâu, đừng tải lại trang trong lúc chạy. Xong có thể xem trạng thái và mã giao dịch từng lệnh, dán sang [Solscan](https://solscan.io) để đối chiếu.
 
 {% hint style="info" %}
 Khóa riêng chỉ dùng cục bộ để ký, nền tảng không thu thập hay tải lên. GTokenTool không bao giờ hỏi khóa riêng của bạn. Nên dùng ví phụ số dư nhỏ; khi sao chép khóa riêng nhớ để ý môi trường xung quanh.
@@ -83,7 +83,7 @@ Khóa riêng chỉ dùng cục bộ để ký, nền tảng không thu thập ha
 
 ### Q: Mỗi cặp có thể chuyển số lượng khác nhau không?
 
-**A:** Được. Chọn 「Số tiền tùy chỉnh」, hoặc dùng 「Khoảng ngẫu nhiên」để tạo số lượng khác nhau.
+**A:** Được. Chọn “Số tiền tùy chỉnh”, hoặc dùng “Khoảng ngẫu nhiên”để tạo số lượng khác nhau.
 
 ### Q: Khóa riêng có an toàn không?
 

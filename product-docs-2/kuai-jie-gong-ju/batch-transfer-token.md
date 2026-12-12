@@ -10,7 +10,7 @@ Công cụ chuyển khoản hàng loạt dành cho nhà phát triển và dự �
 
 * Kết nối ví và xác nhận mạng; trong ví có coin gốc trả Gas và phí dịch vụ.
 * Chuẩn bị tài sản cần gửi: để trống địa chỉ token là gửi coin gốc, hoặc điền địa chỉ ERC-20 / BEP-20.
-* Chuẩn bị địa chỉ và số tiền: file CSV / TXT, hoặc dán trực tiếp 「địa chỉ,số tiền」mỗi dòng một bản ghi.
+* Chuẩn bị địa chỉ và số tiền: file CSV / TXT, hoặc dán trực tiếp “địa chỉ,số tiền”mỗi dòng một bản ghi.
 * Phí dịch vụ 0.01 coin gốc / 200 địa chỉ một lô, thu theo lô.
 
 ## Các bước thao tác

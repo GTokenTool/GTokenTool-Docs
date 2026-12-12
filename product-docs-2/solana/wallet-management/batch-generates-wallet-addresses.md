@@ -4,7 +4,7 @@ description: "Tạo hàng loạt địa chỉ ví và khóa riêng Solana ngay t
 
 # Tạo địa chỉ ví Solana hàng loạt
 
-Công cụ **tạo ví hàng loạt** của GTokenTool sinh nhiều địa chỉ và khóa riêng Solana ngay trên trình duyệt: nhập số lượng, bấm 「Tạo ví」, rồi có thể 「Xuất Excel」. Phù hợp cho ma trận địa chỉ tạm, phát airdrop và những việc tương tự.
+Công cụ **tạo ví hàng loạt** của GTokenTool sinh nhiều địa chỉ và khóa riêng Solana ngay trên trình duyệt: nhập số lượng, bấm “Tạo ví”, rồi có thể “Xuất Excel”. Phù hợp cho ma trận địa chỉ tạm, phát airdrop và những việc tương tự.
 
 Phí dịch vụ nền tảng: **không**. Toàn bộ quá trình tạo diễn ra cục bộ, nền tảng không lấy được seed phrase hay khóa riêng.
 
@@ -16,7 +16,7 @@ Phí dịch vụ nền tảng: **không**. Toàn bộ quá trình tạo diễn r
 
 1. Chỉ cần một máy tính hoặc trình duyệt trên điện thoại (công cụ này **không cần kết nối ví**).
 2. Xuất và sao lưu ngay sau khi tạo; nên coi đây là ví tạm, không dùng để giữ tài sản chính.
-3. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện 「Connect」dù chưa kết nối thật — công cụ này vốn không yêu cầu kết nối ví.
+3. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện “Connect”dù chưa kết nối thật — công cụ này vốn không yêu cầu kết nối ví.
 
 ## Các bước thao tác
 
@@ -30,7 +30,7 @@ Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/batchCreateWallet
 
 ### 2. Nhập số lượng và tạo ví
 
-Trong 「Nhập số lượng」điền số ví muốn tạo rồi bấm 「Tạo ví」. Trang sẽ liệt kê địa chỉ và khóa riêng (base58).
+Trong “Nhập số lượng”điền số ví muốn tạo rồi bấm “Tạo ví”. Trang sẽ liệt kê địa chỉ và khóa riêng (base58).
 
 {% hint style="warning" %}
 Kết quả có chứa khóa riêng. Đừng chụp màn hình rồi gửi đi, cũng đừng thao tác trên thiết bị không tin cậy. Tạo xong hãy xuất và sao lưu càng sớm càng tốt.
@@ -38,7 +38,7 @@ Kết quả có chứa khóa riêng. Đừng chụp màn hình rồi gửi đi, 
 
 ### 3. Xuất Excel và sao lưu
 
-Bấm 「Xuất Excel」để lưu địa chỉ cùng khóa riêng về máy. Mở thử thấy tệp bình thường rồi hãy đóng trang.
+Bấm “Xuất Excel”để lưu địa chỉ cùng khóa riêng về máy. Mở thử thấy tệp bình thường rồi hãy đóng trang.
 
 {% hint style="info" %}
 Khóa riêng và quá trình tạo đều diễn ra cục bộ trên trình duyệt, nền tảng không lưu khóa riêng của bạn. Ví tạo ra nên chỉ dùng tạm, xong việc có thể bỏ; nếu cần dùng lâu dài thì bắt buộc phải tự sao lưu cẩn thận.
@@ -54,7 +54,7 @@ Khóa riêng và quá trình tạo đều diễn ra cục bộ trên trình duy�
 
 ### Q: Ví tạo ra có khóa riêng không? Xuất thế nào?
 
-**A:** Có. Mỗi ví đều có khóa riêng tương ứng, tạo xong bấm 「Xuất Excel」để lưu lại.
+**A:** Có. Mỗi ví đều có khóa riêng tương ứng, tạo xong bấm “Xuất Excel”để lưu lại.
 
 ### Q: Khóa riêng có bị tải lên nền tảng không?
 

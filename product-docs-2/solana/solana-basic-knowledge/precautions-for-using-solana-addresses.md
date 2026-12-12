@@ -1,19 +1,19 @@
 ---
-description: Địa chỉ Solana gần như không có checksum, phải đối chiếu đầy đủ trước khi chuyển để tránh rơi vào 「địa chỉ hố đen」.
+description: Địa chỉ Solana gần như không có checksum, phải đối chiếu đầy đủ trước khi chuyển để tránh rơi vào “địa chỉ hố đen”.
 ---
 
 # Lưu ý khi dùng địa chỉ Solana
 
 Địa chỉ ví Solana được mã hóa Base58, thường dài 43 hoặc 44 ký tự, cả hai độ dài đều có thể là địa chỉ hợp lệ.
 
-Khác với một số chuỗi có checksum mạnh: địa chỉ Solana **rất khó phát hiện 「sao thiếu một ký tự」chỉ bằng hình thức** — chuỗi sau khi sửa thường vẫn 「trông hợp lệ」nhưng không liên quan tới private key gốc, tài sản chuyển vào thường **không lấy lại được** (tương đương hố đen).
+Khác với một số chuỗi có checksum mạnh: địa chỉ Solana **rất khó phát hiện “sao thiếu một ký tự”chỉ bằng hình thức** — chuỗi sau khi sửa thường vẫn “trông hợp lệ”nhưng không liên quan tới private key gốc, tài sản chuyển vào thường **không lấy lại được** (tương đương hố đen).
 
 ## Gợi ý thao tác
 
 1. Trước khi chuyển, đối chiếu 4–6 ký tự đầu và cuối, hoặc dùng sổ địa chỉ của ví.
 2. Chuyển thử số nhỏ trước, rồi mới chuyển số lớn.
 3. Khi rút từ sàn, chọn kỹ mạng **Solana** và địa chỉ.
-4. Đừng tự thêm bớt ký tự để 「sửa」độ dài địa chỉ.
+4. Đừng tự thêm bớt ký tự để “sửa”độ dài địa chỉ.
 
 ## Câu hỏi thường gặp
 

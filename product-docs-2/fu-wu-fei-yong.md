@@ -10,7 +10,7 @@ Mạng EVM hiện tại: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Co
 
 ## Quy tắc tính phí
 
-* **Loại triển khai**: thu phí dịch vụ nền tảng một lần theo 「mỗi lần triển khai」, đơn vị là coin gốc của từng chuỗi.
+* **Loại triển khai**: thu phí dịch vụ nền tảng một lần theo “mỗi lần triển khai”, đơn vị là coin gốc của từng chuỗi.
 * **Thu theo số tiền**: bán NFT, pre-sale, IDO thu 2% (lần lượt theo doanh số, doanh số pre-sale, số tiền huy động).
 * **Miễn phí**: khóa, mở khóa, hoán đổi, rút pool không thu phí nền tảng, chỉ trả Gas on-chain.
 * Loại phát hành: chuẩn, hoàn lưu marketing, chia thưởng người giữ, chia thưởng LP, lãi theo số dư, chia thưởng NFT + LP, chia thưởng lỗ đen, tổng 7 loại.
@@ -179,7 +179,7 @@ Mạng EVM hiện tại: BNB Chain, Ethereum, Arbitrum, Polygon, Base, opBNB, Co
 * **ERC-404**: đã ngừng.
 * **Pre-sale EVM**: đã ngừng (trang Solana vẫn có pre-sale).
 * **HECO, PEGO**: đã ngừng, không còn trong menu mạng.
-* Lối vào 「Mint NFT」 cũ đã tách thành hai công cụ **Bộ sưu tập NFT** và **Bán NFT**.
+* Lối vào “Mint NFT” cũ đã tách thành hai công cụ **Bộ sưu tập NFT** và **Bán NFT**.
 
 ## Chuỗi TON
 

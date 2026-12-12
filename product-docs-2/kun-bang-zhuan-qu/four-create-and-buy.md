@@ -4,7 +4,7 @@ description: "Tạo token trên Four.meme và mua lần đầu bằng nhiều v�
 
 # Hướng dẫn tạo token FOUR và mua theo bó
 
-**Khu vực Four của GTokenTool** đóng gói 「tạo token Four.meme」và 「mua lần đầu bằng nhiều ví」thành một bó giao dịch: lệnh tạo và lệnh mua các ví cố gắng rơi vào cùng khối, giảm cửa sổ front-run giữa tạo và mua đầu.
+**Khu vực Four của GTokenTool** đóng gói “tạo token Four.meme”và “mua lần đầu bằng nhiều ví”thành một bó giao dịch: lệnh tạo và lệnh mua các ví cố gắng rơi vào cùng khối, giảm cửa sổ front-run giữa tạo và mua đầu.
 
 Toàn bộ quy trình **không cần kết nối ví trình duyệt**; thanh toán và tạo đều do ví bạn nhập hoặc tạo trong trang thực hiện, khóa riêng chỉ ký cục bộ.
 
@@ -30,13 +30,13 @@ Tên token, địa chỉ và số dư trong ảnh chỉ để minh họa; khi th
 
 Vào `https://www.gtokentool.com/bundle`, xác nhận mạng ở góc phải trên là **BNB Chain**.
 
-Khu vực Four chỉ dùng trên mạng chính BNB Chain; nếu đầu trang hiện nhắc 「chỉ BNB Chain」thì chuyển mạng trước.
+Khu vực Four chỉ dùng trên mạng chính BNB Chain; nếu đầu trang hiện nhắc “chỉ BNB Chain”thì chuyển mạng trước.
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-01.png" alt=""><figcaption><p>Khu vực Four: tạo token Four.meme và cho nhiều ví mua đầu cùng khối</p></figcaption></figure>
 
 ### 2. Điền thông tin token và upload logo
 
-Trong 「Thông tin token」điền:
+Trong “Thông tin token”điền:
 
 * **Logo URL**: dán liên kết ảnh `static.four.meme` lấy được sau khi upload trên Four.meme, xem [Hướng dẫn upload logo FOURMEME](fourmeme-upload-logo.md). Hỗ trợ JPG / PNG / GIF / SVG, khuyến nghị ảnh không quá 1 MB.
 * **Tên token**: ví dụ `Four Demo`.
@@ -48,7 +48,7 @@ Trong 「Thông tin token」điền:
 
 ### 3. Chọn coin bể gốc
 
-「Coin bể gốc」mặc định **BNB**, mua trực tiếp bằng BNB; cũng có thể chọn USDT, USD1, BUSD, U, DOGE, FIST trong danh sách hoặc dán địa chỉ hợp đồng token.
+“Coin bể gốc”mặc định **BNB**, mua trực tiếp bằng BNB; cũng có thể chọn USDT, USD1, BUSD, U, DOGE, FIST trong danh sách hoặc dán địa chỉ hợp đồng token.
 
 Bên phải hiển thị tổng quyên góp, mức đầu tiên và bậc giá của bể này; tham số khác nhau theo bể, lấy theo hiển thị trên trang.
 
@@ -56,22 +56,22 @@ Bên phải hiển thị tổng quyên góp, mức đầu tiên và bậc giá c
 
 ### 4. Đặt thuế (tùy chọn)
 
-Không bật thuế là token chuẩn, mua bán không trừ thuế. Cần token có thuế thì chọn 「Bật thuế」và điền:
+Không bật thuế là token chuẩn, mua bán không trừ thuế. Cần token có thuế thì chọn “Bật thuế”và điền:
 
 * **Thuế mua / thuế bán**: 1%–10%.
 * **Nơi đến của thuế**: ví (marketing/quyên góp), đốt, chia thưởng, hoàn lưu (thêm thanh khoản) — **tổng phải bằng 100%**.
 * **Địa chỉ nhận phần ví**: bắt buộc khi phần ví khác 0.
 * **Số nắm tối thiểu để chia thưởng**: phải giữ trên mức này mới nhận chia thưởng, tối thiểu 10,000 token.
 
-Trang hiển thị thời gian thực 「Tổng hiện tại x%」; chỉ khi bằng 100% mới gửi được.
+Trang hiển thị thời gian thực “Tổng hiện tại x%”; chỉ khi bằng 100% mới gửi được.
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-04.png" alt=""><figcaption><p>Bật thuế thì tổng bốn phần phải bằng 100%</p></figcaption></figure>
 
 ### 5. Nhập hoặc tạo ví
 
-Trong 「Ví hàng loạt」nhấp 「Tạo ví」hoặc 「Nhập ví」:
+Trong “Ví hàng loạt”nhấp “Tạo ví”hoặc “Nhập ví”:
 
-* **Tạo ví**: điền số lượng rồi nhấp 「Tạo」, ví được mã hóa lưu trong trình duyệt máy; tạo xong xuất khóa riêng sao lưu ngay.
+* **Tạo ví**: điền số lượng rồi nhấp “Tạo”, ví được mã hóa lưu trong trình duyệt máy; tạo xong xuất khóa riêng sao lưu ngay.
 * **Nhập ví**: mỗi dòng một khóa riêng.
 
 Lưu ý:
@@ -85,15 +85,15 @@ Lưu ý:
 
 ### 6. Đặt số tiền mua từng ví
 
-Điền từng dòng ở cột 「Số tiền mua (BNB)」. Số lượng giống nhau dùng 「Số tiền mua đồng nhất」+「Áp dụng cho tất cả」; muốn mua hết theo số dư nhấp 「Tối đa」dòng đó.
+Điền từng dòng ở cột “Số tiền mua (BNB)”. Số lượng giống nhau dùng “Số tiền mua đồng nhất”+“Áp dụng cho tất cả”; muốn mua hết theo số dư nhấp “Tối đa”dòng đó.
 
-Trang tổng hợp 「Tổng mua」và phí dịch vụ. Ví dụ 3 ví sẽ phát **5 lệnh**: tạo + phí dịch vụ + 3 lệnh mua.
+Trang tổng hợp “Tổng mua”và phí dịch vụ. Ví dụ 3 ví sẽ phát **5 lệnh**: tạo + phí dịch vụ + 3 lệnh mua.
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-05.png" alt=""><figcaption><p>Tạo 3 ví, điền số tiền mua từng dòng</p></figcaption></figure>
 
-### 7. Nhấp 「Tạo và mua đầu」
+### 7. Nhấp “Tạo và mua đầu”
 
-Xác nhận phí dịch vụ và tổng mua đúng rồi nhấp 「Tạo và mua đầu」. Trang lần lượt thực hiện:
+Xác nhận phí dịch vụ và tổng mua đúng rồi nhấp “Tạo và mua đầu”. Trang lần lượt thực hiện:
 
 1. Ký đăng nhập API Four;
 2. Upload logo (nếu chọn ảnh cục bộ);
@@ -102,7 +102,7 @@ Xác nhận phí dịch vụ và tổng mua đúng rồi nhấp 「Tạo và mua
 5. Mô phỏng cả bó: lệnh nào không qua là dừng, không mất tiền;
 6. Ký cục bộ và gửi giao dịch.
 
-Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token** vừa tạo, có thể sao chép hoặc nhấp 「Đến bot vốn hóa」để tiếp tục với địa chỉ này.
+Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token** vừa tạo, có thể sao chép hoặc nhấp “Đến bot vốn hóa”để tiếp tục với địa chỉ này.
 
 <figure><img src="../.gitbook/assets/en-kunbang-four-create-06.png" alt=""><figcaption><p>Xác nhận phí dịch vụ và tổng mua, nhấp tạo và mua đầu</p></figcaption></figure>
 
@@ -124,9 +124,9 @@ Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token**
 
 ### Q: Cần chuẩn bị bao nhiêu BNB?
 
-**A:** Ví thứ 1 phải đủ 「toàn bộ phí dịch vụ + phí tạo + tiền mua của mình + Gas」; các ví khác chuẩn bị 「tiền mua + khoảng 0.001 BNB Gas」. Có thể đối chiếu 「Tổng phí dịch vụ」và 「Tổng mua」trên trang.
+**A:** Ví thứ 1 phải đủ “toàn bộ phí dịch vụ + phí tạo + tiền mua của mình + Gas”; các ví khác chuẩn bị “tiền mua + khoảng 0.001 BNB Gas”. Có thể đối chiếu “Tổng phí dịch vụ”và “Tổng mua”trên trang.
 
-### Q: Vì sao báo 「mô phỏng thất bại」?
+### Q: Vì sao báo “mô phỏng thất bại”?
 
 **A:** Thường do một ví thiếu BNB, thiếu số dư coin bể gốc hoặc phân bổ thuế không bằng 100%. Trang chỉ rõ lệnh thứ mấy không qua; bổ sung theo nhắc rồi thử lại, giai đoạn mô phỏng không mất tiền.
 
@@ -136,7 +136,7 @@ Thành công thì bên dưới hiển thị **địa chỉ hợp đồng token**
 
 ### Q: Chọn token chuẩn hay token có thuế?
 
-**A:** Không cần thuế giao dịch thì để 「Bật thuế」không chọn; cần marketing, chia thưởng, đốt hoặc hoàn lưu mới bật. Bốn phần phân bổ thuế phải tổng 100%.
+**A:** Không cần thuế giao dịch thì để “Bật thuế”không chọn; cần marketing, chia thưởng, đốt hoặc hoàn lưu mới bật. Bốn phần phân bổ thuế phải tổng 100%.
 
 ### Q: Khóa riêng có an toàn không?
 

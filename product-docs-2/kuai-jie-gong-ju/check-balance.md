@@ -19,7 +19,7 @@ Mở [Kiểm tra số dư hàng loạt](https://gtokentool.com/batchCheckBalance
 
 <figure><img src="../.gitbook/assets/en-ft-balance-list.png" alt=""><figcaption><p>Dán địa chỉ, xác nhận số hợp lệ; địa chỉ token có thể để trống</p></figcaption></figure>
 
-### 2. Nhấp 「Tra số dư」
+### 2. Nhấp “Tra số dư”
 
 Một lô địa chỉ dùng một lần gọi hàng loạt; kết quả liệt kê số dư coin gốc hoặc token từng địa chỉ.
 

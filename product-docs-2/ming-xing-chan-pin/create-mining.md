@@ -47,7 +47,7 @@ Mở [https://www.gtokentool.com/mining?chainId=56](https://www.gtokentool.com/m
 * **Hoa hồng giới thiệu (%)**: người mời được chia từ thu nhập đào của cấp dưới.
 * **Thời gian khóa (ngày)**: stake xong phải chờ ngần ấy ngày mới rút được; điền 0 là không khóa.
 
-Trang tự tính 「tổng số thưởng」 theo thời gian thực; trước khi gửi, đối chiếu con số này với số dư token thưởng trong ví.
+Trang tự tính “tổng số thưởng” theo thời gian thực; trước khi gửi, đối chiếu con số này với số dư token thưởng trong ví.
 
 ### 4. Kiểm tra phí và tạo
 

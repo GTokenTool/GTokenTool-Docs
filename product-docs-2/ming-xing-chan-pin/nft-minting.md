@@ -42,11 +42,11 @@ Trang tính trước địa chỉ hợp đồng sau khi triển khai để bạn
 
 Kiểm tra phí triển khai rồi nhấp `Tạo NFT`, trả phí và Gas trong ví. Tạo xong trang hiển thị địa chỉ hợp đồng NFT.
 
-<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi nhấp 「Tạo NFT」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ft-nft-submit.png" alt=""><figcaption><p>Kiểm tra phí triển khai rồi nhấp “Tạo NFT”</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
-* Trong [NFT của tôi](https://www.gtokentool.com/nft/mine?chainId=56) xem toàn bộ bộ sưu tập đã tạo, nhấp 「Bảng điều khiển」 để quản lý.
+* Trong [NFT của tôi](https://www.gtokentool.com/nft/mine?chainId=56) xem toàn bộ bộ sưu tập đã tạo, nhấp “Bảng điều khiển” để quản lý.
 * Trong bảng điều khiển sửa được tên, ảnh bìa và mint tiếp cho địa chỉ bất kỳ.
 * Muốn có giá, giới hạn mua và hoa hồng giới thiệu thì dùng [Bán NFT](nft-sale.md) để triển khai riêng một hợp đồng bán.
 

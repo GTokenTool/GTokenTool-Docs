@@ -1,6 +1,5 @@
 ---
 description: O GTokenTool transformou o fluxo completo de operação on-chain, de emitir token a operar o valor de mercado, em ferramentas prontas para usar. Troque de chain e comece na hora.
-icon: list
 ---
 
 # Visão geral dos recursos

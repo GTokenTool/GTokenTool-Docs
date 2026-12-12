@@ -16,7 +16,7 @@ Trên GTokenTool, phát hành token, tạo pool, khóa, chuyển hàng loạt...
 * **Rent tài khoản** (tạo ATA, thị trường, tài khoản khóa...; một phần có thể lấy lại khi đóng tài khoản)
 * **Phí dịch vụ nền tảng** (mỗi trang công cụ niêm yết một mức khác nhau, ví dụ tạo pool 0.08 SOL, tạo khóa 0.02 SOL...)
 
-Vì vậy trong ví phải chừa đủ SOL, không thể 「chỉ có token mà không có SOL」.
+Vì vậy trong ví phải chừa đủ SOL, không thể “chỉ có token mà không có SOL”.
 
 ## Gợi ý thao tác
 

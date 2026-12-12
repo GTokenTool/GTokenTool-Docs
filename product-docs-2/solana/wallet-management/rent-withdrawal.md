@@ -4,7 +4,7 @@ description: "Đóng tài khoản token của ví hiện tại để thu hồi r
 
 # Thu hồi rent Solana
 
-Trên Solana, mỗi tài khoản token giữ khoảng **0.00204 SOL** làm rent. Công cụ **thu hồi rent** của GTokenTool quét và đóng những tài khoản token rỗng hoặc không còn dùng, trả rent về ví. Hỗ trợ Token-2022. Trang có hai chế độ 「Ví hiện tại」và 「Nhập ví hàng loạt」; cách dùng hàng loạt xem [hướng dẫn thu hồi rent hàng loạt](rent-bulk-withdrawal.md).
+Trên Solana, mỗi tài khoản token giữ khoảng **0.00204 SOL** làm rent. Công cụ **thu hồi rent** của GTokenTool quét và đóng những tài khoản token rỗng hoặc không còn dùng, trả rent về ví. Hỗ trợ Token-2022. Trang có hai chế độ “Ví hiện tại”và “Nhập ví hàng loạt”; cách dùng hàng loạt xem [hướng dẫn thu hồi rent hàng loạt](rent-bulk-withdrawal.md).
 
 Phí dịch vụ là **5%** số tiền thu hồi (khoảng **0.0001 SOL** mỗi tài khoản). Số dư ví phải lớn hơn **0.001 SOL** mới thu hồi được (để trả phí mạng).
 
@@ -17,7 +17,7 @@ Phí dịch vụ là **5%** số tiền thu hồi (khoảng **0.0001 SOL** mỗi
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
 2. Ví từng nhận token, đang có tài khoản rỗng hoặc tài khoản có thể đóng.
 3. Ví còn ít nhất khoảng **0.001 SOL** để trả phí mạng.
-4. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện 「Connect」khi chưa kết nối thật; khi thao tác hãy kết nối và chọn mainnet.
+4. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện “Connect”khi chưa kết nối thật; khi thao tác hãy kết nối và chọn mainnet.
 
 ## Các bước thao tác
 
@@ -25,13 +25,13 @@ Phí dịch vụ là **5%** số tiền thu hồi (khoảng **0.0001 SOL** mỗi
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery)
 
-Chọn **Solana Mainnet**, bấm 「Connect」. Mặc định trang đang ở tab 「Ví hiện tại」.
+Chọn **Solana Mainnet**, bấm “Connect”. Mặc định trang đang ở tab “Ví hiện tại”.
 
 <figure><img src="../../.gitbook/assets/en-solwal-reclaim-top.png" alt="Thu hồi rent ví hiện tại"><figcaption><p>Đóng tài khoản - thu hồi Solana (ví hiện tại)</p></figcaption></figure>
 
 ### 2. Đọc lưu ý an toàn và lọc tài khoản
 
-Nhất định mở 「Lưu ý an toàn, đọc qua một lần」trước:
+Nhất định mở “Lưu ý an toàn, đọc qua một lần”trước:
 
 1. Thu hồi tài khoản rỗng thường không ảnh hưởng gì, cứ yên tâm nhận rent tương ứng.
 2. Thu hồi **tài khoản còn token** sẽ burn token hoặc NFT trước rồi mới đóng, hãy chắc chắn chúng không còn giá trị.
@@ -40,13 +40,13 @@ Nhất định mở 「Lưu ý an toàn, đọc qua một lần」trước:
 
 <figure><img src="../../.gitbook/assets/en-solwal-reclaim-safety-notice.png" alt="Lưu ý an toàn"><figcaption><p>Lớp phủ lưu ý an toàn</p></figcaption></figure>
 
-Có thể lọc 「Tất cả / Tài khoản rỗng」, rồi 「Chọn tất cả」hoặc tích từng mục. Bật 「Thu hồi tài khoản rỗng」để đóng luôn các tài khoản rỗng.
+Có thể lọc “Tất cả / Tài khoản rỗng”, rồi “Chọn tất cả”hoặc tích từng mục. Bật “Thu hồi tài khoản rỗng”để đóng luôn các tài khoản rỗng.
 
 ### 3. Xác nhận và ký thu hồi
 
-Kiểm tra 「Dự kiến thu hồi」và số tài khoản sẽ đóng, bấm nút trên trang để bắt đầu, rồi xác nhận trong ví. Dòng phí sẽ ghi phí dịch vụ lần này là 5%.
+Kiểm tra “Dự kiến thu hồi”và số tài khoản sẽ đóng, bấm nút trên trang để bắt đầu, rồi xác nhận trong ví. Dòng phí sẽ ghi phí dịch vụ lần này là 5%.
 
-<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Danh sách token và thu hồi tài khoản rỗng"><figcaption><p>Danh sách token và công tắc 「Thu hồi tài khoản rỗng」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-list.png" alt="Danh sách token và thu hồi tài khoản rỗng"><figcaption><p>Danh sách token và công tắc “Thu hồi tài khoản rỗng”</p></figcaption></figure>
 
 {% hint style="danger" %}
 Tài khoản còn token một khi đã burn thì không thể hoàn tác. Hãy xem lại lần nữa xem trong danh sách có token hay NFT nào còn giá trị không.
@@ -54,9 +54,9 @@ Tài khoản còn token một khi đã burn thì không thể hoàn tác. Hãy x
 
 ### 4. Khi cần nhập nhiều khóa riêng
 
-Chuyển sang tab 「Nhập ví hàng loạt」 (URL đổi thành `rentRecovery?mode=batch`), quy trình xem hướng dẫn hàng loạt. Cũng có thể vào từ [lối hàng loạt](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) (sẽ nhảy về chế độ hàng loạt của cùng trang).
+Chuyển sang tab “Nhập ví hàng loạt” (URL đổi thành `rentRecovery?mode=batch`), quy trình xem hướng dẫn hàng loạt. Cũng có thể vào từ [lối hàng loạt](https://sol.gtokentool.com/zh-CN/walletManagement/batchRentRecovery) (sẽ nhảy về chế độ hàng loạt của cùng trang).
 
-<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Tab nhập ví hàng loạt"><figcaption><p>Chế độ 「Nhập ví hàng loạt」trên cùng trang</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solwal-reclaim-batch-mode.png" alt="Tab nhập ví hàng loạt"><figcaption><p>Chế độ “Nhập ví hàng loạt”trên cùng trang</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

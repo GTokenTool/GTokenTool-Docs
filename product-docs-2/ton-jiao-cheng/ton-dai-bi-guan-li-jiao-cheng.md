@@ -19,31 +19,31 @@ Trang quản lý token liệt kê các Jetton mà ví đang giữ hoặc quản 
 
 Mở trang: [https://ton.gtokentool.com/management](https://ton.gtokentool.com/management)
 
-Nhấp 「Kết nối ví」ở góc phải trên, chọn Tonkeeper và xác nhận. Kết nối xong, trang liệt kê các Jetton mà ví đang giữ hoặc quản lý.
+Nhấp “Kết nối ví”ở góc phải trên, chọn Tonkeeper và xác nhận. Kết nối xong, trang liệt kê các Jetton mà ví đang giữ hoặc quản lý.
 
 <figure><img src="../.gitbook/assets/en-ton2-manage-list.png" alt="Danh sách quản lý token"><figcaption><p>Quản lý token: danh sách, tìm kiếm và mở token</p></figcaption></figure>
 
 ### 2. Tìm token
 
-* **Vào từ danh sách:** sau khi kết nối ví, tìm token trong 「Danh sách token」theo tên, ký hiệu hoặc số dư rồi nhấp để vào chi tiết.
-* **Mở bằng địa chỉ:** dán địa chỉ hợp đồng chính của Jetton vào ô tìm kiếm, nhấp 「Mở」, không cần kết nối ví cũng xem được thông tin token.
+* **Vào từ danh sách:** sau khi kết nối ví, tìm token trong “Danh sách token”theo tên, ký hiệu hoặc số dư rồi nhấp để vào chi tiết.
+* **Mở bằng địa chỉ:** dán địa chỉ hợp đồng chính của Jetton vào ô tìm kiếm, nhấp “Mở”, không cần kết nối ví cũng xem được thông tin token.
 
 ### 3. Xem thông tin token
 
-Trang chi tiết token hiển thị tên, ký hiệu, tổng cung, số địa chỉ nắm giữ, độ chính xác, địa chỉ quản trị viên và trạng thái metadata. Quản trị viên còn thấy các lối vào 「Mint thêm」, 「Sửa token」, 「Từ bỏ quyền sở hữu」; khối 「Ví của tôi」bên phải chuyển khoản được ngay.
+Trang chi tiết token hiển thị tên, ký hiệu, tổng cung, số địa chỉ nắm giữ, độ chính xác, địa chỉ quản trị viên và trạng thái metadata. Quản trị viên còn thấy các lối vào “Mint thêm”, “Sửa token”, “Từ bỏ quyền sở hữu”; khối “Ví của tôi”bên phải chuyển khoản được ngay.
 
 <figure><img src="../.gitbook/assets/en-ton2-manage-token.png" alt="Trang chi tiết token"><figcaption><p>Khung đỏ: mint thêm, sửa token, từ bỏ quyền sở hữu</p></figcaption></figure>
 
 ### 4. Chuyển khoản
 
-Trong thẻ 「Ví của tôi」bên phải điền:
+Trong thẻ “Ví của tôi”bên phải điền:
 
 * **Địa chỉ ví người nhận**: địa chỉ TON có nhiều dạng, nhất định phải kiểm tra địa chỉ đầy đủ;
 * **Số lượng chuyển**: điền theo độ chính xác của token, trang sẽ hiển thị số dư khả dụng.
 
-Nhấp 「Chuyển khoản」và xác nhận giao dịch trong Tonkeeper. Chuyển khoản chỉ thu Gas on-chain, nền tảng không thu thêm.
+Nhấp “Chuyển khoản”và xác nhận giao dịch trong Tonkeeper. Chuyển khoản chỉ thu Gas on-chain, nền tảng không thu thêm.
 
-<figure><img src="../.gitbook/assets/ton-manage-transfer-2026-12.png" alt="Chuyển token"><figcaption><p>Khung đỏ: địa chỉ nhận và số lượng, xác nhận rồi nhấp 「Chuyển khoản」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-manage-transfer-2026-12.png" alt="Chuyển token"><figcaption><p>Khung đỏ: địa chỉ nhận và số lượng, xác nhận rồi nhấp “Chuyển khoản”</p></figcaption></figure>
 
 ### 5. Thao tác của quản trị viên
 
@@ -51,19 +51,19 @@ Trang chi tiết token hiển thị lối vào theo quyền của ví hiện t�
 
 #### Mint thêm
 
-Nhấp 「Mint thêm」ở phía trên, nhập số lượng muốn tăng, trang sẽ báo phí dịch vụ nền tảng 2 TON, Gas trả riêng. Nhấp 「Gửi」và xác nhận trong ví là tổng cung tăng lên.
+Nhấp “Mint thêm”ở phía trên, nhập số lượng muốn tăng, trang sẽ báo phí dịch vụ nền tảng 2 TON, Gas trả riêng. Nhấp “Gửi”và xác nhận trong ví là tổng cung tăng lên.
 
 <figure><img src="../.gitbook/assets/ton-manage-mint-2026-12.png" alt="Mint thêm token"><figcaption><p>Mint thêm: nhập số lượng, phí dịch vụ nền tảng 2 TON</p></figcaption></figure>
 
 #### Cập nhật metadata
 
-Nhấp 「Sửa token」để thay Logo, sửa tên đầy đủ, ký hiệu và mô tả. Chắc chắn đúng thì nhấp 「Lưu」và xác nhận giao dịch trong ví.
+Nhấp “Sửa token”để thay Logo, sửa tên đầy đủ, ký hiệu và mô tả. Chắc chắn đúng thì nhấp “Lưu”và xác nhận giao dịch trong ví.
 
 <figure><img src="../.gitbook/assets/ton-manage-edit-2026-12.png" alt="Sửa token"><figcaption><p>Sửa token: thay Logo, sửa tên/ký hiệu/mô tả</p></figcaption></figure>
 
 #### Từ bỏ quyền sở hữu
 
-Nhấp 「Từ bỏ quyền sở hữu」cạnh địa chỉ quản trị viên, cửa sổ sẽ liệt kê những việc không làm được sau khi từ bỏ: sửa Logo, mint thêm, sửa tên và mô tả. Xác nhận rồi nhấp 「Từ bỏ」, phí dịch vụ nền tảng 2 TON, Gas trả riêng, thao tác không thể đảo ngược.
+Nhấp “Từ bỏ quyền sở hữu”cạnh địa chỉ quản trị viên, cửa sổ sẽ liệt kê những việc không làm được sau khi từ bỏ: sửa Logo, mint thêm, sửa tên và mô tả. Xác nhận rồi nhấp “Từ bỏ”, phí dịch vụ nền tảng 2 TON, Gas trả riêng, thao tác không thể đảo ngược.
 
 <figure><img src="../.gitbook/assets/ton-manage-revoke-2026-12.png" alt="Từ bỏ quyền sở hữu"><figcaption><p>Từ bỏ quyền sở hữu: xác nhận xong không thể hoàn tác</p></figcaption></figure>
 
@@ -75,14 +75,14 @@ Nhấp 「Từ bỏ quyền sở hữu」cạnh địa chỉ quản trị viên,
 
 * Chuyển khoản hoặc thao tác thành công, số dư, tổng cung và trạng thái quản trị viên trên trang chi tiết token được cập nhật, cũng có thể đối chiếu giao dịch trên trình duyệt khối TON.
 * Mint thêm và từ bỏ quyền sở hữu mỗi thao tác thu 2 TON phí dịch vụ nền tảng; các thao tác khác chỉ thu Gas on-chain, cụ thể lấy theo trang xác nhận của ví.
-* Sau khi từ bỏ quyền sở hữu, quản trị viên hiển thị 「Đã từ bỏ quyền sở hữu」, sau đó không mint thêm, sửa thông tin hay lấy lại quyền được.
+* Sau khi từ bỏ quyền sở hữu, quản trị viên hiển thị “Đã từ bỏ quyền sở hữu”, sau đó không mint thêm, sửa thông tin hay lấy lại quyền được.
 * Chuyển khoản, đốt và từ bỏ quyền sở hữu đều không thể hoàn tác, hãy kiểm tra địa chỉ, số lượng và hợp đồng token trước khi ký.
 
 ## Câu hỏi thường gặp
 
 ### Q: Trang quản lý không thấy token tôi đã tạo?
 
-**A:** Trước tiên xem ví đang kết nối có phải ví đã tạo hoặc đang giữ token đó; cũng có thể dán địa chỉ hợp đồng chính của Jetton, nhấp 「Mở」để vào chi tiết.
+**A:** Trước tiên xem ví đang kết nối có phải ví đã tạo hoặc đang giữ token đó; cũng có thể dán địa chỉ hợp đồng chính của Jetton, nhấp “Mở”để vào chi tiết.
 
 ### Q: Mint thêm và từ bỏ quyền sở hữu tốn bao nhiêu?
 

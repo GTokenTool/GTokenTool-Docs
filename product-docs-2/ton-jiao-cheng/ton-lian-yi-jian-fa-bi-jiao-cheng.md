@@ -24,15 +24,15 @@ Trên trang TON của GTokenTool, điền tên, ký hiệu, độ chính xác, s
 
 ### 1. Kết nối ví
 
-Mở trang phát hành [https://ton.gtokentool.com/create](https://ton.gtokentool.com/create), nhấp 「Kết nối ví」ở góc phải trên.
+Mở trang phát hành [https://ton.gtokentool.com/create](https://ton.gtokentool.com/create), nhấp “Kết nối ví”ở góc phải trên.
 
 Trong cửa sổ hiện ra chọn **Wallets**, rồi chọn **Tonkeeper**, quay lại ví để xác nhận kết nối.
 
-<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Nhấp 「Kết nối ví」ở góc phải trên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Nhấp “Kết nối ví”ở góc phải trên</p></figcaption></figure>
 
 ### 2. Điền thông tin token
 
-**Logo:** nhấp 「Tải ảnh lên」để chọn ảnh trong máy (tối đa 1M), hoặc dán thẳng link ảnh vào ô nhập. Nên dùng PNG 256×256 nền trong suốt.
+**Logo:** nhấp “Tải ảnh lên”để chọn ảnh trong máy (tối đa 1M), hoặc dán thẳng link ảnh vào ô nhập. Nên dùng PNG 256×256 nền trong suốt.
 
 **Tên đầy đủ của token:** tên token, ví dụ `GToken ví dụ`, được phép có dấu cách, thường 1–3 từ.
 
@@ -48,9 +48,9 @@ Trong cửa sổ hiện ra chọn **Wallets**, rồi chọn **Tonkeeper**, quay 
 
 ### 3. Kiểm tra phí và triển khai
 
-Khối 「Chi tiết phí」ở cuối trang liệt kê phí dịch vụ nền tảng **5 TON**, Gas on-chain lấy theo số tiền hiển thị ở trang xác nhận của ví.
+Khối “Chi tiết phí”ở cuối trang liệt kê phí dịch vụ nền tảng **5 TON**, Gas on-chain lấy theo số tiền hiển thị ở trang xác nhận của ví.
 
-Chắc chắn thông tin đúng thì nhấp 「Triển khai」, xác nhận giao dịch trong Tonkeeper và thanh toán phí, chờ lên chuỗi. (Tiêu đề cửa sổ ví có thể hiển thị là Keeper, đó là cùng một ví; khi chưa kết nối ví, nút sẽ hiển thị 「Kết nối ví」, kết nối xong mới chuyển thành 「Triển khai」.)
+Chắc chắn thông tin đúng thì nhấp “Triển khai”, xác nhận giao dịch trong Tonkeeper và thanh toán phí, chờ lên chuỗi. (Tiêu đề cửa sổ ví có thể hiển thị là Keeper, đó là cùng một ví; khi chưa kết nối ví, nút sẽ hiển thị “Kết nối ví”, kết nối xong mới chuyển thành “Triển khai”.)
 
 <figure><img src="../.gitbook/assets/en-ton3-create-deploy.png" alt=""><figcaption><p>Xác nhận giao dịch trong ví</p></figcaption></figure>
 
@@ -58,8 +58,8 @@ Chắc chắn thông tin đúng thì nhấp 「Triển khai」, xác nhận giao
 
 Triển khai thành công sẽ tự chuyển sang trang chi tiết token, ở đó xem được địa chỉ hợp đồng, người giữ và thông tin token.
 
-* Cần mint thêm, sửa tên/ký hiệu/mô tả hay từ bỏ quyền quản trị thì thao tác ở 「Quản lý token」.
-* Token mới không tự xuất hiện trong danh sách tài sản của Tonkeeper, có thể bật hiển thị thủ công trong 「Cài đặt token」của ví.
+* Cần mint thêm, sửa tên/ký hiệu/mô tả hay từ bỏ quyền quản trị thì thao tác ở “Quản lý token”.
+* Token mới không tự xuất hiện trong danh sách tài sản của Tonkeeper, có thể bật hiển thị thủ công trong “Cài đặt token”của ví.
 
 ## Kết quả và lưu ý
 
@@ -75,7 +75,7 @@ Triển khai thành công sẽ tự chuyển sang trang chi tiết token, ở đ
 
 ### Q: Vì sao tôi không thấy token trong ví Tonkeeper?
 
-**A:** Trước tiên kiểm tra địa chỉ ví có đúng không – địa chỉ TON có nhiều dạng, phải chuyển sang đúng địa chỉ đã dùng để phát hành; sau đó xem trong 「Cài đặt token」của ví đã bật hiển thị token đó chưa.
+**A:** Trước tiên kiểm tra địa chỉ ví có đúng không – địa chỉ TON có nhiều dạng, phải chuyển sang đúng địa chỉ đã dùng để phát hành; sau đó xem trong “Cài đặt token”của ví đã bật hiển thị token đó chưa.
 
 ### Q: Ví phát hành cần chuẩn bị bao nhiêu TON?
 
@@ -87,7 +87,7 @@ Triển khai thành công sẽ tự chuyển sang trang chi tiết token, ở đ
 
 ### Q: Triển khai xong có sửa được thông tin token không?
 
-**A:** Được. Ví tạo là quản trị viên token, có thể sửa tên, ký hiệu, mô tả và Logo ở 「Quản lý token」, cũng mint thêm được; khi chắc chắn không sửa nữa có thể từ bỏ quyền quản trị (phí dịch vụ nền tảng 2 TON, Gas trả riêng, thao tác không thể đảo ngược).
+**A:** Được. Ví tạo là quản trị viên token, có thể sửa tên, ký hiệu, mô tả và Logo ở “Quản lý token”, cũng mint thêm được; khi chắc chắn không sửa nữa có thể từ bỏ quyền quản trị (phí dịch vụ nền tảng 2 TON, Gas trả riêng, thao tác không thể đảo ngược).
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

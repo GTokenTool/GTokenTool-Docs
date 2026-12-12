@@ -4,7 +4,7 @@ description: "Chọn Raydium CPMM trong trang tạo thanh khoản chung, không 
 
 # Hướng dẫn tạo thanh khoản Raydium CPMM (thêm pool)
 
-Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool 「**CPMM**」, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **CPMM**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: chi phí tạo pool on-chain cỡ **0.26–0.28 SOL** (chưa tính phí mạng), lấy theo trang. Raydium **CPMM** (tích hằng, pool chuẩn mới). Trang ghi rõ: khi tạo CPMM mới, Raydium chính thức thu cỡ **0.2 SOL** (gồm tài khoản on-chain và GAS, lấy theo trang).
+Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool “**CPMM**”, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **CPMM**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: chi phí tạo pool on-chain cỡ **0.26–0.28 SOL** (chưa tính phí mạng), lấy theo trang. Raydium **CPMM** (tích hằng, pool chuẩn mới). Trang ghi rõ: khi tạo CPMM mới, Raydium chính thức thu cỡ **0.2 SOL** (gồm tài khoản on-chain và GAS, lấy theo trang).
 
 ## Chuẩn bị
 
@@ -20,11 +20,11 @@ Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool t
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”để kết nối ví đang giữ token.
 
 <figure><img src="../../.gitbook/assets/en-solliq-createpool-cpmm.png" alt="CreatePool CPMM khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Raydium CPMM (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
-### 2. Chọn loại pool 「CPMM」
+### 2. Chọn loại pool “CPMM”
 
 Trong các lựa chọn loại pool ở đầu trang, chọn **CPMM**. Mỗi lựa chọn ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
 
@@ -58,7 +58,7 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 
 ### Q: Tạo pool thanh khoản tốn bao nhiêu phí?
 
-**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục 「Chuẩn bị」của trang này và ghi chú hiện hành trên trang.
+**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục “Chuẩn bị”của trang này và ghi chú hiện hành trên trang.
 
 ### Q: Có hỗ trợ Token-2022 không?
 

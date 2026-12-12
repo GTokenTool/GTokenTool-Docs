@@ -4,7 +4,7 @@ description: "Chọn Meteora DLMM trong trang tạo thanh khoản chung; phí n�
 
 # Hướng dẫn tạo thanh khoản Meteora DLMM
 
-Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool 「**DLMM stable pool**」, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **DLMM stable pool**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: khoảng **0.3 SOL** (khuyến nghị để dư 0.4 SOL). Meteora **DLMM** (thanh khoản rời rạc). Hỗ trợ cấu hình theo khoảng giá và mức phí, có thể chọn pool một token.
+Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn loại pool “**DLMM stable pool**”, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **DLMM stable pool**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: khoảng **0.3 SOL** (khuyến nghị để dư 0.4 SOL). Meteora **DLMM** (thanh khoản rời rạc). Hỗ trợ cấu hình theo khoảng giá và mức phí, có thể chọn pool một token.
 
 ## Chuẩn bị
 
@@ -20,11 +20,11 @@ Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool t
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”để kết nối ví đang giữ token.
 
 <figure><img src="../../.gitbook/assets/en-solliq-createpool-meteora-dlmm.png" alt="CreatePool DLMM khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · Meteora DLMM stable pool (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
-### 2. Chọn loại pool 「DLMM stable pool」
+### 2. Chọn loại pool “DLMM stable pool”
 
 Trong các lựa chọn loại pool ở đầu trang, chọn **DLMM stable pool**. Mỗi lựa chọn ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
 
@@ -58,7 +58,7 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 
 ### Q: Tạo pool thanh khoản tốn bao nhiêu phí?
 
-**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục 「Chuẩn bị」của trang này và ghi chú hiện hành trên trang.
+**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục “Chuẩn bị”của trang này và ghi chú hiện hành trên trang.
 
 ### Q: Có hỗ trợ Token-2022 không?
 

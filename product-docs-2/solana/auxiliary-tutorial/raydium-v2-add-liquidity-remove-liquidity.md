@@ -10,7 +10,7 @@ Bài này mô tả quy trình chung để thêm và rút pool trên **giao diệ
 
 1. Ví Solana như Phantom, để ở mạng mainnet.
 2. Token mục tiêu thường phải đã **từ bỏ quyền đóng băng** (nếu không, tạo pool trên giao diện chính thức có thể báo `freeze authority enabled`). Có thể thao tác ở [Quản lý token](https://sol.gtokentool.com/zh-CN/Token/management).
-3. Nếu đi theo đường V2 bản cũ của Raydium, thường cần có **OpenBook Market ID** trước. Trên GTokenTool, hãy ưu tiên dùng [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) và chọn **AMM V4** (quy trình tự tạo thị trường, không cần giữ riêng trang hướng dẫn 「tạo / tra market ID」nữa).
+3. Nếu đi theo đường V2 bản cũ của Raydium, thường cần có **OpenBook Market ID** trước. Trên GTokenTool, hãy ưu tiên dùng [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) và chọn **AMM V4** (quy trình tự tạo thị trường, không cần giữ riêng trang hướng dẫn “tạo / tra market ID”nữa).
 4. Chừa sẵn phí tạo pool chính thức, rent thị trường và phí mạng (con số thay đổi theo cấu hình Raydium/OpenBook, lấy theo hiển thị trên từng trang).
 
 ## Các bước thao tác
@@ -39,7 +39,7 @@ Mở [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://s
 
 ### Rút thanh khoản trên giao diện chính thức
 
-1. Vào 「Thanh khoản / Portfolio」của Raydium, tìm vị thế của bạn.
+1. Vào “Thanh khoản / Portfolio”của Raydium, tìm vị thế của bạn.
 
 <figure><img src="../../.gitbook/assets/en-solaux-raydium2-portfolio-positions.png" alt=""><figcaption></figcaption></figure>
 
@@ -54,7 +54,7 @@ Cũng có thể dùng [Rút thanh khoản](https://sol.gtokentool.com/zh-CN/liqu
 ## Kết quả và lưu ý
 
 * Giao diện chính thức thỉnh thoảng bị lag là chuyện thường; treo lâu không phản hồi thì làm mới trang, đổi node hoặc chuyển sang GTokenTool.
-* Trên Solana, cách 「khóa pool」phổ biến là [đốt LP](../liquidity-management/burn-liquidity.md) hoặc [tạo khóa](../lock/create-lock.md), chứ không phải kiểu nền tảng khóa tập trung.
+* Trên Solana, cách “khóa pool”phổ biến là [đốt LP](../liquidity-management/burn-liquidity.md) hoặc [tạo khóa](../lock/create-lock.md), chứ không phải kiểu nền tảng khóa tập trung.
 
 ## Câu hỏi thường gặp
 

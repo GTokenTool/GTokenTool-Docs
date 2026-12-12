@@ -4,7 +4,7 @@ description: "Đốt token trên Sui: hủy số token đang giữ ngay trên tr
 
 # Hướng dẫn đốt token trên chuỗi Sui
 
-Trang quản lý token Sui của GTokenTool có sẵn chức năng đốt: mở 「Quản lý token」, tìm hoặc chọn token rồi chuyển sang tab 「Đốt token」là hủy được phần token trong ví, không cần vào trang khác. Việc đốt làm giảm vĩnh viễn tổng cung, toàn bộ quá trình đều ghi lên chuỗi.
+Trang quản lý token Sui của GTokenTool có sẵn chức năng đốt: mở “Quản lý token”, tìm hoặc chọn token rồi chuyển sang tab “Đốt token”là hủy được phần token trong ví, không cần vào trang khác. Việc đốt làm giảm vĩnh viễn tổng cung, toàn bộ quá trình đều ghi lên chuỗi.
 
 Phí dịch vụ nền tảng là **1 SUI / lệnh**, Gas on-chain trả riêng.
 
@@ -24,25 +24,25 @@ Phí dịch vụ nền tảng là **1 SUI / lệnh**, Gas on-chain trả riêng.
 
 Quản lý token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”, nhấp “Kết nối ví”, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Tìm hoặc chọn token
 
-Nhập địa chỉ token vào 「Tìm token」rồi nhấp 「Tìm」, hoặc nhấp thẳng token muốn đốt trong 「Token của tôi」.
+Nhập địa chỉ token vào “Tìm token”rồi nhấp “Tìm”, hoặc nhấp thẳng token muốn đốt trong “Token của tôi”.
 
-<figure><img src="../.gitbook/assets/sui-manage-burn-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ 「Token của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-burn-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ “Token của tôi”</p></figcaption></figure>
 
-### 3. Chuyển sang 「Đốt token」và điền số lượng
+### 3. Chuyển sang “Đốt token”và điền số lượng
 
-Nhấp tab 「Đốt token」ở phía trên trang, nhập số token muốn hủy vào ô 「Số lượng」.
+Nhấp tab “Đốt token”ở phía trên trang, nhập số token muốn hủy vào ô “Số lượng”.
 
 <figure><img src="../.gitbook/assets/en-sui2-manage-burn.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
 
-### 4. Nhấp 「Đốt」và xác nhận trong ví
+### 4. Nhấp “Đốt”và xác nhận trong ví
 
-Kiểm tra số lượng rồi nhấp 「Đốt」, xác nhận giao dịch trong cửa sổ ví. Trang hiển thị phí 1 SUI.
+Kiểm tra số lượng rồi nhấp “Đốt”, xác nhận giao dịch trong cửa sổ ví. Trang hiển thị phí 1 SUI.
 
 ### 5. Xem kết quả
 
@@ -59,7 +59,7 @@ Giao dịch thành công, trang hiển thị mã giao dịch; nhấp vào mã đ
 
 ### Q: Chỗ đốt token nằm ở đâu?
 
-**A:** Mở 「Quản lý token」, tìm hoặc chọn token rồi nhấp tab 「Đốt token」ở phía trên trang là được.
+**A:** Mở “Quản lý token”, tìm hoặc chọn token rồi nhấp tab “Đốt token”ở phía trên trang là được.
 
 ### Q: Đốt token có hoàn tác được không?
 

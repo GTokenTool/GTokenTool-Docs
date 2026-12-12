@@ -41,12 +41,12 @@ Sau khi tạo, cả hai mốc thời gian đều sửa được trong bảng đi
 
 * **Coin người dùng trả (coin huy động)**: quyết định người dùng lấy gì để mua, có thể chọn BNB hoặc điền địa chỉ ERC-20 bất kỳ. Đây không phải token dự án mà người dùng nhận cuối cùng.
 * **Mua tối thiểu / Mua tối đa**: mức thấp nhất và cao nhất cho một địa chỉ. Để trống nghĩa là không giới hạn.
-* **Tỷ giá**: điền 「1 coin tham gia đổi được bao nhiêu token dự án」, ví dụ điền `10000` là 1 BNB = 10.000 token dự án. Tỷ giá không sửa được sau khi tạo.
+* **Tỷ giá**: điền “1 coin tham gia đổi được bao nhiêu token dự án”, ví dụ điền `10000` là 1 BNB = 10.000 token dự án. Tỷ giá không sửa được sau khi tạo.
 * **Địa chỉ nhận**: coin người dùng bỏ vào sẽ về thẳng địa chỉ này theo thời gian thực.
 
 ### 4. Cài thưởng giới thiệu (tùy chọn)
 
-Bật 「Thưởng giới thiệu」 là có thể đặt tối đa **8 cấp** bậc thang; mỗi cấp trả thưởng cho người mời ở đúng cấp đó theo phần trăm số tiền người dùng mua, mỗi cấp tối đa 100%.
+Bật “Thưởng giới thiệu” là có thể đặt tối đa **8 cấp** bậc thang; mỗi cấp trả thưởng cho người mời ở đúng cấp đó theo phần trăm số tiền người dùng mua, mỗi cấp tối đa 100%.
 
 Chọn một trong hai cách phát:
 
@@ -57,7 +57,7 @@ Chọn một trong hai cách phát:
 
 ### 5. Địa chỉ vanity (tùy chọn)
 
-Trong 「Địa chỉ vanity」 điền một đoạn hậu tố hex, nhấp `Bắt đầu quét`, trang sẽ tìm trong nền địa chỉ hợp đồng kết thúc bằng đoạn ký tự đó. Không quét vẫn tạo được, khi đó dùng địa chỉ sinh theo dấu thời gian.
+Trong “Địa chỉ vanity” điền một đoạn hậu tố hex, nhấp `Bắt đầu quét`, trang sẽ tìm trong nền địa chỉ hợp đồng kết thúc bằng đoạn ký tự đó. Không quét vẫn tạo được, khi đó dùng địa chỉ sinh theo dấu thời gian.
 
 ### 6. Chọn mẫu website dự án
 
@@ -75,7 +75,7 @@ Khi tạo có thể chọn một bộ mẫu website cho đợt IDO này; sau đ�
 
 ### 7. Kiểm tra phí và tạo
 
-Cuối trang hiển thị phí dịch vụ triển khai và 「phí nền tảng 2% trên số tiền huy động」. Kiểm tra tham số rồi nhấp `Xác nhận tạo IDO`, trả phí triển khai và Gas trong ví.
+Cuối trang hiển thị phí dịch vụ triển khai và “phí nền tảng 2% trên số tiền huy động”. Kiểm tra tham số rồi nhấp `Xác nhận tạo IDO`, trả phí triển khai và Gas trong ví.
 
 Tạo thành công, trang cấp cho đợt IDO một tên miền tạm, mở trực tiếp được để xem website dự án.
 
@@ -104,7 +104,7 @@ Vào [IDO của tôi](https://www.gtokentool.com/idov2/list?chainId=56), chọn 
 
 ### Q: Khi nào người dùng nhận được token dự án?
 
-**A:** Phải liên kết token dự án và nạp trước vào quỹ thưởng trong bảng điều khiển, rồi phát theo cài đặt 「có nhận ngay hay không」. Chưa liên kết hoặc quỹ thưởng không đủ thì người dùng không nhận được.
+**A:** Phải liên kết token dự án và nạp trước vào quỹ thưởng trong bảng điều khiển, rồi phát theo cài đặt “có nhận ngay hay không”. Chưa liên kết hoặc quỹ thưởng không đủ thì người dùng không nhận được.
 
 ### Q: Thưởng giới thiệu tối đa mấy cấp? Phát bằng gì?
 

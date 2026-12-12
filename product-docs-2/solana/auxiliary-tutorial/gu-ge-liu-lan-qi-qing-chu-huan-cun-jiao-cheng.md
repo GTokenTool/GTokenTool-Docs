@@ -10,7 +10,7 @@ Khi trang trắng, giao diện cũ hoặc kết nối ví lỗi, trước tiên 
 
 1. Dùng Google Chrome (Edge làm tương tự).
 2. Xác định tên miền cần xóa (ví dụ `sol.gtokentool.com`).
-3. Trước khi xóa, sao lưu nội dung biểu mẫu chưa lưu nếu có; dữ liệu của tiện ích ví thường không bị ảnh hưởng khi xóa 「dữ liệu một trang」, nhưng hãy xác nhận ví đã được sao lưu.
+3. Trước khi xóa, sao lưu nội dung biểu mẫu chưa lưu nếu có; dữ liệu của tiện ích ví thường không bị ảnh hưởng khi xóa “dữ liệu một trang”, nhưng hãy xác nhận ví đã được sao lưu.
 
 ## Các bước thao tác
 
@@ -22,13 +22,13 @@ Menu Chrome → **Cài đặt** → **Quyền riêng tư và bảo mật**.
 
 ### 2. Vào cài đặt trang web / Cookie
 
-Mở **Cài đặt trang web** (hoặc 「Cookie và dữ liệu trang web」).
+Mở **Cài đặt trang web** (hoặc “Cookie và dữ liệu trang web”).
 
 <figure><img src="../../.gitbook/assets/en-solaux-chrome-settings-sidebar.png" alt="" width="218"><figcaption></figcaption></figure>
 
 ### 3. Xem quyền và dữ liệu của từng trang
 
-Vào danh sách 「Xem quyền và dữ liệu các trang lưu trên thiết bị của bạn」.
+Vào danh sách “Xem quyền và dữ liệu các trang lưu trên thiết bị của bạn”.
 
 <figure><img src="../../.gitbook/assets/en-solaux-chrome-privacy-and-security.png" alt=""><figcaption></figcaption></figure>
 
@@ -47,7 +47,7 @@ Mở lại GTokenTool, dùng `Ctrl+Shift+R` (macOS: `Cmd+Shift+R`) để làm m�
 ## Kết quả và lưu ý
 
 * Cũng có thể nhấp biểu tượng ổ khóa trên thanh địa chỉ → cài đặt trang → xóa dữ liệu; đường đi hơi khác tùy phiên bản Chrome.
-* Nếu lỗi nằm ở tiện ích ví, vào `chrome://extensions` kiểm tra Phantom đã bật và là tiện ích chính thức; khi cần chỉ đặt lại quyền cho site đó, đừng tùy tiện 「đặt lại ví」.
+* Nếu lỗi nằm ở tiện ích ví, vào `chrome://extensions` kiểm tra Phantom đã bật và là tiện ích chính thức; khi cần chỉ đặt lại quyền cho site đó, đừng tùy tiện “đặt lại ví”.
 
 ## Câu hỏi thường gặp
 

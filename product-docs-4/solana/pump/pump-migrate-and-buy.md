@@ -1,5 +1,4 @@
 ---
-icon: chart-line
 ---
 
 # Pump Migrate & Buy

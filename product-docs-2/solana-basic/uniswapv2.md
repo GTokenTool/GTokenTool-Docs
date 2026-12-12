@@ -19,7 +19,7 @@ Uniswap V2 dùng mô hình AMM: nạp hai token theo tỷ lệ vào pool, nhận
 
 Mở: [https://app.uniswap.org/pool](https://app.uniswap.org/pool)
 
-Nhấp 「Pool」rồi kết nối ví.
+Nhấp “Pool”rồi kết nối ví.
 
 <figure><img src="../.gitbook/assets/en-solb-uniswap-pools-page.png" alt=""><figcaption><p>Mở trang pool</p></figcaption></figure>
 
@@ -31,7 +31,7 @@ Nhấp 「Pool」rồi kết nối ví.
 
 ### 3. Tạo pool hoặc thêm thanh khoản V2
 
-Mở trang V2 sẽ thấy thanh khoản đã thêm; chưa có thì hiển thị 「Không tìm thấy thanh khoản」.
+Mở trang V2 sẽ thấy thanh khoản đã thêm; chưa có thì hiển thị “Không tìm thấy thanh khoản”.
 
 <figure><img src="../.gitbook/assets/en-solb-uniswap-v2-add.png" alt=""><figcaption><p>Tạo cặp hoặc thêm thanh khoản V2</p></figcaption></figure>
 
@@ -51,7 +51,7 @@ Nhập số lượng hai bên. Tỷ lệ quyết định giá khởi điểm.
 
 ### 5. Approve và xác nhận
 
-Nhấp 「Approve」và xác nhận approve trong ví; rồi nhấp 「Supply」và xác nhận thêm pool trong ví. Xong cả hai bước, token LP sẽ vào ví bạn.
+Nhấp “Approve”và xác nhận approve trong ví; rồi nhấp “Supply”và xác nhận thêm pool trong ví. Xong cả hai bước, token LP sẽ vào ví bạn.
 
 ## Kết quả và lưu ý
 

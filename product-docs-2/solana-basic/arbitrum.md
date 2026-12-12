@@ -23,7 +23,7 @@ Mở [trang swap Uniswap](https://app.uniswap.org/swap?chain=arbitrum), chuyển
 
 ### 2. Tạo vị thế mới
 
-Nhấp 「New Position」, chọn hai token muốn cung cấp thanh khoản.
+Nhấp “New Position”, chọn hai token muốn cung cấp thanh khoản.
 
 <figure><img src="../.gitbook/assets/en-solb-arbitrum-create-pair.png" alt=""><figcaption><p>Tạo vị thế mới</p></figcaption></figure>
 

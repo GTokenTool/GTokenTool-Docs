@@ -38,11 +38,11 @@ Khi thu gom TON, phí dịch vụ nền tảng và Gas mạng được trừ t�
 
 ### 3. Nhập ví nguồn
 
-Trong 「Nhập ví nguồn」dán cụm từ khôi phục hoặc private key, mỗi dòng một cái. Khóa chỉ được giữ trong bộ nhớ của trang hiện tại để ký tại máy, không tải lên, không ghi ra đĩa, không gửi tới bất kỳ máy chủ nào.
+Trong “Nhập ví nguồn”dán cụm từ khôi phục hoặc private key, mỗi dòng một cái. Khóa chỉ được giữ trong bộ nhớ của trang hiện tại để ký tại máy, không tải lên, không ghi ra đĩa, không gửi tới bất kỳ máy chủ nào.
 
-Nhập xong trang hiển thị 「Đã nhận diện N ví」và 「Chạy được N ví」, đồng thời liệt kê từng địa chỉ, phiên bản ví và số dư. Ảnh chụp chỉ ghi kết quả nhận diện và danh sách ví, không hiển thị cụm từ khôi phục.
+Nhập xong trang hiển thị “Đã nhận diện N ví”và “Chạy được N ví”, đồng thời liệt kê từng địa chỉ, phiên bản ví và số dư. Ảnh chụp chỉ ghi kết quả nhận diện và danh sách ví, không hiển thị cụm từ khôi phục.
 
-Ví mới tạo có thể hiển thị 「Chưa kích hoạt」: lần thu gom đầu sẽ tự triển khai và kích hoạt ví, trong ví cần đủ TON cho lần triển khai đầu và Gas, trang sẽ báo số dư tối thiểu.
+Ví mới tạo có thể hiển thị “Chưa kích hoạt”: lần thu gom đầu sẽ tự triển khai và kích hoạt ví, trong ví cần đủ TON cho lần triển khai đầu và Gas, trang sẽ báo số dư tối thiểu.
 
 <figure><img src="../.gitbook/assets/en-ton2-batch-collect-wallets.png" alt="Nhập ví nguồn"><figcaption><p>Khung đỏ: số ví đã nhận diện/chạy được; bên dưới là danh sách ví</p></figcaption></figure>
 
@@ -52,16 +52,16 @@ Ví mới tạo có thể hiển thị 「Chưa kích hoạt」: lần thu gom �
 * **Dự phòng phí mạng**: khoảng 0.001 TON/ví;
 * Chỉ ví thu gom thành công mới bị thu phí dịch vụ; địa chỉ bất thường không bị trừ tiền.
 
-Xác nhận địa chỉ đích, số ví chạy được và tổng phí đều đúng rồi nhấp 「Bắt đầu thu gom」. Công cụ ký và gửi lần lượt từng ví, xong sẽ hiển thị kết quả từng ví.
+Xác nhận địa chỉ đích, số ví chạy được và tổng phí đều đúng rồi nhấp “Bắt đầu thu gom”. Công cụ ký và gửi lần lượt từng ví, xong sẽ hiển thị kết quả từng ví.
 
-<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Bắt đầu thu gom"><figcaption><p>Khung đỏ: kiểm tra phí phía trên rồi nhấp 「Bắt đầu thu gom」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-batch-collect-ready.png" alt="Bắt đầu thu gom"><figcaption><p>Khung đỏ: kiểm tra phí phía trên rồi nhấp “Bắt đầu thu gom”</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
 * Trang báo thành công và số dư địa chỉ đích tăng lên nghĩa là ví đó đã thu gom xong.
 * Mỗi trang xử lý tối đa 200 ví; vượt quá hãy chia nhiều lần.
 * Mỗi ví thu gom thành công thu 0.02 TON phí dịch vụ, Gas mạng tính riêng; ví thất bại không thu phí dịch vụ.
-* Thu gom toàn bộ TON thì số dư ví nguồn về 0; muốn giữ lại một ít Gas thì điền số lượng cố định vào 「Mỗi ví chuyển bao nhiêu」.
+* Thu gom toàn bộ TON thì số dư ví nguồn về 0; muốn giữ lại một ít Gas thì điền số lượng cố định vào “Mỗi ví chuyển bao nhiêu”.
 * Private key chỉ dùng tại máy, nhưng vẫn nên thao tác bằng ví tạm chuyên dụng và chạy thử trên vài ví trước.
 
 ## Câu hỏi thường gặp
@@ -80,7 +80,7 @@ Xác nhận địa chỉ đích, số ví chạy được và tổng phí đều
 
 ### Q: Có giữ lại một ít số dư trong ví nguồn được không?
 
-**A:** Được. Điền số cố định vào 「Mỗi ví chuyển bao nhiêu」, công cụ chỉ chuyển đúng số đó, số dư còn lại giữ trong ví nguồn.
+**A:** Được. Điền số cố định vào “Mỗi ví chuyển bao nhiêu”, công cụ chỉ chuyển đúng số đó, số dư còn lại giữ trong ví nguồn.
 
 ### Q: Thu gom Jetton có chuyển theo TON không?
 

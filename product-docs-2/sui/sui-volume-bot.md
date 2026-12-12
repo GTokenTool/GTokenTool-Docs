@@ -26,9 +26,9 @@ Phí dịch vụ nền tảng là **0.02 SUI** mỗi giao dịch on-chain, Gas o
 
 Bot vốn hóa: [https://sui.gtokentool.com/zh-CN/market](https://sui.gtokentool.com/zh-CN/market)
 
-Vào trang, kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
+Vào trang, kiểm tra ở góc phải trên xem mạng đang là “Mainnet”, nhấp “Kết nối ví”, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Chọn cặp token
 
@@ -62,17 +62,17 @@ Giải thích tham số thực thi:
 
 ### 4. Nhập ví cho bot
 
-Nhấp tab 「Ví bot」ở bên phải (hoặc 「Quản lý ví」), rồi nhấp 「Nhập ví」:
+Nhấp tab “Ví bot”ở bên phải (hoặc “Quản lý ví”), rồi nhấp “Nhập ví”:
 
 * Nhập private key của ví có sẵn, hoặc tạo hàng loạt ví mới;
-* Nhập xong có thể 「Làm mới ví」để cập nhật số dư, 「Xóa tất cả」để dọn sạch;
+* Nhập xong có thể “Làm mới ví”để cập nhật số dư, “Xóa tất cả”để dọn sạch;
 * Chỉ những ví được tích mới tham gia giao dịch.
 
 <figure><img src="../.gitbook/assets/en-sui3-volume-bot-wallets.png" alt="Ví bot"><figcaption><p>Ví bot: nhập ví và tích chọn ví tham gia giao dịch</p></figcaption></figure>
 
 ### 5. Bắt đầu chạy
 
-Quay lại tab 「Bot vốn hóa」, tích chọn ví rồi nhấp 「Bắt đầu」, nhật ký chạy hiển thị theo thời gian thực; cần dừng thì nhấp 「Dừng」. Mỗi lần chạy lưu lại một bản ghi.
+Quay lại tab “Bot vốn hóa”, tích chọn ví rồi nhấp “Bắt đầu”, nhật ký chạy hiển thị theo thời gian thực; cần dừng thì nhấp “Dừng”. Mỗi lần chạy lưu lại một bản ghi.
 
 <figure><img src="../.gitbook/assets/en-sui3-volume-run-log.png" alt="Nhật ký chạy"><figcaption><p>Nhật ký chạy: bắt đầu / dừng, log và giá hiện tại</p></figcaption></figure>
 

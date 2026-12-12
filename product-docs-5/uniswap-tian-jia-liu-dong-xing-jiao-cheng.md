@@ -39,7 +39,7 @@ Digite as quantidades dos dois tokens conforme a página; o sistema calcula o ou
 
 ### 5. Revise e crie
 
-Clique em 「Revisar」; se estiver tudo certo, clique em 「Criar」e confirme a transação na carteira.
+Clique em “Revisar”; se estiver tudo certo, clique em “Criar”e confirme a transação na carteira.
 
 <figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Informar as quantidades</p></figcaption></figure>
 
@@ -75,7 +75,7 @@ Clique em 「Revisar」; se estiver tudo certo, clique em 「Criar」e confirme 
 
 **R:** Sim, pagando gas. Ao sair, você resgata os dois tokens na proporção atual (incluindo eventuais taxas acumuladas).
 
-### P: Por que um token do par aparece como 「-」?
+### P: Por que um token do par aparece como “-”?
 
 **R:** Pode ser um token novo ou com pouca liquidez. Tenha cautela: pools assim podem ter risco muito alto.
 

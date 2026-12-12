@@ -25,33 +25,33 @@ Vào `https://www.gtokentool.com/FourSell?chainId=56`, xác nhận mạng ở g�
 
 ### 2. Điền địa chỉ token, chọn SWAP(V3)
 
-Điền địa chỉ hợp đồng token, xác nhận tên, ký hiệu và độ chính xác; trong 「Chọn DEX」nhấp **SWAP(V3)**.
+Điền địa chỉ hợp đồng token, xác nhận tên, ký hiệu và độ chính xác; trong “Chọn DEX”nhấp **SWAP(V3)**.
 
 <figure><img src="../.gitbook/assets/en-bz-v3-sell-01.png" alt=""><figcaption><p>Chọn SWAP(V3), chọn coin bể gốc và Fee Tier</p></figcaption></figure>
 
 ### 3. Chọn coin bể gốc
 
-「Chọn coin bể gốc」mặc định WBNB, cũng có thể chọn coin thường dùng trong danh sách hoặc dán địa chỉ coin bể gốc.
+“Chọn coin bể gốc”mặc định WBNB, cũng có thể chọn coin thường dùng trong danh sách hoặc dán địa chỉ coin bể gốc.
 
 Coin bể gốc phải trùng pool V3 thực tế của token; chọn sai trang sẽ báo không đọc được báo giá.
 
 ### 4. Chọn Fee Tier
 
-Trong 「Fee Tier」chọn mức phí của pool: **0.01% / 0.05% / 0.25% / 1%**.
+Trong “Fee Tier”chọn mức phí của pool: **0.01% / 0.05% / 0.25% / 1%**.
 
-Cùng một cặp token có thể có pool ở nhiều mức phí, nhưng thanh khoản thường tập trung ở một mức. Chọn sai mức sẽ không đọc được báo giá; thấy 「Đã tìm thấy pool của token này trên SWAP(V3)」thì route dùng được.
+Cùng một cặp token có thể có pool ở nhiều mức phí, nhưng thanh khoản thường tập trung ở một mức. Chọn sai mức sẽ không đọc được báo giá; thấy “Đã tìm thấy pool của token này trên SWAP(V3)”thì route dùng được.
 
 Không chắc mức phí thì vào trang token trên PancakeSwap xem mức phí của pool.
 
 ### 5. Đặt trượt giá
 
-「Cài đặt trượt giá」mặc định 10%, chiết khấu báo giá số lượng bán thực tế từng ví làm mức khớp tối thiểu. Pool thanh khoản tập trung V3 biến động giá có thể nhanh hơn; pool mỏng nên nới hợp lý, nhưng đừng đẩy trượt giá quá cao chỉ để khớp.
+“Cài đặt trượt giá”mặc định 10%, chiết khấu báo giá số lượng bán thực tế từng ví làm mức khớp tối thiểu. Pool thanh khoản tập trung V3 biến động giá có thể nhanh hơn; pool mỏng nên nới hợp lý, nhưng đừng đẩy trượt giá quá cao chỉ để khớp.
 
 ### 6. Nhập hoặc tạo ví
 
-Nhấp 「Tạo ví」hoặc 「Nhập ví」:
+Nhấp “Tạo ví”hoặc “Nhập ví”:
 
-* **Tạo ví**: điền số lượng rồi nhấp 「Tạo」, ví mã hóa lưu trên máy, tạo xong xuất khóa riêng sao lưu ngay;
+* **Tạo ví**: điền số lượng rồi nhấp “Tạo”, ví mã hóa lưu trên máy, tạo xong xuất khóa riêng sao lưu ngay;
 * **Nhập ví**: mỗi dòng một khóa riêng.
 
 Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
@@ -60,15 +60,15 @@ Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
 
 ### 7. Điền số lượng bán từng dòng
 
-Ở cột 「Số lượng bán (ký hiệu)」điền cho từng ví; số lượng giống nhau dùng 「Áp dụng cho tất cả」, muốn bán hết nhấp 「Tối đa」dòng đó. Mỗi dòng đều phải điền.
+Ở cột “Số lượng bán (ký hiệu)”điền cho từng ví; số lượng giống nhau dùng “Áp dụng cho tất cả”, muốn bán hết nhấp “Tối đa”dòng đó. Mỗi dòng đều phải điền.
 
 <figure><img src="../.gitbook/assets/en-bz-v3-sell-03.png" alt=""><figcaption><p>Ba ví điền số lượng bán riêng, phí dịch vụ tổng theo bậc</p></figcaption></figure>
 
-### 8. Nhấp 「Bán một cú nhấp」
+### 8. Nhấp “Bán một cú nhấp”
 
 Trang lần lượt **lấy báo giá → lấy nonce → mô phỏng cả bó → ký cục bộ → gửi bundle → chờ đóng gói**. Mô phỏng không qua sẽ dừng trước khi ký, không mất tiền.
 
-Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán từng ví và phí dịch vụ ví thứ 1 trả.
+Thành công thì “Trạng thái”hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán từng ví và phí dịch vụ ví thứ 1 trả.
 
 <figure><img src="../.gitbook/assets/en-bz-v3-sell-04.png" alt=""><figcaption><p>Bán thành công: approve, bán và phí dịch vụ đã lên chuỗi cùng bó</p></figcaption></figure>
 
@@ -84,7 +84,7 @@ Thành công thì 「Trạng thái」hiển thị **Đã lên chuỗi**, bên d�
 
 ### Q: Xác định Fee Tier thế nào?
 
-**A:** Vào PancakeSwap mở trang pool của token, xem mức phí (0.01%, 0.05%, 0.25% hoặc 1%) và chọn cùng mức trên trang. Chọn sai thường biểu hiện 「không đọc được báo giá」.
+**A:** Vào PancakeSwap mở trang pool của token, xem mức phí (0.01%, 0.05%, 0.25% hoặc 1%) và chọn cùng mức trên trang. Chọn sai thường biểu hiện “không đọc được báo giá”.
 
 ### Q: Chọn V3 hay V2?
 

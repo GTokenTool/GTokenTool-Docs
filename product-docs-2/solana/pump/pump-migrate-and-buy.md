@@ -4,7 +4,7 @@ description: Mua trước trên bonding curve của pump.fun, rồi di chuyển 
 
 # Di chuyển và mua Pump
 
-「Pump di chuyển và mua」mua trước trên bonding curve đã hoàn tất của pump.fun, rồi kích hoạt di chuyển sang PumpSwap và tiếp tục mua từ pool mới trong cùng một Jito Bundle. Bonding curve và pool sau di chuyển dùng hai bảng ví riêng. Khung cảnh báo màu vàng ghi rõ giới hạn địa chỉ và bên trả phí. Khi chưa kết nối, thao tác chính là **Connect**, chưa xuất hiện nút 「Kết quả mô phỏng giao dịch」 hay 「Mua theo bó」(hai cụm này chỉ có trong khung vàng và hướng dẫn). Phí cuối trang **0.005 SOL** (đơn giá); hướng dẫn ghi phí dịch vụ tính theo tổng số ví, do ví sau di chuyển đầu tiên trả một lần. Biểu mẫu trống không có ô chọn DEX / PumpFun.
+“Pump di chuyển và mua”mua trước trên bonding curve đã hoàn tất của pump.fun, rồi kích hoạt di chuyển sang PumpSwap và tiếp tục mua từ pool mới trong cùng một Jito Bundle. Bonding curve và pool sau di chuyển dùng hai bảng ví riêng. Khung cảnh báo màu vàng ghi rõ giới hạn địa chỉ và bên trả phí. Khi chưa kết nối, thao tác chính là **Connect**, chưa xuất hiện nút “Kết quả mô phỏng giao dịch” hay “Mua theo bó”(hai cụm này chỉ có trong khung vàng và hướng dẫn). Phí cuối trang **0.005 SOL** (đơn giá); hướng dẫn ghi phí dịch vụ tính theo tổng số ví, do ví sau di chuyển đầu tiên trả một lần. Biểu mẫu trống không có ô chọn DEX / PumpFun.
 
 ## Chuẩn bị
 
@@ -22,25 +22,25 @@ description: Mua trước trên bonding curve của pump.fun, rồi di chuyển 
 
 Mở: [https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy](https://sol.gtokentool.com/zh-CN/pump/pumpMigrationAndBuy)
 
-Tiêu đề trang là 「Pump di chuyển và mua」. Khi chưa kết nối sẽ thấy **Connect**.
+Tiêu đề trang là “Pump di chuyển và mua”. Khi chưa kết nối sẽ thấy **Connect**.
 
 <figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/q6ESS53AShMsxehPNxs6/pump-migrate-01-full.png" alt="Toàn trang di chuyển và mua khi chưa kết nối"><figcaption><p>Toàn trang khi chưa kết nối: token cần mua, ví bonding curve / sau di chuyển, tip tăng tốc và khung cảnh báo vàng; thao tác chính là Connect</p></figcaption></figure>
 
 ### 2. Nhập token cần mua
 
-Trong 「01 Token cần mua」, điền địa chỉ token. Biểu mẫu trống của trang không có ô chọn DEX / PumpFun (công cụ chỉ dành cho Pump).
+Trong “01 Token cần mua”, điền địa chỉ token. Biểu mẫu trống của trang không có ô chọn DEX / PumpFun (công cụ chỉ dành cho Pump).
 
 <figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/SOC15a3nKVHsGhVXB84q/pump-migrate-02-token-dex.png" alt="Ô token cần mua đang trống"><figcaption><p>Điền token cần di chuyển và mua; không có ô chọn DEX</p></figcaption></figure>
 
 ### 3. Cấu hình ví mua trên bonding curve
 
-Trong 「02 Thiết lập ví mua trên bonding curve」, nhấp 「Nhập ví」và điền số lượng mua. Trạng thái trống: chưa nhập ví nào, nhấp 「Nhập ví」để thêm. Cũng có thể dùng làm mới, xóa tất cả, chuyển khoản, thu gom.
+Trong “02 Thiết lập ví mua trên bonding curve”, nhấp “Nhập ví”và điền số lượng mua. Trạng thái trống: chưa nhập ví nào, nhấp “Nhập ví”để thêm. Cũng có thể dùng làm mới, xóa tất cả, chuyển khoản, thu gom.
 
 <figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/KK5qDgU7d32iCCQTSHF6/pump-migrate-03-inner-empty.png" alt="Bảng ví mua trên bonding curve đang trống"><figcaption><p>Khi danh sách ví bonding curve trống, nhập ví và điền số lượng mua; giới hạn xem ở khung vàng</p></figcaption></figure>
 
 ### 4. Cấu hình ví mua sau di chuyển
 
-Trong 「03 Thiết lập ví mua sau di chuyển」, cũng nhập ví và điền số lượng mua. Ví sau di chuyển đầu tiên sẽ trả phí dịch vụ, tip Jito và ký kích hoạt di chuyển.
+Trong “03 Thiết lập ví mua sau di chuyển”, cũng nhập ví và điền số lượng mua. Ví sau di chuyển đầu tiên sẽ trả phí dịch vụ, tip Jito và ký kích hoạt di chuyển.
 
 {% hint style="warning" %}
 Hãy đảm bảo ví sau di chuyển đầu tiên đủ SOL. Private key chỉ nhập ở trang chính thức, đừng gửi cho người khác.
@@ -50,13 +50,13 @@ Hãy đảm bảo ví sau di chuyển đầu tiên đủ SOL. Private key chỉ 
 
 ### 5. Đọc khung cảnh báo và đặt tip
 
-Trong 「04 Tip tăng tốc」, chọn mức. Hãy đọc hết khung cảnh báo vàng (ý chính nguyên văn): lệnh mua trên bonding curve, di chuyển và lệnh mua sau di chuyển được ký vào cùng một Jito Bundle, chạy theo đúng thứ tự đó, cả bó cùng lên chuỗi hoặc cùng thất bại; bonding curve tối đa 12 ví; ví sau di chuyển là 6/4/2 tùy số ví bonding curve; tip Jito và phí dịch vụ 0.005 SOL/ví do ví sau di chuyển đầu tiên trả; 「Kết quả mô phỏng giao dịch」chỉ mô phỏng cả bó, không phát giao dịch ra mạng.
+Trong “04 Tip tăng tốc”, chọn mức. Hãy đọc hết khung cảnh báo vàng (ý chính nguyên văn): lệnh mua trên bonding curve, di chuyển và lệnh mua sau di chuyển được ký vào cùng một Jito Bundle, chạy theo đúng thứ tự đó, cả bó cùng lên chuỗi hoặc cùng thất bại; bonding curve tối đa 12 ví; ví sau di chuyển là 6/4/2 tùy số ví bonding curve; tip Jito và phí dịch vụ 0.005 SOL/ví do ví sau di chuyển đầu tiên trả; “Kết quả mô phỏng giao dịch”chỉ mô phỏng cả bó, không phát giao dịch ra mạng.
 
 <figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/x2DxS1SRfSJoWYHV1CYT/pump-migrate-05-tip.png" alt="Tip tăng tốc và khung cảnh báo vàng"><figcaption><p>Các mức tip ưu tiên cùng khung vàng ghi giới hạn địa chỉ và bên trả phí</p></figcaption></figure>
 
 ### 6. Kết nối rồi mô phỏng và mua theo bó
 
-Khi chưa kết nối, thao tác chính của biểu mẫu là **Connect** chưa bấm, không hiển thị 「Kết quả mô phỏng giao dịch」hay 「Mua theo bó」. Mục 「Làm thế nào」trong hướng dẫn ghi: trước tiên bấm 「Kết quả mô phỏng giao dịch」để mô phỏng cả bó trên mainnet (không phát giao dịch), xác nhận ổn rồi mới bấm 「Mua theo bó」. Kết nối ví xong, hãy thao tác theo đúng nút xuất hiện trên màn hình và xác nhận trong ví. Phí cuối trang hiển thị **0.005 SOL** (đơn giá).
+Khi chưa kết nối, thao tác chính của biểu mẫu là **Connect** chưa bấm, không hiển thị “Kết quả mô phỏng giao dịch”hay “Mua theo bó”. Mục “Làm thế nào”trong hướng dẫn ghi: trước tiên bấm “Kết quả mô phỏng giao dịch”để mô phỏng cả bó trên mainnet (không phát giao dịch), xác nhận ổn rồi mới bấm “Mua theo bó”. Kết nối ví xong, hãy thao tác theo đúng nút xuất hiện trên màn hình và xác nhận trong ví. Phí cuối trang hiển thị **0.005 SOL** (đơn giá).
 
 <figure><img src="https://content.gitbook.com/content/aUD1j15UCzdjC6ftyzSr/blobs/WUJEkgLq9MaV8PWBqzL9/pump-migrate-06-actions.png" alt="Connect và phí khi chưa kết nối"><figcaption><p>Chưa kết nối chỉ thấy Connect và phí 0.005 SOL; nút mô phỏng / mua theo bó thao tác theo hiển thị sau khi kết nối</p></figcaption></figure>
 
@@ -64,7 +64,7 @@ Khi chưa kết nối, thao tác chính của biểu mẫu là **Connect** chưa
 
 * Mua trên bonding curve → di chuyển → mua sau di chuyển nằm trong cùng một Bundle, tất cả cùng thành công hoặc cùng thất bại.
 * Giới hạn địa chỉ và bên trả phí lấy theo khung vàng; Fee ở cuối trang là đơn giá, tổng tiền ước tính theo công thức trong hướng dẫn.
-* Khi chưa kết nối sẽ không có nút 「Kết quả mô phỏng giao dịch」hay 「Mua theo bó」.
+* Khi chưa kết nối sẽ không có nút “Kết quả mô phỏng giao dịch”hay “Mua theo bó”.
 * Bài này không đăng ảnh kết quả đã ký hay đã gửi.
 
 ## Câu hỏi thường gặp
@@ -77,7 +77,7 @@ Khi chưa kết nối, thao tác chính của biểu mẫu là **Connect** chưa
 
 **A:** Khung vàng: tip Jito và phí dịch vụ 0.005 SOL/ví do ví sau di chuyển đầu tiên trả. Hướng dẫn: 0.005 SOL × tổng số ví (bonding curve + sau di chuyển, VIP 0.001), trả một lần trong giao dịch di chuyển; Fee ở cuối trang là đơn giá.
 
-### Q: Vì sao không thấy 「Kết quả mô phỏng giao dịch」?
+### Q: Vì sao không thấy “Kết quả mô phỏng giao dịch”?
 
 **A:** Chưa kết nối ví thì biểu mẫu chỉ hiện Connect. Phần mô phỏng và mua theo bó chỉ có trong khung vàng/hướng dẫn; kết nối xong hãy thao tác theo đúng nút trên trang.
 

@@ -24,9 +24,9 @@ Phí dịch vụ nền tảng là **1 SUI / lệnh**, phí tạo pool của Cetu
 
 Tạo thanh khoản: [https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool](https://sui.gtokentool.com/zh-CN/LiquidityManagement/createPool)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”, nhấp “Kết nối ví”, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Chọn đồng cơ sở và đồng định giá
 
@@ -37,7 +37,7 @@ Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「K
 
 ### 3. Đặt giá khởi điểm
 
-「Giá mở bán」là số đồng định giá tương ứng với 1 đồng cơ sở, ví dụ điền `0.001` nghĩa là 1 đồng cơ sở được định giá 0.001 đồng định giá.
+“Giá mở bán”là số đồng định giá tương ứng với 1 đồng cơ sở, ví dụ điền `0.001` nghĩa là 1 đồng cơ sở được định giá 0.001 đồng định giá.
 
 <figure><img src="../.gitbook/assets/en-sui3-cetus-stable-price.png" alt="Đặt giá khởi điểm"><figcaption><p>Giá mở bán: số đồng định giá cho 1 đồng cơ sở</p></figcaption></figure>
 
@@ -47,9 +47,9 @@ Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「K
 
 <figure><img src="../.gitbook/assets/en-sui3-cetus-stable-amounts.png" alt="Điền số lượng thêm vào pool"><figcaption><p>Số lượng thêm vào pool: điền đồng định giá, đồng cơ sở tự tính</p></figcaption></figure>
 
-### 5. Nhấp 「Tạo」và ký
+### 5. Nhấp “Tạo”và ký
 
-Kiểm tra cặp token, giá khởi điểm, số lượng và 「Phí 1 SUI」hiển thị trên trang, nhấp nút tạo, xác nhận giao dịch trong ví và thanh toán phí tạo pool.
+Kiểm tra cặp token, giá khởi điểm, số lượng và “Phí 1 SUI”hiển thị trên trang, nhấp nút tạo, xác nhận giao dịch trong ví và thanh toán phí tạo pool.
 
 <figure><img src="../.gitbook/assets/en-sui3-cetus-stable-create.png" alt="Tạo và phí"><figcaption><p>Kiểm tra phí 1 SUI, nhấp nút và ký trong ví</p></figcaption></figure>
 

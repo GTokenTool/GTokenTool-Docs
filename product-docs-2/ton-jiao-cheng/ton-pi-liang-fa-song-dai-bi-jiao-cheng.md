@@ -14,7 +14,7 @@ Dùng công cụ gửi hàng loạt để gửi TON gốc hoặc token Jetton ch
 
 1. Ví Tonkeeper ([Hướng dẫn cài ví Tonkeeper](https://docs.gtokentool.com/ton-jiao-cheng/tonkeeper-qian-bao-an-zhuang-jiao-cheng)).
 2. Gửi TON thì chuẩn bị số tiền chuyển và Gas; gửi Jetton thì dự phòng Gas theo hướng dẫn trên trang, phần chưa dùng hết sẽ tự hoàn lại.
-3. Danh sách nhận: hai cột địa chỉ và số lượng, hỗ trợ dán trực tiếp, CSV, TXT, XLSX, cũng có thể nhấp 「Tải mẫu」.
+3. Danh sách nhận: hai cột địa chỉ và số lượng, hỗ trợ dán trực tiếp, CSV, TXT, XLSX, cũng có thể nhấp “Tải mẫu”.
 4. Mỗi lô tối đa 100 địa chỉ, phí dịch vụ nền tảng 0.02 TON/địa chỉ.
 5. Mặc định dùng mainnet TON; muốn testnet thì thêm `?testnet` vào sau địa chỉ.
 
@@ -22,9 +22,9 @@ Dùng công cụ gửi hàng loạt để gửi TON gốc hoặc token Jetton ch
 
 ### 1. Kết nối ví
 
-Mở trang gửi hàng loạt [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), nhấp 「Kết nối ví」ở góc phải trên, chọn Tonkeeper và xác nhận kết nối.
+Mở trang gửi hàng loạt [https://ton.gtokentool.com/send](https://ton.gtokentool.com/send), nhấp “Kết nối ví”ở góc phải trên, chọn Tonkeeper và xác nhận kết nối.
 
-<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Nhấp 「Kết nối ví」ở góc phải trên</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton2-connect-wallet.png" alt=""><figcaption><p>Nhấp “Kết nối ví”ở góc phải trên</p></figcaption></figure>
 
 ### 2. Chọn đối tượng gửi
 
@@ -38,8 +38,8 @@ Mở trang gửi hàng loạt [https://ton.gtokentool.com/send](https://ton.gtok
 Hỗ trợ ba cách, chọn một:
 
 * **Dán trực tiếp:** mỗi dòng một địa chỉ, cũng hỗ trợ cách nhau bằng dấu phẩy hoặc dấu cách.
-* **Tải danh sách:** hỗ trợ CSV / TXT / XLSX, hai cột 「địa chỉ, số lượng」, có thể nhấp 「Tải mẫu」.
-* **Dán địa chỉ trước, bổ sung số lượng sau:** khi nhiều địa chỉ, có thể chỉ điền địa chỉ rồi dùng 「Số lượng đồng nhất」bên phải để điền bổ sung một lần.
+* **Tải danh sách:** hỗ trợ CSV / TXT / XLSX, hai cột “địa chỉ, số lượng”, có thể nhấp “Tải mẫu”.
+* **Dán địa chỉ trước, bổ sung số lượng sau:** khi nhiều địa chỉ, có thể chỉ điền địa chỉ rồi dùng “Số lượng đồng nhất”bên phải để điền bổ sung một lần.
 
 Mỗi lô tối đa 100 địa chỉ, vượt quá sẽ tự chia lô.
 
@@ -47,7 +47,7 @@ Mỗi lô tối đa 100 địa chỉ, vượt quá sẽ tự chia lô.
 
 Địa chỉ và số lượng phải tương ứng từng dòng, số lượng phải khớp:
 
-* **Số lượng đồng nhất:** cả lô cùng một số, điền xong nhấp 「Áp dụng cho tất cả」.
+* **Số lượng đồng nhất:** cả lô cùng một số, điền xong nhấp “Áp dụng cho tất cả”.
 * **Ngẫu nhiên trong khoảng:** điền giá trị nhỏ nhất và lớn nhất, sinh ngẫu nhiên số lượng cho từng địa chỉ.
 
 Đầu hai cột hiển thị số dòng hợp lệ; địa chỉ sai định dạng, dòng chưa điền số lượng sẽ bị tô đỏ, sửa xong mới tiếp tục.
@@ -56,12 +56,12 @@ Mỗi lô tối đa 100 địa chỉ, vượt quá sẽ tự chia lô.
 
 ### 5. Kiểm tra bản xem trước và gửi
 
-「Xem trước ghép cặp」liệt kê từng dòng địa chỉ, số lượng và trạng thái. Trước khi ký hãy kiểm tra:
+“Xem trước ghép cặp”liệt kê từng dòng địa chỉ, số lượng và trạng thái. Trước khi ký hãy kiểm tra:
 
 * số địa chỉ hợp lệ và tổng tiền có đúng không;
 * phí dịch vụ có khớp số địa chỉ không (0.02 TON/địa chỉ).
 
-Xác nhận xong nhấp 「Gửi」và xác nhận theo từng lô trong ví:
+Xác nhận xong nhấp “Gửi”và xác nhận theo từng lô trong ví:
 
 * Gửi TON: mỗi lô một lần xác nhận, gửi thẳng.
 * Gửi Jetton: mỗi lô hai lần xác nhận, trước hết cấp quyền cho hợp đồng hàng loạt dùng hạn mức của lô này, rồi mới phát lệnh phân phối.

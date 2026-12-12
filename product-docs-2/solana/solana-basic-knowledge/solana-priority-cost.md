@@ -8,7 +8,7 @@ Phí ưu tiên là SOL trả thêm cho validator để **nâng mức ưu tiên �
 
 ## Các điểm chính
 
-* Tương tự 「tiền boa cho thợ đào/validator」ở các chuỗi khác, nhưng mô hình khác với đấu giá Gas của Ethereum.
+* Tương tự “tiền boa cho thợ đào/validator”ở các chuỗi khác, nhưng mô hình khác với đấu giá Gas của Ethereum.
 * Một số công cụ của GTokenTool có mức phí ưu tiên hoặc tùy chọn tiền boa Jito; mức trần và giá trị mặc định lấy theo **trang hiện tại**.
 * Tài liệu cũ từng nêu ví dụ: mức thấp có thể chỉ khoảng **0.00015 SOL** mỗi giao dịch, mức cao có thể tới khoảng **0.003 SOL** — chỉ để tham khảo về bậc độ lớn, hãy theo báo giá trước khi gửi.
 

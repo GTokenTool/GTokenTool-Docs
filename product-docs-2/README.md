@@ -2,13 +2,13 @@
 
 Phát hành một token lẽ ra phải là việc đơn giản. Trước đây, việc này mất vài tuần: viết hợp đồng, tìm lập trình viên, triển khai, mở pool, khóa pool — bước nào cũng cần người chuyên môn. GTokenTool gom toàn bộ quy trình vào một trang web: không viết một dòng code, chỉ cần kết nối ví, điền tham số, nhấp vài lần là token đã lên sóng.
 
-GTokenTool là nền tảng phát hành và vận hành token đa chuỗi trọn gói dành cho các đội dự án Web3, **tiền thân là 「Cộng đồng Yagong (鸭公)」**, chính thức dùng thương hiệu GTokenTool và gtokentool.com từ năm 2024, tập trung biến chuỗi thao tác「phát hành token → thêm thanh khoản → khóa → phân phối hàng loạt → vận hành vốn hóa」thành công cụ dùng ngay. Hiện hỗ trợ 14 mạng EVM (gồm testnet); Solana, TON, Sui, Tron có trang riêng; website hỗ trợ 17 ngôn ngữ.
+GTokenTool là nền tảng phát hành và vận hành token đa chuỗi trọn gói dành cho các đội dự án Web3, **tiền thân là “Cộng đồng Yagong”**, chính thức dùng thương hiệu GTokenTool và gtokentool.com từ năm 2024, tập trung biến chuỗi thao tác“phát hành token → thêm thanh khoản → khóa → phân phối hàng loạt → vận hành vốn hóa”thành công cụ dùng ngay. Hiện hỗ trợ 14 mạng EVM (gồm testnet); Solana, TON, Sui, Tron có trang riêng; website hỗ trợ 17 ngôn ngữ.
 
 🔗 [https://www.gtokentool.com](https://www.gtokentool.com/)
 
 ### Nguồn gốc thương hiệu
 
-GTokenTool không phải công cụ mới xuất hiện từ hư không. Tiền thân 「Cộng đồng Yagong」 đã lâu năm làm công cụ on-chain và dịch vụ người dùng; nhiều tính năng trên nền tảng hiện nay đều được nhu cầu thực tế trong cộng đồng thúc đẩy từng chút một. Năm 2024, đội ngũ sản phẩm hóa bộ công cụ phát hành và vận hành tích lũy nhiều năm, thống nhất dưới thương hiệu GTokenTool: hợp đồng dùng mẫu cố định, thao tác đưa lên trình duyệt, đa chuỗi chuyển đổi trên một nền tảng. Chạy thử trong cộng đồng trước, rồi làm thành sản phẩm ai cũng dùng được.
+GTokenTool không phải công cụ mới xuất hiện từ hư không. Tiền thân “Cộng đồng Yagong” đã lâu năm làm công cụ on-chain và dịch vụ người dùng; nhiều tính năng trên nền tảng hiện nay đều được nhu cầu thực tế trong cộng đồng thúc đẩy từng chút một. Năm 2024, đội ngũ sản phẩm hóa bộ công cụ phát hành và vận hành tích lũy nhiều năm, thống nhất dưới thương hiệu GTokenTool: hợp đồng dùng mẫu cố định, thao tác đưa lên trình duyệt, đa chuỗi chuyển đổi trên một nền tảng. Chạy thử trong cộng đồng trước, rồi làm thành sản phẩm ai cũng dùng được.
 
 ### Chúng tôi giải quyết vấn đề gì
 
@@ -27,7 +27,7 @@ Phát hành token, mở pool, khóa pool, airdrop, làm market maker — đây l
 
 * **Chuỗi EVM**: BSC, Ethereum, Arbitrum, Base, Polygon, opBNB, Core, X Layer, Conflux eSpace, ApeChain, Morph, ARC, Robinhood cùng 13 mạng chính, thêm testnet BNB Chain;
 * **Chuỗi phi EVM**: TON, TRON, SUI, SOL;
-* Phần lớn chuỗi EVM không có trong danh sách đều có thể phát hành bằng 「EVM khác」.
+* Phần lớn chuỗi EVM không có trong danh sách đều có thể phát hành bằng “EVM khác”.
 
 ### Toàn bộ tính năng
 

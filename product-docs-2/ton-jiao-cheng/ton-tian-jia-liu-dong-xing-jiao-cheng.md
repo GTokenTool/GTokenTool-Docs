@@ -25,13 +25,13 @@ Mở trang: [https://ton.gtokentool.com/fluidity/add](https://ton.gtokentool.com
 
 ### 2. Chọn cặp giao dịch
 
-Trong 「Chọn cặp giao dịch」xác nhận đồng cơ sở và đồng định giá, rồi chọn pool STON.fi tương ứng.
+Trong “Chọn cặp giao dịch”xác nhận đồng cơ sở và đồng định giá, rồi chọn pool STON.fi tương ứng.
 
 <figure><img src="../.gitbook/assets/en-ton3-liq-add-pair.png" alt="Chọn cặp giao dịch"><figcaption><p>Khung đỏ: xác nhận cặp giao dịch như TON / USD₮</p></figcaption></figure>
 
 ### 3. Đặt số lượng nạp
 
-Trong 「Đặt số lượng nạp」điền số lượng một bên:
+Trong “Đặt số lượng nạp”điền số lượng một bên:
 
 * **Tính tự động**: điền một bên, bên còn lại tự khớp theo tỷ lệ hiện tại của pool;
 * **Nhập thủ công**: điền cả hai bên, nếu tỷ lệ lệch nhiều so với pool trang sẽ cảnh báo.
@@ -42,15 +42,15 @@ Sau khi thêm, bạn nhận LP token theo phần vốn của mình.
 
 ### 4. Kiểm tra bản xem trước giao dịch
 
-「Xem trước giao dịch」bên phải hiển thị số lượng hai bên lần này, LP dự kiến nhận, tỷ trọng LP sau khi thêm, trượt giá, phí dịch vụ và Gas mạng.
+“Xem trước giao dịch”bên phải hiển thị số lượng hai bên lần này, LP dự kiến nhận, tỷ trọng LP sau khi thêm, trượt giá, phí dịch vụ và Gas mạng.
 
 <figure><img src="../.gitbook/assets/en-ton3-liq-add-preview.png" alt="Xem trước giao dịch"><figcaption><p>Xem trước giao dịch: số lượng nạp, LP dự kiến, trượt giá và phí dịch vụ</p></figcaption></figure>
 
 ### 5. Thêm thanh khoản
 
-Nhấp 「Thêm thanh khoản」và xác nhận giao dịch trong ví. Chờ lên chuỗi xong, LP vào ví của bạn và dự trữ hai bên của pool tăng theo.
+Nhấp “Thêm thanh khoản”và xác nhận giao dịch trong ví. Chờ lên chuỗi xong, LP vào ví của bạn và dự trữ hai bên của pool tăng theo.
 
-<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Nút thêm thanh khoản"><figcaption><p>Khung đỏ: kết nối ví rồi nhấp 「Thêm thanh khoản」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-ton3-liq-add-submit.png" alt="Nút thêm thanh khoản"><figcaption><p>Khung đỏ: kết nối ví rồi nhấp “Thêm thanh khoản”</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 

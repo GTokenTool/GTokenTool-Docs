@@ -24,7 +24,7 @@ Lưu ý: Cetus không tạo được pool AMM, chỉ tạo được pool CLMM.
 
 ### 1. Kết nối ví
 
-Mở trang chính thức của Cetus: [https://app.cetus.zone/](https://app.cetus.zone/), nhấp nút 「Kết nối ví」ở góc phải trên.
+Mở trang chính thức của Cetus: [https://app.cetus.zone/](https://app.cetus.zone/), nhấp nút “Kết nối ví”ở góc phải trên.
 
 <figure><img src="../.gitbook/assets/en-sui3-cetus-pools-connect.png" alt=""><figcaption></figcaption></figure>
 
@@ -80,7 +80,7 @@ Xác nhận giao dịch là hoàn tất việc tạo pool và thêm thanh khoả
 
 ### 5. Tra pool vừa tạo
 
-Quay lại trang ở bước một, nhập địa chỉ token và nhấp 「Tất cả pool」. Giao diện Cetus thường cần khoảng 3 phút để hiển thị pool mới:
+Quay lại trang ở bước một, nhập địa chỉ token và nhấp “Tất cả pool”. Giao diện Cetus thường cần khoảng 3 phút để hiển thị pool mới:
 
 <figure><img src="../.gitbook/assets/en-sui3-cetus-pool-search.png" alt=""><figcaption></figcaption></figure>
 

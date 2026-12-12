@@ -12,7 +12,7 @@ Phí trên trang ghi là **miễn phí có thời hạn** (không thu phí dịc
 
 1. Ví Solana ([Hướng dẫn cài ví Phantom](https://docs.gtokentool.com/solana/auxiliary-tutorial/phantom-wallet-installation)).
 2. Khi gói cần đủ SOL (gồm lượng định gói, rent và phí mạng); khi mở gói thì trong ví phải có WSOL.
-3. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện 「Connect」khi chưa kết nối thật; khi thao tác hãy kết nối và chọn mainnet.
+3. Chọn mạng **Solana Mainnet**. Ảnh demo có thể hiện “Connect”khi chưa kết nối thật; khi thao tác hãy kết nối và chọn mainnet.
 
 ## Các bước thao tác
 
@@ -32,7 +32,7 @@ Nhập số tiền, hoặc dùng **25% / 50% / 75% / MAX**. Kiểm tra tỷ giá
 
 ### 3. Chuyển sang mở gói (WSOL → SOL)
 
-Bấm mũi tên 「Đổi」ở giữa để chuyển sang WSOL → SOL. Các nút phần trăm sẽ ẩn đi; trang luôn nhắc: đổi WSOL sang SOL chỉ được toàn bộ.
+Bấm mũi tên “Đổi”ở giữa để chuyển sang WSOL → SOL. Các nút phần trăm sẽ ẩn đi; trang luôn nhắc: đổi WSOL sang SOL chỉ được toàn bộ.
 
 <figure><img src="../../.gitbook/assets/en-solwal-wsol-unwrap.png" alt="Hướng mở gói WSOL"><figcaption><p>Chuyển sang WSOL → SOL (chỉ toàn bộ)</p></figcaption></figure>
 
@@ -47,7 +47,7 @@ Xác nhận rồi ký. Mở gói thành công và đóng tài khoản WSOL thì 
 ## Kết quả và lưu ý
 
 * Số dư SOL/WSOL trong ví thay đổi đúng như dự kiến, có thể đối chiếu trên [Solscan](https://solscan.io).
-* Phí lấy theo ghi chú 「miễn phí có thời hạn」trên trang; phí mạng vẫn do chuỗi thu.
+* Phí lấy theo ghi chú “miễn phí có thời hạn”trên trang; phí mạng vẫn do chuỗi thu.
 * Khoảng 0.00204 SOL rent của lần gói đầu được trả lại khi đóng tài khoản WSOL (mở gói toàn bộ).
 
 ## Câu hỏi thường gặp

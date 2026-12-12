@@ -30,7 +30,7 @@ Mở trang: [https://ton.gtokentool.com/fluidity/remove](https://ton.gtokentool.
 
 ### 2. Tìm vị thế LP và chọn
 
-Kết nối hoặc nhập ví xong, nhấp 「Làm mới」, trang liệt kê trong 「Thanh khoản của tôi」các pool mà địa chỉ đang giữ, số dư LP, tỷ trọng LP và giá trị ước tính. Kiểm tra đúng pool rồi nhấp 「Chọn」.
+Kết nối hoặc nhập ví xong, nhấp “Làm mới”, trang liệt kê trong “Thanh khoản của tôi”các pool mà địa chỉ đang giữ, số dư LP, tỷ trọng LP và giá trị ước tính. Kiểm tra đúng pool rồi nhấp “Chọn”.
 
 <figure><img src="../.gitbook/assets/en-ton3-liq-remove-wallet.png" alt="Vị thế LP"><figcaption><p>Khung đỏ: chọn vị thế LP cần rút</p></figcaption></figure>
 
@@ -42,9 +42,9 @@ Có thể chọn **25%, 50%, 75%, 100%**, hoặc nhập số LP tùy chỉnh. Tr
 
 ### 4. Ký và kiểm tra
 
-Nhấp 「Rút pool từ N ví」và xác nhận giao dịch trong ví. Xong thì kiểm tra số dư hai loại token trong ví và đối chiếu kết quả trên trình duyệt khối TON.
+Nhấp “Rút pool từ N ví”và xác nhận giao dịch trong ví. Xong thì kiểm tra số dư hai loại token trong ví và đối chiếu kết quả trên trình duyệt khối TON.
 
-<figure><img src="../.gitbook/assets/ton-liq-remove-submit-2026-12.png" alt="Nút rút pool"><figcaption><p>Khung đỏ: kiểm tra rồi nhấp 「Rút pool từ 1 ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/ton-liq-remove-submit-2026-12.png" alt="Nút rút pool"><figcaption><p>Khung đỏ: kiểm tra rồi nhấp “Rút pool từ 1 ví”</p></figcaption></figure>
 
 ## Kết quả và lưu ý
 
@@ -65,7 +65,7 @@ Nhấp 「Rút pool từ N ví」và xác nhận giao dịch trong ví. Xong th�
 
 ### Q: Nhiều ví thì rút pool thế nào?
 
-**A:** Chuyển sang 「Thao tác bằng private key」, nhập private key hoặc cụm từ khôi phục của nhiều ví, chọn tỷ lệ rút rồi ký lần lượt; mỗi ví tính phí riêng.
+**A:** Chuyển sang “Thao tác bằng private key”, nhập private key hoặc cụm từ khôi phục của nhiều ví, chọn tỷ lệ rút rồi ký lần lượt; mỗi ví tính phí riêng.
 
 ### Q: Rút pool thu bao nhiêu phí dịch vụ?
 

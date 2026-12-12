@@ -1,6 +1,5 @@
 ---
 description: Canais oficiais, comunidade e alertas contra golpes.
-icon: envelope
 ---
 
 # Contato

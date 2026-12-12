@@ -4,7 +4,7 @@ description: "Dùng một token để tạo pool cặp stablecoin trên PancakeS
 
 # Tạo pool ổn định V3
 
-Pool ổn định V3 của GTokenTool chỉ nạp token dự án, đặt thanh khoản theo giá bạn nhập vào một bên dải hẹp của cặp 「token dự án × stablecoin」. Tương thích PancakeSwap V3, mức phí cố định 0.01%, phù hợp stablecoin và tài sản ít biến động.
+Pool ổn định V3 của GTokenTool chỉ nạp token dự án, đặt thanh khoản theo giá bạn nhập vào một bên dải hẹp của cặp “token dự án × stablecoin”. Tương thích PancakeSwap V3, mức phí cố định 0.01%, phù hợp stablecoin và tài sản ít biến động.
 
 Pool ổn định chỉ hỗ trợ **token chuẩn**; token có thuế hoặc cơ chế khác hãy thêm pool V2.
 
@@ -20,7 +20,7 @@ Pool ổn định chỉ hỗ trợ **token chuẩn**; token có thuế hoặc c�
 
 ### 1. Kết nối ví và xác nhận mạng
 
-Vào [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.com/stableSwap?chainId=56), nhấp 「Kết nối ví」ở góc phải trên, chọn ví trình duyệt (Injected / MetaMask) và chuyển sang **BNB Chain**.
+Vào [https://www.gtokentool.com/stableSwap?chainId=56](https://www.gtokentool.com/stableSwap?chainId=56), nhấp “Kết nối ví”ở góc phải trên, chọn ví trình duyệt (Injected / MetaMask) và chuyển sang **BNB Chain**.
 
 Kết nối thành công, góc phải trên hiển thị địa chỉ ví.
 
@@ -30,7 +30,7 @@ Kết nối thành công, góc phải trên hiển thị địa chỉ ví.
 
 ### 2. Chọn coin bể gốc
 
-「Chọn sàn」cố định là **PancakeSwap V3**; trong 「Chọn coin bể gốc」chọn USDT, USDC hoặc DAI (theo danh sách trên trang).
+“Chọn sàn”cố định là **PancakeSwap V3**; trong “Chọn coin bể gốc”chọn USDT, USDC hoặc DAI (theo danh sách trên trang).
 
 Coin bể gốc là stablecoin phía bên kia pool; giá điền sau đó tính theo coin này.
 
@@ -38,7 +38,7 @@ Coin bể gốc là stablecoin phía bên kia pool; giá điền sau đó tính 
 
 ### 3. Nhập địa chỉ token dự án
 
-Điền địa chỉ hợp đồng token dự án vào 「Địa chỉ token」. Đọc được hợp đồng thì bên dưới hiển thị 「Ký hiệu · độ chính xác」và số dư ví.
+Điền địa chỉ hợp đồng token dự án vào “Địa chỉ token”. Đọc được hợp đồng thì bên dưới hiển thị “Ký hiệu · độ chính xác”và số dư ví.
 
 {% hint style="info" %}
 Pool ổn định chỉ hỗ trợ token chuẩn. Token có thuế, trừ phí chuyển khoản hoặc cơ chế khác hãy tạo pool thanh khoản V2, không dùng pool ổn định.
@@ -49,17 +49,17 @@ Pool ổn định chỉ hỗ trợ token chuẩn. Token có thuế, trừ phí c
 ### 4. Điền giá giao dịch và số lượng thêm pool
 
 * **Giá giao dịch**: `1 token dự án = ? coin bể gốc`. Ví dụ điền 1 nghĩa là 1 token dự án = 1 USDT.
-* **Số lượng thêm pool**: lượng token dự án đưa vào pool; nhấp 「Tất cả」sẽ điền theo số dư hiện tại.
+* **Số lượng thêm pool**: lượng token dự án đưa vào pool; nhấp “Tất cả”sẽ điền theo số dư hiện tại.
 
 Trang đặt thanh khoản chỉ ở phía token dự án theo mức phí 0.01%: token dự án là token0 thì dải mở trên giá hiện tại, là token1 thì mở dưới giá hiện tại. Trước khi điền giá, xác nhận thứ tự token dự án và coin bể gốc để tránh mở ngược dải.
 
 <figure><img src="../.gitbook/assets/en-bz-stable-full-card.png" alt=""><figcaption><p>Chọn coin bể gốc, điền địa chỉ token, giá và số lượng</p></figcaption></figure>
 
-### 5. Nhấp 「Thêm pool ngay」
+### 5. Nhấp “Thêm pool ngay”
 
-Xác nhận 「Phí: 0.02 BNB」và số lượng, rồi nhấp 「Thêm pool ngay」.
+Xác nhận “Phí: 0.02 BNB”và số lượng, rồi nhấp “Thêm pool ngay”.
 
-Lần đầu dùng token này cần approve cho route tạo pool; ví sẽ hiện hai lần xác nhận: **approve** và **tạo pool**. Thành công thì trang hiển thị 「Tạo pool thành công」và mã giao dịch.
+Lần đầu dùng token này cần approve cho route tạo pool; ví sẽ hiện hai lần xác nhận: **approve** và **tạo pool**. Thành công thì trang hiển thị “Tạo pool thành công”và mã giao dịch.
 
 <figure><img src="../.gitbook/assets/en-bz-stable-pool-created.png" alt=""><figcaption><p>Tạo pool thành công: hiển thị mã giao dịch</p></figcaption></figure>
 
@@ -69,7 +69,7 @@ Lần đầu dùng token này cần approve cho route tạo pool; ví sẽ hiệ
 * Pool ổn định chỉ hỗ trợ token chuẩn; token có thuế hoặc cơ chế khác hãy dùng V2, đừng cố tạo pool ổn định.
 * Điền sai giá sẽ mở dải về phía bên kia giá hiện tại, phải rút pool làm lại; kiểm tra hướng và số lượng trước khi gửi.
 * Mức phí cố định 0.01%; giá ra khỏi dải thì ngừng kiếm phí, chỉ phù hợp tài sản ít biến động.
-* Phí nền tảng 0.02 BNB, thêm Gas approve và tạo pool; dòng 「Phí」trên trang hiển thị chi phí hiện tại.
+* Phí nền tảng 0.02 BNB, thêm Gas approve và tạo pool; dòng “Phí”trên trang hiển thị chi phí hiện tại.
 
 ## Câu hỏi thường gặp
 
@@ -95,4 +95,4 @@ Lần đầu dùng token này cần approve cho route tạo pool; ví sẽ hiệ
 
 ### Q: Phí bao nhiêu?
 
-**A:** Phí tạo pool 0.02 BNB, thêm Gas approve và tạo pool. Dòng 「Phí」trên trang hiển thị trực tiếp chi phí hiện tại.
+**A:** Phí tạo pool 0.02 BNB, thêm Gas approve và tạo pool. Dòng “Phí”trên trang hiển thị trực tiếp chi phí hiện tại.

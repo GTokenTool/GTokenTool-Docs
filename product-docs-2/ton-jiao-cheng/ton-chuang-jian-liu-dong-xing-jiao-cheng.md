@@ -34,7 +34,7 @@ Nhập xong trang hiển thị địa chỉ ví và số dư TON.
 
 ### 3. Chọn DEX
 
-Trong 「Chọn DEX」xác nhận **STON.fi**. Hiện chỉ hỗ trợ STON.fi, các DEX khác đang được tích hợp.
+Trong “Chọn DEX”xác nhận **STON.fi**. Hiện chỉ hỗ trợ STON.fi, các DEX khác đang được tích hợp.
 
 <figure><img src="../.gitbook/assets/en-ton2-liq-create-dex.png" alt="Chọn DEX"><figcaption><p>Khung đỏ: chọn STON.fi</p></figcaption></figure>
 
@@ -58,7 +58,7 @@ Tỷ lệ nạp lần đầu chính là giá khởi điểm của pool. Ví dụ
 
 ### 6. Tạo thanh khoản
 
-Nhấp 「Tạo thanh khoản」và xác nhận giao dịch trong ví. Chờ lên chuỗi xong, pool sẽ xuất hiện trên STON.fi và LP vào ví của bạn.
+Nhấp “Tạo thanh khoản”và xác nhận giao dịch trong ví. Chờ lên chuỗi xong, pool sẽ xuất hiện trên STON.fi và LP vào ví của bạn.
 
 <figure><img src="../.gitbook/assets/en-ton3-liq-create-submit.png" alt="Nút tạo thanh khoản"><figcaption><p>Khung đỏ: tạo thanh khoản; kết nối ví và điền đủ thông tin thì nút mới dùng được</p></figcaption></figure>
 

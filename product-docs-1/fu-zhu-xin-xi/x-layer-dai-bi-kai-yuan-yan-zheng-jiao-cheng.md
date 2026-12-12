@@ -20,11 +20,11 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 ### **2. 토큰을 선택해 콘솔로 이동**
 
-### **3. 「블록 탐색기로 이동」 클릭**
+### **3. “블록 탐색기로 이동” 클릭**
 
-### **4. 「컨트랙트」 클릭**
+### **4. “컨트랙트” 클릭**
 
-### **5. 「컨트랙트 검증하기」 클릭**
+### **5. “컨트랙트 검증하기” 클릭**
 
 ### 6. 파라미터 입력
 
@@ -34,7 +34,7 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 **컴파일러 버전:** v0.8.6+commit.11564f7e
 
-입력을 마친 뒤 「`다음`」을 누릅니다.
+입력을 마친 뒤 “`다음`”을 누릅니다.
 
 <figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>파라미터 입력</p></figcaption></figure>
 
@@ -54,7 +54,7 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 ### 8. 소스 코드 복사
 
-콘솔 페이지로 돌아가 「`소스 코드 복사`」를 누릅니다.
+콘솔 페이지로 돌아가 “`소스 코드 복사`”를 누릅니다.
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-43-21.png" alt=""><figcaption><p>소스 코드 복사</p></figcaption></figure>
 
@@ -62,15 +62,15 @@ GTokenTool에서 토큰을 만든 뒤 소스 공개 방법을 몰라 막히는 �
 
 <figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>컨트랙트 소스 붙여넣기</p></figcaption></figure>
 
-### 9. 「제출」 클릭
+### 9. “제출” 클릭
 
-<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>「제출」 클릭</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>“제출” 클릭</p></figcaption></figure>
 
 잠시 기다리면 소스 공개가 완료됩니다.
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-47-41.png" alt=""><figcaption><p>소스 공개 완료</p></figcaption></figure>
 
-컨트랙트 주소를 누르고 「`컨트랙트`」를 클릭하면 소스가 공개된 것을 볼 수 있습니다.
+컨트랙트 주소를 누르고 “`컨트랙트`”를 클릭하면 소스가 공개된 것을 볼 수 있습니다.
 
 <figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>컨트랙트 소스 검증 완료</p></figcaption></figure>
 

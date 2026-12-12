@@ -22,11 +22,11 @@ Vào trang rồi, chọn chain X Layer và kết nối ví.
 
 ### **2. Chọn token để vào bảng điều khiển**
 
-### **3. Nhấp 「Vào trình duyệt khối」**
+### **3. Nhấp “Vào trình duyệt khối”**
 
-### **4. Nhấp 「Hợp đồng」**
+### **4. Nhấp “Hợp đồng”**
 
-### **5. Nhấp 「Đi xác minh hợp đồng」**
+### **5. Nhấp “Đi xác minh hợp đồng”**
 
 ### 6. Điền các tham số tương ứng
 
@@ -36,7 +36,7 @@ Vào trang rồi, chọn chain X Layer và kết nối ví.
 
 **Phiên bản trình biên dịch:** v0.8.6+commit.11564f7e
 
-Điền xong nhấp 「`Tiếp theo`」.
+Điền xong nhấp “`Tiếp theo`”.
 
 <figure><img src="../.gitbook/assets/en-aux-xlayer-verify-parameters.png" alt=""><figcaption><p>Điền các tham số tương ứng</p></figcaption></figure>
 
@@ -56,7 +56,7 @@ Vào trang rồi, chọn chain X Layer và kết nối ví.
 
 ### 8. Sao chép mã nguồn
 
-Quay lại bảng điều khiển, nhấp 「`Sao chép mã nguồn`」.
+Quay lại bảng điều khiển, nhấp “`Sao chép mã nguồn`”.
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-43-21.png" alt=""><figcaption><p>Sao chép mã nguồn</p></figcaption></figure>
 
@@ -64,15 +64,15 @@ Sao chép xong dán vào trang công khai source.
 
 <figure><img src="../.gitbook/assets/en-aux-xlayer-verify-source-code.png" alt=""><figcaption><p>Dán mã nguồn hợp đồng</p></figcaption></figure>
 
-### 9. Nhấp 「Gửi」
+### 9. Nhấp “Gửi”
 
-<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Nhấp 「Gửi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-aux-xlayer-verify-submit.png" alt=""><figcaption><p>Nhấp “Gửi”</p></figcaption></figure>
 
 Đợi một lát là công khai source thành công.
 
 <figure><img src="../.gitbook/assets/Snipaste_2025-09-09_19-47-41.png" alt=""><figcaption><p>Công khai source thành công</p></figcaption></figure>
 
-Nhấp vào địa chỉ hợp đồng rồi nhấp 「`Hợp đồng`」 là thấy hợp đồng đã được công khai.
+Nhấp vào địa chỉ hợp đồng rồi nhấp “`Hợp đồng`” là thấy hợp đồng đã được công khai.
 
 <figure><img src="../.gitbook/assets/en-aux-xlayer-contract-verified.png" alt=""><figcaption><p>Mã nguồn hợp đồng đã được xác minh</p></figcaption></figure>
 

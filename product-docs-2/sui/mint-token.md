@@ -4,7 +4,7 @@ description: "Mint thêm token trên Sui: vào trang quản lý token để mint
 
 # Hướng dẫn mint token trên chuỗi Sui
 
-Trang quản lý token Sui của GTokenTool có sẵn chức năng mint: mở 「Quản lý token」, tìm hoặc chọn token rồi chuyển thẳng sang tab 「Mint token」là mint thêm được, không cần vào trang khác. Có thể mint một lần cho nhiều địa chỉ, tiện cho việc chia thưởng và bổ sung thanh khoản.
+Trang quản lý token Sui của GTokenTool có sẵn chức năng mint: mở “Quản lý token”, tìm hoặc chọn token rồi chuyển thẳng sang tab “Mint token”là mint thêm được, không cần vào trang khác. Có thể mint một lần cho nhiều địa chỉ, tiện cho việc chia thưởng và bổ sung thanh khoản.
 
 Phí dịch vụ nền tảng là **1 SUI / lệnh** (lấy theo hiển thị trên trang), Gas on-chain trả riêng.
 
@@ -24,23 +24,23 @@ Phí dịch vụ nền tảng là **1 SUI / lệnh** (lấy theo hiển thị tr
 
 Quản lý token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”, nhấp “Kết nối ví”, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui2-connect-mainnet.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Tìm hoặc chọn token
 
-Nhập địa chỉ token vào 「Tìm token」rồi nhấp 「Tìm」; cũng có thể nhấp thẳng token muốn thao tác trong 「Token của tôi」.
+Nhập địa chỉ token vào “Tìm token”rồi nhấp “Tìm”; cũng có thể nhấp thẳng token muốn thao tác trong “Token của tôi”.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ 「Token của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-mint-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ “Token của tôi”</p></figcaption></figure>
 
-### 3. Chuyển sang 「Mint token」và điền địa chỉ, số lượng
+### 3. Chuyển sang “Mint token”và điền địa chỉ, số lượng
 
-Chọn token xong, nhấp tab 「Mint token」ở phía trên trang. Trong vùng nhập, điền 「địa chỉ,số lượng」theo từng dòng, hoặc nhấp 「Tải tệp lên」để nhập; số lượng có thể nhấp 「Tự thêm số lượng」để điền đồng loạt.
+Chọn token xong, nhấp tab “Mint token”ở phía trên trang. Trong vùng nhập, điền “địa chỉ,số lượng”theo từng dòng, hoặc nhấp “Tải tệp lên”để nhập; số lượng có thể nhấp “Tự thêm số lượng”để điền đồng loạt.
 
 <figure><img src="../.gitbook/assets/en-sui2-manage-mint.png" alt="Thao tác quản lý token"><figcaption><p>Quản lý token: vùng thao tác của tab tương ứng</p></figcaption></figure>
 
-### 4. Nhấp 「Mint」và xác nhận trong ví
+### 4. Nhấp “Mint”và xác nhận trong ví
 
 Kiểm tra địa chỉ và số lượng (chú ý độ chính xác của token), nhấp nút mint, xác nhận giao dịch trong cửa sổ ví và thanh toán phí.
 
@@ -59,11 +59,11 @@ Giao dịch thành công, trang hiển thị mã giao dịch; nhấp vào mã đ
 
 ### Q: Chỗ mint nằm ở đâu?
 
-**A:** Mở 「Quản lý token」, tìm hoặc chọn token rồi nhấp tab 「Mint token」ở phía trên trang là được, không cần vào trang riêng.
+**A:** Mở “Quản lý token”, tìm hoặc chọn token rồi nhấp tab “Mint token”ở phía trên trang là được, không cần vào trang riêng.
 
 ### Q: Có mint một lần cho nhiều địa chỉ được không?
 
-**A:** Được. Điền 「địa chỉ,số lượng」theo từng dòng, mỗi dòng một địa chỉ, ký một lần là xong.
+**A:** Được. Điền “địa chỉ,số lượng”theo từng dòng, mỗi dòng một địa chỉ, ký một lần là xong.
 
 ### Q: Vì sao nút mint không bấm được?
 

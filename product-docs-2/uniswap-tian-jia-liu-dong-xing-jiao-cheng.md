@@ -39,7 +39,7 @@ Chọn hoặc dán địa chỉ hợp đồng hai token để tạo cặp cung c
 
 ### 5. Xem lại và tạo
 
-Nhấp 「Xem lại」, xác nhận đúng rồi nhấp 「Tạo」, cuối cùng xác nhận giao dịch trong ví.
+Nhấp “Xem lại”, xác nhận đúng rồi nhấp “Tạo”, cuối cùng xác nhận giao dịch trong ví.
 
 <figure><img src=".gitbook/assets/en-misc-uniswap-amounts.png" alt="" width="375"><figcaption><p>Nhập số lượng</p></figcaption></figure>
 
@@ -75,6 +75,6 @@ Nhấp 「Xem lại」, xác nhận đúng rồi nhấp 「Tạo」, cuối cùn
 
 **A:** Được, nhưng trả Gas. Khi thoát lấy lại hai token theo tỷ lệ hiện tại (có thể gồm lợi nhuận phí tích lũy).
 
-### Q: Vì sao một token trong cặp hiển thị 「-」?
+### Q: Vì sao một token trong cặp hiển thị “-”?
 
 **A:** Có thể là token mới hoặc thiếu thanh khoản. Cần thận trọng; pool loại này có thể rủi ro rất cao.

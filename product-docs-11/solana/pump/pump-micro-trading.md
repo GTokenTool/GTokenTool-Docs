@@ -47,7 +47,7 @@ Non incollare chiavi private in chat. Dopo l'importazione puoi aggiornare i sald
 
 In "03 Impostazioni" configura (con il ciclo non ancora avviato):
 
-* **Importo del singolo acquisto**: puoi indicare un intervallo (nell'esempio in pagina circa 0.01～0.02); con due valori uguali l'importo è fisso. Puoi attivare "Casuale".
+* **Importo del singolo acquisto**: puoi indicare un intervallo (nell'esempio in pagina circa 0.01–0.02); con due valori uguali l'importo è fisso. Puoi attivare "Casuale".
 * **Pausa tra le esecuzioni (secondi)**
 * **Ordine dei portafogli**: "In sequenza" o "Casuale"
 * **Commissione del miner (gas)**: "Standard", "Rapida" e così via

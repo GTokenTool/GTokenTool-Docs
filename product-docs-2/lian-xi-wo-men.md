@@ -19,19 +19,19 @@ Kênh chính thức lấy theo trang này.
 ## Cảnh báo an toàn
 
 {% hint style="danger" %}
-**Quản trị viên tuyệt đối không chủ động nhắn tin riêng, không bao giờ đòi tài sản, cụm từ khôi phục, khóa riêng tư hay mật khẩu. Bất kỳ 「quản trị viên」 nào chủ động nhắn tin riêng với bạn đều là kẻ lừa đảo.**
+**Quản trị viên tuyệt đối không chủ động nhắn tin riêng, không bao giờ đòi tài sản, cụm từ khôi phục, khóa riêng tư hay mật khẩu. Bất kỳ “quản trị viên” nào chủ động nhắn tin riêng với bạn đều là kẻ lừa đảo.**
 {% endhint %}
 
 * **Chỉ dùng nhóm chính thức**: chỉ dùng [t.me/gtokentool](https://t.me/gtokentool); các nhóm, kênh hoặc tài khoản cá nhân có tên gần giống đều là giả mạo.
-* **Kiểm tra quản trị viên**: thành viên chính thức trong nhóm có nhãn 「Quản trị viên / Admin」; người không có nhãn mà tự nhận là hỗ trợ khách hàng thì không nên tin.
-* **Cảnh giác chiêu dụ giá rẻ**: thấy tin nhắn riêng hoặc quảng cáo kiểu 「phát hành giá rẻ」「kênh nội bộ」「làm hộ」 thì dừng chuyển tiền trước, vào nhóm chính thức công khai xác minh.
+* **Kiểm tra quản trị viên**: thành viên chính thức trong nhóm có nhãn “Quản trị viên / Admin”; người không có nhãn mà tự nhận là hỗ trợ khách hàng thì không nên tin.
+* **Cảnh giác chiêu dụ giá rẻ**: thấy tin nhắn riêng hoặc quảng cáo kiểu “phát hành giá rẻ”“kênh nội bộ”“làm hộ” thì dừng chuyển tiền trước, vào nhóm chính thức công khai xác minh.
 * **Bảo vệ khóa riêng tư**: cụm từ khôi phục, khóa riêng tư, mật khẩu ví không gửi cho bất kỳ ai và không nhập vào trang lạ.
 
 ## Gặp vấn đề thì phản hồi thế nào
 
 1. Mô tả vấn đề công khai trong nhóm chính thức, kèm mã giao dịch hoặc ảnh chụp.
 2. Quản trị viên sẽ trả lời trong nhóm; khi cần kiểm tra thêm cũng chỉ giải thích trong nhóm.
-3. Nếu có ai nhắn tin riêng 「giúp bạn xử lý」, hãy coi đó là kẻ lừa đảo.
+3. Nếu có ai nhắn tin riêng “giúp bạn xử lý”, hãy coi đó là kẻ lừa đảo.
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

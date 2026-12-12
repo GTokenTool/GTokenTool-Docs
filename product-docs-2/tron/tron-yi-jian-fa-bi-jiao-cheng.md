@@ -13,7 +13,7 @@ Phí triển khai nền tảng cố định **500 TRX**. Năng lượng cần ch
 1. TronLink, hoặc bất kỳ ví trình duyệt nào inject đối tượng TRON.
 2. Trong ví có đủ TRX: phí nền tảng 500 TRX + tiền thuê năng lượng + một ít băng thông, số cụ thể lấy theo báo giá trên trang.
 3. Chuẩn bị tên, ký hiệu, độ chính xác và tổng cung; độ chính xác là số nguyên 0–18, mặc định 6.
-4. Chọn mạng 「Mạng chính thức」. Muốn làm quen trước có thể chuyển sang testnet, nhưng token phát hành trên testnet không có giá trị và không cùng một sổ cái với mainnet.
+4. Chọn mạng “Mạng chính thức”. Muốn làm quen trước có thể chuyển sang testnet, nhưng token phát hành trên testnet không có giá trị và không cùng một sổ cái với mainnet.
 
 ## Các bước thao tác
 
@@ -21,7 +21,7 @@ Phí triển khai nền tảng cố định **500 TRX**. Năng lượng cần ch
 
 Mở trang: [https://tron.gtokentool.com/createToken](https://tron.gtokentool.com/createToken)
 
-Trước tiên kiểm tra góc phải trên xem mạng là 「Mạng chính thức」, rồi nhấp 「Kết nối ví」, chọn TronLink trong cửa sổ ví và cấp quyền. Khối 「Phương án năng lượng」ở đầu trang hiển thị năng lượng và băng thông của địa chỉ hiện tại; không có năng lượng cũng không cần stake trước, khi nhấp 「Bắt đầu tạo」hệ thống sẽ tự thuê phần còn thiếu theo giá thị trường.
+Trước tiên kiểm tra góc phải trên xem mạng là “Mạng chính thức”, rồi nhấp “Kết nối ví”, chọn TronLink trong cửa sổ ví và cấp quyền. Khối “Phương án năng lượng”ở đầu trang hiển thị năng lượng và băng thông của địa chỉ hiện tại; không có năng lượng cũng không cần stake trước, khi nhấp “Bắt đầu tạo”hệ thống sẽ tự thuê phần còn thiếu theo giá thị trường.
 
 <figure><img src="../.gitbook/assets/en-tron2-create-connect.png" alt="Kết nối ví"><figcaption><p>Kiểm tra mạng ở góc phải trên và kết nối ví</p></figcaption></figure>
 
@@ -54,16 +54,16 @@ Cuối biểu mẫu hiển thị thời gian thực chi phí của lần triển
 * **Tiền thuê năng lượng**: năng lượng cần cho việc phát hành được thuê tự động theo giá thị trường thời gian thực, token chuẩn từ khoảng 63 TRX, token có thuế cao hơn, lấy theo báo giá trên trang.
 * **Băng thông**: dự phòng thêm một ít TRX để trả phí đốt băng thông.
 
-Xác nhận tổng 「Dự kiến cần」nằm trong số dư ví, nhấp 「Bắt đầu tạo」, kiểm tra giao dịch trong cửa sổ TronLink và xác nhận. Sau khi lên chuỗi, trang sẽ hiển thị địa chỉ hợp đồng của token mới cùng mã nguồn hợp đồng dùng cho lần triển khai này.
+Xác nhận tổng “Dự kiến cần”nằm trong số dư ví, nhấp “Bắt đầu tạo”, kiểm tra giao dịch trong cửa sổ TronLink và xác nhận. Sau khi lên chuỗi, trang sẽ hiển thị địa chỉ hợp đồng của token mới cùng mã nguồn hợp đồng dùng cho lần triển khai này.
 
-<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Kiểm tra phí và tạo"><figcaption><p>Kiểm tra phí rồi nhấp 「Bắt đầu tạo」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-tron2-create-fee.png" alt="Kiểm tra phí và tạo"><figcaption><p>Kiểm tra phí rồi nhấp “Bắt đầu tạo”</p></figcaption></figure>
 
 ### 5. Khi cần công khai mã nguồn (không bắt buộc)
 
-Trang cung cấp đúng bản mã Solidity dùng khi triển khai (Solidity v0.8.6, bật optimizer, 200 vòng, giấy phép MIT). Gửi mã này lên TronScan để xác minh là có thể đánh dấu hợp đồng là mã nguồn mở; các bước cụ thể xem hướng dẫn 「Công khai source token」.
+Trang cung cấp đúng bản mã Solidity dùng khi triển khai (Solidity v0.8.6, bật optimizer, 200 vòng, giấy phép MIT). Gửi mã này lên TronScan để xác minh là có thể đánh dấu hợp đồng là mã nguồn mở; các bước cụ thể xem hướng dẫn “Công khai source token”.
 
 {% hint style="info" %}
-Tiền thuê năng lượng thay đổi theo thị trường, trước khi gửi hãy lấy tổng 「Dự kiến cần」hiển thị trên trang làm chuẩn.
+Tiền thuê năng lượng thay đổi theo thị trường, trước khi gửi hãy lấy tổng “Dự kiến cần”hiển thị trên trang làm chuẩn.
 {% endhint %}
 
 ## Kết quả và lưu ý
@@ -78,11 +78,11 @@ Tiền thuê năng lượng thay đổi theo thị trường, trước khi gửi
 
 ### Q: Phát hành có cần stake năng lượng trước không?
 
-**A:** Không. Khi nhấp 「Bắt đầu tạo」hệ thống tự thuê phần năng lượng còn thiếu theo giá thị trường, ví chỉ cần đủ TRX trả phí nền tảng, tiền thuê và băng thông.
+**A:** Không. Khi nhấp “Bắt đầu tạo”hệ thống tự thuê phần năng lượng còn thiếu theo giá thị trường, ví chỉ cần đủ TRX trả phí nền tảng, tiền thuê và băng thông.
 
 ### Q: Phát hành cần chuẩn bị tổng cộng bao nhiêu TRX?
 
-**A:** Phí nền tảng cố định 500 TRX, cộng tiền thuê năng lượng và một ít băng thông. Trang hiển thị tổng 「Dự kiến cần」, không có mức TRX cố định.
+**A:** Phí nền tảng cố định 500 TRX, cộng tiền thuê năng lượng và một ít băng thông. Trang hiển thị tổng “Dự kiến cần”, không có mức TRX cố định.
 
 ### Q: Triển khai xong có mint thêm được không?
 

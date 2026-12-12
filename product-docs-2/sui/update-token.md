@@ -4,7 +4,7 @@ description: "Cập nhật thông tin token trên Sui: sửa tên, ký hiệu v�
 
 # Hướng dẫn cập nhật thông tin token trên chuỗi Sui
 
-Trang quản lý token Sui của GTokenTool có sẵn chức năng 「Đổi thông tin」: mở 「Quản lý token」, tìm hoặc chọn token rồi chuyển sang tab 「Đổi thông tin」là sửa được tên, ký hiệu, Logo và mô tả, không cần vào trang khác. Có sửa được hay không phụ thuộc vào việc token còn giữ quyền sửa metadata hay không.
+Trang quản lý token Sui của GTokenTool có sẵn chức năng “Đổi thông tin”: mở “Quản lý token”, tìm hoặc chọn token rồi chuyển sang tab “Đổi thông tin”là sửa được tên, ký hiệu, Logo và mô tả, không cần vào trang khác. Có sửa được hay không phụ thuộc vào việc token còn giữ quyền sửa metadata hay không.
 
 ## Video hướng dẫn
 
@@ -22,23 +22,23 @@ Trang quản lý token Sui của GTokenTool có sẵn chức năng 「Đổi th�
 
 Quản lý token: [https://sui.gtokentool.com/zh-CN/Token/management](https://sui.gtokentool.com/zh-CN/Token/management)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」, nhấp 「Kết nối ví」, nên dùng Sui Wallet (Slush).
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”, nhấp “Kết nối ví”, nên dùng Sui Wallet (Slush).
 
-<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Tìm hoặc chọn token
 
-Nhập địa chỉ token vào 「Tìm token」rồi nhấp 「Tìm」, hoặc nhấp thẳng token muốn sửa trong 「Token của tôi」. Sau khi chọn, khu thông tin cơ bản hiển thị tên token, địa chỉ tạo, tổng cung và từng quyền.
+Nhập địa chỉ token vào “Tìm token”rồi nhấp “Tìm”, hoặc nhấp thẳng token muốn sửa trong “Token của tôi”. Sau khi chọn, khu thông tin cơ bản hiển thị tên token, địa chỉ tạo, tổng cung và từng quyền.
 
-<figure><img src="../.gitbook/assets/sui-manage-mint-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ 「Token của tôi」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/sui-manage-mint-pick.png" alt="Tìm hoặc chọn token"><figcaption><p>Tìm token hoặc chọn từ “Token của tôi”</p></figcaption></figure>
 
-### 3. Chuyển sang 「Đổi thông tin」
+### 3. Chuyển sang “Đổi thông tin”
 
-Nhấp tab 「Đổi thông tin」ở phía trên trang. Nếu 「Quyền sửa metadata」của token hiển thị là chưa giữ, tab này sẽ không xuất hiện và bạn không sửa được.
+Nhấp tab “Đổi thông tin”ở phía trên trang. Nếu “Quyền sửa metadata”của token hiển thị là chưa giữ, tab này sẽ không xuất hiện và bạn không sửa được.
 
 ### 4. Sửa thông tin và xác nhận
 
-Trong 「Đổi thông tin」, sửa những nội dung cần cập nhật (tên, ký hiệu, Logo, mô tả…), kiểm tra rồi nhấp xác nhận, ký và trả Gas trong cửa sổ ví.
+Trong “Đổi thông tin”, sửa những nội dung cần cập nhật (tên, ký hiệu, Logo, mô tả…), kiểm tra rồi nhấp xác nhận, ký và trả Gas trong cửa sổ ví.
 
 ### 5. Xem kết quả
 
@@ -47,7 +47,7 @@ Giao dịch thành công, trang hiển thị mã giao dịch; nhấp vào mã đ
 ## Kết quả và lưu ý
 
 * Trang hiển thị mã giao dịch và tra được trên Suiscan là cập nhật thành công.
-* Sửa được hay không phụ thuộc vào quyền metadata của token; quyền đã từ bỏ hoặc chuyển đi thì trang không hiển thị 「Đổi thông tin」.
+* Sửa được hay không phụ thuộc vào quyền metadata của token; quyền đã từ bỏ hoặc chuyển đi thì trang không hiển thị “Đổi thông tin”.
 * Tên, ký hiệu và các metadata khác được đồng bộ sang phần hiển thị của ví và trình duyệt khối, có thể phải làm mới bộ nhớ đệm mới thấy.
 * Cần trả Gas on-chain, số cụ thể lấy theo thông báo trên trang.
 
@@ -55,11 +55,11 @@ Giao dịch thành công, trang hiển thị mã giao dịch; nhấp vào mã đ
 
 ### Q: Chỗ đổi thông tin nằm ở đâu?
 
-**A:** Mở 「Quản lý token」, chọn token rồi nhấp tab 「Đổi thông tin」; nếu không thấy tab này nghĩa là ví hiện tại không giữ quyền sửa metadata.
+**A:** Mở “Quản lý token”, chọn token rồi nhấp tab “Đổi thông tin”; nếu không thấy tab này nghĩa là ví hiện tại không giữ quyền sửa metadata.
 
 ### Q: Sửa được những thông tin nào?
 
-**A:** Thường gồm tên, ký hiệu, Logo và mô tả; cụ thể lấy theo các trường sửa được trong biểu mẫu 「Đổi thông tin」.
+**A:** Thường gồm tên, ký hiệu, Logo và mô tả; cụ thể lấy theo các trường sửa được trong biểu mẫu “Đổi thông tin”.
 
 ### Q: Sửa rồi mà ví chưa thay đổi?
 

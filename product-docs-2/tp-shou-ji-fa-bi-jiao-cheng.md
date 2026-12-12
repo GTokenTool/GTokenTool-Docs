@@ -14,9 +14,9 @@ Khi không có máy tính, bạn vẫn dùng được ví TP hoặc ví OKX Web3
 
 ## Các bước thao tác
 
-### 1. Mở ví TP, chuyển chuỗi và vào 「Khám phá」
+### 1. Mở ví TP, chuyển chuỗi và vào “Khám phá”
 
-Mở ví TP (hoặc ví OKX Web3), chuyển sang chuỗi muốn phát hành token, nhấp 「Khám phá」ở thanh dưới cùng.
+Mở ví TP (hoặc ví OKX Web3), chuyển sang chuỗi muốn phát hành token, nhấp “Khám phá”ở thanh dưới cùng.
 
 <figure><img src="../.gitbook/assets/telegram-cloud-photo-size-5-6260295243924618359-y.jpg" alt="" width="301"><figcaption><p>Mở ví TP</p></figcaption></figure>
 
@@ -24,7 +24,7 @@ Mở ví TP (hoặc ví OKX Web3), chuyển sang chuỗi muốn phát hành toke
 
 ### 2. Nhập website và kết nối ví
 
-Trong ô địa chỉ của 「Khám phá」nhập website nền tảng: [www.gtokentool.com](https://www.gtokentool.com/), mở ra rồi nhấp 「Kết nối ví」.
+Trong ô địa chỉ của “Khám phá”nhập website nền tảng: [www.gtokentool.com](https://www.gtokentool.com/), mở ra rồi nhấp “Kết nối ví”.
 
 <figure><img src=".gitbook/assets/en-misc-tp-mobile-home.png" alt=""><figcaption><p>Mở website GTokenTool</p></figcaption></figure>
 
@@ -32,12 +32,12 @@ Trong ô địa chỉ của 「Khám phá」nhập website nền tảng: [www.gt
 
 ### 3. Nhấp vào mô-đun tạo token
 
-Ở trang chủ nhấp 「Tạo token」, điền thông tin token theo hướng dẫn và chọn loại token, cuối cùng xác nhận chữ ký trong ví là xong.
+Ở trang chủ nhấp “Tạo token”, điền thông tin token theo hướng dẫn và chọn loại token, cuối cùng xác nhận chữ ký trong ví là xong.
 
 ## Kết quả và lưu ý
 
 * Trên điện thoại dùng trình duyệt tích hợp trong ví, giao diện giống máy tính; phát hành và ký đều thực hiện trong ví TP hoặc OKX Web3.
-* Chuỗi của ví phải trùng chuỗi chọn ở góc phải trên trang, nếu không sẽ gặp tình trạng 「đã kết nối ví nhưng không đọc được số dư」.
+* Chuỗi của ví phải trùng chuỗi chọn ở góc phải trên trang, nếu không sẽ gặp tình trạng “đã kết nối ví nhưng không đọc được số dư”.
 * Phí phát hành, energy và phí nền tảng lấy theo hiển thị trên trang; kiểm tra số tiền trước khi xác nhận ký.
 * Tạo thành công, trang hiển thị địa chỉ hợp đồng, có thể sao chép sang trình duyệt của chuỗi tương ứng để xem.
 
@@ -47,13 +47,13 @@ Trong ô địa chỉ của 「Khám phá」nhập website nền tảng: [www.gt
 
 **A:** Không. Các ví điện thoại có trình duyệt dApp như OKX Web3 cũng làm được, các bước giống nhau.
 
-### Q: Trong ví TP không tìm thấy mục 「Khám phá」?
+### Q: Trong ví TP không tìm thấy mục “Khám phá”?
 
 **A:** Kiểm tra phiên bản ví và chuyển về trang chủ ví Web3; vị trí mục này ở các phiên bản có thể hơi khác nhau.
 
 ### Q: Kết nối ví thất bại thì làm sao?
 
-**A:** Kiểm tra ví đã mở khóa, chuỗi hiện tại trùng chuỗi đang chọn trên trang, rồi nhấp lại 「Kết nối ví」một lần nữa.
+**A:** Kiểm tra ví đã mở khóa, chuỗi hiện tại trùng chuỗi đang chọn trên trang, rồi nhấp lại “Kết nối ví”một lần nữa.
 
 ### Q: Trên điện thoại làm được hết các bước phát hành không?
 

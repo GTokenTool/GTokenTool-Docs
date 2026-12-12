@@ -37,7 +37,7 @@ Mở [https://www.gtokentool.com/FourSell?chainId=56](https://www.gtokentool.com
 
 <figure><img src="../.gitbook/assets/en-kunbang-sell-00-empty.png" alt=""><figcaption><p>Trang bán một cú nhấp: góc phải trên xác nhận BNB Chain</p></figcaption></figure>
 
-Trong 「Chọn DEX」nhấp mức tương ứng: FOUR.MEME, SWAP(V2) hoặc SWAP(V3).
+Trong “Chọn DEX”nhấp mức tương ứng: FOUR.MEME, SWAP(V2) hoặc SWAP(V3).
 
 ### 3. Điền token, coin bể gốc và trượt giá
 
@@ -47,7 +47,7 @@ Trong 「Chọn DEX」nhấp mức tương ứng: FOUR.MEME, SWAP(V2) hoặc SWA
 
 ### 4. Nhập hoặc tạo ví
 
-Nhấp 「Tạo ví」hoặc 「Nhập ví」:
+Nhấp “Tạo ví”hoặc “Nhập ví”:
 
 * **Tạo ví**: điền số lượng rồi tạo, ví được mã hóa lưu trong trình duyệt máy; tạo xong xuất khóa riêng sao lưu ngay.
 * **Nhập ví**: mỗi dòng một khóa riêng.
@@ -56,17 +56,17 @@ Mỗi ví giữ ít nhất 0.001 BNB làm Gas.
 
 ### 5. Điền số lượng bán từng dòng
 
-Ở cột 「Số lượng bán」điền cho từng ví:
+Ở cột “Số lượng bán”điền cho từng ví:
 
-* Số lượng giống nhau: điền một số vào 「Số lượng bán đồng nhất」và nhấp 「Áp dụng cho tất cả」.
-* Bán hết: nhấp 「Tối đa」ở dòng đó.
+* Số lượng giống nhau: điền một số vào “Số lượng bán đồng nhất”và nhấp “Áp dụng cho tất cả”.
+* Bán hết: nhấp “Tối đa”ở dòng đó.
 * Mỗi dòng đều phải điền; để trống sẽ được nhắc đích danh.
 
-### 6. Nhấp 「Bán một cú nhấp」
+### 6. Nhấp “Bán một cú nhấp”
 
 Trang lần lượt lấy báo giá → lấy nonce → mô phỏng cả bó → ký cục bộ → gửi bundle → chờ đóng gói. Lệnh nào mô phỏng không qua sẽ dừng trước khi ký, không mất tiền.
 
-Thành công thì trạng thái hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán và phí dịch vụ từng ví; mã có thể nhấp 「Trình duyệt khối」để xem.
+Thành công thì trạng thái hiển thị **Đã lên chuỗi**, bên dưới liệt kê approve, bán và phí dịch vụ từng ví; mã có thể nhấp “Trình duyệt khối”để xem.
 
 ## Kết quả và lưu ý
 
@@ -84,7 +84,7 @@ Thành công thì trạng thái hiển thị **Đã lên chuỗi**, bên dưới
 
 ### Q: Xác định Fee Tier V3 thế nào?
 
-**A:** Vào PancakeSwap mở pool của token, xem mức phí (0.01% / 0.05% / 0.25% / 1%) và chọn cùng mức trên trang. Chọn sai thường biểu hiện là 「không đọc được báo giá」.
+**A:** Vào PancakeSwap mở pool của token, xem mức phí (0.01% / 0.05% / 0.25% / 1%) và chọn cùng mức trên trang. Chọn sai thường biểu hiện là “không đọc được báo giá”.
 
 ### Q: Phí dịch vụ tính thế nào?
 

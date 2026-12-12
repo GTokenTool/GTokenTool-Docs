@@ -35,7 +35,7 @@ Em «01 Token da compra», preencha ou selecione o token conforme o texto «sele
 
 ### 3. (Opcional) Compre para um endereço específico
 
-O campo «Comprar os tokens para um endereço específico (opcional)」 explica: os tokens comprados vão para o endereço informado; se ficar em branco, vão para a própria conta. Há o botão «Carteira atual» (conforme a dica da página).
+O campo «Comprar os tokens para um endereço específico (opcional)” explica: os tokens comprados vão para o endereço informado; se ficar em branco, vão para a própria conta. Há o botão «Carteira atual» (conforme a dica da página).
 
 <figure><img src="../../.gitbook/assets/en-solpump-pump-buy-03-recv-optional.png" alt="Campo opcional de endereço de recebimento"><figcaption><p>Preencha um endereço de recebimento se quiser; em branco, a compra vai para a carteira importada correspondente</p></figcaption></figure>
 

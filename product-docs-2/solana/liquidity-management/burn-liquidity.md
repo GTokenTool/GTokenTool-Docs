@@ -23,7 +23,7 @@ Loại pool được hỗ trợ: **Raydium AMM V4, CPMM, CLMM, PumpSwap, Meteora
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken](https://sol.gtokentool.com/zh-CN/liquidityManagement/burnToken)
 
-Xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」.
+Xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”.
 
 <figure><img src="../../.gitbook/assets/en-solliq-burn-liquidity.png" alt="Biểu mẫu đốt thanh khoản khi chưa có dữ liệu"><figcaption><p>Đốt thanh khoản (chưa kết nối / phí 0.01 SOL)</p></figcaption></figure>
 

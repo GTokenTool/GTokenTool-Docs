@@ -12,7 +12,7 @@
 
 <figure><img src="../.gitbook/assets/image (502).png" alt=""><figcaption></figcaption></figure>
 
-「upload Contract File(s)」에서 해당 파일을 업로드합니다.
+“upload Contract File(s)”에서 해당 파일을 업로드합니다.
 
 <figure><img src="../.gitbook/assets/image (382).png" alt=""><figcaption></figcaption></figure>
 

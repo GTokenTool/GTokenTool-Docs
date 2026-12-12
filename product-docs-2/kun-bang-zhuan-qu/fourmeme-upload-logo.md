@@ -27,7 +27,7 @@ Trang Four.meme có thể đổi giao diện; chỉ cần lấy được liên k
 
 ### 2. Dán liên kết vào khu vực Four và tiếp tục tạo
 
-Mở [khu vực Four](https://www.gtokentool.com/bundle), trong 「Thông tin token → Logo URL」dán liên kết vào ô 「Dán liên kết ảnh」.
+Mở [khu vực Four](https://www.gtokentool.com/bundle), trong “Thông tin token → Logo URL”dán liên kết vào ô “Dán liên kết ảnh”.
 
 Xác nhận ảnh xem trước bên trái hiển thị đúng, rồi điền tên token, ký hiệu và mô tả, sau đó làm theo [Hướng dẫn tạo token FOUR và mua theo bó](four-create-and-buy.md) để hoàn tất.
 

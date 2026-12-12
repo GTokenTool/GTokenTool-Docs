@@ -10,7 +10,7 @@ Bot bán theo dõi có thể gửi các lệnh mua bắt được và kết qu�
 
 1. Một tài khoản Telegram đang dùng được, cùng một nhóm để nhận thông báo (nên dùng nhóm test trước).
 2. ID nhóm. Có thể lấy bằng bot, cách làm ở các bước bên dưới. ID của supergroup thường bắt đầu bằng `-100`.
-3. Trang bot bán theo dõi đã mở sẵn để điền 「ID nhóm」. Cách cài xem [Bot bán theo dõi Solana](solana-follow-up-robot-tutorial.md).
+3. Trang bot bán theo dõi đã mở sẵn để điền “ID nhóm”. Cách cài xem [Bot bán theo dõi Solana](solana-follow-up-robot-tutorial.md).
 
 ## Các bước thao tác
 
@@ -35,9 +35,9 @@ Trong cùng nhóm đó, mời <mark style="color:purple;">@hdjfnmdbot</mark>. Sa
 
 Mở trang bot bán theo dõi: [https://sol.gtokentool.com/zh-CN/market/followUpSell](https://sol.gtokentool.com/zh-CN/market/followUpSell)
 
-Tìm mục 「Thông báo và hạ tầng」 ngay dưới 「Quy tắc bán」. Đây là phần tùy chọn, để trống vẫn theo dõi bình thường. Trang bán theo dõi mặc định bật 「Thông báo Telegram」. Điền ID nhóm đã sao chép ở bước trên vào ô 「ID nhóm」, gợi ý trong ô là 「Nhập ID nhóm Telegram của bạn」.
+Tìm mục “Thông báo và hạ tầng” ngay dưới “Quy tắc bán”. Đây là phần tùy chọn, để trống vẫn theo dõi bình thường. Trang bán theo dõi mặc định bật “Thông báo Telegram”. Điền ID nhóm đã sao chép ở bước trên vào ô “ID nhóm”, gợi ý trong ô là “Nhập ID nhóm Telegram của bạn”.
 
-<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Thông báo Telegram và ID nhóm trong phần Thông báo và hạ tầng"><figcaption><p>Điền ID nhóm Telegram của bạn vào ô 「ID nhóm」</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/en-solal-cs-telegram.png" alt="Thông báo Telegram và ID nhóm trong phần Thông báo và hạ tầng"><figcaption><p>Điền ID nhóm Telegram của bạn vào ô “ID nhóm”</p></figcaption></figure>
 
 Sau khi điền, khởi động theo dõi và giữ trang luôn mở. Nếu cấu hình đúng, nhóm sẽ nhận được tin nhắn liên quan đến lệnh bán. Ảnh dưới là mẫu định dạng thông báo cũ, chỉ để đối chiếu cấu trúc tin nhắn, không phải kết quả của lần thao tác này.
 
@@ -45,8 +45,8 @@ Sau khi điền, khởi động theo dõi và giữ trang luôn mở. Nếu cấ
 
 ## Kết quả và lưu ý
 
-* Điền sai ID nhóm, không mời <mark style="color:purple;">@hdjfnmdbot</mark>, hoặc không bật 「Thông báo Telegram」 đều có thể khiến bạn không nhận được tin nhắn.
-* 「Thông báo và hạ tầng」là phần tùy chọn: không điền ID nhóm vẫn theo dõi bình thường, chỉ là không gửi thông báo về Telegram.
+* Điền sai ID nhóm, không mời <mark style="color:purple;">@hdjfnmdbot</mark>, hoặc không bật “Thông báo Telegram” đều có thể khiến bạn không nhận được tin nhắn.
+* “Thông báo và hạ tầng”là phần tùy chọn: không điền ID nhóm vẫn theo dõi bình thường, chỉ là không gửi thông báo về Telegram.
 * Trong lúc bán theo dõi chạy, hãy giữ trang luôn mở, nếu không việc theo dõi và thông báo có thể bị ngắt.
 * Đừng đăng ID cá nhân hay ID nhóm thật ở nơi công khai.
 
@@ -54,15 +54,15 @@ Sau khi điền, khởi động theo dõi và giữ trang luôn mở. Nếu cấ
 
 ### Q: Sao vẫn không nhận được thông báo?
 
-**A:** Hãy kiểm tra lần lượt: đã mời <mark style="color:purple;">@hdjfnmdbot</mark> vào nhóm chưa; trang bán theo dõi đã bật 「Thông báo Telegram」 và điền đúng ID nhóm chưa; theo dõi đã khởi động và trang vẫn đang mở chưa.
+**A:** Hãy kiểm tra lần lượt: đã mời <mark style="color:purple;">@hdjfnmdbot</mark> vào nhóm chưa; trang bán theo dõi đã bật “Thông báo Telegram” và điền đúng ID nhóm chưa; theo dõi đã khởi động và trang vẫn đang mở chưa.
 
 ### Q: Không điền ID nhóm thì có bán theo dõi được không?
 
-**A:** Được. Trang ghi rõ 「Cài đặt tùy chọn, để trống vẫn theo dõi bình thường」. ID nhóm chỉ ảnh hưởng đến việc có gửi thông báo về Telegram hay không.
+**A:** Được. Trang ghi rõ “Cài đặt tùy chọn, để trống vẫn theo dõi bình thường”. ID nhóm chỉ ảnh hưởng đến việc có gửi thông báo về Telegram hay không.
 
 ### Q: Điền ID nhóm ở đâu trên trang bán theo dõi?
 
-**A:** Trên trang tương ứng trong [Bot bán theo dõi Solana](solana-follow-up-robot-tutorial.md), mở 「Thông báo và hạ tầng」, dùng 「Thông báo Telegram」và 「ID nhóm」.
+**A:** Trên trang tương ứng trong [Bot bán theo dõi Solana](solana-follow-up-robot-tutorial.md), mở “Thông báo và hạ tầng”, dùng “Thông báo Telegram”và “ID nhóm”.
 
 ## Kết nối GTokenTool <a href="#lian-jie-gtokentool" id="lian-jie-gtokentool"></a>
 

@@ -105,15 +105,15 @@ Có thể xem nhật ký giao dịch theo thời gian thực.
 
 GTokenTool cộng đồng:
 
-Telegram：[**https://t.me/gtokentool**](https://t.me/gtokentool)
+Telegram: [**https://t.me/gtokentool**](https://t.me/gtokentool)
 
 Twitter:  [**https://x.com/gtokentool**](https://x.com/gtokentool)
 
-Gitbook：[**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
+Gitbook: [**https://docs.gtokentool.com/**](https://docs.gtokentool.com/)
 
-Github：[**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
+Github: [**https://github.com/Gtokentool/docs/blob/master/SUMMARY.md**](https://github.com/Gtokentool/docs/blob/master/SUMMARY.md)
 
-YouTube：[**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)\
+YouTube: [**https://www.youtube.com/@GTokenTool**](https://www.youtube.com/@GTokenTool)\
 \
 \
 <mark style="color:purple;background-color:orange;">**GTokenTool**</mark>_<mark style="color:purple;background-color:orange;">bảo lưu quyền sửa đổi, thay đổi hoặc hủy bỏ thông báo này bất cứ lúc nào theo toàn quyền quyết định của mình vì bất kỳ lý do gì, không cần thông báo trước. Thông tin trên chỉ mang tính tham khảo; GTokenTool không đưa ra bất kỳ khuyến nghị hay bảo đảm nào về bất kỳ tài sản ảo, sản phẩm hoặc hoạt động khuyến mại nào trên nền tảng. Giá tài sản ảo biến động rất mạnh, đầu tư và giao dịch tài sản ảo có rủi ro rất lớn. Hãy đầu tư thận trọng.</mark>_

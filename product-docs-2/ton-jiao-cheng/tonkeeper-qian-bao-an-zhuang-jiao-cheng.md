@@ -16,11 +16,11 @@ Tonkeeper là một trong những ví phổ biến nhất của hệ sinh thái 
 
 ### 1. Cài tiện ích Chrome
 
-Mở link cửa hàng ở trên, nhấp 「Thêm vào Chrome」.
+Mở link cửa hàng ở trên, nhấp “Thêm vào Chrome”.
 
 <figure><img src="../.gitbook/assets/en-ton3-tonkeeper-store.png" alt=""><figcaption></figcaption></figure>
 
-Một hộp thoại hiện ra, nhấp 「Thêm tiện ích」.
+Một hộp thoại hiện ra, nhấp “Thêm tiện ích”.
 
 <figure><img src="../.gitbook/assets/image (295).png" alt=""><figcaption></figcaption></figure>
 
@@ -36,23 +36,23 @@ Nhấp vào ví rồi nhấp nút bắt đầu.
 
 <figure><img src="../.gitbook/assets/image (299).png" alt=""><figcaption></figcaption></figure>
 
-Chọn 「Nhập ví mới」.
+Chọn “Nhập ví mới”.
 
 <figure><img src="../.gitbook/assets/image (300).png" alt="" width="319"><figcaption></figcaption></figure>
 
-Trang mới mở ra báo ví đã được tạo, nhấp 「Tiếp tục」.
+Trang mới mở ra báo ví đã được tạo, nhấp “Tiếp tục”.
 
 <figure><img src="../.gitbook/assets/image (301).png" alt=""><figcaption></figcaption></figure>
 
-Chép và lưu cụm từ khôi phục, rồi nhấp 「Tiếp tục」.
+Chép và lưu cụm từ khôi phục, rồi nhấp “Tiếp tục”.
 
 <figure><img src="../.gitbook/assets/image (303).png" alt=""><figcaption></figcaption></figure>
 
-Điền các từ khôi phục tương ứng, nhấp 「Tiếp tục」.
+Điền các từ khôi phục tương ứng, nhấp “Tiếp tục”.
 
 <figure><img src="../.gitbook/assets/image (304).png" alt=""><figcaption></figcaption></figure>
 
-Nhập mật khẩu, nhập lại một lần nữa, nhấp 「Tiếp tục」là tạo ví thành công.
+Nhập mật khẩu, nhập lại một lần nữa, nhấp “Tiếp tục”là tạo ví thành công.
 
 <figure><img src="../.gitbook/assets/image (305).png" alt=""><figcaption></figcaption></figure>
 
@@ -66,7 +66,7 @@ Thao tác theo thứ tự đánh dấu trong hình:
 
 <figure><img src="../.gitbook/assets/image (306).png" alt="" width="375"><figcaption></figcaption></figure>
 
-Nhấp 「Chọn mạng」là chuyển xong.
+Nhấp “Chọn mạng”là chuyển xong.
 
 <figure><img src="../.gitbook/assets/image (307).png" alt="" width="319"><figcaption></figcaption></figure>
 
@@ -75,7 +75,7 @@ Nhấp 「Chọn mạng」là chuyển xong.
 * Thấy biểu tượng Tonkeeper ở thanh tiện ích góc phải trên, nhấp vào mở được ví là cài thành công.
 * Cụm từ khôi phục chỉ lưu ở nơi ngoại tuyến, không chụp màn hình, không gửi vào nhóm chat, không để trên ổ đám mây dạng văn bản rõ.
 * Testnet và mainnet là hai mạng riêng, tài sản không thông nhau; testnet chỉ để thử nghiệm.
-* Cài xong quay lại [ton.gtokentool.com](https://ton.gtokentool.com), nhấp 「Kết nối ví」→ Wallets → Tonkeeper ở góc phải trên là bắt đầu phát hành, gửi hàng loạt hay quản lý thanh khoản được.
+* Cài xong quay lại [ton.gtokentool.com](https://ton.gtokentool.com), nhấp “Kết nối ví”→ Wallets → Tonkeeper ở góc phải trên là bắt đầu phát hành, gửi hàng loạt hay quản lý thanh khoản được.
 
 ## Câu hỏi thường gặp
 

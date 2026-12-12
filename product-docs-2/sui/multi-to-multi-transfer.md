@@ -4,7 +4,7 @@ description: "Chuyển nhiều-nhiều trên Sui: ghép tự do giữa ví gửi
 
 # Hướng dẫn chuyển nhiều-nhiều trên chuỗi Sui
 
-Chế độ 「Chuyển nhiều-nhiều」của công cụ chia hàng loạt GTokenTool cho phép **ghép tự do nhiều ví gửi với nhiều địa chỉ nhận**, dùng số lượng đồng nhất, tự đặt số lượng theo từng địa chỉ nhận, hoặc để mỗi ví gửi chuyển toàn bộ số dư khả dụng. Phù hợp khi một bên dự án vừa quản lý nhiều nhóm ví vừa chia cho nhiều nhóm địa chỉ.
+Chế độ “Chuyển nhiều-nhiều”của công cụ chia hàng loạt GTokenTool cho phép **ghép tự do nhiều ví gửi với nhiều địa chỉ nhận**, dùng số lượng đồng nhất, tự đặt số lượng theo từng địa chỉ nhận, hoặc để mỗi ví gửi chuyển toàn bộ số dư khả dụng. Phù hợp khi một bên dự án vừa quản lý nhiều nhóm ví vừa chia cho nhiều nhóm địa chỉ.
 
 Phí dịch vụ nền tảng lấy theo hiển thị trên trang, Gas on-chain trả riêng.
 
@@ -25,9 +25,9 @@ Phí dịch vụ nền tảng lấy theo hiển thị trên trang, Gas on-chain 
 
 Chuyển nhiều-nhiều: [https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany](https://sui.gtokentool.com/zh-CN/batchTool/batchTransfer/manyToMany)
 
-Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có thể chuyển sang từ khối 「Module này」bên phải. Trang đi theo ba bước 「Chuẩn bị → Xác nhận → Gửi hàng loạt」.
+Kiểm tra ở góc phải trên xem mạng đang là “Mainnet”; cũng có thể chuyển sang từ khối “Module này”bên phải. Trang đi theo ba bước “Chuẩn bị → Xác nhận → Gửi hàng loạt”.
 
-<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp 「Kết nối ví」</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/en-sui3-sui-header.png" alt="Kết nối ví ở góc phải trên"><figcaption><p>Kiểm tra Mainnet ở góc phải trên rồi nhấp “Kết nối ví”</p></figcaption></figure>
 
 ### 2. Chọn token và chế độ số lượng
 
@@ -48,11 +48,11 @@ Kiểm tra ở góc phải trên xem mạng đang là 「Mainnet」; cũng có t
 
 ### 4. Đặt số lượng cho từng địa chỉ nhận
 
-Trong 「Số lượng mỗi địa chỉ nhận」điền số lượng mà ví gửi chuyển cho từng địa chỉ nhận (chế độ số lượng cố định).
+Trong “Số lượng mỗi địa chỉ nhận”điền số lượng mà ví gửi chuyển cho từng địa chỉ nhận (chế độ số lượng cố định).
 
 ### 5. Tra số dư và gửi
 
-Nhấp 「Tra số dư」để kiểm tra số dư ví gửi và bảng gửi-nhận, xác nhận rồi sang 「Xác nhận → Gửi hàng loạt」và xác nhận từng giao dịch trong ví.
+Nhấp “Tra số dư”để kiểm tra số dư ví gửi và bảng gửi-nhận, xác nhận rồi sang “Xác nhận → Gửi hàng loạt”và xác nhận từng giao dịch trong ví.
 
 ## Kết quả và lưu ý
 
@@ -65,7 +65,7 @@ Nhấp 「Tra số dư」để kiểm tra số dư ví gửi và bảng gửi-nh
 
 ### Q: Số ví gửi có phải bằng số địa chỉ nhận không?
 
-**A:** Không cần. Hai bên ghép tự do, quan hệ gửi do chế độ số lượng và 「Số lượng mỗi địa chỉ nhận」quyết định.
+**A:** Không cần. Hai bên ghép tự do, quan hệ gửi do chế độ số lượng và “Số lượng mỗi địa chỉ nhận”quyết định.
 
 ### Q: Hỗ trợ định dạng private key nào?
 

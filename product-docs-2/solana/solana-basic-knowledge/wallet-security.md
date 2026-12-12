@@ -6,7 +6,7 @@ description: Thực hành bảo mật ví và private key khi dùng GTokenTool.
 
 ## Các điểm an toàn
 
-1. **Private key chỉ ở máy bạn**: nếu GTokenTool có tính năng tạo hoặc ký cục bộ, khóa chỉ nên được dùng trên thiết bị của bạn; đừng gửi cụm từ khôi phục cho bất kỳ 「nhân viên hỗ trợ」nào.
+1. **Private key chỉ ở máy bạn**: nếu GTokenTool có tính năng tạo hoặc ký cục bộ, khóa chỉ nên được dùng trên thiết bị của bạn; đừng gửi cụm từ khôi phục cho bất kỳ “nhân viên hỗ trợ”nào.
 2. **Tách riêng khoản lớn**: với công cụ hàng loạt cần dán private key, hãy dùng **ví nhỏ, chỉ để thao tác**, đừng dùng ví đang giữ tài sản chính.
 3. **Chống nhìn trộm khi sao chép**: khi sao chép private key, cẩn thận bị chiếm clipboard; nên đối chiếu theo từng đoạn và xóa clipboard sau khi dùng.
 4. **Nền tảng chính thức không đòi private key**: ai đòi cụm từ khôi phục trên Telegram / Twitter đều là lừa đảo.

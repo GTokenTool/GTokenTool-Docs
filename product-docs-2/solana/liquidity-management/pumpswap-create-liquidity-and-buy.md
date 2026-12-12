@@ -4,7 +4,7 @@ description: "Chọn PumpSwap trong trang tạo thanh khoản chung; phí nền 
 
 # Hướng dẫn tạo thanh khoản và mua trên PumpSwap
 
-Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn tab nền tảng 「**PumpSwap**」, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **PumpSwap**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: cỡ **0.01 SOL** + phí mạng. Pool **PumpSwap**. Tạo xong có thể quản lý LP PumpSwap bằng các công cụ rút / đốt / rút hàng loạt.
+Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool trên nhiều nền tảng vào một trang: kết nối ví rồi chọn tab nền tảng “**PumpSwap**”, điền cặp token và số lượng (hoặc giá), ký là lên chuỗi. Lối vào hiện tại thống nhất là [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), bài này chỉ nói quy trình **PumpSwap**. Phí dịch vụ nền tảng là **0.08 SOL / pool** (thu một lần khi tạo pool). Trên chuỗi còn phí tạo pool/rent tài khoản của nền tảng giao dịch: cỡ **0.01 SOL** + phí mạng. Pool **PumpSwap**. Tạo xong có thể quản lý LP PumpSwap bằng các công cụ rút / đốt / rút hàng loạt.
 
 ## Chuẩn bị
 
@@ -20,15 +20,15 @@ Công cụ **tạo pool thanh khoản** của GTokenTool gom việc tạo pool t
 
 Mở trang: [https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool)
 
-Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm 「Connect」để kết nối ví đang giữ token.
+Ở góc phải trên, xác nhận đúng ngôn ngữ hiển thị và mạng **Solana Mainnet**, bấm “Connect”để kết nối ví đang giữ token.
 
 <figure><img src="../../.gitbook/assets/en-solliq-createpool-pumpswap.png" alt="CreatePool PumpSwap khi chưa có dữ liệu"><figcaption><p>Tạo pool thanh khoản · PumpSwap (phí: 0.08 SOL mỗi lần tạo pool)</p></figcaption></figure>
 
-### 2. Chọn tab nền tảng 「PumpSwap」
+### 2. Chọn tab nền tảng “PumpSwap”
 
-Trong các lựa chọn loại pool ở đầu trang, chọn nền tảng **PumpSwap** (hiện tại là tab nền tảng riêng, không có chữ 「AMM PumpSwap」). Mỗi nền tảng ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
+Trong các lựa chọn loại pool ở đầu trang, chọn nền tảng **PumpSwap** (hiện tại là tab nền tảng riêng, không có chữ “AMM PumpSwap”). Mỗi nền tảng ứng với DEX / hợp đồng pool khác nhau, vị thế không dùng chung được.
 
-Điền số lượng token cơ bản và token định giá theo trang; tạo xong lưu thông tin pool và LP. Nếu tài liệu cũ có nhắc khả năng gộp 「tạo và mua」, hãy theo nút và lựa chọn thực tế của CreatePool hiện tại (đừng nhập khóa riêng khi chưa kết nối ví).
+Điền số lượng token cơ bản và token định giá theo trang; tạo xong lưu thông tin pool và LP. Nếu tài liệu cũ có nhắc khả năng gộp “tạo và mua”, hãy theo nút và lựa chọn thực tế của CreatePool hiện tại (đừng nhập khóa riêng khi chưa kết nối ví).
 
 ### 3. Chọn cặp token và điền tham số
 
@@ -58,7 +58,7 @@ Tạo thành công thì lưu **địa chỉ pool** và chữ ký giao dịch, x�
 
 ### Q: Tạo pool thanh khoản tốn bao nhiêu phí?
 
-**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục 「Chuẩn bị」của trang này và ghi chú hiện hành trên trang.
+**A:** Nền tảng thu một lần **0.08 SOL / pool**. Cộng phí tạo pool/rent on-chain của DEX đã chọn và phí mạng, xem mục “Chuẩn bị”của trang này và ghi chú hiện hành trên trang.
 
 ### Q: Có hỗ trợ Token-2022 không?
 
