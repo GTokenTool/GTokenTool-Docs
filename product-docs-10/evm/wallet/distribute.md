@@ -4,6 +4,8 @@ description: "Birden fazla ara cüzdan üzerinden, rastgele tutar ve aralıklarl
 
 # Gizli transfer
 
+**[Aracı aç](https://www.gtokentool.com/tr/wallet/distribute?chainId=56)** <!-- tool-cta -->
+
 Gizli transfer, fon sahibi bir adresten bir grup yeni cüzdana başlangıç sermayesi gönderir; ama aynı adres her cüzdana doğrudan transfer yapmaz. Para birkaç ara adresten geçer, tutarlar ve zaman aralıkları rastgeleleştirilir ve her adrese ayrı bir işlem gider. Böylece «tek transferle hepsi aynı yere bağlanıyor» izlenimi zayıflar.
 
 Üç adım: ara cüzdanları oluştur → parayı gönder → ilerlemeyi izle.

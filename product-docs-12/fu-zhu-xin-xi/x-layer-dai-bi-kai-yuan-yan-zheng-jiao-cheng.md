@@ -4,6 +4,8 @@ description: "Een X Layer-token open source verifiëren in de OKLink-explorer"
 
 # X Layer-token open source verifiëren
 
+**[Tool openen](https://www.gtokentool.com/nl/managetokens?chainId=196)** <!-- tool-cta -->
+
 Veel mensen hebben met GTokenTool een token gemaakt en weten dan niet hoe ze het open source moeten publiceren. Deze handleiding laat zien hoe je een token op X Layer (de OK-keten) open source verifieert.
 
 ## **Wat is open source?** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

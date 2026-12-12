@@ -4,6 +4,8 @@ description: "Takip satış botunun işlem sonuçlarını Telegram grubunuza gö
 
 # Takip satışı bildirimlerini ayarlama rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/followUpSell)** <!-- tool-cta -->
+
 Takip satış botu, yakaladığı alım emirlerini ve satış sonuçlarını belirlediğiniz Telegram grubuna gönderebilir. Bu özelliği kullanmak için önce grup ID’sini almanız, bildirim botunu gruba eklemeniz ve ardından takip satış sayfasına dönüp grup ID’sini girmeniz gerekir.
 
 ## Önkoşullar

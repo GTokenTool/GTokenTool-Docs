@@ -4,6 +4,8 @@ description: "Seçtiğiniz tokenin alım emirlerini izler ve önceden belirlenen
 
 # Solana takip satış botu rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/followUpSell)** <!-- tool-cta -->
+
 Takip satış botu, seçtiğiniz Solana tokeninin alım emirlerini izler ve satış kurallarına göre satış yapar. Tek bir cüzdanın seçilen tüm tokenleri izlemesini sağlayabilir ya da cüzdanlarla tokenleri sırayla bire bir eşleştirebilirsiniz. Başlattıktan sonra sayfayı açık tutun.
 
 ## Önkoşullar

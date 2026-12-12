@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında PumpSwap ile havuz açı
 
 # PumpSwap likidite oluşturma ve alım rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, platform sekmesinde “**PumpSwap**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **PumpSwap** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: yaklaşık **0.01 SOL** düzeyinde zincir üstü maliyet + ağ ücreti. **PumpSwap** havuzu. Havuz açıldıktan sonra PumpSwap LP’lerinizi kaldırma/yakma/toplu kaldırma araçlarıyla yönetebilirsiniz.
 
 ## Önkoşullar

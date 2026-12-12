@@ -4,6 +4,8 @@ description: "Piyasa değeri aboneliği: BNB Chain üzerinde açılır; açıld�
 
 # Piyasa değeri aboneliği (yalnızca BNB)
 
+**[Aracı aç](https://www.gtokentool.com/tr/bot?chainId=56)** <!-- tool-cta -->
+
 Piyasa değeri aboneliğinin durumu BNB Chain üzerinde zincirde tutulur: cihaz veya tarayıcı değiştirseniz de cüzdanınızla birlikte gelir. Abonelik açıldıktan sonra [piyasa değeri botunun](market-cap-robot.md) kotası artar, işlem başına hizmet ücreti düşer ve ortak düğümleri kullanırken işlem başına ücret alınmaz.
 
 Bu sayfa yalnızca abonelik açma ve sorgulamayla ilgilenir; botun kendisi «Piyasa değeri botu» sayfasındadır. Abonelik yalnızca BNB Chain üzerinde açılabilir ve ücret, bağlı cüzdandan doğrudan sözleşmeye ödenir; araya herhangi bir arka uç girmez.

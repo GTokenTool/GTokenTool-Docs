@@ -4,6 +4,8 @@ description: "Mevcut veya içe aktarılmış cüzdandaki tokenları hedef adrese
 
 # Solana varlık taşıma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/migrateAssets)** <!-- tool-cta -->
+
 GTokenTool’un **cüzdan varlığı taşıma** aracı, kaynak cüzdandaki tokenları hedef alıcı adrese aktarır. **Tek cüzdan** (bağlı cüzdan) ve **çok cüzdan** (içe aktarıp toplu taşıma) modlarını destekler. Cüzdan değiştirmek, varlık toplamak veya riski ayırmak için uygundur.
 
 Platform ücreti sayfada anlık olarak gösterilir: **yaklaşık 0.001 SOL / cüzdan** (yardım metninde dışa aktarılan her token hesabı için 0.001 SOL yazar; sayfa ise cüzdan başına 0.001 SOL üzerinden tahmin eder). Alıcıda ilgili token hesabı henüz yoksa gönderen her hesap için yaklaşık **0.00204 SOL** kira öder. Bu araç boş token hesaplarını **kapatmaz** ve kirayı **geri ödemez**.

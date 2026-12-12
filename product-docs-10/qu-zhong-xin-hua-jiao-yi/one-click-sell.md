@@ -4,6 +4,8 @@ description: "Tek tıkla satışa genel bakış: FOUR.MEME, PancakeSwap V2 ve V3
 
 # Tek tıkla satış (FOUR / V2 / V3)
 
+**[Aracı aç](https://www.gtokentool.com/tr/FourSell?chainId=56)** <!-- tool-cta -->
+
 Tek tıkla satış tek bir girişten çalışır; DEX olarak **FOUR.MEME iç havuzu**, **SWAP(V2)** ve **SWAP(V3)** seçilebilir. Birden fazla cüzdanı içe aktardıktan sonra her cüzdan için satış miktarını ayrı ayrı girersiniz; onay, satış ve hizmet ücreti birlikte gönderilir ve mümkün olduğunca aynı bloğa düşer, böylece tek seferde büyük satışın fiyatı kırması önlenir.
 
 Hangi seçeneği kullanacağınız, tokenın likiditesinin nerede olduğuna bağlıdır. Ayrıntılı adımlar DEX’e göre aşağıdaki üç sayfada anlatılır:

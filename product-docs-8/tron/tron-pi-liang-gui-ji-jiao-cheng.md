@@ -1,5 +1,7 @@
 # Collecte groupée sur Tron
 
+**[Ouvrir l'outil](https://tron.gtokentool.com/collect)** <!-- tool-cta -->
+
 L’outil de collecte groupée de GTokenTool rassemble les TRX ou tokens TRC-20 détenus sur plusieurs portefeuilles vers une seule adresse : collez les clés privées des portefeuilles sources, définissez la destination et le montant, puis l’outil signe et envoie chaque transaction.
 
 Les frais de service sont de **2 TRX par adresse collectée** ; l’énergie réseau est facturée en plus. Si une adresse source n’a pas d’énergie, l’outil en loue d’abord **65,000** avant l’envoi. Les clés privées ne servent qu’à la signature locale, dans la mémoire de cette page.

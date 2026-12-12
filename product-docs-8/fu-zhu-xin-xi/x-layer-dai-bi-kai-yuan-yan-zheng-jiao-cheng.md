@@ -4,6 +4,8 @@ description: "Vérifier et publier le code source d’un token X Layer sur l’e
 
 # Vérifier et publier le code source d’un token X Layer
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/managetokens?chainId=196)** <!-- tool-cta -->
+
 Beaucoup d’utilisateurs créent un token avec GTokenTool sans savoir comment le rendre open source. Ce guide explique comment vérifier et publier le code source d’un token X Layer (la chaîne OK).
 
 ## **Qu’est-ce que l’open source ?** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

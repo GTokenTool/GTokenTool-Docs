@@ -4,6 +4,8 @@ description: "Le mode « dump » de la page de gestion de la capitalisation, et 
 
 # Dump rapide multi-thread
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/jupMarket)** <!-- tool-cta -->
+
 Le « dump » est un mode d’exécution de la page « Gestion de la capitalisation » ; le « multi-thread » est une option des « Paramètres avancés » de ce mode. Ce ne sont pas des outils séparés. Le choix de la paire, l’import des portefeuilles et la consultation du journal sont décrits dans [Bot de gestion de la capitalisation](jup-volume-bot.md). Vous pouvez aussi passer par [l’entrée Raydium](raydium-volume-bot.md) puis sélectionner « dump ».
 
 ## Prérequis

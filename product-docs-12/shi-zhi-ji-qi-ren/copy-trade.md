@@ -4,6 +4,8 @@ description: "Copy trading: volg alle V2/V3-pools van één token en kopieer on-
 
 # Copy trading
 
+**[Tool openen](https://www.gtokentool.com/nl/bot/follow?chainId=56)** <!-- tool-cta -->
+
 Copy trading volgt niet het account van een of andere KOL, maar **alle V2/V3-pools** van één token bij de verschillende beurzen (PancakeSwap, Uniswap en hun deployments op elke keten). Verschijnt er in een pool een trade die aan je regels voldoet, dan wordt die hier in verhouding gekopieerd. Omgekeerd kan ook: koopt iemand anders, dan verkoop jij; verkoopt hij, dan koop jij.
 
 Een paar belangrijke instellingen: de whitelist bepaalt «wie je volgt», het bedragsbereik bepaalt «welke orders groot genoeg zijn», de ratio bepaalt «hoeveel je meedoet» en de richting bepaalt «koop je mee of verkoop je mee». Bij een match gaat de transactie er direct uit, zonder tweede bevestiging; de standaardwaarden zijn daarom voorzichtig. Test eerst met kleine bedragen en schaal daarna op.

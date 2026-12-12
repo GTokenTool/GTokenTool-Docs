@@ -4,6 +4,8 @@ description: "Plak een contractadres en ABI om de methoden van elk contract te l
 
 # Contract-aanroeptool: plak een ABI en lees of schrijf elk contract
 
+**[Tool openen](https://www.gtokentool.com/nl/tool/call?chainId=56)** <!-- tool-cta -->
+
 Plak een contractadres en de ABI, en de pagina zet automatisch alle lees- en schrijfmethoden uit die ABI op een rij. Bij leesmethoden vul je de parameters in en lees je direct, zonder handtekening. Bij schrijfmethoden stel je het aantal uitvoeringen en het interval in: 1 betekent één aanroep, N betekent N keer na elkaar.
 
 ## Vereisten

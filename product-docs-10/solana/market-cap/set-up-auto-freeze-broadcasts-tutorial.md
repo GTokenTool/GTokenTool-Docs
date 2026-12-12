@@ -4,6 +4,8 @@ description: "Otomatik dondurma uyarılarını Telegram grubunuza gönderin."
 
 # Otomatik dondurma bildirimlerini ayarlama rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/autoFreeze)** <!-- tool-cta -->
+
 Otomatik dondurma, izlediği durumları belirlediğiniz Telegram grubuna gönderebilir; böylece önce kontrol edip sonra işlem yapabilirsiniz. Bildirimler otomatik dondurmayla birlikte de kullanılabilir. Bu özelliği kullanmak için önce grup ID’sini almanız, bildirim botunu gruba eklemeniz ve ardından otomatik dondurma sayfasına dönüp bildirimi açıp grup ID’sini girmeniz gerekir.
 
 ## Önkoşullar

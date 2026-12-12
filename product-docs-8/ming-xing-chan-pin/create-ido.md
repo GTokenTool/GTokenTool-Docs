@@ -4,6 +4,8 @@ description: "Lancez une campagne IDO : horaires, quotas, taux de conversion et 
 
 # Créer un IDO
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/idov2?chainId=56)** <!-- tool-cta -->
+
 Un IDO est la vente publique de tokens d’un projet sur la chaîne : les utilisateurs échangent une devise donnée contre des tokens du projet à un taux fixe, les fonds levés arrivent en temps réel à l’adresse de réception que vous indiquez, puis chaque participant récupère ses tokens sur la page de l’IDO.
 
 La création de l’IDO couvre les réglages de base : horaires, quotas, taux de conversion et récompenses de parrainage. Le nom du projet, le logo, la bannière, les liens sociaux et le token du projet se renseignent ensuite dans la console. La plateforme prélève 2 % de frais sur le montant levé.

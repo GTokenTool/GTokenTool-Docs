@@ -4,6 +4,8 @@ description: "Genereer lokaal in bulk Solana-walletadressen en privésleutels, e
 
 # Solana: wallets in bulk genereren
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 De tool **wallets in bulk genereren** van GTokenTool maakt meerdere Solana-adressen en privésleutels aan, lokaal in je browser: vul het aantal in, klik op "Wallet genereren" en eventueel daarna op "Excel exporteren". Handig voor een tijdelijke set adressen, het uitdelen van airdrops en vergelijkbare situaties.
 
 Er zijn **geen** servicekosten. Het genereren gebeurt volledig lokaal; het platform kan je herstelzin of privésleutels niet inzien.

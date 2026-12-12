@@ -4,6 +4,8 @@ description: "Fon cüzdanıyla toplu yeni adresler oluşturup sırayla token sat
 
 # Pump yeni adresten alım (↑Makers) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 “Yeni adresten alım”, toplu hâlde yeni Solana adresleri oluşturur; aynı fon cüzdanı her adrese bakiye aktarıp token satın alır. Alımlar cüzdan cüzdan sırayla yürütülür. “Alımdan sonra ana cüzdana geri gönder” varsayılan olarak açıksa alınan tokenlar otomatik olarak ana cüzdana döner; bu yalnızca işlem hareketliliğini ve bağımsız adreslerin alım sayısını artırır, token tutan adres sayısını artırmaz. Sayfanın altında ücret **0.001 SOL** olarak görünür; aynı sayfadaki kılavuz ayrıca hizmet ücretini **yeni cüzdan başına 0.001 SOL** olarak yazıyor.
 
 ## Önkoşullar

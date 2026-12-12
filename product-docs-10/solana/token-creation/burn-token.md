@@ -4,6 +4,8 @@ description: "Bağlı cüzdandan belirli miktarda token yakarak toplam arzı aza
 
 # Solana token yakma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/management/actions/burn-token)** <!-- tool-cta -->
+
 GTokenTool’un token yakma aracı cüzdanınızdaki tokenları yakmak için kullanılır: yakma sonrası bu tokenlar cüzdandan kalıcı olarak çıkar ve tokenın toplam arzı azalır. Sözleşme yazmanız gerekmez; tokenı seçin, miktarı girin ve cüzdanda onaylayın.
 
 Proje ekipleri bunu genellikle deflasyon planlarını uygulamak veya yakma etkinlikleri düzenleyerek topluluğa uzun vadeli bağlılığını göstermek için kullanır. Yakmanın tek başına fiyat artışını garanti etmediğini unutmayın.

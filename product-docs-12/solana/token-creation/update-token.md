@@ -4,6 +4,8 @@ description: "Wijzig naam, symbool, logo, beschrijving en socials van je token, 
 
 # Solana-tokeninfo wijzigen
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/management/actions/update)** <!-- tool-cta -->
+
 Deze tutorial laat zien hoe je de on-chain informatie (metadata) van een al uitgegeven token aanpast: naam, symbool, logo, beschrijving, website en socials. Dat is handig bij een rebranding, een nieuw logo of een fout die je bij het aanmaken hebt gemaakt.
 
 Of het kan, hangt af van het updaterecht (update authority): alleen als je bij het aanmaken geen afstand hebt gedaan van het updaterecht én de wallet waarmee je nu verbonden bent dat recht heeft, kun je iets wijzigen. Zodra het recht is opgegeven, blijft de info zoals die is.

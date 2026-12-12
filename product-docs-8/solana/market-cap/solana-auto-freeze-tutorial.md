@@ -4,6 +4,8 @@ description: "Surveillez les ordres d’achat d’un token selon vos règles et 
 
 # Auto-freeze Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/autoFreeze)** <!-- tool-cta -->
+
 L’auto-freeze surveille les tokens Solana que vous choisissez et traite les comptes de détention qui remplissent vos conditions ; il peut aussi envoyer d’abord une alerte Telegram et vous laisser confirmer. Vous pouvez confier toute la file de tokens à un seul portefeuille, ou associer les portefeuilles aux tokens dans l’ordre. Une fois lancé, gardez la page ouverte.
 
 ## Prérequis

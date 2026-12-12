@@ -4,6 +4,8 @@ description: "Raydium / PumpSwap / Meteora gibi doğrudan havuzlardan likiditeyi
 
 # Solana likidite kaldırma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/remove)** <!-- tool-cta -->
+
 GTokenTool’un **likidite kaldırma** aracı, “token sözleşmesi + karşı token + havuz türü” bilgisiyle doğrudan pozisyonlarınızı bulur ve imzadan sonra ilgili SOL ile tokenları cüzdanınıza geri aktarır.
 
 Platformun hizmet ücreti **0.005 SOL / işlem**’dir (sayfada: `Ücret 0.005 SOL`). Ağ ücreti ayrıca ödenir.

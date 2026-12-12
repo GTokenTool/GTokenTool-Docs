@@ -4,6 +4,8 @@ description: "Genereer lokaal Solana vanity-adressen met een eigen prefix of suf
 
 # Solana: vanity-wallets genereren
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/LiangHao)** <!-- tool-cta -->
+
 De tool **vanity-adressen genereren** van GTokenTool zoekt lokaal naar Solana-adressen met een opgegeven prefix en/of suffix. Je stelt zelf in of hoofdletters en kleine letters verschillen en hoeveel threads er meewerken; handig voor een merkadres of een adres dat je makkelijk herkent.
 
 Er zijn **geen** servicekosten. De tekenset is Base58 (58 tekens) en bevat **geen** `0`, `O`, `I` of `l`.

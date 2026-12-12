@@ -4,6 +4,8 @@ description: "Koop pump.fun-tokens met meerdere geïmporteerde wallets in hetzel
 
 # Pump: kopen in één klik
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpBuy)** <!-- tool-cta -->
+
 “Batchaankoop met geïmporteerde wallets” laat meerdere wallets via routing samen kopen in hetzelfde Jito-bundle. Volgens de uitleg op de pagina kunnen op de Pump bonding curve en PumpSwap ongeveer **10** wallets mee en op Raydium ongeveer **15**; de servicekosten zijn **0.005 SOL per wallet** (abonnement 0.001 SOL) en worden samen met de Jito-tip door de **eerste geïmporteerde wallet** betaald; de slippage staat vast op 100%.
 
 ## Videotutorial

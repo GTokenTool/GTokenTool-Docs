@@ -4,6 +4,8 @@ description: "Sui ağında token bilgilerini güncelleme: token yönetimi sayfas
 
 # Sui ağında token bilgilerini güncelleme rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/Token/management)** <!-- tool-cta -->
+
 GTokenTool’un Sui token yönetimi sayfasında **Bilgileri değiştir** işlevi hazır gelir: **Token yönetimi** bölümünü açın, tokenı arayın veya seçin ve **Bilgileri değiştir** sekmesine geçin; ad, sembol, logo ve açıklamayı başka bir sayfaya gitmeden düzenleyebilirsiniz. Değişiklik yapılıp yapılamayacağı, tokenın meta veri değiştirme yetkisinin elinizde olup olmamasına bağlıdır.
 
 ## Video rehber

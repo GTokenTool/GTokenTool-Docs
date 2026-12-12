@@ -4,6 +4,8 @@ description: "Pazarlama geri dönüşlü token: işlem vergisi otomatik olarak p
 
 # Pazarlama geri dönüşlü token
 
+**[Aracı aç](https://www.gtokentool.com/tr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Pazarlama geri dönüşlü token, alım satım işlemlerinden işlem ücreti alır; bu ücret otomatik olarak pazarlama cüzdanına gider, likidite havuzuna geri döner veya tercihe göre yakılır. Pazarlama bütçesi gerçek işlemlerle kendiliğinden birikir, her seferinde elle para toplamayı gerektirmez; uzun vadeli tanıtım bütçesine ihtiyaç duyan projeler için uygundur.
 
 Alım ve satım vergisi ayrı ayrı ayarlanabilir; geri dönen kısım havuza eklenmeye devam eder, böylece likidite işlem hacmiyle birlikte derinleşir.

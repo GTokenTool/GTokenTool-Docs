@@ -4,6 +4,8 @@ description: "Brûler les LP ou NFT de position des pools Raydium / PumpSwap / M
 
 # Solana : brûler la liquidité d’un pool
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/burnToken)** <!-- tool-cta -->
+
 L’outil de **destruction de liquidité** de GTokenTool permet de brûler les LP ou NFT de position dans les pools pris en charge, ce qui supprime définitivement les droits sur la liquidité correspondante. Les réserves du pool restent en place pour le trading, mais la part brûlée ne peut plus être retirée.
 
 Les frais de service de la plateforme sont de **0.01 SOL** (la page affiche `Frais 0.01 SOL`). Les frais de réseau Solana s’y ajoutent.

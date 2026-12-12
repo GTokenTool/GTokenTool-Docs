@@ -4,6 +4,8 @@ description: "Déployez une collection NFT ERC-721 : nom, symbole, description, 
 
 # Minter un NFT
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/nft?chainId=56)** <!-- tool-cta -->
+
 Créer un NFT revient à déployer une collection ERC-721 sur la chaîne. Une fois la collection créée, vous pouvez continuer à frapper vers n’importe quelle adresse, et le nom, le symbole, la description et le visuel restent modifiables dans la console.
 
 Cette page ne sert qu’à créer la collection : ni vente payante, ni commission de parrainage. Pour une vente payante, voir [Vendre un NFT](nft-sale.md).

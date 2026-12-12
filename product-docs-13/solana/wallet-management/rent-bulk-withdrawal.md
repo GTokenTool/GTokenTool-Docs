@@ -4,6 +4,8 @@ description: "किराया वसूली पेज के «बैच �
 
 # Solana बैच में किराया वापस लेने का ट्यूटोरियल
 
+**[टूल खोलें](https://sol.gtokentool.com/hi/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 बैच में किराया वसूली और «अभी का वॉलेट» वाली किराया वसूली **एक ही टूल** के दो टैब हैं। बैच वाले एंट्री पॉइंट से खोलने पर यह पता खुलता है:
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)

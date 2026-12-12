@@ -4,6 +4,8 @@ description: "Envoyez d’abord le logo sur Four.meme ou un autre hébergement p
 
 # FOURMEME : ajouter un logo
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/bundle)** <!-- tool-cta -->
+
 L’Espace Four de GTokenTool ne stocke pas les images. Le logo doit d’abord être envoyé sur Four.meme (ou un autre hébergement d’images accessible publiquement), pour obtenir un lien du type `https://static.four.meme/...`, à coller ensuite dans le champ Logo URL de l’Espace Four.
 
 ## Prérequis

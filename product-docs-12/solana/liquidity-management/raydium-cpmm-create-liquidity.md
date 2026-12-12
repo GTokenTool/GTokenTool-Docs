@@ -4,6 +4,8 @@ description: "Kies Raydium CPMM op de pagina voor het aanmaken van liquiditeit; 
 
 # Raydium CPMM: liquiditeit toevoegen (pool aanmaken)
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest pooltype "**CPMM**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor **CPMM**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: ongeveer **0.26–0.28 SOL** aan kosten voor het aanmaken on-chain (plus netwerkkosten); de pagina is leidend. Raydium **CPMM** (constant product, de nieuwe standaardpool). Volgens de pagina rekent Raydium bij het aanmaken van een nieuwe CPMM zelf ongeveer **0.2 SOL** (inclusief on-chain accounts en gas; de pagina is leidend).
 
 ## Vereisten

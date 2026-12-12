@@ -4,6 +4,8 @@ description: "Solana cüzdan adreslerini ve özel anahtarlarını tarayıcıda t
 
 # Solana toplu cüzdan adresi oluşturma
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 GTokenTool’un **toplu cüzdan oluşturma** aracı, tarayıcınızda yerel olarak birden çok Solana adresi ve özel anahtar üretir: miktarı girin, “Cüzdan oluştur”a tıklayın, ardından isterseniz “Excel’e aktar” ile kaydedin. Geçici adres matrisleri, airdrop dağıtımı ve benzeri senaryolar için uygundur.
 
 Platformun hizmet ücreti **yoktur**. Üretim tamamen yerelde yapılır; platform kurtarma ifadenize veya özel anahtarınıza erişemez.

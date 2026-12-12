@@ -4,6 +4,8 @@ description: "Sui ağında toplu transfer: tek cüzdandan birden fazla adrese SU
 
 # Sui ağında toplu transfer rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/batchTool/batchTransfer/Token)** <!-- tool-cta -->
+
 GTokenTool’un toplu dağıtım aracı dört mod sunar: **birden çoğa, çoktan bire, çoktan çoğa ve aktarmalı transfer**. Bu rehber en sık kullanılan **birden çoğa** modunu anlatır: tek cüzdandan birden fazla adrese toplu SUI veya token gönderme. Adresleri yapıştırabilir ya da Excel / CSV / TXT listesi yükleyebilirsiniz; tutarlar tek tip olabilir veya aralık içinde rastgele dağıtılabilir.
 
 Platform hizmet ücreti **işlem başına 2 SUI**’dir (sayfada gösterilen tutar geçerlidir); ağ ücreti (gas) ayrıca ödenir.

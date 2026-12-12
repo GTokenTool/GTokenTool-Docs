@@ -4,6 +4,8 @@ description: "Kies Meteora DAMM V2 op de pagina voor het aanmaken van liquiditei
 
 # Meteora DAMM V2: liquiditeit toevoegen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest pooltype "**DAMM V2**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor **DAMM V2**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: reserveer bij voorkeur ongeveer **0.2 SOL**. Meteora **DAMM V2** (dynamische AMM). Je positie kan als NFT verschijnen; kies bij verwijderen of burnen het type D2.
 
 ## Vereisten

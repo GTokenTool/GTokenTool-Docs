@@ -4,6 +4,8 @@ description: "Créez un pool de staking NFT : les utilisateurs déposent des NFT
 
 # Créer un staking NFT minier
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/pledgeNFT?chainId=56)** <!-- tool-cta -->
+
 Le staking NFT minier consiste à déposer des NFT dans un pool pour produire du token de récompense au fil du temps. Un utilisateur peut staker plusieurs NFT à la fois ; les récompenses s’accumulent à la seconde, se réclament à tout moment, et le retrait rend exactement les mêmes NFT.
 
 Le processus de création est presque identique à [Créer un staking minier](create-mining.md) ; la différence tient au dépôt, qui est une collection NFT plutôt qu’un ERC-20.

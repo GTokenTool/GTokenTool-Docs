@@ -4,6 +4,8 @@ description: "pump.fun birleşik eğrisinde önce alım yapın, ardından PumpSw
 
 # Pump taşıma ve alım rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpMigrationAndBuy)** <!-- tool-cta -->
+
 “Pump taşıma ve alım”, tamamlanmış pump.fun birleşik eğrisinde önce alım yapar, ardından PumpSwap’a taşımayı tetikler ve aynı Jito Bundle içinde yeni havuzdan alıma devam eder. İç piyasa ve dış piyasa iki ayrı cüzdan tablosudur. Sarı uyarı adres üst sınırını ve ödemeyi yapan tarafı yazıyor. Bağlantı yokken ana işlem **Connect**’tir; “simülasyon sonucu” ve “toplu alım” düğmeleri görünmez (bu metinler sarı şeritte ve kılavuzda geçer). Sayfanın altında ücret **0.005 SOL** (birim fiyat); kılavuz hizmet ücretinin tüm cüzdan sayısına göre hesaplandığını ve ilk dış piyasa cüzdanı tarafından tek seferde ödendiğini yazıyor. Boş formda DEX / PumpFun seçicisi yoktur.
 
 ## Önkoşullar

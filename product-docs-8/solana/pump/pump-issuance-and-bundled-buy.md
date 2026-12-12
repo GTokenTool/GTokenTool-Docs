@@ -4,6 +4,8 @@ description: "Créez un token sur Pump.fun et regroupez le premier achat du port
 
 # Lancement d’un token PUMP et achat groupé (bundled buy)
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/bundle)** <!-- tool-cta -->
+
 Une fois « Pump : lancement et achat » ouvert, vous pouvez renseigner les informations du token et importer un logo, puis réaliser dans un même Jito Bundle : la création du token pump.fun, le premier achat du portefeuille créateur et, en option, les achats de plusieurs portefeuilles importés. Le bundle s’exécute de façon atomique : tout réussit ou tout échoue. Sans portefeuille connecté, le bouton d’action en bas de page affiche **Connect** ; une fois connecté apparaissent « Créer maintenant » et les paliers de pourboire (bribe).
 
 ## Tutoriel vidéo

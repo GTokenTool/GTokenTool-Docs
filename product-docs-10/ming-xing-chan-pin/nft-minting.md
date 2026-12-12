@@ -4,6 +4,8 @@ description: "ERC-721 NFT koleksiyonu dağıtın: ad, kısaltma, açıklama, ade
 
 # NFT oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/nft?chainId=56)** <!-- tool-cta -->
+
 NFT oluşturma, zincirde bir ERC-721 koleksiyonu dağıtmak demektir. Koleksiyon oluşturulduktan sonra herhangi bir adrese sürekli basım yapılabilir; ad, kısaltma, açıklama ve kapak görseli sonradan konsoldan değiştirilebilir.
 
 Bu sayfa yalnızca koleksiyon oluşturur; ücretli satış ve davet getirisi içermez. Ücretli basım yapmak istiyorsanız [NFT satışı](nft-sale.md) sayfasına bakın.

@@ -4,6 +4,8 @@ description: "Stuur de meldingen van automatisch bevriezen naar een Telegram-gro
 
 # Auto-freezemeldingen instellen
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/autoFreeze)** <!-- tool-cta -->
+
 Met automatisch bevriezen kun je gedetecteerde situaties naar een Telegram-groep van jouw keuze sturen, zodat je eerst kunt beoordelen en daarna handelen; je kunt het ook samen met automatisch bevriezen gebruiken. Daarvoor heb je eerst het groeps-ID nodig, nodig je de meldingsbot uit in de groep en ga je daarna terug naar de auto-freezepagina om de meldingen aan te zetten en het groeps-ID in te vullen.
 
 ## Vereisten

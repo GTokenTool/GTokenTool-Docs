@@ -4,6 +4,8 @@ description: "Générer en local une adresse Solana vanity avec un préfixe ou u
 
 # Solana : générer un portefeuille vanity
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/LiangHao)** <!-- tool-cta -->
+
 L’outil de **génération d’adresses vanity** de GTokenTool recherche en local une adresse Solana comportant un préfixe et/ou un suffixe donné. Vous pouvez choisir la sensibilité à la casse et le nombre de threads ; idéal pour une adresse de réception de marque ou une adresse facilement reconnaissable.
 
 Les frais de service de la plateforme sont **nuls**. Le jeu de caractères est Base58 (58 caractères au total) et **exclut** `0`, `O`, `I` et `l`.

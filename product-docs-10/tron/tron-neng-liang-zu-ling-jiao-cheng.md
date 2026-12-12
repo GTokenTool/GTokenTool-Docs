@@ -1,5 +1,7 @@
 # Tron enerji kiralama rehberi
 
+**[Aracı aç](https://tron.gtokentool.com/energy)** <!-- tool-cta -->
+
 GTokenTool'un enerji kiralama aracıyla TRON enerjisini saatlik olarak satın alabilirsiniz: kiralama miktarını ve süreyi seçin, cüzdanla ödeyin, enerji ödeme yaptığınız adrese delege edilir ve yaklaşık **6 saniye** içinde hesabınıza geçer. Bir TRC-20 transferi yaklaşık 32.000 enerji harcar; enerji kiralamak genellikle doğrudan TRX yakmaktan daha ucuzdur.
 
 Tek işlemde kiralama **65.000** enerjiden başlar, en fazla **2.000.000.000** enerji alınabilir; süre seçenekleri 15 dakika, 1 saat, 3 saat ve 1 gündür. Fiyat piyasa fiyatına göre hesaplanır ve **enerji başına 100 sun** üst sınırı vardır; piyasa bu sınırı aşarsa sipariş durur.

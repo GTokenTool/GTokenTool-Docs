@@ -4,6 +4,8 @@ description: "Her gönderim cüzdanı bir alıcı adrese karşılık gelir; çif
 
 # Çoktan çoğa transfer
 
+**[Aracı aç](https://www.gtokentool.com/tr/sendertoken/many-to?chainId=56-many?chainId=56)** <!-- tool-cta -->
+
 Çoktan çoğa transfer, bir cüzdanın tokenları listenin tamamına göndermesi değil, «1. gönderim cüzdanı 1. adrese, 2. cüzdan 2. adrese» şeklinde satır satır eşleştirme yapmasıdır. Her çifti kaynak cüzdanın kendisi imzalar; tutarları tek tip belirleyebilir veya her çift için ayrı tutar ve gönderim temposu ayarlayabilirsiniz. Birden fazla cüzdandaki bakiyeyi bir listeye göre dağıtmak için uygundur.
 
 ## Önkoşullar

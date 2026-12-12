@@ -4,6 +4,8 @@ description: "Leest owner() op de keten en draagt het contracteigendom over aan 
 
 # Eigendomstool: contracteigendom overdragen / opgeven
 
+**[Tool openen](https://www.gtokentool.com/nl/tool/ownership?chainId=56)** <!-- tool-cta -->
+
 De eigendomstool leest eerst `owner()` van het contract en zet de huidige eigenaar voor je neer; daarna bepaal je aan wie je het overdraagt of dat je het helemaal opgeeft. Na het opgeven werken instellingen als tarieven wijzigen, extra minten en blacklist voor niemand meer, ook niet voor jou. Beide schrijfacties worden eerst gesimuleerd voordat je ondertekent.
 
 ## Vereisten

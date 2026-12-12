@@ -4,6 +4,8 @@ description: "Créer une paire stable sur PancakeSwap V3 avec un seul token : ch
 
 # Créer un pool stable V3
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/stableSwap?chainId=56)** <!-- tool-cta -->
+
 Le pool stable V3 de GTokenTool ne dépose que le token du projet : au prix que vous indiquez, la liquidité est placée sur un seul côté de la paire « token du projet × stablecoin », dans une plage étroite. Compatible avec PancakeSwap V3, il utilise un palier de frais fixe de 0,01 % et convient aux actifs peu volatils, comme les stablecoins et les tokens fongibles.
 
 Le pool stable n’accepte que les **tokens standards** ; si votre token a une taxe ou un autre mécanisme, passez par un pool V2.

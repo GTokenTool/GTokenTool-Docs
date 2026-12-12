@@ -4,6 +4,8 @@ description: "Bileşik faizli token: elde tutulan bakiye günlük faiz oranıyla
 
 # Bileşik faizli token
 
+**[Aracı aç](https://www.gtokentool.com/tr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Bileşik faizli token, belirlenen süre boyunca elde tutulan bakiyenin günlük faiz oranıyla sürekli bileşiklenmesini sağlar: bakiye zamanla kendiliğinden büyür, süre dolduğunda artış durur ve son değer korunur, anaparaya geri dönmez.
 
 Uzun vadeli elde tutmayı açıkça teşvik etmek isteyen projeler için uygundur. Faiz parametrelerini dağıtım sırasında ayarlayabilir, istemiyorsanız kapalı bırakıp sonradan token konsolundan ekleyebilirsiniz; faiz başladıktan sonra parametreler kilitlenir.

@@ -4,6 +4,8 @@ description: "Orca के आधिकारिक इंटरफ़ेस य�
 
 # Orca में लिक्विडिटी बनाने/हटाने (पूल जोड़ने) का ट्यूटोरियल
 
+**[टूल खोलें](https://sol.gtokentool.com/hi/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca, Solana के प्रमुख DEX में से एक है। आप Orca के आधिकारिक UI पर पूल जोड़ सकते हैं, या GTokenTool [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) में **Orca** चुन सकते हैं।
 
 ## ज़रूरी तैयारी

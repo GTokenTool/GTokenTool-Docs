@@ -1,5 +1,7 @@
 # Tron'da toplu token gönderimi rehberi
 
+**[Aracı aç](https://tron.gtokentool.com/batchSender)** <!-- tool-cta -->
+
 GTokenTool'un toplu gönderim aracı, **tek bir cüzdandan** birden çok adrese TRX veya TRC-20 token göndermenizi sağlar: adres ve tutarları yapıştırın ya da dosya yükleyin, kontrol edip tek imzayla partiler hâlinde gönderin. Airdrop, ödül dağıtımı ve çok adresli transferler için idealdir.
 
 Platformun hizmet ücreti **parti başına 30 TRX**'tir; bir parti en fazla **200** adres içerir, ücret adres başına alınmaz. Ağ enerjisi ayrıca hesaplanır. TRX ve herhangi bir TRC-20 token aynı akışla gönderilir.

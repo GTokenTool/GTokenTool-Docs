@@ -4,6 +4,8 @@ description: "Alle stappen voor bulkverzending op TON"
 
 # Tokens in bulk versturen op TON
 
+**[Tool openen](https://ton.gtokentool.com/send)** <!-- tool-cta -->
+
 Met de tool voor bulkverzending stuur je in één keer TON of Jetton naar meerdere adressen. Je vult het tokenadres in, plakt of uploadt de lijst met ontvangers, controleert de preview en ondertekent per batch in je wallet. Maximaal 100 adressen per batch, servicekosten 0.02 TON per adres, netwerkkosten apart.
 
 ## Videotutorial

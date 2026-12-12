@@ -4,6 +4,8 @@ description: "Token à dividendes aux détenteurs : la taxe de transaction est c
 
 # Token à dividendes aux détenteurs
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Le token à dividendes aux détenteurs convertit une partie des frais d’achat et de vente en une devise de dividendes définie, puis la distribue aux détenteurs qui atteignent la détention minimale, au prorata de leur position. Plus vous détenez et plus vous conservez longtemps, plus vous recevez.
 
 Les dividendes proviennent des transactions réelles : leur montant dépend du volume. La logique du contrat est plus complexe que celle d’un token standard et le gas de transaction est plus élevé.

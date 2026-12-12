@@ -4,6 +4,8 @@ description: "Maak op Flap een token aan en doe meteen de eerste aankoop vanaf m
 
 # Flap: token maken met gebundelde aankoop
 
+**[Tool openen](https://www.gtokentool.com/nl/flap)** <!-- tool-cta -->
+
 De **Flap-internemarkt van GTokenTool** bundelt «een Flap-token aanmaken» en «aankopen op de internemarkt vanaf meerdere wallets» in één bundle, zodat aanmaken en aankopen zo veel mogelijk in hetzelfde blok vallen. De pagina biedt twee uitgiftemodi:
 
 * **Alleen de internemarkt bundelen**: aanmaken en aankopen op de internemarkt in hetzelfde blok, zonder overgang naar de externemarkt;

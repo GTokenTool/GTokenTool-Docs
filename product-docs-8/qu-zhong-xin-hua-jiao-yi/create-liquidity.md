@@ -4,6 +4,8 @@ description: "Ajouter ou retirer de la liquidité V2 d’un token sur GTokenTool
 
 # Ajouter / retirer de la liquidité V2
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/addliquidity?chainId=56)** <!-- tool-cta -->
+
 L’outil d’ajout de liquidité V2 de GTokenTool réunit « création de pool » et « retrait de pool » sur une seule page : après avoir saisi l’adresse du token émis par la plateforme, le token de base et la route sont lus automatiquement, et il suffit de renseigner les quantités des deux côtés pour ajouter de la liquidité. Vous pouvez ensuite retirer vos LP sur la même page. Si le pool n’existe pas, l’ajout crée la paire au prorata de votre dépôt.
 
 ## Tutoriel vidéo

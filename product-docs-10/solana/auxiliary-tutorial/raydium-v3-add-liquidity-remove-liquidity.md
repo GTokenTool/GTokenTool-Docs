@@ -4,6 +4,8 @@ description: "Raydium standart / CPMM gibi resmi arayüzlerde havuz açma ve kal
 
 # Raydium V3 likidite ekleme ve kaldırma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Topluluk dokümanlarında "Raydium V3" genellikle **kendi OpenBook marketini oluşturmanın gerekmediği, ücreti daha düşük standart havuz (CPMM vb.)** yolunu ifade eder. Düğme metinleri için Raydium resmi sitesinin güncel arayüzü esas alınmalıdır; GTokenTool’da bu yol CreatePool içindeki **CPMM** (ve CLMM gibi) seçeneklerine karşılık gelir.
 
 ## Video rehberi

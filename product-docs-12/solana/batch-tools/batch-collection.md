@@ -4,6 +4,8 @@ description: "Solana bulkinzameling: SOL of tokens uit meerdere wallets naar é�
 
 # Solana: bulkinzameling
 
+**[Tool openen](https://sol.gtokentool.com/nl/batchTool/gather)** <!-- tool-cta -->
+
 Met de bulkinzameling-tool van GTokenTool breng je SOL of SPL-tokens uit **meerdere wallets** over naar **hetzelfde ontvangstadres**. Nadat je de wallets hebt geïmporteerd, kies je een aanpak ("Alles versturen", "Bedrag innen" of "Saldo behouden") en voer je die in bulk uit, zodat je niet wallet voor wallet hoeft over te maken.
 
 De servicekosten van het platform bedragen **0.0005 SOL per adres** (gerekend over de adressen die daadwerkelijk worden geïnd). Volgens de uitleg op de pagina gaan er per transactie ongeveer **8** SOL-wallets of ongeveer **5** tokenwallets mee; de melding op de pagina vlak voor het versturen is leidend.

@@ -4,6 +4,8 @@ description: "Kies PumpSwap op de pagina voor het aanmaken van liquiditeit en ma
 
 # PumpSwap: liquiditeit toevoegen en kopen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest het platformtabblad "**PumpSwap**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor **PumpSwap**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: ongeveer **0.01 SOL** aan on-chain kosten plus netwerkkosten. Een **PumpSwap**-pool. Na het aanmaken beheer je PumpSwap-LP met de tools voor verwijderen, burnen en in bulk verwijderen.
 
 ## Vereisten

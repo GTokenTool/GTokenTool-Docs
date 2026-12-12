@@ -4,6 +4,8 @@ description: "İçe aktarılan cüzdanlarla pump.fun tokenına sürekli küçük
 
 # Pump mikro hacim işlemleri rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpMicroTrade)** <!-- tool-cta -->
+
 “Mikro işlem”, içe aktarılan cüzdanlarla seçilen tokena tekrar tekrar küçük alım emirleri gönderir. Tek işlem alım tutarı aralığını, uygulama aralığını, cüzdan sırasını ve işlem turu sayısının sınırlanıp sınırlanmayacağını ayarlayabilirsiniz. Pump ana sayfasında görünüp görünmemek platformun kurallarına bağlıdır; araç görünürlük sonucu garanti etmez. Çalışma süresince sayfayı açık tutun.
 
 ## Video rehberi

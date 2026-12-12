@@ -1,5 +1,7 @@
 # Tron'da toplu toplama rehberi
 
+**[Aracı aç](https://tron.gtokentool.com/collect)** <!-- tool-cta -->
+
 GTokenTool'un toplu toplama aracı, birden çok cüzdandaki TRX veya TRC-20 varlığını tek bir adreste biriktirmenizi sağlar: kaynak cüzdanların özel anahtarlarını yapıştırın, toplama hedefini ve tutarı belirleyin, araç her işlemi sırayla imzalayıp gönderir.
 
 Platformun hizmet ücreti **toplanan her adres için 2 TRX**'tir; ağ enerjisi ayrıca hesaplanır. Kaynak adreste enerji yoksa araç önce **65.000** enerji kiralayıp öyle gönderir. Özel anahtarlar yalnızca bu sayfanın belleğinde, yerel imzalama için kullanılır.

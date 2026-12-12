@@ -4,6 +4,8 @@ description: "LP tokenlarını kara delik adresine göndererek bu likiditeyi kal
 
 # TON likidite yakma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/fluidity/burn)** <!-- tool-cta -->
+
 Likidite yakma aracı, cüzdandaki STON.fi LP tokenlarını kara delik adresine göndererek dolaşımdan kalıcı olarak çıkarmak için kullanılır. Yakma sonrasında kimse bu LP’leri geri alamaz, havuzdaki karşılık gelen likidite kalıcı olarak kilitlenir; bu **geri alınamaz** bir işlemdir.
 
 Platform hizmet ücreti **cüzdan işlemi başına 2 TON**'dur, zincir üstü gas ayrıca ödenir; cüzdan bağlayabilir, dilerseniz özel anahtar veya kurtarma ifadesiyle yerel imza da kullanabilirsiniz.

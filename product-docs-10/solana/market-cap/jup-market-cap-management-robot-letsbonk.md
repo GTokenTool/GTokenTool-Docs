@@ -5,6 +5,8 @@ hidden: true
 
 # Letsbonk tokenlerinde Jupiter piyasa değeri rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/jupMarket)** <!-- tool-cta -->
+
 İşlem yapmak istediğiniz token Bonk platformundaysa yine aynı "Piyasa değeri yönetimi" sayfasını kullanırsınız. "DEX seçimi"nde "Bonk"u seçmeniz yeterli. Mevcut açılır menüde Letsbonk veya LetsBonk adı yok, ayrı bir Letsbonk arayüzü de bulunmuyor.
 
 Tam adımlar (token çifti seçimi, cüzdan içe aktarma, dört mod, ücretler ve çalışma günlüğü) için [Jup piyasa değeri yönetim botu rehberi](jup-volume-bot.md) sayfasına bakın. Bu sayfa yalnızca Bonk’un nasıl seçileceğini anlatır.

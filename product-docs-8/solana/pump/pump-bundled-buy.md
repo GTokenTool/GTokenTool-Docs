@@ -4,6 +4,8 @@ description: "Achetez un token pump.fun avec plusieurs portefeuilles importés d
 
 # Achat en un clic sur Pump
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpBuy)** <!-- tool-cta -->
+
 « Achat par lots avec des portefeuilles importés » permet à plusieurs portefeuilles d’acheter ensemble, via un routage, dans un même Jito Bundle. La page indique : environ **10** portefeuilles maximum pour la plateforme interne Pump et PumpSwap, environ **15** pour Raydium ; **0.005 SOL** de frais de service par portefeuille (0.001 SOL pour les abonnés), payés avec le pourboire Jito par le **premier portefeuille importé** ; slippage fixé à 100 %.
 
 ## Tutoriel vidéo

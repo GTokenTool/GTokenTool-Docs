@@ -4,6 +4,8 @@ description: "Tokenleri doğrudan belirttiğiniz cüzdan adreslerine satın alı
 
 # Hedefli alım rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/airdropSection/buyToDesignatedAddress)** <!-- tool-cta -->
+
 Hedefli alım, tokenleri doğrudan girdiğiniz cüzdan adreslerine satın alır; her satıra bir adres yazılır ve tokenler önce fon cüzdanına geçmez. Ödemeyi SOL, USDC veya USDT ile yapabilir ve işlem platformunu kendiniz seçebilirsiniz. Her alım için 0.001 SOL hizmet ücreti alınır ve bu ücret ilgili alım işleminin içine yazılır. Listedeki adresler birer kez denenir ve sonra otomatik olarak durur.
 
 ## Önkoşullar

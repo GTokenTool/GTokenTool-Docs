@@ -4,6 +4,8 @@ description: "Four.meme’de token oluştururken birden fazla cüzdanla ilk alı
 
 # FOUR token oluşturma ve bundle alım rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/bundle)** <!-- tool-cta -->
+
 **GTokenTool Four alanı**, «Four.meme tokenı oluşturma» ve «birden fazla cüzdanla ilk alım» adımlarını tek bir bundle’a paketler: oluşturma işlemi ile cüzdanların alımları mümkün olduğunca aynı bloğa düşer, token çıkarma ile ilk alım arasındaki ön koşma (front-run) penceresi daralır.
 
 Tüm süreçte **tarayıcı cüzdanı bağlamanız gerekmez**; ödeme ve oluşturma işlemleri sayfada içe aktardığınız veya oluşturduğunuz cüzdanlarla yapılır, özel anahtarlar yalnızca yerel olarak imzalanır.

@@ -4,6 +4,8 @@ description: "Vergrendel ERC-20-tokens tot een gekozen moment en neem ze daarna 
 
 # Tokenvergrendeling aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Bij een tokenvergrendeling gaat een bepaald aantal tokens in een lockcontract, waar niemand ze voor de ontgrendeltijd kan opnemen. Dat wordt vaak gebruikt voor teamaandelen, een community-kluis, investeerdersallocaties en andere zaken waarbij je een publieke belofte wilt doen.
 
 De vergrendeling wordt on-chain vastgelegd, dus de community kan die in een block explorer controleren. Na het verstrijken van de termijn ga je naar [Mijn lockrecords](https://www.gtokentool.com/lockrecords?chainId=56) om te ontgrendelen en je tokens terug te halen.

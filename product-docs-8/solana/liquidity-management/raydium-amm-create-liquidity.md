@@ -4,6 +4,8 @@ description: "Choisir Raydium AMM V4 sur la page unifiée de création de liquid
 
 # Raydium AMM : créer de la liquidité (ajouter un pool)
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 L’outil de **création de pool de liquidité** de GTokenTool réunit la création de pools sur plusieurs plateformes dans une seule page : connectez le portefeuille, choisissez le type de pool « **AMM V4** », renseignez la paire et les quantités (ou le prix), puis signez pour envoyer la transaction on-chain. L’entrée en production est unifiée sur [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) ; cette page ne détaille que le parcours **AMM V4**. Les frais de service de la plateforme sont de **0.08 SOL / pool** (facturés une fois à la création). S’y ajoutent on-chain les frais de création de pool et le rent de compte de la plateforme de trading : sur mainnet, au-delà de la liquidité de cotation, comptez couramment un ordre de grandeur d’environ **0.80 SOL** au total (création du marché incluse) ; sur testnet, les frais de création de pool plus élevés de Raydium peuvent porter le total à environ **1.65 SOL**. Raydium **AMM V4** (souvent appelé AMM V2/V4 ou pool standard dans la documentation : il s’agit en réalité du même type d’AMM standard).
 
 ## Tutoriel vidéo

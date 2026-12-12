@@ -4,6 +4,8 @@ description: "Upload je logo eerst op Four.meme of een andere openbare plek, kop
 
 # Logo uploaden voor FOUR.MEME
 
+**[Tool openen](https://www.gtokentool.com/nl/bundle)** <!-- tool-cta -->
+
 De Four-zone van GTokenTool bewaart geen afbeeldingen. Je uploadt het logo eerst op Four.meme (of een andere openbaar bereikbare afbeeldingshost), kopieert de link in de vorm van `https://static.four.meme/...` en plakt die in het veld Logo-URL van de Four-zone.
 
 ## Vereisten

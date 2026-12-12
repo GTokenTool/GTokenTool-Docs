@@ -4,6 +4,8 @@ description: "Solana tokenının sahip adreslerini ve bakiyelerini ücretsiz dı
 
 # Solana token snapshot rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/Snapshot)** <!-- tool-cta -->
+
 GTokenTool’un token snapshot aracı bir tokenın belirli bir andaki dağılımını okur, belirlediğiniz koşullara göre sahip adreslerini filtreler ve xlsx dosyası olarak dışa aktarır. Araç ücretsizdir ve cüzdan bağlamanız gerekmez.
 
 Snapshot’lar genellikle airdrop dağıtımı, oy hakkı veya ödül listesi belirlemek için kullanılır; token yoğunlaşmasını görmek ve büyük sahipleri tespit etmek için de yararlıdır.

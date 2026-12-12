@@ -4,6 +4,8 @@ description: "Fermer des comptes et récupérer le rent en mode « Importer des 
 
 # Solana : récupérer le rent par lots
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/rentRecovery?mode=batch)** <!-- tool-cta -->
+
 La récupération du rent par lots et la récupération du rent sur le « Portefeuille actuel » sont deux onglets du **même outil**. L’entrée par lots redirige vers :
 
 [https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch](https://sol.gtokentool.com/zh-CN/walletManagement/rentRecovery?mode=batch)

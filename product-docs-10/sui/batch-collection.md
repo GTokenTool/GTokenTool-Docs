@@ -4,6 +4,8 @@ description: "Sui ağında toplu toplama: birden fazla cüzdandaki varlıkları 
 
 # Sui ağında toplu toplama rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/batchTool/batchTransfer/manyToOne)** <!-- tool-cta -->
+
 GTokenTool toplu dağıtım aracının **çoktan bire** modu, **birden fazla cüzdanda** bulunan varlıkları **tek bir hedef adreste** toplamak için kullanılır. Kaynak cüzdanların özel anahtarlarını içe aktarıp toplama adresini girmeniz yeterlidir; farklı cüzdanlara dağılmış SUI veya tokenları toplu olarak geri alabilirsiniz.
 
 Platform hizmet ücreti **kaynak cüzdan başına 0.1 SUI**’dir; ağ ücreti (gas) ayrıca ödenir. Her kaynak cüzdanda en az 0.102 SUI bulunmalıdır (0.1 hizmet ücreti + 0.002 gas payı); bu bakiyenin altındaki cüzdanlar atlanır.

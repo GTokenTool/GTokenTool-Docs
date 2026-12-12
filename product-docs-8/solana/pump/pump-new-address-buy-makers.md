@@ -4,6 +4,8 @@ description: "Créez des adresses en lot avec un portefeuille de financement, pu
 
 # Achat depuis de nouvelles adresses sur Pump (↑Makers)
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 « Achat depuis de nouvelles adresses » crée en lot de nouvelles adresses Solana, puis un même portefeuille de financement approvisionne chacune d’elles et achète le token. Les achats s’exécutent portefeuille par portefeuille, en séquence. Avec « Revendre vers le portefeuille principal après l’achat » activée par défaut, les tokens achetés reviennent automatiquement au portefeuille principal : l’opération augmente l’activité de trading et le nombre d’achats depuis des adresses distinctes, mais pas le nombre d’adresses détentrices. Les frais affichés en bas de page sont de **0.001 SOL** ; le guide de la même page indique par ailleurs **0.001 SOL de frais de service par nouveau portefeuille**.
 
 ## Prérequis

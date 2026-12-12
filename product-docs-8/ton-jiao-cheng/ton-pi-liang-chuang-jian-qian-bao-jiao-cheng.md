@@ -4,6 +4,8 @@ description: "Générez localement dans le navigateur des adresses et clés priv
 
 # Créer des portefeuilles par lots sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/send?tab=2)** <!-- tool-cta -->
+
 L’outil de création de portefeuilles par lots génère plusieurs adresses et clés privées TON en une seule fois : saisissez la quantité, cliquez sur « Générer les portefeuilles » ; les paires de clés sont créées localement dans le navigateur, la progression s’affiche en temps réel, vous pouvez arrêter à tout moment et exporter l’ensemble vers Excel. Idéal pour préparer des comptes secondaires avant un envoi par lots ou une collecte groupée.
 
 Il n’y a pas de limite de 500 portefeuilles ; une nouvelle génération remplace le tableau courant sans s’additionner. Un nouveau portefeuille démarre avec 0 TON : il faut d’abord y transférer du TON pour pouvoir émettre des transactions.

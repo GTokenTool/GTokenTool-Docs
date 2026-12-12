@@ -4,6 +4,8 @@ description: "TON of Jetton van meerdere TON-wallets naar één adres brengen."
 
 # Bulkinzameling op TON
 
+**[Tool openen](https://ton.gtokentool.com/collection)** <!-- tool-cta -->
+
 Met de tool voor bulkinzameling breng je TON of Jetton van meerdere wallets naar één ontvangstadres: je plakt de herstelzinnen of privésleutels van de bronwallets, stelt het doel en het bedrag in, en de tool ondertekent lokaal per wallet en verstuurt. Handig om saldo's van kleine wallets terug te halen naar je hoofdwallet.
 
 Per pagina verwerk je maximaal **200** wallets; voor elke wallet die met succes wordt leeggemaakt, betaal je **0.02 TON** servicekosten en reken je op ongeveer **0.001 TON per wallet** aan netwerkkosten. Privésleutels worden alleen in het geheugen van de huidige pagina gebruikt voor lokale ondertekening en worden niet geüpload.

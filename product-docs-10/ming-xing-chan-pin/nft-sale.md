@@ -4,6 +4,8 @@ description: "Ücretli basım ve en fazla 8 seviyeli davet getirisi içeren NFT 
 
 # NFT satışı
 
+**[Aracı aç](https://www.gtokentool.com/tr/nft/sale?chainId=56)** <!-- tool-cta -->
+
 NFT satışı, zincirde ücretli basım içeren bir sözleşme dağıtmaktır: kullanıcılar sizin belirlediğiniz fiyattan ve ödeme para birimiyle NFT basar, davet edenler kademeye göre getiri alır. Fiyat, ödeme para birimi, en fazla adet ve adres başına limit oluşturma sırasında ayarlanır; oluşturduktan sonra konsoldan düzenlenebilir.
 
 Yalnızca sürekli basım yapılabilen bir NFT koleksiyonu istiyor, fiyat ve getiri istemiyorsanız [NFT oluşturma](nft-minting.md) yeterlidir.

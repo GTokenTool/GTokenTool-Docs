@@ -4,6 +4,8 @@ description: "Token met «zwart gat»-dividend: een deel van de transactiekosten
 
 # Token met «zwart gat»-dividend maken
 
+**[Tool openen](https://www.gtokentool.com/nl/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Dit type int kosten op aan- en verkopen. Een deel gaat naar het zwarte-gatadres en wordt geburnd, een deel beloont houders die zelf hun tokens naar het zwarte-gatadres sturen. In welke munt er wordt uitbetaald en hoe de tarieven zijn verdeeld, leg je bij de deployment vast; het dividendtoken kun je daarna niet meer wijzigen.
 
 Het dividend hangt af van echt handelsvolume en van gebruikers die zelf burnen: het ontstaat niet uit het niets. De logica van dit contract is complex en de gas per transactie is hoger; gebruik het daarom niet op ketens waar gas duur is, zoals Ethereum.

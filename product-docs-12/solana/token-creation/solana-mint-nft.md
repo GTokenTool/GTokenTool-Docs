@@ -5,6 +5,8 @@ hidden: true
 
 # Een NFT maken op Solana
 
+**[Tool openen](https://sol.gtokentool.com/nl/Token/createToken)** <!-- tool-cta -->
+
 Deze pagina volgt de volgorde van het aanmaakscherm en legt stap voor stap uit hoe je met GTokenTool een NFT op Solana maakt: wallet verbinden, NFT-modus kiezen, afbeelding uploaden, gegevens invullen, rechten instellen en tot slot bevestigen. Bij elke stap staat een schermafbeelding, handig als je dit voor het eerst doet.
 
 Het is dezelfde functie als in [Solana NFT maken](mint-nft.md); die pagina heeft ook een videodemonstratie.

@@ -4,6 +4,8 @@ description: "Sui-wallets in bulk genereren: lokaal adressen en privésleutels a
 
 # Sui-wallets in bulk aanmaken
 
+**[Tool openen](https://sui.gtokentool.com/nl/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 Handmatig veel Sui-wallets aanmaken kost veel tijd, vooral het back-uppen van de herstelzinnen. Met de bulkwallet-tool van GTokenTool vul je alleen een aantal in; de browser maakt lokaal walletadressen en privésleutels aan en exporteert ze als Excel-bestand, zodat je ze direct kunt importeren in bulkverzending of market-making-tools.
 
 Het genereren gebeurt volledig lokaal in de browser, zonder server en zonder kosten.

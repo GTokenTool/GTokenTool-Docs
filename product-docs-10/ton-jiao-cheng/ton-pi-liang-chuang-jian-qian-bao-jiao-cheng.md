@@ -4,6 +4,8 @@ description: "Tarayıcıda yerel olarak toplu TON V4R2 cüzdan adresi ve özel a
 
 # TON toplu cüzdan oluşturma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/send?tab=2)** <!-- tool-cta -->
+
 Toplu cüzdan oluşturma aracı, tek seferde birden fazla TON cüzdan adresi ve özel anahtarı üretmek için kullanılır: sayıyı girip "Cüzdan oluştur"a tıklarsınız, anahtar çifti tarayıcıda yerel olarak üretilir, ilerleme canlı gösterilir, istediğiniz an durdurabilirsiniz ve sonucu Excel olarak topluca aktarabilirsiniz. Toplu gönderim veya toplu toplama öncesinde yan cüzdan hazırlamak için uygundur.
 
 Üretim sayısının 500 gibi bir üst sınırı yoktur; yeniden üretim, mevcut tabloyu yeni bir partiyle değiştirir, üzerine ekleme yapmaz. Yeni cüzdanların başlangıç bakiyesi 0 TON’dur; işlem başlatabilmek için önce TON aktarmanız gerekir.

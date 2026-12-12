@@ -5,6 +5,8 @@ hidden: true
 
 # Créer un token Solana à dividendes
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/createToken)** <!-- tool-cta -->
+
 Le token à dividendes repose sur le standard Token-2022 : vous fixez un taux de frais de transfert à la création, puis les frais prélevés à chaque transfert sont redistribués automatiquement aux détenteurs, au prorata. Autrement dit, chaque transaction génère un dividende. Toute l’opération se fait depuis une interface visuelle, sans écrire de smart contract.
 
 Si vous préférez percevoir les frais vous-même et les retirer, consultez [Créer un token SPL Token-2022 avec frais de transfert](token-2022-creation.md).

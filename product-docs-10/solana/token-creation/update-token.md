@@ -4,6 +4,8 @@ description: "Güncelleme yetkiniz elinizdeyken tokenın adını, sembolünü, l
 
 # Solana’da token bilgilerini güncelleme rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/management/actions/update)** <!-- tool-cta -->
+
 Bu rehber, yayınlanmış bir tokenın zincir üstü görünen bilgilerini (meta verilerini) nasıl değiştireceğinizi anlatır: token adı, sembol, logo, açıklama, resmi site ve sosyal medya bağlantıları. Yaygın kullanım alanları marka yenileme, logo değiştirme veya oluşturma sırasında yanlış girilen bilgileri düzeltmedir.
 
 Değişiklik yapıp yapamayacağınız güncelleme yetkisine (Update Authority) bağlıdır: yalnızca token oluşturulurken güncelleme yetkisinden vazgeçilmediyse ve bu yetki şu anda bağlı cüzdanda ise değişiklik yapabilirsiniz. Yetkiden vazgeçildiğinde bilgiler bir daha değiştirilemez.

@@ -4,6 +4,8 @@ description: "Aide pour ajouter et retirer de la liquidité sur les interfaces o
 
 # Raydium V3 : ajouter / retirer de la liquidité
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Dans la documentation communautaire, « Raydium V3 » désigne souvent le parcours **des pools standard sans OpenBook à créer soi-même et à frais réduits (CPMM, etc.)**. Les libellés de boutons exacts dépendent de l’interface actuelle de Raydium ; sur GTokenTool, cela correspond aux options **CPMM** (et CLMM, etc.) de CreatePool.
 
 ## Tutoriel vidéo

@@ -4,6 +4,8 @@ description: "Stuur SOL via meerdere lokaal gegenereerde tussenadressen in meerd
 
 # SOL doorsturen via tussenadressen
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/relayTransfer)** <!-- tool-cta -->
+
 Met de tool **doorsturen via tussenadressen** (in de navigatie onder **bulktools**) stuurt GTokenTool SOL van je betaalwallet via een aantal lokaal gegenereerde tussenadressen naar het uiteindelijke ontvangstadres. Handig als je het directe verband tussen verzender en ontvanger wilt verkleinen.
 
 De servicekosten bedragen **0.0001 SOL per tussenadres**. Daar komen per stap netwerkkosten van ongeveer **0.000005 SOL** bij en optioneel een Jito-tip (standaard 0.0001, of 0.0003 voor snel, 0.0008 voor extra snel, of een eigen bedrag). Wat aankomt is ongeveer: ingevoerd bedrag − servicekosten × aantal tussenstappen − netwerkkosten per stap − Jito-tip per stap.

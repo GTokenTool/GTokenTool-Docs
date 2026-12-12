@@ -4,6 +4,8 @@ description: "Solana tokenının mint, dondurma ve meta veri güncelleme yetkile
 
 # Solana yetki yönetimi (mint, dondurma, yetkiden vazgeçme)
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/management/actions/permission)** <!-- tool-cta -->
+
 Bu rehber, GTokenTool üzerinden Solana tokenının üç yetkisinden nasıl vazgeçeceğinizi anlatır: mint, dondurma ve meta veri güncelleme. Vazgeçildikten sonra tokenın bu ayarları sabitlenir ve proje ekibi de artık değiştiremez; birçok proje işleme açılmadan veya topluluk güveni kurulmadan önce bu adımı atar.
 
 * **Mint yetkisinden vazgeçme**: Toplam arzı kilitler, sonrasında yeni token basılamaz.

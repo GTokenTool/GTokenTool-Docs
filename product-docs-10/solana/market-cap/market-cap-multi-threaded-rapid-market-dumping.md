@@ -4,6 +4,8 @@ description: "Piyasa değeri yönetimi sayfasındaki fiyat düşürme modu ve ge
 
 # Çok iş parçacıklı hızlı fiyat düşürme rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/jupMarket)** <!-- tool-cta -->
+
 "Fiyat düşür" (dump), "Piyasa değeri yönetimi" sayfasındaki bir çalışma modudur; "çok iş parçacıklı" ise bu modun "Gelişmiş ayarlar" bölümündeki isteğe bağlı seçenektir. İkisi ayrı araç değildir. Token çiftini seçme, cüzdan içe aktarma ve günlüğü inceleme adımları için [Jup piyasa değeri yönetim botu rehberi](jup-volume-bot.md) sayfasına bakın. [Raydium girişinden](raydium-volume-bot.md) girip ardından "Fiyat düşür"ü de seçebilirsiniz.
 
 ## Önkoşullar

@@ -4,6 +4,8 @@ description: "Kod yazmadan Solana’da tek tıkla SPL token oluşturun; vanity s
 
 # Solana’da tek tıkla token oluşturma rehberi (vanity adres üretilebilir)
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/createToken)** <!-- tool-cta -->
+
 GTokenTool’un tek tıkla token oluşturma aracı, SPL token oluşturmayı görsel bir forma dönüştürür: adı, sembolü, ondalık basamağı ve arzı girip logoyu yükleyin; onayladığınızda tokenınız Solana’da yayınlanır, kod yazmanız gerekmez. Araç ayrıca “vanity” sözleşme adresi üretmenize ve oluşturma sırasında güncelleme, dondurma ve mint yetkilerinden vazgeçip vazgeçmeyeceğinizi seçmenize olanak tanır.
 
 Bu sayfa standart SPL tokenını ele alır. Transfer ücreti olan bir token istiyorsanız [Solana SPL Token 2022 ücretli token oluşturma rehberi](token-2022-creation.md) sayfasına bakın.

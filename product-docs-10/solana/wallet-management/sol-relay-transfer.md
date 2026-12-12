@@ -4,6 +4,8 @@ description: "Yerelde üretilen aktarma adresleri üzerinden birkaç sıçramayl
 
 # SOL aktarma yoluyla transfer rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/relayTransfer)** <!-- tool-cta -->
+
 GTokenTool’un **aktarma yoluyla transfer** aracı (platformda **toplu araçlar** modülünde yer alır) yerelde üretilen birden çok aktarma adresi üzerinden SOL’u ödeme cüzdanından birkaç sıçrama sonrasında nihai alıcı adrese ulaştırır. Doğrudan ilişkilendirmeyi azaltmak istediğiniz transfer yolları için uygundur.
 
 Hizmet ücreti **0.0001 SOL / aktarma adresi**’dir. Ayrıca her sıçrama için yaklaşık **0.000005 SOL** temel ağ ücreti ve isteğe bağlı Jito bahşişi vardır (varsayılan 0.0001; hızlı 0.0003, çok hızlı 0.0008 veya özel değer seçilebilir). Alıcıya ulaşan tutar yaklaşık olarak şöyle hesaplanır: girilen tutar − hizmet ücreti × aktarma sayısı − sıçrama başına temel ücret − sıçrama başına Jito bahşişi.

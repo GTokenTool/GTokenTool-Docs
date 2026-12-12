@@ -4,6 +4,8 @@ description: "Surveillez les ordres d’achat d’un token donné et vendez auto
 
 # Bot de copy-sell Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/followUpSell)** <!-- tool-cta -->
+
 Le bot de copy-sell surveille les ordres d’achat des tokens Solana que vous avez choisis et exécute des ventes selon vos règles. Vous pouvez confier tous les tokens sélectionnés à un seul portefeuille, ou associer les portefeuilles aux tokens dans l’ordre. Une fois lancé, gardez la page ouverte.
 
 ## Prérequis

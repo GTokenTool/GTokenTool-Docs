@@ -4,6 +4,8 @@ description: "Flap’te token oluşturun ve birden fazla cüzdanla ilk alımı a
 
 # Flap token oluşturma ve bundle alım rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/flap)** <!-- tool-cta -->
+
 **GTokenTool Flap iç havuzu**, «Flap tokenı oluşturma» ve «birden fazla cüzdanla iç havuzda alım» adımlarını tek bir bundle’a paketler; oluşturma ve alımlar mümkün olduğunca aynı bloğa düşer. Sayfa iki çıkış yöntemi sunar:
 
 * **Yalnızca iç havuzu bundle’la**: Oluşturma ve iç havuz alımları aynı blokta tamamlanır, dış havuza geçilmez;

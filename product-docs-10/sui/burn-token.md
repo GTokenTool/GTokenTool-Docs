@@ -4,6 +4,8 @@ description: "Sui ağında token yakma: token yönetimi sayfasından elinizdeki 
 
 # Sui ağında token yakma rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/Token/management)** <!-- tool-cta -->
+
 GTokenTool’un Sui token yönetimi sayfasında yakma işlevi hazır gelir: **Token yönetimi** bölümünü açın, tokenı arayın veya seçin ve **Token yak** sekmesine geçin; cüzdanınızdaki token bakiyesini başka bir sayfaya gitmeden yakabilirsiniz. Yakma işlemi toplam arzı kalıcı olarak azaltır ve tamamen zincir üzerinde gerçekleşir.
 
 Platform hizmet ücreti **işlem başına 1 SUI**’dir; ağ ücreti (gas) ayrıca ödenir.

@@ -4,6 +4,8 @@ description: "Vendre des tokens d’un pool à liquidité concentrée PancakeSwa
 
 # PancakeSwap V3 : vendre en un clic
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/FourSell?chainId=56)** <!-- tool-cta -->
+
 La **vente en un clic de GTokenTool** prend en charge les pools à liquidité concentrée PancakeSwap V3 : après l’import de plusieurs portefeuilles, vous saisissez la quantité à vendre de chacun, puis approbation, vente et frais de service sont soumis ensemble, dans le même bloc si possible.
 
 La différence avec le V2 : **une même paire peut avoir plusieurs paliers de frais** (0,01 %, 0,05 %, 0,25 %, 1 %). À la vente, il faut sélectionner le Fee Tier du pool réel, sinon aucune cotation n’est lue. Pour un token encore sur le marché interne FOUR.MEME, utilisez le [guide de vente en un clic FOUR](four-sell.md) ; pour un pool V2 standard, le [guide de vente en un clic PancakeSwap V2](pancakeswap-v2-sell.md).

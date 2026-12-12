@@ -4,6 +4,8 @@ description: "Choisissez la paire et le DEX sur la page de gestion de la capital
 
 # Bot de gestion de la capitalisation
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/jupMarket)** <!-- tool-cta -->
+
 La gestion de la capitalisation permet de prédéfinir et d’exécuter automatiquement des ordres groupés sur le DEX choisi. Le tutoriel volume anti-MEV, celui du dump multi-thread et l’entrée Raydium ouvrent tous la même page « Gestion de la capitalisation » ; seuls le DEX par défaut ou le mode détaillé changent.
 
 Cet article part de l’entrée « Capitalisation », où le DEX par défaut est PumpFun AMM, et détaille le mode pump de bout en bout. Les modes volume anti-MEV, dump et multi-thread, ainsi que l’entrée Raydium, sont présentés dans les liens en fin de page.

@@ -4,6 +4,8 @@ description: "Retirer par lots les positions de LP PumpSwap du portefeuille ; fr
 
 # Solana : retirer de la liquidité par lots
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/liquidityManagement/batchRemove)** <!-- tool-cta -->
+
 L’outil de **retrait de liquidité par lots** de GTokenTool scanne les positions de LP **PumpSwap** du portefeuille actuel et permet de les retirer en une fois par sélection multiple. Les portions verrouillées ne sont pas incluses dans le retrait par lots : il faut attendre l’échéance et passer par la gestion des locks.
 
 Les frais de service de la plateforme sont de **0.001 SOL par position sélectionnée** (récapitulatif de la page : `Frais de service 0.001 SOL × N`). Les frais de réseau s’y ajoutent.

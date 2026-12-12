@@ -4,6 +4,8 @@ description: "Générer en local des adresses et clés privées Solana par lots,
 
 # Solana : créer des adresses de portefeuille par lots
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/batchCreateWallet)** <!-- tool-cta -->
+
 L’outil de **génération de portefeuilles par lots** de GTokenTool génère plusieurs adresses et clés privées Solana directement dans le navigateur : indiquez la quantité, cliquez sur « Générer les portefeuilles », puis sur « Exporter en Excel ». Pratique pour constituer une matrice d’adresses temporaires ou distribuer un airdrop.
 
 Les frais de service de la plateforme sont **nuls**. La génération se fait entièrement en local : la plateforme ne peut récupérer ni la phrase de récupération ni la clé privée.

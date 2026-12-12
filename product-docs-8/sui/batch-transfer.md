@@ -4,6 +4,8 @@ description: "Transfert par lots sur Sui : envoyer du SUI ou des tokens depuis u
 
 # Guide : transfert par lots sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/batchTool/batchTransfer/Token)** <!-- tool-cta -->
+
 L’outil de distribution par lots de GTokenTool propose quatre modes : **un vers plusieurs, plusieurs vers un, plusieurs vers plusieurs et transfert relais**. Ce guide présente le plus courant, « un vers plusieurs » : envoyer du SUI ou des tokens depuis un portefeuille vers plusieurs adresses. Vous pouvez coller les adresses ou importer une liste Excel / CSV / TXT, avec un montant uniforme ou aléatoire dans une fourchette.
 
 Les frais de service de la plateforme sont de **2 SUI / transaction** (montant affiché sur la page), auxquels s’ajoute le gas du réseau.

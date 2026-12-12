@@ -4,6 +4,8 @@ description: "De Raydium-ingang opent dezelfde set tools voor marktkapitalisatie
 
 # Volume bot voor Raydium
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/jupMarket?dex=0)** <!-- tool-cta -->
+
 De Raydium-ingang opent dezelfde tool voor «marktkapitalisatiebeheer»; alleen staat links in de navigatie Raydium en rechts «Deze module · Raydium-zone», met Raydium AMM als standaard DEX. De paginatitel blijft «Marktkapitalisatiebeheer», en de vier modi, de walletlijst en het uitvoeringslog zijn gelijk aan de Jup-ingang. De volledige uitleg over handelsparen, modi en kosten staat in [Volume bot voor Jupiter](jup-volume-bot.md).
 
 

@@ -4,6 +4,8 @@ description: "Aanvullende tutorial over het aanmaken en opheffen van DLMM- en DA
 
 # Meteora Swap: liquiditeit toevoegen en verwijderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Meteora levert liquiditeitsinfrastructuur op Solana (met dynamische pools, DLMM enz.). Zodra je een pool hebt aangemaakt, kan je token door aggregators zoals Jupiter worden gerouteerd (of dat gebeurt, hangt af van de regels van Jupiter en de kwaliteit van de pool).
 
 ## Vereisten

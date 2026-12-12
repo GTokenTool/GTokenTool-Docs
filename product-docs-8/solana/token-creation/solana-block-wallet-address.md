@@ -4,6 +4,8 @@ description: "Utilisez l’autorité de gel d’un token pour geler ou dégeler 
 
 # Geler un compte Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/management/actions/freeze)** <!-- tool-cta -->
+
 L’outil de gel de compte permet à l’équipe qui détient l’autorité de gel (Freeze Authority) de bloquer les comptes de token d’utilisateurs donnés. Un compte gelé ne peut plus recevoir ni envoyer ce token : c’est l’équivalent on-chain d’un blocage. Le dégel reste possible à tout moment. Compatible avec les tokens SPL et Token-2022.
 
 Usages courants : geler des fonds volés lors d’un hack ou d’un piratage pour empêcher leur transfert, ou limiter les actions d’utilisateurs malveillants et de bots sur le token du projet. L’outil gère un compte à la fois, ou plusieurs après filtrage des comptes de détenteurs.

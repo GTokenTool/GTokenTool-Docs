@@ -4,6 +4,8 @@ description: "Meteora के आधिकारिक इंटरफ़ेस �
 
 # Meteora swap में पूल जोड़ने/हटाने का ट्यूटोरियल
 
+**[टूल खोलें](https://sol.gtokentool.com/hi/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Meteora, Solana पर लिक्विडिटी की सुविधा देता है (डायनामिक पूल, DLMM आदि सहित)। पूल बनने के बाद टोकन के Jupiter जैसे एग्रीगेटर से रूट होने का मौक़ा मिलता है (दिखेगा या नहीं, यह Jupiter के नियमों और पूल की गुणवत्ता पर निर्भर है)।
 
 ## ज़रूरी तैयारी

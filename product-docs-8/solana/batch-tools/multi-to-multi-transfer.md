@@ -4,6 +4,8 @@ description: "Transfert plusieurs vers plusieurs sur Solana : plusieurs portefeu
 
 # Solana : transferts plusieurs vers plusieurs
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/batchTool/batchTransfer/ManyToManyTransfer)** <!-- tool-cta -->
+
 Le transfert plusieurs vers plusieurs de GTokenTool sert aux transferts ciblés par lots de type **plusieurs portefeuilles émetteurs → plusieurs adresses de réception** : la clé privée de la ligne N correspond à l’adresse de réception de la ligne N. Chaque paire est signée et payée par son propre portefeuille émetteur, ce qui convient à la répartition de fonds entre plusieurs comptes. Vous pouvez aussi le combiner avec l’[envoi par lots](transfer-token.md) (un vers plusieurs), puis avec la [collecte groupée](batch-collection.md) selon vos besoins.
 
 Les frais de service de la plateforme sont de **0.001 SOL / paire**, payés par **le portefeuille émetteur de la paire** (frais de réseau en sus).

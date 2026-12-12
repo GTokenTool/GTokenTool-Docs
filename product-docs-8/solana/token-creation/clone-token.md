@@ -4,6 +4,8 @@ description: "Saisissez l’adresse de contrat d’un token existant : ses param
 
 # Cloner un token Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/cloneToken)** <!-- tool-cta -->
+
 L’outil de clonage de GTokenTool lit les paramètres d’un token Solana existant (nom, symbole, précision, offre totale, description, logo, etc.) et les préremplit dans le formulaire de création. Vous pouvez les modifier, puis créer un nouveau token en un clic : sans code, et sans risquer les erreurs d’une saisie manuelle champ par champ.
 
 Le résultat est un token entièrement nouveau et indépendant : son adresse de contrat diffère de celle du token d’origine et les deux n’ont aucun lien on-chain. L’outil convient aux équipes et développeurs qui veulent publier rapidement un token du même type, ou faire un prototype ou un test.

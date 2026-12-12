@@ -4,6 +4,8 @@ description: "Aanvullende uitleg over het aanmaken en opheffen van liquiditeit i
 
 # Orca: liquiditeit toevoegen en verwijderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 Orca is een van de bekendste DEX'en op Solana. Je kunt liquiditeit toevoegen in de officiële Orca-UI, of in GTokenTool [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) de optie **Orca** kiezen.
 
 ## Vereisten

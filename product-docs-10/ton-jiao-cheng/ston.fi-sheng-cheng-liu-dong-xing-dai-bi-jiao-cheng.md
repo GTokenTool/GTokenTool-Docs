@@ -4,6 +4,8 @@ description: "STON.fi üzerinde TON tokenı için likidite ekleyip LP Token üre
 
 # STON.fi üzerinde likidite tokenı oluşturma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 STON.fi, TON üzerindeki başlıca AMM merkeziyetsiz borsalarından biridir; TON ve herhangi bir Jetton ile havuz açmayı, likidite eklemeyi ve çıkarmayı destekler. Likidite ekledikten sonra havuzdaki payınızı temsil eden LP Token alırsınız; işlemlerden doğan komisyonlar LP Token’ın değerine yansır.
 
 Bu rehber, "cüzdanı bağla → tokenı seç → miktarı gir → onayla" sırasıyla STON.fi’de likidite ekleyip LP Token üretmenin tüm akışını anlatır.

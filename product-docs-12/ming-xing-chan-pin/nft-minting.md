@@ -4,6 +4,8 @@ description: "Deploy een ERC-721 NFT-collectie: stel naam, symbool, beschrijving
 
 # NFT aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/nft?chainId=56)** <!-- tool-cta -->
+
 Een NFT aanmaken betekent dat je een ERC-721-collectie op de keten deployt. Na het aanmaken kun je onbeperkt naar elk adres minten, en naam, symbool, beschrijving en omslag kun je later in de console wijzigen.
 
 Deze pagina maakt alleen de collectie aan, zonder betaald minten en verwijzingsbonus. Wil je betaald minten, kijk dan bij [NFT-verkoop](nft-sale.md).

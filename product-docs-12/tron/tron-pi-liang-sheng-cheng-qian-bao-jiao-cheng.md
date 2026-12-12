@@ -1,5 +1,7 @@
 # Wallets in bulk genereren op TRON
 
+**[Tool openen](https://tron.gtokentool.com/wallet)** <!-- tool-cta -->
+
 Met de walletgenerator van GTokenTool maak je in één keer meerdere TRON-walletadressen met bijbehorende privésleutels. Je vult een aantal in en klikt op «Genereren»; de sleutelparen worden lokaal in je browser aangemaakt. De tabel toont adres en privésleutel naast elkaar en je exporteert het geheel als XLSX. Handig om vooraf kleine wallets klaar te zetten voor bulkverzending of bulkinzameling.
 
 Het aantal per keer is onbeperkt; hoe groter het aantal, hoe langer het duurt. Nieuwe wallets beginnen met **0 TRX en 0 energie**; er moet eerst TRX naartoe voordat je een transactie kunt doen.

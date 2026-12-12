@@ -4,6 +4,8 @@ description: "Bir cüzdanla satın, birden fazla cüzdanla aynı Jito Bundle iç
 
 # Pump satış ve toplu alım (bundled buy) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/pump/pumpSellAndBuy)** <!-- tool-cta -->
+
 “Sat ve yeniden al”, bir cüzdanla token satmanızı ve birden fazla başka cüzdanla aynı Jito Bundle içinde alım yapmanızı sağlar; satış ve alım aynı blokta tamamlanır. Her alım cüzdanı kendi fonunu ve miktarını kullanır. Sayfadaki ücret **0.005 SOL** olarak görünür; formdaki ücret açıklaması şunu yazıyor: hizmet ücreti, işaretlenen alım cüzdanlarının her biri için **0.005 SOL**’dur (abonelikte 0.001 SOL) ve **satış cüzdanı** tarafından tek seferde ödenir; bahşiş her turda yalnızca bir kez alınır ve o da satış cüzdanı tarafından ödenir. Boş formda DEX açılır listesi yoktur.
 
 ## Önkoşullar

@@ -4,6 +4,8 @@ description: "Présentation du mode « volume anti-MEV » de la page de gestion 
 
 # Bot de volume anti-MEV
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/market/jupMarket)** <!-- tool-cta -->
+
 Le « volume anti-MEV » est un mode d’exécution de la page « Gestion de la capitalisation », et non une adresse distincte. Le choix de la paire, l’import des portefeuilles, le réglage de l’intervalle d’exécution et la consultation du journal suivent les mêmes étapes que dans [Bot de gestion de la capitalisation](jup-volume-bot.md). Cet article ne détaille que les champs supplémentaires propres à ce mode.
 
 Vous pouvez partir de l’entrée Jup [https://sol.gtokentool.com/zh-CN/market/jupMarket](https://sol.gtokentool.com/zh-CN/market/jupMarket) ou de [l’entrée Raydium](raydium-volume-bot.md), puis sélectionner « volume anti-MEV » dans « Mode ».

@@ -4,6 +4,8 @@ description: "Transfert plusieurs vers plusieurs sur Sui : combinez librement po
 
 # Guide : transfert plusieurs vers plusieurs sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/batchTool/batchTransfer/manyToMany)** <!-- tool-cta -->
+
 Le mode « plusieurs vers plusieurs » de la distribution par lots GTokenTool permet de **combiner librement plusieurs portefeuilles d’envoi et plusieurs adresses de réception** : montant uniforme, montant personnalisé par adresse de réception, ou envoi de tout le solde disponible de chaque portefeuille. Il convient aux projets qui gèrent en même temps plusieurs séries de portefeuilles et d’adresses.
 
 Les frais de service sont ceux affichés sur la page, auxquels s’ajoute le gas du réseau.

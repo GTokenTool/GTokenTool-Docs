@@ -4,6 +4,8 @@ description: "Créez un pool de liquidité pour un token TON sur STON.fi et fixe
 
 # Créer de la liquidité sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/fluidity/create)** <!-- tool-cta -->
+
 L’outil de création de liquidité sert à créer une paire TON / Jetton sur STON.fi : choisissez le token, saisissez les quantités des deux côtés, le ratio du premier dépôt fixe le prix initial, puis, après confirmation, signez dans votre portefeuille pour créer le pool et recevoir des LP. Conçu pour la première ouverture d’un token après son émission.
 
 Les frais de service sont de **2 TON par opération et par portefeuille**, gas on-chain en plus ; vous pouvez connecter un portefeuille ou importer une clé privée ou une phrase de récupération pour signer localement.

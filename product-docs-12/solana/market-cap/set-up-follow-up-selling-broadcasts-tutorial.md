@@ -4,6 +4,8 @@ description: "Stuur de resultaten van de copy-sellbot naar een Telegram-groep."
 
 # Copy-sellmeldingen instellen
 
+**[Tool openen](https://sol.gtokentool.com/nl/market/followUpSell)** <!-- tool-cta -->
+
 Met de copy-sellbot kun je de opgevangen kooporders en verkoopresultaten naar een Telegram-groep van jouw keuze sturen. Daarvoor heb je eerst het groeps-ID nodig, nodig je de meldingsbot uit in de groep en vul je daarna op de copy-sellpagina het groeps-ID in.
 
 ## Vereisten

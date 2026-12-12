@@ -4,6 +4,8 @@ description: "Solana’da SPL / Token-2022 veya LP tokenlerini belirlediğiniz t
 
 # Kilit oluşturma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/locks/managementLock)** <!-- tool-cta -->
+
 GTokenTool’un **Kilit oluştur** aracı, belirlediğiniz miktardaki SPL veya Token-2022 tokenini (LP dahil) sizin seçtiğiniz kilit açma zamanına kadar ayrı bir kilit hesabına aktarır. Kilit süresi boyunca erken çekim yapılamaz; bu bir **zaman kilididir** ve fiyat koruması sağlamaz.
 
 Platform hizmet ücreti: **oluşturma başına 0.02 SOL** (sayfada `Ücret: 0.02 SOL`), ayrıca ağ ücreti ve kilit hesabı kirası ödersiniz. Süre dolduğunda **Kilit yönetimi** bölümünden çekerken **0.0001 SOL** + ağ ücreti alınır.

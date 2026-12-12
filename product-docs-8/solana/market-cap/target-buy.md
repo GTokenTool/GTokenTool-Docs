@@ -4,6 +4,8 @@ description: "Achetez un token directement sur des adresses de portefeuille indi
 
 # Achat ciblé
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/airdropSection/buyToDesignatedAddress)** <!-- tool-cta -->
+
 L’achat ciblé achète le token directement sur les adresses de portefeuille que vous indiquez, une par ligne ; les tokens ne passent pas d’abord par le portefeuille de financement. Le paiement se fait en SOL, USDC ou USDT et vous choisissez la plateforme de trading. Chaque achat coûte 0.001 SOL de frais de service, inscrits dans la transaction d’achat correspondante. Après une tentative sur chaque adresse de la liste, l’exécution s’arrête automatiquement.
 
 ## Prérequis

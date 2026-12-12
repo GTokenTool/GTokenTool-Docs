@@ -4,6 +4,8 @@ description: "PancakeSwap V2 havuzundaki tokenları birden fazla adresten eşzam
 
 # PancakeSwap V2 tek tıkla satış rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/FourSell?chainId=56)** <!-- tool-cta -->
+
 **GTokenTool tek tıkla satış**, PancakeSwap V2 likidite havuzlarını destekler: birden fazla cüzdanı içe aktardıktan sonra her cüzdan için satış miktarını ayrı ayrı girersiniz; onay, satış ve hizmet ücreti birlikte gönderilir ve mümkün olduğunca aynı bloğa düşer.
 
 Bu sayfa, PancakeSwap V2’ye mezun olmuş veya baştan itibaren V2 havuzunda işlem gören tokenlar için uygundur. Hâlâ FOUR.MEME iç havuzundaki tokenlar için [FOUR tek tıkla satış rehberi](four-sell.md) sayfasını, PancakeSwap V3 yoğunlaştırılmış likidite havuzları için [PancakeSwap V3 tek tıkla satış rehberi](pancakeswap-v3-sell.md) sayfasını kullanın.

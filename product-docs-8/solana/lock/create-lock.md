@@ -4,6 +4,8 @@ description: "Verrouillez des tokens SPL / Token-2022 ou des LP sur Solana jusqu
 
 # Créer un verrou Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/locks/managementLock)** <!-- tool-cta -->
+
 L’outil **Créer un verrou** de GTokenTool transfère une quantité donnée de tokens SPL ou Token-2022 (LP compris) vers un compte de verrouillage dédié, jusqu’à la date de déverrouillage que vous fixez. Pendant cette période, aucun retrait anticipé n’est possible : c’est un **verrou temporel**, sans protection de prix.
 
 Frais de service : **0.02 SOL par verrou** (page : « Frais : 0.02 SOL »), auxquels s’ajoutent les frais de réseau et le rent du compte de verrouillage. À l’échéance, le retrait depuis **Gérer les verrous** coûte **0.0001 SOL** supplémentaires, plus les frais de réseau.

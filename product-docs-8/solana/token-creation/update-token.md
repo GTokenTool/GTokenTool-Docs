@@ -4,6 +4,8 @@ description: "Modifiez le nom, le symbole, le logo, la description et les liens 
 
 # Modifier les informations d’un token Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/management/actions/update)** <!-- tool-cta -->
+
 Ce guide explique comment modifier les informations affichées on-chain d’un token déjà émis (ses métadonnées) : nom, symbole, logo, description, site officiel et liens des réseaux sociaux. Les cas d’usage courants : refonte de marque, changement de logo ou correction d’une information saisie par erreur.
 
 La modification dépend de l’autorité de mise à jour (Update Authority) : il faut ne pas y avoir renoncé à la création et que le portefeuille connecté la détienne. Une fois l’autorité abandonnée, les informations ne peuvent plus être changées.

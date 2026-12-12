@@ -4,6 +4,8 @@ description: "Web sitesi oluşturma: proje bilgilerini girin, şablon seçin, me
 
 # Web sitesi oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/site/new?chainId=56)** <!-- tool-cta -->
+
 [Web sitesi oluşturma](https://www.gtokentool.com/site/new?chainId=56) sayfasında soldan proje bilgilerini girin, sağda anlık önizlemeyi görün. Sözleşme adresi girildiğinde token adı, kısaltma ve ondalık basamak otomatik okunur; metin önce otomatik olarak oluşturulur, memnun kalana kadar düzenleyin ve kalite kontrolü tamamen yeşile döndükten sonra yayınlayın. Böylece `{prefix}.gtokensite.com` adresinde kendi siteniz hazır olur.
 
 Şu an yayınlama ücretsizdir; özel alan adını kendiniz satın alıp DNS kayıtlarını yapılandırmalısınız.

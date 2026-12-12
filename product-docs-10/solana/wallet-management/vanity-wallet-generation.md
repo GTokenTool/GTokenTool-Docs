@@ -4,6 +4,8 @@ description: "Solana vanity cüzdan adreslerini özel önek veya sonekle yerelde
 
 # Solana vanity cüzdan üretme rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/LiangHao)** <!-- tool-cta -->
+
 GTokenTool’un **vanity adres üretme** aracı, belirlediğiniz önek ve/veya sonekle Solana adresleri üretmek için yerelde deneme yapar. Büyük/küçük harf duyarlılığını ve iş parçacığı sayısını ayarlayabilirsiniz; marka ödeme adresleri veya kolay tanınan vitrin adresleri için uygundur.
 
 Platformun hizmet ücreti **yoktur**. Karakter kümesi Base58’dir (58 karakter) ve `0`, `O`, `I`, `l` harflerini **içermez**.

@@ -4,6 +4,8 @@ description: "Kies Orca op de pagina voor het aanmaken van liquiditeit; servicek
 
 # Orca: stable pool aanmaken
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest bovenin het platform "**Orca**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor **Orca**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: de uitleg bij die optie op de CreatePool-pagina is leidend (de on-chain kosten verschillen per pooltype). Een **Orca** stable pool. Na het aanmaken is de pool zichtbaar in de Orca-frontend; zodra aggregators hem opnemen, kan er verkeer naartoe worden gerouteerd.
 
 ## Vereisten

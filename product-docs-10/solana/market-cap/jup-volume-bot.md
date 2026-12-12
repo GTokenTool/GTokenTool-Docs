@@ -4,6 +4,8 @@ description: "Piyasa değeri yönetimi sayfasında token çiftini ve DEX’i se�
 
 # Piyasa değeri yönetim botu rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/market/jupMarket)** <!-- tool-cta -->
+
 Piyasa değeri yönetimi, işlem talimatlarını önceden tanımlayıp otomatik olarak yürütmenizi ve seçtiğiniz DEX’te toplu emir göndermenizi sağlar. Dokümandaki sandwich korumalı hacim artırma ve çok iş parçacıklı fiyat düşürme rehberleri ile Raydium girişi, aynı "Piyasa değeri yönetimi" sayfasını açar; yalnızca varsayılan DEX veya anlatılan mod farklıdır.
 
 Bu sayfa "Piyasa değeri" girişinden başlar; açıldığında varsayılan DEX PumpFun AMM’dir ve "Fiyat yükselt" modu tam örnek olarak kullanılır. Sandwich korumalı hacim artırma, fiyat düşürme ve çok iş parçacıklı çalışma ile Raydium girişinin açıklaması sayfa sonundaki bağlantılarda yer alır.

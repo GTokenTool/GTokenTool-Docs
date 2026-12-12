@@ -4,6 +4,8 @@ description: "Dezelfde tool Kopen met nieuwe adressen, maar met “Na aankoop te
 
 # Pump: kopen met nieuwe adressen (↑Holders)
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpMakerBuyers)** <!-- tool-cta -->
+
 Deze pagina legt uit hoe je de tool gebruikt met “Na aankoop terug naar de hoofdwallet” **uit**: de gekochte tokens blijven op de nieuwe adressen staan, wat de handelsactiviteit en het aantal aankopen door afzonderlijke adressen verhoogt én het aantal houderadressen laat groeien. De variant met samenvoegen aan (standaard ON) staat in Pump: kopen met nieuwe adressen (↑Makers). Open [Kopen met nieuwe adressen](https://sol.gtokentool.com/zh-CN/pump/pumpMakerBuyers). Onderaan de pagina staan de kosten op **0.001 SOL**; de gids noemt **0.001 SOL per nieuwe wallet** aan servicekosten.
 
 ## Vereisten

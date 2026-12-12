@@ -4,6 +4,8 @@ description: "Maak met één token een stablecoinpool op PancakeSwap V3: kies de
 
 # Een V3-stablepool aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/stableSwap?chainId=56)** <!-- tool-cta -->
+
 De V3-stablepool van GTokenTool stort alleen je projecttoken en plaatst de liquiditeit tegen de koers die je invult in een nauw bereik aan de «projecttoken × stablecoin»-kant. De tool werkt met PancakeSwap V3, de fee tier staat vast op 0.01% en is bedoeld voor stablecoins en andere assets waarvan de prijs weinig schommelt.
 
 De stablepool ondersteunt alleen **standaardtokens**; tokens met belasting of een ander mechanisme voeg je via V2 toe.

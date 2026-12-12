@@ -4,6 +4,8 @@ description: "Sabit birim fiyatla yeni arz düzenleyin; transferle basım destek
 
 # Yeni arz oluşturma (rune / inscription)
 
+**[Aracı aç](https://www.gtokentool.com/tr/createInscription?chainId=56)** <!-- tool-cta -->
+
 Yeni arz (çoğu zaman rune veya inscription olarak da anılır) «transfer et, bas» mantığıyla çalışan bir arz yöntemidir: kullanıcı sözleşme adresine bir miktar yerel coin gönderir, sözleşme «birim fiyat × adet» hesabıyla tokenları anında kullanıcının adresine basar. Onay gerekmez, ikinci bir işlem beklenmez.
 
 GTokenTool’un yeni arz aracı bu süreci tek bir forma indirir: token adresini, birim fiyatı, adet başına miktarı ve alıcı adresi girin, dağıtım hazır. **Standart yeni arz** ve **Binance AI’ya özel** olmak üzere iki katılım biçimi desteklenir; toplam basım adedi ve adres başına üst sınır isteğe bağlı olarak ayarlanabilir.

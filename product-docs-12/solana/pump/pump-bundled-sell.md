@@ -4,6 +4,8 @@ description: "Verkoop posities op pump.fun met meerdere wallets gebundeld in het
 
 # Pump: verkopen in één klik
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpSell)** <!-- tool-cta -->
+
 Met “Batchverkoop met meerdere wallets” zet je de verkopen van maximaal ongeveer 34 adressen in één gebundelde uitvoering, zodat je zoveel mogelijk in hetzelfde blok uitstapt. De pagina toont **0.005 SOL** servicekosten per wallet (abonnement 0.001 SOL). Over de vraag wie de Jito-tip betaalt, zijn de kostenuitleg in het formulier en de introductie of gids boven aan de pagina niet helemaal eens; ga uit van wat de pagina toont vlak voordat je verstuurt (zie de stappen en de FAQ hieronder).
 
 ## Videotutorial

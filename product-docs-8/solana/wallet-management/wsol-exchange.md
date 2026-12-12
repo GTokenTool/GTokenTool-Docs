@@ -4,6 +4,8 @@ description: "Convertir du SOL en WSOL et inversement, à 1:1 ; la page indique 
 
 # Échanger du WSOL
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/WSOL)** <!-- tool-cta -->
+
 L’outil d’**échange de WSOL** de GTokenTool convertit du SOL natif en Wrapped SOL (WSOL) et inversement, au taux **1 SOL = 1 WSOL**, sans passer par un AMM et sans slippage. Utile lorsque vous avez besoin de WSOL pour la DeFi, le market making ou des transactions par lots.
 
 Les frais affichés sur la page sont **gratuits pour une durée limitée** (aucun frais de service). Le premier emballage de SOL en WSOL crée automatiquement un compte de token WSOL, qui immobilise environ **0.00204 SOL** de rent ; ce montant est restitué lors du déballage et de la fermeture du compte. Pour des raisons mécaniques, **WSOL → SOL n’est possible que pour la totalité du solde**.

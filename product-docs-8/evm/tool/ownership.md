@@ -4,6 +4,8 @@ description: "Lisez owner() on-chain, transférez la propriété du contrat à u
 
 # Propriété du contrat : transférer / renoncer
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tool/ownership?chainId=56)** <!-- tool-cta -->
+
 L’outil de propriété lit d’abord le `owner()` du contrat et affiche le propriétaire actuel, pour que vous décidiez ensuite de le transférer ou de l’abandonner pour de bon. Après un abandon, les réglages de frais, d’émission supplémentaire et de liste noire ne fonctionnent plus pour personne, vous compris. Les deux écritures font l’objet d’une simulation avant la signature.
 
 ## Prérequis

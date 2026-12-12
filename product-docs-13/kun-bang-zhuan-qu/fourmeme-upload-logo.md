@@ -4,6 +4,8 @@ description: "पहले Four.meme जैसी सार्वजनिक �
 
 # FOURMEME पर Logo अपलोड करने का ट्यूटोरियल
 
+**[टूल खोलें](https://www.gtokentool.com/hi/bundle)** <!-- tool-cta -->
+
 GTokenTool का Four ज़ोन इमेज सेव नहीं करता। Logo पहले Four.meme (या किसी दूसरी सार्वजनिक रूप से खुली इमेज होस्टिंग) पर अपलोड करना होता है, `https://static.four.meme/...` जैसा इमेज लिंक लेना होता है, और फिर वही लिंक Four ज़ोन के Logo URL में भरना होता है।
 
 ## ज़रूरी तैयारी

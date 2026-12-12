@@ -4,6 +4,8 @@ description: "Token à dividendes NFT + LP : la taxe de transaction est réparti
 
 # Token à dividendes NFT + LP
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Le token à dividendes NFT + LP répartit les frais d’achat et de vente entre deux catégories de bénéficiaires : les adresses qui détiennent la collection NFT désignée et les LP qui ont ajouté de la liquidité au pool. Ce type convient aux projets qui disposent déjà d’une communauté NFT et souhaitent lier NFT et token.
 
 Le contrat NFT doit obligatoirement être une collection émise par la plateforme et non destructible ; avec un autre ERC-721, le scan des NFT peut être incomplet ou les dividendes ne pas être versés.

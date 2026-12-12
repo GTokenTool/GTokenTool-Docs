@@ -4,6 +4,8 @@ description: "Copy trading : surveillez les pools V2/V3 d’un token et répliqu
 
 # Copy trading
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/bot/follow?chainId=56)** <!-- tool-cta -->
+
 Le copy trading ne suit pas le compte d’un influenceur : il suit **tous les pools V2/V3** d’un token sur les différentes plateformes d’échange (PancakeSwap, Uniswap et leurs déploiements sur chaque chaîne). Dès qu’un achat ou une vente conforme aux règles apparaît dans un pool, une transaction équivalente est répliquée au prorata ; vous pouvez aussi inverser le sens : ils achètent, vous vendez ; ils vendent, vous achetez.
 
 Quelques réglages clés : la liste blanche décide « qui suivre », la fourchette de montant décide « à partir de quel ordre suivre », le ratio décide « de combien suivre » et le sens décide « d’imiter les achats ou les ventes ». Une fois une règle déclenchée, la transaction part directement, sans seconde confirmation : les valeurs par défaut restent donc prudentes. Validez avec de petits montants avant d’augmenter.

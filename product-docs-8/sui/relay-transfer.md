@@ -4,6 +4,8 @@ description: "Transfert relais sur Sui : une chaîne de nouveaux portefeuilles p
 
 # Guide : transfert relais sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/batchTool/batchTransfer/relay)** <!-- tool-cta -->
+
 Le mode « transfert relais » de la distribution par lots GTokenTool fait transiter le SUI par **une chaîne de nouveaux portefeuilles** entre le portefeuille source et l’adresse de réception finale, afin d’éviter un lien direct entre ces deux adresses. Le relais ne concerne que le SUI, avec un nombre de sauts réglable de 1 à 500.
 
 Les frais sont calculés selon le nombre d’adresses relais et de sauts (exemple affiché sur la page : environ 10 SUI pour 100 adresses relais), et chaque saut exige du gas réseau réservé ; le montant reçu est donc inférieur au montant saisi. L’estimation affichée sur la page fait foi.

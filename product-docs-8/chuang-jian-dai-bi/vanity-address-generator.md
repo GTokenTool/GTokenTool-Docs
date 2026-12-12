@@ -1,5 +1,7 @@
 # Créer une adresse vanity de contrat
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tool/vanity?chainId=56)** <!-- tool-cta -->
+
 {% hint style="success" %}
 L’adresse vanity d’un contrat est calculée à l’avance via CREATE2 : avant le déploiement, le salt est scanné jusqu’à trouver une adresse dont le préfixe ou le suffixe correspond. L’adresse est figée au moment de la création, définitivement, sans incidence sur la sécurité du contrat.\
 Accès à l’outil : https://www.gtokentool.com/tool/vanity?chainId=56

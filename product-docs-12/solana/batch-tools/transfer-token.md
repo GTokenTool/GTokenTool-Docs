@@ -4,6 +4,8 @@ description: "Solana bulkverzending: met één handtekening SOL of SPL-tokens na
 
 # Solana: tokens in bulk versturen
 
+**[Tool openen](https://sol.gtokentool.com/nl/batchTool/batchTransfer)** <!-- tool-cta -->
+
 Met de bulktransfer-tool van GTokenTool stuur je vanaf **één wallet** SOL of SPL-tokens naar meerdere adressen: je vult het token in, plakt of uploadt de ontvangers met bedragen, bevestigt en ondertekent per batch. Handig voor airdrops, het uitdelen van beloningen en het verdelen van saldo over veel adressen.
 
 De servicekosten van het platform bedragen **0.004 SOL per transactie**. Per transactie gaan er bij SOL maximaal **19** adressen mee en bij SPL-tokens maximaal **8**; bij meer adressen splitst de tool de lijst in meerdere transacties en moet je vaker ondertekenen.

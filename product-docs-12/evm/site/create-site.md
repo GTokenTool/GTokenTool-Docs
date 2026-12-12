@@ -4,6 +4,8 @@ description: "Maak een website: vul projectinfo in, kies een template, laat de t
 
 # Website aanmaken
 
+**[Tool openen](https://www.gtokentool.com/nl/site/new?chainId=56)** <!-- tool-cta -->
+
 Vul op de pagina [Website aanmaken](https://www.gtokentool.com/site/new?chainId=56) links je projectinfo in en zie rechts een live voorbeeld. Vul je een contractadres in, dan worden naam, symbool en decimalen van de token automatisch gelezen; de teksten worden eerst automatisch gegenereerd. Pas ze aan tot je tevreden bent en alle kwaliteitschecks groen zijn, klik op publiceren en je krijgt een eigen website op `{prefix}.gtokensite.com`.
 
 Publiceren is nu gratis; een eigen domeinnaam koop je zelf en configureer je zelf.

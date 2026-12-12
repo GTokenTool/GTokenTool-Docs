@@ -4,6 +4,8 @@ description: "TON test coinı almanın eksiksiz adımları"
 
 # TON test coinı alma rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/create?testnet)** <!-- tool-cta -->
+
 Test ağı TON’u yalnızca TON test ağında token çıkarma, toplu gönderim gibi işlemleri test etmek için kullanılır, gerçek bir değeri yoktur. Telegram’daki test coinı botu üzerinden her seferinde 5 test ağı TON’u alabilirsiniz. Aşağıda alma ve hesaba geçtiğini doğrulama adımları anlatılır.
 
 ## Önkoşullar

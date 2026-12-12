@@ -4,6 +4,8 @@ description: "TON’da toplu transferin eksiksiz adımları"
 
 # TON toplu token gönderimi rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/send)** <!-- tool-cta -->
+
 Toplu gönderim aracıyla tek seferde birden fazla adrese TON ana parası veya Jetton tokenı gönderirsiniz. Token adresini girin, alıcı listesini yapıştırın veya yükleyin, önizlemeyi kontrol edip her partiyi cüzdanda imzalayın. Parti başına en fazla 100 adres, platform hizmet ücreti 0.02 TON/adres, zincir üstü gas ayrıca ödenir.
 
 ## Video rehberi

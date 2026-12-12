@@ -4,6 +4,8 @@ description: "Tokenın dondurma yetkisiyle tek bir hesabı ya da sahip hesaplar�
 
 # Solana’da hesap dondurma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/management/actions/freeze)** <!-- tool-cta -->
+
 Hesap dondurma aracı, dondurma yetkisini (Freeze Authority) elinde tutan proje ekiplerinin belirli kullanıcıların token hesaplarını kilitlemesini sağlar. Hesap dondurulduğunda o token ne o hesaba gönderilebilir ne de hesaptan çıkarılabilir; bu, zincir üstünde “karalisteye alma” gibi çalışır. Dondurma daha sonra her an kaldırılabilir. SPL ve Token-2022 tokenları desteklenir.
 
 Yaygın kullanım: hack veya token hırsızlığı durumunda çalınan varlıkları dondurup transferi durdurmak; kötü niyetli kullanıcıların ve botların proje tokenı üzerindeki işlemlerini sınırlamak. Araç tek adresle çalışmayı desteklediği gibi, önce sahip hesaplarını filtreleyip toplu işlem de yapabilir.

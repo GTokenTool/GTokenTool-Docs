@@ -4,6 +4,8 @@ description: "Laat geïmporteerde wallets herhaaldelijk kleine aankooporders op 
 
 # Pump: microtrading
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpMicroTrade)** <!-- tool-cta -->
+
 “Microtrading” laat geïmporteerde wallets herhaaldelijk kleine aankooporders op een gekozen token plaatsen. Je stelt zelf het bedrag per aankoop, het interval, de volgorde van de wallets en of het aantal rondes beperkt is. Of je token op de homepage van Pump verschijnt, bepaalt het platform; de tool kan dat niet garanderen. Houd de pagina open zolang het loopt.
 
 ## Videotutorial

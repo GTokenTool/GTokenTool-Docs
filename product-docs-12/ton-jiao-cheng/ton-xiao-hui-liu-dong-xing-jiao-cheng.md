@@ -4,6 +4,8 @@ description: "LP-tokens naar het burnadres sturen en die liquiditeit permanent u
 
 # Liquiditeit burnen op TON
 
+**[Tool openen](https://ton.gtokentool.com/fluidity/burn)** <!-- tool-cta -->
+
 Met de tool voor het burnen van liquiditeit stuur je STON.fi LP-tokens uit je wallet naar het burnadres, waar ze permanent uit roulatie verdwijnen. Na het burnen kan niemand die LP nog inwisselen en blijft de bijbehorende liquiditeit voorgoed in de pool vastgezet; dit is een **onomkeerbare** actie.
 
 De servicekosten zijn **2 TON per walletactie**, netwerkkosten apart; je kunt een wallet verbinden, of een privésleutel of herstelzin importeren en lokaal ondertekenen.

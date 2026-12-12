@@ -4,6 +4,8 @@ description: "Détruisez une quantité donnée de tokens depuis le portefeuille 
 
 # Brûler des tokens Solana
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/Token/management/actions/burn-token)** <!-- tool-cta -->
+
 L’outil de burn de GTokenTool détruit des tokens présents dans votre portefeuille : une fois brûlés, ils en sont définitivement retirés et l’offre totale diminue. Aucun contrat à écrire : choisissez le token, saisissez la quantité et confirmez dans le portefeuille.
 
 Les équipes de projet l’utilisent pour appliquer un plan de déflation ou organiser une opération de burn, et afficher ainsi leur engagement sur le long terme. À noter : un burn ne garantit pas une hausse du cours.

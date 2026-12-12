@@ -4,6 +4,8 @@ description: "Kod yazmadan, transfer ücreti olan Token-2022 tokenı oluşturun;
 
 # Solana SPL Token 2022 ücretli token oluşturma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/createToken)** <!-- tool-cta -->
+
 Token-2022, Solana’nın yeni nesil token standardıdır. Normal SPL tokenlardan farklı olarak sözleşme düzeyinde “transfer ücreti” tanımlanabilir: her token transferinde belirlediğiniz oranda bir ücret otomatik kesilir, bu ücret daha sonra çekim adresi tarafından tahsil edilir ve proje temettüsü, geri alım veya pazarlama gibi amaçlarla kullanılabilir. GTokenTool bu ayarları görsel bir forma dönüştürür; kod yazmanız gerekmez.
 
 Yalnızca ücretsiz, sıradan bir token istiyorsanız [Solana’da tek tıkla token oluşturma rehberi](token-creation.md) sayfasına bakın; ücretlerin nasıl çekileceğini ise [Solana SPL Token 2022 transfer ücretlerini çekme rehberi](solana-spl-token-2022-shui-fei-ti-qu-jiao-cheng.md) anlatıyor.

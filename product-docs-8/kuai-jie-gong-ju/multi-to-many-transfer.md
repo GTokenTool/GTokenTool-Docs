@@ -4,6 +4,8 @@ description: "Un portefeuille émetteur par adresse de réception, signature loc
 
 # Transfert plusieurs vers plusieurs
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/sendertoken/many-to?chainId=56-many?chainId=56)** <!-- tool-cta -->
+
 Le transfert plusieurs vers plusieurs ne consiste pas à envoyer des tokens depuis un seul portefeuille vers toute une liste, mais à apparier les lignes : « le premier portefeuille émetteur envoie à la première adresse, le deuxième à la deuxième », et ainsi de suite. Chaque paire est signée et envoyée par son propre portefeuille source, avec un montant identique pour tous ou un montant et un rythme propres à chaque paire. L’outil convient pour répartir les soldes de plusieurs portefeuilles selon une liste.
 
 ## Prérequis

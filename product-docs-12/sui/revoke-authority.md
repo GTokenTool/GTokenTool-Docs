@@ -4,6 +4,8 @@ description: "Rechten opgeven op Sui: het mint- of bevriezingsrecht inleveren va
 
 # Rechten opgeven op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/Token/management)** <!-- tool-cta -->
+
 De beheerpagina van GTokenTool voor Sui heeft een ingebouwde functie «Rechten opgeven»: open «Tokenbeheer», zoek of kies het token, schakel over naar het tabblad «Rechten opgeven», vink de rechten aan die je wilt inleveren en verstuur. Je hoeft dus niet naar een andere pagina. Rechten opgeven kan niet worden teruggedraaid, dus controleer token en recht voordat je verstuurt.
 
 Deze actie **kost geen servicekosten (0 SUI)**; je betaalt alleen de netwerkgas.

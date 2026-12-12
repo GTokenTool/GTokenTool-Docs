@@ -4,6 +4,8 @@ description: "Consulter les informations d’un token, transférer, émettre des
 
 # Gestion des tokens TON (consulter, transférer, émettre, brûler, renoncer à la propriété)
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/management)** <!-- tool-cta -->
+
 La page de gestion des tokens liste les Jetton détenus ou gérés par votre portefeuille ; la fiche du token affiche le solde, l’offre totale, l’administrateur et les métadonnées. Elle propose aussi le transfert, l’émission supplémentaire, le burn, la mise à jour des métadonnées et la renonciation à la propriété ; l’émission supplémentaire et la renonciation à la propriété sont facturées 2 TON de frais de service, gas en plus.
 
 ## Prérequis

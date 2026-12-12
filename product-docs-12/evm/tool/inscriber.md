@@ -4,6 +4,8 @@ description: "Zet tekst of hexadecimale data in de calldata van een transactie, 
 
 # EVM-inscriptie: een string in de transactiedata zetten
 
+**[Tool openen](https://www.gtokentool.com/nl/tool/inscriber?chainId=56)** <!-- tool-cta -->
+
 Een inscriptie roept geen mint-contract aan, maar zet een stuk UTF-8-tekst of hexadecimale data ongewijzigd in de calldata van een transactie die je naar je eigen wallet stuurt, met 0 native munt erbij. Een geslaagde transactie betekent alleen dat de data op de keten staat; of de inscriptie geldig is, bepaalt de indexer van het bijbehorende protocol.
 
 ## Vereisten

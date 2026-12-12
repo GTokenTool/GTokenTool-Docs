@@ -4,6 +4,8 @@ description: "Bulkverzending op Sui: één wallet stuurt SUI of tokens naar meer
 
 # Bulkverzending op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/batchTool/batchTransfer/Token)** <!-- tool-cta -->
+
 De distributietool van GTokenTool kent vier modi: **één naar vele, vele naar één, vele naar vele en relay-transfer**. Deze handleiding behandelt de meest gebruikte modus «één naar vele»: vanuit één wallet SUI of tokens in bulk naar meerdere adressen sturen. Je kunt adressen plakken of een Excel-, CSV- of TXT-lijst uploaden, met één vast bedrag of een willekeurig bedrag binnen een bereik.
 
 De servicekosten van het platform bedragen **2 SUI per transactie** (zoals op de pagina weergegeven); netwerkgas komt daar bovenop.

@@ -5,6 +5,8 @@ hidden: true
 
 # On-chain adressen opzoeken op Solana
 
+**[Tool openen](https://sol.gtokentool.com/nl/walletManagement/walletAssistant)** <!-- tool-cta -->
+
 Werk je op Solana met token maken, liquiditeit toevoegen of vergrendelen, dan kom je verschillende soorten «adressen» tegen: walletadressen, token-mints, bijbehorende tokenaccounts (ATA's), liquiditeitspools, Market ID's en transactiesignaturen. Als je die verbanden kent, stort je minder snel naar het verkeerde account en zoek je minder snel de verkeerde pool.
 
 ## Videotutorial

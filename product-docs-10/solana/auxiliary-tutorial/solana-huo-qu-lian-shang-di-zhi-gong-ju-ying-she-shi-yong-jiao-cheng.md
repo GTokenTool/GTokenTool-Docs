@@ -5,6 +5,8 @@ hidden: true
 
 # Solana zincir üstü adres aracı eşleme rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/walletAssistant)** <!-- tool-cta -->
+
 Solana’da token çıkarma, havuz açma ve kilit oluşturma işlemleri yaparken çeşitli "adres"lerle karşılaşırsınız: cüzdan adresi, token mint, ilişkili token hesabı (ATA), likidite havuzu, Market ID, işlem imzası vb. Bu eşlemeleri netleştirmek, yanlış hesaba transfer ve yanlış havuz arama gibi sorunları azaltır.
 
 ## Video rehberi

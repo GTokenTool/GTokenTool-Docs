@@ -4,6 +4,8 @@ description: "Abonnement capitalisation : souscrit sur BNB Chain, il augmente le
 
 # Abonnement capitalisation (BNB uniquement)
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/bot?chainId=56)** <!-- tool-cta -->
+
 L’état de l’abonnement capitalisation est enregistré on-chain sur BNB Chain : il suit votre portefeuille, quel que soit l’appareil ou le navigateur. Une fois l’abonnement actif, le [bot de capitalisation](market-cap-robot.md) bénéficie de quotas plus élevés, de frais de service par transaction réduits et d’un accès aux nœuds publics sans facturation à la transaction.
 
 Cette page ne traite que la souscription et la consultation ; le bot lui-même est décrit dans « Bot de capitalisation ». L’abonnement ne peut être souscrit que sur BNB Chain, et les frais sont payés par le portefeuille connecté directement au contrat, sans passer par un backend.

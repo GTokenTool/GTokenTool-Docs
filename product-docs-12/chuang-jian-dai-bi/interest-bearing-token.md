@@ -4,6 +4,8 @@ description: "Token met samengestelde rente: je saldo groeit met een dagelijks r
 
 # Token met samengestelde rente
 
+**[Tool openen](https://www.gtokentool.com/nl/tokenfactory?chainId=56)** <!-- tool-cta -->
+
 Binnen een ingestelde periode laat dit type je saldo continu groeien met een dagelijks rentepercentage op rente: je saldo wordt vanzelf meer, stopt na het einde van de periode op de eindwaarde en valt niet terug naar de inleg.
 
 Geschikt voor projecten met een duidelijke prikkel om lang vast te houden. De renteparameters stel je bij de deployment in, of je laat ze uit en vult ze later in de tokenconsole aan; zodra de rente loopt, liggen de parameters vast.

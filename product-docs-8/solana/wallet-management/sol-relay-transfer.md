@@ -4,6 +4,8 @@ description: "Envoyer des SOL via des adresses relais générées en local, en p
 
 # Transfert de SOL via relais
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/walletManagement/relayTransfer)** <!-- tool-cta -->
+
 Le **transfert via relais** de GTokenTool (dans le module **Outils par lots** de la barre latérale) envoie des SOL depuis un portefeuille payeur vers l’adresse de réception finale en passant par plusieurs adresses relais générées en local. Pratique lorsque vous voulez éviter une association directe entre l’émetteur et le destinataire.
 
 Les frais de service sont de **0.0001 SOL / adresse relais**. S’y ajoutent environ **0.000005 SOL** de frais de réseau de base par saut et, en option, un pourboire Jito (0.0001 par défaut, ou 0.0003 en mode rapide, 0.0008 en mode très rapide, ou une valeur personnalisée). Le montant reçu est donc approximativement : montant saisi − frais de service × nombre de relais − frais de base par saut − pourboire Jito par saut.

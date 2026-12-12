@@ -4,6 +4,8 @@ description: "Elke verzendwallet hoort bij één ontvangstadres: een EVM-bulktoo
 
 # Vele-naar-vele-transfer
 
+**[Tool openen](https://www.gtokentool.com/nl/sendertoken/many-to?chainId=56-many?chainId=56)** <!-- tool-cta -->
+
 Bij een vele-naar-vele-transfer stuurt niet één wallet naar de hele lijst, maar gaat «de eerste verzendwallet naar het eerste adres, de tweede naar het tweede»: elk paar hoort bij een rij. Elk paar wordt door de bronwallet zelf ondertekend en verstuurd, en je kunt één bedrag voor alles gebruiken of per paar het bedrag en het tempo instellen. Handig om het saldo van meerdere wallets volgens een lijst te verdelen.
 
 ## Vereisten

@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında Meteora DLMM seçin; hiz
 
 # Meteora DLMM likidite oluşturma rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**DLMM stabil havuz**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **DLMM stabil havuz** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: yaklaşık **0.3 SOL** (0.4 SOL ayırmanız önerilir). Meteora **DLMM** (ayrık likidite). Fiyat aralığı ve ücret kademesine göre yapılandırma desteklenir; tek tokenlı havuz kullanılabilir.
 
 ## Önkoşullar

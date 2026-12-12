@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında Raydium CLMM konsantre l
 
 # Solana stablecoin (CLMM) likiditesi ekleme rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**CLMM stabil havuz**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **CLMM stabil havuz** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: resmi taraf yaklaşık **0.15 SOL** alır; yaklaşık **0.25 SOL** ayırmanız önerilir. Raydium **CLMM** (konsantre likidite). Belirlediğiniz fiyat aralığı çevresinde likidite sağlamak için uygundur; tek tokenlı havuz (yalnızca hedef token yatırılır) desteklenir.
 
 ## Önkoşullar

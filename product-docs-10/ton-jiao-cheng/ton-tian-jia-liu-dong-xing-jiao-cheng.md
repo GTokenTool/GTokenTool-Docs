@@ -4,6 +4,8 @@ description: "Mevcut bir STON.fi havuzuna likidite ekleyin; diğer taraf havuz o
 
 # TON likidite ekleme rehberi
 
+**[Aracı aç](https://ton.gtokentool.com/fluidity/add)** <!-- tool-cta -->
+
 Likidite ekleme aracı, **halihazırda var olan** bir STON.fi havuzuna katkı yapmak için kullanılır: İşlem çiftini seçersiniz, bir taraftaki miktarı girersiniz, sayfa diğer tarafı havuzun mevcut oranına göre otomatik eşleştirir ve onaydan sonra LP alırsınız. Havuz açıldıktan sonra pozisyonu büyütmek için uygundur.
 
 Platform hizmet ücreti **cüzdan işlemi başına 2 TON**'dur, zincir üstü gas ayrıca ödenir; cüzdan bağlayabilir, dilerseniz özel anahtar veya kurtarma ifadesiyle yerel imza da kullanabilirsiniz.

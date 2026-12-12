@@ -4,6 +4,8 @@ description: "Koop tokens direct in opgegeven walletadressen; de tokens komen ni
 
 # Gericht kopen
 
+**[Tool openen](https://sol.gtokentool.com/nl/airdropSection/buyToDesignatedAddress)** <!-- tool-cta -->
+
 Met gericht kopen koop je tokens direct in de walletadressen die je invult, één per regel; de tokens komen niet eerst in de financieringswallet terecht. Je kunt betalen met SOL, USDC of USDT en kiezen zelf de handelslocatie. Per aankoop geldt **0.001 SOL** servicekosten, die in die aankooptansactie worden meegerekend. Nadat elk adres in de lijst één poging heeft gehad, stopt de taak automatisch.
 
 ## Vereisten

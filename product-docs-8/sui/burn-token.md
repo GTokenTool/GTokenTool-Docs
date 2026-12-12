@@ -4,6 +4,8 @@ description: "Burner des tokens sur Sui : détruisez des tokens détenus depuis 
 
 # Guide : burner des tokens sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/Token/management)** <!-- tool-cta -->
+
 La page de gestion des tokens Sui de GTokenTool intègre le burn : ouvrez « Gérer les tokens », recherchez ou sélectionnez un token, puis basculez sur l’onglet « Burner des tokens » pour détruire les tokens présents dans le portefeuille, sans changer de page. Le burn réduit définitivement l’offre totale et l’opération est entièrement on-chain.
 
 Les frais de service de la plateforme sont de **1 SUI / transaction**, auxquels s’ajoute le gas du réseau.

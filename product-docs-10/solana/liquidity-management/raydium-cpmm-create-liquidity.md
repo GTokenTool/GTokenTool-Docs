@@ -4,6 +4,8 @@ description: "Birleşik likidite oluşturma sayfasında Raydium CPMM seçin; Ope
 
 # Raydium CPMM likidite oluşturma (havuza ekleme) rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda havuz açmayı tek sayfada toplar: cüzdanı bağlayın, havuz türü olarak “**CPMM**” seçin, token çiftini ve miktarları (ya da fiyatı) girin, imzalayın; havuz zincire işlenir. Güncel giriş noktası [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool) adresidir; bu sayfa yalnızca **CPMM** akışını anlatır. Platformun hizmet ücreti **havuz başına 0.08 SOL**’dür (havuz açılırken bir kez alınır). Ayrıca zincir üstünde işlem platformunun havuz açma ücreti/hesap kirası ödenir: zincir üstü havuz açma maliyeti yaklaşık **0.26–0.28 SOL** düzeyindedir (ağ ücreti hariç); geçerli olan sayfadaki tutardır. Raydium **CPMM** (sabit çarpım, yeni standart havuz). Sayfadaki açıklamaya göre yeni CPMM oluştururken Raydium resmi taraf yaklaşık **0.2 SOL** düzeyinde ücret alır (zincir üstü hesaplar ve GAS dahil; geçerli olan sayfadaki bilgidir).
 
 ## Önkoşullar

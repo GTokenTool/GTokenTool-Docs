@@ -4,6 +4,8 @@ description: "SOL ile WSOL arasında 1:1 dönüşüm yapın; sayfada süreli ola
 
 # WSOL takas rehberi
 
+**[Aracı aç](https://sol.gtokentool.com/tr/walletManagement/WSOL)** <!-- tool-cta -->
+
 GTokenTool’un **WSOL takas** aracı yerel SOL ile Wrapped SOL (WSOL) arasında dönüşüm yapar: **1 SOL = 1 WSOL**, AMM kullanılmaz ve kayma (slippage) olmaz. WSOL’ü DeFi’de, piyasa yapıcılığında veya toplu işlemlerde kullanmanız gereken durumlar için uygundur.
 
 Sayfadaki ücret bilgisi **süreli olarak ücretsiz**dir (hizmet ücreti yok). SOL’u ilk kez WSOL’e sararken otomatik olarak WSOL token hesabı açılır ve yaklaşık **0.00204 SOL** kira kilitlenir; çözme ve hesabı kapatma sırasında bu kira geri alınır. Mekanizmanın kısıtı nedeniyle **WSOL → SOL yalnızca tam tutarla yapılabilir**.

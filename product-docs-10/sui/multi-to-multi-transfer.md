@@ -4,6 +4,8 @@ description: "Sui ağında çoktan çoğa transfer: gönderen cüzdanlar ile al�
 
 # Sui ağında çoktan çoğa transfer rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/batchTool/batchTransfer/manyToMany)** <!-- tool-cta -->
+
 GTokenTool toplu dağıtım aracının **çoktan çoğa transfer** modu, **birden fazla gönderen cüzdan ile birden fazla alıcı adresi serbestçe eşleştirmenize** olanak tanır. Tutarları tek tip belirleyebilir, alıcı adres başına özel tutar girebilir veya her gönderen cüzdanın kullanılabilir bakiyesinin tamamını göndermesini sağlayabilirsiniz. Aynı anda birden fazla cüzdan grubunu ve adresi yöneten projeler için idealdir.
 
 Platform hizmet ücreti sayfada gösterilen tutar kadardır; ağ ücreti (gas) ayrıca ödenir.

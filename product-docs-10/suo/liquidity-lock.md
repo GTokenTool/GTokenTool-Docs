@@ -4,6 +4,8 @@ description: "DEX likidite belgesini (LP tokenı) kilitleyin, likidite taahhüd�
 
 # Likidite kilitleme (LP Lock)
 
+**[Aracı aç](https://www.gtokentool.com/tr/lplock?chainId=56)** <!-- tool-cta -->
+
 Likidite kilitleme, DEX’in LP tokenını (likidite belgesi) kilitler. LP tokenı kilitlendiğinde kilit açılmadan hiç kimse havuzdan likidite çekemez; proje ekibi bu yolla topluluğa likidite taahhüdü verebilir.
 
 Kilitlenen şey havuzdaki iki varlık değil, LP tokenının kendisidir; kilit süresince kullanıcılar normal şekilde alım satım yapabilir, yalnızca likidite çekilemez.

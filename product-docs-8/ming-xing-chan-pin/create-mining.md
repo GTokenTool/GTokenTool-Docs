@@ -4,6 +4,8 @@ description: "Créez un pool de staking minier : récompense quotidienne, durée
 
 # Créer un staking minier
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/mining?chainId=56)** <!-- tool-cta -->
+
 Le staking minier consiste à déposer ses tokens dans un pool pour en produire d’autres en continu, au fil du temps. Plus l’utilisateur stake et plus il stake longtemps, plus il accumule de récompenses : elles s’accumulent à la seconde, peuvent être réclamées à tout moment, et le dépôt d’origine est rendu au retrait.
 
 L’outil de staking minier de GTokenTool déploie un pool en un clic : il suffit de définir la date de début, la durée de minage, la récompense quotidienne et la période de verrouillage. Ensuite, les utilisateurs stakent, retirent et réclament depuis la page du pool, tandis que le projet complète les informations et ajuste la durée de verrouillage depuis la page de gestion.

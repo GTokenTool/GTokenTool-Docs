@@ -4,6 +4,8 @@ description: "Saisissez les réserves cibles : le contrat n’ajoute que la diff
 
 # Réparer la liquidité
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/tool/liquidity?chainId=56)** <!-- tool-cta -->
+
 Réparer la liquidité ne consiste pas à indiquer « combien ajouter », mais « combien le pool doit contenir à la fin ». Le contrat lit les réserves on-chain, n’ajoute que la différence « cible − actuel » et frappe les LP excédentaires au portefeuille courant ; une cible inférieure à la réserve actuelle provoque un revert.
 
 ## Prérequis

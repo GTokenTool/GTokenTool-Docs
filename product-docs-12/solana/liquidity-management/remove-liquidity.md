@@ -4,6 +4,8 @@ description: "Haal liquiditeit uit directe pools van Raydium, PumpSwap of Meteor
 
 # Solana: liquiditeit verwijderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/remove)** <!-- tool-cta -->
+
 De tool **liquiditeit verwijderen** van GTokenTool zoekt je directe positie op basis van "tokencontract + quote-token + pooltype" en zet na je handtekening de bijbehorende SOL en tokens terug in je wallet.
 
 De servicekosten van het platform bedragen **0.005 SOL per keer** (op de pagina: `Kosten 0.005 SOL`). Netwerkkosten betaal je apart.

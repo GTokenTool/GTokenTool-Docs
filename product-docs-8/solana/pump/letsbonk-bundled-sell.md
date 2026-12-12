@@ -4,6 +4,8 @@ description: "Vente en un clic sur Letsbonk ; la page produit correspond à la v
 
 # Vente en un clic sur Letsbonk
 
+**[Ouvrir l'outil](https://sol.gtokentool.com/fr/pump/pumpSell)** <!-- tool-cta -->
+
 Cet outil sert à vendre en un clic sur Letsbonk. Ouvrez [Vente par lots multi-portefeuilles](https://sol.gtokentool.com/zh-CN/pump/pumpSell) : le titre du formulaire vide est « Vente par lots multi-portefeuilles ». Les étapes sont identiques à celles du guide Vente en un clic sur Pump ; cette page conserve la vidéo d’origine.
 
 ## Tutoriel vidéo

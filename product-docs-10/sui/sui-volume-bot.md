@@ -4,6 +4,8 @@ description: "Sui ağında piyasa değeri yönetimi botu: toplu cüzdanlarla oto
 
 # Sui ağında piyasa değeri yönetimi botu rehberi
 
+**[Aracı aç](https://sui.gtokentool.com/tr/market)** <!-- tool-cta -->
+
 GTokenTool’un Sui piyasa değeri botu, toplu cüzdanlarla belirlediğiniz aralıklarda otomatik alım, satım veya işlem hacmi şişirme yapar; pump, dump ve hacim olmak üzere üç mod sunar. Önce cüzdanları içe aktarın, temel tokenı ve hedef tokenı seçin, parametreleri ayarlayın ve botu başlatın.
 
 Platform hizmet ücreti zincir üstü işlem başına **0.02 SUI**’dir; ağ ücreti (gas) ayrıca ödenir.

@@ -4,6 +4,8 @@ description: "OKLink gezgininde X Layer tokenını açık kaynağa açma"
 
 # X Layer token açık kaynak doğrulama rehberi
 
+**[Aracı aç](https://www.gtokentool.com/tr/managetokens?chainId=196)** <!-- tool-cta -->
+
 Pek çok kişi GTokenTool'da token oluşturduktan sonra açık kaynağa nasıl açacağını bilemiyor. Bu rehberde X Layer (OK zinciri) üzerindeki bir tokenın açık kaynak doğrulamasını nasıl yapacağınızı anlatıyoruz.
 
 ## **Açık kaynak ne demek?** <a href="#shen-me-shi-kai-yuan" id="shen-me-shi-kai-yuan"></a>

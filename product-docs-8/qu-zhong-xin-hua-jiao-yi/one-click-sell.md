@@ -4,6 +4,8 @@ description: "Vente en un clic : choisir entre FOUR.MEME, PancakeSwap V2 et Panc
 
 # Vente en un clic (FOUR / V2 / V3)
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/FourSell?chainId=56)** <!-- tool-cta -->
+
 La vente en un clic passe par une seule et même entrée, avec un choix de DEX : **FOUR.MEME (marché interne)**, **SWAP(V2)** ou **SWAP(V3)**. Après l’import de plusieurs portefeuilles, vous saisissez la quantité à vendre pour chacun : approbation, vente et frais de service sont soumis ensemble, dans le même bloc si possible, pour éviter qu’une grosse vente unique ne casse le prix.
 
 Le choix dépend de l’endroit où se trouve actuellement la liquidité du token. Les étapes détaillées sont réparties dans les trois pages ci-dessous :

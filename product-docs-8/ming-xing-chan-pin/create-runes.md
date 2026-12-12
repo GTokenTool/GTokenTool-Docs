@@ -4,6 +4,8 @@ description: "Lancez un token à prix unitaire fixe : mint au moment du transfer
 
 # Créer un lancement (runes / inscriptions)
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/createInscription?chainId=56)** <!-- tool-cta -->
+
 Un lancement (souvent appelé runes ou inscriptions) repose sur un mint au moment du transfert : l’utilisateur envoie un montant de monnaie native à l’adresse du contrat, et le contrat lui envoie immédiatement les tokens selon « prix unitaire × nombre de parts », sans approbation ni seconde transaction.
 
 L’outil de lancement de GTokenTool transforme ce processus en formulaire : renseignez l’adresse du token, le prix unitaire, la quantité par part et l’adresse de réception, puis déployez. Deux modes de participation sont proposés, **lancement standard** et **Binance AI exclusif**, avec en option un plafond total de parts et un plafond par adresse.

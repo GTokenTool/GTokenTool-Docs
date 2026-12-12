@@ -5,6 +5,8 @@ hidden: true
 
 # Solana’da nasıl NFT oluşturulur
 
+**[Aracı aç](https://sol.gtokentool.com/tr/Token/createToken)** <!-- tool-cta -->
+
 Bu sayfa, oluşturma sayfasının sırasını izleyerek GTokenTool ile Solana’da bir NFT’nin nasıl oluşturulacağını adım adım anlatır: cüzdanı bağlayın, NFT modunu seçin, görseli yükleyin, bilgileri girin, yetkileri ayarlayın ve son olarak oluşturmayı onaylayın. Her adımda arayüz ekran görüntüsü vardır; ilk kez işlem yapan kullanıcıların karşılaştırarak ilerlemesi için uygundur.
 
 Burada anlatılan, [Solana’da NFT oluşturma rehberi](mint-nft.md) ile aynı özelliktir; o sayfada video anlatımı da bulunur.

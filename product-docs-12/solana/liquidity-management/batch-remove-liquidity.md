@@ -4,6 +4,8 @@ description: "Verwijder meerdere PumpSwap LP-posities uit je wallet in één kee
 
 # Solana: liquiditeit in bulk verwijderen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/batchRemove)** <!-- tool-cta -->
+
 De tool **liquiditeit in bulk verwijderen** van GTokenTool scant je huidige wallet op **PumpSwap**-LP-posities en laat je meerdere posities in één keer terugtrekken. Wat vergrendeld is, wordt niet in bulk verwijderd; wacht tot de vergrendeling afloopt en handel het af via het beheer van locks.
 
 De servicekosten van het platform bedragen **0.001 SOL per gekozen positie** (samenvatting op de pagina: `Servicekosten 0.001 SOL × N`). Netwerkkosten betaal je apart.

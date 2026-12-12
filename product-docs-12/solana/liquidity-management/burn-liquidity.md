@@ -4,6 +4,8 @@ description: "Burn de LP-tokens of positie-NFT's van een Raydium-, PumpSwap- of 
 
 # Solana: liquiditeit burnen
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/burnToken)** <!-- tool-cta -->
+
 Met de tool **liquiditeit burnen** van GTokenTool vernietig je in ondersteunde pools je LP-tokens of positie-NFT's, waarmee je het bijbehorende recht op liquiditeit permanent opgeeft. De reserves blijven in de pool voor de handel, maar het geburnde deel kun je daarna niet meer terugtrekken.
 
 De servicekosten van het platform bedragen **0.01 SOL** (op de pagina: `Kosten 0.01 SOL`). Netwerkkosten op Solana komen daar bovenop.

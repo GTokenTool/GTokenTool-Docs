@@ -4,6 +4,8 @@ description: "Créer un pool de liquidité Cetus sur Sui : choisissez la paire, 
 
 # Guide : créer un pool stable Cetus sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/LiquidityManagement/createPool)** <!-- tool-cta -->
+
 L’outil de création de liquidité de GTokenTool permet de créer un pool de liquidité pour un token sur Cetus : connectez le portefeuille, choisissez le token de base et le token de cotation, saisissez le prix initial et la quantité à déposer, puis signez dans le portefeuille pour créer le pool et y injecter la liquidité.
 
 Les frais de service de la plateforme sont de **1 SUI / transaction**, auxquels s’ajoutent les frais de création de pool de Cetus et le gas du réseau.

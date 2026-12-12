@@ -4,6 +4,8 @@ description: "PancakeSwap V3’te tek tokenla stablecoin çifti havuzu açın: h
 
 # V3 stable havuz oluşturma
 
+**[Aracı aç](https://www.gtokentool.com/tr/stableSwap?chainId=56)** <!-- tool-cta -->
+
 GTokenTool’un V3 stable havuzu yalnızca proje tokenını yatırmanızı ister ve girdiğiniz fiyata göre likiditeyi «proje tokenı × stablecoin» çiftinin tek tarafında dar bir aralığa yerleştirir. PancakeSwap V3 ile uyumludur; ücret kademesi sabit 0.01%’dir ve stablecoinler ile fiyat oynaklığı düşük tokenlar için uygundur.
 
 Stable havuz yalnızca **standart tokenları** destekler; vergi veya başka mekanizması olan tokenlarda V2 likidite eklemeyi kullanın.

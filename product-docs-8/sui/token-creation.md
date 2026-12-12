@@ -4,6 +4,8 @@ description: "Créer un token sur Sui en un clic : connectez le portefeuille, re
 
 # Guide : créer un token sur Sui
 
+**[Ouvrir l'outil](https://sui.gtokentool.com/fr/Token/createToken)** <!-- tool-cta -->
+
 L’outil de création de tokens Sui de GTokenTool ne demande aucune ligne de code : connectez le portefeuille, saisissez le nom et le symbole, importez le logo, puis signez une seule fois pour déployer le token sur Sui. Le nom, le symbole et la précision sont inscrits dans les métadonnées on-chain et ne pourront plus être modifiés après l’émission ; l’offre totale fixe la quantité du premier mint.
 
 Les frais de service de la plateforme sont de **10 SUI / transaction**, auxquels s’ajoute le gas du réseau.

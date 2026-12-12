@@ -4,6 +4,8 @@ description: "Verrouiller des tokens ERC-20 jusqu’à une date donnée, puis le
 
 # Créer un verrou de tokens
 
+**[Ouvrir l'outil](https://www.gtokentool.com/fr/lockrecords?chainId=56)** <!-- tool-cta -->
+
 Le verrou de tokens consiste à placer une quantité définie de tokens dans un contrat de verrouillage : personne ne peut les retirer avant la date de déverrouillage. C’est utile pour les parts d’équipe, la trésorerie communautaire, les allocations d’investisseurs ou tout engagement public.
 
 Le verrouillage est enregistré on-chain : la communauté peut le vérifier dans un explorateur de blocs. À l’échéance, rendez-vous dans [Mes verrouillages](https://www.gtokentool.com/lockrecords?chainId=56) pour déverrouiller et récupérer vos tokens.

@@ -4,6 +4,8 @@ description: "Bulkinzameling op Sui: de assets van meerdere wallets naar één a
 
 # Bulkinzameling op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/batchTool/batchTransfer/manyToOne)** <!-- tool-cta -->
+
 De modus «vele naar één» van de GTokenTool-distributietool haalt de assets uit **meerdere wallets** naar **één doeladres**. Importeer de privésleutels van de bronwallets, vul het ontvangstadres in en de inzameling loopt in bulk. Handig om SUI of tokens terug te halen die over verschillende wallets verspreid staan.
 
 De servicekosten van het platform bedragen **0.1 SUI per bronwallet**; netwerkgas komt daar bovenop. Elke bronwallet heeft minimaal 0.102 SUI nodig (0.1 servicekosten + 0.002 gereserveerd voor gas); wallets met een lager saldo worden overgeslagen.

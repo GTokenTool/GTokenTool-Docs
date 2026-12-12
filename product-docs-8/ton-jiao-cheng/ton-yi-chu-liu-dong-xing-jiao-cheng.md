@@ -4,6 +4,8 @@ description: "Retirez de la liquidité d’un pool STON.fi et récupérez les de
 
 # Retirer la liquidité sur TON
 
+**[Ouvrir l'outil](https://ton.gtokentool.com/fluidity/remove)** <!-- tool-cta -->
+
 L’outil de retrait de liquidité sert à sortir de la liquidité d’un pool STON.fi : sélectionnez la position LP détenue par votre portefeuille, définissez la part à retirer, et après confirmation le pool vous rend le token de base et le token de cotation au prorata de votre part de LP. L’outil fonctionne avec un seul portefeuille comme avec plusieurs portefeuilles importés pour retirer en lot.
 
 Les frais de service sont de **2 TON par opération et par portefeuille**, gas on-chain en plus.

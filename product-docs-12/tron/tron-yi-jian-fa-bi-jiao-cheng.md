@@ -1,5 +1,7 @@
 # Token maken op TRON in één klik
 
+**[Tool openen](https://tron.gtokentool.com/createToken)** <!-- tool-cta -->
+
 Met de Tron-tool van GTokenTool maak je op TRON een standaard TRC-20-token of een TRC-20-token met transferbelasting. Je vult de naam, het symbool, de decimalen, de totale supply en het beheerdersadres in, ondertekent met je wallet en het contract staat live. Je schrijft geen code.
 
 De deploykosten van het platform zijn vast **500 TRX**. De energie die je nodig hebt, huurt het platform op het moment dat je op aanmaken klikt automatisch tegen marktprijs; vooraf staken is niet nodig. Een standaardtoken vraagt ongeveer **720,000** energie, een tax-token ongeveer **950,000**. De pagina toont het verwachte totaal op basis van de actuele prijs.

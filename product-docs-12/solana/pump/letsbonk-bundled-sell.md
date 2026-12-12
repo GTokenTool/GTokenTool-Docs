@@ -4,6 +4,8 @@ description: "Handleiding voor verkopen in één klik op LetsBonk; de productpag
 
 # Letsbonk: verkopen in één klik
 
+**[Tool openen](https://sol.gtokentool.com/nl/pump/pumpSell)** <!-- tool-cta -->
+
 Deze functie gebruik je om op LetsBonk in één klik te verkopen. Open [Batchverkoop met meerdere wallets](https://sol.gtokentool.com/zh-CN/pump/pumpSell); de titel boven het lege formulier is “Batchverkoop met meerdere wallets”. De stappen zijn gelijk aan die in Pump: verkopen in één klik; op deze pagina staat de originele video.
 
 ## Videotutorial

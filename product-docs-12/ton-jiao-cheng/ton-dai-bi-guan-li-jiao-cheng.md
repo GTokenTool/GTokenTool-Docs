@@ -4,6 +4,8 @@ description: "Tokeninfo bekijken, tokens versturen en extra minten, burnen, meta
 
 # TON-tokens beheren (bekijken, versturen, extra minten, burnen, afstand doen)
 
+**[Tool openen](https://ton.gtokentool.com/management)** <!-- tool-cta -->
+
 Op de pagina voor tokenbeheer zie je de Jetton-tokens die je wallet houdt of beheert; klik je door naar de detailpagina, dan zie je saldo, totale voorraad, beheerder en metadata. Op die detailpagina kun je ook versturen, extra minten, burnen, metadata bijwerken en afstand doen van het beheerderschap; extra minten en afstand doen kosten elk 2 TON servicekosten, gas apart.
 
 ## Vereisten

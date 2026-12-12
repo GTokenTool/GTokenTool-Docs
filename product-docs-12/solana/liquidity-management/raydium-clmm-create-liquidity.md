@@ -4,6 +4,8 @@ description: "Kies Raydium CLMM op de pagina voor het aanmaken van liquiditeit e
 
 # Solana: liquiditeit toevoegen voor stablecoins (CLMM)
 
+**[Tool openen](https://sol.gtokentool.com/nl/liquidityManagement/CreatePool)** <!-- tool-cta -->
+
 De tool **liquiditeitspool aanmaken** van GTokenTool brengt het aanmaken van pools op meerdere platforms samen op één pagina: je verbindt je wallet, kiest pooltype "**CLMM stable pool**", vult het tokenpaar en de bedragen (of de prijs) in en ondertekent; daarna staat alles on-chain. De ingang is nu overal [CreatePool](https://sol.gtokentool.com/zh-CN/liquidityManagement/CreatePool), en deze pagina gaat alleen over de werkwijze voor de **CLMM stable pool**. De servicekosten van het platform bedragen **0.08 SOL per pool** (één keer, bij het aanmaken). Daarnaast rekenen we on-chain de kosten van het platform en de accountrente: officieel ongeveer **0.15 SOL**, reserveer bij voorkeur ongeveer **0.25 SOL**. Raydium **CLMM** (geconcentreerde liquiditeit). Geschikt om liquiditeit te bieden rond een gekozen prijsbereik; een pool met één token (alleen het doeltoken storten) is mogelijk.
 
 ## Vereisten

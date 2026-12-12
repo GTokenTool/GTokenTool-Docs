@@ -4,6 +4,8 @@ description: "Adressen blokkeren en deblokkeren op Sui: accounts bevriezen of de
 
 # Adressen blokkeren en deblokkeren op Sui
 
+**[Tool openen](https://sui.gtokentool.com/nl/Token/management)** <!-- tool-cta -->
+
 De beheerpagina van GTokenTool voor Sui heeft ingebouwde functies om accounts te bevriezen en te deblokkeren: open «Tokenbeheer», zoek of kies het token en schakel over naar het tabblad «Account bevriezen / Account deblokkeren» om een adres op de blacklist te zetten of eraf te halen. Ook globaal blokkeren en een globale blokkade opheffen kan hier. Je hoeft dus niet naar een andere pagina.
 
 Voorwaarde is dat de blacklist bij de uitgifte van het token is ingeschakeld en dat de beheerwallet het bijbehorende bevriezingsrecht heeft. De servicekosten van het platform bedragen **1 SUI per transactie**; netwerkgas komt daar bovenop.
