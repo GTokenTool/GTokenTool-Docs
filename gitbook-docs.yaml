@@ -9,104 +9,115 @@ site:
       default: true
       content:
         directory: ./
+        language: zh
     - type: space
       key: space-4
       title: 繁体中文 🇹🇼
       path: tw
       content:
         directory: ./product-docs
+        language: zh-tw
     - type: space
       key: space-2
       title: English 🇺🇸
       path: en
       content:
         directory: ./en
+        language: en
     - type: space
       key: space-3
       title: 日本語 🇯🇵
       path: ja
       content:
         directory: ./product-docs-ja
+        language: ja
     - type: space
       key: space-5
       title: 한국어 🇰🇷
       path: ko
       content:
         directory: ./product-docs-1
+        language: ko
     - type: space
       key: space-6
       title: Tiếng Việt 🇻🇳
       path: vi
       content:
         directory: ./product-docs-2
+        language: vi
     - type: space
       key: space-7
       title: Bahasa Indonesia 🇮🇩
       path: id
       content:
         directory: ./product-docs-3
+        language: id
     - type: space
       key: space-8
       title: Español 🇪🇸
       path: es
       content:
         directory: ./product-docs-4
+        language: es
     - type: space
       key: space-9
       title: Português 🇧🇷
       path: pt
       content:
         directory: ./product-docs-5
+        language: pt
     - type: space
       key: space-10
       title: Русский 🇷🇺
       path: ru
       content:
         directory: ./product-docs-6
+        language: ru
     - type: space
       key: space-11
       title: العربية 🇸🇦
       path: ar
       content:
         directory: ./product-docs-7
-        language: en
+        language: ar
     - type: space
       key: space-12
       title: Français 🇫🇷
       path: fr
       content:
         directory: ./product-docs-8
+        language: fr
     - type: space
       key: space-13
       title: Deutsch 🇩🇪
       path: de
       content:
         directory: ./product-docs-9
-        language: en
+        language: de
     - type: space
       key: space-14
       title: Türkçe 🇹🇷
       path: tr
       content:
         directory: ./product-docs-10
+        language: tr
     - type: space
       key: space-15
       title: Italiano 🇮🇹
       path: it
       content:
         directory: ./product-docs-11
+        language: it
     - type: space
       key: space-16
       title: Nederlands 🇳🇱
       path: nl
       content:
         directory: ./product-docs-12
+        language: nl
     - type: space
       key: space-17
       title: हिन्दी 🇮🇳
-      localizedTitle:
-        en: GTokenTool Hindi Docs
-        hi: GTokenTool हिन्दी दस्तावेज़
       path: hi
       content:
         directory: ./product-docs-13
