@@ -12,7 +12,7 @@ Alım ve satım vergisi ayrı ayrı ayarlanabilir; geri dönen kısım havuza ek
 
 ## Video rehberi
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Önkoşullar
 

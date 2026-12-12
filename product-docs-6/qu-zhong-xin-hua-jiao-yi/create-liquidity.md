@@ -10,7 +10,7 @@ description: "Добавление и вывод ликвидности V2 в GT
 
 ## Видеоинструкция
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Что понадобится
 

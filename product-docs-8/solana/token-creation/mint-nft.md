@@ -12,7 +12,7 @@ Il convient aux artistes numériques qui publient leurs œuvres, aux projets qui
 
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Prérequis
 

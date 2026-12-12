@@ -12,7 +12,7 @@ La comisión es de **0,08 SOL por pool** (una vez al crear). Aparte, la cadena c
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Antes de empezar
 

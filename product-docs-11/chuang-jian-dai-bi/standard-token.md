@@ -10,7 +10,7 @@ Se ti servono imposte o dividendi, parti da [Confrontare i tipi di token](dai-bi
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Preparativi
 

@@ -12,7 +12,7 @@ Si vous avez besoin d’une taxe de transaction ou d’un mécanisme de dividend
 
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Prérequis
 

@@ -12,7 +12,7 @@ description: "स्टैंडर्ड टोकन बनाने का �
 
 ## वीडियो ट्यूटोरियल
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## ज़रूरी तैयारी
 

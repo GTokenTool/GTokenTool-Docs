@@ -10,7 +10,7 @@ description: "اختر Raydium AMM V4 في صفحة إنشاء السيولة ا
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## قبل أن تبدأ
 

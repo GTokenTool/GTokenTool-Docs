@@ -10,7 +10,7 @@ L’outil d’ajout de liquidité V2 de GTokenTool réunit « création de pool 
 
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Prérequis
 

@@ -10,7 +10,7 @@ Va bene per artisti digitali che pubblicano opere, per team che creano biglietti
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Preparativi
 

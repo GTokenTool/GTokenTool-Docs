@@ -12,7 +12,7 @@ GTokenTool का एक-क्लिक टोकन टूल SPL टोकन
 
 ## वीडियो ट्यूटोरियल
 
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
 
 ## ज़रूरी तैयारी
 

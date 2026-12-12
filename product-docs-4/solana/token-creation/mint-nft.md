@@ -10,7 +10,7 @@ Sirve para que artistas publiquen obras, proyectos creen entradas o tarjetas de 
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Antes de empezar
 

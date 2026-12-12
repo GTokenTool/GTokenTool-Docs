@@ -8,7 +8,7 @@ Lo strumento V2 di GTokenTool tiene "crea pool" e "ritira pool" sulla stessa pag
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Preparativi
 

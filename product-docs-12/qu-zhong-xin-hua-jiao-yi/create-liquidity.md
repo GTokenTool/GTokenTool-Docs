@@ -10,7 +10,7 @@ De V2-pooltool van GTokenTool zet pool aanmaken en pool opheffen op één pagina
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Vereisten
 

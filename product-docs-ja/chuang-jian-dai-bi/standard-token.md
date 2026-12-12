@@ -10,7 +10,7 @@ description: 標準トークンの作成手順：ネットワーク選択、ウ�
 
 ## 動画チュートリアル
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## 準備
 

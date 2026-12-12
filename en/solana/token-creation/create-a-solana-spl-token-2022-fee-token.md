@@ -12,7 +12,7 @@ If you only need a plain token without fees, see [Create a Solana token](create-
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Before you start
 

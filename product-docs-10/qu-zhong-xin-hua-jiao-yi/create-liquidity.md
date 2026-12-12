@@ -10,7 +10,7 @@ GTokenTool’un V2 likidite aracı «havuz oluşturma» ve «havuzdan çekme» i
 
 ## Video rehberi
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Önkoşullar
 

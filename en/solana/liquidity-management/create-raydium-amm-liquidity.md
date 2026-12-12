@@ -12,7 +12,7 @@ GTokenTool's **create liquidity pool** tool puts pool creation for several platf
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Before you start
 

@@ -10,7 +10,7 @@ Bài này nói về token SPL chuẩn. Cần token có phí giao dịch thì xem
 
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
 
 ## Chuẩn bị
 

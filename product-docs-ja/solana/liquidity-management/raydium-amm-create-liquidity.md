@@ -10,7 +10,7 @@ GTokenTool の**流動性プール作成**ツールは、複数プラットフ�
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## 準備
 

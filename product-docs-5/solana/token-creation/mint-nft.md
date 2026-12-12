@@ -10,7 +10,7 @@ Serve para artistas digitais publicarem obras, projetos criarem ingressos ou car
 
 ## Tutorial em vídeo
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Preparação
 

@@ -10,7 +10,7 @@ Las tasas de compra y venta se configuran por separado; la parte de recompra sig
 
 ## Tutorial en vídeo
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Preparación
 

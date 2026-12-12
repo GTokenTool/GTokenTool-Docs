@@ -10,7 +10,7 @@ Si necesitas impuesto de transacción o dividendos, consulta primero [Comparativ
 
 ## Tutorial en vídeo
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Preparación
 

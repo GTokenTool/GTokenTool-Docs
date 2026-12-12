@@ -10,7 +10,7 @@ Für Steuer oder Dividenden siehe [Token-Typen im Vergleich](dai-bi-lei-xing.md)
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Vorbereitung
 

@@ -10,7 +10,7 @@ Kauf- und Verkaufssteuer sind getrennt einstellbar; der zurückfließende Anteil
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Vorbereitung
 

@@ -8,7 +8,7 @@ Công cụ thêm pool V2 của GTokenTool gom “tạo pool”và “rút pool�
 
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Chuẩn bị
 

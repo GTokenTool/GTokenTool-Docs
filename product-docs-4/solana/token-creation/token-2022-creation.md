@@ -10,7 +10,7 @@ Si solo necesitas un token normal sin comisión, consulta [Crear un token en Sol
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Antes de empezar
 

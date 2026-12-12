@@ -8,7 +8,7 @@ La herramienta de añadir liquidez V2 de GTokenTool reúne «crear pool» y «re
 
 ## Tutorial en vídeo
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Preparación
 

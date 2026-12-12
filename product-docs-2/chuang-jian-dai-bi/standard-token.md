@@ -10,7 +10,7 @@ Cần thuế giao dịch hoặc cơ chế chia thưởng thì xem trước [So s
 
 ## Video hướng dẫn
 
-{% embed url="https://youtu.be/19pjcgsL0nk" %}
+{% embed url="https://youtu.be/vVjm0lt3CGU" %}
 
 ## Chuẩn bị
 

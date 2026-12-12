@@ -12,7 +12,7 @@ GTokenTool’un **likidite havuzu oluşturma** aracı, farklı platformlarda hav
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Önkoşullar
 

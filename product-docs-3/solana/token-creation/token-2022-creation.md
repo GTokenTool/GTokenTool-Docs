@@ -10,7 +10,7 @@ Jika hanya perlu token biasa tanpa pajak, lihat [Solana: terbitkan token sekali 
 
 ## Tutorial video
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Persiapan
 

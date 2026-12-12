@@ -8,7 +8,7 @@ GTokenTool の V2 プールツールは「プール作成」と「撤去」を�
 
 ## 動画チュートリアル
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## 準備
 

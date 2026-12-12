@@ -12,7 +12,7 @@ Het aan- en verkooptarief stel je apart in; het deel dat terugvloeit vult de poo
 
 ## Videotutorial
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Vereisten
 

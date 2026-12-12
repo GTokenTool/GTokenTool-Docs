@@ -22,7 +22,7 @@ The **GTokenTool** platform's **Solana Mint NFT** tool allows creators to launch
 
 ## درس فيديو
 
-{% embed url="https://youtu.be/6ZC8B5t1Qb8?si=qwP-sdUb3izH-Psy" %}
+{% embed url="https://youtu.be/Ld5lywJEUQw?si=qwP-sdUb3izH-Psy" %}
 
 ## Solana Mint NFT Process
 

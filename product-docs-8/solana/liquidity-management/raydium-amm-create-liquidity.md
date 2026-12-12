@@ -12,7 +12,7 @@ L’outil de **création de pool de liquidité** de GTokenTool réunit la créat
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Prérequis
 

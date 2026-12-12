@@ -19,7 +19,7 @@ Token-2022 수수료 토큰은 전송마다 수수료를 걷어 계정에 보류
 
 ### 영상 튜토리얼
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ### 준비물
 

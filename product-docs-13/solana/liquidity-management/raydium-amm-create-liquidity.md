@@ -12,7 +12,7 @@ GTokenTool का **लिक्विडिटी पूल बनाने** �
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## ज़रूरी तैयारी
 

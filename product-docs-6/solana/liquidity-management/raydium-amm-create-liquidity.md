@@ -12,7 +12,7 @@ description: "Выберите Raydium AMM V4 на общей странице �
 
 {% embed url="https://youtu.be/N6rQNz1uoxw" %}
 
-{% embed url="https://youtu.be/pGsl0PbSzCY" %}
+{% embed url="https://youtu.be/Gbt3ew_FLyk" %}
 
 ## Что понадобится
 

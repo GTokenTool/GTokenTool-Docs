@@ -12,7 +12,7 @@ Token-2022 — новое поколение стандарта токенов S
 
 ## Видеоинструкция
 
-{% embed url="https://youtu.be/_uG2YfnkbbM?si=LS8sMWPd410f9K1-" %}
+{% embed url="https://youtu.be/ID_SgrHiBt4?si=LS8sMWPd410f9K1-" %}
 
 ## Что понадобится
 

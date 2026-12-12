@@ -22,7 +22,7 @@ The **GTokenTool** platform's **Solana Token Creation** tool enables the instant
 
 ## Video-Tutorial
 
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
 
 ## Vorbereitung for Solana's Token Issuance
 

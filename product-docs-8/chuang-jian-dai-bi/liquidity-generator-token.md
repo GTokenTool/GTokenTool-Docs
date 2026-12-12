@@ -12,7 +12,7 @@ Les taux d’achat et de vente se règlent séparément ; la part réinvestie vi
 
 ## Tutoriel vidéo
 
-{% embed url="https://youtu.be/rp3SZZoEdU4" %}
+{% embed url="https://youtu.be/St1s7sSG4ug" %}
 
 ## Prérequis
 

@@ -10,7 +10,7 @@ GTokenTool's V2 liquidity tool puts pool creation and removal on one page: enter
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/Nb99gG_TFDY" %}
+{% embed url="https://youtu.be/eJKsIdWNktY" %}
 
 ## Before you start
 

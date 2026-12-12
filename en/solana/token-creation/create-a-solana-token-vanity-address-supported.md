@@ -12,7 +12,7 @@ This guide covers the standard SPL token. If you need a token that charges a fee
 
 ## Video tutorial
 
-{% embed url="https://youtu.be/mn9crkzC3vs?si=t8B6hd5b8YZ32Qix" %}
+{% embed url="https://youtu.be/lWb8YsgsTTA?si=t8B6hd5b8YZ32Qix" %}
 
 ## Before you start
 
